@@ -1,5 +1,5 @@
 // Mechanic: 1 Showroom (wheel that comes apart), 2 Quote (tap the car, see a price range), 3 Book (garage door, pick a time).
-import { $, $$, calm, wide, pic, nm, usd, clamp, picker, when, pop, pressOne, count, drag, loop, three, foot, say, to, status, css } from './kit.js';
+import { $, $$, calm, wide, pic, nm, usd, clamp, picker, when, pop, pressOne, count, drag, loop, three, foot, say, to, status, css, glide } from './kit.js';
 const H = [null, [8, 17.5], [8, 17.5], [8, 17.5], [8, 17.5], [8, 17.5], [8, 13]];
 
 // ---------- 1. Showroom ----------
@@ -12,6 +12,7 @@ const show = {
     { n: 'Racing green', v: { bg: '#0d3b2c', ink: '#f6f0dc', a: '#ffc527', on: '#13261d', b: '#ffc527', card: '#154b39', fd: '"Big Shoulders Display"' } },
     { n: 'Steel', v: { bg: '#d5dde5', ink: '#121a24', a: '#d61f26', on: '#fff', b: '#d61f26', card: '#e6ecf2', fd: '"Big Shoulders Display"' } },
   ],
+  nav: { links: [['Repairs', '.jobs'], ['Hours', '.foot']], cta: ['Get a quote', 1] },
   ideas: [['3D wheel', 'Comes apart to show what you fix', '.rig'], ['Photo panels', 'Tap one and it swings open', '.jobs'], ['Moving tread', 'A strip that rolls as you scroll', '.tread']],
   html: () => `
   <section class="rig"><div class="stick"><h1 data-vt="name">${nm}</h1><div class="gl" data-vt="pic"></div><svg class="wires" aria-hidden="true">${PART.map(() => '<g><line/><circle r="6"/></g>').join('')}</svg>
@@ -22,14 +23,17 @@ const show = {
   ${foot(H, 'Pull in')}`,
   run(root, ctx) {
     say(ctx); const { sig } = ctx, box = $('.gl', root), tags = $$('.tag', root), G = $$('.wires g', root), stick = $('.stick', root); let P, prog = 0;
-    const points = (A, e) => { const w = stick.clientWidth, h = stick.clientHeight, b = box.getBoundingClientRect(), s = stick.getBoundingClientRect(); A.forEach(([x, y], i) => { const px = x * b.width + b.left - s.left, py = y * b.height + b.top - s.top, t = tags[i], on = clamp(0, (e - .35 - i * .1) / .25, 1), L = i < 2, r = t.getBoundingClientRect(), tx = i ? L ? r.left - s.left + 26 : r.right - s.left - 26 : r.right - s.left + 8, ty = i % 3 ? r.top - s.top - 7 : i ? r.bottom - s.top + 7 : r.bottom - s.top - 9; t.style.opacity = on; t.style.translate = `${(1 - on) * (L ? -40 : 40)}px 0`; t.style.pointerEvents = on > .6 ? '' : 'none'; const [l, c] = G[i].children; G[i].style.opacity = on; l.setAttribute('x1', px); l.setAttribute('y1', py); l.setAttribute('x2', px + (tx - px) * on); l.setAttribute('y2', py + (ty - py) * on); c.setAttribute('cx', px); c.setAttribute('cy', py); }); };
+    // where each label sits, measured once and again when the screen size changes
+    let bx = {}, at = [], idle = false; const measure = () => { bx = { l: box.offsetLeft, t: box.offsetTop, w: box.offsetWidth, h: box.offsetHeight }; at = tags.map((t, i) => { const l = t.offsetLeft, r = l + t.offsetWidth, a = t.offsetTop, b = a + t.offsetHeight; return [i ? i < 2 ? l + 26 : r - 26 : r + 8, i % 3 ? a - 7 : i ? b + 7 : b - 9]; }); idle = false; };
+    const ro = new ResizeObserver(measure); [stick, ...tags].forEach(e => ro.observe(e)); sig.addEventListener('abort', () => ro.disconnect()); measure();
+    const points = (A, e) => { if (e < .3 && idle) return; idle = e < .3; A.forEach(([x, y], i) => { const px = x * bx.w + bx.l, py = y * bx.h + bx.t, t = tags[i], on = clamp(0, (e - .35 - i * .1) / .25, 1), L = i < 2, [tx, ty] = at[i]; t.style.opacity = on; t.style.translate = `${(1 - on) * (L ? -40 : 40)}px 0`; t.style.pointerEvents = on > .6 ? '' : 'none'; const [l, c] = G[i].children; G[i].style.opacity = on; l.setAttribute('x1', px); l.setAttribute('y1', py); l.setAttribute('x2', px + (tx - px) * on); l.setAttribute('y2', py + (ty - py) * on); c.setAttribute('cx', px); c.setAttribute('cy', py); }); };
     Promise.all([three(), document.fonts.load('900 40px "Big Shoulders Display"')]).then(([m]) => { if (sig.aborted) return; P = m.wheel(box, sig, { color: css(root, '--b'), name: ctx.name(), points }); P.set(prog); }).catch(() => { tags.forEach(t => { t.style.opacity = 1; }); });
     root.addEventListener('look', e => { if (P) { P.color(e.detail.b); P.name(ctx.name()); } }, { signal: sig });
     ScrollTrigger.create({ trigger: '.rig', start: 'top top', end: 'bottom bottom', scrub: true, onUpdate: s => { prog = clamp(0, s.progress * 1.25, 1); P && P.set(prog); $('.base', root).style.cssText = `opacity:${1 - prog * 3};pointer-events:${prog > .25 ? 'none' : ''}`; } });
-    box.onclick = () => scrollTo({ top: prog < .5 ? $('.rig', root).offsetHeight - innerHeight : 0, behavior: 'smooth' });
+    box.onclick = () => glide(prog < .5 ? $('.rig', root).offsetHeight - innerHeight : 0);
     tags.forEach((t, i) => { t.onclick = () => pop(ctx, PART[i][0], `<p class="lead">${PART[i][1]}.</p><button class="btn full">Get a price</button>`, (b, close) => { $('.btn', b).onclick = () => { close(); setTimeout(() => ctx.go(1), 260); }; }); });
     if (!calm) { const s = SplitText.create($('h1 [data-nm]', root), { type: 'words,chars', aria: 'auto' }); gsap.from(s.chars, { yPercent: 110, stagger: .02, duration: .7, ease: 'expo.out', onComplete: () => s.revert() }); gsap.from('.base > *', { y: 60, opacity: 0, delay: .5, stagger: .08, duration: .7, ease: 'power3.out' });
-      gsap.fromTo('.words', { x: 0 }, { x: () => -innerWidth * (wide() ? .7 : 1.6), ease: 'none', scrollTrigger: { trigger: '.tread', scrub: .4 } }); gsap.fromTo('.tr', { backgroundPositionX: '0px' }, { backgroundPositionX: '-620px', ease: 'none', scrollTrigger: { trigger: '.tread', scrub: .4 } }); }
+      gsap.fromTo('.words', { x: 0 }, { x: () => -innerWidth * (wide() ? .7 : 1.6), ease: 'none', scrollTrigger: { trigger: '.tread', scrub: .4 } }); gsap.fromTo('.tr', { x: 0 }, { x: -620, ease: 'none', scrollTrigger: { trigger: '.tread', scrub: .4 } }); }
     const pan = $$('.pan button', root); pan.forEach(b => { b.onclick = () => b.classList.contains('on') ? ctx.go(1) : pan.forEach(x => x.classList.toggle('on', x == b)); });
     $('[data-book]', root).onclick = () => ctx.go(1);
   },
@@ -59,6 +63,7 @@ const quote = {
     { n: 'Workshop', v: { bg: '#eceae4', ink: '#1c2126', a: '#d92b1c', on: '#fff', b: '#1c2126', card: '#ffffff', fd: '"Chakra Petch"' } },
     { n: 'Night shift', v: { bg: '#1d2430', ink: '#e9eef5', a: '#5fd3a4', on: '#0e1a18', b: '#ffb13d', card: '#28313f', fd: '"Chakra Petch"' } },
   ],
+  nav: { links: [['Prices', '.ans'], ['Send a photo', '.send'], ['Hours', '.foot']], cta: ['Get a quote', '.draw'] },
   ideas: [['Tap-the-car quote', 'They show you what’s wrong, you get the lead', '.draw'], ['Price gauge', 'An honest range before they call', '.gauge'], ['Send a photo', 'Customers send the dent or the warning light', '.send']],
   html: () => `
   <section class="draw"><header><h1 data-vt="name">${nm}</h1><p>Tap what’s wrong. See a price range before you call.</p></header>
@@ -96,6 +101,7 @@ const book = {
     { n: 'Highway', v: { bg: '#0f5a3c', ink: '#f7fbf4', a: '#ffffff', on: '#0f5a3c', b: '#ffcb2e', onb: '#123d2a', hl: '#ffcb2e', card: '#0b4a31', fd: 'Archivo' } },
     { n: 'Hazard', v: { bg: '#ffd400', ink: '#1a1a14', a: '#1a1a14', on: '#ffd400', b: '#1a1a14', onb: '#ffd400', card: '#ffe45c', hl: '#1a1a14', fd: 'Archivo' } },
   ],
+  nav: { links: [['Book', '.when'], ['Our work', '.ba'], ['Hours', '.foot']], cta: ['Book a time', '.when'] },
   ideas: [['Garage door opening', 'Your shop revealed behind the door', '.bay'], ['Appointments', 'Service, day and time in three taps', '.when'], ['Before and after slider', 'Drag across to show your work', '.ba']],
   html: () => `
   <section class="bay"><div class="sign"><h1 data-vt="name">${nm}</h1></div>
@@ -103,7 +109,7 @@ const book = {
     <button class="door" aria-label="Open the garage door">${Array.from({ length: 6 }, (_, i) => `<i class="${i == 1 ? 'gl' : ''}"></i>`).join('')}<em></em></button></div></section>
   <section class="when"><div><h2 data-up>What does it need?</h2><div class="svc">${SVC.map(([n, d, p], i) => `<button aria-pressed="${!i}" data-up style="--i:${i}"><b>${n}</b><span>${d}</span><i>${p ? usd(p) : 'Free look'}</i></button>`).join('')}</div></div>
     <div><h2 data-up>When?</h2><div class="days" data-up></div><div class="slots" data-up></div><button class="btn full">Pick a time</button><p class="demo">Sample prices and times.</p></div></section>
-  <section class="ba"><h2 data-up>In dirty, out clean</h2><div class="cmp" data-wideok>${pic('wash', 'Clean car', 'loading="lazy"')}<div class="bf">${pic('wash', 'The same car, dusty', 'loading="lazy"')}</div><span class="hd" role="slider" tabindex="0" aria-label="Compare before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></span><b class="l">Before</b><b class="r">After</b></div><p class="demo">Sample photo. Yours would be real jobs.</p></section>
+  <section class="ba"><h2 data-up>In dirty, out clean</h2><div class="cmp" data-wideok>${pic('shine', 'Clean blue car', 'loading="lazy"')}<div class="bf">${pic('shine', 'The same car, muddy', 'loading="lazy"')}</div><span class="hd" role="slider" tabindex="0" aria-label="Compare before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></span><b class="l">Before</b><b class="r">After</b></div><p class="demo">Sample photo. Yours would be real jobs.</p></section>
   ${foot(H, 'Drop it off')}`,
   run(root, ctx) {
     say(ctx); const { sig } = ctx, door = $('.door', root); let up = false;

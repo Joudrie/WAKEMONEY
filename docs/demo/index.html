@@ -22,17 +22,18 @@
 <script src="lib/gsap.min.js" defer></script>
 <script src="lib/ScrollTrigger.min.js" defer></script>
 <script src="lib/SplitText.min.js" defer></script>
+<script src="lib/lenis.min.js" defer></script>
 <script src="app.js" type="module"></script>
 </head>
 <body>
 <main id="stage"></main>
-<div id="wipe" hidden aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+<div id="wipe" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
 <div id="dock">
   <div class="styles" role="group" aria-label="Style"><span class="thumb"></span></div>
   <button class="mine" aria-haspopup="dialog"><span class="dots"><i></i><i></i><i></i></span>Make it yours</button>
   <div class="types" role="group" aria-label="Kind of business"></div>
 </div>
-<dialog id="yours" aria-label="Make it yours"></dialog>
+<dialog id="yours" data-lenis-prevent aria-label="Make it yours"></dialog>
 <div id="toast" role="status"></div>
 </body>
 </html>

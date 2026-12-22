@@ -1,5 +1,5 @@
 // Restaurant: three looks for one menu. 1 Visual, 2 Menu, 3 Order.
-import { $, $$, calm, wide, pic, nm, usd, clamp, el, picker, when, pop, pressOne, count, drag, loop, three, foot, say, to, status } from './kit.js';
+import { $, $$, calm, wide, pic, nm, usd, clamp, el, picker, when, pop, pressOne, count, drag, loop, three, foot, say, to, status, css, glide, zoom, awake } from './kit.js';
 
 const H = [[12, 21], null, [11.5, 21], [11.5, 21], [11.5, 21], [11.5, 22], [11.5, 22]];
 // name, what's in it, price, photo, v = vegetarian, s = spicy
@@ -20,6 +20,7 @@ const visual = {
     { n: 'Olive', v: { bg: '#1b2212', ink: '#f3efd6', a: '#e0a021', on: '#1b2212', b: '#a9bd5c', card: '#28311c', fd: 'Shrikhand' } },
     { n: 'Daylight', v: { bg: '#fff3dc', ink: '#3a160a', a: '#c92f14', on: '#fff', b: '#e39a14', card: '#ffe6bd', tm: '34%', fd: 'Shrikhand' } },
   ],
+  nav: { links: [['Dishes', '.strip'], ['Book a table', '.table'], ['Hours', '.foot']], cta: ['Order online', 2] },
   ideas: [['Spinning dish wheel', 'Customers flick through your best plates', '.dw'], ['Photo strip', 'Big pictures you drag sideways', '.strip'], ['Book a table', 'Pick people, day and time', '.table']],
   html: () => `
   <section class="hero"><div class="tint"></div><canvas class="embers"></canvas>
@@ -28,17 +29,18 @@ const visual = {
     <div class="cap" aria-live="polite"><h2></h2><p></p></div>
   </section>
   <section class="oven"><figure data-open>${pic('oven', 'Pizza in front of a wood-fired oven', 'data-par')}</figure><h2 data-up>Out of the fire,<br>onto your table.</h2></section>
-  <section class="strip" aria-label="Photos. Drag sideways."><div class="run">${['Lasagna', 'Margherita', 'Bruschetta', 'Meatballs', 'Tiramisu', 'Panna Cotta'].map(n => `<figure>${pic(find(n).i, n)}<figcaption>${n} <b>${usd(find(n).p)}</b></figcaption></figure>`).join('')}</div></section>
+  <section class="strip" aria-label="Photos. Drag sideways."><div class="run">${['Lasagna', 'Margherita', 'Bruschetta', 'Meatballs', 'Tiramisu', 'Panna Cotta'].map(n => `<figure><button aria-label="See ${n} larger">${pic(find(n).i, n)}</button><figcaption>${n} <b>${usd(find(n).p)}</b></figcaption></figure>`).join('')}</div></section>
   <section class="table"><div data-up><h2>Book a table</h2><div class="ppl"><button aria-label="Fewer people">−</button><p><b>2</b> <span>people</span></p><button aria-label="More people">+</button></div></div><div data-up style="--i:1"><div class="days"></div><div class="slots"></div><button class="btn full" data-book>Pick a time</button><p class="demo">Sample. Nothing is really booked.</p></div></section>
   ${foot(H, 'Come hungry')}`,
   run(root, ctx) {
     say(ctx); const { sig } = ctx, pl = $$('.pl', root), N = pl.length, cap = $('.cap', root), dw = $('.dw', root), ST = Math.PI * 2 / N; let a = calm ? 0 : -3.4, v = 0, held = false, goal = 0, cur = -1, name;
     const front = () => ((Math.round(-a / ST) % N) + N) % N;
     const show = k => { if (k == cur) return; cur = k; const x = find(WHEEL[k][0]); $('.tint', root).style.setProperty('--t', WHEEL[k][1]); pl.forEach((e, i) => { e.classList.toggle('on', i == k); e.toggleAttribute('data-vt', i == k); if (i == k) e.dataset.vt = 'pic'; }); const h = $('h2', cap); h.textContent = x.n; $('p', cap).textContent = `${x.d}. ${usd(x.p)}`; if (!calm) { gsap.fromTo(cap.children, { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: .45, stagger: .05, ease: 'power3.out', overwrite: true }); } };
-    const place = () => { const cs = getComputedStyle(dw), R = parseFloat(cs.getPropertyValue('--R')), Z = parseFloat(cs.getPropertyValue('--D')); pl.forEach((e, i) => { let t = a + i * ST; t = Math.atan2(Math.sin(t), Math.cos(t)); const near = Math.max(0, 1 - Math.abs(t) / 1.05), s = .56 + .44 * near * near * (3 - 2 * near); e.style.transform = `translate(${Math.sin(t) * R}px,${(1 - Math.cos(t)) * R}px) scale(${s}) rotate(${t * 100 + a * 14}deg)`; e.style.zIndex = Math.round(near * 10); e.style.visibility = Math.abs(t) > 1.9 ? 'hidden' : ''; }); };
+    let R = 330, was = null; const measure = () => { R = parseFloat(css(dw, '--R')); was = null; }; measure(); addEventListener('resize', measure, { signal: sig });
+    const place = () => { if (a === was) return; was = a; pl.forEach((e, i) => { let t = a + i * ST; t = Math.atan2(Math.sin(t), Math.cos(t)); const near = Math.max(0, 1 - Math.abs(t) / 1.05), s = .56 + .44 * near * near * (3 - 2 * near); e.style.transform = `translate(${Math.sin(t) * R}px,${(1 - Math.cos(t)) * R}px) scale(${s}) rotate(${t * 100 + a * 14}deg)`; e.style.zIndex = Math.round(near * 10); e.style.visibility = Math.abs(t) > 1.9 ? 'hidden' : ''; }); };
     let last = 0; loop(dw, sig, t => { const dt = Math.min(.05, (t - last) / 1000 || .016); last = t; if (!held) { if (Math.abs(v) > .35) { a += v * dt; v *= Math.pow(.09, dt); goal = Math.round(a / ST) * ST; } else { v = 0; a += (goal - a) * (1 - Math.pow(.0009, dt)); } } place(); show(front()); });
     if (!calm) { v = 7.8; } show(0); place();
-    drag(dw, sig, { start: () => { held = true; clearInterval(auto); }, move: dx => { a += dx / parseFloat(getComputedStyle(dw).getPropertyValue('--R')); }, end: vx => { held = false; v = clamp(-9, vx * 1000 / parseFloat(getComputedStyle(dw).getPropertyValue('--R')), 9); goal = Math.round(a / ST) * ST; } });
+    drag(dw, sig, { start: () => { held = true; clearInterval(auto); }, move: dx => { a += dx / R; }, end: vx => { held = false; v = clamp(-9, vx * 1000 / R, 9); goal = Math.round(a / ST) * ST; } });
     pl.forEach((e, k) => { e.onclick = () => { clearInterval(auto); let d = -k * ST - a; d = Math.atan2(Math.sin(d), Math.cos(d)); v = 0; if (Math.abs(d) < .1) dish(k); else goal = a + d; }; });
     const dish = k => { const x = find(WHEEL[k][0]); pop(ctx, x.n, `<div class="big">${pic(x.i, x.n)}</div><p class="lead">${x.d}</p><button class="btn full">Order for ${usd(x.p)}</button>`, (b, close) => { if (!calm) gsap.from($('.big img', b), { rotate: -160, scale: .5, duration: 1, ease: 'expo.out' }); $('.btn', b).onclick = () => { close(); setTimeout(() => ctx.go(2), 260); }; }); };
     const auto = calm ? 0 : setInterval(() => { if (!held && !v) goal -= ST; }, 3600); sig.addEventListener('abort', () => clearInterval(auto));
@@ -48,10 +50,10 @@ const visual = {
     if (!calm) { name = SplitText.create($('h1 [data-nm]', root), { type: 'words,chars', aria: 'auto' }); gsap.from(name.chars, { yPercent: 60, rotate: 14, opacity: 0, stagger: .028, duration: .8, ease: 'back.out(1.8)', onComplete: () => name.revert() }); gsap.from($$('header p,.cta', root), { y: 20, opacity: 0, delay: .45, stagger: .08, duration: .6, ease: 'power3.out' });
       gsap.fromTo($('[data-par]', root), { yPercent: -9 }, { yPercent: 9, ease: 'none', scrollTrigger: { trigger: '.oven', scrub: true } }); }
     // photo strip
-    const run = $('.run', root); let x = 0, sv = 0, hold = false, skew = 0; const min = () => Math.min(0, innerWidth - run.scrollWidth);
+    const run = $('.run', root); let x = calm ? 0 : innerWidth * .9, sv = 0, hold = false, skew = 0, end = 0, t1 = 0, old = ''; const min = () => end, fit = () => { end = Math.min(0, innerWidth - run.scrollWidth); }; fit(); addEventListener('resize', fit, { signal: sig }); addEventListener('load', fit, { signal: sig, capture: true });
     drag($('.strip', root), sig, { start: () => { hold = true; }, move: dx => { x += dx * (x > 0 || x < min() ? .4 : 1); sv = dx; }, end: vx => { hold = false; sv = vx * 16; } });
-    loop(run, sig, () => { if (!hold) { x += sv; sv *= .95; const m = min(); if (x > 0) x += (0 - x) * .14; if (x < m) x += (m - x) * .14; } skew += (clamp(-7, sv * .28, 7) - skew) * .12; run.style.transform = `translate3d(${x}px,0,0) skewX(${-skew}deg)`; });
-    if (!calm) gsap.from(run, { x: innerWidth * .5, duration: 1.1, ease: 'power3.out', scrollTrigger: { trigger: '.strip', start: 'top 85%' }, onUpdate() { }, clearProps: 'x' });
+    loop($('.strip', root), sig, t => { const k = Math.min(3, (t - t1) / 16.7 || 1); t1 = t; if (!hold) { x += sv * k; sv *= .95 ** k; const m = min(), g = 1 - .9 ** k; if (x > 0) x -= x * g; if (x < m) x += (m - x) * g; } skew += (clamp(-7, sv * .28, 7) - skew) * (1 - .88 ** k); const T = `translate3d(${x.toFixed(1)}px,0,0) skewX(${(-skew).toFixed(2)}deg)`; if (T != old) run.style.transform = old = T; });
+    $$('button', run).forEach(b => { b.onclick = () => zoom(ctx, b.firstChild); });
     // table
     let n = 2, pick; const nn = $('.ppl b', root), [mi, , pp] = $('.ppl', root).children; const upd = d => { n = clamp(1, n + d, 12); $('.ppl span', root).textContent = n == 1 ? 'person' : 'people'; if (calm) return nn.textContent = n; gsap.timeline().to(nn, { yPercent: -d * 60, opacity: 0, duration: .12 }).call(() => { nn.textContent = n; }).fromTo(nn, { yPercent: d * 60 }, { yPercent: 0, opacity: 1, duration: .28, ease: 'back.out(2)' }); }; mi.onclick = () => upd(-1); pp.onclick = () => upd(1);
     const bk = $('[data-book]', root); picker($('.table', root), H, { from: 17, step: .5, max: 9, on: (d, t) => { pick = [d, t]; bk.textContent = t == null ? 'Pick a time' : `Book ${when(d, t)}`; bk.classList.toggle('off', t == null); } });
@@ -73,7 +75,7 @@ const menu = {
   <section class="cloth"><div class="stick"><div class="book"><div class="page"><h2>Tonight</h2><ul>${['The Works', 'Lasagna', 'Shrimp Spaghetti', 'Bruschetta', 'Tiramisu'].map(n => `<li><span>${n}</span><i></i><b>${usd(find(n).p)}</b></li>`).join('')}</ul><button class="btn" data-to=".list">See the full menu</button></div>
     <button class="cover" aria-label="Open the menu"><span class="front"><span class="nm" data-vt="name">${nm}</span><span class="dish" data-vt="pic">${pic('plate-pepperoni', '')}</span><span class="sub">Pizza, pasta and red sauce</span></span><span class="inner"></span></button></div>
     ${pic('plate-spaghetti', '', 'class="side a"')}${pic('plate-garden', '', 'class="side b"')}</div></section>
-  <section class="list"><nav class="tabs" aria-label="Menu sections"><span class="ink"></span>${MENU.map(([c], i) => `<button data-c="${i}">${c}</button>`).join('')}</nav>
+  <section class="list"><div class="tabbar"><nav class="tabs" aria-label="Menu sections"><span class="ink"></span>${MENU.map(([c], i) => `<button data-c="${i}">${c}</button>`).join('')}</nav><button class="btn go">Order online</button></div>
     <div class="chips"><button aria-pressed="false" data-f="v">Vegetarian</button><button aria-pressed="false" data-f="s">Spicy</button><button aria-pressed="false" data-f="15">Under $15</button></div>
     ${MENU.map(([c, L], i) => `<div class="cat" id="c${i}"><h2>${c}</h2><ul>${L.map(([n, d, p, im, t]) => `<li data-t="${t}" data-p="${p}"><button aria-expanded="false"><span class="ln"><b>${n}</b><i></i><b>${usd(p)}</b></span><span class="ds">${d}${t.includes('v') ? '. Vegetarian' : ''}${t.includes('s') ? '. Spicy' : ''}</span></button><div class="ph"><div>${pic(im, n, `loading="lazy" class="${im.startsWith('plate') ? 'rd' : ''}"`)}</div></div></li>`).join('')}</ul></div>`).join('')}
     <p class="demo">Sample menu and prices.</p></section>
@@ -84,14 +86,14 @@ const menu = {
     if (!calm) {
       gsap.from('.book', { y: 260, rotate: -9, duration: 1.1, ease: 'expo.out' }); gsap.from('.side', { scale: 0, rotate: -200, duration: 1.2, stagger: .12, delay: .2, ease: 'expo.out' });
       gsap.timeline({ scrollTrigger: { trigger: stick, start: 'top top', end: 'bottom bottom', scrub: .5 } }).to(cover, { rotateY: -172, duration: 1, ease: 'power1.inOut' }).to('.book', { x: () => wide() ? 190 : 0, rotate: 0, duration: 1, ease: 'power1.inOut' }, 0).to('.side.a', { rotate: 160, y: -60, duration: 1 }, 0).to('.side.b', { rotate: -160, y: 60, duration: 1 }, 0).to({}, { duration: .35 });
-      gsap.to('.front .dish img', { rotate: 360, duration: 40, repeat: -1, ease: 'none' });
+      awake(gsap.to('.front .dish img', { rotate: 360, duration: 40, repeat: -1, ease: 'none' }), $('.stick', root), sig);
     } else cover.style.display = 'none';
-    cover.onclick = () => { const o = $('.cloth', root); scrollTo({ top: o.offsetHeight - innerHeight, behavior: 'smooth' }); };
+    cover.onclick = () => { const o = $('.cloth', root); glide(o.offsetHeight - innerHeight); }; $('.tabbar .go', root).onclick = () => ctx.go(2);
     // tabs follow the scroll
-    const tabs = $$('.tabs button', root), cats = $$('.cat', root), ink = $('.ink', root); let on = -1;
-    const mark = i => { if (i == on) return; on = i; tabs.forEach((b, k) => b.classList.toggle('on', k == i)); const b = tabs[i]; gsap.to(ink, { x: b.offsetLeft, width: b.offsetWidth, duration: calm ? 0 : .45, ease: 'back.out(1.5)' }); };
-    addEventListener('scroll', () => { let k = 0; cats.forEach((c, i) => { if (c.getBoundingClientRect().top < innerHeight * .4) k = i; }); mark(k); }, { signal: sig, passive: true }); mark(0);
-    tabs.forEach((b, i) => { b.onclick = () => scrollTo({ top: cats[i].getBoundingClientRect().top + scrollY - 130, behavior: calm ? 'instant' : 'smooth' }); });
+    const tabs = $$('.tabs button', root), cats = $$('.cat', root), ink = $('.ink', root); let on = -1, tops = [];
+    const mark = (i, again) => { if (i == on && !again) return; on = i; tabs.forEach((b, k) => b.classList.toggle('on', k == i)); const b = tabs[i]; gsap.to(ink, { x: b.offsetLeft, width: b.offsetWidth, duration: calm || again ? 0 : .45, ease: 'back.out(1.5)' }); }, spot = () => { const y = scrollY + innerHeight * .4; let k = 0; tops.forEach((t, i) => { if (t < y) k = i; }); return k; };
+    const ro = new ResizeObserver(() => { tops = cats.map(c => c.getBoundingClientRect().top + scrollY); mark(spot(), true); }); ro.observe(root); sig.addEventListener('abort', () => ro.disconnect()); addEventListener('scroll', () => mark(spot()), { signal: sig, passive: true });
+    tabs.forEach((b, i) => { b.onclick = () => glide(cats[i].getBoundingClientRect().top + scrollY - (wide() ? 40 : 56)); });
     // open one dish at a time
     const L = $$('.list li', root); L.forEach(li => { const b = $('button', li); b.onclick = () => { const o = !li.classList.contains('open'); L.forEach(x => { x.classList.toggle('open', x == li && o); $('button', x).setAttribute('aria-expanded', x == li && o); }); if (o && !calm) gsap.fromTo($('img', li), { rotate: $('.rd', li) ? -120 : -6, scale: .7 }, { rotate: 0, scale: 1, duration: .9, ease: 'expo.out' }); }; });
     L[0].classList.add('open');
@@ -111,13 +113,14 @@ const order = {
     { n: 'Tomato', v: { bg: '#e23c1f', ink: '#fff6e6', a: '#ffd23f', on: '#2c0d05', b: '#2c0d05', card: '#b92c12', fd: 'Rubik' } },
     { n: 'Basil', v: { bg: '#d9ecb6', ink: '#173214', a: '#2e7d32', on: '#fff', b: '#d42a13', card: '#f6fbe9', fd: 'Rubik' } },
   ],
+  nav: { links: [['Favorites', '.grid'], ['Order again', '.again'], ['Hours', '.foot']], cta: ['Build a pizza', '.build'] },
   ideas: [['3D pizza builder', 'Toppings drop on while the price adds up', '.build'], ['Online ordering', 'Cart, pickup time and checkout', '.grid'], ['Order again button', 'Regulars reorder in one tap', '.again']],
   html: () => `
   <section class="build"><header><h1 data-vt="name">${nm}</h1><p class="st"><i class="${status(H).open ? 'on' : ''}"></i>${status(H).text}</p></header>
     <div class="pz" data-vt="pic">${pic('plate-pepperoni', 'Pepperoni pizza')}</div>
     <div class="opt"><h2>Build your pizza</h2><div class="seg base">${BASE.map((b, i) => `<button aria-pressed="${!i}">${b[0]}</button>`).join('')}</div><div class="seg size">${SIZE.map((s, i) => `<button aria-pressed="${i == 1}">${s[0]}<small>${s[1]}</small></button>`).join('')}</div><div class="tops">${TOPS.map(t => `<button aria-pressed="false">${t[0]}<small>+${usd(t[2])}</small></button>`).join('')}</div>
     <div class="row"><button class="btn add" data-vt="go">Add to order <b data-v="19">$19</b></button><button class="pull">Pull a slice</button></div></div></section>
-  <section class="grid"><h2 data-up>Or grab a favorite</h2><div class="cards">${ALL.filter(x => !['Garden', 'Garden Bowl', 'Panna Cotta', 'Spinach and Ricotta'].includes(x.n)).map((x, i) => `<article data-up style="--i:${i % 4}" class="${x.i.startsWith('plate') ? 'rd' : ''}"><div class="im">${pic(x.i, x.n, 'loading="lazy"')}</div><div><h3>${x.n}</h3><p>${usd(x.p)}</p></div><button data-add="${x.n}" aria-label="Add ${x.n}">+</button></article>`).join('')}</div></section>
+  <section class="grid"><h2 data-up>Or grab a favorite</h2><div class="cards">${ALL.filter(x => !['Garden', 'Garden Bowl', 'Panna Cotta', 'Spinach and Ricotta'].includes(x.n)).map((x, i) => `<article data-up style="--i:${i % 4}"><div class="im">${pic(x.i, x.n, 'loading="lazy"')}</div><div><h3>${x.n}</h3><p>${usd(x.p)}</p></div><button data-add="${x.n}" aria-label="Add ${x.n}">+</button></article>`).join('')}</div></section>
   <section class="again"><div data-up><h2>Same as last Friday?</h2><p>The Works, Meatballs and two Tiramisu.</p><button class="btn" data-again>Order it again, ${usd(46)}</button></div><div class="stack" aria-hidden="true">${pic('plate-pepperoni', '')}${pic('meatballs', '')}${pic('tiramisu', '')}</div></section>
   ${foot(H, 'Pick up here')}
   <button class="cart" hidden><span class="n">0</span><span>View order</span><b data-v="0">$0</b></button>`,

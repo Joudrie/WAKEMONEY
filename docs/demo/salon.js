@@ -1,5 +1,5 @@
 // Nails and hair: 1 Lookbook (polish bottle that recolors the page), 2 Prices (photo carousel, add up a visit), 3 Book (swipe styles you like).
-import { $, $$, calm, wide, pic, nm, usd, clamp, el, picker, when, pop, pressOne, count, drag, loop, three, foot, say, to, css } from './kit.js';
+import { $, $$, calm, wide, pic, nm, usd, clamp, el, picker, when, pop, pressOne, count, drag, loop, three, foot, say, to, css, zoom } from './kit.js';
 const H = [[10, 16], null, [9, 18], [9, 18], [9, 20], [9, 20], [9, 17]];
 
 // ---------- 1. Lookbook ----------
@@ -11,18 +11,19 @@ const NUM = /-?\d+(\.\d+)?/g, mix = (a, b, t) => { const B = b.match(NUM); let i
 const look = {
   id: 's1', slug: 'lookbook', label: 'Lookbook', pre: [],
   looks: [{ n: 'Cherry', v: { bg: '#ffc2cd', ink: '#3d0612', a: '#b0102c', on: '#fff', fd: 'Syne', start: 0 } }, { n: 'Lilac', v: { bg: '#37235f', ink: '#f2eaff', a: '#c0a6f2', on: '#37235f', fd: 'Syne', start: 2 } }, { n: 'Butter', v: { bg: '#d4491f', ink: '#fff6da', a: '#ffe07a', on: '#5a1a05', fd: 'Syne', start: 4 } }],
+  nav: { links: [['Design a set', '.set'], ['Recent work', '.wall'], ['Hours', '.foot']], cta: ['Book', 2] },
   ideas: [['3D polish bottle', 'Pick a color and the whole page changes', '.bot'], ['Design your set', 'Shape and color, nail by nail', '.set'], ['Moving photo wall', 'Your work drifts by as they scroll', '.wall']],
   html: () => `<div class="flood"></div>
   <section class="bot"><h1 data-vt="name">${nm}</h1><div class="gl" data-vt="pic"></div>
     <div class="ctl"><p class="cn"><b></b></p><div class="sw">${POLISH.map(([n, c]) => `<button style="background:${c}" aria-label="${n}" aria-pressed="false"></button>`).join('')}</div><div class="fin">${['Gloss', 'Matte', 'Chrome'].map((x, i) => `<button aria-pressed="${!i}">${x}</button>`).join('')}</div><button class="btn" data-vt="go" data-go="2">Book this color</button></div></section>
-  <section class="set"><div><h2 data-up>Design your set</h2><p data-up>Pick a color above or below, then tap a nail.</p></div>
+  <section class="set"><div><h2 data-up>Design your set</h2><p data-up>Pick a color, then tap a nail.</p></div>
     <div class="nails"><svg viewBox="0 0 560 230" role="group" aria-label="Five nails">${[0, 1, 2, 3, 4].map(i => `<g data-i="${i}" transform="translate(${[4, 114, 226, 338, 452][i]} ${[34, 12, 2, 12, 36][i]}) scale(${[.98, 1.04, 1.08, 1.04, .9][i]}) rotate(${[-5, -2, 0, 2, 5][i]} 50 100)"><path class="n"/><path class="g" d="M26 160 C22 110 26 74 38 50 C34 90 34 130 38 168 C34 170 28 168 26 160 Z"/></g>`).join('')}</svg></div>
     <div class="ctl2"><div class="fin shp">${Object.keys(SHAPE).map((x, i) => `<button aria-pressed="${!i}">${x}</button>`).join('')}</div><div class="sw s2w">${POLISH.map(([n, c]) => `<button style="background:${c}" aria-label="${n}" aria-pressed="false"></button>`).join('')}</div><button class="btn" data-say="On a real site this picture goes to your nail tech.">Send my set</button></div></section>
-  <section class="wall" aria-label="Photos">${[['nbright', 'hviolet', 'npink'], ['nlilac', 'hback', 'nwork', 'nlove']].map((c, i) => `<div class="col c${i}">${c.map(x => pic(x, '', 'loading="lazy"')).join('')}</div>`).join('')}<div class="wt"><h2>Recent work</h2><p>Sample photos.</p></div></section>
+  <section class="wall" aria-label="Photos">${[['nbright', 'hviolet', 'npaint'], ['hback', 'nlilac', 'npink'], ['nwork', 'hdry', 'nnude'], ['flat', 'nlove', 'hcut']].map((c, i) => `<div class="col c${i}">${c.map(x => `<button aria-label="See this photo larger">${pic(x, '', 'loading="lazy"')}</button>`).join('')}</div>`).join('')}<div class="wt"><h2 data-up>Recent work</h2><p>Sample photos.</p></div></section>
   ${foot(H, 'Come sit down')}`,
   run(root, ctx) {
     say(ctx); const { sig } = ctx, box = $('.gl', root), fl = $('.flood', root), S = $$('.bot .sw button', root), S2 = $$('.s2w button', root); let B, cur = -1, st0 = -1, fin = 'gloss';
-    const paint = k => { const [, c, bg, ink] = POLISH[k]; for (const [a, b] of [['bg', bg], ['ink', ink], ['a', ink], ['on', bg], ['pol', c], ['hl', ink]]) root.style.setProperty('--' + a, b); };
+    const paint = k => { const [, c, bg, ink] = POLISH[k]; for (const [a, b] of [['bg', bg], ['bb', bg], ['card', bg], ['ink', ink], ['a', ink], ['on', bg], ['pol', c], ['hl', ink]]) root.style.setProperty('--' + a, b); };
     const pick = (k, from) => { if (k == cur) return; cur = k; pressOne(S, S[k]); pressOne(S2, S2[k]); const [n, c, bg] = POLISH[k], b = $('.cn b', root); B && B.color(c); if (!from || calm) { b.textContent = n; return paint(k); }
       const r = from.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; gsap.killTweensOf(fl); fl.style.background = bg; gsap.fromTo(fl, { clipPath: `circle(0px at ${x}px ${y}px)`, opacity: 1 }, { clipPath: `circle(${Math.hypot(innerWidth, innerHeight)}px at ${x}px ${y}px)`, duration: .95, ease: 'power2.inOut', onComplete: () => { root.style.setProperty('--bg', POLISH[cur][2]); fl.style.clipPath = 'circle(0px at 0 0)'; } }); setTimeout(() => { if (cur != k || sig.aborted) return; const o = root.style.getPropertyValue('--bg'); paint(k); root.style.setProperty('--bg', o); b.textContent = n; gsap.from(b, { yPercent: 100, duration: .5, ease: 'back.out(1.7)' }); }, 330); };
     const start = v => { if (v == st0) { paint(cur); return; } const f = st0 < 0; st0 = v; pick(v, f ? null : S[v]); }; start(+css(root, '--start') || 0); root.addEventListener('look', e => { start(e.detail.start); B && B.name(ctx.name()); }, { signal: sig });
@@ -33,7 +34,8 @@ const look = {
     $$('.shp button', root).forEach((b, i, L) => { b.onclick = () => { const a = SHAPE[shp], z = SHAPE[b.textContent], o = { t: 0 }; shp = b.textContent; pressOne(L, b); calm ? P.forEach(p => p.setAttribute('d', z)) : gsap.to(o, { t: 1, duration: .8, ease: 'elastic.out(1,.6)', onUpdate: () => P.forEach(p => p.setAttribute('d', mix(a, z, o.t))) }); }; });
     let ink = 0; S2.forEach((b, k) => { b.onclick = () => { ink = k; pick(k, b); }; }); N.forEach((g, i) => { g.onclick = () => { P[i].style.fill = POLISH[cur][1]; if (!calm) gsap.fromTo(g.children, { scaleY: .82, scaleX: 1.1, transformOrigin: '50% 100%' }, { scaleY: 1, scaleX: 1, duration: .7, ease: 'elastic.out(1.2,.4)' }); }; });
     if (!calm) { const s = SplitText.create($('h1 [data-nm]', root), { type: 'words,chars', aria: 'auto' }); gsap.from(s.chars, { scaleX: 0, transformOrigin: '0 50%', opacity: 0, stagger: .035, duration: .8, ease: 'expo.out', onComplete: () => s.revert() }); gsap.from(S, { scale: 0, stagger: .05, delay: .4, duration: .6, ease: 'back.out(2.4)' }); gsap.from(N.map(g => g.children).flatMap(c => [...c]), { y: 190, duration: .9, stagger: .035, ease: 'back.out(1.5)', scrollTrigger: { trigger: '.nails', start: 'top 88%' } });
-      gsap.fromTo('.c0', { yPercent: 4 }, { yPercent: -16, ease: 'none', scrollTrigger: { trigger: '.wall', start: 'top bottom', end: 'bottom top', scrub: true } }); gsap.fromTo('.c1', { yPercent: -22 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: '.wall', start: 'top bottom', end: 'bottom top', scrub: true } }); }
+      $$('.col', root).forEach((c, i) => gsap.fromTo(c, { yPercent: i % 2 ? -12.4 : 0 }, { yPercent: i % 2 ? 0 : -12.4, ease: 'none', scrollTrigger: { trigger: '.wall', start: 'top bottom', end: 'bottom top', scrub: true } })); }
+    $$('.col button', root).forEach(b => { b.onclick = () => zoom(ctx, b.firstChild); });
     $$('[data-go]', root).forEach(b => { b.onclick = () => ctx.go(+b.dataset.go); });
   },
 };
@@ -48,6 +50,7 @@ const prices = {
     { n: 'Pearl', v: { bg: '#e6e0ec', ink: '#2c1f3d', a: '#5b3a86', on: '#fff', b: '#d58fa8', card: '#f4f1f8', fd: 'Italiana' } },
     { n: 'Emerald', v: { bg: '#0b3b34', ink: '#eaf6ee', a: '#e7c27a', on: '#132b22', b: '#e7c27a', card: '#124a42', fd: 'Italiana' } },
   ],
+  nav: { links: [['Prices', '.list'], ['Gift cards', '.gift'], ['Hours', '.foot']], cta: ['Book', 2] },
   ideas: [['Photo carousel', 'Spins in 3D when they drag it', '.caro'], ['Add up a visit', 'They tap services and see time and total', '.list'], ['Gift cards', 'They write it, you get paid today', '.gift']],
   html: () => `
   <section class="caro"><h1 data-vt="name">${nm}</h1><div class="sc" aria-label="Photos. Drag to spin."><div class="cyl">${RING.map(x => `<figure>${pic(x, '')}</figure>`).join('')}</div></div><div class="un"><p>Nails, hair and skin on Main Street.</p><button class="btn" data-vt="go" data-to=".list">See prices</button></div></section>
@@ -59,7 +62,7 @@ const prices = {
     say(ctx); const { sig } = ctx, sc = $('.sc', root), cyl = $('.cyl', root), F = $$('figure', cyl), n = F.length; let a = calm ? 0 : -200, v = calm ? 0 : 260, hold = false, tilt = 0;
     const lay = () => { const w = F[0].offsetWidth, r = (w + (wide() ? 34 : 18)) / 2 / Math.tan(Math.PI / n); F.forEach((f, i) => { f.style.transform = `rotateY(${i * 360 / n}deg) translateZ(${r}px)`; }); cyl.dataset.r = r; }; lay(); addEventListener('resize', lay, { signal: sig });
     drag(sc, sig, { start: () => { hold = true; v = 0; }, move: dx => { a += dx * .32; v = dx * 14; }, end: vx => { hold = false; v = clamp(-700, vx * 330, 700); } });
-    let last = 0; loop(sc, sig, t => { const dt = Math.min(.05, (t - last) / 1000 || 0); last = t; if (!hold) { v += ((calm ? 0 : -11) - v) * (1 - Math.pow(.22, dt)); a += v * dt; } tilt += (clamp(-9, v * .02, 9) - tilt) * .08; cyl.style.transform = `translateZ(${-cyl.dataset.r}px) rotateX(${-4 - Math.abs(tilt) * .5}deg) rotateZ(${tilt * .25}deg) rotateY(${a}deg)`; F.forEach((f, i) => { const d = Math.cos((i * 360 / n + a) * Math.PI / 180); f.style.filter = `brightness(${(.42 + .58 * Math.max(0, d)).toFixed(2)})`; f.style.visibility = d < -.25 ? 'hidden' : ''; }); });
+    let last = 0; loop(sc, sig, t => { const dt = Math.min(.05, (t - last) / 1000 || 0); last = t; if (!hold) { v += ((calm ? 0 : -11) - v) * (1 - Math.pow(.22, dt)); a += v * dt; } tilt += (clamp(-9, v * .02, 9) - tilt) * .08; cyl.style.transform = `translateZ(${-cyl.dataset.r}px) rotateX(${-4 - Math.abs(tilt) * .5}deg) rotateZ(${tilt * .25}deg) rotateY(${a}deg)`; F.forEach((f, i) => { const d = Math.cos((i * 360 / n + a) * Math.PI / 180); f.style.opacity = (.3 + .7 * Math.max(0, d)).toFixed(2); f.style.visibility = d < -.25 ? 'hidden' : ''; }); });
     if (!calm) { gsap.from(F.map(f => f.firstElementChild), { yPercent: 130, stagger: .05, duration: 1.1, ease: 'expo.out' }); const s = SplitText.create($('h1 [data-nm]', root), { type: 'chars', aria: 'auto' }); gsap.from(s.chars, { opacity: 0, y: 40, rotateX: -80, stagger: .035, duration: 1, ease: 'power3.out', onComplete: () => s.revert() }); }
     const sum = $('.sum', root), L = $$('.gr button', root), T = $('.sum b', root), upd = () => { const on = L.filter(b => b.getAttribute('aria-pressed') == 'true'), m = on.reduce((s, b) => s + +b.dataset.m, 0); if (on.length && sum.hidden) { sum.hidden = false; if (!calm) gsap.from(sum, { yPercent: 220, duration: .6, ease: 'back.out(1.4)', clearProps: 'transform' }); } if (!on.length) sum.hidden = true; $('span', sum).textContent = `${on.length} ${on.length == 1 ? 'service' : 'services'}, ${m >= 60 ? Math.floor(m / 60) + ' hr ' : ''}${m % 60 ? m % 60 + ' min' : ''}`; count(T, on.reduce((s, b) => s + +b.dataset.p, 0)); };
     L.forEach(b => { b.onclick = () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') != 'true'); upd(); }; }); sum.onclick = () => { sessionStorage.svc = L.filter(b => b.getAttribute('aria-pressed') == 'true').map(b => $('span', b).firstChild.textContent).join(', '); ctx.go(2); };
@@ -71,7 +74,7 @@ const prices = {
 
 // ---------- 3. Book ----------
 const DECK = [['hviolet', 'Violet waves'], ['nbright', 'Every color at once'], ['hback', 'Long and loose'], ['nlilac', 'Lilac tips'], ['hdry', 'Big blowout'], ['nlove', 'Tiny letters'], ['flat', 'Pin straight'], ['npink', 'Pink all over']];
-const CREW = [['Anyone', ''], ['Maya', 'p6'], ['Bri', 'p5'], ['Tess', 'p1']];
+const CREW = [['Anyone', ''], ['Alex', 'p6'], ['Bri', 'p5'], ['Tess', 'p1']];
 const book = {
   id: 's3', slug: 'book', label: 'Book', pre: ['hviolet', 'nbright', 'hback'],
   looks: [
@@ -79,6 +82,7 @@ const book = {
     { n: 'Hot pink', v: { bg: '#ff4f9a', ink: '#2a0418', a: '#2a0418', on: '#fff', b: '#ffe04a', card: '#ff86b9', hl: '#2a0418', fd: 'Unbounded' } },
     { n: 'Blueberry', v: { bg: '#2a2bd4', ink: '#f3f2ff', a: '#ffe04a', on: '#1a1a6b', b: '#ff7fb4', card: '#4243e6', hl: '#ffe04a', fd: 'Unbounded' } },
   ],
+  nav: { links: [['Styles', '.deck'], ['Times', '.when'], ['Punch card', '.punch'], ['Hours', '.foot']], cta: ['Book', '.when'] },
   ideas: [['Swipe to pick a style', 'They swipe, you know what they want', '.deck'], ['Pick your stylist', 'Person, day and time', '.when'], ['Punch card', 'Tenth visit free, no paper card', '.punch']],
   html: () => `
   <section class="deck"><h1 data-vt="name">${nm}</h1><div class="pile" data-vt="pic">${DECK.map(([i, t]) => `<figure>${pic(i, t)}<figcaption>${t}</figcaption><b class="y">Love it</b><b class="x">Not me</b></figure>`).reverse().join('')}<div class="end"><p></p><button class="btn">Book these</button><button class="re">Go again</button></div></div>

@@ -1,5 +1,5 @@
 // Office: 1 Welcoming, 2 Team, 3 Booking. Works for dentists, lawyers, accountants and therapists.
-import { $, $$, calm, wide, pic, nm, clamp, picker, when, pop, pressOne, drag, loop, foot, say, to, status } from './kit.js';
+import { $, $$, calm, wide, pic, nm, clamp, picker, when, pop, pressOne, drag, loop, foot, say, to, status, awake } from './kit.js';
 const H = [null, [8, 17], [8, 17], [9, 19], [8, 17], [8, 15], null];
 const KIND = {
   Dental: { img: 'dental', h: 'Teeth without the dread.', s: ['Cleaning', 'Toothache', 'Whitening', 'Kids’ first visit'], who: 'Dentist' },
@@ -7,7 +7,7 @@ const KIND = {
   Accounting: { img: 'chair', h: 'Taxes, handled.', s: ['Personal taxes', 'Business books', 'Payroll', 'A letter from the IRS'], who: 'Accountant' },
   Therapy: { img: 'window', h: 'Room to breathe.', s: ['First session', 'Couples', 'Teens', 'Online visit'], who: 'Therapist' },
 };
-const TEAM = [['Dana', 'p1', 'Explains things in plain words.', '#ff7a59'], ['Marcus', 'p2', 'Early mornings are the best time.', '#2fb4a0'], ['Priya', 'p3', 'Great with nervous first timers.', '#ffc53d'], ['Elena', 'p4', 'Speaks English and Spanish.', '#6d8dff'], ['Joy', 'p5', 'Runs the front desk.', '#ff9fb8']];
+const TEAM = [['Dana', 'p1', 'Explains things in plain words.', '#ff7a59'], ['Marcus', 'p2', 'Early mornings are the best time.', '#2fb4a0'], ['Jordan', 'p3', 'Great with nervous first timers.', '#ffc53d'], ['Elena', 'p4', 'Speaks English and Spanish.', '#6d8dff'], ['Joy', 'p5', 'Runs the front desk.', '#ff9fb8']];
 
 // ---------- 1. Welcoming ----------
 const BLOB = ['58% 42% 38% 62% / 46% 58% 42% 54%', '38% 62% 58% 42% / 60% 38% 62% 40%', '50% 50% 34% 66% / 38% 62% 38% 62%', '66% 34% 50% 50% / 52% 44% 56% 48%'];
@@ -18,6 +18,7 @@ const welcome = {
     { n: 'Harbor', v: { bg: '#cfe1f5', ink: '#10264a', a: '#1a4fa3', on: '#fff', b: '#ff8a5c', card: '#e8f1fb', fd: '"Bricolage Grotesque"' } },
     { n: 'Evening', v: { bg: '#16302f', ink: '#e9f4ee', a: '#ffc36b', on: '#16302f', b: '#5fb8a0', card: '#1f403e', fd: '"Bricolage Grotesque"' } },
   ],
+  nav: { links: [['Visits', '.need'], ['First time', '.first'], ['Questions', '.faq'], ['Hours', '.foot']], cta: ['Book a visit', 2] },
   ideas: [['Shapes that breathe', 'Your photos in soft moving frames', '.pick1'], ['One site, any office', 'Dental, legal, accounting or therapy', '.sw'], ['Common questions', 'Fewer phone calls about the same thing', '.faq']],
   html: () => `
   <section class="pick1"><div class="tx"><p class="own" data-vt="name">${nm}</p><h1><span class="hl"></span></h1><div class="sw" role="group" aria-label="Kind of office">${Object.keys(KIND).map((k, i) => `<button aria-pressed="${!i}">${k}</button>`).join('')}</div><button class="btn" data-vt="go" data-go="2">Make an appointment</button></div>
@@ -27,12 +28,12 @@ const welcome = {
   <section class="faq"><h2 data-up>Good to know</h2>${[['Do you take my insurance?', 'List every plan you take here, so nobody has to call and ask.'], ['Can I come after work?', 'Wednesdays we’re open until 7.'], ['What if I need to cancel?', 'Tap the link in your reminder text. That’s it.']].map(([q, a]) => `<details><summary>${q}<i></i></summary><p>${a}</p></details>`).join('')}</section>
   ${foot(H, 'Come by')}`,
   run(root, ctx) {
-    say(ctx); const { sig } = ctx, bl = $('.bl', root), hl = $('.hl', root), opts = $('.opts', root); let k = 0, busy = false;
+    say(ctx); const { sig } = ctx, bl = $('.bl', root), hl = $('.hl', root), opts = $('.opts', root);
     let sp; const words = t => { if (sp) { sp.revert(); sp = null; } hl.textContent = t; if (calm) return; const s = sp = SplitText.create(hl, { type: 'lines,words', mask: 'lines', aria: 'auto' }); gsap.from(s.words, { yPercent: 105, stagger: .06, duration: .85, ease: 'expo.out', onComplete: () => { if (sp == s) { s.revert(); sp = null; } } }); };
     const fill = n => { const K = KIND[n]; opts.innerHTML = K.s.map((x, i) => `<button style="--r:${BLOB[i]}">${x}</button>`).join(''); $$('button', opts).forEach(b => { b.onclick = () => { sessionStorage.what = b.textContent; sessionStorage.kind = n; ctx.go(2); }; }); if (!calm) gsap.from(opts.children, { scale: .7, opacity: 0, stagger: .06, duration: .7, ease: 'back.out(1.7)' }); };
     const sw = (n, first) => { words(KIND[n].h); fill(n); if (first) return; const o = $('img', bl), e = o.cloneNode(); e.src = `img/${KIND[n].img}.webp`; bl.append(e); const end = () => { $$('img', bl).slice(0, -1).forEach(x => x.remove()); }; if (calm) return end(); gsap.fromTo(e, { clipPath: 'circle(0% at 82% 88%)', scale: 1.3 }, { clipPath: 'circle(140% at 82% 88%)', scale: 1, duration: 1.1, ease: 'power3.inOut', onComplete: end }); gsap.to(bl, { rotate: '+=8', yoyo: true, repeat: 1, duration: .55, ease: 'sine.inOut' }); };
     $$('.sw button', root).forEach((b, i, L) => { b.onclick = () => { if (b.getAttribute('aria-pressed') == 'true') return; pressOne(L, b); sw(b.textContent); }; }); sw('Dental', true);
-    if (!calm) { const next = () => { k = (k + 1) % 4; gsap.to(bl, { borderRadius: BLOB[k], duration: 4.2, ease: 'sine.inOut', onComplete: next }); }; gsap.set(bl, { borderRadius: BLOB[0] }); next(); gsap.from(bl, { scale: .55, duration: 1.3, ease: 'elastic.out(1,.75)' }); gsap.from('.sun', { scale: 0, x: 90, duration: 1.4, ease: 'elastic.out(1,.6)', delay: .15 }); gsap.to('.sun', { y: 26, x: -14, duration: 5, yoyo: true, repeat: -1, ease: 'sine.inOut', delay: 1.6 }); gsap.fromTo('[data-par]', { yPercent: -7 }, { yPercent: 7, ease: 'none', scrollTrigger: { trigger: '.first', scrub: true } }); }
+    if (!calm) { const br = gsap.timeline({ repeat: -1 }); gsap.set(bl, { borderRadius: BLOB[0] }); for (const i of [1, 2, 3, 0]) br.to(bl, { borderRadius: BLOB[i], duration: 4.2, ease: 'sine.inOut' }); awake(br, bl, sig); gsap.from(bl, { scale: .55, duration: 1.3, ease: 'elastic.out(1,.75)' }); gsap.from('.sun', { scale: 0, x: 90, duration: 1.4, ease: 'elastic.out(1,.6)', delay: .15 }); awake(gsap.to('.sun', { y: 26, x: -14, duration: 5, yoyo: true, repeat: -1, ease: 'sine.inOut', delay: 1.6 }), bl, sig); gsap.fromTo('[data-par]', { yPercent: -7 }, { yPercent: 7, ease: 'none', scrollTrigger: { trigger: '.first', scrub: true } }); }
     $$('[data-go]', root).forEach(b => { b.onclick = () => ctx.go(+b.dataset.go); });
   },
 };
@@ -45,6 +46,7 @@ const team = {
     { n: 'Butter', v: { bg: '#ffe9a8', ink: '#33220a', a: '#b3361b', on: '#fff', b: '#2fb4a0', card: '#fff5d6', fd: 'Onest' } },
     { n: 'Navy', v: { bg: '#131b3f', ink: '#f1f3ff', a: '#ffc53d', on: '#131b3f', b: '#ff7a59', card: '#202a58', fd: 'Onest' } },
   ],
+  nav: { links: [['Find someone', '.match'], ['Contact card', '.bcs'], ['Hours', '.foot']], cta: ['Book a visit', 2] },
   ideas: [['Meet the team', 'Faces first, tap to open each one', '.crew'], ['Business card that flips', 'Saves straight to their phone', '.bc'], ['Match me with someone', 'Two taps to the right person', '.match']],
   html: () => `
   <section class="top"><h1 data-vt="name">${nm}</h1><p>The people you’ll actually talk to.</p></section>
@@ -72,6 +74,7 @@ const booking = {
     { n: 'Sky', v: { bg: '#a9d5ff', ink: '#0c2340', a: '#0c2340', on: '#fff', b: '#ff5d3a', hl: '#0c2340', card: '#d4eaff', fd: '"Hanken Grotesk"' } },
     { n: 'Clay', v: { bg: '#8f3b26', ink: '#fff1e4', a: '#ffd9a0', on: '#4a1a0d', b: '#ffd9a0', hl: '#ffd9a0', card: '#a5492f', fd: '"Hanken Grotesk"' } },
   ],
+  nav: { links: [['Forms', '.frm'], ['Reminders', '.rem'], ['Hours', '.foot']], cta: ['Book a visit', '.line'] },
   ideas: [['Fill-in-the-blank booking', 'One sentence instead of a long form', '.line'], ['Forms before the visit', 'Filled in at home, saved as they go', '.frm'], ['Text reminders', 'Fewer no-shows', '.rem']],
   html: () => `
   <section class="line"><p class="own" data-vt="name">${nm}</p><h1>I’m here for <button data-b="what">a cleaning</button>, with <button data-b="who">anyone</button>, on <button data-b="day">the first open day</button> at <button data-b="time">any time</button>.</h1>

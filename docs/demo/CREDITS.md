@@ -4,11 +4,21 @@ Everything here is free to use in client sites.
 
 - Photos: Unsplash License (free for business use, no credit needed). They are stand-ins. Swap in the owner's own photos.
 - Fonts: SIL Open Font License, from Google Fonts.
-- gsap: GreenSock standard license, free for client sites. three.js: MIT License, Copyright 2010-2026 three.js authors.
+- gsap: GreenSock standard license, free for client sites. three.js: MIT License, Copyright 2010-2026 three.js authors. lenis (smooth scroll on computers): MIT License, Copyright 2024 darkroom.engineering.
 
 ## Using a style for a real site
 
 Open `?site=1&name=Their+Name#restaurant/menu` to see one style with the demo buttons hidden.
+Make it yours, then "Copy my picks", gives you that link with the owner's name, colors and lettering already set.
+
+What to change for a real client:
+
+1. `kit.js`: `BIZ` is the phone, street and town. `BY` is the "Built by" name.
+2. The style's script: `H` is the hours, then the menu, services or prices, then `looks` for colors and `nav` for the top bar.
+3. `img/`: the owner's own photos, same file names, about 1,400 pixels wide, WebP.
+4. Buttons marked `data-say` only show a message. Point them at the real phone number, map, booking or ordering page.
+5. Take out every line with `class="demo"`.
+
 Each business has one script and one stylesheet (`restaurant.js`, `restaurant.css` and so on). Hours, menu and prices are at the top of the script. Colors are under `looks`.
 
 ## Photos
@@ -34,7 +44,7 @@ Each business has one script and one stylesheet (`restaurant.js`, `restaurant.cs
 - smile: https://images.unsplash.com/photo-1504222490345-c075b6008014
 - hood: https://images.unsplash.com/photo-1625047509248-ec889cbff17f
 - tires: https://images.unsplash.com/photo-1578844251758-2f71da64c96f
-- wash: https://images.unsplash.com/photo-1520340356584-f9917d1eea6f
+- shine: https://images.unsplash.com/photo-1502877338535-766e1452684a
 - under: https://images.unsplash.com/photo-1599256872237-5dcc0fbe9668
 - lounge: https://images.unsplash.com/photo-1524758631624-e2822e304c36
 - hall: https://images.unsplash.com/photo-1497366754035-f200968a6e72
@@ -72,7 +82,7 @@ Each business has one script and one stylesheet (`restaurant.js`, `restaurant.cs
 - camaro: https://images.unsplash.com/photo-1492144534655-ae79c964c9d7
 - bmw: https://images.unsplash.com/photo-1580273916550-e323be2ae537
 - mech: https://images.unsplash.com/photo-1615906655593-ad0386982a0f
-- side: https://images.unsplash.com/photo-1502877338535-766e1452684a
+- wash: https://images.unsplash.com/photo-1520340356584-f9917d1eea6f
 - meeting: https://images.unsplash.com/photo-1551836022-d5d88e9218df
 - highfive: https://images.unsplash.com/photo-1600880292203-757bb62b4baf
 - sun: https://images.unsplash.com/photo-1493809842364-78817add7ffb

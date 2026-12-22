@@ -1,5 +1,5 @@
 // Keeps a copy on the phone so the demo opens with no signal. Pages, styles and scripts are refreshed whenever there is a connection.
-const C = 'demo-1';
+const C = 'demo-2';
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(fetch('files.json', { cache: 'no-store' }).then(r => r.json()).then(async L => { const c = await caches.open(C); await Promise.allSettled(L.map(f => c.add(f))); })); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(K => Promise.all(K.filter(k => k.startsWith('demo-') && k != C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
