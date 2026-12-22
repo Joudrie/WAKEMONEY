@@ -1,0 +1,5 @@
+// still.js t,t,t out [height] : renders single moments of the film to look at
+const { chromium } = require('playwright');
+(async () => { const T = process.argv[2].split(',').map(Number), b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage({ viewport: { width: 1080, height: 1920 } }); p.on('pageerror', e => console.log('ERR', e.stack.slice(0, 600))); p.on('console', m => m.type() == 'error' && console.log(m.text().slice(0, 300)));
+  await p.goto('http://localhost:8124/film.html'); for (let i = 0; i < 100 && !await p.evaluate(() => window.ready); i++) await p.waitForTimeout(100); const t0 = Date.now(); let n = 0;
+  for (const t of T) { await p.evaluate(t => seek(t), t); await p.screenshot({ path: `st/${process.argv[3]}${String(n++).padStart(2, '0')}.jpg`, type: 'jpeg', quality: 90 }); } console.log(T.length, 'stills', Math.round((Date.now() - t0) / T.length), 'ms each'); await b.close(); })();

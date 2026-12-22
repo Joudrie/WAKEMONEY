@@ -77,7 +77,7 @@ async function swap(t, i, how) {
     const v = document.startViewTransition(mount); await v.finished.catch(() => 0); return;
   }
   const { I, LT } = cover(same ? cur().label : T[t].label);
-  gsap.set(I, { yPercent: 104 }); gsap.set(LT, { yPercent: 115 });
+  gsap.set(I, { yPercent: 104 }); gsap.set(LT, { yPercent: 135 });
   await gsap.timeline().to(I, { yPercent: 0, duration: .44, stagger: .055, ease: 'power2.inOut' }).to(LT, { yPercent: 0, duration: .34, stagger: .014, ease: 'back.out(1.5)' }, .3);
   await ready; mount();
   await lift(I, LT);
@@ -87,7 +87,7 @@ const cover = word => {
   const I = $$('i', wipe), B = $('b', wipe), c = T[st.t].c; wipe.hidden = false; I.forEach((e, k) => { e.style.background = ['#14110f', `color-mix(in srgb,${c} 72%,#000)`, c][k]; }); B.style.color = T[st.t].dk ? '#1c1204' : '#fff';
   B.innerHTML = `<em>${[...word].map(x => `<span>${x == ' ' ? '&nbsp;' : x}</span>`).join('')}</em>`; return { I, LT: B.firstChild.children };
 };
-const lift = async (I, LT) => { const L = gsap.timeline({ delay: .04 }); if (LT.length) L.to(LT, { yPercent: -115, duration: .24, stagger: .01, ease: 'power2.in' }, 0); await L.to([I[2], I[1], I[0]], { yPercent: -108, duration: .54, stagger: .055, ease: 'power3.inOut' }, .06); wipe.hidden = true; };
+const lift = async (I, LT) => { const L = gsap.timeline({ delay: .04 }); if (LT.length) L.to(LT, { yPercent: -135, duration: .24, stagger: .01, ease: 'power2.in' }, 0); await L.to([I[2], I[1], I[0]], { yPercent: -108, duration: .54, stagger: .055, ease: 'power3.inOut' }, .06); wipe.hidden = true; };
 
 // bottom buttons. Tapping the business you're already on moves to its next style.
 T.forEach((x, i) => { const b = document.createElement('button'); b.textContent = x.label; b.style.setProperty('--c', x.c); if (x.dk) b.className = 'dk'; b.onpointerdown = e => { const r = b.getBoundingClientRect(); b.style.setProperty('--x', e.clientX - r.left + 'px'); b.style.setProperty('--y', e.clientY - r.top + 'px'); }; b.onclick = () => i == st.t ? set(i, (st.s[i] + 1) % x.styles.length) : set(i, st.s[i]); $('.types').append(b); });
@@ -118,7 +118,7 @@ const [ht, hs] = location.hash.slice(1).split('/'), t0 = Math.max(0, T.findIndex
 st.t = t0; st.s[t0] = s0; $$('.types button').forEach((b, k) => b.setAttribute('aria-pressed', k == t0)); buttons();
 if (Q.has('look')) st.look = { ...st.look, [cur().id]: +Q.get('look') || 0 };
 const boot = cover(Q.has('site') ? '' : T[t0].label); if (Q.has('site')) boot.I.forEach(e => { e.style.background = (cur().looks[st.look[cur().id] || 0] || cur().looks[0]).v.bg; });
-busy = true; if (calm) wipe.hidden = true; else if (boot.LT.length) { const by = el(`<small>Built by ${BY}</small>`); $('b', wipe).append(by); gsap.from(boot.LT, { yPercent: 115, duration: .5, stagger: .02, ease: 'back.out(1.5)' }); gsap.from(by, { y: 16, opacity: 0, delay: .25, duration: .5, ease: 'power3.out' }); }
+busy = true; if (calm) wipe.hidden = true; else if (boot.LT.length) { const by = el(`<small>Built by ${BY}</small>`); $('b', wipe).append(by); gsap.from(boot.LT, { yPercent: 135, duration: .5, stagger: .02, ease: 'back.out(1.5)' }); gsap.from(by, { y: 16, opacity: 0, delay: .25, duration: .5, ease: 'power3.out' }); }
 Promise.all([warm(), new Promise(r => setTimeout(r, calm || !boot.LT.length ? 0 : 1150))]).then(async () => { mount(); slide(0); if (!calm) gsap.to('#wipe small', { opacity: 0, y: -10, duration: .2 }); if (!calm) await lift(boot.I, boot.LT); busy = false; if (next) { const n = next; next = null; set(...n); }
   setTimeout(() => { import('./3d/3d.js'); fonts(T.flatMap(t => t.ff)); T.forEach(t => t.styles.forEach(s => (s.pre || []).forEach(n => { new Image().src = `img/${n}.webp`; }))); }, 900); });
 addEventListener('resize', () => { slide(0); fit(); });

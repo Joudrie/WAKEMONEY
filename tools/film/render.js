@@ -1,0 +1,5 @@
+// render.js first last step dir : films frames first..last of the finished film
+const { chromium } = require('playwright'), fs = require('fs');
+(async () => { const [a, z, st, dir] = process.argv.slice(2), b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage({ viewport: { width: 1080, height: 1920 } }); fs.mkdirSync(dir, { recursive: true }); p.on('pageerror', e => { console.log('ERR', e.stack.slice(0, 400)); });
+  await p.goto('http://localhost:8124/film.html'); for (let i = 0; i < 200 && !await p.evaluate(() => window.ready); i++) await p.waitForTimeout(100); const t0 = Date.now(); let n = 0;
+  for (let f = +a; f < +z; f += +st) { const o = `${dir}/${String(f).padStart(5, '0')}.jpg`; if (fs.existsSync(o) && fs.statSync(o).size > 5000) continue; await p.evaluate(t => seek(t), f / 60); await p.screenshot({ path: o + '.tmp', type: 'jpeg', quality: st == 1 ? 96 : 80 }); fs.renameSync(o + '.tmp', o); n++; } console.log(a, z, n, 'frames', Math.round((Date.now() - t0) / Math.max(1, n)), 'ms each'); await b.close(); })();

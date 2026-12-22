@@ -1,0 +1,11 @@
+// cap.js clip,clip : films the clips in clips.js into foot/<clip>/0000.jpg at 60 frames a second
+const { chromium } = require('playwright'), fs = require('fs'), C = require('./clips.js'), dir = fs.readFileSync(__dirname + '/dir.js', 'utf8');
+(async () => { const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+  for (const n of process.argv[2].split(',')) { const { u, v: [w, h, s, desk], prep, ready, pre, dur, act } = C[n], out = `${__dirname}/foot/${n}`; fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
+    const c = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: s, isMobile: !desk, hasTouch: !desk, serviceWorkers: 'block', timezoneId: 'America/New_York' }), p = await c.newPage(); p.on('pageerror', e => console.log(n, 'ERR', e.message)); p.on('console', m => /^(NO|timer|raf)/.test(m.text()) && console.log(n, m.text()));
+    await p.addInitScript(dir); await p.goto('http://localhost:8123/demo/' + u, { waitUntil: 'load' }); const S = Date.now(); const st = dt => p.evaluate(dt => step(dt), dt);
+    for (let i = 0; i < 200 && !await p.evaluate(() => !!(window.demo && document.querySelector('.site'))); i++) { await st(16.6667); }
+    const until = async q => { for (let i = 0; i < 400 && !await p.evaluate(q => !!document.querySelector(q), q); i++) await st(16.6667); }; if (ready) await until(ready); await p.evaluate(() => document.fonts.ready.then(() => 1)); if (prep) await p.evaluate(prep); for (let i = 0; i < pre * 60; i++) await st(16.6667);
+    await p.evaluate(`(${act})()`); await p.evaluate(() => D.go()); const N = Math.round(dur * 60), t0 = Date.now();
+    const bl = C[n].blur || [0, -1]; for (let i = 0; i < N; i++) { if (i >= bl[0] && i <= bl[1]) { for (let k = 0; k < 4; k++) { await st(4.16667); await p.screenshot({ path: `${out}/${String(i).padStart(4, '0')}_${k}.jpg`, type: 'jpeg', quality: 93, scale: 'device' }); } continue; } if (C[n].only) { await st(16.6667); if (i > bl[1]) break; continue; } await st(16.6667); await p.screenshot({ path: `${out}/${String(i).padStart(4, '0')}.jpg`, type: 'jpeg', quality: 93, scale: 'device' }); }
+    console.log(n, N, 'frames', Math.round((Date.now() - t0) / N), 'ms each'); await c.close(); } await b.close(); })();
