@@ -3,7 +3,7 @@
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body { font: 400 19px/1.5 'Hanken Grotesk', system-ui, sans-serif; color: #13233a; background: #fff; overflow-x: hidden; }
 body.night { --sky: #161d52; --ink: #fff; --walk: #7d86a6; --glow: 1; }
-a { color: inherit; }
+a { color: inherit; } [hidden] { display: none !important; }
 :focus-visible { outline: 3px solid var(--line); outline-offset: 3px; }
 h1, h2, nav b { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; letter-spacing: -.025em; line-height: 1; text-wrap: balance; }
 
@@ -53,14 +53,15 @@ header p { position: relative; max-width: 30em; font-size: clamp(18px, 1.8vw, 23
 main { padding: 0 max(20px, calc(50vw - 640px)); }
 .note { padding: clamp(56px, 9vw, 120px) 0; max-width: 40em; } .note h2, .can h2, footer h2 { font-size: clamp(36px, 5.4vw, 68px); margin-bottom: 24px; } .note p { font-size: clamp(20px, 2vw, 25px); line-height: 1.45; margin-bottom: 1em; }
 .note .sig { font: 700 64px/1 'Caveat', cursive; color: var(--green); margin: 8px 0 0; transform: rotate(-4deg); transform-origin: left; }
-.can { padding-bottom: clamp(60px, 9vw, 120px); } .can a { display: flex; align-items: center; gap: clamp(16px, 3vw, 40px); text-decoration: none; padding: 11px 0; font: 800 clamp(30px, 6vw, 76px)/1 'Bricolage Grotesque', sans-serif; letter-spacing: -.03em; }
+.can h2 { margin-bottom: 10px; } .can p { font-size: 20px; margin-bottom: 20px; } .can { padding-bottom: clamp(60px, 9vw, 120px); } .can a { display: flex; align-items: center; gap: clamp(16px, 3vw, 40px); text-decoration: none; padding: 11px 0; font: 800 clamp(30px, 6vw, 76px)/1 'Bricolage Grotesque', sans-serif; letter-spacing: -.03em; }
 .can img { width: clamp(64px, 9vw, 112px); height: auto; border-radius: 4px; flex: none; transition: transform .35s cubic-bezier(.2, .8, .2, 1); } .can a:active img { transform: scale(1.1); } @media (hover: hover) { .can a:hover img { transform: scale(1.14) rotate(-3deg); } .can a:hover span { text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 8px; } }
 
 footer { background: linear-gradient(var(--line) 0 0) 0 22px/100% 5px no-repeat, linear-gradient(var(--line) 0 0) 0 32px/100% 5px no-repeat, var(--road); color: #fff; padding: 88px max(20px, calc(50vw - 640px)) max(40px, env(safe-area-inset-bottom)); }
-footer h2 { margin-bottom: 12px; } footer > p { font-size: 21px; margin-bottom: 30px; }
+footer h2 { margin-bottom: 12px; } footer p { font-size: 21px; margin-bottom: 30px; }
 .post { display: inline-flex; flex-direction: column; gap: 12px; position: relative; padding: 10px 0 34px; margin-bottom: 26px; } .post::before { content: ''; position: absolute; left: 38px; top: 0; bottom: 0; width: 10px; background: #a9b0b8; }
-.post > * { position: relative; background: var(--green); border: 3px solid #fff; border-radius: 7px; padding: 11px 26px 12px 22px; font: 800 27px/1.1 'Bricolage Grotesque', sans-serif; text-decoration: none; outline: 4px solid var(--green); min-width: 268px; } .post small { display: block; font: 500 17px/1.4 'Hanken Grotesk', sans-serif; } .post a:active { transform: translateY(2px); } .post a:focus-visible { outline-color: var(--line); } .post .todo { border-style: dashed; }
+.post > * { position: relative; background: var(--green); border: 3px solid #fff; border-radius: 7px; padding: 11px 26px 12px 22px; font: 800 27px/1.1 'Bricolage Grotesque', sans-serif; text-decoration: none; outline: 4px solid var(--green); min-width: 268px; } .post small { display: block; font: 500 17px/1.4 'Hanken Grotesk', sans-serif; } .post a:active { transform: translateY(2px); } .post a:focus-visible { outline-color: var(--line); }
 footer > small { display: block; font-size: 15px; line-height: 1.5; color: #c9ced6; max-width: 44em; margin-top: 12px; }
 @media (min-width: 1000px) { .shop { --w: 0px; } }
+.plain { max-width: 42em; margin: 0 auto; padding: 28px 20px 60px; } .plain h1 { font-size: clamp(36px, 6vw, 56px); margin: 26px 0 20px; } .plain h2 { font-size: 26px; margin: 34px 0 10px; } .plain p { margin-bottom: 12px; }
 @media (max-width: 350px) { h1 { font-size: 36px; } .orb { width: 44px; right: 20px; top: 70px; } .sign { font-size: 24px; } .studio .sign { font-size: 18px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }

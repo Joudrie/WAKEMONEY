@@ -1,4 +1,4 @@
-// Sean's own site. Fill in the two lines below and the signs at the bottom turn into buttons.
+// Sean's own site. Fill in the phone or email below and the contact part shows up.
 const ME = { phone: '', email: '' };
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -6,9 +6,11 @@ const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, wait = ms =>
 
 // Contact signs
 const digits = ME.phone.replace(/\D/g, ''), post = $('.post'), first = "Hi Sean, I'd like to see a homepage for my business. It's called ";
-const sign = (t, sub, href) => { const e = document.createElement(href ? 'a' : 'span'); if (href) e.href = href; else e.className = 'todo'; e.append(t, Object.assign(document.createElement('small'), { textContent: sub })); post.append(e); };
-if (digits) { sign('Text me', ME.phone, `sms:+1${digits}?&body=${encodeURIComponent(first)}`); sign('Call me', ME.phone, `tel:+1${digits}`); } else sign('Text or call', 'Your number goes here');
+const sign = (t, sub, href) => { const e = document.createElement('a'); e.href = href; e.append(t, Object.assign(document.createElement('small'), { textContent: sub })); post.append(e); };
+if (digits) { sign('Text me', ME.phone, `sms:+1${digits}?&body=${encodeURIComponent(first)}`); sign('Call me', ME.phone, `tel:+1${digits}`); }
 if (ME.email) sign('Email me', ME.email, `mailto:${ME.email}?subject=${encodeURIComponent('My website')}&body=${encodeURIComponent(first)}`);
+
+if (digits || ME.email) { $('.ask').hidden = false; $('nav a').hidden = false; }
 
 // Each shop window holds three pictures of a website. A shade comes down, the picture changes, the shade goes up.
 const shops = $$('.shop').map(a => {
