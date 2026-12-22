@@ -18,7 +18,7 @@ try { const o = JSON.parse(localStorage.getItem(KEY)); if (o) Object.assign(st, 
 if (Q.has('name')) st.name = Q.get('name');
 if (Q.has('site')) document.body.classList.add('bare');
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify({ name: st.name, look: st.look, font: st.font, picks: st.picks })); } catch { } };
-const stage = $('#stage'), dock = $('#dock'), wipe = $('#wipe'), thumb = $('.thumb'); let life = null, G = null, root = null, busy = false;
+const stage = $('#stage'), dock = $('#dock'), wipe = $('#wipe'), thumb = $('.thumb'); let life = null, G = null, root = null, busy = false, next = null;
 const cur = () => T[st.t].styles[st.s[st.t]], title = () => st.name || T[st.t].name;
 export const toast = t => { const e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove('on'), 2200); };
 
@@ -46,15 +46,20 @@ const buttons = () => {
 const slide = d => { const b = $('.styles [aria-pressed=true]'); if (b) gsap.to(thumb, { x: b.offsetLeft, width: b.offsetWidth, duration: d, ease: 'back.out(1.4)' }); };
 const warm = L => Promise.race([Promise.all((L || []).map(n => { const i = new Image(); i.src = `img/${n}.webp`; return i.decode().catch(() => 0); })), new Promise(r => setTimeout(r, 900))]);
 
-async function set(t, i, how) {
-  if (busy || (t == st.t && i == st.s[t] && root)) return; busy = true; const same = t == st.t, dir = i > st.s[t] ? 1 : -1; st.t = t; st.s[t] = i;
+async function set(t, i, how) { // a tap during a switch waits its turn; only the last one counts
+  if (busy) { next = [t, i, how]; return; } busy = true;
+  try { await swap(t, i, how); while (next) { const n = next; next = null; await swap(...n); } } finally { busy = false; }
+}
+addEventListener('click', e => { if (!busy || e.target != document.documentElement) return; const b = $$('button', dock).find(b => { const r = b.getBoundingClientRect(); return e.clientX >= r.left && e.clientX < r.right && e.clientY >= r.top && e.clientY < r.bottom; }); b && b.click(); });
+async function swap(t, i, how) {
+  if (t == st.t && i == st.s[t] && root) return; const same = t == st.t, dir = i > st.s[t] ? 1 : -1; st.t = t; st.s[t] = i;
   $$('.types button').forEach((b, k) => b.setAttribute('aria-pressed', k == t));
   if (same) { $$('.styles button').forEach((b, k) => b.setAttribute('aria-pressed', k == i)); slide(.5); } else buttons();
   const ready = warm(cur().pre);
-  if (calm || how == 'cut') { await ready; mount(); busy = false; return; }
+  if (calm || how == 'cut') { await ready; mount(); return; }
   if (same && document.startViewTransition) {
     await ready; document.documentElement.style.setProperty('--dir', dir); document.documentElement.classList.toggle('back', dir < 0);
-    const v = document.startViewTransition(mount); await v.finished.catch(() => 0); busy = false; return;
+    const v = document.startViewTransition(mount); await v.finished.catch(() => 0); return;
   }
   const I = $$('i', wipe), B = $('b', wipe), c = T[t].c; wipe.hidden = false;
   I.forEach((e, k) => { e.style.background = ['#14110f', `color-mix(in srgb,${c} 72%,#000)`, c][k]; }); B.style.color = T[t].dk ? '#1c1204' : '#fff';
@@ -63,7 +68,7 @@ async function set(t, i, how) {
   await gsap.timeline().to(I, { yPercent: 0, duration: .46, stagger: .055, ease: 'power3.inOut' }).to(LT, { yPercent: 0, duration: .34, stagger: .014, ease: 'back.out(1.5)' }, .3);
   await ready; mount();
   await gsap.timeline({ delay: .04 }).to(LT, { yPercent: -115, duration: .24, stagger: .01, ease: 'power2.in' }).to([I[2], I[1], I[0]], { yPercent: -108, duration: .54, stagger: .055, ease: 'power3.inOut' }, .06);
-  wipe.hidden = true; busy = false;
+  wipe.hidden = true;
 }
 
 // bottom buttons. Tapping the business you're already on moves to its next style.
