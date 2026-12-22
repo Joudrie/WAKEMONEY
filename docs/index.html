@@ -3,11 +3,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
 <title>WAKEMONEY</title>
-<style>:root{color-scheme:light dark}body{margin:0;font:14px/1.4 Arial,Helvetica,sans-serif}#lock{padding:16px;max-width:460px}#lock input,#lock button{font:16px Arial,Helvetica,sans-serif;height:42px;box-sizing:border-box;padding:0 10px}#lock input{width:100%;margin:4px 0 8px}</style>
+<style>:root{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}body{margin:0;font:14px/1.4 Arial,Helvetica,sans-serif}#lock{padding:16px;max-width:460px}#lock input,#lock button{font:16px Arial,Helvetica,sans-serif;height:42px;box-sizing:border-box;padding:0 10px}#lock input{width:100%;margin:4px 0 8px}</style>
 </head><body>
 <form id="lock"><p id="msg" role="status">Loading…</p><div id="ask" hidden><label for="k">Paste the full link you were sent</label><input id="k" autocomplete="off" autocapitalize="off" spellcheck="false"><button>Open</button></div></form>
 <script type="module">
 const $ = i => document.getElementById(i), store = { get(n) { try { return localStorage.getItem(n) } catch { return null } }, set(n, v) { try { localStorage.setItem(n, v) } catch {} } };
+document.documentElement.dataset.theme = store.get('wm-theme') == 'dark' ? 'dark' : 'light';
 const say = (m, ask) => { $('msg').textContent = m; $('ask').hidden = !ask };
 const b64 = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), x => x.charCodeAt(0));
 const opened = async (key, url) => { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw Error('net'); const b = new Uint8Array(await r.arrayBuffer());
