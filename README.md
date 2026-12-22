@@ -4,6 +4,8 @@
 
 It is locked. The first time, use the full link you were sent. After that, the link above works on the same phone or computer.
 
+**[Website demo](https://joudrie.github.io/WAKEMONEY/demo/)** is open to anyone. It shows four kinds of business in three styles each. Files are in `docs/demo/`.
+
 ## Changing the site
 
 ```
