@@ -82,7 +82,7 @@ export const wheel = (box, sig, { color, name, points }) => {
   const disc = new THREE.Group(); const dm = new THREE.Mesh(new THREE.ExtrudeGeometry(ds, { depth: .05, bevelEnabled: true, bevelSize: .006, bevelThickness: .006, bevelSegments: 1, curveSegments: 72 }), new THREE.MeshStandardMaterial({ color: '#a7abb1', metalness: 1, roughness: .3 })); dm.position.z = -.12; disc.add(dm); const hat = new THREE.Mesh(new THREE.CylinderGeometry(.2, .245, .13, 48), dark); hat.rotation.x = Math.PI / 2; hat.position.z = -.05; disc.add(hat);
   const cs = new THREE.Shape(); cs.absarc(0, 0, .655, -.5, .5); cs.absarc(0, 0, .4, .42, -.42, true); const cal = new THREE.Group(); const cm = new THREE.Mesh(new THREE.ExtrudeGeometry(cs, { depth: .2, bevelEnabled: true, bevelSize: .022, bevelThickness: .022, bevelSegments: 4, curveSegments: 24 }), paint); cm.position.z = -.2; cal.add(cm); cal.rotation.z = 2.5;
   const roll = new THREE.Group(); roll.add(tire, rim, capG, disc); W.add(roll, cal);
-  const far = [[capG, 2.05], [rim, 1.05], [tire, -.02], [disc, -1.05], [cal, -1.75]]; let p = 0, spinA = 0, base = 1;
+  const far = [[capG, 1.5], [rim, 1.05], [tire, -.02], [disc, -1.05], [cal, -1.75]]; let p = 0, spinA = 0, base = 1;
   const v = new THREE.Vector3(), anchor = [[tire, 0, 1.12, 0], [rim, 0, -.72, .2], [disc, 0, -.58, -.1], [cal, 0, 0, -.1]];
   S.fit = (w, h) => { const a = w / h; base = a < .8 ? 1 : a < 1.2 ? 1.05 : 1.12; S.cam.position.z = a < .8 ? 6.3 / Math.max(.52, a) * .8 : 7.2; };
   const mo = { x: 0, y: 0 }; addEventListener('pointermove', e => { if (e.pointerType == 'mouse') { mo.x = e.clientX / innerWidth - .5; mo.y = e.clientY / innerHeight - .5; } }, { signal: sig });
