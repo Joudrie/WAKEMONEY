@@ -8,7 +8,7 @@ It is locked. The first time, use the full link you were sent. After that, the l
 
 ```
 node tools/site.mjs unlock "<full link>"   # puts the readable files in private/
-# edit private/docs/*.md, add files to private/files/
+# edit or add pages in private/docs/scripts, instructions or documents; add downloads to private/files/
 node tools/site.mjs lock                    # rebuilds docs/, then commit and push docs/
 ```
 
