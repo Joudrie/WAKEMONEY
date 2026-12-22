@@ -1,5 +1,5 @@
 // Sean's own site. Fill in the phone or email below and the contact part shows up.
-const ME = { phone: '', email: '' };
+const ME = { phone: '', email: 'sitesbyseanj@gmail.com' };
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, wait = ms => new Promise(r => setTimeout(r, ms));
