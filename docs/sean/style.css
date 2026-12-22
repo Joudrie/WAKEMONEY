@@ -61,7 +61,8 @@ footer h2 { margin-bottom: 12px; } footer p { font-size: 21px; margin-bottom: 30
 .post { display: inline-flex; flex-direction: column; gap: 12px; position: relative; padding: 10px 0 34px; margin-bottom: 26px; } .post::before { content: ''; position: absolute; left: 38px; top: 0; bottom: 0; width: 10px; background: #a9b0b8; }
 .post > * { position: relative; background: var(--green); border: 3px solid #fff; border-radius: 7px; padding: 11px 26px 12px 22px; font: 800 27px/1.1 'Bricolage Grotesque', sans-serif; text-decoration: none; outline: 4px solid var(--green); min-width: 268px; } .post small { display: block; font: 500 17px/1.4 'Hanken Grotesk', sans-serif; } .post a:active { transform: translateY(2px); } .post a:focus-visible { outline-color: var(--line); }
 footer > small { display: block; font-size: 15px; line-height: 1.5; color: #c9ced6; max-width: 44em; margin-top: 12px; }
-@media (min-width: 1000px) { .shop { --w: 0px; } }
+@media (min-width: 1000px) { .shop { --w: 0px; } .sign { font-size: min(29px, 2.2vw); } .garage .sign { font-size: min(36px, 2.75vw); } .office .sign { font-size: min(28px, 2.15vw); } .studio .sign { font-size: min(22px, 1.5vw); } }
 .plain { max-width: 42em; margin: 0 auto; padding: 28px 20px 60px; } .plain h1 { font-size: clamp(36px, 6vw, 56px); margin: 26px 0 20px; } .plain h2 { font-size: 26px; margin: 34px 0 10px; } .plain p { margin-bottom: 12px; }
+@media (max-width: 400px) { .studio .sign { font-size: 20px; } }
 @media (max-width: 350px) { h1 { font-size: 36px; } .orb { width: 44px; right: 20px; top: 70px; } .sign { font-size: 24px; } .studio .sign { font-size: 18px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
