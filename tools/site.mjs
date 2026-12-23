@@ -4,7 +4,7 @@
 import { readFileSync as rd, writeFileSync as wr, readdirSync as ls, mkdirSync, existsSync, rmSync, copyFileSync } from 'node:fs';
 import { join, basename } from 'node:path';
 const root = join(import.meta.dirname, '..'), P = join(root, 'private'), O = join(root, 'docs');
-const LISTS = ['batch', 'all', 'prices', 'script', 'calls', 'facts', 'cols'], APP = ['app.css', 'app.html', 'maker.js', 'app.js'], CUT = '\n//--- app.js\n', TABS = ['documents', 'scripts', 'instructions'];
+const LISTS = ['batch', 'all', 'prices', 'script', 'calls', 'facts', 'cols', 'towns'], APP = ['app.css', 'app.html', 'maker.js', 'app.js'], CUT = '\n//--- app.js\n', TABS = ['documents', 'scripts', 'instructions'];
 const here = d => existsSync(d) ? ls(d).sort() : [];
 const same = (a, b) => existsSync(b) && Buffer.compare(rd(a), rd(b)) === 0;
 const mirror = (from, to) => { mkdirSync(to, { recursive: true }); const L = here(from); for (const f of here(to)) if (!L.includes(f)) rmSync(join(to, f)); for (const f of L) if (!same(join(from, f), join(to, f))) copyFileSync(join(from, f), join(to, f)); return L; };
