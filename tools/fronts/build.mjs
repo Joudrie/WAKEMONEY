@@ -11,7 +11,7 @@ const head = (L, c, t) => `<${t} class="fit${c}">${L.map(l => `<span>${l.replace
 for (const p of places) {
   if (only.length && !only.includes(p.slug)) continue; const fonts = [...new Set([...p.fonts])], tel = 'tel:+1' + p.phone.replace(/\D/g, ''), U = `https://joudrie.github.io/${p.slug}/`, all = [...new Set([...fonts, 'Karla'])]; for (const f of all) if (!FACE[f]) throw Error('No lettering called ' + f);
   const map = p.at && `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${p.full || p.name}, ${p.at}, ${p.town}`)}`, msg = `Hi Sean, I saw the front page you made for ${(p.full || p.name).replace(/\.$/, '')}.`;
-  const data = { kind: p.kind, bg: p.bg, fonts, lh: p.lh, pop: p.pop || p.ink, short: p.short || p.name.toUpperCase(), dial: p.dial, paints: p.paints, paintBg: p.paintBg, slug: p.slug };
+  const data = { kind: p.kind, bg: p.bg, fonts, lh: p.lh, pop: p.pop || p.ink, short: p.short || p.name.toUpperCase(), dial: p.dial, paints: p.paints, paintBg: p.paintBg, slug: p.slug, ink: p.ink };
   const html = `<!doctype html>
 <html lang="en">
 <head>

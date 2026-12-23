@@ -1,7 +1,7 @@
 // Runs every front page: fits the big lettering, turns the page color as you scroll, and drives the spinning piece.
 import { stage, still, clamp, mix, ss } from './kit.js';
-import wheel from './wheel.js'; import car from './car.js'; import pole from './pole.js'; import gauge from './gauge.js'; import blade from './blade.js'; import pipes from './pipes.js'; import dial from './dial.js'; import arch from './arch.js'; import ink from './ink.js'; import house from './house.js';
-const KIND = { wheel, car, pole, gauge, blade, pipes, dial, arch, ink, house }, $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+import wheel from './wheel.js'; import car from './car.js'; import pole from './pole.js'; import gauge from './gauge.js'; import blade from './blade.js'; import pipes from './pipes.js'; import dial from './dial.js'; import arch from './arch.js'; import ink from './ink.js'; import house from './house.js'; import stack from './stack.js'; import disco from './disco.js'; import crate from './crate.js'; import speaker from './speaker.js'; import pasta from './pasta.js'; import tooth from './tooth.js'; import tow from './tow.js'; import bloom from './bloom.js'; import eyes from './eyes.js'; import pins from './pins.js';
+const KIND = { wheel, car, pole, gauge, blade, pipes, dial, arch, ink, house, stack, disco, crate, speaker, pasta, tooth, tow, bloom, eyes, pins }, $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const D = JSON.parse($('#d').textContent), body = document.body, show = $('#show'), box = $('.spin'), back = $('.back');
 const hex = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)), bg = D.bg.map(hex), css = a => `rgb(${a.map(Math.round)})`, blend = (a, b, t) => a.map((v, i) => mix(v, b[i], t));
 
@@ -14,7 +14,7 @@ const at = () => clamp(scrollY / Math.max(1, show.offsetHeight - innerHeight)) *
 
 const run = async () => {
   await Promise.all([...document.fonts].filter(f => D.fonts.includes(f.family.replace(/"/g, ''))).map(f => f.load().catch(() => { }))); fit(); body.classList.add('ready'); addEventListener('resize', fit); color(at());
-  let S, step; try { S = stage(box); step = KIND[D.kind](S, { ...D, face: D.fonts[0] }); } catch (e) { console.warn(e); body.classList.add('flat'); addEventListener('scroll', () => color(at()), { passive: true }); return; }
+  let S, step; try { S = stage(box); step = KIND[D.kind](S, { ...D, face: `"${D.fonts[0]}"`, text: `"${D.fonts[1] || D.fonts[0]}"` }); } catch (e) { console.warn(e); body.classList.add('flat'); addEventListener('scroll', () => color(at()), { passive: true }); return; }
   S.fit(); let k = at(), last = 0, id = 0, on = false, slow = 0, n = 0, age = 0; if (!still && D.kind != 'dial') S.v = S.sway ? 4 : 8;
   if (D.kind == 'dial') tint = (c, q) => q > .8 ? c : (h => blend(h < .5 ? blend(bg[0], [255, 226, 122], h * 2) : blend([255, 226, 122], bg[1], h * 2 - 1), c, clamp((q - .5) / .3)))(S.temp || 0);
   if (D.paints) { const b = $$('.paints button'); let own = null; b.forEach((e, i) => e.onclick = () => { b.forEach(o => o.setAttribute('aria-pressed', o == e)); S.paint(i); own = i; }); let cur = null; tint = c => { if (own == null) return c; const to = hex(D.paintBg[own]); cur = cur ? blend(cur, to, .12) : c; return cur; }; }
