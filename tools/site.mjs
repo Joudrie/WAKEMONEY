@@ -10,7 +10,7 @@ const SITE = 'https://joudrie.github.io/WAKEMONEY/';
 const keyOf = k => c.subtle.importKey('raw', Buffer.from(k, 'base64url'), 'AES-GCM', false, ['encrypt', 'decrypt']);
 const enc = async (k, buf) => { const iv = randomBytes(12); return Buffer.concat([iv, Buffer.from(await c.subtle.encrypt({ name: 'AES-GCM', iv }, k, gzipSync(buf, { level: 9 })))]); };
 const dec = async (k, b) => gunzipSync(Buffer.from(await c.subtle.decrypt({ name: 'AES-GCM', iv: b.subarray(0, 12) }, k, b.subarray(12))));
-const J = f => JSON.parse(rd(join(P, f), 'utf8')), LISTS = ['batch', 'all', 'prices', 'script'], APP = ['app.css', 'app.html', 'maker.js', 'app.js'], CUT = '\n//--- app.js\n', TABS = ['documents', 'scripts', 'instructions'];
+const J = f => JSON.parse(rd(join(P, f), 'utf8')), LISTS = ['batch', 'all', 'prices', 'script', 'calls'], APP = ['app.css', 'app.html', 'maker.js', 'app.js'], CUT = '\n//--- app.js\n', TABS = ['documents', 'scripts', 'instructions'];
 const [cmd, arg] = process.argv.slice(2);
 if (cmd === 'lock') {
   if (!existsSync(K)) wr(K, randomBytes(16).toString('base64url'), { mode: 0o600 });
