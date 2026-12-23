@@ -3,27 +3,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
 <title>WAKEMONEY</title>
-<style>:root{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}body{margin:0;font:14px/1.4 Arial,Helvetica,sans-serif}#lock{padding:16px;max-width:460px}#lock input,#lock button{font:16px Arial,Helvetica,sans-serif;height:42px;box-sizing:border-box;padding:0 10px}#lock input{width:100%;margin:4px 0 8px}</style>
+<style>:root{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}body{margin:0;font:14px/1.4 Arial,Helvetica,sans-serif}#msg{padding:16px}</style>
 </head><body>
-<form id="lock"><p id="msg" role="status">Loading…</p><div id="ask" hidden><label for="k">Paste the full link you were sent</label><input id="k" autocomplete="off" autocapitalize="off" spellcheck="false"><button>Open</button></div></form>
+<p id="msg" role="status">Loading…</p>
 <script type="module">
-const $ = i => document.getElementById(i), store = { get(n) { try { return localStorage.getItem(n) } catch { return null } }, set(n, v) { try { localStorage.setItem(n, v) } catch {} } };
+const store = { get(n) { try { return localStorage.getItem(n) } catch { return null } }, set(n, v) { try { localStorage.setItem(n, v) } catch {} } };
 document.documentElement.dataset.theme = store.get('wm-theme') == 'dark' ? 'dark' : 'light';
-const say = (m, ask) => { $('msg').textContent = m; $('ask').hidden = !ask };
-const b64 = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), x => x.charCodeAt(0));
-const opened = async (key, url) => { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw Error('net'); const b = new Uint8Array(await r.arrayBuffer());
-  const p = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(0, 12) }, key, b.slice(12)); return new Response(new Blob([p]).stream().pipeThrough(new DecompressionStream('gzip'))) };
-const start = async raw => {
-  if (!window.DecompressionStream || !window.crypto?.subtle) return say('This browser is too old to open the site. Update it, or try Chrome.');
-  let key; try { key = await crypto.subtle.importKey('raw', b64(raw), 'AES-GCM', false, ['decrypt']) } catch { return say('That link is missing its last part. Copy the whole thing.', true) }
-  let D; try { D = await (await opened(key, 'data.bin')).json() } catch (e) { return e.name === 'OperationError' ? say('That link does not open this site. Ask for the newest one.', true) : say('The site did not load. Check your signal and reload.') }
-  store.set('wm-key', raw); const [css, html, js] = D.app;
+if (location.hash) history.replaceState(history.state, '', location.pathname);
+const grab = async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw Error(u); return r };
+try {
+  const D = await (await grab('data.json')).json(), [css, html, js] = D.app, one = (d, L) => async i => (await grab(d + encodeURIComponent(L[i]))).blob();
   const s = document.createElement('style'); s.textContent = css; document.head.append(s); document.body.innerHTML = html;
-  window.WM = { D, store, file: async i => (await opened(key, `files/${i}.bin`)).blob(), photo: async i => (await opened(key, `photos/${i}.bin`)).blob() };
+  window.WM = { D, store, file: one('files/', D.files), photo: one('photos/', D.photos) };
   const j = document.createElement('script'); j.textContent = js; document.body.append(j);
-};
-const take = s => (s.match(/k=([\w-]+)/) || s.match(/^\s*([\w-]{22})\s*$/) || [])[1];
-$('lock').onsubmit = e => { e.preventDefault(); const k = take($('k').value); k ? start(k) : say('That is not the full link. It ends in #k= and a long code.', true) };
-addEventListener('hashchange', () => take(location.hash) && location.reload());
-const k = take(location.hash) || store.get('wm-key'); k ? start(k) : say('This site is locked. Open it with the full link you were sent.', true);
+} catch { document.getElementById('msg').textContent = 'The site did not load. Check your signal and reload.' }
 </script></body></html>
