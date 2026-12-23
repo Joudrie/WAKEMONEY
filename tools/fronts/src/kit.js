@@ -32,7 +32,7 @@ export const stage = box => {
   S.fit = () => {
     const w = box.clientWidth, h = box.clientHeight; if (!w || !h) return; r.setSize(w, h, false); S.wide = w / h > .95; const q = s => document.querySelector(s), hr = q('.hero'), sv = hr.offsetHeight, y0 = hr.getBoundingClientRect().top, a = q('.name').getBoundingClientRect().bottom - y0, b = q('.end').getBoundingClientRect().top - y0, gap = Math.max(sv * .26, b - a);
     const px = S.wide ? Math.min(sv * .74, w * .46) * (S.wideK || 1) : Math.min(w * (S.span || .84), (gap + 10) / (S.tall || 1)), px2 = Math.min(w * (S.span ? S.span + .02 : .9), sv * .46 / (S.tall || 1)), cy = S.wide ? sv * .53 : b - gap / 2 - 3, view = S.size * 2 * h / px; S.dist = view / 2 / Math.tan(cam.fov * Math.PI / 360);
-    cam.position.set(0, 0, S.dist); cam.aspect = w / h; cam.setViewOffset(w, h, S.wide ? -w * .225 : 0, h / 2 - cy, w, h); cam.updateProjectionMatrix(); S.grow = S.wide ? 1 : px2 / px; S.drop = S.wide ? 0 : (sv * .67 - cy) * view / h;
+    cam.position.set(0, 0, S.dist); cam.aspect = w / h; cam.setViewOffset(w, h, S.wide ? -w * .225 : 0, h / 2 - cy, w, h); cam.updateProjectionMatrix(); S.grow = S.wide ? 1 : px2 / px; S.drop = S.wide ? 0 : (sv * .67 - (q('.quick') ? 34 : 0) - cy) * view / h;
   };
   new ResizeObserver(S.fit).observe(box);
   let on = false, x = 0, x0 = 0, y0 = 0, far = 0; const c = r.domElement;

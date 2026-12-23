@@ -2,12 +2,14 @@
 // Each place gets its own page at /<slug>/. They share /front/ (look, 3D) and /demo/fonts/.
 import fs from 'fs'; import path from 'path'; import { execFileSync } from 'child_process'; import places from './places.mjs'; import ART from './art.mjs';
 const here = path.dirname(new URL(import.meta.url).pathname), out = process.argv[2], only = process.argv.slice(3); if (!out) throw Error('Give the folder of the site.');
-const ESB = process.env.ESBUILD || 'esbuild', NM = process.env.NODE_PATH_3D; fs.mkdirSync(out + '/front', { recursive: true });
-execFileSync(ESB, [here + '/src/main.js', '--bundle', '--minify', '--format=esm', '--outfile=' + out + '/front/front.js', '--log-level=warning'], { stdio: 'inherit', env: { ...process.env, ...(NM ? { NODE_PATH: NM } : {}) } });
+const ESB = process.env.ESBUILD || 'esbuild', NM = process.env.NODE_PATH_3D; fs.rmSync(out + '/front', { recursive: true, force: true }); fs.mkdirSync(out + '/front', { recursive: true });
+execFileSync(ESB, [here + '/src/main.js', '--bundle', '--minify', '--format=esm', '--splitting', '--entry-names=front', '--chunk-names=[name]-[hash]', '--outdir=' + out + '/front', '--log-level=warning'], { stdio: 'inherit', env: { ...process.env, ...(NM ? { NODE_PATH: NM } : {}) } });
 fs.copyFileSync(here + '/front.css', out + '/front/front.css');
+const JS = fs.readdirSync(out + '/front').filter(f => f.endsWith('.js')), IMP = f => [...fs.readFileSync(`${out}/front/${f}`, 'utf8').matchAll(/from"\.\/([^"]+\.js)"/g)].map(m => m[1]), need = kind => { const f = JS.find(x => x.startsWith(kind + '-')), L = new Set(); const add = x => { if (!L.has(x)) { L.add(x); IMP(x).forEach(add); } }; if (!f) throw Error('No piece called ' + kind); add('front.js'); add(f); return [...L]; };
 const FACE = Object.fromEntries([...fs.readFileSync(here + '/../../docs/demo/fonts/fonts.css', 'utf8').matchAll(/@font-face \{ font-family: '([^']+)';[^}]*url\(([^)]+)\)[^}]*\}/g)].reduce((m, x) => { const e = m.find(y => y[0] == x[1]); const css = x[0].replace(/url\(/, 'url(/demo/fonts/'); e ? (e[1].push(css), e[2].push(x[2])) : m.push([x[1], [css], [x[2]]]); return m; }, []).map(([n, c, f]) => [n, { css: c.join(''), files: f }]));
 const esc = s => String(s).replace(/&(?!\w+;)/g, '&amp;').replace(/"/g, '&quot;'), plain = s => s.replace(/<[^>]+>/g, ''), ME = { t: '7812819615', p: '(781) 281-9615', e: 'sitesbyseanj@gmail.com' };
 const head = (L, c, t) => `<${t} class="fit${c}">${L.map(l => `<span>${l.replace(/&(?!\w+;)/g, '&amp;')}</span>`).join('')}</${t}>`;
+const shade = (p, i) => p.inks?.[i] ? ` style="--ink:${p.inks[i][0]};--on:${p.inks[i][1]};color:var(--ink)"` : '';
 // how big a .webp is
 const size = f => { const b = fs.readFileSync(f), k = b.toString('latin1', 12, 16); if (k == 'VP8X') return [b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1]; if (k == 'VP8L') { const v = b.readUInt32LE(21); return [(v & 16383) + 1, (v >> 14 & 16383) + 1]; } return [b.readUInt16LE(26) & 16383, b.readUInt16LE(28) & 16383]; };
 for (const p of places) {
@@ -17,11 +19,14 @@ for (const p of places) {
   const ratio = n => { const [w, h] = size(`${dir}/${n}.webp`); return w / h; }, face = A.art || 'logo', flat = A.logo == 'plate' ? ' plate' : '';
   const logo = A.logo ? (r => `<div class="top"><span class="logo${flat}" style="--lw:${Math.round(Math.min(214, Math.sqrt(4900 * Math.pow(r, 1.25))))}px${A.edge ? `;--edge:${A.edge}` : ''}">${pic('logo', `${who} logo`, '', 0)}</span>`)(ratio('logo')) : '';
   const N = A.ring ? A.ring.length < 5 ? A.ring.length * 2 : A.ring.length : 0, ring = A.ring ? `<div class="ring" tabindex="0" role="group" aria-label="Photos from ${who}. Drag or use the arrow keys to spin." style="--ar:${A.ar};--max:${A.max}px;--n:${N};--k:${(.53 / Math.tan(Math.PI / N)).toFixed(4)}"><div class="drum">${Array.from({ length: N }, (_, i) => { const [n, alt] = A.ring[i % A.ring.length], again = i >= A.ring.length; return `<figure style="--i:${i}"${again ? ' aria-hidden="true"' : ''}>${pic(n, again ? '' : alt)}</figure>`; }).join('')}</div></div>` : '';
-  const menu = A.menu ? `<div class="menu">${head(A.mhead, '', 'h2')}<ul>${A.menu.map(([n, d, c, i]) => { const t = i == null ? 'div' : 'button'; return `<li><${t}${i == null ? '' : ` data-i="${i}" aria-pressed="false"`}><b>${esc(n)}</b>${c ? `<b class="cost">${c}</b>` : ''}${d ? `<small>${esc(d)}</small>` : ''}</${t}></li>`; }).join('')}</ul></div>` : '';
+  const full = A.sections ? `<div class="menu full" id="menu">${head(A.mhead, '', 'h2')}${A.asof ? `<p class="asof">${esc(A.asof)}</p>` : ''}${A.sections.length > 3 ? `<nav class="jump" aria-label="Parts of the menu">${A.sections.map(([t], i) => `<a href="#m${i}">${esc(t)}</a>`).join('')}</nav>` : ''}<div class="cols">${A.sections.map(([t, note, items, cols]) => { const n = cols ? cols.length : 1; return `<section id="m${A.sections.findIndex(s => s[0] == t)}" style="--c:${n}"><h3>${esc(t)}${cols ? cols.map(c => `<i>${esc(c)}</i>`).join('') : ''}</h3>${note ? `<p>${esc(note)}</p>` : ''}<ul>${items.map(([a, d, c]) => `<li><b>${esc(a)}</b>${(Array.isArray(c) ? c : c ? [c] : []).map(x => `<b class="cost">${x}</b>`).join('')}${d ? `<small>${esc(d)}</small>` : ''}</li>`).join('')}</ul></section>`; }).join('')}</div></div>` : '';
+  const menu = full || (A.menu ? `<div class="menu" id="menu">${head(A.mhead, '', 'h2')}<ul>${A.menu.map(([n, d, c, i]) => { const t = i == null ? 'div' : 'button'; return `<li><${t}${i == null ? '' : ` data-i="${i}" aria-pressed="false"`}><b>${esc(n)}</b>${c ? `<b class="cost">${c}</b>` : ''}${d ? `<small>${esc(d)}</small>` : ''}</${t}></li>`; }).join('')}</ul></div>` : '');
   const stills = A.stills ? `<div class="stills">${A.stills.map(([n, alt]) => pic(n, alt)).join('')}</div>` : '', sign = A.sign ? `<div class="board ${A.sign == 'spin' ? 'spins' : 'swings'}${flat}" style="--ar:${ratio(face).toFixed(3)}"><div class="slab">${pic(face, A.says || `${who} logo`)}</div></div>` : '';
-  const parts = [sign, A.head ? head(A.head, '', 'h2') : '', stills, ...(ring && menu ? [`<div class="pair${A.menu.some(m => m[3] != null) ? ' live' : ''}">${ring}${menu}</div>`] : [ring, menu])].filter(Boolean), own = parts.length ? `<section class="own${parts.length == 2 && !(ring && menu) ? ' two' : ''}">\n  ${parts.join('\n  ')}\n</section>\n` : '', front = A.front ? pic(A.front[0], A.front[1], 'front') : '';
-  const from = [A.logo && 'logo', (A.ring || A.stills || A.front) && 'photos', A.menu && (A.menu.some(m => m[2]) ? 'prices' : 'menu')].filter(Boolean), list = from.length > 1 ? from.slice(0, -1).join(', ') + ' and ' + from.at(-1) : from[0];
-  const data = { kind: p.kind, bg: p.bg, fonts, lh: p.lh, pop: p.pop || p.ink, short: p.short || p.name.toUpperCase(), dial: p.dial, paints: p.paints, paintBg: p.paintBg, slug: p.slug, ink: p.ink };
+  const parts = [sign, A.head ? head(A.head, '', 'h2') : '', stills, ...(ring && menu && !full ? [`<div class="pair${A.menu?.some(m => m[3] != null) ? ' live' : ''}">${ring}${menu}</div>`] : [ring, menu])].filter(Boolean), own = parts.length ? `<section class="own${parts.length == 2 && !(ring && menu) ? ' two' : ''}"${p.quick ? ` style="--bg:${p.bg.at(-1)}"` : ''}>\n  ${parts.join('\n  ')}\n</section>\n` : '', front = A.front ? pic(A.front[0], A.front[1], 'front') : '';
+  const from = [A.logo && 'logo', (A.ring || A.stills || A.front) && 'photos', full ? (p.list || 'prices').toLowerCase() : A.menu && !A.mine && (A.menu.some(m => m[2]) ? 'prices' : p.list && p.list != 'Menu' ? 'services' : 'menu')].filter(Boolean), list = from.length > 1 ? from.slice(0, -1).join(', ') + ' and ' + from.at(-1) : from[0];
+  // the newer pages keep Menu, Hours and Call on the screen
+  const list2 = menu ? [p.list || 'Prices', '#menu'] : 0, num = `<span class="num">${p.phone}</span>`, quick = p.quick ? `<nav class="quick" aria-label="Quick links">${[list2, p.hours ? ['Hours', '#find'] : p.at ? ['Find us', '#find'] : 0, p.book ? ['Book', p.book[1]] : 0, ['Call', tel]].filter(Boolean).map(([t, h]) => `<a href="${h}">${t}</a>`).join('')}</nav>\n` : '', go = !p.quick ? `${p.book ? `<a href="${p.book[1]}">${p.book[0]}</a>` : ''}<a href="${tel}">Call ${p.phone}</a>` : p.list == 'Menu' && menu ? `<a href="#menu">See the menu</a><a href="${tel}">Call ${num}</a>` : `${p.book ? `<a href="${p.book[1]}">${p.book[0]}</a>` : ''}${p.text ? `<a href="sms:${tel.slice(4)}">Text</a>` : list2 && p.book ? `<a href="#menu">${list2[0]}</a>` : ''}<a href="${tel}">Call ${p.book ? num : p.phone}</a>${list2 && !p.book ? `<a href="#menu">${list2[0]}</a>` : ''}`;
+  const data = { kind: p.kind, bg: p.bg, fonts, lh: p.lh, pop: p.pop || p.ink, short: p.short || p.name.toUpperCase(), dial: p.dial, paints: p.paints, paintBg: p.paintBg, slug: p.slug, ink: p.ink, back: p.back, opt: p.opt };
   const html = `<!doctype html>
 <html lang="en">
 <head>
@@ -41,33 +46,33 @@ for (const p of places) {
 <link rel="stylesheet" href="/front/front.css">
 <script>document.documentElement.className='js'</script>
 <script type="application/json" id="d">${JSON.stringify(data)}</script>
-<script src="/front/front.js" type="module"></script>
+${need(p.kind).map(f => `<link rel="modulepreload" href="/front/${f}">`).join('')}<script src="/front/front.js" type="module"></script>
 </head>
 <body class="k-${p.kind}${p.cls ? ' ' + p.cls : ''}">
 <main id="show">
-  <div class="back" aria-hidden="true">${p.back ? `<i class="${p.back}"></i>` : ''}</div>
+  <div class="back" aria-hidden="true">${p.back == 'cuts' ? p.bg.slice(1).map(c => `<i class="cut" style="background:${c}"></i>`).join('') : p.back ? `<i class="${p.back}"></i>` : ''}</div>
   <div class="spin" aria-hidden="true"></div>
-  <section class="scene hero">
+  <section class="scene hero"${shade(p, 0)}>
     ${logo}<a class="tag" href="#made">Sample front page by Sean Joudrie</a>${logo && '</div>'}
     ${head(p.lines, ' name', 'h1')}
-    <div class="end"><i class="hint" aria-hidden="true" style="font-style:normal">${p.hint}</i><p class="say">${esc(p.say)}</p><div class="go">${p.book ? `<a href="${p.book[1]}">${p.book[0]}</a>` : ''}<a href="${tel}">Call ${p.phone}</a></div></div>
+    <div class="end"><i class="hint" aria-hidden="true" style="font-style:normal">${p.hint}</i><p class="say">${esc(p.say)}</p><div class="go">${go}</div></div>
   </section>
-${p.beats.map(([L, t], i) => `  <section class="scene beat">${head(L, '', 'h2')}<p>${esc(t)}</p>${p.paints && i == 1 ? `<div class="paints">${p.paints.map((c, j) => `<button style="--c:${c}" aria-label="Paint color ${j + 1}" aria-pressed="false"></button>`).join('')}</div>` : ''}</section>`).join('\n')}
+${p.beats.map(([L, t], i) => `  <section class="scene beat"${shade(p, i + 1)}>${head(L, '', 'h2')}<p>${esc(t)}</p>${p.paints && i == 1 ? `<div class="paints">${p.paints.map((c, j) => `<button style="--c:${c}" aria-label="Paint color ${j + 1}" aria-pressed="false"></button>`).join('')}</div>` : ''}${p.tops && i == 2 ? `<div class="tops" role="group" aria-label="Pick your toppings">${p.tops.map(([k, n]) => `<button data-top="${k}" aria-pressed="false">${n}</button>`).join('')}</div>` : ''}</section>`).join('\n')}
 </main>
-${own}<section class="facts${front && ' has'}">
+${own}<section class="facts${front && ' has'}" id="find">
   ${head(p.come || ['Come', 'see us'], '', 'h2')}
   <dl>
     <div><dt>Call</dt><dd><a href="${tel}">${p.phone}</a></dd></div>
-    ${p.at ? `<div><dt>Find us</dt><dd><a href="${map}">${p.at}</a><small>${p.town}</small></dd></div>` : ''}
+    ${p.at ? `<div><dt>Find us</dt><dd><a href="${map}">${p.at}</a><small>${p.spot ? p.spot + '<br>' : ''}${p.town}</small></dd></div>` : ''}
     ${p.hours ? `<div><dt>Hours</dt><dd>${p.hours.map(([d, n, h]) => `<span data-d="${d}"><i style="font-style:normal">${n}</i><i style="font-style:normal">${h}</i></span>`).join('')}</dd></div>` : ''}
   </dl>${front && '\n  ' + front}
 </section>
-<section class="made" id="made"><div>
+${quick}<section class="made" id="made"><div>
   <h2>I’m Sean, and I made this for ${esc((p.full || p.name).replace(/\.$/, ''))}.</h2>
   <p>It’s a sample front page, not their real website. I’m a Wakefield resident and I design websites. If you own the place and you like it, I’ll finish it with your ${from.length ? 'newest photos' : 'photos'} and your words.</p>
   <nav><a href="sms:+1${ME.t}?&body=${encodeURIComponent(msg)}">Text me</a><a href="tel:+1${ME.t}">Call me</a><a href="mailto:${ME.e}?subject=${encodeURIComponent('The front page you made')}&body=${encodeURIComponent(msg)}">Email me</a></nav>
   <p>Sean Joudrie, ${ME.p}</p>
-  <small>${from.length ? `The ${list} came from your own pages online, just to show you how it could look. ` : ''}The ${from.length ? 'other ' : ''}details came from public listings and a few are my best guess, so tell me what’s wrong and I’ll fix it. If you’d rather not have this up, tell me and I’ll take it down.</small>
+  <small>${A.src ? A.src + ' ' : from.length ? `The ${list} came from your own pages online, just to show you how it could look. ` : ''}The ${from.length ? 'other ' : ''}details came from public listings and a few are my best guess, so tell me what’s wrong and I’ll fix it. If you’d rather not have this up, tell me and I’ll take it down.</small>
 </div></section>
 </body>
 </html>
