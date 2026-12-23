@@ -19,7 +19,7 @@ const start = async raw => {
   let D; try { D = await (await opened(key, 'data.bin')).json() } catch (e) { return e.name === 'OperationError' ? say('That link does not open this site. Ask for the newest one.', true) : say('The site did not load. Check your signal and reload.') }
   store.set('wm-key', raw); const [css, html, js] = D.app;
   const s = document.createElement('style'); s.textContent = css; document.head.append(s); document.body.innerHTML = html;
-  window.WM = { D, store, file: async i => (await opened(key, `files/${i}.bin`)).blob() };
+  window.WM = { D, store, file: async i => (await opened(key, `files/${i}.bin`)).blob(), photo: async i => (await opened(key, `photos/${i}.bin`)).blob() };
   const j = document.createElement('script'); j.textContent = js; document.body.append(j);
 };
 const take = s => (s.match(/k=([\w-]+)/) || s.match(/^\s*([\w-]{22})\s*$/) || [])[1];
