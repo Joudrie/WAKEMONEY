@@ -17,3 +17,5 @@ node tools/site.mjs build   # rebuilds docs/, then commit and push docs/
 ```
 
 Everything in `docs/` is public. `private/` is only a working folder and never gets committed.
+
+`node tools/score.mjs` gives every lead a score out of 100 and puts the best ones first. Run it after changing `private/calls.json`, then build the site. `tools/film/clip.js` films the 10 second clip of each front page.
