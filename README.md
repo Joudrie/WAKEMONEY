@@ -18,4 +18,4 @@ node tools/site.mjs build   # rebuilds docs/, then commit and push docs/
 
 Everything in `docs/` is public. `private/` is only a working folder and never gets committed.
 
-`node tools/score.mjs` gives every lead a score out of 100 and puts the best ones first. Run it after changing `private/calls.json`, then build the site. `tools/film/clip.js` films the 10 second clip of each front page.
+`node tools/columns.mjs` fills in the columns for every business and scores each one: how well they fit, not the odds they buy. Run it after changing `private/all.json`, `private/calls.json` or `private/facts.json`. Then `python3 tools/sheet.py` puts the same columns in the spreadsheet, then build the site. A new town needs the same three files with its own businesses. `tools/score.mjs` is the old, simpler score, so don’t run it. `tools/film/clip.js` films the 10 second clip of each front page.
