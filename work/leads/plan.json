@@ -1,8 +1,8 @@
 {
- "top": "TODO",
+ "top": "# Who to call\n**20 a day, Monday to Friday, starting Tuesday, January 5.** Same kind of business on the same day, so your words stay the same.\n\n- Go top to bottom. The times are already in order, and you're done by 2:30.\n- **✓** means we saw proof from the last 12 months that they're open. No ✓ means the listings agree but nothing recent turned up, so start with “Are you open today?”\n- A name after the phone is who to ask for. No name? Ask for the owner.\n- The words in quotes are what's wrong with their website. Check it on your phone while it rings.\n- *After that* is what to offer first.\n- Everybody here was looked up twice: open, right phone, no good website.\n- The price is the same for everybody. It's in the script.",
  "new": ["Peabody", "Medford", "Malden"],
  "off": ["2027-01-18"],
  "done": [],
- "who": [{"name": "Sean", "towns": ["Wakefield", "Saugus", "Stoneham", "Reading", "Melrose", "Lynnfield", "Woburn"], "fill": ["Peabody", "Medford", "Malden"], "max": 200, "per_day": 20, "start": "2027-01-05", "note": "20 a day, Monday to Friday."}],
- "next": "Peabody, Medford and Malden."
+ "who": [{"name": "Sean", "towns": ["Wakefield", "Saugus", "Stoneham", "Reading", "Melrose", "Lynnfield", "Woburn"], "fill": ["Peabody", "Medford", "Malden"], "max": 200, "per_day": 20, "start": "2027-01-05", "note": "Monday, January 18 is a holiday, so it's skipped."}],
+ "next": "Ready when the first 200 are done. These were looked up once, so check their website on your phone before you dial."
 }

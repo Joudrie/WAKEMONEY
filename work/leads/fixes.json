@@ -3,25 +3,28 @@
   "id": "Lyn-18",
   "name": "Chiampa Dance Center",
   "open": "probably",
-  "why": "Own website and directory listings agree; nothing dated 2026 found",
+  "why": "Own website and MapQuest agree; nothing dated 2026 found",
   "site": "old",
   "phone": "(781) 595-9423",
   "phone_ok": "site",
   "website": "http://www.chiampadance.com/",
   "ask_for": "",
   "stars": "",
-  "page": "",
-  "note": "Website does not fit a phone, still takes 2018-2019 registrations, and its menu pages give errors. Site puts the studio at Post Office Square, Salem Street.",
+  "page": "https://www.facebook.com/ChiampaDance",
+  "note": "Home page does not fit a phone. Classes, registration and tuition pages say under construction. Ask that they are running classes this season.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Your home page still says you're taking registrations for the 2018-2019 season, and your Classes page says under construction.",
+  "offer": "this year's class schedule and registration",
   "hours": "",
   "source": [
    "http://www.chiampadance.com/",
+   "http://www.chiampadance.com/classes.php",
+   "http://www.chiampadance.com/registration.php",
+   "https://www.mapquest.com/us/massachusetts/chiampa-dance-center-inc-357948850",
    "https://startpage.mapquest.com/us/massachusetts/chiampa-dance-center-357948850"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lyn-239",
@@ -361,6 +364,30 @@
   "looks": 1
  },
  {
+  "id": "Mal-1011",
+  "name": "Network Technology Academy Inc",
+  "open": "probably",
+  "why": "Own site loads with this address and phone; no dated 2026 proof seen, not searched",
+  "site": "fine",
+  "phone": "(781) 388-0026",
+  "phone_ok": "site",
+  "website": "https://networktechnologyacademy.org/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "They already have a website that loads and fits a phone.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://networktechnologyacademy.org/",
+   "https://networktechnologyacademy.org/contact/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-1395",
   "name": "Easytax",
   "open": "moved",
@@ -404,6 +431,30 @@
   "source": [
    "https://www.superpages.com/malden-ma/martial-arts-instruction",
    "https://www.superpages.com/malden-ma/bpp/lock-yard-480175642"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-2344",
+  "name": "Heavey-Quinn Academy of Irish Dance",
+  "open": "moved",
+  "why": "Own site, with 2026 dates, lists classes in Chelmsford and Natick only, none in Malden",
+  "site": "fine",
+  "phone": "(978) 250-9100",
+  "phone_ok": "site",
+  "website": "https://www.heaveyquinn.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/HeaveyQuinnIrishDance/",
+  "note": "Heavey Quinn has a good website and shows no Malden classes. Not a Malden lead.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.heaveyquinn.com/",
+   "https://www.heaveyquinn.com/classes"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -456,6 +507,31 @@
   "looks": 1
  },
  {
+  "id": "Med-264",
+  "name": "Hairspace Salon & Spa",
+  "open": "yes",
+  "why": "Google review shown on Birdeye as 3 weeks old (seen Dec 2026)",
+  "site": "page",
+  "phone": "(781) 888-4725",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "5.0 (70)",
+  "page": "",
+  "note": "Only a Vagaro booking page. hairspacesalon.com is a different salon in Easthampton.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only your Vagaro booking page.",
+  "offer": "your hair, skin and lash services with booking",
+  "hours": "Thu 8 AM - 8 PM (Vagaro page)",
+  "source": [
+   "https://www.vagaro.com/hairspace",
+   "https://reviews.birdeye.com/hairspace-salon-spa-169823460338524",
+   "https://www.fresha.com/lp/en/tt/women's-haircuts/in/us-boston/downtown-medford"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-268",
   "name": "Mind In Motion",
   "open": "probably",
@@ -475,6 +551,33 @@
   "source": [
    "https://mimpilates.com/",
    "http://www.mimpilates.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-275",
+  "name": "Dello Russo Funeral Service",
+  "open": "yes",
+  "why": "Obituaries linked on their own site list services for Dec 27 and 28, 2026 (seen Dec 24)",
+  "site": "old",
+  "phone": "(781) 396-9200",
+  "phone_ok": "site",
+  "website": "https://www.dellorusso.net/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Family funeral home in Medford, with a second home in Woburn. Their site is tiny on a phone and the footer says 2009.",
+  "skip": "",
+  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
+  "offer": "service times and obituaries easy on phones",
+  "hours": "",
+  "source": [
+   "https://www.dellorusso.net/",
+   "https://www.dellorusso.net/contact.htm",
+   "https://www.dellorusso.net/obituaries.htm",
+   "https://www.currentobituary.com/member/8",
+   "https://www.currentobituary.com/ShowObit.aspx?id=304521&member_id=8"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -505,6 +608,30 @@
   "looks": 1
  },
  {
+  "id": "Med-309",
+  "name": "Like a Boss Barber Shop",
+  "open": "yes",
+  "why": "Booksy reviews dated Dec 21, 2026",
+  "site": "page",
+  "phone": "(617) 294-4170",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "5.0 (426)",
+  "page": "https://www.instagram.com/likeaboss.barbershop_/",
+  "note": "Busy shop with a Booksy page and Instagram, no website of its own seen.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only your Booksy booking page.",
+  "offer": "haircut and beard prices with a booking button",
+  "hours": "Thu 9 AM - 8 PM (Booksy)",
+  "source": [
+   "https://booksy.com/en-us/115979_like-a-boss-barbershop_barber-shop_22276_medford",
+   "https://www.fresha.com/lp/en/tt/men's-haircuts/in/us-boston/downtown-medford"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-339",
   "name": "Icon RPM",
   "open": "probably",
@@ -524,6 +651,54 @@
   "source": [
    "https://www.iconrpm.com/",
    "https://www.iconbuyscars.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-385",
+  "name": "Le Grand Chic",
+  "open": "probably",
+  "why": "Own domain legrandchic.net registered March 2026; its page is up with the same phone as on record",
+  "site": "uc",
+  "phone": "(781) 395-9622",
+  "phone_ok": "site",
+  "website": "https://legrandchic.net/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Their site only shows a 'We'll Be Right Back' notice, so someone may be building it; ask. It looks like a tailor or alterations shop, not a remodeler. Reviews and closure were not searched.",
+  "skip": "",
+  "wrong": "I looked you up and legrandchic.net only says 'We'll Be Right Back.'",
+  "offer": "your alteration services and a call button",
+  "hours": "",
+  "source": [
+   "https://legrandchic.net/",
+   "https://rdap.verisign.com/net/v1/domain/legrandchic.net"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-403",
+  "name": "Lash Dreamer",
+  "open": "yes",
+  "why": "Google reviews shown on Birdeye as 4 weeks old (seen Dec 2026); own website says 2026",
+  "site": "fine",
+  "phone": "(857) 999-1299",
+  "phone_ok": "site",
+  "website": "https://lashdreamerlounge.com",
+  "ask_for": "",
+  "stars": "4.7 (242)",
+  "page": "",
+  "note": "Has a good website of its own that fits a phone, with online booking. Nothing to sell.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://lashdreamerlounge.com",
+   "https://reviews.birdeye.com/lash-dreamer-166953726083364"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -624,6 +799,31 @@
   "looks": 1
  },
  {
+  "id": "Med-656",
+  "name": "Hair Ties",
+  "open": "probably",
+  "why": "live booking page with hours and a matching listing; no dated 2026 proof seen",
+  "site": "page",
+  "phone": "(617) 470-1622",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "Melissa Kraus",
+  "stars": "",
+  "page": "",
+  "note": "One-stylist studio with a GlossGenius booking page. Closed Wednesdays and Fridays.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only your GlossGenius booking page.",
+  "offer": "your cut and color prices with booking",
+  "hours": "Thu 10 AM - 7 PM",
+  "source": [
+   "https://melissakraus.glossgenius.com/about",
+   "https://melissakraus.glossgenius.com/contact",
+   "https://www.fresha.com/lp/en/tt/children's-haircuts/in/us-boston/downtown-medford"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-716",
   "name": "Short And Schnell, Dmd",
   "open": "yes",
@@ -692,6 +892,103 @@
   "hours": "",
   "source": [
    "https://mapquest.com/us/massachusetts/medford-engineering-survey-303906012"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-893",
+  "name": "Wesleaf",
+  "open": "probably",
+  "why": "Own site is up with the Medford shop address and current store hours",
+  "site": "fine",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://www.wesleaf.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Plant boutique and design studio with a good site that fits a phone, so nothing to sell. The old wesleafdesignsanddecor.com address forwards to it.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.wesleaf.com/",
+   "http://www.wesleafdesignsanddecor.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-936",
+  "name": "Fleet Refrigeration & Air Conditioning",
+  "open": "moved",
+  "why": "Own site says originally Somerville, now operating out of Woburn; contact page gives a Woburn address (opened 2026-12-24)",
+  "site": "fine",
+  "phone": "(781) 393-0043",
+  "phone_ok": "site",
+  "website": "https://www.fleetrefrigeration.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/fleetrefrigeration",
+  "note": "Based in Woburn now, not Medford, and has a good website that fits a phone.",
+  "skip": "not in Medford, has a good website",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.fleetrefrigeration.com/",
+   "https://www.fleetrefrigeration.com/contact-us"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-942",
+  "name": "Daniel N. O'Rourke Insurance",
+  "open": "probably",
+  "why": "Own website up and BBB lists it at 429 High St with the same phone; no dated 2026 proof",
+  "site": "old",
+  "phone": "(781) 396-8244",
+  "phone_ok": "site",
+  "website": "http://orourkeinsurance.net/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Their site does not fit a phone screen and says copyright 2016. BBB also lists (781) 391-2975.",
+  "skip": "",
+  "wrong": "Your website is tiny on a phone, I had to pinch to read it, and the bottom still says 2016.",
+  "offer": "buttons for quotes, claims and certificates",
+  "hours": "",
+  "source": [
+   "http://orourkeinsurance.net/",
+   "https://www.bbb.org/search?find_country=USA&find_loc=Medford%2C+MA&find_text=O%27Rourke+Insurance"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-949",
+  "name": "Jairo Cutz",
+  "open": "unsure",
+  "why": "no trace under this name; 459 High St is now listed as Front Line of Fresh Barbershop",
+  "site": "ask",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://jairocutz1.square.site/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Front Line of Fresh Barbershop, with its own website, is at this address. The Square page on record would not open for us.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.flofbarbershop.com/",
+   "http://jairocutz1.square.site/",
+   "https://www.fresha.com/lp/en/tt/men's-haircuts/in/us-boston/downtown-medford"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -794,6 +1091,30 @@
   "looks": 1
  },
  {
+  "id": "Med-1140",
+  "name": "Donna DeCrescente Real Estate",
+  "open": "probably",
+  "why": "Her RE/MAX page shows a current Medford listing, seen Dec 24 2026; no dated review or post seen",
+  "site": "old",
+  "phone": "(617) 335-3226",
+  "phone_ok": "site",
+  "website": "http://www.donnahomesonline.com/",
+  "ask_for": "Donna DeCrescente",
+  "stars": "",
+  "page": "",
+  "note": "Her own address shows her RE/MAX page shrunk down on a phone. The page itself, donnad.remax.com, does fit a phone.",
+  "skip": "part of a bigger one",
+  "wrong": "Your address donnahomesonline.com shows up tiny on a phone, I had to pinch to read it.",
+  "offer": "your listings and reviews, readable on phones",
+  "hours": "",
+  "source": [
+   "http://www.donnahomesonline.com/",
+   "https://donnad.remax.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1152",
   "name": "Artworks",
   "open": "unsure",
@@ -820,6 +1141,31 @@
   "looks": 1
  },
  {
+  "id": "Med-1153",
+  "name": "The Men's Room",
+  "open": "yes",
+  "why": "Booksy page showing holiday hours for Dec 2026",
+  "site": "down",
+  "phone": "(781) 393-0010",
+  "phone_ok": "listed",
+  "website": "https://www.mensroommedford.com",
+  "ask_for": "Mike Novia",
+  "stars": "4.9 (55)",
+  "page": "https://www.instagram.com/the_mens_room_barbershops/",
+  "note": "Their Booksy page links to mensroommedford.com, and that address does not resolve.",
+  "skip": "",
+  "wrong": "Your Booksy page links to mensroommedford.com, and that website doesn't load.",
+  "offer": "prices, hours and a button to book",
+  "hours": "Closed Dec 24 (Booksy)",
+  "source": [
+   "https://booksy.com/en-us/960907_men-s-room-barbershop-medford-sq_barber-shop_22276_medford",
+   "https://www.mensroommedford.com",
+   "https://www.fresha.com/lp/en/tt/men's-haircuts/in/us-boston/downtown-medford"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1158",
   "name": "Lou's Custom Exhaust",
   "open": "probably",
@@ -838,6 +1184,79 @@
   "hours": "",
   "source": [
    "https://www.louscustomexhaust.com/locations"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1231",
+  "name": "Hair by Mirian Marques",
+  "open": "unsure",
+  "why": "live StyleSeat page with hours, but nothing dated and no second listing",
+  "site": "page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Books through StyleSeat, open Wed, Fri, Sat, suite 07. Phone on record not confirmed; another studio is listed at 151 Mystic Ave.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.styleseat.com/m/v/mirianmarques",
+   "https://www.fresha.com/lp/en/tt/women's-haircuts/in/us-boston/downtown-medford"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1282",
+  "name": "The Threading Place",
+  "open": "probably",
+  "why": "listed with the same address and phone; its website answered our script, but no dated 2026 proof seen",
+  "site": "ask",
+  "phone": "(781) 393-4504",
+  "phone_ok": "listed",
+  "website": "https://thethreadingplace.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Has its own website (a bot check stopped us viewing it) and several locations, including Malden and Walpole. One MapQuest page says 34 Riverside Ave, not 375.",
+  "skip": "chain",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.fresha.com/lp/en/bt/eyebrows-and-lashes/in/us-boston/downtown-medford",
+   "https://naicslist.com/company-profile/threading-place-inc-the-medford-ma-02155",
+   "https://www.mapquest.com/us/massachusetts/the-threading-place-262463284"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1301",
+  "name": "Eyebrows Threading Houses",
+  "open": "probably",
+  "why": "two listings agree on the address; nothing dated",
+  "site": "page",
+  "phone": "(617) 599-5006",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Only directory listings and an Instagram account on record. Listed as open seven days.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "threading and makeup prices with your hours",
+  "hours": "",
+  "source": [
+   "https://www.fresha.com/lp/en/tt/eyebrow-shaping/in/us-boston/downtown-medford",
+   "https://www.atly.com/location/EyebrowsThreadingHouse"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -912,6 +1331,76 @@
   "looks": 1
  },
  {
+  "id": "Med-1405",
+  "name": "David Tassinari",
+  "open": "yes",
+  "why": "Active MLS listings under his name, including 161 Park St Medford, seen Dec 24 2026",
+  "site": "old",
+  "phone": "(781) 475-3693",
+  "phone_ok": "site",
+  "website": "http://davetass.com/",
+  "ask_for": "David Tassinari",
+  "stars": "",
+  "page": "",
+  "note": "Agent with Century 21 North East. davetass.com opens an MLS agent page that is tiny on a phone.",
+  "skip": "part of a bigger one",
+  "wrong": "Your site davetass.com is tiny on a phone, I had to pinch to read it.",
+  "offer": "a clear button to ask your home's value",
+  "hours": "",
+  "source": [
+   "http://davetass.com/",
+   "https://idx.mlspin.com/MLS.IDX/Listings?agentId=BB302525"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1407",
+  "name": "Brian P Hansen",
+  "open": "probably",
+  "why": "His own site is up and set up for phones, with his number; no dated review or post seen",
+  "site": "fine",
+  "phone": "(978) 621-5488",
+  "phone_ok": "site",
+  "website": "https://www.brianphansen.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Has a current website of his own. Agent with Kadilak Realty Group. Nothing to sell here.",
+  "skip": "part of a bigger one",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.brianphansen.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1414",
+  "name": "Boston SEO Services Web Design",
+  "open": "unsure",
+  "why": "only an undated BBB listing",
+  "site": "none",
+  "phone": "(781) 521-8469",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "A web design and SEO company by its name, so it sells what Sean sells. Probably not worth a call.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.bbb.org/us/ma/medford/category/web-design"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1464",
   "name": "Wellness The Center For Muscular Therapy",
   "open": "unsure",
@@ -959,6 +1448,30 @@
   "looks": 1
  },
  {
+  "id": "Med-1502",
+  "name": "Luna Esthetics",
+  "open": "unsure",
+  "why": "booking page on record now goes to GlossGenius's home page; no other clear trace",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "The GlossGenius page on record is gone. Could not confirm the business or the phone.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://aneikavillaman.glossgenius.com/",
+   "https://startpage.mapquest.com/us/massachusetts/luna-esthetics-492810832"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1503",
   "name": "Ace of Wands",
   "open": "probably",
@@ -978,6 +1491,55 @@
   "source": [
    "https://aceofwands.glossgenius.com/",
    "https://www.fresha.com/lp/en/bt/waxing-salons/in/us-boston/medford"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1506",
+  "name": "The Glam Den",
+  "open": "probably",
+  "why": "live booking page with services, hours and phone; no dated 2026 proof seen",
+  "site": "page",
+  "phone": "(508) 816-4028",
+  "phone_ok": "site",
+  "website": "",
+  "ask_for": "Taylor Hancock",
+  "stars": "",
+  "page": "https://www.instagram.com/theglamden_/",
+  "note": "Color and hair studio in Sola Salons, studio 5. New color clients text first. Open Thursday to Saturday.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only your GlossGenius booking page.",
+  "offer": "photos of your color work, book a consultation",
+  "hours": "Thu 10:30 AM - 7:30 PM",
+  "source": [
+   "https://theglamden.glossgenius.com/about",
+   "https://theglamden.glossgenius.com/contact",
+   "https://www.atly.com/location/TheGlamDen"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1531",
+  "name": "Randy's Car Wash",
+  "open": "no",
+  "why": "a Prestige Car Wash is listed at 277 Middlesex Ave, with customer reviews dated Oct 2025",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Randy's name looks gone from this address. Prestige Car Wash (781-562-1622, also listed in Melrose) is there now; treat it as a different listing.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.checkbook.org/ma/medford/car-washes/prestige-car-wash/bou8q",
+   "https://www.checkbook.org/ma/melrose/car-washes/prestige-car-wash/uylju"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -1050,6 +1612,31 @@
   "looks": 1
  },
  {
+  "id": "Med-1614",
+  "name": "Hi Tow",
+  "open": "unsure",
+  "why": "only undated listings, and they disagree on where it is",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "One directory puts Hi Tow at 435 Riverside Ave, another at 181 McGrath Hwy in Somerville. Superior Auto Body is also listed at the Medford address.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://bbb.org/us/ma/medford/category/towing-company",
+   "https://www.cityof.com/ma/boston/hi-tow-396031",
+   "https://phoenix.aws.mapquest.com/us/massachusetts/superior-auto-body-211899"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1688",
   "name": "Structural Integrity Engineering Group",
   "open": "probably",
@@ -1070,6 +1657,53 @@
    "https://www.zoominfo.com/c/structural-integrity-engineering-group/368391877",
    "https://bbb.org/us/ma/medford/category/professional-engineer",
    "https://siegengineering.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1819",
+  "name": "Glenridge Health Care Center Partnership",
+  "open": "moved",
+  "why": "Federal nursing home list dated Nov 2026 shows RegalCare at Glen Ridge at 120 Murray St",
+  "site": "ask",
+  "phone": "(781) 391-0800",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Now a RegalCare chain nursing home under a different operator. The number on record is not the one listed for it.",
+  "skip": "chain",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://data.cms.gov/provider-data/api/1/datastore/query/4pq5-n9py/0?conditions[0][property]=citytown&conditions[0][value]=MEDFORD&conditions[1][property]=state&conditions[1][value]=MA"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-2371",
+  "name": "Winthrop House Senior Care",
+  "open": "yes",
+  "why": "ProPublica nursing home data as of November 2026 for this address",
+  "site": "ask",
+  "phone": "(781) 396-4400",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "This is Medford Rehabilitation and Nursing Center, a company-run nursing home. The harvard.edu address on record belongs to something else.",
+  "skip": "chain",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://projects.propublica.org/nursing-homes/homes/h-225339",
+   "https://www.carescout.com/nursing-homes/massachusetts/medford/medford-rehabilitation-and-nursing-center"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -1536,7 +2170,7 @@
   "id": "Mel-452",
   "name": "Karate Pro Dojo",
   "open": "yes",
-  "why": "Posts in 2026, latest 10/28/2026 (Black Belt Celebration, Victorian Fair demo)",
+  "why": "Posts dated 10/28/2026 on a directory page (2026 Black Belt Celebration)",
   "site": "old",
   "phone": "(781) 665-9865",
   "phone_ok": "listed",
@@ -1544,18 +2178,20 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Active school. Website has a basic mobile version dated 2013. Reviews and posts mention Sensei Kevin. Our earlier note said not a website buyer.",
+  "note": "Active school. The site does have a basic phone version, so it is a weaker pitch. Reviews mention Sensei Kevin. Our earlier note said not a website buyer.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Your website still says 2013 at the bottom, and on a phone the name at the top is white on white and hard to read.",
+  "offer": "class schedule and a trial class button",
   "hours": "",
   "source": [
    "https://www.karateprodojo.com/",
    "https://www.localgymsandfitness.com/US/Melrose/91696838689/Karate-Pro-Dojo",
+   "https://www.mapquest.com/us/massachusetts/karate-pro-dojo-215919",
+   "https://production.beakid.com/ma/melrose/karate-pro-dojo-address",
    "https://startpage.mapquest.com/us/massachusetts/karate-pro-dojo-215919"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-461",
@@ -1656,7 +2292,7 @@
   "id": "Mel-527",
   "name": "The Movement Mechanic Physical Therapy",
   "open": "probably",
-  "why": "Birdeye shows 51 Google reviews, the newest about 11 months old; listings agree on 22 Corey St",
+  "why": "Birdeye shows 51 Google reviews, the newest '11 months ago' as of Dec 2026",
   "site": "down",
   "phone": "(781) 775-7764",
   "phone_ok": "listed",
@@ -1664,19 +2300,20 @@
   "ask_for": "",
   "stars": "5.0 (51)",
   "page": "",
-  "note": "Website shows 'Squarespace - Website Expired' and the old Calendly booking link gives 404. Reviews call the therapist Jillian.",
+  "note": "Reviews call the therapist Jillian. The similar themovementmechanicpt.com is a different business in San Diego, so don't mention it.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I went to movementmechanicpt.com and it just says 'Website Expired'.",
+  "offer": "a button to book a PT visit",
   "hours": "",
   "source": [
    "https://movementmechanicpt.com",
    "https://reviews.birdeye.com/the-movement-mechanic-physical-therapy-168059520222543",
-   "https://www.cybo.com/US/melrose/physiotherapy",
-   "https://calendly.com/jillian-movementmechanicpt"
+   "https://calendly.com/jillian-movementmechanicpt",
+   "https://www.themovementmechanicpt.com/",
+   "https://www.cybo.com/US/melrose/physiotherapy"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-602",
@@ -1805,7 +2442,7 @@
   "id": "Mel-687",
   "name": "Greenwood & Sons",
   "open": "probably",
-  "why": "BBB profile (state contractor registration, in business since 1956) and MapQuest agree; no 2026 date seen",
+  "why": "BBB listing (in search) and MapQuest agree on 1 Washington St; no 2026 date seen",
   "site": "down",
   "phone": "(781) 665-1848",
   "phone_ok": "listed",
@@ -1813,18 +2450,20 @@
   "ask_for": "Barry Greenwood",
   "stars": "",
   "page": "",
-  "note": "Long-running family contractor. Old free website was shut down along with Webs.com; no newer one found.",
+  "note": "Long-running family contractor. Reviews mention driveway, excavation and sewer pipe work. greenwoodandsons.com is an unrelated UK mover.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Your old web address now goes to a VistaPrint page saying Webs.com has been shut down.",
+  "offer": "photos of your excavation and driveway jobs",
   "hours": "",
   "source": [
+   "https://greenwoodandsonsinconline.vpweb.com",
    "https://prod.bbb.org/us/ma/melrose/profile/general-contractor/greenwood-sons-inc-0021-14456",
+   "https://www.mapquest.com/us/massachusetts/greenwood-sons-216258",
    "https://phoenix.aws.mapquest.com/us/massachusetts/greenwood-sons-216258",
    "https://www.vistaprint.com/digital-marketing/webs-shutdown"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-852",
@@ -1946,6 +2585,29 @@
   "looks": 1
  },
  {
+  "id": "Pea-60",
+  "name": "Tanner City Auto School",
+  "open": "yes",
+  "why": "Own website shows prices effective January 12, 2026",
+  "site": "fine",
+  "phone": "(978) 532-0900",
+  "phone_ok": "site",
+  "website": "http://tannercityauto.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Website fits a phone and has class sign-up, though the footer says 2015. Its https address did not open for us.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://tannercityauto.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-100",
   "name": "D & H Construction Co., Inc.",
   "open": "yes",
@@ -1971,6 +2633,55 @@
   "looks": 1
  },
  {
+  "id": "Pea-105",
+  "name": "Mike's Custom Auto Body",
+  "open": "yes",
+  "why": "Google review on Birdeye dated November 17, 2026",
+  "site": "down",
+  "phone": "(978) 228-3205",
+  "phone_ok": "listed",
+  "website": "http://www.mikescustomautobody.com",
+  "ask_for": "",
+  "stars": "4.9 (44)",
+  "page": "",
+  "note": "Yellow Pages and Superpages agree on the number. Birdeye shows a different number, 977-7977, with another dead web address.",
+  "skip": "",
+  "wrong": "I looked you up and mikescustomautobody.com just says 'Site not found'.",
+  "offer": "photos of body work and estimate requests",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/peabody-ma/mip/mikes-custom-auto-body-465084783",
+   "https://www.superpages.com/peabody-ma/bpp/mikes-custom-auto-body-465084783",
+   "https://reviews.birdeye.com/mikes-custom-autobody-156053472044036",
+   "http://www.mikescustomautobody.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-117",
+  "name": "Peabody Pediatric Dentistry and Braces",
+  "open": "yes",
+  "why": "Their own website loads and carries a 2026 copyright",
+  "site": "fine",
+  "phone": "(978) 595-1455",
+  "phone_ok": "site",
+  "website": "https://www.pediatricdentistryandbraces.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Has a full, current website with online booking. Nothing to sell here.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.pediatricdentistryandbraces.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-130",
   "name": "D&R Auto Body",
   "open": "probably",
@@ -1991,6 +2702,30 @@
    "https://drautobodyshoppeabody.com",
    "https://reviews.birdeye.com/d-r-auto-body-repair-156052081364257",
    "https://startpage.mapquest.com/us/massachusetts/dr-auto-body-repair-136935"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-153",
+  "name": "Golf Lounge 18",
+  "open": "yes",
+  "why": "Current company website lists a Peabody location, seen Dec 2026",
+  "site": "fine",
+  "phone": "(978) 595-1835",
+  "phone_ok": "listed",
+  "website": "https://golflounge18.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "One location of a multi-state indoor golf chain.",
+  "skip": "chain",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://golflounge18.com/",
+   "https://teebly.io/indoor-golf/golf-lounge-18-peabody"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2097,6 +2832,58 @@
   "looks": 1
  },
  {
+  "id": "Pea-253",
+  "name": "Peterson's Automotive",
+  "open": "probably",
+  "why": "Yellow Pages, Birdeye and MapQuest agree; newest dated review seen is January 2025",
+  "site": "page",
+  "phone": "(978) 535-0741",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "4.8 (24)",
+  "page": "",
+  "note": "Body shop on Route 1 since 1978 per its listing text. The only page found is a directory-made one at localsearch.com that calls it a used car dealer.",
+  "skip": "",
+  "wrong": "I couldn't find your own website, just a listing page that files you under used car dealers.",
+  "offer": "collision repair work and estimate requests",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/peabody-ma/mip/petersons-automotive-inc-825161",
+   "https://reviews.birdeye.com/petersons-automotive-156052491092705",
+   "https://startpage.mapquest.com/us/massachusetts/petersons-automotive-inc-369494211",
+   "https://petersonsautomotiveinc.localsearch.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-260",
+  "name": "Boston Black Top",
+  "open": "probably",
+  "why": "Yellow Pages and BBB listings agree; nothing dated 2026",
+  "site": "down",
+  "phone": "(781) 324-1555",
+  "phone_ok": "listed",
+  "website": "https://www.bostonblacktop.net",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Paving, sealcoating and plowing. The website on their Yellow Pages listing does not exist. A second listing shows 101 Foster St and a one-page directory stub.",
+  "skip": "",
+  "wrong": "I looked you up and bostonblacktop.net, the website on your Yellow Pages listing, doesn't load.",
+  "offer": "driveway photos and a free estimate button",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/peabody-ma/boston-black-top",
+   "https://www.yellowpages.com/peabody-ma/mip/boston-black-top-507440019",
+   "https://bostonblacktop467777053.localsearch.com/",
+   "https://dns.google/resolve?name=bostonblacktop.net&type=A"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-290",
   "name": "Doggone Purr-Fect",
   "open": "probably",
@@ -2118,6 +2905,30 @@
    "https://www.loc8nearme.com/massachusetts/peabody/doggone-purr-fect/5531752/",
    "https://www.checkbook.org/ma/peabody/dog-groomers/doggone-purr-fect/t6le8",
    "http://doggonepurrfect1.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-335",
+  "name": "Maddy's Car Wash",
+  "open": "no",
+  "why": "Their own site, updated Dec 2026, says the Peabody location is closing for good",
+  "site": "fine",
+  "phone": "(978) 538-0074",
+  "phone_ok": "listed",
+  "website": "http://maddyscarwash.net/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Do not call. Their site says the Andover St wash is permanently closing and asks customers to use coupons by Jan 15 2027.",
+  "skip": "closing",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://maddyscarwash.net/",
+   "https://www.checkbook.org/ma/peabody/car-washes/maddy-s-car-wash/x48qa"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2195,6 +3006,31 @@
   "looks": 1
  },
  {
+  "id": "Pea-477",
+  "name": "Legacy Auto Sales and Repair",
+  "open": "unsure",
+  "why": "Only undated listings; other businesses are also listed at the same address",
+  "site": "none",
+  "phone": "(978) 532-5100",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Listed number differs from our record. The listing's website link goes to a Holyoke dealer, not this business.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/peabody-ma/used-car-dealers?re=yp",
+   "https://www.superpages.com/peabody-ma/used-car-dealers",
+   "https://www.superpages.com/peabody-ma/auto-repair-service"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-481",
   "name": "Babi’s Grooming",
   "open": "unsure",
@@ -2219,6 +3055,83 @@
   "looks": 1
  },
  {
+  "id": "Pea-486",
+  "name": "PK Motor Cars",
+  "open": "probably",
+  "why": "Superpages, Yellow Pages and Birdeye (68 reviews) agree on address; no 2026 dated proof; nothing says closed",
+  "site": "page",
+  "phone": "(978) 826-7403",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "4.2 (68)",
+  "page": "",
+  "note": "Used cars and repair. Only directory pages, including an automatic one-page profile. Listed hours disagree.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only directory pages.",
+  "offer": "your cars for sale, with photos and prices",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/peabody-ma/used-car-dealers?re=yp",
+   "https://www.superpages.com/peabody-ma/used-car-dealers",
+   "https://pkmotorcars.localsearch.com/",
+   "https://reviews.birdeye.com/pk-motor-cars-150300700"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-535",
+  "name": "USA Speedy Auto and Tire Center",
+  "open": "probably",
+  "why": "Own website is live with the same number and address; listings agree; no dated 2026 item seen",
+  "site": "fine",
+  "phone": "(978) 535-3855",
+  "phone_ok": "site",
+  "website": "https://usaspeedyauto.com/",
+  "ask_for": "",
+  "stars": "4.9 (103)",
+  "page": "",
+  "note": "Has a working site at usaspeedyauto.com. The old usaspeedy.com, still linked by some listings, now shows a gambling page; worth knowing, but not a website lead.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://usaspeedyauto.com/",
+   "https://usaspeedyauto.com/contact-us",
+   "https://usaspeedy.com/",
+   "https://startpage.mapquest.com/us/massachusetts/usa-speedy-auto-tire-center-136288"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-568",
+  "name": "K-1 Electric",
+  "open": "probably",
+  "why": "Angi and Expertise.com listings agree; nothing dated 2026 seen",
+  "site": "ask",
+  "phone": "(781) 316-4427",
+  "phone_ok": "listed",
+  "website": "http://www.k-1electric.com/",
+  "ask_for": "",
+  "stars": "4.5 (2)",
+  "page": "",
+  "note": "Their site shows a visitor check we didn't go past, so open it on a phone before calling. Stars are Google's as shown on Expertise.com.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.expertise.com/home-improvement/electricians/massachusetts/peabody",
+   "https://angi.com/companylist/us/ma/peabody/k-1-electric-reviews-5535895.htm",
+   "http://www.k-1electric.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-573",
   "name": "Sky Bodywork",
   "open": "unsure",
@@ -2237,6 +3150,30 @@
   "hours": "",
   "source": [
    "http://skybodywork.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-591",
+  "name": "Foster Street Motors",
+  "open": "unsure",
+  "why": "No listing found under this name; the address is listed for other businesses",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "No trace under this name.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/peabody-ma/used-car-dealers?re=yp",
+   "https://www.superpages.com/peabody-ma/used-car-dealers"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2290,6 +3227,78 @@
   "looks": 1
  },
  {
+  "id": "Pea-669",
+  "name": "Seawitch Lobster Co & Fish Market",
+  "open": "unsure",
+  "why": "Only undated listings; newest dated mention found is a 2018 blog post saying it had reopened",
+  "site": "page",
+  "phone": "(978) 717-5058",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "http://www.facebook.com/seawitch-restaurant-and-lobster-co-304288913800329/",
+  "note": "A seafood market and restaurant, not a design firm. A menu listing gives a different number from our record.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://places.singleplatform.com/sea-witch-restaurant--lobster-co/menu",
+   "https://bostonrestaurants.blogspot.com/2018/11/seagrilz-and-north-shore-lobster-in.html",
+   "https://opentable.com/r/seawitch-lobster-co-fish-market-peabody"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-685",
+  "name": "Luis Custom Exhaust",
+  "open": "unsure",
+  "why": "No listing for this name; 20 Wallis St is listed to another auto shop",
+  "site": "page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/698889223312141",
+  "note": "Could not find this business. Superpages lists 20 Wallis St as Brothers Auto Repair.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.superpages.com/peabody-ma/auto-repair-service"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-691",
+  "name": "SV Engineering & Performance",
+  "open": "unsure",
+  "why": "One Yellow Pages listing and no dated sign of life; old domain no longer resolves",
+  "site": "down",
+  "phone": "(978) 278-3559",
+  "phone_ok": "listed",
+  "website": "http://www.sv-eng-perf.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Listed at 241 C Newbury St as engine rebuilding. Nothing recent found.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/danvers-ma/engine-rebuilding-exchange",
+   "http://www.sv-eng-perf.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-702",
   "name": "Vontzalides Law Offices - Nick Vontzalides, Estate Law and Elder Planning",
   "open": "unsure",
@@ -2310,6 +3319,31 @@
    "https://www.npvlaw.com/",
    "https://startpage.mapquest.com/us/massachusetts/vontzalides-law-offices-387997069",
    "https://about.me/nvontzalides"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-745",
+  "name": "St. Ann's Preschool",
+  "open": "probably",
+  "why": "Several childcare directory listings agree, with nothing against it",
+  "site": "page",
+  "phone": "(978) 532-3329",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Church-linked preschool. We found only directory pages. The parish may have its own page about it, which we could not check.",
+  "skip": "",
+  "wrong": "I couldn't find a website for the preschool, only directory listings.",
+  "offer": "ages, hours and how to enroll",
+  "hours": "",
+  "source": [
+   "https://daycarescan.com/daycare/ma/peabody/st-anns-preschool",
+   "https://winnie.com/place/st-anns-preschool-peabody-2",
+   "https://www.carelulu.com/childcare-in-peabody-ma-01960/st-anns-preschool/68651"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2380,6 +3414,29 @@
    "https://practicefinder.newpatientsinc.com/dental/dr-john-pavlo-dmd-peabody-ma/",
    "https://pavloorthodontics.com/",
    "https://pavlo-orthodontics.patientrewardshub.com/about/practice"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-778",
+  "name": "Agh Realty Group, Inc-sba Small 7a Term",
+  "open": "unsure",
+  "why": "No trace of a business by this name",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Nothing found. The name looks like it came from a loan record, and there is no phone.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.loopnet.com/property/515-lowell-st-peabody-ma-01960/25009-002099493"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2479,6 +3536,31 @@
   "looks": 1
  },
  {
+  "id": "Pea-836",
+  "name": "Hiam Elias, Dmd, Pc D/b/a North Shore Dental",
+  "open": "probably",
+  "why": "Own website live; federal provider and directory listings agree on the suite",
+  "site": "fine",
+  "phone": "(978) 532-0088",
+  "phone_ok": "site",
+  "website": "https://northshoredentalcenter.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Trades as North Shore Dental Center, Suite 302. It has a good website that fits a phone.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://northshoredentalcenter.com/",
+   "https://my.officite.com/0021610/staff",
+   "https://doctor.webmd.com/practice/hiam-elias-dmd-pc-1fd2da5b-8964-4306-89cc-e45c394fb16b"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-840",
   "name": "Law Offices Of Evans & E",
   "open": "probably",
@@ -2554,6 +3636,31 @@
   "looks": 1
  },
  {
+  "id": "Pea-857",
+  "name": "Eastern Land Survey Associates Inc",
+  "open": "probably",
+  "why": "BBB and Superpages listings agree on the address (undated); nothing says closed",
+  "site": "page",
+  "phone": "(978) 531-8121",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Land surveyor. Only directory listings and an automatic one-page directory profile.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "a form to request a property survey",
+  "hours": "",
+  "source": [
+   "https://www.superpages.com/peabody-ma/land-surveyors",
+   "https://easternlandsurveyassocinc.localsearch.com/",
+   "https://prod.bbb.org/us/ma/peabody/category/land-surveyor"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-873",
   "name": "Arthritis Associates, Inc.",
   "open": "probably",
@@ -2603,6 +3710,56 @@
   "looks": 1
  },
  {
+  "id": "Pea-883",
+  "name": "New England Engine & Machine",
+  "open": "probably",
+  "why": "Yellow Pages, MapQuest and ZoomInfo agree on name, address and number; no dated 2026 item",
+  "site": "ask",
+  "phone": "(978) 531-9663",
+  "phone_ok": "listed",
+  "website": "https://www.newenglandengineandmachine.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "newenglandengineandmachine.com is their listed site but it stopped at a bot check, so check it on a phone before calling.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/peabody-ma/mip/new-england-engine-and-machine-inc-13744915",
+   "https://phoenix.aws.mapquest.com/us/massachusetts/new-england-engine-machine-137023",
+   "https://www.newenglandengineandmachine.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-896",
+  "name": "Atlantic Dental Investments, Llc",
+  "open": "yes",
+  "why": "Google review shown on Birdeye dated Dec 23 2026",
+  "site": "down",
+  "phone": "(978) 587-3330",
+  "phone_ok": "listed",
+  "website": "https://atlanticdentalclinic.com",
+  "ask_for": "",
+  "stars": "3.9 (8)",
+  "page": "",
+  "note": "Trades as Atlantic Dental Clinic, 150 Main St Suite 6B. The web address its listing gives lands on a page that calls itself unofficial.",
+  "skip": "",
+  "wrong": "I looked you up and atlanticdentalclinic.com goes to a page that says it's an unofficial website.",
+  "offer": "a new patient appointment request form",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/atlantic-dental-clinic-155339511260924",
+   "https://practicefinder.newpatientsinc.com/dental/atlantic-dental-peabody-ma/",
+   "https://atlanticdentalclinic.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-906",
   "name": "James Marconi",
   "open": "unsure",
@@ -2620,6 +3777,54 @@
   "offer": "",
   "hours": "",
   "source": [],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-909",
+  "name": "Luis Auto Body",
+  "open": "probably",
+  "why": "Superpages lists it with this phone and a 2022 insurer list has it at 15 Spring St; nothing dated 2026 seen",
+  "site": "down",
+  "phone": "(978) 532-2382",
+  "phone_ok": "listed",
+  "website": "https://www.luisautobody.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Body shop at 15 Spring St. The website on its listing, luisautobody.com, shows a server error page. Other auto businesses are also listed at this address.",
+  "skip": "",
+  "wrong": "I looked you up and luisautobody.com shows an error page.",
+  "offer": "collision repair services and an estimate request",
+  "hours": "",
+  "source": [
+   "https://www.superpages.com/peabody-ma/auto-repair-service",
+   "https://eic.electricinsurance.com/sites/default/files/2022-09/Auto_Repair_Facilities_in_Essex_County_9-2022.pdf",
+   "http://luisautobody.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-911",
+  "name": "Civil Environmental Consultants, Llc",
+  "open": "unsure",
+  "why": "One undated BBB listing only",
+  "site": "none",
+  "phone": "(978) 531-1191",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Only a BBB listing. Not the large firm CEC at Corporation Way.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://bbb.org/us/ma/peabody/category/environmental-consulting"
+  ],
   "date": "2026-12-24",
   "looks": 1
  },
@@ -2642,6 +3847,31 @@
   "hours": "",
   "source": [
    "https://bbb.org/us/ma/peabody/category/locksmith"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-929",
+  "name": "Boston Chimney & Tower Company, LLC",
+  "open": "probably",
+  "why": "Trade directory listings agree; nothing dated 2026",
+  "site": "down",
+  "phone": "(978) 531-6006",
+  "phone_ok": "listed",
+  "website": "http://www.bostonchimney.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Industrial and commercial chimney work. Their old web address now goes to a domain-for-sale page. No newer site found.",
+  "skip": "",
+  "wrong": "I looked you up and bostonchimney.com goes to a page selling the web address.",
+  "offer": "photos of your chimney and tower jobs",
+  "hours": "",
+  "source": [
+   "http://www.bostonchimney.com/",
+   "https://governmentbidders.com/government-bidders/contractor-5487398-BOSTON-CHIMNEY-TOWE.htm",
+   "https://www.thebluebook.com/iProView/417630/boston-chimney-tower-co-llc/subcontractors/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2690,6 +3920,29 @@
   "source": [
    "https://linktr.ee/NxmadicInk",
    "https://www.nxmadicink.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-955",
+  "name": "Windham Accounting Group",
+  "open": "unsure",
+  "why": "No listing found; the newest post in their site's sitemap is from April 2024",
+  "site": "ask",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://windhamaccountinggroup.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Their site shows a bot check, so it was not viewed. Phone not confirmed anywhere.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://windhamaccountinggroup.com/post-sitemap.xml"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2795,6 +4048,54 @@
   "looks": 1
  },
  {
+  "id": "Pea-996",
+  "name": "Happy Days Daycare",
+  "open": "unsure",
+  "why": "No listing found for this daycare",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "No trace found, and the number is not confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.care.com/family-day-care/peabody-ma"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1014",
+  "name": "Melo's Construction",
+  "open": "probably",
+  "why": "RoofVista page updated June 2026 shows it as operating; Superpages and Angi list it too",
+  "site": "down",
+  "phone": "(978) 375-1958",
+  "phone_ok": "listed",
+  "website": "https://melosconstruction.com",
+  "ask_for": "",
+  "stars": "4.5 (21)",
+  "page": "",
+  "note": "Roofing contractor. melosconstruction.com does not resolve. The listing number differs from our record.",
+  "skip": "",
+  "wrong": "Your listing points to melosconstruction.com, and that address doesn't load.",
+  "offer": "photos of your roofing jobs",
+  "hours": "",
+  "source": [
+   "https://roofvista.com/directory/ma/melos-construction",
+   "https://www.superpages.com/peabody-ma/roofing-contractors",
+   "https://angi.com/companylist/us/ma/peabody/melo%27s-construction-llc-reviews-3534759.htm"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1016",
   "name": "Aqua Van Solutions LLC",
   "open": "unsure",
@@ -2839,6 +4140,30 @@
    "https://www.superpages.com/search?search_terms=Manley+Construction&geo_location_terms=Peabody%2C+MA",
    "https://reviews.birdeye.com/manley-construction-542906080",
    "https://manley-construction.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1020",
+  "name": "Creative Kids Inc",
+  "open": "probably",
+  "why": "Several child care directories agree on address and phone; nothing dated 2026",
+  "site": "page",
+  "phone": "(978) 535-3383",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "This is a child care center, not a remodeler. Only directory listings were found.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only child care directory listings.",
+  "offer": "ages, hours and a tour request form",
+  "hours": "",
+  "source": [
+   "https://childcarecenter.us/provider_detail/creative_kids_child_care_inc_peabody_ma",
+   "https://winnie.com/place/creative-kids-inc-peabody"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2913,6 +4238,78 @@
   "source": [
    "https://oasisshowerdoors.com/",
    "https://oasisshowerdoors.com/locations/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1087",
+  "name": "Turnpike Car Wash",
+  "open": "probably",
+  "why": "Several listings agree; nothing dated 2026 seen",
+  "site": "ask",
+  "phone": "(978) 535-3348",
+  "phone_ok": "listed",
+  "website": "http://www.turnpikecarwash.com/",
+  "ask_for": "",
+  "stars": "4.5 (692)",
+  "page": "",
+  "note": "Call 978-535-3348, the number two listings give. supercleancars.com forwards to turnpikecarwash.com, which shows a bot check, so the site could not be judged.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/turnpike-car-wash-156057148999349",
+   "https://www.checkbook.org/ma/peabody/car-washes/turnpike-car-wash/og01m",
+   "http://www.supercleancars.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1094",
+  "name": "Green Harvest Hydroponics",
+  "open": "yes",
+  "why": "Own store website says 2026, with hours and current deals",
+  "site": "fine",
+  "phone": "(978) 278-5898",
+  "phone_ok": "site",
+  "website": "https://ghhydro.com/",
+  "ask_for": "",
+  "stars": "4.8 (222)",
+  "page": "",
+  "note": "Modern online store at ghhydro.com. Nothing to sell here. It is a grow supply shop, not a remodeler.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://ghhydro.com/",
+   "https://ghhydro.com/pages/contact"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1095",
+  "name": "Desi's Used Cars",
+  "open": "unsure",
+  "why": "Only an undated map listing, with reviews from 2009 to 2020",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Nothing recent found and the phone could not be confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://startpage.mapquest.com/us/massachusetts/desis-used-cars-361680489"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3039,6 +4436,50 @@
   "looks": 1
  },
  {
+  "id": "Pea-1137",
+  "name": "Rejuven-ice Llc",
+  "open": "unsure",
+  "why": "No trace under this name in one search",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Nothing found for this name at 194 Newbury St.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1140",
+  "name": "Right Choice Auto Glass",
+  "open": "unsure",
+  "why": "No listing found for this name at this address",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Nothing found locally. rightchoiceautoglass.com is a different company in Colorado.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://rightchoiceautoglass.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1167",
   "name": "Johns Home Improvement",
   "open": "unsure",
@@ -3108,6 +4549,30 @@
   "looks": 1
  },
  {
+  "id": "Pea-1180",
+  "name": "Pbs Sports Apparel",
+  "open": "yes",
+  "why": "Their website carries a 2026 copyright and gives this address and phone",
+  "site": "fine",
+  "phone": "(978) 538-0118",
+  "phone_ok": "site",
+  "website": "https://pbssports.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Now goes by PBS Apparel Company and has a current website that fits a phone. Nothing to sell here.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://pbssports.com/",
+   "https://pbssports.com/contact/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1213",
   "name": "Maurizio Salon & Day Spa",
   "open": "probably",
@@ -3156,6 +4621,30 @@
   "looks": 1
  },
  {
+  "id": "Pea-1227",
+  "name": "A 1 Scrap",
+  "open": "unsure",
+  "why": "Only Yellow Pages and its own generated page; nothing dated",
+  "site": "page",
+  "phone": "(857) 361-2470",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "The only page is a directory-made one at localsearch.com. Call only if other leads run out.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/peabody-ma/mip/a-1-scrap-564881547",
+   "https://a1scrap.localsearch.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1229",
   "name": "Just A Number Fitness",
   "open": "unsure",
@@ -3199,6 +4688,102 @@
    "https://www.standardclosing.com/",
    "https://itemlive.com/2021/11/07/two-north-shore-law-firms-merge-into-peabody-office/",
    "https://www.citybiz.co/article/165224/standard-title-escrow-and-stelman-law-announce-merger/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1257",
+  "name": "The Children's Ark Center",
+  "open": "unsure",
+  "why": "One childcare listing with license number, last updated Oct 2025",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Only one directory listing, suite 307. The number is not confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://winnie.com/place/the-childrens-ark-center-peabody"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1264",
+  "name": "Embody Balance Yoga & Massage",
+  "open": "moved",
+  "why": "MassageBook page shows Reading MA 01867, booking openings Dec 28, 2026",
+  "site": "down",
+  "phone": "(978) 801-1008",
+  "phone_ok": "listed",
+  "website": "http://www.embody-balance.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Now listed at 22 Woburn St, Reading. The old web address shows only the host's default page.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.massagebook.com/therapists/EmbodyBalanceMA",
+   "http://www.embody-balance.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1281",
+  "name": "North Shore Accounting Services",
+  "open": "moved",
+  "why": "Founder's bio on tostrategicadvisory.com (seen Dec 2026) says they owned North Shore Accounting Services before co-founding T&O Strategic Advisory; ns-accounting.com now redirects there",
+  "site": "fine",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://www.tostrategicadvisory.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/northshorecpa2020",
+  "note": "Now part of T&O Strategic Advisory, which has a good website. No phone seen on it.",
+  "skip": "merged into another business",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://linktr.ee/northshorecpa",
+   "https://www.tostrategicadvisory.com/",
+   "https://www.tostrategicadvisory.com/meet"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1286",
+  "name": "Riverside Engineering",
+  "open": "probably",
+  "why": "Contractor directory and BBB listings agree on name and address (undated); nothing says closed",
+  "site": "none",
+  "phone": "(978) 531-1556",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Riverside Engineering Co Inc is a machine shop making precision parts, not a design or civil engineering firm.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only business directory listings.",
+  "offer": "photos of the parts you can machine",
+  "hours": "",
+  "source": [
+   "https://governmentbidders.com/government_bidders/contractor-5742551-RIVERSIDE-ENGINEERIN.htm",
+   "https://bbb.org/us/ma/peabody/category/engineering"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3351,6 +4936,29 @@
   "looks": 1
  },
  {
+  "id": "Pea-1412",
+  "name": "ALB Realty",
+  "open": "unsure",
+  "why": "No listing found for the business; only property records for the building",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Nothing found under this name. Phone on record is not confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.loopnet.com/property/484-lowell-st-peabody-ma-01960/25009-048098"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1420",
   "name": "Law Office Of J.a. Cambece",
   "open": "unsure",
@@ -3372,6 +4980,30 @@
    "https://about.me/cambecelaw",
    "https://Kalicube.pro/entity/person/us/peabody-massachusetts/james-a-cambece",
    "https://prod.bbb.org/us/ma/peabody/profile/collections-agencies/law-office-of-ja-cambece-0021-74395"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1436",
+  "name": "Ivelisse Medina",
+  "open": "probably",
+  "why": "Century 21, Zillow and RateMyAgent profiles; no date checked",
+  "site": "page",
+  "phone": "(978) 430-3009",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "A Century 21 agent, not a separate business. Profiles disagree on which office they belong to.",
+  "skip": "part of a bigger one",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://homesforsale.century21.com/real-estate-agent/profile/ivelisse-medina-P25338185?rvs=12",
+   "https://www.zillow.com/profile/Ivy%20Medina"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3450,6 +5082,54 @@
   "looks": 1
  },
  {
+  "id": "Pea-1475",
+  "name": "Pools Unlimited",
+  "open": "unsure",
+  "why": "Directory listings give the phone, but reviews are from 2020-2021 and one listing shows it closed",
+  "site": "ask",
+  "phone": "(978) 535-4050",
+  "phone_ok": "listed",
+  "website": "http://www.poolsunlimited.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "poolsunlimited.com may be their site, but it would not load for us. Try it on a phone and check they are still operating before calling.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.checkbook.org/ma/peabody/swimming-pool-services/pools-unlimited/kt3of",
+   "https://startpage.mapquest.com/us/massachusetts/pools-unlimited-406521430",
+   "http://poolsunlimited.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1481",
+  "name": "Saul Sanchez",
+  "open": "unsure",
+  "why": "No listing found; the web address on record shows only a hosting default page",
+  "site": "down",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.saulsanchez.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "The address shows a blank server page. No sign found that this agent is active, and the phone is not confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://www.saulsanchez.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1503",
   "name": "Doroci Electrical Services",
   "open": "probably",
@@ -3470,6 +5150,29 @@
    "https://www.superpages.com/peabody-ma/bpp/doroci-electrical-service-469421469",
    "https://phoenix.aws.mapquest.com/us/massachusetts/doroci-electrical-services-353276924",
    "https://www.dorocielectric.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1504",
+  "name": "Universal Defense Training, LLC",
+  "open": "unsure",
+  "why": "Only a BBB directory listing, undated",
+  "site": "none",
+  "phone": "(888) 711-5500",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Only a BBB listing with a toll-free number. Unclear whether it has a local studio.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://prod.bbb.org/us/ma/rowley/category/self-defense"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3546,6 +5249,29 @@
   "looks": 1
  },
  {
+  "id": "Pea-1552",
+  "name": "Fresh Scape",
+  "open": "unsure",
+  "why": "No listing found",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Nothing found under this name. Phone not confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://bbb.org/us/ma/peabody/category/landscape-contractors"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1554",
   "name": "R.N.B. Auto Works",
   "open": "probably",
@@ -3571,6 +5297,29 @@
   "looks": 1
  },
  {
+  "id": "Pea-1555",
+  "name": "Costa's General Contractor Services",
+  "open": "unsure",
+  "why": "No listing found",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Nothing found under this name. Phone not confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://bbb.org/us/ma/peabody/category/general-contractor"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1664",
   "name": "Four Seasons Pet Resorts",
   "open": "probably",
@@ -3591,6 +5340,30 @@
    "https://www.superpages.com/peabody-ma/bpp/four-seasons-pet-resort-11784475",
    "https://www.checkbook.org/ma/peabody/pet-sitters/four-seasons-pet-resort/y5q0c",
    "http://www.fourseasonpets.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1669",
+  "name": "Szczechowicz Karen P MD",
+  "open": "probably",
+  "why": "Federal provider record updated Jul 2026 and a directory listing agree on address and phone",
+  "site": "page",
+  "phone": "(978) 538-3131",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/161779173841476",
+  "note": "Pediatrician, Suite 306. No website found. Could belong to a larger group, so ask. The Facebook address on record needs a login and was not opened.",
+  "skip": "",
+  "wrong": "I looked you up and couldn't find a website for your practice, only directory listings.",
+  "offer": "office hours and new patient information",
+  "hours": "",
+  "source": [
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&last_name=Szczechowicz&state=MA",
+   "https://disabilityinfo.org/physicians/szczechowicz-karen-p"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3645,6 +5418,53 @@
   "looks": 1
  },
  {
+  "id": "Pea-1690",
+  "name": "Kimber Fitness",
+  "open": "unsure",
+  "why": "No dated sign of life; a BBB listing gives a different address, 194 Newbury St",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Hardly any trace. BBB may show it at 194 Newbury St.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://bbb.org/us/ma/peabody/category/fitness-center"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1691",
+  "name": "Blood Sweat and Tears Jiu-Jitsu",
+  "open": "probably",
+  "why": "Own website is live with programs and prices; directory listings agree on the address",
+  "site": "fine",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://www.bloodsweattearsjiujitsu.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Has a working website that fits a phone. No phone number seen on it or in listings we opened.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.bloodsweattearsjiujitsu.com/",
+   "https://www.atly.com/location/Blood-Sweat-and-Tears-Jiu-Jitsu"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1692",
   "name": "Wb Roberts Landscape Construction Inc",
   "open": "probably",
@@ -3689,6 +5509,31 @@
    "https://www.americanchimneysweepsinc.com/",
    "https://phoenix.aws.mapquest.com/us/massachusetts/american-chimney-sweeps-136479",
    "https://www.checkbook.org/ma/peabody/chimney-sweeps/american-chimney-sweeps/vz2yw"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1699",
+  "name": "Turn Key Auto Repair",
+  "open": "probably",
+  "why": "Superpages, SureCritic and RepairPal list it at 20 Willard St; nothing dated 2026 seen",
+  "site": "down",
+  "phone": "(978) 880-1919",
+  "phone_ok": "listed",
+  "website": "https://turnkeyauto.repair",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Their address turnkeyauto.repair now says the site was deleted by its owner.",
+  "skip": "",
+  "wrong": "I looked you up and turnkeyauto.repair says the site has been deleted.",
+  "offer": "services list and a button to book repairs",
+  "hours": "",
+  "source": [
+   "https://turnkeyauto.repair",
+   "https://turnkeyautorepairma.localsearch.com",
+   "https://www.superpages.com/peabody-ma/auto-repair-service?page=2"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3742,6 +5587,29 @@
   "looks": 1
  },
  {
+  "id": "Pea-1714",
+  "name": "Esquire Apartments LP",
+  "open": "unsure",
+  "why": "No listing found under this name; nearby apartment listings use other names",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Nothing found for Esquire Apartments. An apartment owner, not a likely agent lead. Phone not confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.apartments.com/terrace-gardens-peabody-ma/c86bg3f"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1716",
   "name": "Phil's Towing & Recovery Services",
   "open": "unsure",
@@ -3763,6 +5631,29 @@
    "https://uscarjunker.com/jy-31406-phil-s-towing-recovery-services-peabody",
    "https://safety.datatruck.io/carrier/360945",
    "https://www.yellowpages.com/peabody-ma/towing"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1721",
+  "name": "Business Card Designs By Tom Bennett",
+  "open": "unsure",
+  "why": "Only one undated BBB listing",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Phone not confirmed and no website found.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://bbb.org/us/ma/danvers/category/graphic-designer"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3791,6 +5682,57 @@
   "looks": 1
  },
  {
+  "id": "Pea-1726",
+  "name": "Steven C Papuchis Lic. Electrician",
+  "open": "probably",
+  "why": "Own Facebook page plus Angi and HomeAdvisor listings agree; newest post seen on the page is from 2020",
+  "site": "down",
+  "phone": "(978) 815-4625",
+  "phone_ok": "site",
+  "website": "https://scpelectrician.com/",
+  "ask_for": "Steven Papuchis",
+  "stars": "4.89 (172)",
+  "page": "https://www.facebook.com/p/Steven-C-Papuchis-Licensed-Electrician-100064050099618/",
+  "note": "His web address shows 'Site not found'. Nothing dated 2026 was seen, so check they're still taking work. The star rating is from Angi.",
+  "skip": "",
+  "wrong": "I looked you up and scpelectrician.com just says 'Site not found'.",
+  "offer": "photos of your panel and repair work",
+  "hours": "",
+  "source": [
+   "https://www.facebook.com/p/Steven-C-Papuchis-Licensed-Electrician-100064050099618/",
+   "https://scpelectrician.com/",
+   "https://angi.com/companylist/us/ma/peabody/electrical.htm",
+   "https://www.homeadvisor.com/c.Electrical.Peabody.MA.-12026.html"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1732",
+  "name": "Miss Diane's Family Day Care",
+  "open": "probably",
+  "why": "Several childcare directory listings agree, with nothing against it",
+  "site": "page",
+  "phone": "(978) 538-0154",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Home daycare. Only directory pages found. One directory says its license status is unknown.",
+  "skip": "",
+  "wrong": "I couldn't find a website for your daycare, only directory listings.",
+  "offer": "ages, hours and openings for parents",
+  "hours": "",
+  "source": [
+   "https://beakid.com/ma/peabody/miss-diane-s-family-day-care-address",
+   "https://www.carelulu.com/childcare-in-peabody-ma-01960/dianes-family-daycare-peabody/536532",
+   "https://winnie.com/place/miss-dianes-family-child-care-center-peabody"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1749",
   "name": "Peabody Locksmith",
   "open": "unsure",
@@ -3811,6 +5753,54 @@
    "https://www.peabodylocksmith.org/",
    "https://www.peabody-locksmith.com/",
    "https://www.superpages.com/peabody-ma/locks-locksmiths"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1750",
+  "name": "Larry Leavitt's Fitness and Self",
+  "open": "unsure",
+  "why": "Newest item found is a 2018 review",
+  "site": "down",
+  "phone": "(978) 532-8106",
+  "phone_ok": "listed",
+  "website": "http://larryleavitt.webs.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Old web address is gone. Nothing recent found.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.checkbook.org/ma/peabody/martial-arts-instructors/larry-leavitt-s-fitness-and-self-defense/5cmod"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1767",
+  "name": "Prestige Peabody Car Wash",
+  "open": "probably",
+  "why": "Prestige's own location page lists 27 Central St with daily hours",
+  "site": "fine",
+  "phone": "(978) 532-1240",
+  "phone_ok": "listed",
+  "website": "https://prestigewash.com/wash-locations/peabody/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Now a Prestige Car Wash & Gas location, a chain. The number is listed under the older name Peabody Car Wash.",
+  "skip": "chain",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://prestigewash.com/wash-locations/peabody/",
+   "https://www.einpresswire.com/article/650215505/prestige-car-wash-malden-grand-opening-offers-family-fun-and-free-washes-with-5-cash-bonus",
+   "https://www.yellowpages.com/peabody-ma/mip/peabody-car-wash-11322409"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3887,6 +5877,53 @@
   "looks": 1
  },
  {
+  "id": "Pea-1796",
+  "name": "D & D Auto Sales & Repair Corp",
+  "open": "yes",
+  "why": "Their own website is marked 2026",
+  "site": "fine",
+  "phone": "(351) 218-2406",
+  "phone_ok": "site",
+  "website": "https://ddautosale.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Has a working website that fits a phone, with this address and number.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://ddautosale.com/",
+   "https://ddautosale.com/contato/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1800",
+  "name": "Walnut St. Auto Sales",
+  "open": "unsure",
+  "why": "No listing found under this name; other businesses are listed at 55 Walnut St",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "No trace under this name.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.superpages.com/peabody-ma/used-car-dealers"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1802",
   "name": "Boston Granite Countertops",
   "open": "unsure",
@@ -3905,6 +5942,53 @@
   "hours": "",
   "source": [
    "https://www.houzz.com/professionals/custom-countertops/south-peabody-ma-us-probr0-bo~t_33909~r_4951473"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1804",
+  "name": "Lofa Auto Body",
+  "open": "yes",
+  "why": "Google reviews shown on Birdeye dated up to Nov 8 2026",
+  "site": "page",
+  "phone": "(781) 244-7691",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "4.5 (15)",
+  "page": "https://www.facebook.com/1930696083902437",
+  "note": "Body shop at 55R Walnut St. No website found. The Facebook address on record was not opened.",
+  "skip": "",
+  "wrong": "I looked you up and couldn't find a website for you, only directory listings.",
+  "offer": "photos of body work and an estimate request",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/lofa-auto-body-167678254015585"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1808",
+  "name": "Jorgo's Auto Service",
+  "open": "unsure",
+  "why": "No listing under this name or at 7B Webster St in one search and directory pages",
+  "site": "page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/575951089753030",
+  "note": "Could not confirm the shop or the number. A Northeast Auto Network at 134 Newbury St may be connected, but that is unproven.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.mapquest.com/us/massachusetts/northeast-auto-network-136073",
+   "https://www.superpages.com/peabody-ma/auto-repair-service"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3932,6 +6016,27 @@
    "https://reviews.birdeye.com/a-f-autobody-repair-156052638234999",
    "https://www.geico.com/public/pdf/statepages/ma/4%20Essex.pdf"
   ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1812",
+  "name": "1 Stop Restyling",
+  "open": "unsure",
+  "why": "No trace under this name or number",
+  "site": "page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/104510382570289",
+  "note": "Could not find this business at 49 Tremont St.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [],
   "date": "2026-12-24",
   "looks": 1
  },
@@ -4006,6 +6111,30 @@
    "https://startpage.mapquest.com/us/massachusetts/peabody-redemption-center-136718",
    "https://recyclingcenters.org/us/massachusetts/peabody/peabody-redemption-center/",
    "https://www.yellowpages.com/search?search_terms=peabody+redemption&geo_location_terms=Peabody%2C+MA"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1842",
+  "name": "Express Autobody",
+  "open": "unsure",
+  "why": "No listing for this name at 12 Caller St",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Directories show Jendriel Autobody Shop#2 and Renaldi Autobody at 12 Caller St. An Express Autobody at 195 Washington St has a different number.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.superpages.com/peabody-ma/auto-body-shops",
+   "https://www.superpages.com/peabody-ma/bpp/express-autobody-466516506"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -4113,6 +6242,54 @@
   "looks": 1
  },
  {
+  "id": "Pea-1850",
+  "name": "Global Collision Express",
+  "open": "unsure",
+  "why": "No listing under this name; the number is listed for Peabody Auto Collision at the same address",
+  "site": "none",
+  "phone": "(978) 839-3116",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "The number on record is listed as Peabody Auto Collision, 9B Caller St. Ask which name they use now.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://startpage.phoenix.aws.mapquest.com/us/massachusetts/peabody-auto-collision-375365646"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1869",
+  "name": "Color Plus by Idania",
+  "open": "yes",
+  "why": "Booking page shows activity dated up to June 2026",
+  "site": "page",
+  "phone": "(978) 532-2284",
+  "phone_ok": "site",
+  "website": "http://www.colorplus.us/",
+  "ask_for": "",
+  "stars": "5.0 (50)",
+  "page": "",
+  "note": "Books through GlossGenius. The older address colorplus.us now goes to a for-sale page.",
+  "skip": "",
+  "wrong": "Your old web address, colorplus.us, now goes to a page selling the name.",
+  "offer": "blowouts, extensions and bridal hair with booking",
+  "hours": "Thu 9:00am-5:30pm",
+  "source": [
+   "https://colorplus.glossgenius.com/",
+   "http://www.colorplus.us/",
+   "https://reviews.birdeye.com/color-plus-beauty-salon-149512895663036"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1882",
   "name": "Jorgo Miraka, LLC",
   "open": "unsure",
@@ -4187,6 +6364,78 @@
   "looks": 1
  },
  {
+  "id": "Pea-1913",
+  "name": "Adpro Design",
+  "open": "unsure",
+  "why": "No listing found in two searches",
+  "site": "ask",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.adprodesign.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Their address shows a visitor check we didn't go past, so open it on a phone. Phone not confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://www.adprodesign.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1915",
+  "name": "Greenworks Energy Inc",
+  "open": "unsure",
+  "why": "Only an unclaimed Birdeye listing with reviews about 2 years old; their web address shows a Wix error",
+  "site": "down",
+  "phone": "(781) 526-7483",
+  "phone_ok": "listed",
+  "website": "https://greenworksenergy.com",
+  "ask_for": "",
+  "stars": "2.3 (4)",
+  "page": "",
+  "note": "The number on record, (857) 251-4018, wasn't found anywhere; this one is from a single Birdeye listing. A directory also shows the same name in Malden.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/greenworks-energy-inc-166998959391414",
+   "https://greenworksenergy.com",
+   "https://www.oilmonster.com/company/greenworks-energy-inc/72049"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1932",
+  "name": "Economy Printing And Signs",
+  "open": "unsure",
+  "why": "No listing found under this name",
+  "site": "down",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://ecprint.net",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "ecprint.net, taken from the email on record, shows a server error. Phone not confirmed, and another business name is listed at this address.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://ecprint.net",
+   "https://www.superpages.com/lynn-ma/signs"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1935",
   "name": "All-pro Snow Company Inc.",
   "open": "unsure",
@@ -4235,6 +6484,32 @@
   "looks": 1
  },
  {
+  "id": "Pea-1937",
+  "name": "Inline Autobody",
+  "open": "yes",
+  "why": "Google review shown on Birdeye dated Nov 26 2026",
+  "site": "page",
+  "phone": "(978) 531-6762",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "4.7 (40)",
+  "page": "https://www.facebook.com/447224162694834",
+  "note": "Body shop at 94 Foster St. Only directory pages found. inlineautobody.com is a parked page, with nothing showing it was ever theirs.",
+  "skip": "",
+  "wrong": "I looked you up and couldn't find a website for you, only directory listings.",
+  "offer": "photos of repairs and an estimate request",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/in-line-auto-body-156049549557324",
+   "https://inlineautobody.localsearch.com",
+   "https://www.superpages.com/peabody-ma/auto-body-shops",
+   "https://inlineautobody.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-1938",
   "name": "Bob Bonsaint Sons Inc",
   "open": "unsure",
@@ -4278,6 +6553,31 @@
    "https://www.downeastlandscaping.com/",
    "https://reviews.birdeye.com/down-east-landscape-165690434106678",
    "https://www.nshoremag.com/bons-home-2023/outdoors/landscaping-services/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1941",
+  "name": "Auto Xpress",
+  "open": "unsure",
+  "why": "Only undated Yellow Pages and Superpages listings (same data)",
+  "site": "down",
+  "phone": "(978) 587-3205",
+  "phone_ok": "listed",
+  "website": "https://www.autoxpresssales.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "The listing links to autoxpresssales.com, which fails with a security certificate error. Number differs from our record.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/peabody-ma/used-car-dealers?re=yp",
+   "https://www.superpages.com/peabody-ma/used-car-dealers",
+   "https://www.autoxpresssales.com/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -4351,6 +6651,102 @@
   "source": [
    "https://www.geico.com/public/pdf/statepages/ma/4%20Essex.pdf",
    "http://autobodypeabody.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1960",
+  "name": "Karen's Ballroom Dancing & Fitness",
+  "open": "yes",
+  "why": "Event posts dated Nov 2026, including a New Year's Eve 2026 dance",
+  "site": "uc",
+  "phone": "(781) 502-1642",
+  "phone_ok": "listed",
+  "website": "http://karenbdancing.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "karenbdancing.com says a new website is coming (the www address timed out for us). A web firm says it built the studio a site, but we found no working one. One map tag said closed; 2026 event posts say otherwise.",
+  "skip": "",
+  "wrong": "I looked you up, and karenbdancing.com just says a new website is coming.",
+  "offer": "class schedule and monthly dance reservations",
+  "hours": "",
+  "source": [
+   "https://www.localgymsandfitness.com/US/Peabody/149666945069264/Karen%27s-Ballroom-Dancing-%26-Fitness",
+   "http://karenbdancing.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1969",
+  "name": "Black Diamond Collision Center",
+  "open": "unsure",
+  "why": "Only a 2022 insurer list and an undated one; other auto businesses are listed at the same address",
+  "site": "page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/102292451638462",
+  "note": "Nothing recent, and the phone could not be confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://eic.electricinsurance.com/sites/default/files/2022-09/Auto_Repair_Facilities_in_Essex_County_9-2022.pdf",
+   "https://www.geico.com/public/pdf/statepages/ma/4%20Essex.pdf"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1982",
+  "name": "Essex Seamless Gutters INC.",
+  "open": "probably",
+  "why": "BBB and Checkbook listings and their own live site agree; nothing dated 2026",
+  "site": "old",
+  "phone": "(978) 531-5064",
+  "phone_ok": "site",
+  "website": "https://essexseamlessgutter.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Family gutter company since 1986. The site gives 96 Rear Lynn Street, not the 89 B on record.",
+  "skip": "",
+  "wrong": "Your website still says 2015 at the bottom and has a Google Plus button, which shut down years ago.",
+  "offer": "photos of your gutter and leaf guard jobs",
+  "hours": "",
+  "source": [
+   "https://essexseamlessgutter.com/",
+   "https://essexseamlessgutter.com/contact-us/",
+   "https://www.bbb.org/us/ma/peabody/category/gutters"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-1987",
+  "name": "Paras Electric",
+  "open": "unsure",
+  "why": "Only an undated Angi listing",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "No phone confirmed and no website found. paraselectric.com refused to open, and it isn't known whether it is theirs.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://angi.com/companylist/us/ma/peabody/paras-electric-reviews-4324807.htm"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -4506,6 +6902,29 @@
   "looks": 1
  },
  {
+  "id": "Pea-2236",
+  "name": "A. Reis Waterproofing",
+  "open": "unsure",
+  "why": "No listing found; their web address no longer exists",
+  "site": "down",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.areiswaterproofing.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "No trace beyond the dead web address. Only one search was possible.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://www.areiswaterproofing.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-2245",
   "name": "My little Sunflowers",
   "open": "unsure",
@@ -4524,6 +6943,30 @@
   "hours": "",
   "source": [
    "https://winnie.com/place/my-little-sunflowers-fcc-peabody"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-2251",
+  "name": "Pontoon Boats of MA inc",
+  "open": "unsure",
+  "why": "Only undated boat directory listings; their website is suspended",
+  "site": "down",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.pontoonboatsma.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Website says account suspended. A directory puts them at 108 Newbury St, not the address on record.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://www.pontoonboatsma.com/cgi-sys/suspendedpage.cgi",
+   "https://searchshop.com/boat/dealers/pontoon-boats-of-ma-inc-2784e802"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -4553,6 +6996,54 @@
   "looks": 1
  },
  {
+  "id": "Pea-2260",
+  "name": "The Corefit Studio",
+  "open": "unsure",
+  "why": "No listing found; web address no longer resolves",
+  "site": "down",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.thecorefitstudio.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "No trace beyond our record.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://www.thecorefitstudio.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-2306",
+  "name": "Mavroules Team",
+  "open": "yes",
+  "why": "Team website says 2026; brokerage listings dated June 2026",
+  "site": "fine",
+  "phone": "(781) 866-6195",
+  "phone_ok": "site",
+  "website": "https://www.gooddeedsrealtypartners.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "The old address is dead, but the team has a current site with Good Deeds Realty Partners. Its phone differs from the one on record.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.gooddeedsrealtypartners.com/",
+   "https://www.realty.com/office/124011/good_deeds_realty_partners",
+   "https://www.mavroulesteam.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-2307",
   "name": "Mallias towing",
   "open": "probably",
@@ -4573,6 +7064,54 @@
    "https://malliastowinginc.localsearch.com/",
    "https://www.yellowpages.com/peabody-ma/towing",
    "https://prod.bbb.org/us/ma/gloucester/category/towing-company"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-2344",
+  "name": "JB Plumbing, Heating, and Gas Fitting",
+  "open": "unsure",
+  "why": "Only undated BBB and MapQuest listings",
+  "site": "down",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.johnbatorplumbing.net",
+  "ask_for": "John Bator",
+  "stars": "",
+  "page": "",
+  "note": "Their web address no longer exists. No listing seen confirms the phone number. Only one search was possible.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://prod.bbb.org/us/ma/peabody/profile/plumber/jb-plumbing-heating-gas-fitting-0021-57631",
+   "https://mapquest.com/us/massachusetts/j-b-plumbing-heating-gas-357860991",
+   "http://www.johnbatorplumbing.net"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-2346",
+  "name": "Vibes Dance Center",
+  "open": "unsure",
+  "why": "Only undated listings; web address no longer resolves",
+  "site": "down",
+  "phone": "(978) 587-3767",
+  "phone_ok": "listed",
+  "website": "http://www.vibes-dance-center.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "A Vibes Dance Center is also listed in Middleton at (978) 539-8434. It may have moved there.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/danvers-ma/dancing-instruction"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -4699,6 +7238,54 @@
   "looks": 1
  },
  {
+  "id": "Pea-2634",
+  "name": "Rich Electric Company",
+  "open": "unsure",
+  "why": "Only an undated MapQuest listing, which places it in Danvers",
+  "site": "ask",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://www.richelectricco.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "The secure address has a broken certificate and the plain one shows a visitor check. Phone not confirmed; they may be in Danvers, not Peabody.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://mapquest.com/us/massachusetts/rich-electric-289551344",
+   "https://www.richelectricco.com",
+   "http://www.richelectricco.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-2754",
+  "name": "Proper performance",
+  "open": "unsure",
+  "why": "Only a Birdeye profile; newest review shown is March 2019 and the old domain no longer resolves",
+  "site": "down",
+  "phone": "(978) 278-5929",
+  "phone_ok": "listed",
+  "website": "http://properperformanceboston.com/",
+  "ask_for": "",
+  "stars": "4.9 (31)",
+  "page": "",
+  "note": "Birdeye gives 241 Newbury St B and the same number. Nothing recent found.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/proper-performance-156045595057873"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-2819",
   "name": "Ankeles Bonfanti Vontzalides",
   "open": "unsure",
@@ -4742,6 +7329,31 @@
   "hours": "",
   "source": [
    "https://panjiva.com/Peabody-Lane-Corp/3832067"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-2909",
+  "name": "TC Fit",
+  "open": "unsure",
+  "why": "Reviews are 6 or more years old; web address dead; KMF Strong is listed in the same unit",
+  "site": "down",
+  "phone": "(978) 854-6808",
+  "phone_ok": "listed",
+  "website": "http://www.TannerCityFitness.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Looks replaced: KMF Strong is listed at 215 Newbury St unit 5.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/tc-fit-166826029907462",
+   "https://www.atly.com/location/KMFStrong",
+   "https://itemlive.com/2025/02/19/peabodys-kmf-strong-starts-new-era-in-fitness"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -4791,6 +7403,30 @@
    "https://thedaycarebook.pages.dev/daycare/north-shore-childcare-llc",
    "https://www.carelulu.com/childcare-in-peabody-ma-01960/north-shore-childcare-peabody/68189",
    "https://daycarescan.com/daycare/ma/peabody/north-shore-childcare-llc"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-3066",
+  "name": "G & J Manfra Real Estate Appraisals Inc.",
+  "open": "yes",
+  "why": "Own website says 2026",
+  "site": "fine",
+  "phone": "(978) 536-7452",
+  "phone_ok": "site",
+  "website": "http://www.manfraappraisals.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Good working website. Its contact page gives a Wakefield office, while the home page still says Peabody.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://www.manfraappraisals.com/",
+   "http://www.manfraappraisals.com/contact-us/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -4896,6 +7532,54 @@
   "looks": 1
  },
  {
+  "id": "Pea-3141",
+  "name": "Grieco Electric",
+  "open": "probably",
+  "why": "Birdeye and Expertise.com listings and their own site agree; newest reviews seen are years old",
+  "site": "fine",
+  "phone": "(978) 536-0617",
+  "phone_ok": "site",
+  "website": "http://www.griecoelectric.com/",
+  "ask_for": "",
+  "stars": "5.0 (5)",
+  "page": "",
+  "note": "Full website with a mobile layout, though the footer says 2017. A browser visit hit a visitor check, so its look wasn't checked.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://www.griecoelectric.com/",
+   "https://reviews.birdeye.com/grieco-electric-148495998607506",
+   "https://www.expertise.com/home-improvement/electricians/massachusetts/peabody"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-3150",
+  "name": "Series 54 Car Wash and Detailing",
+  "open": "unsure",
+  "why": "No listing found under this name",
+  "site": "down",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.seriesfiftyfour.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "One search found nothing for this name. The old domain seriesfiftyfour.com no longer resolves.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://www.seriesfiftyfour.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-3187",
   "name": "KR Services",
   "open": "unsure",
@@ -4969,6 +7653,30 @@
   "looks": 1
  },
  {
+  "id": "Pea-3227",
+  "name": "Orlop Properties",
+  "open": "yes",
+  "why": "Own website says 2026",
+  "site": "fine",
+  "phone": "(781) 732-1996",
+  "phone_ok": "site",
+  "website": "https://www.orlop-properties.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Has a current, full website. Office phone there differs from the one on record.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.orlop-properties.com/",
+   "https://www.orlop-properties.com/contact"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Pea-3233",
   "name": "Edward P Holzberg",
   "open": "unsure",
@@ -5010,6 +7718,29 @@
   "hours": "",
   "source": [
    "http://pedroandradesconstruction.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-3257",
+  "name": "Cida Print 3D",
+  "open": "unsure",
+  "why": "Own Instagram page says handmade in Peabody, but no date was visible",
+  "site": "page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.instagram.com/cidaprint3d",
+  "note": "Sells handmade nursery and kids' room decor. Instagram cuts off the phone after area code 407, so the full number isn't confirmed. Only one search was possible.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.instagram.com/cidaprint3d"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -5195,6 +7926,78 @@
   "source": [
    "https://carrenterprises.com/",
    "https://carrenterprises.com/about/our-story/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-3288",
+  "name": "Kmsmarthvac",
+  "open": "unsure",
+  "why": "No trace in two searches",
+  "site": "page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Nothing found under the name or number. The Facebook page on record asks for a login, so it wasn't read.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.facebook.com/690985414097503"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-3292",
+  "name": "Five Star Rims and Collision Center",
+  "open": "yes",
+  "why": "Own website updated December 2026, copyright 2026, shows a recent customer review",
+  "site": "fine",
+  "phone": "(978) 854-6730",
+  "phone_ok": "site",
+  "website": "https://fivestarrims.com/",
+  "ask_for": "",
+  "stars": "4.9 (85)",
+  "page": "",
+  "note": "Has a good website at fivestarrims.com that fits a phone. Not a lead. The address on record was an unused draft.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://fivestarrims.com/",
+   "https://startpage.mapquest.com/us/massachusetts/five-star-rims-and-collison-center-483381580"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Pea-3295",
+  "name": "Express Details Wash",
+  "open": "probably",
+  "why": "Car wash directory listing and an Instagram account with over 1,000 posts; no dated post seen",
+  "site": "ask",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.instagram.com/expressdetailswash",
+  "note": "Phone not confirmed. expressdetailswash.com refused to open (bot check), so check it before calling; it may be theirs.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.instagram.com/expressdetailswash/",
+   "https://www.way.com/car-wash-near-me/peabody-ma/",
+   "https://expressdetailswash.com/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -5470,7 +8273,7 @@
   "id": "Rea-472",
   "name": "Keating Law Office",
   "open": "yes",
-  "why": "Birdeye shows a Google review from about a week before today, Dec 2026, and others within the year",
+  "why": "Birdeye shows a Google review from about a week ago, Dec 2026",
   "site": "old",
   "phone": "(781) 942-3663",
   "phone_ok": "site",
@@ -5478,17 +8281,18 @@
   "ask_for": "",
   "stars": "4.8 (16)",
   "page": "",
-  "note": "Their site does not fit a phone screen and has broken pictures. Reviews mention Bill for real estate closings.",
+  "note": "Reviews mention Bill for real estate closings.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Your site doesn't fit a phone screen: the words are tiny and the logo doesn't load.",
+  "offer": "real estate closing help and a call button",
   "hours": "",
   "source": [
    "https://www.keatinglawoffice.com/",
-   "https://reviews.birdeye.com/keating-law-office-169071479085681"
+   "https://reviews.birdeye.com/keating-law-office-169071479085681",
+   "https://www.mapquest.com/us/massachusetts/keating-law-office-113253"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-473",
@@ -7772,6 +10576,31 @@
   "looks": 1
  },
  {
+  "id": "Wak-7",
+  "name": "Caffe Italia",
+  "open": "probably",
+  "why": "Own site says \"Restaurants Open\" and shows this address and phone; no dated item",
+  "site": "uc",
+  "phone": "(781) 245-2245",
+  "phone_ok": "site",
+  "website": "https://caffeitaliarestaurant.com/wakefield/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Weak lead: under the construction banner there is a working, phone-friendly site with menu, gallery and hours. Family name on site: Oliviero.",
+  "skip": "",
+  "wrong": "Your website has a big \"Website Under Construction\" banner across the top of the pages.",
+  "offer": "your menu and hours, with no banner",
+  "hours": "Thu 4-10pm (Christmas Eve may differ)",
+  "source": [
+   "https://caffeitaliarestaurant.com/wakefield/",
+   "https://caffeitaliarestaurant.com/wakefield/hours.html",
+   "https://caffeitaliarestaurant.com/wakefield/menu.html"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Wak-10",
   "name": "Wakefield Roast Beef & Seafood",
   "open": "yes",
@@ -7864,6 +10693,31 @@
   "source": [
    "https://www.taylormoving.com/",
    "https://www.movebuddha.com/movers/ma/paul-w-taylor-co-363030/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Wak-15",
+  "name": "North Ave Diner",
+  "open": "probably",
+  "why": "Own site up with this address and phone; no dated 2026 item seen",
+  "site": "fine",
+  "phone": "(781) 245-9420",
+  "phone_ok": "site",
+  "website": "https://northavediner.com/",
+  "ask_for": "",
+  "stars": "4.6 (908)",
+  "page": "https://www.facebook.com/NorthAveDiner/",
+  "note": "Site fits a phone and has menu, specials and hours. Only gap seen: \"Online Ordering Coming Soon\". Site is signed Strati & Paul.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "Thu 6am-8pm (Christmas Eve may differ)",
+  "source": [
+   "https://northavediner.com/",
+   "https://northavediner.com/hours.html",
+   "https://reviews.birdeye.com/north-ave-diner-146841865574556"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -8536,6 +11390,31 @@
   "looks": 1
  },
  {
+  "id": "Wak-125",
+  "name": "Wakefield Music",
+  "open": "probably",
+  "why": "Own site shows this address and phone and mentions openings \"this school year\" (undated)",
+  "site": "fine",
+  "phone": "(781) 224-3079",
+  "phone_ok": "site",
+  "website": "http://www.wakefieldmusic.org/",
+  "ask_for": "Caroline Lieber",
+  "stars": "",
+  "page": "",
+  "note": "Site has a phone version that reads fine. Studio of Dr. Caroline Lieber: violin and viola lessons; home page also says piano.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://www.wakefieldmusic.org/",
+   "http://www.wakefieldmusic.org/about.html",
+   "http://www.wakefieldmusic.org/contact.html"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Wak-128",
   "name": "Health & Home Care Training Center",
   "open": "probably",
@@ -8904,7 +11783,7 @@
   "id": "Wak-184",
   "name": "R Collins Electric",
   "open": "probably",
-  "why": "Undated listings on Houzz and Porch agree on name and street",
+  "why": "Houzz and Porch listings agree on name, street and phone; newest dated review seen is Jan 2014",
   "site": "none",
   "phone": "(781) 245-6599",
   "phone_ok": "listed",
@@ -8912,17 +11791,18 @@
   "ask_for": "",
   "stars": "5.0 (1)",
   "page": "",
-  "note": "Listed as R. Collins Electric Inc. Porch shows a second number, (781) 844-8660.",
+  "note": "Listed as R. Collins Electric Inc. No recent sign of life, so ask if they're still working. Another number seen by first look: (781) 844-8660.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only listings like Houzz.",
+  "offer": "electrical services you do and a call button",
   "hours": "",
   "source": [
-   "https://www.houzz.co.uk/pro/rcollinselectric725/r-collins-electric-inc",
-   "https://pro.porch.com/wakefield-ma/electricians/r-collins-electric-inc-162521604/pp"
+   "https://www.houzz.com/professionals/electricians/r-collins-electric-inc-pfvwus-pf~815187199",
+   "https://pro.porch.com/wakefield-ma/electricians/r-collins-electric-inc-162521604/pp",
+   "https://www.houzz.co.uk/pro/rcollinselectric725/r-collins-electric-inc"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-185",
@@ -9048,8 +11928,8 @@
  {
   "id": "Wak-207",
   "name": "RWB Roofing",
-  "open": "probably",
-  "why": "Undated Yellow Pages and Houzz listings tie the name to town; website is now a parked domain",
+  "open": "unsure",
+  "why": "Only undated listings; web address is parked; listings give other addresses for the name and tie 7 Davey Ln to another roofer",
   "site": "down",
   "phone": "(781) 366-0406",
   "phone_ok": "listed",
@@ -9057,17 +11937,17 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Old web address is a parked domain. Listings also show a Lexington office, and one ties the Wakefield address to another roofer.",
+  "note": "Ask if they're still in business. Houzz shows a Lexington address and puts 7 Davey Ln under Ralph J Burke Roofing.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Your web address, roofingcompany.pro, only shows a parked domain page.",
+  "offer": "photos of roofs you have done",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/wakefield-ma-01880/roofing-contractors",
    "http://roofingcompany.pro/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-215",
@@ -9203,10 +12083,10 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "This is a freight forwarder, not insurance. The website is built in Flash and shows a blank grey page on a phone.",
+  "note": "A freight forwarder, not insurance. The site needs Flash. Nothing newer than 2024 found, so check they are still operating.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I opened pioneerbos.com on a phone and got a blank grey screen.",
+  "offer": "what you ship and a quote request",
   "hours": "",
   "source": [
    "https://www.pioneerbos.com/",
@@ -9214,7 +12094,7 @@
    "https://cn.panjiva.com/Pioneer-International/2107900"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-330",
@@ -9269,7 +12149,7 @@
   "id": "Wak-344",
   "name": "J Daniel Silverman Law Office",
   "open": "probably",
-  "why": "Avvo shows the license active; directory listings agree on office and phone",
+  "why": "First look saw the license active on Avvo; a directory still lists the office and phone; nothing clearly dated 2026",
   "site": "none",
   "phone": "(781) 245-9019",
   "phone_ok": "listed",
@@ -9277,18 +12157,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Solo lawyer, listed as Jan Daniel (J. Daniel) Silverman. No website found and no clearly dated 2026 activity.",
+  "note": "Solo lawyer, listed as Jan Daniel (J. Daniel) Silverman. Ask if the office is still taking clients.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for your office, only directory listings.",
+  "offer": "your practice areas and a call button",
   "hours": "",
   "source": [
-   "https://www.avvo.com/attorneys/01880-ma-jan-silverman-1336417.html",
    "https://trustanalytica.org/us/ma/wakefield/reviews/j-daniel-silverman-law-office-silverman-j-daniel",
+   "https://www.avvo.com/attorneys/01880-ma-jan-silverman-1336417.html",
    "https://beforeattorney.pages.dev/civil-litigation-lawyer/massachusetts/wakefield"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-346",
@@ -9853,7 +12733,7 @@
   "id": "Wak-924",
   "name": "Acme Building Services, Inc.",
   "open": "probably",
-  "why": "Own website and directory listings agree; nothing dated 2026 found",
+  "why": "Own website and Cortera listing agree; nothing dated 2026 found",
   "site": "old",
   "phone": "(781) 245-1552",
   "phone_ok": "site",
@@ -9861,17 +12741,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Commercial cleaning firm, going since 1949. Its website isn't set up for phones, so it shows tiny.",
+  "note": "Commercial cleaning firm, going since 1949. Works for schools and banks.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Your website shows up tiny on a phone; I had to pinch to read it.",
+  "offer": "a quote request for commercial cleaning",
   "hours": "",
   "source": [
    "https://acmebuildingservices.com/",
+   "https://acmebuildingservices.com/contact.html",
    "https://start.cortera.com/company/research/l7o5lvo4q/acme-building-services/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-937",
@@ -9893,6 +12774,31 @@
   "source": [
    "https://vow.mlspin.com/default.aspx?id=88934",
    "https://www.ratemyagent.com/real-estate-agency/cameron-prestige-nm145/sales"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Wak-980",
+  "name": "Gregorys Graphics - Screen Printing, Embroidery and Signs",
+  "open": "probably",
+  "why": "Own site up with this phone and a map pin at 137 Water St; no dated 2026 item",
+  "site": "old",
+  "phone": "(978) 308-2115",
+  "phone_ok": "site",
+  "website": "http://www.gregsprinting.com/ginternet.html",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/gregorysgraphicsboston/",
+  "note": "Desktop-only site, tiny on a phone. Also has a Shopify shop with ready-made Saugus and novelty shirts.",
+  "skip": "",
+  "wrong": "Your website is tiny on my phone, I had to pinch to read it.",
+  "offer": "photos of your custom printing and embroidery",
+  "hours": "",
+  "source": [
+   "http://www.gregsprinting.com/ginternet.html",
+   "http://www.gregsprinting.com/specials.php",
+   "https://gregorysgraphics.myshopify.com/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -10127,25 +13033,26 @@
   "id": "Wak-1775",
   "name": "Beyond Self Defense",
   "open": "probably",
-  "why": "Listings agree on address and phone; nothing dated",
-  "site": "none",
+  "why": "Checkbook and BeAKid listings agree on address and phone; nothing dated",
+  "site": "down",
   "phone": "(781) 246-0152",
   "phone_ok": "listed",
-  "website": "",
+  "website": "https://beyondselfdefense.org",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/BSDWakefield/",
   "note": "Martial arts school at the rear of 364 Main St. We had marked it as not a website buyer.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "A kids' activity site lists beyondselfdefense.org as your website, and it doesn't load.",
+  "offer": "your class schedule for kids and adults",
   "hours": "",
   "source": [
+   "https://production.beakid.com/ma/wakefield/beyond-self-defense-address",
    "https://www.checkbook.org/ma/wakefield/martial-arts-instructors/beyond-self-defense/52f02",
-   "https://production.beakid.com/ma/wakefield/beyond-self-defense-address"
+   "https://beyondselfdefense.org"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-50",
@@ -10375,26 +13282,26 @@
   "id": "Wob-284",
   "name": "Route 38 Barbershop",
   "open": "yes",
-  "why": "Booksy booking page live with holiday hours for Dec 2026 and reviews dated Dec 2026.",
+  "why": "Booksy page live with Dec 2026 holiday hours",
   "site": "page",
   "phone": "(781) 281-0268",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "5.0 (597)",
-  "page": "",
-  "note": "Busy barbershop that books through Booksy; no website of its own found.",
+  "page": "https://www.facebook.com/121008437666100",
+  "note": "Busy barbershop booking through Booksy; no website of its own found. Booksy's page data carries a different number, 206-735-3553.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
-  "hours": "",
+  "wrong": "I couldn't find a website for you, only your Booksy page.",
+  "offer": "a button to book a cut",
+  "hours": "Dec 24: 10-4; closed Dec 25 and 26",
   "source": [
    "https://booksy.com/en-us/1018005_route-38-barbershop_barber-shop_22319_woburn",
    "https://www.atly.com/location/Route38Barbershop",
    "https://www.fresha.com/lp/en/tt/men%27s-haircuts/in/us-boston/downtown-woburn"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-297",
@@ -10545,7 +13452,7 @@
   "id": "Wob-486",
   "name": "Holton Street Garage Inc",
   "open": "yes",
-  "why": "MapQuest shows a Yelp review from about 5 months ago",
+  "why": "Yelp review about 5 months old, shown on MapQuest",
   "site": "none",
   "phone": "(781) 938-6614",
   "phone_ok": "listed",
@@ -10553,17 +13460,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Well-reviewed repair shop with no website found. Checkbook gives it a top rating from 42 customers.",
+  "note": "Well-reviewed repair shop with no website found. Checkbook: 42 ratings, 98% superior.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only listings like Checkbook and MapQuest.",
+  "offer": "show your reviews and a call button",
   "hours": "",
   "source": [
-   "https://startpage.mapquest.com/us/massachusetts/holton-street-garage-89646",
-   "https://www.checkbook.org/ma/woburn/auto-repair-shops/holton-street-garage/bq6qv"
+   "https://startpage.mapquest.com/us/massachusetts/holton-street-garage-inc-89646",
+   "https://www.checkbook.org/ma/woburn/auto-repair-shops/holton-street-garage/bq6qv",
+   "https://startpage.mapquest.com/us/massachusetts/holton-street-garage-89646"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-541",
@@ -11004,7 +13912,7 @@
   "id": "Wob-921",
   "name": "Windham Wood Interiors",
   "open": "probably",
-  "why": "several listings agree on name, address and phone; nothing dated 2026",
+  "why": "Directory page and Yellow Pages agree on address and phone; nothing dated 2026",
   "site": "page",
   "phone": "(781) 932-8572",
   "phone_ok": "listed",
@@ -11012,19 +13920,20 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Woodworking and millwork shop, listed as family owned in Woburn since 1987. The only site found is a bare directory-made page with address and phone.",
+  "note": "Woodworking and millwork shop. Only a bare directory-made page with address and phone. No web search this round (shared allowance ran out).",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I looked you up and only found a page with your address and phone, nothing showing your work.",
+  "offer": "photos of your millwork",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/woburn-ma/mip/windham-wood-9487248",
+   "https://windhamwood.localsearch.com/",
    "http://windhamwood.localsearch.com",
    "https://www.thebluebook.com/iProView/793748/windham-wood-interiors-corp/subcontractors/",
    "https://levelset.com/subcontractors/massachusetts/woburn/wood-plastic-and-carpentry/windham-wood-interiors"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-931",
@@ -11295,25 +14204,25 @@
   "id": "Wob-1238",
   "name": "Burkes Automotive",
   "open": "yes",
-  "why": "Google reviews shown as about 3 months old on a Birdeye page read today",
+  "why": "Google reviews shown as about 3 months old on Birdeye, read 2026-12-24",
   "site": "none",
   "phone": "(781) 933-9866",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "4.3 (74)",
-  "page": "",
-  "note": "No website found. The Facebook page on record asks for a login, so it was not checked.",
+  "page": "https://www.facebook.com/273033155892960",
+  "note": "No website found. The Facebook page on record was not checked.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only review listings.",
+  "offer": "a button to book an inspection",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/burkes-automotive-166045945594234",
    "https://bbb.org/us/ma/woburn/category/auto-repair"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1263",
@@ -11367,52 +14276,52 @@
  {
   "id": "Wob-1329",
   "name": "Quality Roofing By Larry",
-  "open": "probably",
-  "why": "Directory and Expertise.com listings agree on name and address; no dated 2026 proof",
+  "open": "unsure",
+  "why": "Only undated listings; both web addresses are dead",
   "site": "down",
   "phone": "(339) 203-6256",
   "phone_ok": "listed",
-  "website": "https://qualityroofingbylarry.com/",
+  "website": "http://www.roofingwoburn.com",
   "ask_for": "",
   "stars": "4.2 (26)",
   "page": "https://www.facebook.com/Quality-Roofing-By-Larry-1544488142481704",
-  "note": "Both web addresses are dead: roofingwoburn.com gives an error and qualityroofingbylarry.com no longer resolves. A BBB category listing shows a different street, 108 Green St.",
+  "note": "roofingwoburn.com shows an error and qualityroofingbylarry.com does not resolve. No 2026 sign of life seen; BBB was noted earlier with a different street. No web search this round (shared allowance ran out).",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I looked you up and roofingwoburn.com shows a page not found error.",
+  "offer": "roof photos and a free estimate button",
   "hours": "",
   "source": [
    "https://www.regionaldirectory.us/ma/10571377.htm",
    "https://www.expertise.com/home-improvement/roofing/massachusetts/burlington",
-   "https://bbb.org/us/ma/woburn/category/roofing-contractors",
-   "http://www.roofingwoburn.com/"
+   "http://www.roofingwoburn.com/",
+   "https://bbb.org/us/ma/woburn/category/roofing-contractors"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1334",
   "name": "A.J. Black",
   "open": "probably",
-  "why": "Checkbook and Angi listings agree; newest dated reviews seen are from 2023 and 2024",
+  "why": "Checkbook lists them with this number; newest dated review seen there is Aug 2024",
   "site": "none",
   "phone": "(781) 935-1144",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
-  "note": "Checkbook lists A J Black at 25 Houghton St with this number. No website found. Our records list a Facebook page; it asks for a login, so it wasn't checked.",
+  "page": "https://www.facebook.com/126165407439396",
+  "note": "No website found. ajblack.com is an expired domain, not shown to be theirs. Facebook page not checked. No web search this round (shared allowance ran out).",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only listings like Checkbook.",
+  "offer": "a tap-to-call button for plumbing calls",
   "hours": "",
   "source": [
    "https://www.checkbook.org/ma/woburn/plumbers/a-j-black/lb440",
    "https://angi.com/companylist/us/ma/woburn/a-j-black-inc-reviews-103468.htm"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1341",
@@ -11645,17 +14554,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "CPA firm. The site is a template that shows tiny on a phone.",
+  "note": "CPA firm.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Your website shows up tiny on a phone; I had to pinch to read it.",
+  "offer": "what you do and a client login",
   "hours": "",
   "source": [
    "https://www.levgoldcpa.com/",
+   "https://www.checkbook.org/ma/woburn/accountants/levenson-goldberg-and-company/jujw5",
    "https://www.checkbook.org/ma/woburn/accountants/levenson-goldberg-and-co/jujw5"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1497",
@@ -11758,7 +14668,7 @@
   "id": "Wob-1568",
   "name": "Woburn Brake & Alignment",
   "open": "yes",
-  "why": "MapQuest shows a Yelp review from about 8 months ago",
+  "why": "Yelp review about 8 months old, shown on MapQuest",
   "site": "page",
   "phone": "(781) 933-9844",
   "phone_ok": "listed",
@@ -11766,18 +14676,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only a directory-made page (woburnbrakealignmentco.localsearch.com). Listed hours are weekdays 8 to 2.",
+  "note": "Only a bare directory-made page with address, phone and hours. It fits a phone but says almost nothing.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
-  "hours": "",
+  "wrong": "I looked you up and only found a one-screen directory page with your address and hours.",
+  "offer": "brake and alignment services with a call button",
+  "hours": "Mon-Fri 8-2",
   "source": [
+   "https://phoenix.aws.mapquest.com/us/massachusetts/woburn-brake-alignment-co-90773",
+   "https://woburnbrakealignmentco.localsearch.com/",
    "https://phoenix.aws.mapquest.com/us/massachusetts/woburn-brake-alignment-90773",
-   "https://www.superpages.com/woburn-ma/bpp/woburn-brake-alignment-co-9430461",
-   "https://woburnbrakealignmentco.localsearch.com/"
+   "https://www.superpages.com/woburn-ma/bpp/woburn-brake-alignment-co-9430461"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1571",
@@ -11927,25 +14838,25 @@
   "id": "Wob-1691",
   "name": "Just Nails",
   "open": "probably",
-  "why": "Fresha and directory listings agree; nothing dated 2026.",
+  "why": "Fresha listing agrees on address and phone; nothing dated 2026",
   "site": "page",
   "phone": "(781) 935-4694",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
-  "note": "Only directory listings found (Fresha, hub.biz).",
+  "page": "https://www.facebook.com/370639962990886",
+  "note": "Only directory listings found. Fresha says the salon is not affiliated with it.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only directory listings like Fresha.",
+  "offer": "services, prices and hours on one page",
   "hours": "",
   "source": [
    "https://www.fresha.com/lvp/just-nails-main-street-woburn-D7w3Za",
    "https://just-nails-ma-3.hub.biz"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1720",
@@ -12192,7 +15103,7 @@
   "id": "Wob-1848",
   "name": "Richard L Black Plumbing",
   "open": "probably",
-  "why": "Checkbook, Angi and Homeyou listings agree; no dated news from 2026 about the business itself",
+  "why": "Checkbook lists them with this number; newest dated review seen is Jul 2024",
   "site": "down",
   "phone": "(781) 935-8129",
   "phone_ok": "listed",
@@ -12200,19 +15111,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Their old web address is now a parked page advertising a different phone number, (877) 339-0018. Good reason to call: customers who type it get someone else.",
+  "note": "Old web address is a parked page advertising (877) 339-0018, so customers who type it reach someone else. No web search this round (shared allowance ran out).",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I typed in richardblackplumbing.com and it sends your customers to a different phone number.",
+  "offer": "your own number, big and tappable",
   "hours": "",
   "source": [
    "https://www.checkbook.org/ma/woburn/plumbers/richard-l-black-plumbing/ov1s0",
+   "http://www.richardblackplumbing.com/",
    "https://angi.com/companylist/us/ma/woburn/richard-black-plumbing-inc-reviews-148667.htm",
-   "https://www.homeyou.com/ma/plumber-woburn-costs",
-   "http://www.richardblackplumbing.com/"
+   "https://www.homeyou.com/ma/plumber-woburn-costs"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1923",
@@ -12458,7 +15369,7 @@
   "id": "Wob-2130",
   "name": "BEX beauty studio",
   "open": "probably",
-  "why": "GlossGenius booking page is live; the only dated posts seen elsewhere are from 2022.",
+  "why": "GlossGenius booking page is live with hours and this number; no dated 2026 post seen",
   "site": "page",
   "phone": "(603) 986-0210",
   "phone_ok": "site",
@@ -12466,17 +15377,17 @@
   "ask_for": "",
   "stars": "5.0 (2)",
   "page": "https://www.instagram.com/bexbeautystudio",
-  "note": "Waxing, lash and brow studio that books through GlossGenius; no website of its own found.",
+  "note": "Waxing, lash and brow studio at 21 Cummings Park Ste 258, booking through GlossGenius. The booking page looks good on a phone, so the pitch is a site of their own.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
-  "hours": "",
+  "wrong": "I couldn't find a website for you, only your GlossGenius booking page.",
+  "offer": "service menu and prices with booking button",
+  "hours": "Thu 2-6:30",
   "source": [
    "https://bexbeautystudio.glossgenius.com/",
    "https://www.beautynailhairsalons.com/US/Woburn/104994962123116/BEX-beauty-studio"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-2135",
@@ -12528,7 +15439,7 @@
   "id": "Wob-2159",
   "name": "Di Tullio Joseph DMD",
   "open": "probably",
-  "why": "Directory listings agree on the office at 8 Cedar St and the phone; no dated review seen.",
+  "why": "Two directory listings agree on the office and phone; no recent dated review",
   "site": "down",
   "phone": "(781) 932-6660",
   "phone_ok": "listed",
@@ -12536,18 +15447,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Solo dental practice, Suite 41. A directory gives a website that does not resolve.",
+  "note": "Solo dentist, Suite 41. Listings disagree on hours and the reviews seen are years old.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "The website listed for you, drjoeditulliodmd.com, doesn't load.",
+  "offer": "office hours and a new patient form",
   "hours": "",
   "source": [
    "https://practicefinder.newpatientsinc.com/dental/dr-joseph-ditullio-dmd-woburn-ma/",
-   "https://startpage.mapquest.com/us/massachusetts/joseph-ditullio-dmd-91547",
-   "http://drjoeditulliodmd.com"
+   "https://www.mapquest.com/us/massachusetts/joseph-ditullio-dmd-91547",
+   "http://drjoeditulliodmd.com",
+   "https://startpage.mapquest.com/us/massachusetts/joseph-ditullio-dmd-91547"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-2183",
@@ -12989,7 +15901,7 @@
   "id": "Wob-2680",
   "name": "Woburn Smiles",
   "open": "probably",
-  "why": "Zocdoc profiles and MapQuest list it at 405 Main St Ste 2B; search showed Zocdoc data updated 2026.",
+  "why": "MapQuest and a provider registry agree on address and phone; newest dated review seen is about 2 years old",
   "site": "page",
   "phone": "(781) 726-7788",
   "phone_ok": "listed",
@@ -12997,19 +15909,19 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/977583172104597",
-  "note": "Only Zocdoc and Facebook pages found. woburnsmiles.com forwards to what looks like a parked page, and it is not clear it was ever theirs.",
+  "note": "Dentist listed on Zocdoc at 405 Main St Ste 2B. woburnsmiles.com is a parked GoDaddy page, not confirmed as ever theirs.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only listings like Zocdoc.",
+  "offer": "a new patient form and appointment requests",
   "hours": "",
   "source": [
-   "https://npifinder.com/1518534353/woburn-smiles-pc",
-   "https://www.zocdoc.com/dentist/soo-song-dmd-816915",
    "https://startpage.mapquest.com/us/massachusetts/woburn-smiles-646116041",
-   "https://www.woburnsmiles.com/"
+   "https://npifinder.com/1518534353/woburn-smiles-pc",
+   "https://www.woburnsmiles.com/",
+   "https://www.zocdoc.com/dentist/soo-song-dmd-816915"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-2697",
@@ -13378,7 +16290,7 @@
   "id": "Wob-3601",
   "name": "W-electrical Services Corporation",
   "open": "probably",
-  "why": "Own website gives the Woburn address and phone, but it is undated (2010 copyright)",
+  "why": "Own website gives the Woburn address and phone, but is undated",
   "site": "old",
   "phone": "(781) 281-2229",
   "phone_ok": "site",
@@ -13386,17 +16298,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Two-page site from about 2010 that does not fit a phone. They do commercial and healthcare electrical work.",
+  "note": "Two-page site that does not fit a phone; text is tiny. Commercial and healthcare electrical work. No web search this round (shared allowance ran out).",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
+  "offer": "commercial project photos and a bid request",
   "hours": "",
   "source": [
-   "http://www.w-electric.com/home.html",
-   "http://www.w-electric.com/contactus.html"
+   "http://www.w-electric.com/",
+   "http://www.w-electric.com/contactus.html",
+   "http://www.w-electric.com/home.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-3638",
@@ -13525,7 +16438,7 @@
   "id": "Wob-4058",
   "name": "Hammond Square Children's School",
   "open": "probably",
-  "why": "Care.com and MapQuest both list it at 533 Main St; undated.",
+  "why": "Care.com and MapQuest both list it at 533 Main St with the same hours; undated",
   "site": "down",
   "phone": "(781) 376-9009",
   "phone_ok": "listed",
@@ -13533,18 +16446,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Preschool for ages about 2 to 5. The web address on record has a typo, and the corrected one does not resolve either.",
+  "note": "Preschool for ages about 2 to 5. No dated 2026 sign found and no new search was possible.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "The web address listed for you, hammondsqschool.org, doesn't load at all.",
+  "offer": "ages, hours and a tour request button",
   "hours": "",
   "source": [
-   "https://startpage.mapquest.com/us/massachusetts/hammond-square-childrens-school-91988",
+   "https://www.mapquest.com/us/massachusetts/hammond-square-childrens-school-91988",
    "https://www.care.com/b/l/hammond-square-children-s-school/woburn-ma",
-   "http://hammondsqschool.org"
+   "http://hammondsqschool.org",
+   "https://startpage.mapquest.com/us/massachusetts/hammond-square-childrens-school-91988"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-4059",
@@ -14145,26 +17059,28 @@
  {
   "id": "Wob-4442",
   "name": "America Home Care Center",
-  "open": "probably",
-  "why": "Care.com and federal registry listings agree (registry updated 2024); nothing dated 2026.",
-  "site": "page",
+  "open": "moved",
+  "why": "americahomecarecenter.com now loads Angel Care At Home of Acton (site says 2026), which shows this same phone number",
+  "site": "fine",
   "phone": "(781) 281-7485",
-  "phone_ok": "listed",
-  "website": "",
+  "phone_ok": "site",
+  "website": "http://americahomecarecenter.com",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed at 400 W Cummings Park Ste 1625 as a sister company of Frances Health Services, which shares the phone number. No website found.",
-  "skip": "",
-  "wrong": "",
-  "offer": "",
+  "note": "The business's web address frames Angel Care At Home, 33 Nagog Park, Acton, and the number on record is Angel Care's. It looks folded into that agency, which has a working site.",
+  "skip": "part of a bigger one",
+  "wrong": "Your web address opens Angel Care At Home in Acton.",
+  "offer": "nothing to sell; it has a site",
   "hours": "",
   "source": [
+   "http://americahomecarecenter.com/",
+   "http://www.angelcareathome.com/health-care-gafc",
    "https://www.care.com/b/l/america-home-care-center/woburn-ma",
    "https://npifinder.com/1922469600/frances-health-services-llc",
    "https://www.npichecker.com/npi/1467812305/america-home-care-center"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  }
 ]

@@ -55,15 +55,15 @@ def order(days,start):
         q=new[0]; left.remove(q); out.append((d,q)); d+=dt.timedelta(1)
     return out
 esc=lambda s:re.sub(r'\s+',' ',(s or '').replace('|','/')).strip(); up=lambda s:s[:1].upper()+s[1:]
-def row(p,j): return f"| {j} | **{esc(p['name'])}**, {p['town']} | {p['phone']} | {esc(p['ask']) or 'the owner'} | {esc(p['wrong'])} | {'**Their front page is made.** ' if p['fp'] else ''}{up(esc(p['offer']))} |"
-HEAD=['| # | Business | Phone | Ask for | What’s wrong | Offer first |','|---|---|---|---|---|---|']; M=[S['top'].strip(),'']; save=lambda p,**k:OUT.append(dict(**k,time=G[p['g']][2],group=G[p['g']][0],line=G[p['g']][3],**{c:p[c] for c in('id','name','town','kind','phone','ask','open','why','site','wrong','offer','hours','stars','score','fp')}))
+def row(p,j): return f"{j}. **{esc(p['name'])}**{' ✓' if p['open']=='yes' else ''}, {p['town']}<br>**{p['phone']}**{', '+esc(p['ask']) if p['ask'] else ''}. “{esc(p['wrong'])}” *{up(esc(p['offer']))}.*{' [Front page made]('+p['fp']+')' if p['fp'] else ''}"   # a list, not a table: a table runs off the side of a phone
+M=[S['top'].strip(),'']; save=lambda p,**k:OUT.append(dict(**k,time=G[p['g']][2],group=G[p['g']][0],line=G[p['g']][3],**{c:p[c] for c in('id','name','town','kind','phone','ask','open','why','site','wrong','offer','hours','stars','score','fp')}))
 for who in S['who']:
     home=[p for p in P if p['twice'] and p['town'] in who['towns'] and p['id'] not in used]; more=[p for p in P if p['twice'] and p['town'] in who.get('fill',[]) and p['id'] not in used]; L=(home+more)[:who['max']]; used|={p['id'] for p in L}
     D=order(pack(L,who['per_day']),dt.date.fromisoformat(who['start'])); M+=[f"# {who['name']}: {len(L)} names",'',who['note'],'']
     for k,(d,q) in enumerate(D,1):
         q.sort(key=lambda p:(G[p['g']][1],p['g'],-p['rank'])); gs=list(dict.fromkeys(p['g'] for p in q)); big=[g for g,_ in collections.Counter(p['g'] for p in q).most_common(2)]; M+=[f"## Day {k}, {d.strftime('%a %b')} {d.day}: {' + '.join(G[g][0].split(',')[0] if len(gs)>1 else G[g][0] for g in big)}{' + more' if len(gs)>2 else ''}",'']; j=0
         for g in gs:
-            M+=[f"**{G[g][0]}.** Call {G[g][2]}. Say: *“{G[g][3]}”*",'',*HEAD]
+            M+=[f"**{G[g][0]}.** Call {G[g][2]}. Say: *“{G[g][3]}”*",'']
             for p in (p for p in q if p['g']==g): j+=1; M.append(row(p,j)); save(p,who=who['name'],day=k,date=d.isoformat(),n=j)
             M.append('')
     print(who['name'],len(L),'names,',len(D),'days,',dict(collections.Counter(p['town'] for p in L)))
@@ -71,7 +71,7 @@ left=[p for p in P if p['id'] not in used]
 if left:
     M+=[f"# Next: {len(left)} more",'',S.get('next',''),'']
     for g in sorted({p['g'] for p in left},key=lambda g:(G[g][1],g)):
-        q=[p for p in left if p['g']==g]; M+=[f"**{G[g][0]}.** Call {G[g][2]}. Say: *“{G[g][3]}”*",'',*HEAD]
+        q=[p for p in left if p['g']==g]; M+=[f"**{G[g][0]}.** Call {G[g][2]}. Say: *“{G[g][3]}”*",'']
         for j,p in enumerate(q,1): M.append(row(p,j)); save(p,who='',day=0,date='',n=j)
         M.append('')
 print(len(left),'under Next')
