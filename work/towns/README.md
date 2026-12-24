@@ -19,14 +19,14 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Hudson NH | 1,581 | 38 | 0 | 0 |
 | Windham NH | 1,163 | 16 | 0 | 0 |
 | Gloucester | 2,697 | 58 | 0 | 0 |
-| Newburyport | not yet | | | |
+| Newburyport | 2,565 | 34 | 0 | 0 |
 | Amesbury | 1,464 | 21 | 0 | 0 |
-| Ipswich | not yet | | | |
+| Ipswich | 1,193 | 20 | 0 | 0 |
 | Salisbury | not yet | | | |
 | Rowley | not yet | | | |
 | Georgetown | not yet | | | |
 | Small towns | not yet | | | |
-| **All** | **33,040** | **665** | **200** | **54** |
+| **All** | **36,798** | **719** | **200** | **54** |
 
 ## The five best in each town
 
@@ -58,7 +58,11 @@ Best first, only from the ones we looked up.
 
 **Gloucester:** not looked up yet
 
+**Newburyport:** not looked up yet
+
 **Amesbury:** not looked up yet
+
+**Ipswich:** not looked up yet
 
 "Small towns" is one list for Topsfield, Essex, Rockport, Boxford, Hamilton, Manchester-by-the-Sea, Newbury and Wenham. Each place says its town.
 

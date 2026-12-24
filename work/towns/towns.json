@@ -88,10 +88,23 @@
   "code": "Glo"
  },
  {
+  "n": "Newburyport",
+  "busy": "merrimac st|state st|water st|storey ave|pleasant st|low st|market sq|green st|high st|new pasture rd|highland ave|inn st|winter st|liberty st|harris st|prince pl",
+  "park": "graf rd|hale st|malcolm hoyt dr|henry graf jr rd|perry way|parker st|opportunity way|preble rd|mulliken way",
+  "dir": "newburyport",
+  "code": "New"
+ },
+ {
   "n": "Amesbury",
   "busy": "main st|haverhill rd|elm st|macy st|market st|water st|friend st|cedar st|morrill pl|industrial way|oakland st|millyard",
   "park": "monroe st park|hunt rd|chestnut st|south hunt rd",
   "dir": "amesbury",
   "code": "Ame"
+ },
+ {
+  "n": "Ipswich",
+  "busy": "high st|main st|market st|turnpike rd|mitchell rd|central st|county rd|essex rd|topsfield rd|hayward st|linebrook rd|green st|hammatt st|old right rd|argilla rd|elm st",
+  "dir": "ipswich",
+  "code": "Ips"
  }
 ]
