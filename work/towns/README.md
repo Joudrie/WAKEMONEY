@@ -14,10 +14,10 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Middleton | 1,178 | 22 | 0 | 0 |
 | Marblehead | 1,759 | 37 | 0 | 0 |
 | Swampscott with Nahant | 1,196 | 28 | 0 | 0 |
-| Pelham NH | 718 | 23 | 0 | 0 |
+| Pelham NH | 718 | 22 | 0 | 0 |
 | Salem NH | not yet | | | |
-| Hudson NH | not yet | | | |
-| Windham NH | not yet | | | |
+| Hudson NH | 1,581 | 38 | 0 | 0 |
+| Windham NH | 1,163 | 16 | 0 | 0 |
 | Gloucester | not yet | | | |
 | Newburyport | not yet | | | |
 | Amesbury | not yet | | | |
@@ -26,7 +26,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Rowley | not yet | | | |
 | Georgetown | not yet | | | |
 | Small towns | not yet | | | |
-| **All** | **22,571** | **473** | **0** | **0** |
+| **All** | **25,315** | **526** | **0** | **0** |
 
 ## The five best in each town
 
@@ -49,6 +49,10 @@ Best first, only from the ones we looked up.
 **Swampscott:** not looked up yet
 
 **Pelham NH:** not looked up yet
+
+**Hudson NH:** not looked up yet
+
+**Windham NH:** not looked up yet
 
 "Small towns" is one list for Topsfield, Essex, Rockport, Boxford, Hamilton, Manchester-by-the-Sea, Newbury and Wenham. Each place says its town.
 

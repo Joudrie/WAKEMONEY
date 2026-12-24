@@ -58,5 +58,19 @@
   "park": "pulpit rock rd|industrial park dr|bridge st park",
   "dir": "pelham-nh",
   "code": "Pel"
+ },
+ {
+  "n": "Hudson NH",
+  "busy": "lowell rd|derry rd|central st|derry st|river rd|industrial dr|robinson rd|rebel rd|old derry rd",
+  "park": "sagamore park rd|sagamore park dr|executive dr|wentworth dr|constitution dr|friars dr|park ave|hampshire dr|flagstone dr|river rd park|clement rd|tracy ln|christine dr|security dr",
+  "dir": "hudson-nh",
+  "code": "Hud"
+ },
+ {
+  "n": "Windham NH",
+  "busy": "rockingham rd|indian rock rd|range rd|lowell rd|cobbetts pond rd|haverhill rd|mammoth rd",
+  "park": "industrial dr|wall st|ledge rd|roulston rd|enterprise dr",
+  "dir": "windham-nh",
+  "code": "Win"
  }
 ]
