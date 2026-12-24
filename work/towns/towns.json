@@ -79,5 +79,12 @@
   "park": "industrial dr|wall st|ledge rd|roulston rd|enterprise dr",
   "dir": "windham-nh",
   "code": "Win"
+ },
+ {
+  "n": "Gloucester",
+  "busy": "main st|washington st|eastern ave|essex ave|commercial st|rogers st|western ave|harbor loop|pleasant st|lexington ave|gloucester crossing rd|railroad ave|maplewood ave|blackburn dr|middle st|rocky neck ave",
+  "park": "kondelin rd|blackburn cir|blackburn circle|great republic dr|heritage way|pond rd",
+  "dir": "gloucester",
+  "code": "Glo"
  }
 ]

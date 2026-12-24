@@ -8,7 +8,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 |---|---|---|---|---|
 | Lynn | 4,504 | 140 | 40 | 14 |
 | Salem | 4,065 | 67 | 0 | 0 |
-| Beverly | 4,309 | 74 | 0 | 0 |
+| Beverly | 4,309 | 74 | 40 | 9 |
 | Danvers | 3,412 | 53 | 0 | 0 |
 | North Reading | 1,430 | 29 | 0 | 0 |
 | Middleton | 1,178 | 22 | 0 | 0 |
@@ -18,7 +18,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Salem NH | 3,564 | 60 | 0 | 0 |
 | Hudson NH | 1,581 | 38 | 0 | 0 |
 | Windham NH | 1,163 | 16 | 0 | 0 |
-| Gloucester | not yet | | | |
+| Gloucester | 2,697 | 58 | 0 | 0 |
 | Newburyport | not yet | | | |
 | Amesbury | not yet | | | |
 | Ipswich | not yet | | | |
@@ -26,7 +26,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Rowley | not yet | | | |
 | Georgetown | not yet | | | |
 | Small towns | not yet | | | |
-| **All** | **28,879** | **586** | **40** | **14** |
+| **All** | **31,576** | **644** | **80** | **23** |
 
 ## The five best in each town
 
@@ -36,7 +36,7 @@ Best first, only from the ones we looked up.
 
 **Salem:** not looked up yet
 
-**Beverly:** not looked up yet
+**Beverly:** Waldbaum & Dunn - MA Drunk Driving Defense Only, (978) 921-4100; Michael's Auto Body, (978) 927-4964; Sullivan Team, (781) 771-9949; Kristiad Tailoring, (978) 652-6432; Medical Psychology Center, (978) 921-4000
 
 **Danvers:** not looked up yet
 
@@ -55,6 +55,8 @@ Best first, only from the ones we looked up.
 **Hudson NH:** not looked up yet
 
 **Windham NH:** not looked up yet
+
+**Gloucester:** not looked up yet
 
 "Small towns" is one list for Topsfield, Essex, Rockport, Boxford, Hamilton, Manchester-by-the-Sea, Newbury and Wenham. Each place says its town.
 

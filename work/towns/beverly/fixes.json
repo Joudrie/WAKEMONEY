@@ -1,0 +1,809 @@
+[
+ {
+  "id": "Bev-255",
+  "name": "LeClair Dental",
+  "open": "yes",
+  "why": "Review Dec 2026 on MapQuest; own site loads",
+  "phone": "(978) 927-4700",
+  "phone_ok": "site",
+  "website": "http://leclairdental.com/",
+  "website_state": "fine",
+  "note": "Own site now fits a phone and looks looked after. The https address did not connect from here, though http loaded.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.7 (111)",
+  "page": "",
+  "source": [
+   "http://leclairdental.com/",
+   "https://startpage.mapquest.com/us/massachusetts/leclair-dental-124760",
+   "https://reviews.birdeye.com/leclair-dental-155341425867047"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-270",
+  "name": "Harborlight House Properties",
+  "open": "probably",
+  "why": "Operator's site is current in 2026; directory listing matches address and phone",
+  "phone": "(978) 927-2121",
+  "phone_ok": "listed",
+  "website": "https://harborlighthomes.org/homes/harborlight-house-beverly-ma",
+  "website_state": "fine",
+  "note": "Supportive senior housing run by the nonprofit Harborlight Homes, which has its own good website.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://harborlighthomes.org/",
+   "https://local.baystatebanner.com/beverly-ma/harborlight-house-978-927-2121"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-319",
+  "name": "Heney & Associates LLC",
+  "open": "probably",
+  "why": "Directory and review-site listings agree; no dated 2026 activity found",
+  "phone": "(978) 921-1050",
+  "phone_ok": "listed",
+  "website": "http://www.heneylaw.com/",
+  "website_state": "ask",
+  "note": "Their website refused our request (error 406), so look at heneylaw.com by hand before pitching. Listings name attorney William E. Heney.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.2 (20)",
+  "page": "",
+  "source": [
+   "https://trustanalytica.org/us/ma/beverly/reviews/heney-associates-llc",
+   "https://attorneys.regionaldirectory.us/beverly-ma.htm",
+   "http://www.heneylaw.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-382",
+  "name": "Creation Station Preschool Daycare",
+  "open": "probably",
+  "why": "Listings agree on address; Winnie shows a license, retrieved Oct 2025",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "ask",
+  "note": "creationstationpreschool.com (the domain of the email on record) would not open from here, so check it before calling. No listing we saw confirmed the phone.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://winnie.com/place/creation-station-preschool-and-day-care-beverly",
+   "https://www.care.com/b/l/creation-station-pre-school/beverly-ma"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-387",
+  "name": "Todd's Automotive Repair Service",
+  "open": "probably",
+  "why": "Own site and Birdeye agree; newest dated review seen is Sept 2025",
+  "phone": "(978) 927-6277",
+  "phone_ok": "site",
+  "website": "https://www.toddsautorepair.com/",
+  "website_state": "fine",
+  "note": "Working, phone-friendly site with https (copyright 2021). It loaded unstyled on one try and properly on the next.",
+  "skip": "",
+  "ask_for": "Todd Michaud",
+  "stars": "5.0 (444)",
+  "page": "",
+  "source": [
+   "https://www.toddsautorepair.com/",
+   "https://reviews.birdeye.com/todds-automotive-repair-156042236324955",
+   "https://reviews.birdeye.com/d/auto-repair/beverly-ma"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-396",
+  "name": "Farms Full Service",
+  "open": "yes",
+  "why": "Review Jan 2026 on MapQuest",
+  "phone": "(978) 922-9400",
+  "phone_ok": "site",
+  "website": "https://farmsfullservice.com/",
+  "website_state": "fine",
+  "note": "Site fits a phone and is tidy, though it says copyright 2015 and has a typo in the main heading. It gives 39 West St, not 31.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.7 (163)",
+  "page": "",
+  "source": [
+   "https://farmsfullservice.com/",
+   "https://startpage.mapquest.com/us/massachusetts/farms-full-service-43780584",
+   "https://reviews.birdeye.com/farms-full-service-149409288367914"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-471",
+  "name": "Achieve Performance + Wellness",
+  "open": "probably",
+  "why": "Linktree page data shows an update in July 2026; own site is copyright 2021",
+  "phone": "(978) 317-2237",
+  "phone_ok": "site",
+  "website": "https://robgags.wixsite.com/website-1",
+  "website_state": "fine",
+  "note": "Has a free Wix site (not on record) that fits a phone but carries the Wix banner and a 2021 date. 730 Hale St was not confirmed.",
+  "skip": "",
+  "ask_for": "Rob Gagnon",
+  "stars": "",
+  "page": "https://instagram.com/gagnonfit",
+  "source": [
+   "https://linktr.ee/gagnonfit",
+   "https://robgags.wixsite.com/website-1",
+   "https://robgags.wixsite.com/website-1/classes"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-494",
+  "name": "Sullivan Team",
+  "open": "yes",
+  "why": "Team resume file on their site dated Mar 2026",
+  "phone": "(781) 771-9949",
+  "phone_ok": "site",
+  "website": "https://sullivanteam.com/",
+  "website_state": "old",
+  "note": "Kathy and Terry Sullivan's team at RE/MAX Beacon. Own site is not built for phones; sullivanteam.net shows the same site. The number is Kathy's direct line; Terry's is (781) 771-9929.",
+  "skip": "",
+  "ask_for": "Kathleen Sullivan",
+  "stars": "",
+  "page": "https://www.facebook.com/SullivanTeamRemax",
+  "source": [
+   "https://sullivanteam.com/",
+   "https://www.sullivanteam.net/",
+   "https://media.imaxws.com/100/team-resumes-03172026.pdf"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-831",
+  "name": "Stinson Law",
+  "open": "unsure",
+  "why": "Only undated lawyer directory listings",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Avvo lists Stinson Law at 300 Cummings Center Ste 3350, not 500. No listing we saw confirmed the phone.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.avvo.com/business-lawyer/ma/beverly.html",
+   "https://www.avvo.com/attorneys/01915-ma-jeffrey-stinson-4572967.html"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-856",
+  "name": "All Clean Inc.",
+  "open": "unsure",
+  "why": "One unclaimed listing; newest review about a year old",
+  "phone": "(978) 766-6810",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Office cleaning, not a builder. allcleaninc.com would not open and may not be theirs.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (10)",
+  "page": "",
+  "source": [
+   "https://reviews.birdeye.com/all-clean-inc-166246345576680"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-899",
+  "name": "Medical Psychology Center",
+  "open": "probably",
+  "why": "WebMD, Sharecare and other listings agree on address and phone; none dated 2026",
+  "phone": "(978) 921-4000",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Group practice in Suite 456J. Only directory pages found, including the hub.biz one on record; the medicalpsychologycenter.com email domain did not load. One listing shows 921-4700.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://providers.sharecare.com/find-a-doctor/group-profile/ma-massachusetts/beverly/medical-psychology-center-x8dnjf",
+   "https://doctor.webmd.com/practice/medical-psychology-center-llc-58c3f8ad-6b01-46dd-9e08-c0642f0f594f"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-934",
+  "name": "Dino & Son Paving & Sealcoating",
+  "open": "probably",
+  "why": "Checkbook review Jul 2025; listings agree on address and phone",
+  "phone": "(978) 922-7124",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "ask",
+  "note": "No confirmed website. dinoandson.com and dinoandsonpaving.com showed verification checks, so we don't know if either is theirs; check before calling.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.checkbook.org/ma/beverly/pavers/dino-and-son-paving-and-sealcoating/znxld",
+   "https://www.experience.com/reviews/all-23269043",
+   "http://dinoandson.com/",
+   "http://dinoandsonpaving.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-954",
+  "name": "Fabiane Tavares Beauty and Academy",
+  "open": "unsure",
+  "why": "No trace found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Nothing found under this name. Only their Facebook address is on record, which we could not read.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.fresha.com/lp/en/tt/makeup-artists/in/us-boston/beverly"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-991",
+  "name": "DesRosiers & Tierney",
+  "open": "yes",
+  "why": "Own website is marked copyright 2026",
+  "phone": "(978) 993-0245",
+  "phone_ok": "site",
+  "website": "https://dtsestatelaw.com/",
+  "website_state": "fine",
+  "note": "Has a current, phone-friendly website. Estate planning firm with offices in Duxbury, Beverly, Boston and Orleans.",
+  "skip": "",
+  "ask_for": "James Tierney or Brian DesRosiers",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://dtsestatelaw.com/",
+   "https://dtsestatelaw.com/contact-us/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1002",
+  "name": "Waldbaum & Dunn - MA Drunk Driving Defense Only",
+  "open": "yes",
+  "why": "Google review shown on Birdeye dated Nov 18, 2026",
+  "phone": "(978) 921-4100",
+  "phone_ok": "site",
+  "website": "http://www.ma-oui.com/",
+  "website_state": "old",
+  "note": "Site is dated: the phone version is tiny and oversized for the screen, and the desktop version has no mobile layout. It calls the firm Joseph Waldbaum Law Offices, not Waldbaum & Dunn.",
+  "skip": "",
+  "ask_for": "Joseph Waldbaum",
+  "stars": "4.9 (135)",
+  "page": "",
+  "source": [
+   "https://www.ma-oui.com/mobile/",
+   "https://reviews.birdeye.com/joseph-waldbaum-esq-155667875971132"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1072",
+  "name": "Dave Allen and Co",
+  "open": "unsure",
+  "why": "No listing found under this name, address or phone",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Two searches and guessed web addresses turned up nothing. The Facebook page on record asks for a login, so it was not checked.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.buildzoom.com/contractor/michael-allen-beverly"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1077",
+  "name": "Coastal Pool Services",
+  "open": "unsure",
+  "why": "Only one undated directory listing found",
+  "phone": "(978) 927-9433",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Seasonal pool opening and closing service according to the one listing. No dated sign of life.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://lantern.llc/b/coastal-pool-services-beverly"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1100",
+  "name": "Michael's Auto Body",
+  "open": "yes",
+  "why": "On Plymouth Rock's repair shop list dated September 2026",
+  "phone": "(978) 927-4964",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Body shop on insurer repair lists, no website of its own found. michaelsautobody.com refused our request and may be another shop. Our record types it as towing; listings say auto body.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.8 (188)",
+  "page": "",
+  "source": [
+   "https://www.plymouthrock.com/pdf/repair-shops/ma/Essex.pdf",
+   "https://reviews.birdeye.com/michaels-auto-body-149409305822720",
+   "https://www.mapfreinsurance.com/media/Essex_12-24.pdf"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1150",
+  "name": "Stephanie's Hair Design",
+  "open": "probably",
+  "why": "Several salon directories agree on name and address; one updated about June 2025",
+  "phone": "(978) 927-9772",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Small salon with directory listings only.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.atly.com/location/Stephanies-Hair-Design",
+   "https://www.fresha.com/lp/en/tt/hair-colouring/in/us-boston/beverly",
+   "https://www.bestprosintown.com/ma/beverly/stephanies-/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1173",
+  "name": "Cianciulli and Ouellette",
+  "open": "probably",
+  "why": "Avvo, Martindale and Super Lawyers list the office at 163 Cabot St; no 2026 activity seen",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Listed as Cianciulli Law Offices, attorney Lori A. Cianciulli; nothing found for an Ouellette. The phone on record could not be confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.avvo.com/attorneys/01915-ma-lori-cianciulli-1434994.html",
+   "https://profiles.superlawyers.com/massachusetts/beverly/lawyer/lori-a-cianciulli/10666795-4153-43f0-a6f7-547455253c2e.html",
+   "https://www.martindale.com/attorney/lori-a-cianciulli-646744/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1229",
+  "name": "Alex Auto Detailing",
+  "open": "unsure",
+  "why": "No listing tied to this name, address or phone",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "A booking page for an 'Alex Detailing' exists but shows nothing tying it to this business.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://book.heygoldie.com/Alex-Detailing"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1243",
+  "name": "All Wheels",
+  "open": "yes",
+  "why": "On insurer's registered body shop list dated Sep 2026; Birdeye review May 2026",
+  "phone": "(978) 927-2568",
+  "phone_ok": "listed",
+  "website": "https://www.allwheelsinc.com/",
+  "website_state": "ask",
+  "note": "Legal name is Elite Collision Center Inc. MapQuest says permanently closed (undated), against newer signs. Their site gives a security warning on https, and http shows a verification check we did not pass.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.7 (56)",
+  "page": "",
+  "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
+   "https://reviews.birdeye.com/all-wheels-inc-156052498690964",
+   "https://startpage.mapquest.com/us/massachusetts/all-wheels-124912",
+   "http://allwheelsinc.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1256",
+  "name": "Jackie's Tees and Custom Apparel",
+  "open": "unsure",
+  "why": "No listing found; only the Instagram and Facebook addresses on record",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://jackiestees.com",
+  "website_state": "ask",
+  "note": "jackiestees.com forwards to a supplier-style catalog on 4logowearables.com that would not load for us, so check it by hand. The phone on record could not be confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://jackiestees.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1260",
+  "name": "Ultimate Automobile Sales",
+  "open": "unsure",
+  "why": "No listing found under this name or phone",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "A BBB used-car category page shows a dealer at this address without a readable name. ultimateautosales.com is not theirs as far as we can tell.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://bbb.org/us/ma/beverly/category/used-car-dealers"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1555",
+  "name": "Dynamic Insulation Inc",
+  "open": "probably",
+  "why": "Business directories agree on name and address; HomeYou page dated April 2026 lists it",
+  "phone": "(978) 927-4480",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Insulation contractor with directory listings only.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://naicslist.com/company-profile/dynamic-insulation-inc-beverly-ma-01915",
+   "https://www.homeyou.com/ma/attic-insulation-beverly-costs",
+   "https://www.cybo.com/US/gloucester/insulation-contractor"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1583",
+  "name": "Home Residential Realty, LLC",
+  "open": "unsure",
+  "why": "No trace found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "sellwithhome.com, the domain of the email on record, does not resolve.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://sellwithhome.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1611",
+  "name": "Trevor Patterson",
+  "open": "unsure",
+  "why": "No trace of this agent found",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "The address on record is Keller Williams Evolution's Beverly office (Suite 1550). No listing ties this name to it.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.ratemyagent.com/real-estate-agency/keller-williams-evolution-beverly-fd516/sales"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1625",
+  "name": "Jonathan Mannion Realtor",
+  "open": "probably",
+  "why": "Current Lamacchia Realty agent page; Linktree last updated late 2025",
+  "phone": "(781) 812-6773",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Agent in Lamacchia Realty's Beverly office. Has a Linktree and a brokerage profile, no site of their own; jonathanmannion.com is someone else's.",
+  "skip": "part of a bigger one",
+  "ask_for": "Jonathan Mannion",
+  "stars": "",
+  "page": "https://www.facebook.com/MyRealtorJon/",
+  "source": [
+   "https://www.lamacchiarealty.com/team_members/jonathan-mannion/",
+   "https://linktr.ee/JonathanMannion",
+   "https://www.jonathanmannion.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1631",
+  "name": "Mayo & Company",
+  "open": "probably",
+  "why": "Listed as a Lamacchia Realty agent; no 2026-dated activity seen",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Diane Mayo works under Lamacchia Realty, at its 600 Cummings Center office. Profiles on Homes.com and Zillow.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.homes.com/real-estate-agents/diane-mayo/h42bc43",
+   "https://www.zillow.com/profile/DianeMayo",
+   "https://www.cummings.com/client-resources/newsletters/metronorth-news_june-26.pdf"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1660",
+  "name": "Ben and Sons Construction",
+  "open": "probably",
+  "why": "Thumbtack review Aug 2025; Birdeye listing matches address and phone",
+  "phone": "(978) 201-8616",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Masonry work. Ben the Mason is listed at the same street address with its own good site (benthemason.com) and a different number, (978) 408-1392. Ask if it is the same outfit.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (8)",
+  "page": "",
+  "source": [
+   "https://www.thumbtack.com/ma/beverly/masonry-contractors/ben-sons-construction/service/555720204863791115",
+   "https://reviews.birdeye.com/d/contractors/beverly-ma/?page=2",
+   "https://startpage.mapquest.com/us/massachusetts/ben-the-mason-365060949",
+   "https://benthemason.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1770",
+  "name": "Robin Martyn-Churchill Properties",
+  "open": "yes",
+  "why": "Client review about Nov 2026 on Birdeye",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Robin Martyn is an agent with Churchill Properties, a multi-office firm (churchillprop.com). No personal site or direct number confirmed.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://reviews.birdeye.com/churchill-properties-165004327115032",
+   "https://www.ratemyagent.com/real-estate-agent/robin-martyn-b07oyj/sales"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1794",
+  "name": "Centerville Woods",
+  "open": "probably",
+  "why": "Listed on manager's current site; MapQuest review Jun 2025",
+  "phone": "(978) 922-5043",
+  "phone_ok": "site",
+  "website": "",
+  "website_state": "page",
+  "note": "55+ apartment community managed by Harbor Management, not home care. It has no site of its own that we found.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://harbormgmt.com/contact/",
+   "https://startpage.mapquest.com/us/massachusetts/centerville-woods-125343"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1808",
+  "name": "TJ's Plumbing & Heating",
+  "open": "unsure",
+  "why": "Only an unclear BBB category listing",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "A BBB page shows T J's Plumbing & Heating at a different Beverly address. TJ's in Foxboro is a different company, and tjsplumbingandheating.com is a parked page.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://terminus.prod.bbb.org/us/ma/beverly/category/plumber",
+   "https://www.tjsplumbingandheating.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1811",
+  "name": "A Corelli & Son",
+  "open": "probably",
+  "why": "Own site, Superpages and BBB listings agree; newest date seen is older than 2026",
+  "phone": "(978) 922-4410",
+  "phone_ok": "site",
+  "website": "http://www.corelliplumbing.com",
+  "website_state": "old",
+  "note": "Very short site, copyright 2016, no https. It fits a phone. Says they have served the North Shore since 1947.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (4)",
+  "page": "",
+  "source": [
+   "http://www.corelliplumbing.com/",
+   "https://reviews.birdeye.com/corelli-plumbing-166783365020448"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1820",
+  "name": "The McClain Group",
+  "open": "probably",
+  "why": "Zillow team page shows a sale within the last year; no exact date",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Katie McClain's team at Engel & Völkers By the Sea. Profiles on Zillow and Homes.com.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.zillow.com/profile/McClain%20Group",
+   "https://www.homes.com/real-estate-agents/katie-mcclain/frqj9ms"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1825",
+  "name": "Devlyn Brackett",
+  "open": "probably",
+  "why": "RealTrends shows the team's 2025 sales; an undated property page gives this phone",
+  "phone": "(781) 608-7202",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "ask",
+  "note": "Part of the Brackett Janis Group at Engel & Völkers, whose office is listed in Gloucester, not Beverly. brackettjanisgroup.com showed a bot check, so it was not viewed.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.private-air-mag.com/realestate/965-973-hale-street-beverly-ma",
+   "https://www.realtrends.com/team-profile/brackettjanisgroup-massachusetts-engelvolkers"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1838",
+  "name": "Ascent Building Solutions",
+  "open": "unsure",
+  "why": "No trace found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Nothing found under this name in Beverly or for this number.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://bbb.org/us/ma/beverly/category/building-contractors"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-1873",
+  "name": "Kristiad Tailoring",
+  "open": "yes",
+  "why": "Yelp reviews May 2026, shown on MapQuest",
+  "phone": "(978) 652-6432",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "A tailoring and alterations shop, not a builder.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://startpage.mapquest.com/us/massachusetts/kristiad-tailoring-345364955"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-2031",
+  "name": "Dan Tesler",
+  "open": "unsure",
+  "why": "Only an undated law-firm directory profile; old web domain no longer resolves",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.teslerlaw.com/",
+  "website_state": "down",
+  "note": "A profile lists Daniel A. Tesler, LLC, a patent and trademark practice tied to Beverly and Rockland, Maine. No working website or confirmed phone.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.bcgsearch.com/bestlawfirms/Kroy0/Daniel-A-Tesler-LLC/rankings",
+   "http://www.teslerlaw.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Bev-2142",
+  "name": "All Services Group, Inc",
+  "open": "unsure",
+  "why": "Only undated directory listings, and their web domain no longer resolves",
+  "phone": "(978) 236-8000",
+  "phone_ok": "listed",
+  "website": "http://allservicesgroupinc.net",
+  "website_state": "down",
+  "note": "Old website is gone and no newer one was found. Confirm they are still operating.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.homeyou.com/all-services-group-inc-beverly-ma",
+   "http://allservicesgroupinc.net"
+  ],
+  "date": "2026-12-24"
+ }
+]
