@@ -19,7 +19,7 @@ export default S => {
   return (dt, t, k) => {
     age += dt; const w = hump(k, .25, .9, 1.25, 1.85), hot = ss(k, 1.45, 2) * (1 - ss(k, 2.5, 3)), big = 1 + hot * .42 - w * .55 + fl2 * .35 + ss(k, 2.5, 3) * .1; tv *= Math.pow(.15, dt); fl2 *= Math.pow(.2, dt); turn += dt * tv - S.v * dt * .8; wh.rotation.z = turn + k * 3.4;
     parts.forEach(([g, p, n], i) => { g.position.set(p.x + n.x * w * .3, p.y + n.y * w * .3, p.z + n.z * w * .3 + Math.sin(t * 2 + i) * .03 * w); });
-    const on = still ? 1 : ss(age, .7, 1.2); U.t.value = t; U.hot.value = hot; F.scale.set(big * on, big * on * (1 + Math.sin(t * 11) * .015), 1); F.rotation.y = -S.R.rotation.y - S.T.rotation.y; pl.color.copy(cb).lerp(cf, hot); pl.intensity = (8 + hot * 14) * on * big * (1 + Math.sin(t * 17) * .06); halo.material.color.copy(pl.color); halo.material.opacity = (.26 + hot * .22) * on;
+    const on = still ? 1 : ss(age, .7, 1.2); U.t.value = t; U.hot.value = hot; F.scale.set(big * on, big * on * (1 + Math.sin(t * 11) * .015), 1); F.rotation.y = -S.R.rotation.y - S.T.rotation.y; pl.color.copy(cb).lerp(cf, hot); pl.intensity = (8 + hot * 14) * on * big * (1 + Math.sin(t * 17) * .06); halo.material.color.copy(pl.color); halo.visible = k < .5; halo.material.opacity = (.26 + hot * .22) * on;
     dr.visible = w > .01; if (dr.visible) { dd.forEach((d, i) => { d.t = (d.t + dt * d.v) % 1; const T = d.t; ps.set(d.x * (1 + w * .22) + d.dx * T, d.y * (1 + w * .22) + .55 * T - 2.3 * T * T, d.dz * T); const s = d.s * w * Math.min(1, T * 9) * (1 - ss(T, .75, 1)); sc.set(s, s * (1 + T * 1.1), s); dr.setMatrixAt(i, mt.compose(ps, qu, sc)); }); dr.instanceMatrix.needsUpdate = true; }
   };
 };

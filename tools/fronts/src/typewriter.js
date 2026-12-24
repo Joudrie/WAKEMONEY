@@ -72,7 +72,7 @@ export default (S, D) => {
     else { wait -= dt; if (wait <= 0) { burst = 0; const n = DOC[scene]; turn = (turn + 1) % n.length; doc = n[turn]; mode = 'out'; } }
     const sp = (mode == 'type' ? 9 : burst ? 9 : 4.2) * dt; cx += clamp(cto - cx, -sp, sp);
   };
-  const sh = blob(4.2, .34, '60,0,20'); sh.position.set(0, -1.0, .3); G.add(sh); let UPN = 0, age = 0, s1 = 0, s2 = 0, s3 = 0; const sh2 = blob(2.2, .3, '40,0,20'); PG.add(sh2); const A = V(), B = V(), glide = (s, to, dt, up) => still ? to : s + clamp(to - s, -dt * 1.6, dt * up);
+  const sh = blob(3.7, .34, '60,0,20'); sh.position.set(0, -1.0, .3); G.add(sh); let UPN = 0, age = 0, s1 = 0, s2 = 0, s3 = 0; const sh2 = blob(2.2, .3, '40,0,20'); PG.add(sh2); const A = V(), B = V(), glide = (s, to, dt, up) => still ? to : s + clamp(to - s, -dt * 1.6, dt * up);
   S.T.traverse(o => { if (o.isMesh && o != sh && o != sh2 && o != BELL) { o.castShadow = o != rib; o.receiveShadow = true; } });
   let lt = 0; return (d0, t, k) => {
     const dt = clamp(t - lt, 0, .2) || d0; lt = t; age += dt; step(dt, k); KEY.forEach(o => { o.p = Math.max(0, o.p - dt * 8); }); space.p = Math.max(0, space.p - dt * 8); space.position.y = -.665 - space.p * .05; setKeys(); BAR.forEach(b => { b.t += dt; }); setBars(); up = Math.max(0, up - dt * 7); setRib(ss(up, 0, .6)); vib.position.set(0, .24 + ss(up, 0, .6) * .075, -.232); jolt = Math.max(0, jolt - dt * 14); ding = Math.max(0, ding - dt * 1.6); lev = Math.max(0, lev - dt * 2.6);

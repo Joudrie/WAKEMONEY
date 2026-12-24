@@ -109,7 +109,7 @@ export default (S, D) => {
 
   const m4 = new THREE.Matrix4(), q4 = new THREE.Quaternion(), eu = new THREE.Euler(), sc = V(), ps = V(), P0 = V(), wh = C('#fffdf8'); let wx = 0, kk = 0, vk = 0, inTub = 0;
   return (dt, t, k) => {
-    age += dt; off = Math.max(0, off - dt); const inn = still ? 1 : pop(clamp(age * 1.6)), tub = hump(k, .3, .72, 1.18, 1.42), wet = hump(k, .55, .85, 1.32, 1.56), shake = hump(k, 1.2, 1.36, 1.5, 1.66) * go, puffed = ss(k, 1.42, 1.72), nail = ss(k, 2.45, 2.8); vk = mix(vk, dt ? (k - kk) / dt : 0, .2); kk = k;
+    S.size = k ? 1.7 : 1.36; age += dt; off = Math.max(0, off - dt); const inn = still ? 1 : pop(clamp(age * 1.6)), tub = hump(k, .3, .72, 1.18, 1.42), wet = hump(k, .55, .85, 1.32, 1.56), shake = hump(k, 1.2, 1.36, 1.5, 1.66) * go, puffed = ss(k, 1.42, 1.72), nail = ss(k, 2.45, 2.8); vk = mix(vk, dt ? (k - kk) / dt : 0, .2); kk = k;
     // the trim goes round and round: the dog, the cat, done, and poof
     const cyc = still ? 3.1 : t % 9.4, trimOn = hump(k, 1.62, 1.86, 2.3, 2.5), cD = ss(cyc, .5, 2.9), cC = ss(cyc, 3.7, 6.1), back = ss(cyc, 8.3, 8.6), cutD = Math.max(ss(k, 2.3, 2.5), (cD - back) * trimOn), cutC = Math.max(ss(k, 2.3, 2.5), (cC - back) * trimOn);
     // the magnet, like a crane

@@ -3,7 +3,7 @@ import { THREE, M, shiny, chrome, lit, mesh, group, paint, vase, ss, hump, mix, 
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 export default (S, D) => {
-  S.size = 1.75; S.wideK = 1.13; S.sway = .3; S.idle = 0; S.tilt = .2; S.tall = .86; S.span = .98; const sun = lit(S, { env: .5, sun: 1.75, from: [2.6, 5.4, 3.6] }), r = seeded(1131), TAU = Math.PI * 2, PI = Math.PI, go = still ? 0 : 1, G = group(), O = new THREE.Object3D(), C = new THREE.Color(), C2 = new THREE.Color(), V = (...a) => new THREE.Vector3(...a);
+  S.size = 1.75; S.wideK = 1.13; S.sway = .3; S.idle = 0; S.tilt = .2; S.tall = .97; S.span = .98; const sun = lit(S, { env: .5, sun: 1.75, from: [2.6, 5.4, 3.6] }), r = seeded(1131), TAU = Math.PI * 2, PI = Math.PI, go = still ? 0 : 1, G = group(), O = new THREE.Object3D(), C = new THREE.Color(), C2 = new THREE.Color(), V = (...a) => new THREE.Vector3(...a);
   S.R.add(G); G.position.y = -1.13;
   S.r.shadowMap.enabled = true; S.r.shadowMap.type = THREE.PCFSoftShadowMap; sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); Object.assign(sun.shadow.camera, { left: -2.1, right: 2.1, top: 2.3, bottom: -2.1, near: 1, far: 14 }); sun.shadow.bias = -.0006; sun.shadow.normalBias = .02; sun.shadow.radius = 5;
   // many small parts into one mesh for each material

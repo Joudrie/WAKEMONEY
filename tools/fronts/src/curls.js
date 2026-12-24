@@ -1,7 +1,7 @@
 // A wig full of curlers. They pop out as you scroll and the curls drop down bouncing. Tap to pop the lot.
 import { THREE, M, shiny, chrome, lit, mesh, group, paint, ss, hump, mix, clamp, pop, seeded, still, blob } from './kit.js';
 export default (S, D) => {
-  S.size = 1.5; S.sway = .55; S.idle = 0; S.tilt = .08; S.tall = 1.02; lit(S, { env: .66, sun: 1.8, from: [2.5, 4, 5] }); const r = seeded(87), G = group(), HD = group(), TAU = Math.PI * 2; S.R.add(G); G.add(HD);
+  S.size = 1.5; S.sway = .55; S.idle = 0; S.tilt = .08; S.tall = 1.15; lit(S, { env: .66, sun: 1.8, from: [2.5, 4, 5] }); const r = seeded(87), G = group(), HD = group(), TAU = Math.PI * 2; S.R.add(G); G.add(HD);
   // the stand
   const foam = M(D.head || '#fff4e6', { roughness: .85 }), prof = [[0, -1.42], [.5, -1.42], [.53, -1.38], [.5, -1.33], [.3, -1.26], [.235, -1.1], [.225, -.9], [.24, -.74], [.31, -.62]].map(p => new THREE.Vector2(...p)); HD.add(mesh(new THREE.LatheGeometry(prof, 72), foam)); const sk = new THREE.SphereGeometry(1, 72, 54), sp = sk.attributes.position; for (let i = 0; i < sp.count; i++) { let x = sp.getX(i), y = sp.getY(i), z = sp.getZ(i); const jaw = ss(-y, .1, .95); sp.setXYZ(i, x * mix(.6, .36, jaw), y * .76, z * mix(.68, .5, jaw) + jaw * .1); } sk.computeVertexNormals(); HD.add(mesh(sk, foam, 0, 0, 0)); const nose = mesh(new THREE.SphereGeometry(.09, 24, 18), foam, 0, -.12, .655); nose.scale.set(.8, 1.6, .8); HD.add(nose);
   // shut eyes with long lashes and red lips, so it has some attitude

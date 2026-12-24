@@ -12,6 +12,6 @@ export default (S, { face }) => {
   return (dt, t, k) => {
     age += dt; const da = S.a - la.a; la.a = S.a; if (Math.abs(da) > .0004 && Math.abs(S.v) > .15) off = clamp(off + S.v * dt * 7, -8, 30); if (k > .3) off *= Math.pow(.2, dt);
     const base = mix(58, 72, ss(k, .3, .95)) + 16 * ss(k, 1.15, 1.45) - 20 * ss(k, 1.5, 2.05), want = clamp(base + off, 50, 90); T += (want - T) * Math.min(1, dt * 5); ring.rotation.z = -(T - 70) * .13; const dr = ss(k, 2.3, 2.9); draw(T, k > 1.2 && k < 2.6 ? 'Cooling' : T > 64 ? 'Heating' : 'Brrr', dr); G.scale.setScalar(1 + dr * .04);
-    const hot = clamp((T - 60) / 10) * (1 - ss(k, 1.4, 1.8)) , warm = hot > .5 ? 1 : -1; dir += (warm - dir) * Math.min(1, dt * 1.4); D.material.color.copy(cw).lerp(ch, hot); D.material.opacity = .95 * (1 - ss(k, 2.2, 2.6)); p.forEach((o, i) => { o.y += dt * dir * o.s * .9; if (o.y < -3.5) o.y = 3.5; if (o.y > 3.5) o.y = -3.5; D.a.set([o.x + Math.sin(t * o.s + o.q) * .25, o.y, o.z], i * 3); }); D.push(); S.temp = clamp((T - 58) / 14);
+    D.visible = k < .5; const hot = clamp((T - 60) / 10) * (1 - ss(k, 1.4, 1.8)) , warm = hot > .5 ? 1 : -1; dir += (warm - dir) * Math.min(1, dt * 1.4); D.material.color.copy(cw).lerp(ch, hot); D.material.opacity = .95 * (1 - ss(k, 2.2, 2.6)); p.forEach((o, i) => { o.y += dt * dir * o.s * .9; if (o.y < -3.5) o.y = 3.5; if (o.y > 3.5) o.y = -3.5; D.a.set([o.x + Math.sin(t * o.s + o.q) * .25, o.y, o.z], i * 3); }); D.push(); S.temp = clamp((T - 58) / 14);
   };
 };

@@ -2,7 +2,7 @@
 import { THREE, M, shiny, chrome, lit, mesh, group, paint, loft, ss, hump, mix, clamp, pop, seeded, still, blob } from './kit.js';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 export default (S, D) => {
-  S.size = 1.5; S.sway = .3; S.idle = 0; S.tilt = .1; S.tall = 1.02; const sun = lit(S, { env: .72, sun: 1.75, from: [2.4, 4, 5] }), r = seeded(9), G = group(), TAU = Math.PI * 2; S.R.add(G); const V = (...a) => new THREE.Vector3(...a);
+  S.size = 1.5; S.sway = .3; S.idle = 0; S.tilt = .1; S.tall = 1.12; const sun = lit(S, { env: .72, sun: 1.75, from: [2.4, 4, 5] }), r = seeded(9), G = group(), TAU = Math.PI * 2; S.R.add(G); const V = (...a) => new THREE.Vector3(...a);
   const fur = '#a39a90', dk = '#5d534b', cream = '#fff6ea', pink = '#f59aa8', tube = (P, w, m, n = 40, c = 8) => mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(P.map(p => V(...p))), n, w, c), m), ball = (R, m, x, y, z, a = 1, b = 1, c = 1, n = 40) => { const o = mesh(new THREE.SphereGeometry(R, n, Math.round(n * .7)), m, x, y, z); o.scale.set(a, b, c); return o; };
   // striped flannel
   const flannel = (w, h, n, turn) => { const t = paint(w, h, g => { g.fillStyle = D.pj || '#7a2f96'; g.fillRect(0, 0, w, h); const q = w / n; for (let i = 0; i < n; i++) { g.fillStyle = '#ffd34f'; g.fillRect(i * q + q * .12, 0, q * .17, h); g.fillStyle = '#ffffff'; g.fillRect(i * q + q * .52, 0, q * .3, h); } for (let i = 0; i < 1500; i++) { g.fillStyle = r() > .5 ? '#ffffff14' : '#2a0b3a14'; g.fillRect(r() * w, r() * h, 2, 9); } }, { wrap: 1 }); if (turn) { t.center.set(.5, .5); t.rotation = Math.PI / 2; } return new THREE.MeshPhysicalMaterial({ map: t, roughness: .85, sheen: 1, sheenRoughness: .5, sheenColor: new THREE.Color('#ffe6ff') }); };
