@@ -1,0 +1,33 @@
+# Template photos: where they came from
+
+All are free for business use with no credit needed. They are stand-ins until the owner has their own.
+Unsplash License: https://unsplash.com/license
+
+- barber/hero.webp: https://images.unsplash.com/photo-1585747860715-2ba37e788b70 (Unsplash License)
+- barber/place.webp: https://images.unsplash.com/photo-1536520002442-39764a41e987 (Unsplash License)
+- barber/chair.webp: https://images.unsplash.com/photo-1512690459411-b9245aed614b (Unsplash License)
+- barber/work1.webp: https://images.unsplash.com/photo-1622286342621-4bd786c2447c (Unsplash License)
+- barber/work2.webp: https://images.unsplash.com/photo-1541533848490-bc8115cd6522 (Unsplash License)
+- barber/work3.webp: https://images.unsplash.com/photo-1599011176306-4a96f1516d4d (Unsplash License)
+- barber/work4.webp: https://images.unsplash.com/photo-1567894340315-735d7c361db0 (Unsplash License)
+- barber/shave.webp: https://images.unsplash.com/photo-1596728325488-58c87691e9af (Unsplash License)
+- barber/hands.webp: https://images.unsplash.com/photo-1493256338651-d82f7acb2b38 (Unsplash License)
+- barber/person.webp: https://images.unsplash.com/photo-1635273051937-a0ddef9573b6 (Unsplash License)
+- barber/pole.webp: https://images.unsplash.com/photo-1519500528352-2d1460418d41 (Unsplash License)
+- barber/detail.webp: https://images.unsplash.com/photo-1587909209111-5097ee578ec3 (Unsplash License)
+- barber/oldschool.webp: https://images.unsplash.com/photo-1629881544138-c45fc917eb81 (Unsplash License)
+- restaurant/hero.webp: https://images.unsplash.com/photo-1579751626657-72bc17010498 (Unsplash License)
+- restaurant/room.webp: https://images.unsplash.com/photo-1582970552008-ac972035ba25 (Unsplash License)
+- restaurant/room2.webp: https://images.unsplash.com/photo-1582779917449-573fc270f671 (Unsplash License)
+- restaurant/oven.webp: https://images.unsplash.com/photo-1622880833523-7cf1c0bd4296 (Unsplash License)
+- restaurant/margherita.webp: https://images.unsplash.com/photo-1574071318508-1cdbab80d002 (Unsplash License)
+- restaurant/pepperoni.webp: https://images.unsplash.com/photo-1628840042765-356cda07504e (Unsplash License)
+- restaurant/spaghetti.webp: https://images.unsplash.com/photo-1622973536968-3ead9e780960 (Unsplash License)
+- restaurant/penne.webp: https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9 (Unsplash License)
+- restaurant/meatballs.webp: https://images.unsplash.com/photo-1515516969-d4008cc6241a (Unsplash License)
+- restaurant/lasagna.webp: https://images.unsplash.com/photo-1619895092538-128341789043 (Unsplash License)
+- restaurant/tiramisu.webp: https://images.unsplash.com/photo-1571877227200-a0d98ea607e9 (Unsplash License)
+- restaurant/salad.webp: https://images.unsplash.com/photo-1546793665-c74683f339c1 (Unsplash License)
+- restaurant/bruschetta.webp: https://images.unsplash.com/photo-1572695157366-5e585ab2b69f (Unsplash License)
+- restaurant/hands.webp: https://images.unsplash.com/photo-1517686469429-8bdb88b9f907 (Unsplash License)
+- restaurant/person.webp: https://images.unsplash.com/photo-1577219491135-ce391730fb2c (Unsplash License)

@@ -1,0 +1,405 @@
+{
+ "kind": "restaurant",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "order": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Pizza & Pasta",
+ "at": "48 Sample Street",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Across from the train station",
+ "phone": "(781) 555-0148",
+ "text": "(781) 555-0148",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "hours": {
+  "mon": [],
+  "tue": [
+   "11:00-21:00"
+  ],
+  "wed": [
+   "11:00-21:00"
+  ],
+  "thu": [
+   "11:00-21:00"
+  ],
+  "fri": [
+   "11:00-22:00"
+  ],
+  "sat": [
+   "11:00-22:00"
+  ],
+  "sun": [
+   "12:00-20:00"
+  ]
+ },
+ "hoursNote": "The oven goes off half an hour before we close",
+ "notice": {
+  "say": "Closed Christmas Day. Open New Year’s Eve until 6",
+  "from": "2026-12-15",
+  "until": "2027-01-01",
+  "to": "hours"
+ },
+ "home": {
+  "head": [
+   "Pizza from the oven,",
+   "pasta from the pot"
+  ],
+  "say": "Family-run Italian on Sample Street. Eat in, or call it in and pick it up hot.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "What people order"
+     ],
+     "only": [
+      "Pizza",
+      "Pasta"
+     ],
+     "max": 7,
+     "more": "See the whole menu"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "From the kitchen"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Dough at nine, doors at eleven"
+     ],
+     "max": 2,
+     "more": "About us"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come eat"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Hungry now?"
+    }
+   ]
+  ]
+ },
+ "first": "order",
+ "second": "menu",
+ "do": [
+  "menu",
+  "directions",
+  "call"
+ ],
+ "list": [
+  {
+   "name": "Starters",
+   "items": [
+    {
+     "name": "Bruschetta",
+     "note": "Tomato, basil, grilled bread",
+     "price": "$9",
+     "photo": "bruschetta"
+    },
+    {
+     "name": "House salad",
+     "note": "Romaine, tomato, croutons",
+     "price": "$8"
+    },
+    {
+     "name": "Meatballs",
+     "note": "Three, in red sauce",
+     "price": "$12"
+    }
+   ]
+  },
+  {
+   "name": "Pizza",
+   "note": "From the wood oven",
+   "cols": [
+    "Small",
+    "Large"
+   ],
+   "items": [
+    {
+     "name": "Margherita",
+     "note": "Tomato, fresh mozzarella, basil",
+     "price": [
+      "$14",
+      "$19"
+     ],
+     "photo": "margherita"
+    },
+    {
+     "name": "Pepperoni",
+     "note": "The kind that curls",
+     "price": [
+      "$15",
+      "$21"
+     ],
+     "photo": "pepperoni"
+    },
+    {
+     "name": "White",
+     "note": "Ricotta, garlic, spinach",
+     "price": [
+      "$15",
+      "$21"
+     ]
+    },
+    {
+     "name": "Sausage and peppers",
+     "note": "Sweet Italian sausage, roasted peppers",
+     "price": [
+      "$16",
+      "$22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pasta",
+   "note": "Comes with bread",
+   "items": [
+    {
+     "name": "Spaghetti and meat sauce",
+     "note": "Cooked four hours",
+     "price": "$17",
+     "photo": "spaghetti"
+    },
+    {
+     "name": "Penne in red sauce",
+     "note": "Tomato, garlic, basil",
+     "price": "$14",
+     "photo": "penne"
+    },
+    {
+     "name": "Lasagna",
+     "note": "Beef, ricotta, mozzarella",
+     "price": "$18",
+     "photo": "lasagna"
+    }
+   ]
+  },
+  {
+   "name": "Dessert",
+   "items": [
+    {
+     "name": "Tiramisu",
+     "note": "Made here every morning",
+     "price": "$8",
+     "photo": "tiramisu"
+    },
+    {
+     "name": "Cannoli",
+     "note": "Filled when you order it",
+     "price": "$5"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026",
+ "photos": [
+  {
+   "file": "oven",
+   "say": "Two minutes in the oven"
+  },
+  {
+   "file": "meatballs",
+   "say": "Meatballs, Sundays especially"
+  },
+  {
+   "file": "margherita",
+   "say": "Margherita"
+  },
+  {
+   "file": "tiramisu",
+   "say": "Tiramisu"
+  },
+  {
+   "file": "lasagna",
+   "say": "Lasagna"
+  },
+  {
+   "file": "room",
+   "say": "The front room"
+  },
+  {
+   "file": "hands",
+   "say": "Dough, every morning"
+  },
+  {
+   "file": "salad",
+   "say": "House salad"
+  },
+  {
+   "file": "room2",
+   "say": "The corner table"
+  }
+ ],
+ "order": {
+  "how": "text"
+ },
+ "about": {
+  "text": [
+   "The dough gets made at nine every morning and rests until lunch. The sauce has been on the stove since before that.",
+   "Sean runs the oven, his family runs the room, and the corner table is usually free if you ask."
+  ],
+  "photo": "hands",
+  "sign": "Sean and family"
+ },
+ "faq": [
+  [
+   "Do you take reservations?",
+   "For six or more, yes. Call us. For everybody else, just come in."
+  ],
+  [
+   "Do you deliver?",
+   "Not yet. Order ahead and it’s ready when you get here."
+  ],
+  [
+   "Can you do gluten-free?",
+   "We have a gluten-free crust in the small size. It’s made in the same kitchen as everything else."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "menu",
+   "nav": "Menu",
+   "head": [
+    "Menu"
+   ],
+   "say": "Eat in or take it home.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Know what you want?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "order",
+   "nav": "Order",
+   "head": [
+    "Order for pickup"
+   ],
+   "say": "Tap what you want. You pay when you get here.",
+   "parts": [
+    [
+     "order",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "From the kitchen"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Hungry now?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Who’s cooking"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "Across from the train station.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "room"
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Good to know"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

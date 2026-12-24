@@ -1,0 +1,230 @@
+{
+ "barber": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1063,
+   "alt": "Three barber chairs in front of mirrors on a brick wall",
+   "focus": "50% 65%",
+   "tone": "#553b29"
+  },
+  {
+   "file": "place",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Long old-school barbershop with a row of chairs",
+   "focus": "50% 60%",
+   "tone": "#624727"
+  },
+  {
+   "file": "chair",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Brown leather barber chair seen from the front",
+   "focus": "50% 45%",
+   "tone": "#433228"
+  },
+  {
+   "file": "work1",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Fresh fade and textured top seen from behind",
+   "focus": "50% 60%",
+   "tone": "#453c34"
+  },
+  {
+   "file": "work2",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Barber with tattooed arms cutting a fade",
+   "focus": "75% 60%",
+   "tone": "#867c76"
+  },
+  {
+   "file": "work3",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Man with a full beard getting a trim",
+   "focus": "60% 45%",
+   "tone": "#7b6b60"
+  },
+  {
+   "file": "work4",
+   "w": 1203,
+   "h": 1600,
+   "alt": "Barber working on a curly high top",
+   "focus": "50% 55%",
+   "tone": "#6e604a"
+  },
+  {
+   "file": "shave",
+   "w": 1600,
+   "h": 1064,
+   "alt": "Straight razor shave in the chair",
+   "focus": "55% 50%",
+   "tone": "#45362f"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Barber's hands using clippers on a neckline",
+   "focus": "55% 45%",
+   "tone": "#36302f"
+  },
+  {
+   "file": "person",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Barber in a hat and suspenders cutting hair",
+   "focus": "35% 35%",
+   "tone": "#73665f"
+  },
+  {
+   "file": "pole",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Striped barber pole next to a shaving brush",
+   "focus": "75% 50%",
+   "tone": "#78645d"
+  },
+  {
+   "file": "detail",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Pomade tins, comb and a straight razor",
+   "focus": "60% 45%",
+   "tone": "#5e544c"
+  },
+  {
+   "file": "oldschool",
+   "w": 1069,
+   "h": 1600,
+   "alt": "Vintage red barber chair on a checkered floor",
+   "focus": "50% 60%",
+   "tone": "#563f27"
+  }
+ ],
+ "restaurant": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Margherita pizza on a board in front of a wood fire",
+   "focus": "60% 65%",
+   "tone": "#4b3528"
+  },
+  {
+   "file": "room",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Cozy dining room with round tables and warm red walls",
+   "focus": "45% 65%",
+   "tone": "#6e5247"
+  },
+  {
+   "file": "room2",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Small table set for dinner under a hanging lamp",
+   "focus": "50% 60%",
+   "tone": "#403b32"
+  },
+  {
+   "file": "oven",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Pizza baking in a wood-fired oven",
+   "focus": "50% 65%",
+   "tone": "#6c4129"
+  },
+  {
+   "file": "margherita",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Margherita pizza with fresh basil",
+   "focus": "50% 50%",
+   "tone": "#967755"
+  },
+  {
+   "file": "pepperoni",
+   "w": 1600,
+   "h": 1600,
+   "alt": "Whole pepperoni pizza",
+   "focus": "50% 50%",
+   "tone": "#924934"
+  },
+  {
+   "file": "spaghetti",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Spaghetti with meat sauce and basil",
+   "focus": "52% 50%",
+   "tone": "#867a71"
+  },
+  {
+   "file": "penne",
+   "w": 1600,
+   "h": 1600,
+   "alt": "Penne in tomato sauce",
+   "focus": "50% 50%",
+   "tone": "#ab8e78"
+  },
+  {
+   "file": "meatballs",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Meatballs in tomato sauce over pasta",
+   "focus": "55% 65%",
+   "tone": "#a5745c"
+  },
+  {
+   "file": "lasagna",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Slice of lasagna with greens on a white plate",
+   "focus": "35% 70%",
+   "tone": "#a68f72"
+  },
+  {
+   "file": "tiramisu",
+   "w": 1200,
+   "h": 1600,
+   "alt": "Slice of tiramisu dusted with cocoa",
+   "focus": "50% 75%",
+   "tone": "#966f57"
+  },
+  {
+   "file": "salad",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Green salad with tomatoes and croutons",
+   "focus": "50% 60%",
+   "tone": "#d6ceb6"
+  },
+  {
+   "file": "bruschetta",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Bruschetta with tomato and basil on a board",
+   "focus": "50% 55%",
+   "tone": "#9d8878"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Hands kneading pizza dough on a floured table",
+   "focus": "65% 45%",
+   "tone": "#9b867c"
+  },
+  {
+   "file": "person",
+   "w": 1039,
+   "h": 1600,
+   "alt": "Chef plating food under kitchen lamps",
+   "focus": "50% 35%",
+   "tone": "#a06e4e"
+  }
+ ]
+}

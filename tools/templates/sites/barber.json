@@ -1,0 +1,382 @@
+{
+ "kind": "barber",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "book": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Barbershop",
+ "at": "12 Sample Street",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Two doors down from the bakery",
+ "phone": "(781) 555-0112",
+ "text": "(781) 555-0112",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "hours": {
+  "tue": [
+   "9:00-18:00"
+  ],
+  "wed": [
+   "9:00-18:00"
+  ],
+  "thu": [
+   "9:00-18:00"
+  ],
+  "fri": [
+   "9:00-18:00"
+  ],
+  "mon": [],
+  "sat": [
+   "8:00-15:00"
+  ],
+  "sun": []
+ },
+ "hoursNote": "Walk-ins until an hour before we close",
+ "notice": {
+  "say": "Closed Christmas Day and the day after",
+  "from": "2026-12-10",
+  "until": "2026-12-26",
+  "to": "hours"
+ },
+ "home": {
+  "head": [
+   "A good haircut,",
+   "no fuss"
+  ],
+  "say": "Fades, beards and hot towel shaves on Sample Street. Walk in or pick a time.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "Prices"
+     ],
+     "say": "Cash or card. Tips go to your barber."
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Fresh out of the chair"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Same three chairs since we opened"
+     ],
+     "max": 2,
+     "more": "About the shop"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come by"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Before you come in"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Need a cut this week?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "prices",
+  "directions",
+  "hours"
+ ],
+ "list": [
+  {
+   "name": "Hair",
+   "items": [
+    {
+     "name": "Haircut",
+     "note": "Scissors or clippers, neck shaved",
+     "price": "$32"
+    },
+    {
+     "name": "Skin fade",
+     "note": "Down to the skin, blended by hand",
+     "price": "$38"
+    },
+    {
+     "name": "Buzz cut",
+     "note": "One guard all over",
+     "price": "$22"
+    },
+    {
+     "name": "Kids 12 and under",
+     "note": "",
+     "price": "$24"
+    },
+    {
+     "name": "65 and up",
+     "note": "Tuesday to Thursday",
+     "price": "$25"
+    }
+   ]
+  },
+  {
+   "name": "Beard and shave",
+   "items": [
+    {
+     "name": "Beard trim",
+     "note": "Shaped and lined up",
+     "price": "$20"
+    },
+    {
+     "name": "Hot towel shave",
+     "note": "Straight razor, about 40 minutes",
+     "price": "$40"
+    },
+    {
+     "name": "Haircut and beard",
+     "note": "",
+     "price": "$48"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026",
+ "photos": [
+  {
+   "file": "work1",
+   "say": "Low fade, textured top"
+  },
+  {
+   "file": "work4",
+   "say": "Curly high top"
+  },
+  {
+   "file": "shave",
+   "say": "Hot towel shave"
+  },
+  {
+   "file": "work2",
+   "say": "Skin fade"
+  },
+  {
+   "file": "work3",
+   "say": "Beard trim"
+  },
+  {
+   "file": "hands",
+   "say": "Clean neckline"
+  },
+  {
+   "file": "place",
+   "say": "The shop"
+  },
+  {
+   "file": "detail",
+   "say": "On the shelf"
+  },
+  {
+   "file": "oldschool",
+   "say": "The red chair"
+  }
+ ],
+ "book": {
+  "ask": "What are you getting?",
+  "what": [
+   [
+    "Haircut",
+    "$32"
+   ],
+   [
+    "Skin fade",
+    "$38"
+   ],
+   [
+    "Haircut and beard",
+    "$48"
+   ],
+   [
+    "Hot towel shave",
+    "$40"
+   ]
+  ],
+  "step": 45
+ },
+ "about": {
+  "text": [
+   "Sean cut hair in other people’s shops for eleven years before he hung his own pole on Sample Street.",
+   "There’s no upsell and no rush. You sit down, say what you want, and leave looking like yourself on a good day."
+  ],
+  "photo": "person",
+  "sign": "Sean, owner"
+ },
+ "people": [
+  {
+   "name": "Sean",
+   "job": "Owner",
+   "say": "Fades and beards",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "Do I need to book?",
+   "No. Walk in any time and we’ll tell you how long the wait is. Booking just saves you the wait."
+  ],
+  [
+   "How do I pay?",
+   "Cash or any card."
+  ],
+  [
+   "Where do I park?",
+   "There’s free parking on the street and a lot behind the shop."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "Prices"
+   ],
+   "say": "What it costs, before you sit down.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Know what you want?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": [
+    "Pick a time"
+   ],
+   "say": "Takes ten seconds.",
+   "parts": [
+    [
+     "book",
+     {}
+    ],
+    [
+     "hours",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "The work"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Like what you see?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "The shop"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "Two doors down from the bakery.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "place"
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before you come in"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

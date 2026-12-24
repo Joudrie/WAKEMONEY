@@ -1,0 +1,2 @@
+// The team. site.people
+export default { html(site, o, h) { const P = (site.people || []).slice(0, o.max || 99); return P.length ? `<ul class="crew n${Math.min(P.length, 5)}">${P.map(p => `<li>${p.photo ? h.pic(p.photo, { sizes: '(min-width: 900px) 25vw, 60vw' }) : ''}<div><h3>${h.esc(p.name)}</h3>${p.job ? `<p class="job">${h.esc(p.job)}</p>` : ''}${p.say ? `<p>${h.esc(p.say)}</p>` : ''}</div></li>`).join('')}</ul>` : ''; } };

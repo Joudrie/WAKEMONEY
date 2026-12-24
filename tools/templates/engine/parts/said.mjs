@@ -1,0 +1,2 @@
+// Reviews the owner gave us, word for word. site.said
+export default { html(site, o, h) { const S = (site.said || []).slice(0, o.max || 6); return S.length ? `<div class="says n${Math.min(S.length, 4)}">${S.map(s => `<blockquote><p>${h.esc(s.say)}</p>${s.who ? `<footer>${h.esc(s.who)}</footer>` : ''}</blockquote>`).join('')}</div>${site.social?.google ? `<p class="more"><a class="btn" href="${h.esc(site.social.google)}">Read more on Google</a></p>` : ''}` : ''; } };
