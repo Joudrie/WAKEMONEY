@@ -1,25 +1,40 @@
 # Chat 1 status
-**Goal:** pasted answers to a finished website in under an hour, 10 out of 10.
+**Goal:** pasted answers to a finished website in under an hour, 10 out of 10. **Ready to use by Tuesday, January 5, 2027.**
 
-## Orders from the command chat, Dec 24 (written down in chats/orders.md on the shared branch)
-The website is the sundae, the moving piece is the cherry: one yes or no question at the end, and the site is complete without it. Practical and premium first, 3D is one accent the owner says yes or no to. Sites may look related. Chat 5 makes the styles, so facts, working parts and look are kept apart (`tools/maker/SITE.md`). New: a rough outline on the phone right after the questions. The questions are mostly yes or no, anything custom is marked as extra, the last button copies one prompt with the kind, the style and the answers. Two look-overs, then done.
+## Where it stands (Dec 24, 2026, evening)
+- **Done:** the question sheet (online at docs/questions/), the maker with all five of Chat 5’s styles, the check, what each kind of business needs, the Massachusetts rules for what has to be on a website, ready-made 3D things, online ordering and booking pages.
+- **Running now:** 10 pretend owners, each built by a chat that has never seen this, then judged by another one. Times below.
+- **Still being written:** the going-live guide and its practice run, seasonal looks with one switch, the last working parts.
 
-Later the same day: one price for every website; the first two custom things are extra, small ones after that are free. No lowest price anywhere in this repo. Every site is judged with the moving piece off. **Ready to use by Tuesday, January 5, 2027.**
+## Test sites, round 1
+Real times, start to finish, from the clock in each folder. The judge plays the owner.
 
-Also: the extras and plans in the orders table go in the question sheet as yes or no, the fix-it plan already picked. Seasonal looks (Christmas, spring, summer, Halloween, a sale) with one switch that puts itself back, quick enough for 100 sites in one sitting.
+| Owner | Style | Minutes | Judge | What was wrong |
+|---|---|---|---|---|
+| Lawyer | classic | 8 | 8 of 10, small fixes first | Name ran out of its frame on big screens, phone menu crooked, “what I don’t take” was too low |
+| Body shop | bold | 9 | 7 of 10, fix first | Said “closed” and “come till 6” on one page, “no oil changes” was too low, photos were hard to send |
+| Nail salon | warm, with a moving piece | 15 | being judged | |
+| Dance studio | clean | running | | |
+| Pizza and subs | | running | | |
+| Electrician | | running | | |
 
-Going live is Sean’s biggest worry: `site-live` does everything a computer can, the guide is for somebody who has never done it, and there’s a free practice run before January 5.
+Every fault goes into the maker or the check, so the next site can’t have it. Then everybody gets built again.
 
-Chat 5's styles are the look (classic, clean and warm so far, they're great). Our sections, sending, check and build go under their html, and our own style is dropped. `tools/maker/styles.sh` gets their newest.
+## Orders from the command chat (written down in chats/orders.md on the shared branch)
+- The website is the sundae, the moving piece is the cherry: one yes or no at the very end, and the site is finished without it.
+- One price for every website. No lowest price anywhere in this repo.
+- Extras and plans in the sheet as yes or no, the fix-it plan already picked.
+- Seasonal looks: one switch, puts itself back, quick enough for 100 sites in one sitting.
+- Going live is Sean’s biggest worry: `site-live` does all a computer can, the guide is short steps for somebody who has never done it, and there’s a free practice run before January 5.
+- Cloudflare’s free account holds 100 projects: count them, warn at 80, say what comes after.
 
 ## Decided
 - Every customer is a folder of its own with a copy of the maker in it. Nothing about them comes in this repo. The format is `tools/maker/SITE.md`: one `site.json`, plain data.
-- If the place has a front page already and the owner liked it, `new.sh --front <slug>` brings its piece, colors and words along as the accent.
-- Buttons go to what the owner already uses. With nothing in place, "book", "quote" and "order" write the text message for the customer. That's free, needs no account and works from day one.
-- One plain style of our own (`standard`), only so the maker can be tested before chat 5's are in.
+- Facts, working parts and look are kept apart. Changing the style is one word.
+- If the place has a front page already and the owner liked it, `new.sh --front <slug>` brings its piece, colors and words along.
+- Buttons go to what the owner already uses. With nothing in place, “book”, “quote” and “order” write the text message for the customer. That’s free, needs no account and works from day one.
+- When an owner says two different things, the site shows the safe one and we ask.
 
-## Done
-- The format, rules for the agents, first check, first drafts of the skills.
-
-## Left
-- Engine, parts, ready-made 3D things, question sheet with outline, photo fixer, research pages, three skills, 10 test owners.
+## Learned
+- Owners care most about two lines: what people like best about them, and what they’re sick of explaining. Both belong on the first phone screen.
+- A check on one phone and one computer isn’t enough. It tries nine screen sizes now.
