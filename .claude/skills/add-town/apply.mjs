@@ -11,7 +11,7 @@ const code = t => t.code || t.n.replace(/ /g, '').slice(0, 3); // a town whose f
 for (const t of has(W('towns.json')) ? J(W('towns.json')) : []) {
   const f = W(t.dir + '/town.json'); if (!has(f)) { console.log(t.n, 'has no town.json yet, skipped'); continue; }
   const T = J(P('towns.json')), i = T.findIndex(x => x.n == t.n), row = { n: t.n, busy: t.busy, ...(t.park ? { park: t.park } : {}), ...(t.code ? { code: t.code } : {}) };
-  if (i < 0 && t.code && code(t) != t.n.replace(/ /g, '').slice(0, 3) && !/\bcode\b['"]/.test(rd(join(R, 'tools/sheet.py'), 'utf8')) && !process.argv.includes('--anyway')) { console.log(t.n, 'left out: tools/sheet.py has to read the towns\' own "code" first, or it stops. The one line is in work/2-status.md.'); continue; }
+  if (i < 0 && t.code && code(t) != t.n.replace(/ /g, '').slice(0, 3) && has(join(R, 'tools/sheet.py')) && !/\bcode\b['"]/.test(rd(join(R, 'tools/sheet.py'), 'utf8')) && !process.argv.includes('--anyway')) { console.log(t.n, 'left out: tools/sheet.py has to read the towns\' own "code" first, or it stops. The one line is in work/2-status.md.'); continue; }
   if (i < 0) T.push(row); else T[i] = row; wr(P('towns.json'), JSON.stringify(T, null, 1));
   if (new Set(T.map(code)).size < T.length) throw new Error(t.n + ' starts with the same three letters as another town, so their IDs would clash. Give it its own "code" in towns.json, three letters nobody uses. CODE in tools/sheet.py has to read it too.');
   if (i < 0) cols('add', f); // a town that's already in keeps its rows
@@ -22,7 +22,8 @@ const A = J(P('all.json')), F = J(P('facts.json')), T = J(P('towns.json')), C = 
 const id = new Map(), n = T.map(() => 0); A.forEach((a, i) => { const t = a.tn || 0; id.set(`${code(T[t])}-${++n[t]}`, i); });
 const card = new Map(C.days.flatMap(d => d.l.map(b => [b.i, b]))), look = [], gone = new Set(); let done = 0;
 const day = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-for (const x of X) {
+const twice = new Map(); for (const x of X) twice.set(x.id, Math.max(twice.get(x.id) || 1, x.looks || 1)); // two chats can have the same name in the list: the one with the second look wins
+for (const x of X.filter(x => (x.looks || 1) >= twice.get(x.id))) {
   const i = id.get(x.id); if (i === undefined) { console.log('No business has the ID', x.id); continue; } if (x.name && x.name != A[i].n) throw new Error(`${x.id} is ${A[i].n} here but ${x.name} in fixes.json. The list moved, so nothing was changed.`);
   const a = A[i], b = card.get(i), skip = x.skip || '';
   if (b) { // It has a card in Leads. The card's own words win there, so only drop a card when there is no front page behind it.
@@ -33,6 +34,10 @@ for (const x of X) {
   a.w = [x.note, x.stars && !/stars/i.test(x.note) ? x.stars.replace(/^(\d(?:\.\d)?) \((\d+)\)$/, (m, s, c) => `${(+s).toFixed(1)} stars, ${c} reviews.`) : ''].filter(Boolean).join(' ') + (/^chain/.test(skip) ? '; chain' : /^part of/.test(skip) ? '; part of a larger company' : /^(not a business|sells only)/.test(skip) ? '; not a website buyer' : '');
   if (/^same as/.test(skip)) F[i].d = 1; if (x.page) F[i].s = x.page; done++;
 }
+// 3. Email addresses that look like somebody's own come off (mail.py made the list). Phones stay.
+let off = 0; const NM = has(W('no-mail.json')) ? J(W('no-mail.json')) : {};
+for (const [k, name] of Object.entries(NM)) { const i = id.get(k); if (i === undefined) continue; if (A[i].n != name) throw new Error(`${k} is ${A[i].n} here but ${name} in no-mail.json. The list moved, so nothing was changed.`); for (const b of [A[i], card.get(i)]) if (b?.e) { b.e = ''; off++; } }
+if (off) console.log(off, 'email addresses that looked like somebody\'s own taken off.');
 for (const d of C.days) d.l = d.l.filter(b => !gone.has(b.i));
 put('all.json', A); put('calls.json', C); wr(P('facts.json'), JSON.stringify(F)); console.log(String(cols()).trim());
 console.log(done, 'businesses updated from', X.length, 'lookups.', gone.size, 'cards without a front page taken out of Leads.'); if (look.length) console.log('These have a front page, so look at their card by hand:\n  ' + look.join('\n  '));
