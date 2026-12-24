@@ -6,7 +6,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 
 | Town | Places | Green | Looked up | Ready to call |
 |---|---|---|---|---|
-| Lynn | 4,504 | 140 | 0 | 0 |
+| Lynn | 4,504 | 140 | 40 | 14 |
 | Salem | 4,065 | 67 | 0 | 0 |
 | Beverly | 4,309 | 74 | 0 | 0 |
 | Danvers | 3,412 | 53 | 0 | 0 |
@@ -26,13 +26,13 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Rowley | not yet | | | |
 | Georgetown | not yet | | | |
 | Small towns | not yet | | | |
-| **All** | **25,315** | **526** | **0** | **0** |
+| **All** | **25,315** | **526** | **40** | **14** |
 
 ## The five best in each town
 
 Best first, only from the ones we looked up.
 
-**Lynn:** not looked up yet
+**Lynn:** Pudgy's Towing & Auto Repair, Inc., (781) 595-8999; U.S. Tile Company, (781) 727-2002; Sublime Construction Corp., (781) 346-7049; Zabota Adult Day Health, (781) 595-3200; Roland L. Appleton Inc., (781) 592-5523
 
 **Salem:** not looked up yet
 
