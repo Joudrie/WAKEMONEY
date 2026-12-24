@@ -29,8 +29,10 @@ const days = calls.days.map(d => ({ ...d, l: d.l.map(b => { const c = { ...b }; 
 put('leads.json', { days });
 
 const nice = t => t.n + (t.s && !t.n.endsWith(' NH') ? ' NH' : ''), seen = new Set(), at = new Map(cols.towns.map((n, i) => [n, i]));
-for (const [n, w] of Object.entries(who.towns)) if (!/^(sean|cam|next|later)$/.test(w)) throw new Error(`${n} says "${w}". Use sean, cam, next or later.`);
-const towns = B.towns.map(t => { const n = nice(t), i = at.get(n); seen.add(n); return { n, d: t.d, x: t.x, y: t.y, r: t.r, w: who.towns[n] || '', ...(i == null ? {} : { t: i, f: slug(n), ...count[i].n ? { c: count[i].n, g: count[i].g } : {} }) }; });
+// Any other word is a caller's first name, and the town is theirs.
+const by = w => !w || /^(sean|cam|next|later)$/.test(w) ? { w: w || '' } : { w: 'call', by: w };
+for (const [n, w] of Object.entries(who.towns)) if (!/^[A-Za-z][A-Za-z .'-]{0,20}$/.test(w)) throw new Error(`${n} says "${w}". Use sean, cam, next, later or a first name.`);
+const towns = B.towns.map(t => { const n = nice(t), i = at.get(n); seen.add(n); return { n, d: t.d, x: t.x, y: t.y, r: t.r, ...by(who.towns[n]), ...(i == null ? {} : { t: i, f: slug(n), ...count[i].n ? { c: count[i].n, g: count[i].g } : {} }) }; });
 for (const n of [...Object.keys(who.towns), ...cols.towns]) if (!seen.has(n)) throw new Error(`${n} isn't on the map. Is it spelled like the Census does?`);
 put('map.json', { w: B.w, h: B.h, cam: who.camStarted, towns });
 const { towns: _, ...rest } = cols; put('cols.json', { towns: cols.towns, ...rest });

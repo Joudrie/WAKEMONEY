@@ -21,6 +21,7 @@ Everything on the site on December 24, 2026, and the pages chat 4 is adding. The
 | What to write back (`4a-write-back`) | **On a call** |
 | Emails and texts (`3-emails`), first emails (`3a`), after the call (`3b`) | **On a call** |
 | Reminders (`6-reminders`) | **On a call** |
+| Book it (`0-book-it`), Close it (`0a-close-it`) | **Start here**, and **On a call** |
 | Question sheet (`docs/questions/`) | **On a call** |
 | Make an agreement, make a receipt, talk sheet, price card | **Papers** |
 | The PDFs and the spreadsheet | **Papers** |

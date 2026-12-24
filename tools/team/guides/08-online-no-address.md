@@ -20,11 +20,11 @@ If the address runs out, the website goes down.
 ## Add their address in your Cloudflare
 Open the project, **Custom domains**, **Set up a custom domain**. Type `www.theirname.com`, then **Continue**. With a key, Claude does this one.
 ## Open DNS at Porkbun
-Under their address, tap **DNS**. Delete the rows that end in `pixie.porkbun.com`. Those are only Porkbun's parking page.
+DNS is the list that says where their address goes. Under their address, tap **DNS**. Delete the rows that end in `pixie.porkbun.com`. Those are only Porkbun's parking page.
 Only do that on a brand new address.
-## Add the www row
+## Add the row that points to the website
 **Add Record**. Type is **CNAME**, Host is `www`, Answer is the address that ends in .pages.dev. Tap **Add**.
-## Forward the plain address
-**Details**, then the pencil next to **URL Forwarding**. Leave Hostname empty. Forward to `https://www.theirname.com`. Open the advanced settings and pick the **301 Permanent** one. Tap **Submit**.
+## Forward the address without www
+Then it opens either way. **Details**, then the pencil next to **URL Forwarding**. Leave Hostname empty. Forward to `https://www.theirname.com`. Open the advanced settings and pick the **301 Permanent** one. Tap **Submit**.
 ## Tell Claude "done"
 Claude checks it. Then get the second half, because it's due the day it's live.

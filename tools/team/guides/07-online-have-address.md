@@ -14,21 +14,21 @@ On a payment plan? Half has to be paid first.
 Open the project, **Custom domains**, **Set up a custom domain**. Type `www.theirname.com`, then **Continue**. With a key, Claude does this one.
 If it offers to move the whole address to Cloudflare, say no. Their email could stop.
 ## The owner logs in and opens DNS
-At GoDaddy: **Domain Portfolio**, tap the address, then **DNS**.
+DNS is the list that says where their address goes. At GoDaddy: **Domain Portfolio**, tap the address, then **DNS**.
 ## Take a picture of the whole page
 That's how you put it back if something goes wrong.
-## Find the row that says CNAME and www. Tap Edit.
+## Tap Edit on the row that points to the website
 {dns-row}
-**Don't touch anything marked MX or TXT.** That's their email.
+It says CNAME and www. **Leave MX and TXT alone.** That's their email.
 ## Change Value to the new address
-It ends in .pages.dev, and Claude gives it to you. Set TTL to the shortest one. Tap **Save**.
-## Forward the plain address
-Still on DNS: **Forwarding**, **Add Forwarding**, the one for the domain.
+Value is where the row points. The new one ends in .pages.dev, and Claude gives it to you. TTL is how long the old one sticks around, so pick the shortest. Tap **Save**.
+## Forward the address without www
+Then it opens either way. Still on DNS: **Forwarding**, **Add Forwarding**, the one for the domain.
 ## Pick https and Permanent
-Pick **https://**, type `www.theirname.com`, pick **Permanent (301)**. No masking. Tap **Save**. It may ask for a code. That goes to the owner.
+Pick **https://**, type `www.theirname.com`, pick **Permanent (301)**. That means for good. No masking. Tap **Save**. It may ask for a code. That goes to the owner.
 ## Turn on Auto-renew
-Go back out to the address. It has to be on their card.
+Then it doesn't run out and take the website down. Go back out to the address. It has to be on their card.
 ## Tell Claude "done"
 Claude checks the page and that their email settings didn't move. It usually works within an hour, but can take two days.
 ## Get the second half
-It's due the day it's live. So is the first payment on their plan.
+It's due the day it's live. Their plan starts 30 days later, so text them that day.

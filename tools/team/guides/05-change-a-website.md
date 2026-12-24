@@ -4,7 +4,7 @@ time: 5 minutes
 need: What they want changed, in their words
 find: edit update hours prices fix broken small change
 ## Is it covered?
-**Broke and they have a plan:** free. **Broke in the first 7 days:** free. **A change, or no plan:** a small one is $25. A new section or page is $75.
+**Something broke:** free with a plan, and free before the plan starts. **A small change:** free once a month on Year-round. **Anything else small:** $25. A new section or page is $75.
 ## Say the price first
 > Sure. A small fix is $25, or it's $50 for the year and I fix whatever breaks.
 ## Tell Claude in one line

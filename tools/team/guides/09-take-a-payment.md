@@ -19,7 +19,7 @@ They have to mark it as a purchase, for goods and services. Never as friends and
 In the PayPal app: **Request**, then **Send an invoice to get paid**. Fill it in and tap **Send**. On a computer: **Pay & Get Paid**, then **Create an Invoice**. They don't need a PayPal account. It costs you 2.99% plus 49 cents.
 PayPal can hold a new seller's money for up to 21 days.
 ## A plan by the month
-Set the PayPal invoice to repeat every month. Put this in the note.
+It starts 30 days after the site is live. Set the PayPal invoice to repeat every month. Put this in the note.
 > This is your Fix-it plan, $5 a month. It renews every month. Want to stop? Text (781) 281-9615 or email sitesbyseanj@gmail.com any time.
 ## Check the money really came in
 Open the app and look. Don't go by a screenshot or a text.

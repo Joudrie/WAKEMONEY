@@ -1,7 +1,7 @@
-// The town map. The look only sets colors: --m-sean --m-cam --m-next --m-later --m-none --m-line --m-ink.
+// The town map. The look only sets colors: --m-sean --m-cam --m-call --m-next --m-later --m-none --m-line --m-ink.
 // drawMap(box, map.json, { start: 'sean', pick: town => {} })  ->  { show(who), choose(name) }
-export const WHO = { sean: 'Sean', cam: 'Cam', next: 'Next', later: 'Later', '': 'Not now' };
-export const whoName = (t, M) => t.w == 'cam' && !M.cam ? 'Cam, not started' : WHO[t.w];
+export const WHO = { sean: 'Sean', cam: 'Cam', next: 'Next', later: 'Later', call: 'Caller', '': 'Not now' };
+export const whoName = (t, M) => t.w == 'cam' && !M.cam ? 'Cam, not started' : t.by || WHO[t.w];
 export const drawMap = (box, M, { start = 'sean', pick = () => {} } = {}) => {
   const NS = 'http://www.w3.org/2000/svg', el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
   const svg = el('svg', { class: 'tm', role: 'group', 'aria-label': 'Map of towns' }), P = el('g', {}), L = el('g', { 'aria-hidden': 'true' }), at = new Map(); svg.append(el('path', { d: 'M-3000-3000H640V20H300V1700H-3000z', class: 'tm-land' }), P, L); box.append(svg);

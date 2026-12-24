@@ -7,8 +7,8 @@ find: sign signed agreement half down deposit
 Tap **Papers**, then **Make an agreement**. Or use the paper one. Somebody besides the owner is signing? Text the owner first. The words are in [[instructions/2-after-yes#1. Get it signed and take half]].
 ## Read the plan part out loud
 It renews by itself and they can stop any time. They put their initials next to it, or cross it off.
-## You both sign both copies
-One for them, one for you. Take a picture of both sides.
+## They sign, then Sean signs last
+Both copies, one each. **It doesn't count until Sean signs.** Take a picture of both sides.
 ## Take half
 Cash or check is best. Checks go to Sean Joudrie. The other ways are in [[guide:09-take-a-payment]].
 ## Give them a receipt

@@ -8,7 +8,7 @@ source: GoDaddy, adding a helper | https://www.godaddy.com/help/invite-a-delegat
 ## Start the day they say yes
 This is the slow one. Don't leave it for the end.
 ## Find out which company has it
-Type the address into [ICANN Lookup](https://lookup.icann.org/en) and look for **Registrar**. Or ask Claude.
+Type the address into [ICANN Lookup](https://lookup.icann.org/en) and look for **Registrar**. That's the company they bought it from. Or ask Claude.
 ## Search their email
 Have the owner search their inbox for that company's name. A renewal bill shows which email the account uses.
 ## Try "forgot password" first
