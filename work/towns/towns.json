@@ -86,5 +86,12 @@
   "park": "kondelin rd|blackburn cir|blackburn circle|great republic dr|heritage way|pond rd",
   "dir": "gloucester",
   "code": "Glo"
+ },
+ {
+  "n": "Amesbury",
+  "busy": "main st|haverhill rd|elm st|macy st|market st|water st|friend st|cedar st|morrill pl|industrial way|oakland st|millyard",
+  "park": "monroe st park|hunt rd|chestnut st|south hunt rd",
+  "dir": "amesbury",
+  "code": "Ame"
  }
 ]

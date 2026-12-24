@@ -10,7 +10,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Salem | 4,065 | 67 | 40 | 10 |
 | Beverly | 4,309 | 74 | 40 | 9 |
 | Danvers | 3,412 | 53 | 40 | 11 |
-| North Reading | 1,430 | 29 | 0 | 0 |
+| North Reading | 1,430 | 29 | 40 | 10 |
 | Middleton | 1,178 | 22 | 0 | 0 |
 | Marblehead | 1,759 | 37 | 0 | 0 |
 | Swampscott with Nahant | 1,196 | 28 | 0 | 0 |
@@ -20,13 +20,13 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Windham NH | 1,163 | 16 | 0 | 0 |
 | Gloucester | 2,697 | 58 | 0 | 0 |
 | Newburyport | not yet | | | |
-| Amesbury | not yet | | | |
+| Amesbury | 1,464 | 21 | 0 | 0 |
 | Ipswich | not yet | | | |
 | Salisbury | not yet | | | |
 | Rowley | not yet | | | |
 | Georgetown | not yet | | | |
 | Small towns | not yet | | | |
-| **All** | **31,576** | **644** | **160** | **44** |
+| **All** | **33,040** | **665** | **200** | **54** |
 
 ## The five best in each town
 
@@ -40,7 +40,7 @@ Best first, only from the ones we looked up.
 
 **Danvers:** Stelman Law, (978) 774-4600; Built By Buccieri Private Fitness, (617) 947-6948; Children's Montessori Center, (978) 224-9100; Four Seasons Nails & Spa, (978) 777-4346; Super Nails, (978) 777-5352
 
-**North Reading:** not looked up yet
+**North Reading:** Law Office of Douglas M. Mercurio, (978) 276-3100; Veteran Glass Co., (617) 571-3988; Rilos Auto Repair Inc, (781) 246-5588; Lew's, (978) 664-2421; Hanson Estate and Elder Law Center, (978) 276-9030
 
 **Middleton:** not looked up yet
 
@@ -57,6 +57,8 @@ Best first, only from the ones we looked up.
 **Windham NH:** not looked up yet
 
 **Gloucester:** not looked up yet
+
+**Amesbury:** not looked up yet
 
 "Small towns" is one list for Topsfield, Essex, Rockport, Boxford, Hamilton, Manchester-by-the-Sea, Newbury and Wenham. Each place says its town.
 
