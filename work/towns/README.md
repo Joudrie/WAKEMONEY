@@ -7,7 +7,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Town | Places | Green | Looked up | Ready to call |
 |---|---|---|---|---|
 | Lynn | 4,504 | 140 | 40 | 14 |
-| Salem | 4,065 | 67 | 0 | 0 |
+| Salem | 4,065 | 67 | 40 | 10 |
 | Beverly | 4,309 | 74 | 40 | 9 |
 | Danvers | 3,412 | 53 | 0 | 0 |
 | North Reading | 1,430 | 29 | 0 | 0 |
@@ -26,7 +26,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Rowley | not yet | | | |
 | Georgetown | not yet | | | |
 | Small towns | not yet | | | |
-| **All** | **31,576** | **644** | **80** | **23** |
+| **All** | **31,576** | **644** | **120** | **33** |
 
 ## The five best in each town
 
@@ -34,7 +34,7 @@ Best first, only from the ones we looked up.
 
 **Lynn:** Pudgy's Towing & Auto Repair, Inc., (781) 595-8999; U.S. Tile Company, (781) 727-2002; Sublime Construction Corp., (781) 346-7049; Zabota Adult Day Health, (781) 595-3200; Roland L. Appleton Inc., (781) 592-5523
 
-**Salem:** not looked up yet
+**Salem:** CNC Autowerks, (978) 741-0511; Highland Ave Auto Body, (978) 745-8950; Creedon's Transmissions, (978) 744-0647; 781motorsports, (781) 656-4097; Stephen Zolotas Attorney, (978) 744-5333
 
 **Beverly:** Waldbaum & Dunn - MA Drunk Driving Defense Only, (978) 921-4100; Michael's Auto Body, (978) 927-4964; Sullivan Team, (781) 771-9949; Kristiad Tailoring, (978) 652-6432; Medical Psychology Center, (978) 921-4000
 

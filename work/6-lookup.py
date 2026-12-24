@@ -7,7 +7,7 @@ IDs are the town's code and the place's number in town.json (first one is 1), th
 import json,re,sys,os,subprocess,collections
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'; W=R+'work/towns/'; H=os.path.expanduser('~/leads/'); J=lambda f:json.load(open(f)); CO=['Restaurant']
 CODE={'lynn':'Lnn','salem-nh':'SNH','salisbury':'Slb','small':'Sml'}   # these would clash with Lynnfield and Salem
-code=lambda s:CODE.get(s) or J(W+s+'/town.json')['town'].replace(' ','')[:3]; good=lambda x:x['open'] in('yes','probably') and x['website_state'] not in('fine','ask') and not x['skip'] and x['phone'] and x['phone_ok']!='no'
+code=lambda s:CODE.get(s) or J(W+s+'/town.json')['town'].replace(' ','')[:3]; good=lambda x:bool(x['open'] in('yes','probably') and x['website_state'] not in('fine','ask') and not x['skip'] and x['phone'] and x["phone_ok"]!="no")
 def rows(s):
     d=J(W+s+'/town.json'); c=code(s); return d,[(f'{c}-{i+1}',a,f) for i,(a,f) in enumerate(zip(d['all'],d['facts']))]
 cmd=sys.argv[1]
