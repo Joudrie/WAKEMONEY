@@ -13,3 +13,6 @@ for (const t of js(join(N, 'towns.json'))) { if (!has(join(N, t.dir, 'town.json'
 wr(join(L, 'towns.json'), JSON.stringify(towns)); wr(join(L, 'fixes.json'), JSON.stringify(fixes));
 console.log(execFileSync('node', [join(T, '.claude/skills/add-town/apply.mjs')], { maxBuffer: 1e8 }).toString().split('\n').filter(x => /updated|has no|by hand|:/.test(x)).slice(-30).join('\n'));
 for (const f of ls(join(T, 'private'))) if (f.endsWith('.json')) cpSync(join(T, 'private', f), join(P, f)); rmSync(T, { recursive: true, force: true });
+// docs/data.json is public, so the parts where.json cuts come out of the working pages too, and so do the files it leaves out.
+const where = JSON.parse(rd(join(import.meta.dirname, 'where.json'), 'utf8')); for (const g of ['documents', 'scripts', 'instructions']) for (const [f, X] of Object.entries(where.cut)) { const p = join(P, 'docs', g, f); if (!has(p)) continue; let md = rd(p, 'utf8'); for (const x of X) md = x.startsWith('## ') ? md.split(/^(?=## )/m).filter(q => !q.startsWith(x)).join('') : md.split('\n').filter(l => !l.startsWith(x)).join('\n'); wr(p, md); }
+for (const f of where.leaveOut) rmSync(join(P, 'files', f), { force: true });

@@ -1,7 +1,7 @@
 // node --test tools/team/split.test.mjs     (after split.mjs) Nothing got lost or changed on the way into the small files.
 import test from 'node:test'; import assert from 'node:assert/strict';
 import { readFileSync as rd } from 'node:fs'; import { join } from 'node:path'; import { unpack, slug, checked } from './pack.mjs';
-const P = process.env.PRIVATE || join(import.meta.dirname, '../../private'), O = process.env.OUT || join(P, 'team'), js = (d, f) => JSON.parse(rd(join(d, f), 'utf8'));
+const P = process.env.PRIVATE || join(import.meta.dirname, '../../private'), O = process.env.OUT || join(import.meta.dirname, '../../docs/team'), js = (d, f) => JSON.parse(rd(join(d, f), 'utf8'));
 const all = js(P, 'all.json'), batch = js(P, 'batch.json'), cols = js(P, 'cols.json'), calls = js(P, 'calls.json'), T = cols.towns.map(n => unpack(js(O, `towns/${slug(n)}.json`)));
 // The old site's own way of naming each business, copied from its app.js, so this isn't checking our copy against itself.
 const oldKeys = () => { const sl = n => n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 44).replace(/-$/, '') || 'x', leadAt = new Map(calls.days.flatMap(x => x.l).map(b => [b.i, b])), G = new Map(), K = []; all.forEach((a, i) => { const s = sl(a.n) + '-' + (a.tn || 0); G.has(s) ? G.get(s).push(i) : G.set(s, [i]) }); for (const [s, L] of G) for (const i of L) { let k = s; if (L.length > 1) { let h = 7; for (const c of (all[i].a || '') + all[i].n) h = h * 31 + c.charCodeAt(0) >>> 0; k += '-' + h.toString(36).slice(-4) } K[i] = leadAt.get(i)?.id || k } return K };
