@@ -1,13 +1,17 @@
 # Chat 1 status
 **Goal:** pasted answers to a finished website in under an hour, 10 out of 10.
 
+## Orders from the command chat, Dec 24 (written down in chats/orders.md on the shared branch)
+Practical and premium first, 3D is one accent the owner says yes or no to. Sites may look related. Chat 5 makes the styles, so facts, working parts and look are kept apart (`tools/maker/SITE.md`). New: a rough outline on the phone right after the questions. The questions are mostly yes or no, anything custom is marked as extra, the last button copies one prompt with the kind, the style and the answers. Two look-overs, then done.
+
 ## Decided
-- Every customer is a folder of its own with a copy of the maker in it. Nothing about them comes in this repo. The layout of a site and the contract for the parts: `tools/maker/SITE.md`.
-- The site grows out of the front page: same piece, colors and lettering. Every other page opens with the same piece in another pose.
+- Every customer is a folder of its own with a copy of the maker in it. Nothing about them comes in this repo. The format is `tools/maker/SITE.md`: one `site.json`, plain data.
+- If the place has a front page already and the owner liked it, `new.sh --front <slug>` brings its piece, colors and words along as the accent.
 - Buttons go to what the owner already uses. With nothing in place, "book", "quote" and "order" write the text message for the customer. That's free, needs no account and works from day one.
+- One plain style of our own (`standard`), only so the maker can be tested before chat 5's are in.
 
 ## Done
-- Contract and rules for the agents.
+- The format, rules for the agents, first check, first drafts of the skills.
 
 ## Left
-- Engine, parts, ready-made 3D things, question sheet, check, photo fixer, research pages, three skills, 10 test owners.
+- Engine, parts, ready-made 3D things, question sheet with outline, photo fixer, research pages, three skills, 10 test owners.
