@@ -97,8 +97,7 @@
   "page": "",
   "source": [
    "https://lawyers.justia.com/lawyer/lawrence-john-digiammarino-1782011",
-   "https://www.avvo.com/all-lawyers/ma/marblehead.html",
-   "https://lawrence-j-digiammarino-attorney-at-law-llc.hub.biz"
+   "https://www.avvo.com/all-lawyers/ma/marblehead.html"
   ],
   "date": "2026-12-24"
  },
@@ -229,8 +228,8 @@
   "phone": "(781) 631-1954",
   "phone_ok": "site",
   "website": "https://marbleheadchildrenscenter.com/",
-  "website_state": "old",
-  "note": "Their site is half broken on a phone: wider than the screen, menu overlaps the page and an image is missing.",
+  "website_state": "fine",
+  "note": "Has a website that looks good on a phone, so not a lead.",
   "skip": "",
   "ask_for": "",
   "stars": "",
