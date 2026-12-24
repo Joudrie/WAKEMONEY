@@ -132,7 +132,7 @@ bdi{white-space:nowrap}@media(min-width:900px) and (max-width:1199px){[data-styl
 /* the links at the bottom stand in even rows, never one alone on a line of its own */
 :is([data-style=warm],[data-style=classic]) .f-nav{display:block;text-wrap:balance}:is([data-style=warm],[data-style=classic]) .f-nav a{margin:0 11px}[data-style=warm] .f-nav{margin-inline:-11px}
 /* classic: a page with no picture at all is wider on a computer, with bigger words */
-@media(min-width:900px){[data-style=classic] .no-pic .p-list .lists{max-width:1040px;margin-inline:auto}[data-style=classic] .no-pic .p-list .items{display:grid;grid-template-columns:1fr 1fr;gap:12px 72px}[data-style=classic] .no-pic .p-list .i-name{font-size:1.5rem}[data-style=classic] .no-pic .p-list .i-note{font-size:1.15rem}}
+@media(min-width:900px){[data-style=classic] .no-pic .p-list .groups.n1{max-width:1040px}[data-style=classic] .no-pic .p-list .groups.n1 .items{display:grid;grid-template-columns:1fr 1fr;gap:12px 72px}[data-style=classic] .no-pic .p-list .groups.n1 .i-name{font-size:1.5rem}[data-style=classic] .no-pic .p-list .groups.n1 .i-note{font-size:1.15rem}}
 /* photo: the small line of an item on a strong color takes that color's own letters */
 [data-style=photo] .tone-main .i-note{color:inherit}
 /* bold: the number behind the phone icon can't be seen, and must not make the page wider either */
