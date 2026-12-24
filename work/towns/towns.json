@@ -1,0 +1,136 @@
+[
+ {
+  "n": "Lynn",
+  "busy": "western ave|lynnway|boston st|union st|washington st|essex st|chestnut st|broadway|lynnfield st|market st|exchange st|lewis st|broad st|summer st|munroe st|central ave|eastern ave|state st",
+  "dir": "lynn",
+  "code": "Lnn"
+ },
+ {
+  "n": "Salem",
+  "busy": "highland ave|essex st|washington st|congress st|lafayette st|derby st|loring ave|canal st|bridge st|boston st|north st|jefferson ave|wharf st|federal st|front st|church st|mason st",
+  "park": "technology way|swampscott rd|jefferson ave park",
+  "dir": "salem",
+  "code": "Sal"
+ },
+ {
+  "n": "Beverly",
+  "busy": "cabot st|rantoul st|dodge st|hale st|enon st|elliott st|herrick st|park st|essex st|conant st|west st",
+  "park": "cummings ctr|cummings center|dunham rd|dunham ridge|sohier rd|tozer rd|brimbal ave|enon st park",
+  "dir": "beverly",
+  "code": "Bev"
+ },
+ {
+  "n": "Danvers",
+  "busy": "newbury st|andover st|maple st|endicott st|independence way|high st|sylvan st|elm st|conifer hill dr|water st|liberty st|centre st|garden st",
+  "park": "electronics ave|corporate pl|southside rd|liberty tree mall|rosewood dr|prince pl|cherry hill dr|ferncroft rd|constitution ln|conant st",
+  "dir": "danvers",
+  "code": "Dan"
+ },
+ {
+  "n": "North Reading",
+  "busy": "main st|park st|north st|lowell rd|haverhill st|washington st|pluff ave|bow st|central st",
+  "park": "concord st|riverpark dr|river park dr",
+  "dir": "north-reading",
+  "code": "Nor"
+ },
+ {
+  "n": "Middleton",
+  "busy": "main st|village rd|maple st|central st|river st|birch rd",
+  "park": "de bush ave|log bridge rd|sharpners pond rd",
+  "dir": "middleton",
+  "code": "Mid"
+ },
+ {
+  "n": "Marblehead",
+  "busy": "atlantic ave|pleasant st|washington st|bessom st|tioga way|front st|humphrey st|doaks ln|sewall st|widger rd|school st|beacon st",
+  "dir": "marblehead",
+  "code": "Mar"
+ },
+ {
+  "n": "Swampscott",
+  "busy": "paradise rd|humphrey st|nahant rd|essex st|burrill st|monument ave|columbia st|railroad ave|paradise road|new ocean st|salem st|elm pl|forest ave",
+  "dir": "swampscott",
+  "code": "Swa"
+ },
+ {
+  "n": "Pelham NH",
+  "busy": "bridge st|main st|atwood rd|windham rd|marsh rd|mammoth rd|dick tracy dr|nashua rd",
+  "park": "pulpit rock rd|industrial park dr|bridge st park",
+  "dir": "pelham-nh",
+  "code": "Pel"
+ },
+ {
+  "n": "Salem NH",
+  "busy": "broadway|main st|rockingham park blvd|pelham rd|lowell rd|ermer rd|delaware dr",
+  "park": "northwestern dr|keewaydin dr|industrial way|garabedian dr|raymond ave|manor pkwy|stiles rd|northeastern blvd|commercial dr",
+  "dir": "salem-nh",
+  "code": "SNH"
+ },
+ {
+  "n": "Hudson NH",
+  "busy": "lowell rd|derry rd|central st|derry st|river rd|industrial dr|robinson rd|rebel rd|old derry rd",
+  "park": "sagamore park rd|sagamore park dr|executive dr|wentworth dr|constitution dr|friars dr|park ave|hampshire dr|flagstone dr|river rd park|clement rd|tracy ln|christine dr|security dr",
+  "dir": "hudson-nh",
+  "code": "Hud"
+ },
+ {
+  "n": "Windham NH",
+  "busy": "rockingham rd|indian rock rd|range rd|lowell rd|cobbetts pond rd|haverhill rd|mammoth rd",
+  "park": "industrial dr|wall st|ledge rd|roulston rd|enterprise dr",
+  "dir": "windham-nh",
+  "code": "Win"
+ },
+ {
+  "n": "Gloucester",
+  "busy": "main st|washington st|eastern ave|essex ave|commercial st|rogers st|western ave|harbor loop|pleasant st|lexington ave|gloucester crossing rd|railroad ave|maplewood ave|blackburn dr|middle st|rocky neck ave",
+  "park": "kondelin rd|blackburn cir|blackburn circle|great republic dr|heritage way|pond rd",
+  "dir": "gloucester",
+  "code": "Glo"
+ },
+ {
+  "n": "Newburyport",
+  "busy": "merrimac st|state st|water st|storey ave|pleasant st|low st|market sq|green st|high st|new pasture rd|highland ave|inn st|winter st|liberty st|harris st|prince pl",
+  "park": "graf rd|hale st|malcolm hoyt dr|henry graf jr rd|perry way|parker st|opportunity way|preble rd|mulliken way",
+  "dir": "newburyport",
+  "code": "New"
+ },
+ {
+  "n": "Amesbury",
+  "busy": "main st|haverhill rd|elm st|macy st|market st|water st|friend st|cedar st|morrill pl|industrial way|oakland st|millyard",
+  "park": "monroe st park|hunt rd|chestnut st|south hunt rd",
+  "dir": "amesbury",
+  "code": "Ame"
+ },
+ {
+  "n": "Ipswich",
+  "busy": "high st|main st|market st|turnpike rd|mitchell rd|central st|county rd|essex rd|topsfield rd|hayward st|linebrook rd|green st|hammatt st|old right rd|argilla rd|elm st",
+  "dir": "ipswich",
+  "code": "Ips"
+ },
+ {
+  "n": "Salisbury",
+  "busy": "elm st|bridge rd|lafayette rd|beach rd|main st|merrill st|rabbit rd|fanaras dr|broadway|old elm st|north end blvd|toll rd",
+  "dir": "salisbury",
+  "code": "Slb"
+ },
+ {
+  "n": "Rowley",
+  "busy": "newburyport tpke|main st|newburyport turnpike|haverhill st|central st|dodge rd|glen st|wethersfield st|turcotte memorial dr",
+  "park": "forest ridge dr|kathleen dr",
+  "dir": "rowley",
+  "code": "Row"
+ },
+ {
+  "n": "Georgetown",
+  "busy": "main st|central st|andover st|north st|jewett st|library st|moulton st",
+  "park": "carleton dr|tenney st|martel way|searle st|jackman st",
+  "dir": "georgetown",
+  "code": "Geo"
+ },
+ {
+  "n": "Small towns",
+  "busy": "main st|boston st|bay rd|beach st|central st|railroad ave|eastern ave|bearskin nck|school st|grapevine rd|elm st|western ave|summer st|broadway|bearskin neck|newburyport tpke|washington st",
+  "dir": "small",
+  "code": "Sml"
+ }
+]
