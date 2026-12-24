@@ -25,10 +25,26 @@ A fresh reader played it all through as Sean and found 34 spots to fix. All fixe
 
 **The plan reminders on the board,** done and tested.
 
+**The board for any number of people,** done and tested. Everybody has their own name and town. It counts calls, booked and sales for each one.
+
+**"A few days"** is in the agreement, the short version, the scripts and the prompts.
+
+**Large print agreement:** `files/Agreement-large-print.pdf`. Same words, 13 point, 5 pages, room for three holes.
+
+## Ready to merge
+I put everything into a clean copy of the command chat's branch, the way `MERGE.md` says, and ran the tests there. 0 bad:
+- Board 1,145 checks. Script maker 249,420 scripts. Callers' names 15,555.
+- Pages, swipe cards, day list, lists, agreement.
+- Chat 8's new site builds with it, once the two large print sheets have a folder.
+
+Sharing is switched off, so nobody signs in to anything.
+
+**Not tested:** a real iPhone, Safari, and Google's screens for sharing the board. `reach.test.js` needs Sean's own website next to it, so it didn't run.
+
 ## Left
-**Don't merge the app files yet.** `work/after/app/` is still the old round.
-- The board for more than two people, each with their own town. Being built.
-- Then every test, one last time.
+- Sean's yes on sharing the board, about 5 minutes on a laptop: `docs/instructions/4-share-the-board.md`.
+- Sean's yes or no on the five agreement rules: `docs/documents/2-agreement-holes.md`.
+- Setting up ordering on Square for a place with nothing: chat 1's page says $200, and it isn't on the price list. The scripts say "let me check the price with Sean" until there's a number.
 
 ## For the command chat
 `MERGE.md` in `work/after/` says how to put it in.

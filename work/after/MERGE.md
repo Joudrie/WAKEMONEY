@@ -11,7 +11,15 @@ cp work/after/app/{app.css,app.js,maker.js} private/app/
 node work/after/lists/one-price.mjs private
 node tools/site.mjs build
 ```
-Other chats changed `app.js` or the same pages? Then compare first. The files here started from commit `7d2a4d5`.
+Other chats changed `app.js` or the same pages? Then compare first. The files here have everything up to commit `18de499`, with the "Questions for the owner" button.
+
+**Ready to merge.** Tried on a clean copy of your branch at `18de499`, and every test passed there.
+
+**Chat 8's build** needs a folder for the two new sheets in `tools/team/where.json`, under `files`:
+```
+"Agreement-large-print.pdf": ["papers", "Blank agreement, large print", "Same words, easier to read. 5 pages"],
+"Agreement-sample-large-print.pdf": ["papers", "Sample agreement, large print", "Filled in with a made-up business"],
+```
 
 Tests: copy `work/after/tests/*.test.js` into `tools/shop/tests/`, run `tools/shop/setup.sh`, then each `node ~/shop/<name>.test.js`.
 
@@ -19,6 +27,7 @@ Tests: copy `work/after/tests/*.test.js` into `tools/shop/tests/`, run `tools/sh
 - **New:** `scripts/0-book-it`, `scripts/0a-close-it`, `scripts/2b-walk-in`, `scripts/3b-emails-after-the-call`, `scripts/4a-write-back`, `scripts/6-reminders`, `documents/1a-throw-in`, `documents/2-agreement-holes`, `instructions/4-share-the-board`
 - **Replace the old ones:** `scripts/1-calls`, `2-approaches`, `2a-meeting`, `3-emails`, `3a-first-emails`, `4-pushback`, `5-numbers`, `documents/1-plans`, `instructions/2-after-yes`
 - **Printed sheets:** new `Agreement`, `Agreement-sample`, `Receipt`, `Talk-sheet`, `Talk-sheet-sample` and new `Price-card` and `Helper-agreement`
+- **Large print:** `Agreement-large-print` and `Agreement-sample-large-print`. Word for word the same as the small one, 13 point, 5 pages, about an inch on each side for the holes. The binder gets the first one. Print it on one side. The form on the team site has its own **Large print** button
 
 ## Prices and plans (your order from Dec 24)
 - $800 everywhere, $750 with both discounts, $700 for just the website, $950 for everything. The lowest number isn't on any page.
@@ -43,6 +52,9 @@ It's all in, the way you wrote it: Fix-it covers broken things, Year-round adds 
    - $5.99 after the first year, with 30 days' notice in writing
 
 ## New people calling for Sean
+- **Town:** `wm-town` holds the town's name, the same as chat 8 saves it. With one picked, the board and the lists start on that town, and **Show every town** opens the rest. From code: `WM.me.myTown()`, `setTown(number or null)`, `setMe(name)`, and `askTown()` and `askMe()` open the sheets.
+- **The board:** any number of people. It counts calls, booked and sales for each one. It's switched off for sharing (`const SHARE=''` in `app.js`), so nobody signs in to anything and nothing leaves the phone. Sean turns it on later with **Share the board**.
+- **Interested** is chat 8's button. It marks a business as `ring`, which the board shows as **Call booked**.
 - **Name:** one key, `wm-me`. Once it's set, every script, card and voicemail uses it. Anybody who isn't Sean says "I'm Dana, I work with Sean Joudrie," never "I live in Wakefield" or "I design websites." It's `helps()` in `app.js` and `via()` in `maker.js`. **Chat 8: keep those when you redo the screens.** `tests/caller.test.js` checks it on every script.
 - With no name yet, **Book it** shows [your name] so nobody reads Sean's name as their own.
 - Emails come from Sean, so a caller's card says to get the address and text it to Sean.
