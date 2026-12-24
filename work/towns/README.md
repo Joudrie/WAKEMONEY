@@ -9,7 +9,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Lynn | 4,504 | 140 | 40 | 14 |
 | Salem | 4,065 | 67 | 40 | 10 |
 | Beverly | 4,309 | 74 | 40 | 9 |
-| Danvers | 3,412 | 53 | 0 | 0 |
+| Danvers | 3,412 | 53 | 40 | 11 |
 | North Reading | 1,430 | 29 | 0 | 0 |
 | Middleton | 1,178 | 22 | 0 | 0 |
 | Marblehead | 1,759 | 37 | 0 | 0 |
@@ -26,7 +26,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Rowley | not yet | | | |
 | Georgetown | not yet | | | |
 | Small towns | not yet | | | |
-| **All** | **31,576** | **644** | **120** | **33** |
+| **All** | **31,576** | **644** | **160** | **44** |
 
 ## The five best in each town
 
@@ -38,7 +38,7 @@ Best first, only from the ones we looked up.
 
 **Beverly:** Waldbaum & Dunn - MA Drunk Driving Defense Only, (978) 921-4100; Michael's Auto Body, (978) 927-4964; Sullivan Team, (781) 771-9949; Kristiad Tailoring, (978) 652-6432; Medical Psychology Center, (978) 921-4000
 
-**Danvers:** not looked up yet
+**Danvers:** Stelman Law, (978) 774-4600; Built By Buccieri Private Fitness, (617) 947-6948; Children's Montessori Center, (978) 224-9100; Four Seasons Nails & Spa, (978) 777-4346; Super Nails, (978) 777-5352
 
 **North Reading:** not looked up yet
 
