@@ -16,7 +16,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Swampscott with Nahant | 1,196 | 28 | 40 | 12 |
 | Pelham NH | 718 | 22 | 40 | 10 |
 | Salem NH | 3,564 | 60 | 0 | 0 |
-| Hudson NH | 1,581 | 38 | 0 | 0 |
+| Hudson NH | 1,581 | 38 | 40 | 15 |
 | Windham NH | 1,163 | 16 | 0 | 0 |
 | Gloucester | 2,697 | 58 | 0 | 0 |
 | Newburyport | 2,565 | 34 | 0 | 0 |
@@ -26,7 +26,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Rowley | 599 | 16 | 0 | 0 |
 | Georgetown | 537 | 14 | 0 | 0 |
 | Small towns | not yet | | | |
-| **All** | **38,799** | **773** | **360** | **102** |
+| **All** | **38,799** | **773** | **400** | **117** |
 
 ## The five best in each town
 
@@ -52,7 +52,7 @@ Best first, only from the ones we looked up.
 
 **Salem NH:** not looked up yet
 
-**Hudson NH:** not looked up yet
+**Hudson NH:** Three Auto Inc, (978) 761-2731; Abel Feliz Auto Body and Collision, (603) 577-1139; Automotive Repair Specialists Inc, (603) 880-9494; Andy's Auto Body, (603) 883-8881; Smith Plumbing & Heating, (603) 889-9432
 
 **Windham NH:** not looked up yet
 
