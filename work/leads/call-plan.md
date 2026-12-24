@@ -423,11 +423,11 @@ Monday, January 18 is a holiday, so it's skipped. The very last day is places wi
 
 **Hair, nails, barbers, spas.** Call 10 to 11:30 AM, not Mondays. Say: *“People want your prices and a way to book from their phone.”*
 
-16. **Four Seasons Nails & Spa**, Danvers<br>**978-777-4346**. “Birdeye lists fourseasonsnails.com as your website, and that address doesn't open.” *Offer: your nail services, prices and booking.*
-17. **The Men's Room** ✓, Medford<br>**781-393-0010**, Mike Novia. “Your Booksy page links to mensroommedford.com, and that website doesn't load.” *Offer: prices, hours and a button to book.*
-18. **Fernandez Style Barber Shop** ✓, Malden<br>**781-480-4097**, Rey Christopher Bernardo. “I couldn't find a website for you, only your Booksy page and directory listings.” *Offer: your barbers, photos and a booking button.*
-19. **Hairspace Salon & Spa** ✓, Medford<br>**781-888-4725**. “I couldn't find a website for you, only your Vagaro booking page.” *Offer: your hair, skin and lash services with booking.*
-20. **Like a Boss Barber Shop** ✓, Medford<br>**617-294-4170**. “I couldn't find a website for you, only your Booksy booking page.” *Offer: haircut and beard prices with a booking button.*
+16. **The Men's Room** ✓, Medford<br>**781-393-0010**, Mike Novia. “Your Booksy page links to mensroommedford.com, and that website doesn't load.” *Offer: prices, hours and a button to book.*
+17. **Fernandez Style Barber Shop** ✓, Malden<br>**781-480-4097**, Rey Christopher Bernardo. “I couldn't find a website for you, only your Booksy page and directory listings.” *Offer: your barbers, photos and a booking button.*
+18. **Hairspace Salon & Spa** ✓, Medford<br>**781-888-4725**. “I couldn't find a website for you, only your Vagaro booking page.” *Offer: your hair, skin and lash services with booking.*
+19. **Like a Boss Barber Shop** ✓, Medford<br>**617-294-4170**. “I couldn't find a website for you, only your Booksy booking page.” *Offer: haircut and beard prices with a booking button.*
+20. **Four Seasons Nails & Spa**, Danvers<br>**978-777-4346**. “The front page of your website still has the COVID notice about face coverings.” *Offer: your nail services, prices and booking.*
 
 ## Day 16, Wed Jan 27: Heating + Painters + more
 
