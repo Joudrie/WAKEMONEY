@@ -10,6 +10,9 @@ const faults = [
   ['a price that is made up', '<p>Only $8317 today</p>', /\$8317 isn’t in the answers/],
   ['a claim nobody made', '<p>Award-winning service, licensed and insured</p>', /award-winning” is a claim/i],
   ['filler', '<p>Lorem ipsum dolor</p>', /filler left in/],
+  ['a child’s name', '<p>We are so proud of Dottie Marsh</p>', /child’s name is on the page: Dottie Marsh/],
+  ['a phone number cut in two', '<p style="width:90px;overflow:visible">(781) 555-0101</p>', /breaks over two lines/],
+  ['words outside their box', '<div style="width:60px"><p style="white-space:nowrap;margin:0">These words run out of it</p></div>', /px out of its box/],
   ['a link to a page that isn’t there', '<p><a href="nothing-here/">Look at this page</a></p>', /nothing-here/],
   ['a spot that isn’t there', '<p><a href="#nowhere">Go to the nowhere part</a></p>', /spot that isn’t there: #nowhere/],
   ['a button that does nothing', '<button type="button" style="min-height:48px;padding:0 20px">Press me please</button>', /Press me please/],
@@ -27,7 +30,7 @@ const faults = [
 fs.writeFileSync(home, fs.readFileSync(home, 'utf8').replace('</main>', faults.map(f => f[1]).join('\n') + '</main>'));
 fs.writeFileSync(page, fs.readFileSync(page, 'utf8').replace(/<title>[^<]*/, '<title>'));
 faults.push(['a page without a title', '', /no title/]);
-fs.appendFileSync(d + '/answers.txt', '\nThe other number is 978-555-0177, and a wash is $613\n'); faults.push(['a number the owner gave that got forgotten', '', /978-555-0177 and it isn’t on the site/], ['a price the owner gave that got forgotten', '', /aren’t on the site: .*\$613/]);
+fs.appendFileSync(d + '/answers.txt', '\nPlease say Dottie Marsh won, shes 9 and in my class\n'); fs.appendFileSync(d + '/answers.txt', '\nThe other number is 978-555-0177, and a wash is $613\n'); faults.push(['a number the owner gave that got forgotten', '', /978-555-0177 and it isn’t on the site/], ['a price the owner gave that got forgotten', '', /aren’t on the site: .*\$613/]);
 if (item) { item.price = '$1'; fs.appendFileSync(d + '/answers.txt', '\nWe have 1 rule\n'); faults.push(['the wrong price next to the right thing', '', new RegExp(`${item.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')} is \\$1 on the site`)]); }
 J.at = '99 Wrong Rd'; faults.push(['a wrong address', '', /at is “99 Wrong Rd”/]); fs.writeFileSync(d + '/site.json', JSON.stringify(J)); const later = new Date(Date.now() + 6e4); fs.utimesSync(home, later, later);
 const r = spawnSync(process.execPath, ['engine/check.mjs'], { cwd: d, encoding: 'utf8' }), out = r.stdout + r.stderr; let missed = 0;
