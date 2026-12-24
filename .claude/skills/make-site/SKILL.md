@@ -45,12 +45,13 @@ Read `engine/SITE.md` (every field), and run `node engine/kinds.mjs <kind>`: one
   - Something we don't do (pay on the site, "number one on Google") goes in `ask`, with what we do instead.
   - "Whatever you think": decide, and go on.
 - **The yes and no taps are orders.** No gallery means no gallery.
+- **A wish that would hurt them** (prices in cursive, pale yellow words): do it where it's decoration, not where customers have to read, and tell Sean in one line.
 - **The first phone screen says what this owner says most.** What people like best about them ("we call the adjuster") is the headline. What they're sick of explaining ("no oil changes", "I don't take divorce cases") sits right above the Call button.
 - **What they already use wins.** A Toast, Square, Vagaro or Booksy link becomes the button. No link: leave `url` out, and the site writes the text message for the customer.
 - **Style:** the word in the answers. "You pick": `grep -h "says:" engine/styles/*/style.mjs` tells who each one suits. Pick the one that fits how this owner talks, looks and what pictures there are. Build it in two styles when you can't decide (it's one word) and keep the better one.
 - **Colors:** what they said about color wins, unless nobody could read it; then as close as you can get, and say so. Nothing said: take them from their logo, sign or pictures.
 - **Words:** plain and short, like the owner talking, in their own phrases. The first headline says what they do and where. No "elevate", "seamless", "crafted", "passion", "experience", "trusted", no exclamation marks, no long dashes. ’ for apostrophes. Every page needs a reason to be there: a page with two sentences on it isn't a page.
-- **Pictures:** `photo.py` only guesses. Look at every one yourself; you decide. An owner's best real picture that's a bit small beats a sharp dull one. A bad picture makes a good site look cheap, and a site with none can look finished. The best one goes on top. Say in `alt` what you see. No faces of customers, no kids, no readable plates: `photo.py set <name> blur …`. A blurry logo gets redrawn cleanly with the same words, shapes and colors, or left out. Never invent one.
+- **Pictures:** `photo.py` only guesses. Look at every one yourself; you decide. An owner's best real picture that's a bit small beats a sharp dull one. A bad picture makes a good site look cheap, and a site with none can look finished. The best one goes on top. Say in `alt` what you see. No faces of customers, no kids, no readable plates: `photo.py set <name> blur …`. A blurry logo gets redrawn cleanly with the same words, shapes and colors, or left out. Never invent one. No picture of the front, the owner or the inside: ask for it in `ask`.
 
 - **Something this owner needs that no section does:** write your own in the site's `parts/` folder (SITE.md shows how). What makes them different is worth 5 minutes.
 

@@ -13,7 +13,7 @@ Real times, start to finish, from the clock in each folder. The judge plays the 
 |---|---|---|---|---|
 | Lawyer | classic | 8 | 8 of 10, small fixes first | Name ran out of its frame on big screens, phone menu crooked, “what I don’t take” was too low |
 | Body shop | bold | 9 | 7 of 10, fix first | Said “closed” and “come till 6” on one page, “no oil changes” was too low, photos were hard to send |
-| Nail salon | warm, with a moving piece | 15 | being judged | |
+| Nail salon | warm, with a moving piece | 15 | 7 of 10, fix first | Prices in cursive are hard to read, “door on the left” wasn’t on the first screen, sign said open on Christmas |
 | Dance studio | clean | running | | |
 | Pizza and subs | | running | | |
 | Electrician | | running | | |
