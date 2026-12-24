@@ -24,9 +24,9 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Ipswich | 1,193 | 19 | 0 | 0 |
 | Salisbury | 865 | 23 | 40 | 13 |
 | Rowley | 599 | 15 | 0 | 0 |
-| Georgetown | 537 | 14 | 0 | 0 |
+| Georgetown | 537 | 14 | 40 | 12 |
 | Small towns | 3,846 | 55 | 0 | 0 |
-| **All** | **42,645** | **783** | **640** | **176** |
+| **All** | **42,645** | **783** | **680** | **188** |
 
 ## The five best in each town
 
@@ -68,7 +68,7 @@ Best first, only from the ones we looked up.
 
 **Rowley:** not looked up yet
 
-**Georgetown:** not looked up yet
+**Georgetown:** Repairs Unlimited, (978) 352-6808; Rose Paganelli Me Time Wellness, (978) 729-5955; B and B Auto Clinic, (978) 352-6001; Family Care Associates, (978) 352-7780; Mansfield Plumbing & Heating, (978) 352-5493
 
 **Small towns:** not looked up yet
 
