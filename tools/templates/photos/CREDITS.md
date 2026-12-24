@@ -257,3 +257,5 @@ In a few photos a small logo or name tag was softened, or an edge was cut off.
 - pets/hands.webp: https://images.unsplash.com/photo-1611173622933-91942d394b04 (Unsplash License)
 - pets/person.webp: https://images.unsplash.com/photo-1753685723811-99d6b935e3d8 (Unsplash License)
 - pets/detail.webp: https://images.unsplash.com/photo-1625794084867-8ddd239946b1 (Unsplash License)
+
+Files ending in `-worn` are our own faded copies of the photo with the same name, only to show how the before and after slider works. Never use one for a real customer.

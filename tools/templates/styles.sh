@@ -1,0 +1,2 @@
+# bash styles.sh [out.jpg]   the picture of all styles: barbershop and restaurant, phone and computer
+D=$(cd "$(dirname "$0")" && pwd); O=${1:-$D/../../work/templates/styles.jpg}; R=${ROOT:-$HOME/tout/all}; cd "$D"; [ -n "$NOBUILD" ] || node all.mjs "$R" barber,restaurant; bash slot.sh node sheet.js "$O" "$R" $(for s in Classic Clean Bold Warm Photo; do l=${s,,}; echo "$s:barber/$l,restaurant/$l"; done)

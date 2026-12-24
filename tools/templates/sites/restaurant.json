@@ -401,5 +401,41 @@
     ]
    ]
   }
- ]
+ ],
+ "colors": {
+  "main": "#c5301f",
+  "second": "#f4b92f"
+ },
+ "styles": {
+  "classic": {
+   "colors": {
+    "main": "#6b1626",
+    "second": "#e0b354"
+   }
+  },
+  "clean": {
+   "colors": {
+    "main": "#1c6b3c",
+    "second": "#d8432b"
+   }
+  },
+  "bold": {
+   "colors": {
+    "main": "#d5261b",
+    "second": "#ffc72c"
+   }
+  },
+  "warm": {
+   "colors": {
+    "main": "#c5322a",
+    "second": "#2c7a4b"
+   }
+  },
+  "photo": {
+   "colors": {
+    "main": "#c9301c",
+    "second": "#f4b92f"
+   }
+  }
+ }
 }

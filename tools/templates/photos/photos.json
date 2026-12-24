@@ -731,6 +731,14 @@
    "alt": "Smiling man in a black t-shirt with arms crossed",
    "focus": "50% 35%",
    "tone": "#a59d92"
+  },
+  {
+   "file": "work4-worn",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Restored red muscle car by the road, made to look worn",
+   "focus": "50% 55%",
+   "tone": "#7f6d6f"
   }
  ],
  "builder": [
@@ -845,6 +853,14 @@
    "alt": "Wide wood deck behind a house at dusk",
    "focus": "40% 65%",
    "tone": "#858274"
+  },
+  {
+   "file": "kitchen3-worn",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Kitchen with blue cabinets and wood counters, made to look worn",
+   "focus": "50% 50%",
+   "tone": "#9c9d98"
   }
  ],
  "plumber": [
@@ -1115,6 +1131,14 @@
    "alt": "Brick house with a steep shingle roof",
    "focus": "45% 60%",
    "tone": "#808987"
+  },
+  {
+   "file": "house-worn",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Brick house with a steep shingle roof, made to look worn",
+   "focus": "45% 60%",
+   "tone": "#808987"
   }
  ],
  "yard": [
@@ -1221,6 +1245,14 @@
    "alt": "Stone slab path across a lawn",
    "focus": "50% 60%",
    "tone": "#91998a"
+  },
+  {
+   "file": "mow-worn",
+   "w": 1600,
+   "h": 747,
+   "alt": "Crew mowing and trimming along a hedge, made to look worn",
+   "focus": "60% 50%",
+   "tone": "#526652"
   }
  ],
  "cleaner": [
@@ -1303,6 +1335,14 @@
    "alt": "Paper towels and a blue spray bottle",
    "focus": "50% 55%",
    "tone": "#8b979f"
+  },
+  {
+   "file": "work1-worn",
+   "w": 1600,
+   "h": 959,
+   "alt": "Spotless white kitchen with fresh fruit, made to look worn",
+   "focus": "50% 60%",
+   "tone": "#b7b3af"
   }
  ],
  "lawyer": [

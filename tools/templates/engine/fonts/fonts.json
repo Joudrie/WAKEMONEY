@@ -55,5 +55,12 @@
    "weight": "400 700",
    "style": "normal"
   }
+ ],
+ "Hanken Grotesk": [
+  {
+   "file": "HankenGrotesk.woff2",
+   "weight": "400 800",
+   "style": "normal"
+  }
  ]
 }

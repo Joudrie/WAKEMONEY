@@ -74,8 +74,16 @@
      "head": [
       "How often, and what else"
      ],
-     "max": 9,
+     "max": 8,
      "more": "Everything, with prices"
+    }
+   ],
+   [
+    "beforeafter",
+    {
+     "head": [
+      "Before and after"
+     ]
     }
    ],
    [
@@ -371,6 +379,10 @@
    "say": "Tap one to see it big.",
    "parts": [
     [
+     "beforeafter",
+     {}
+    ],
+    [
      "photos",
      {}
     ],
@@ -443,6 +455,13 @@
      }
     ]
    ]
+  }
+ ],
+ "beforeAfter": [
+  {
+   "before": "work1-worn",
+   "after": "work1",
+   "say": "Drag the line. Your own before and after goes here."
   }
  ]
 }

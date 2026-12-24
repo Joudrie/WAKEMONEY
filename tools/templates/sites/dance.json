@@ -59,7 +59,7 @@
   }
  ],
  "notice": {
-  "say": "Three spots left in Tiptoes, five in teen hip-hop",
+  "say": "Three spots left in Tiptoes",
   "to": "classes"
  },
  "colors": {
@@ -260,24 +260,6 @@
  "listAsOf": "Prices checked December 2026",
  "classes": [
   {
-   "name": "Ballet 1",
-   "day": "mon",
-   "from": "16:00",
-   "to": "17:00",
-   "who": "Ages 8 to 11",
-   "with": "Lena",
-   "group": "Ages 8 to 17"
-  },
-  {
-   "name": "Ballet from zero",
-   "day": "mon",
-   "from": "19:00",
-   "to": "20:00",
-   "who": "Never danced? Start here",
-   "with": "Lena",
-   "group": "Grown-ups"
-  },
-  {
    "name": "Tiptoes",
    "day": "tue",
    "from": "15:45",
@@ -287,24 +269,6 @@
    "group": "Ages 3 to 7"
   },
   {
-   "name": "Hip-hop",
-   "day": "tue",
-   "from": "16:30",
-   "to": "17:30",
-   "who": "Ages 8 to 12",
-   "with": "Dee",
-   "group": "Ages 8 to 17"
-  },
-  {
-   "name": "Ballroom and swing",
-   "day": "tue",
-   "from": "19:00",
-   "to": "20:00",
-   "who": "Bring a partner or don’t",
-   "with": "Sean",
-   "group": "Grown-ups"
-  },
-  {
    "name": "First ballet",
    "day": "wed",
    "from": "16:00",
@@ -312,60 +276,6 @@
    "who": "Ages 5 to 7",
    "with": "Lena",
    "group": "Ages 3 to 7"
-  },
-  {
-   "name": "Ballet 2",
-   "day": "wed",
-   "from": "17:00",
-   "to": "18:15",
-   "who": "Ages 11 and up, by placement",
-   "with": "Lena",
-   "group": "Ages 8 to 17"
-  },
-  {
-   "name": "Dance to sweat",
-   "day": "wed",
-   "from": "19:00",
-   "to": "19:45",
-   "who": "Sneakers, no steps to learn",
-   "with": "Dee",
-   "group": "Grown-ups"
-  },
-  {
-   "name": "Teen hip-hop",
-   "day": "thu",
-   "from": "17:15",
-   "to": "18:15",
-   "who": "Ages 13 to 17",
-   "with": "Dee",
-   "group": "Ages 8 to 17"
-  },
-  {
-   "name": "Tap",
-   "day": "thu",
-   "from": "19:00",
-   "to": "20:00",
-   "who": "We lend you shoes",
-   "with": "Rosa",
-   "group": "Grown-ups"
-  },
-  {
-   "name": "Pointe",
-   "day": "fri",
-   "from": "16:30",
-   "to": "17:30",
-   "who": "When your teacher says you’re ready",
-   "with": "Lena",
-   "group": "Ages 8 to 17"
-  },
-  {
-   "name": "Salsa Friday",
-   "day": "fri",
-   "from": "19:00",
-   "to": "20:15",
-   "who": "Beginners first half hour",
-   "with": "Sean",
-   "group": "Grown-ups"
   },
   {
    "name": "Tiptoes",
@@ -384,6 +294,96 @@
    "who": "Ages 5 to 7",
    "with": "Rosa",
    "group": "Ages 3 to 7"
+  },
+  {
+   "name": "Ballet 1",
+   "day": "mon",
+   "from": "16:00",
+   "to": "17:00",
+   "who": "Ages 8 to 11",
+   "with": "Lena",
+   "group": "Ages 8 to 17"
+  },
+  {
+   "name": "Hip-hop",
+   "day": "tue",
+   "from": "16:30",
+   "to": "17:30",
+   "who": "Ages 8 to 12",
+   "with": "Dee",
+   "group": "Ages 8 to 17"
+  },
+  {
+   "name": "Ballet 2",
+   "day": "wed",
+   "from": "17:00",
+   "to": "18:15",
+   "who": "Ages 11 and up, by placement",
+   "with": "Lena",
+   "group": "Ages 8 to 17"
+  },
+  {
+   "name": "Teen hip-hop",
+   "day": "thu",
+   "from": "17:15",
+   "to": "18:15",
+   "who": "Ages 13 to 17",
+   "with": "Dee",
+   "group": "Ages 8 to 17"
+  },
+  {
+   "name": "Pointe",
+   "day": "fri",
+   "from": "16:30",
+   "to": "17:30",
+   "who": "When your teacher says you’re ready",
+   "with": "Lena",
+   "group": "Ages 8 to 17"
+  },
+  {
+   "name": "Ballet from zero",
+   "day": "mon",
+   "from": "19:00",
+   "to": "20:00",
+   "who": "Never danced? Start here",
+   "with": "Lena",
+   "group": "Grown-ups"
+  },
+  {
+   "name": "Ballroom and swing",
+   "day": "tue",
+   "from": "19:00",
+   "to": "20:00",
+   "who": "Bring a partner or don’t",
+   "with": "Sean",
+   "group": "Grown-ups"
+  },
+  {
+   "name": "Dance to sweat",
+   "day": "wed",
+   "from": "19:00",
+   "to": "19:45",
+   "who": "Sneakers, no steps to learn",
+   "with": "Dee",
+   "group": "Grown-ups"
+  },
+  {
+   "name": "Tap",
+   "day": "thu",
+   "from": "19:00",
+   "to": "20:00",
+   "who": "We lend you shoes",
+   "with": "Rosa",
+   "group": "Grown-ups"
+  },
+  {
+   "name": "Salsa Friday",
+   "day": "fri",
+   "from": "19:00",
+   "to": "20:15",
+   "who": "Beginners first half hour",
+   "with": "Sean",
+   "group": "Grown-ups"
   },
   {
    "name": "Dance to sweat",

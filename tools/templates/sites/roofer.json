@@ -84,6 +84,14 @@
     }
    ],
    [
+    "beforeafter",
+    {
+     "head": [
+      "Before and after"
+     ]
+    }
+   ],
+   [
     "photos",
     {
      "head": [
@@ -380,6 +388,10 @@
    "say": "Tap one to see it big.",
    "parts": [
     [
+     "beforeafter",
+     {}
+    ],
+    [
      "photos",
      {}
     ],
@@ -442,6 +454,13 @@
      }
     ]
    ]
+  }
+ ],
+ "beforeAfter": [
+  {
+   "before": "house-worn",
+   "after": "house",
+   "say": "Drag the line. Your own before and after goes here."
   }
  ]
 }

@@ -13,6 +13,7 @@ const big = (h, f, i, cls, sizes, x = {}) => `<button class="${cls}" type="butto
 const nice = p => Array.isArray(p) ? p.filter(Boolean).length > 1 ? p.find(Boolean) + '+' : p.find(Boolean) : p;
 // how 1 to 5 photos fill a wall 12 wide and 6 high: column, width, row, height
 const WALL = [, [[1, 12, 1, 6]], [[1, 8, 1, 6], [9, 4, 1, 6]], [[1, 7, 1, 6], [8, 5, 1, 4], [8, 5, 5, 2]], [[1, 6, 1, 6], [7, 4, 1, 4], [11, 2, 1, 4], [7, 6, 5, 2]], [[1, 5, 1, 6], [6, 4, 1, 3], [10, 3, 1, 4], [6, 4, 4, 3], [10, 3, 5, 2]]];
+const shown = new WeakMap();   // photos the home page's list already used
 const ratio = { wide: 1.5, square: 1, tall: .67 }, order = (a, S, h) => { let best, low = 1e9; const go = (left, L, s) => { if (s >= low) return; if (!left.length) { low = s; best = L; return; } const [, w, , v] = S[L.length]; left.forEach((p, i) => go(left.filter((_, k) => k != i), [...L, p], s + Math.abs(Math.log(w * 1.05 / v / ratio[h.shape(p.file)])) * Math.sqrt(w * v) + (!L.length && a[0] != p ? 1 : 0))); }; go(a, [], 0); return best; };
 
 export default {
@@ -21,7 +22,7 @@ export default {
   use: { said: { tone: 'main' } },
   vars: (site, c, C) => ({ '--w': 700, '--ls': '-.035em', '--lh': .96, '--bg': '#ffffff', '--gap2': '4px', '--rad': '0px', '--focus': '#111111', '--bar': '#ffffff' }),
   header(site, h) {
-    const C = h.C, t = strong(h.tone(site.home.photo) || pool(site).map(h.tone).find(Boolean) || site.colors?.main || '#555c66', C), deep = C.read(t, '#ffffff', 9), light = C.mix(t, '#ffffff', .8), bg = C.mix(t, '#ffffff', .965), ink = C.mix(deep, '#000000', .62);
+    const C = h.C, t = strong(h.tone(site.home.photo) || pool(site).map(h.tone).find(Boolean) || site.colors?.main || '#555c66', C), deep = C.read(t, '#ffffff', 12.5), light = C.mix(t, '#ffffff', .8), bg = C.mix(t, '#ffffff', .965), ink = C.mix(deep, '#000000', .62);
     return `<style>:root{--deep:${deep};--light:${light};--tint:${C.mix(t, '#ffffff', .89)};--bg:${bg};--ink:${ink};--ondeep:${C.mix(light, '#ffffff', .6)};--focus:${ink}}</style><header class="top"><a class="name" href="./"${h.here() == 'home' ? ' aria-current="page"' : ''}>${h.name()}</a><nav class="nav" id="pages" aria-label="Pages"><a class="n-home" href="./">Home</a>${h.nav()}</nav>${h.act('call', { cls: 'tel t-tel', label: site.phone })}${h.act(site.first, { cls: 'btn main', icon: 0, short: 1 })}<button class="burger" type="button" aria-expanded="false" aria-controls="pages" aria-label="All pages"><i></i><i></i></button></header>`;
   },
   hero(site, h) {
@@ -39,11 +40,10 @@ ${site.at ? `<a class="tile-f t-find" href="${esc(href('directions'))}" data-act
 <h2 class="m-head">${H.head.map(l => `<span>${esc(l)}</span>`).join(' ')}</h2></section>`;
   },
   title(site, p, h) {
-    const kin = p.parts.map(x => x[0]), i = pool(site).indexOf(site.home.photo), all = pool(site).filter(f => f != site.about?.photo && !p.parts.some(x => x[1].photo == f)), f = p.photo || (kin.includes('photos') ? '' : fit(site, `${p.nav} ${p.say}`, [site.about?.photo, ...p.parts.map(x => x[1].photo), ...wall(site, h).slice(1)], h) || all[0]);
+    const kin = p.parts.map(x => x[0]), all = pool(site).filter(f => f != site.about?.photo && !p.parts.some(x => x[1].photo == f)), f = p.photo || (kin.includes('photos') ? '' : fit(site, `${p.nav} ${p.say}`, [site.about?.photo, ...p.parts.map(x => x[1].photo), ...wall(site, h).slice(1)], h) || all[0]);
     return `<section class="hero small${f ? '' : ' flat'}" data-part="title"><div class="m-big">${f ? `<div class="m-pic">${h.pic(f, { eager: 1 })}</div>` : '<span class="m-motif" aria-hidden="true"></span>'}${cutHead(p.head || [p.nav || p.id], h)}</div>${p.say ? `<p class="m-say">${h.esc(p.say)}</p>` : ''}</section>`;
   },
   footer(site, h) {
-    const P = pool(site).slice(-4);
     return `<footer class="foot"><div class="f-a"><p class="f-name">${h.esc(site.full || site.name)}</p>${site.at ? `<p data-fact="address">${h.esc(site.at)}<br>${h.esc(site.town)}, ${site.state || 'MA'} ${site.zip || ''}</p>` : ''}${h.act('call', { cls: 'tel', label: site.phone, icon: 0 })}${site.license ? `<p class="lic">${h.esc(site.license.join(', '))}</p>` : ''}</div>${site.hours ? `<table class="week" data-fact="hours"><caption class="sr">Opening hours</caption>${h.week().map(d => `<tr data-days="${d.days.join(' ')}"><th scope="row">${d.name}</th><td>${d.say}</td></tr>`).join('')}</table>` : ''}<nav class="f-nav" aria-label="All pages"><a href="./">Home</a>${h.nav()}${h.act('facebook', { cls: '', icon: 0 })}${h.act('instagram', { cls: '', icon: 0 })}</nav><span class="m-motif" aria-hidden="true"></span></footer>`;
   },
   parts: {
@@ -53,12 +53,12 @@ ${site.at ? `<a class="tile-f t-find" href="${esc(href('directions'))}" data-act
       let L = site.list || [], left = o.max || 1e9; const { esc } = h, all = L.flatMap(g => g.items).length, full = !o.max && !o.only, k = h.kind.list, slug = s => 'l-' + s.toLowerCase().replace(/\W+/g, '-'), used = h.here() == 'home' ? wall(site, h) : []; if (o.only) L = L.filter(g => o.only.includes(g.name));
       const G = L.map(g => { const items = g.items.slice(0, left); left -= items.length; return { ...g, items }; }).filter(g => g.items.length); if (!G.length) return ''; const price = p => [].concat(p).filter(x => x != null && x !== '').map(x => `<b class="i-price" data-fact="price">${esc(x)}</b>`).join('');
       const say = i => i.photo && i.name; return `${full && G.length > 2 ? `<nav class="jump" aria-label="Jump to">${G.map(g => `<a href="#${slug(g.name)}">${esc(g.name)}</a>`).join('')}</nav>` : ''}<div class="groups">${G.map(g => {
-        let F = g.photo ? [[g.photo]] : g.items.filter(say).slice(0, 3).map(i => [i.photo, i.name]); if (!F.length) { const f = fit(site, `${g.name} ${g.items.map(i => i.name)}`, used, h, 1); if (f) F = [[f]]; } F.forEach(f => used.push(f[0]));
+        let F = g.photo ? [[g.photo]] : g.items.filter(say).slice(0, 3).map(i => [i.photo, i.name]); if (!F.length) { const f = fit(site, `${g.name} ${g.items.map(i => i.name)}`, used, h, 1); if (f) F = [[f]]; } F.forEach(f => used.push(f[0])); if (!full) shown.set(site, used);
         return `<div class="group p${F.length}" id="${full ? slug(g.name) : h.uid()}"><div class="g-pics">${F.map(([f, s]) => `<figure>${h.pic(f, { sizes: '(min-width: 900px) 42vw, 90vw', ...(s ? { alt: s } : {}) })}${F.length > 1 ? `<figcaption>${esc(s)}</figcaption>` : ''}</figure>`).join('') || '<span class="m-motif" aria-hidden="true"></span>'}</div><div class="g-top"><h3>${esc(g.name)}</h3></div><div class="g-in">${g.note || g.cols?.length ? `<div class="g-line">${g.note ? `<p class="g-note">${esc(g.note)}</p>` : ''}${g.cols?.length ? `<span class="g-cols">${g.cols.map(c => `<i>${esc(c)}</i>`).join('')}</span>` : ''}</div>` : ''}<ul class="items">${g.items.map(i => `<li class="item"${g.guess || i.guess ? ' data-guess' : ''}><span class="i-name">${esc(i.name)}</span><span class="i-prices">${price(i.price)}</span>${i.note ? `<span class="i-note">${esc(i.note)}</span>` : ''}</li>`).join('')}</ul></div></div>`;
       }).join('')}</div>${site.listAsOf && full ? `<p class="asof">${esc(site.listAsOf)}</p>` : ''}${G.flatMap(g => g.items).length < all ? `<p class="more">${h.act(k, { cls: 'btn', label: o.more || `The whole ${k == 'menu' ? 'menu' : 'list'}` })}</p>` : ''}`;
     },
     photos(site, o, h) {
-      let P = (site.photos || []).filter(p => !p.hide); if (o.only) P = P.filter(p => o.only.includes(p.file) || p.in?.some(x => o.only.includes(x))); const all = P.length, home = h.here() == 'home'; if (home && all > (o.max || 5) + 2) P = P.filter(p => !wall(site, h).includes(p.file)); if (o.max) P = P.slice(0, Math.min(o.max, home ? 5 : 99)); if (!P.length) return '';
+      let P = (site.photos || []).filter(p => !p.hide); if (o.only) P = P.filter(p => o.only.includes(p.file) || p.in?.some(x => o.only.includes(x))); const all = P.length, home = h.here() == 'home'; if (home) for (const f of [...wall(site, h), ...(shown.get(site) || []), site.about?.photo]) if (P.length > 4) P = P.filter(p => p.file != f); if (o.max) P = P.slice(0, Math.min(o.max, home ? 5 : 99)); if (!P.length) return '';
       const cuts = []; for (let n = P.length; n > 0;) { const s = n > 5 ? n == 6 ? 3 : n == 7 ? 4 : 5 : n; cuts.push(s); n -= s; } let i = 0;
       return cuts.map((s, k) => { const S = WALL[s].map(([c, w, r, v]) => [k % 2 ? 14 - c - w : c, w, r, v]); return `<div class="shots n${s}">${order(P.splice(0, s), S, h).map((p, j) => { const [c, w, r, v] = S[j]; return `<figure class="shot s${j + 1}" style="--c:${c}/span ${w};--r:${r}/span ${v}"><button type="button" data-big="${i++}">${h.pic(p.file, { alt: p.alt, sizes: `(min-width: 900px) ${w * 9}vw, 90vw` })}</button>${p.say ? `<figcaption>${h.esc(p.say)}</figcaption>` : ''}</figure>`; }).join('')}</div>`; }).join('') + (all > i ? `<p class="more">${h.act('photos', { cls: 'btn', label: 'More photos' })}</p>` : '');
     },

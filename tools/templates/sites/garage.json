@@ -308,11 +308,11 @@
   "ask": "What does it need?",
   "what": [
    [
-    "Oil change",
-    "From $55"
+    "Oil change, full synthetic",
+    "$89"
    ],
    [
-    "Brakes",
+    "Brake pads and rotors",
     "From $340"
    ],
    [
@@ -320,8 +320,8 @@
     "$120"
    ],
    [
-    "Snow tires on",
-    "From $60"
+    "Snow tires, on your rims",
+    "$110"
    ],
    "Something else"
   ],

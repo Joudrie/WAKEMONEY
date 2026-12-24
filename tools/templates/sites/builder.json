@@ -86,8 +86,16 @@
      "head": [
       "What we build"
      ],
-     "max": 9,
+     "max": 10,
      "more": "Everything we do"
+    }
+   ],
+   [
+    "beforeafter",
+    {
+     "head": [
+      "Before and after"
+     ]
     }
    ],
    [
@@ -389,6 +397,10 @@
    "say": "Tap one to see it big.",
    "parts": [
     [
+     "beforeafter",
+     {}
+    ],
+    [
      "photos",
      {}
     ],
@@ -451,6 +463,13 @@
      }
     ]
    ]
+  }
+ ],
+ "beforeAfter": [
+  {
+   "before": "kitchen3-worn",
+   "after": "kitchen3",
+   "say": "Drag the line. Your own before and after goes here."
   }
  ]
 }

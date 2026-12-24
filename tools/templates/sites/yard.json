@@ -87,8 +87,16 @@
      "head": [
       "What we do, by season"
      ],
-     "max": 10,
+     "max": 9,
      "more": "All of it, with prices"
+    }
+   ],
+   [
+    "beforeafter",
+    {
+     "head": [
+      "Before and after"
+     ]
     }
    ],
    [
@@ -415,6 +423,10 @@
    "say": "Tap one to see it big.",
    "parts": [
     [
+     "beforeafter",
+     {}
+    ],
+    [
      "photos",
      {}
     ],
@@ -477,6 +489,13 @@
      }
     ]
    ]
+  }
+ ],
+ "beforeAfter": [
+  {
+   "before": "mow-worn",
+   "after": "mow",
+   "say": "Drag the line. Your own before and after goes here."
   }
  ]
 }

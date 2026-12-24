@@ -75,7 +75,7 @@
   }
  ],
  "notice": {
-  "say": "Open house Sunday, 12 to 2, at 14 Sample Road",
+  "say": "Open house Sunday, 14 Sample Road",
   "to": "homes"
  },
  "colors": {
@@ -179,7 +179,7 @@
    "town": "Lynnfield",
    "price": "$1,389,000",
    "facts": "4 bed, 3 bath, 2,900 sq ft, long front porch",
-   "status": "Open house Sunday",
+   "status": "Open house Sunday, 12 to 2",
    "photo": "house1",
    "url": ""
   },
@@ -312,7 +312,7 @@
   },
   {
    "file": "living",
-   "say": "Stone fireplace, lit for the showing"
+   "say": "Fireplace, lit for the showing"
   },
   {
    "file": "detail",

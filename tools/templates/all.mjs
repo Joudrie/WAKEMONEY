@@ -1,0 +1,11 @@
+// node all.mjs [out folder] [kind,kind] [style,style]   builds every kind in every style into docs/templates, and the page to flip through them
+import fs from 'fs'; import path from 'path'; import { execFile } from 'child_process'; import { promisify } from 'util'; import K from './engine/kinds.mjs';
+const D = path.dirname(new URL(import.meta.url).pathname), run = promisify(execFile), out = path.resolve(process.argv[2] || D + '/../../docs/templates'), pick = i => process.argv[i]?.split(',').filter(Boolean), S = JSON.parse(fs.readFileSync(D + '/picker/styles.json')), styles = pick(4) || Object.keys(S), kinds = pick(3) || Object.keys(K).filter(k => fs.existsSync(`${D}/sites/${k}.json`));
+fs.mkdirSync(out, { recursive: true }); const jobs = kinds.flatMap(k => styles.map(s => [k, s])); let bad = 0;
+// the first style of each kind makes the pictures, then the rest can go at the same time
+const one = async ([k, s]) => { try { await run('node', [D + '/engine/build.mjs', `${D}/sites/${k}.json`, `${out}/${k}/${s}`, '--style', s, '--shared', '../../_', '--photos', `${D}/photos/${k}`]); } catch (e) { bad++; console.log(k, s, 'did not build:', (e.stderr || e.message).split('\n').filter(l => /Error|error/.test(l))[0] || e.message.slice(0, 200)); } };
+const pool = async (J, n) => { J = [...J]; await Promise.all(Array.from({ length: n }, async () => { while (J.length) await one(J.shift()); })); }; const t = Date.now(); await pool(jobs.filter(j => j[1] == styles[0]), 2); await pool(jobs.filter(j => j[1] != styles[0]), 4);
+const all = Object.keys(K).filter(k => fs.existsSync(`${out}/${k}`)), have = Object.keys(S).filter(s => all.some(k => fs.existsSync(`${out}/${k}/${s}/index.html`)));
+fs.writeFileSync(out + '/index.html', fs.readFileSync(D + '/picker/index.html', 'utf8').replace('"@KINDS@"', JSON.stringify(Object.fromEntries(all.map(k => [k, K[k].says])))).replace('"@STYLES@"', JSON.stringify(Object.fromEntries(have.map(s => [s, S[s]])))));
+for (const f of ['HankenGrotesk.woff2']) if (fs.existsSync(`${D}/engine/fonts/${f}`)) fs.copyFileSync(`${D}/engine/fonts/${f}`, `${out}/_/fonts/${f}`);
+console.log(`${jobs.length - bad} built, ${bad} bad, ${Math.round((Date.now() - t) / 1000)} seconds`); process.exit(bad ? 1 : 0);

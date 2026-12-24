@@ -1,5 +1,5 @@
 # What the best small business websites have
-Looked at in December 2026: about 145 real sites, small and local, on a phone and a computer. Counts are close, not exact: they come from the front page, the menu and some inner pages.
+Looked at in December 2026: 158 real sites, small and local, on a phone and a computer. Counts are close, not exact: they come from the front page, the menu and some inner pages.
 
 **True for every kind**
 - **Name, what they do, which town, open or closed, and one main button on the first phone screen.** Many good-looking sites hide the button. Ours never do.

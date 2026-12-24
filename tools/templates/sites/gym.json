@@ -62,11 +62,11 @@
   }
  ],
  "notice": {
-  "say": "Barbell basics has four open spots. First class is free",
+  "say": "Four spots left in Barbell basics",
   "to": "classes"
  },
  "colors": {
-  "main": "#d94a08",
+  "main": "#ffcf1a",
   "second": "#12495a"
  },
  "home": {
@@ -243,15 +243,6 @@
  "listAsOf": "Prices checked December 2026",
  "classes": [
   {
-   "name": "Ropes and rower",
-   "day": "mon",
-   "from": "6:00",
-   "to": "6:45",
-   "who": "All levels",
-   "with": "Andre",
-   "group": "Sweat"
-  },
-  {
    "name": "Barbell basics",
    "day": "mon",
    "from": "18:00",
@@ -268,24 +259,6 @@
    "who": "All levels",
    "with": "Kim",
    "group": "Strength"
-  },
-  {
-   "name": "Core and hips",
-   "day": "tue",
-   "from": "18:30",
-   "to": "19:15",
-   "who": "All levels",
-   "with": "Kim",
-   "group": "Mat"
-  },
-  {
-   "name": "Lunch 30",
-   "day": "wed",
-   "from": "12:00",
-   "to": "12:30",
-   "who": "In and out",
-   "with": "Andre",
-   "group": "Sweat"
   },
   {
    "name": "Barbell basics",
@@ -306,13 +279,40 @@
    "group": "Strength"
   },
   {
-   "name": "Stretch it out",
-   "day": "thu",
+   "name": "Strong over 55",
+   "day": "fri",
+   "from": "10:00",
+   "to": "10:45",
+   "who": "55 and up",
+   "with": "Sean",
+   "group": "Strength"
+  },
+  {
+   "name": "Open barbell",
+   "day": "sat",
+   "from": "9:00",
+   "to": "10:30",
+   "who": "Coach on the floor",
+   "with": "Sean",
+   "group": "Strength"
+  },
+  {
+   "name": "Ropes and rower",
+   "day": "mon",
+   "from": "6:00",
+   "to": "6:45",
+   "who": "All levels",
+   "with": "Andre",
+   "group": "Sweat"
+  },
+  {
+   "name": "Lunch 30",
+   "day": "wed",
    "from": "12:00",
-   "to": "12:45",
-   "who": "Stiff people welcome",
-   "with": "Kim",
-   "group": "Mat"
+   "to": "12:30",
+   "who": "In and out",
+   "with": "Andre",
+   "group": "Sweat"
   },
   {
    "name": "Ropes and rower",
@@ -324,24 +324,6 @@
    "group": "Sweat"
   },
   {
-   "name": "Mat Pilates",
-   "day": "fri",
-   "from": "6:15",
-   "to": "7:00",
-   "who": "All levels",
-   "with": "Kim",
-   "group": "Mat"
-  },
-  {
-   "name": "Strong over 55",
-   "day": "fri",
-   "from": "10:00",
-   "to": "10:45",
-   "who": "55 and up",
-   "with": "Sean",
-   "group": "Strength"
-  },
-  {
    "name": "Saturday sweat",
    "day": "sat",
    "from": "8:00",
@@ -351,13 +333,31 @@
    "group": "Sweat"
   },
   {
-   "name": "Open barbell",
-   "day": "sat",
-   "from": "9:00",
-   "to": "10:30",
-   "who": "Coach on the floor",
-   "with": "Sean",
-   "group": "Strength"
+   "name": "Core and hips",
+   "day": "tue",
+   "from": "18:30",
+   "to": "19:15",
+   "who": "All levels",
+   "with": "Kim",
+   "group": "Mat"
+  },
+  {
+   "name": "Stretch it out",
+   "day": "thu",
+   "from": "12:00",
+   "to": "12:45",
+   "who": "Stiff people welcome",
+   "with": "Kim",
+   "group": "Mat"
+  },
+  {
+   "name": "Mat Pilates",
+   "day": "fri",
+   "from": "6:15",
+   "to": "7:00",
+   "who": "All levels",
+   "with": "Kim",
+   "group": "Mat"
   },
   {
    "name": "Sunday stretch",
@@ -376,7 +376,7 @@
   },
   {
    "file": "place",
-   "say": "The machine side"
+   "say": "Machines and treadmills"
   },
   {
    "file": "work3",

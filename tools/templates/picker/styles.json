@@ -1,0 +1,7 @@
+{
+ "classic": { "name": "Classic", "says": "Formal and quiet" },
+ "clean": { "name": "Clean", "says": "Booking or ordering first" },
+ "bold": { "name": "Bold", "says": "Big letters, strong color" },
+ "warm": { "name": "Warm", "says": "Like a shopfront" },
+ "photo": { "name": "Photo", "says": "Their pictures do the talking" }
+}

@@ -57,7 +57,7 @@
   }
  ],
  "notice": {
-  "say": "Taking new patients, first visit within three weeks",
+  "say": "Taking new patients this month",
   "to": "book"
  },
  "colors": {
@@ -390,7 +390,7 @@
     [
      "hours",
      {
-      "photo": "work3"
+      "photo": "place"
      }
     ],
     [

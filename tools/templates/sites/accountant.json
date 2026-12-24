@@ -248,15 +248,15 @@
  "about": {
   "text": [
    "Sean did the books for a plumbing supply house for fourteen years, then opened this office. A box of loose receipts doesn’t scare anybody here.",
-   "The person who asks you the questions is the person who does the return. Call in July with a question and you get Sean, not a recording."
+   "The person who asks you the questions is the person who does the return. Call in July with a question and you get Sean or Dana, not a recording."
   ],
   "photo": "hands",
-  "sign": "Sean, owner"
+  "sign": "Sean and Dana"
  },
  "people": [
   {
-   "name": "Sean",
-   "job": "Owner, CPA",
+   "name": "Dana",
+   "job": "CPA",
    "say": "Tax returns and letters from the IRS",
    "photo": "person"
   }
@@ -377,7 +377,7 @@
     [
      "hours",
      {
-      "photo": "place"
+      "photo": "place2"
      }
     ],
     [

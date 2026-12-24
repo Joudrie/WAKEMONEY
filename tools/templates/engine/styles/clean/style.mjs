@@ -10,7 +10,7 @@ const goes = (site, h, i) => {
   if (live(h, site, 'book') && site.book?.what?.some(w => [].concat(w)[0] == i.name)) return ['Book', h.href('book'), 'pick'];
   return null;
 };
-const tap = (site, h, i) => { const g = goes(site, h, i); return g ? `<a class="tap${g[2] == 'add' ? ' add' : ''}" href="${h.esc(g[1].split('#')[0])}#${g[2]}=${encodeURIComponent(i.name)}" data-${g[2]}="${h.esc(i.name)}" aria-label="${g[0]} ${h.esc(i.name)}">${g[2] == 'add' ? h.icon('plus') : g[0]}</a>` : ''; };
+const tap = (site, h, i) => { const g = goes(site, h, i); return g ? `<a class="btn tap${g[2] == 'add' ? ' add' : ''}" href="${h.esc(g[1].split('#')[0])}#${g[2]}=${encodeURIComponent(i.name)}" data-${g[2]}="${h.esc(i.name)}" aria-label="${g[0]} ${h.esc(i.name)}">${g[2] == 'add' ? h.icon('plus') : g[0]}</a>` : ''; };
 const price = (h, i, cols) => { const P = many(i.price); return P.length ? `<span class="i-prices${P.length > 1 ? ' two' : ''}">${P.map((p, k) => `<span>${P.length > 1 && cols?.[k] ? `<i>${h.esc(cols[k])}</i> ` : ''}<b class="i-price" data-fact="price">${h.esc(p)}</b></span>`).join('')}</span>` : ''; };
 const row = (site, h, i, cols) => `<li class="item${i.photo ? ' has-pic' : ''}${many(i.price).length > 1 ? ' sizes' : ''}"${i.guess ? ' data-guess' : ''}>${i.photo ? h.pic(i.photo, { cls: 'i-pic', sizes: '(min-width: 900px) 200px, 120px' }) : ''}<span class="i-say"><span class="i-name">${h.esc(i.name)}</span>${i.note ? `<span class="i-note">${h.esc(i.note)}</span>` : ''}</span>${price(h, i, cols)}${tap(site, h, i)}</li>`;
 // a few lines for the first screen: the ones with a photo first, not all from one group
@@ -36,7 +36,7 @@ export default {
   use: { said: { tone: 'tint' }, area: { tone: 'tint' }, order: { form: 'desk' }, book: { form: 'desk' } },
   vars(site, c, C) {
     const hue = C.mix(c.main, '#7d7a78', .45), deep = C.read(C.mix(hue, '#0c0f14', .7), '#ffffff', 13), tint = C.mix('#ffffff', C.mix(c.main, '#7d7a78', .35), C.lum(c.main) > .4 ? .12 : .085);
-    return { '--c-ink': deep, '--soft': C.read(C.mix(deep, '#ffffff', .28), tint, 5), '--c-tint': tint, '--c-line': C.read(C.mix(tint, c.main, .3), '#ffffff', 1.9), '--tap': C.read(c.main, tint, 4.6), '--edge': C.contrast(c.main, '#ffffff') < 3 ? C.read(c.main, '#ffffff', 3) : c.main, '--press': C.mix(c.main, '#000000', .16), '--focus': deep, '--go': '#16803f', '--stop': '#c2331f' };
+    return { '--ink': deep, '--soft': C.read(C.mix(deep, '#ffffff', .28), tint, 5), '--tint': tint, '--line': C.read(C.mix(tint, c.main, .3), '#ffffff', 1.9), '--tap': C.read(c.main, tint, 4.6), '--edge': C.contrast(c.main, '#ffffff') < 3 ? C.read(c.main, '#ffffff', 3) : c.main, '--press': C.mix(c.main, '#000000', .16), '--focus': deep, '--go': '#16803f', '--stop': '#c2331f' };
   },
   header(site, h) {
     const home = h.here() == 'home';
