@@ -9,16 +9,16 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Town | Places | Green | Looked up | Ready to call | Second look |
 |---|---|---|---|---|---|
 | Winchester | 1,607 | 13 | 0 | 0 | 0 |
-| Burlington | 4,026 | 42 | 0 | 0 | 0 |
+| Burlington | 4,026 | 40 | 0 | 0 | 0 |
 | Andover | 3,061 | 40 | 0 | 0 | 0 |
-| North Andover | not yet | | | | |
+| North Andover | 2,848 | 61 | 0 | 0 | 0 |
 | Methuen | not yet | | | | |
 | Dracut | not yet | | | | |
 | Billerica | not yet | | | | |
 | Waltham | not yet | | | | |
 | Lexington | not yet | | | | |
 | Tewksbury | not yet | | | | |
-| **All** | **8,694** | **95** | **0** | **0** | **0** |
+| **All** | **11,542** | **154** | **0** | **0** | **0** |
 
 ## The five best in each town
 
@@ -29,6 +29,8 @@ Best first, only from the ones we looked up.
 **Burlington:** not looked up yet
 
 **Andover:** not looked up yet
+
+**North Andover:** not looked up yet
 
 ## To put these on the site
 

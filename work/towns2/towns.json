@@ -18,5 +18,12 @@
   "park": "minuteman rd|minuteman road|river rd|old river rd|tech dr|technology dr|federal st|brickstone sq|brickstone square|frontage rd|lowell junction rd|york st|campanelli dr|shattuck rd|bulfinch dr|dascomb rd|connector rd|burtt rd|new england business center dr|new england business center",
   "dir": "andover",
   "code": "And"
+ },
+ {
+  "n": "North Andover",
+  "busy": "turnpike st|osgood st|main st|sutton st|high st|andover st|chickering rd|massachusetts ave|winthrop ave",
+  "park": "willow st|willow st s|willow st south|flagship dr|holt rd|clark st|orchard hill rd|commerce way|beechwood dr|osgood landing",
+  "dir": "north-andover",
+  "code": "NAn"
  }
 ]
