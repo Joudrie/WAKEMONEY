@@ -20,8 +20,8 @@ Branch: `claude/chat-8-team-site`. Started December 24, 2026.
 A fresh reader who knew nothing got to a first call in 3 to 4 minutes. They found 9 problems. 7 are fixed. One was chat 4's agreement form, fixed in their new app. One was that nothing says what a caller gets paid, and that stays off on purpose.
 
 ## Left
-- **`9689e5d` is the final build.** The whole list in `PUT-ONLINE.md` ran start to finish in a separate copy: 498 site checks and 8 list checks, 0 bad. The command chat puts it online after Sean says yes
-- Sean's changes
+- **Live since December 24, 2026.** The update waiting for the command chat is `9e74090`: the 18 day call plan, new names, ordering prices, second looks, ten towns on the map. Every update goes by `PUT-ONLINE.md`, rehearsed start to finish: 641 site checks and 9 list checks, 0 bad
+- Chat 10's lists go in with the same steps when they're there
 - One more fresh reader for Close it
 
 ## The lists

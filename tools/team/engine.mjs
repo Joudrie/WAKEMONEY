@@ -19,6 +19,7 @@ export const hook = (maker, app) => {
   swap('offer on the card', "kv('What we found',b.w),", "kv('What we found',b.w),kv('Ask for',b.o)||'',kv('Offer',b.of)||'',");
   swap('offer day by day', "ln('Open',b.hr);", "ln('Ask for',b.o);ln('Offer',b.of);ln('When to call',b.hr);ln('Front page made',b.fp&&link(b.fp,'Open it'));");
   swap('proof day by day', "el('i','',again?'':b.h),el('b','',b.n)", "el('i','',again?'':b.h),el('b','',(b.c?'✓ ':'')+b.n)");
+  swap('offer in the list', "ln('What we found',b.w);if(S.no)", "ln('What we found',b.w);ln('Say first',b.wr&&'“'+b.wr+'”');ln('Offer',b.of);if(S.no)");
   swap('card in the deck', "call.draggable=false;bd.append(call);", "call.draggable=false;bd.append(call,WX.interested(refOf(b),b));");
   swap('back from the cards', "bk.onclick=()=>go('documents','')", "bk.onclick=()=>WX.back()");
   swap('old menu', 'v||menu();return}', 'v;return}');
