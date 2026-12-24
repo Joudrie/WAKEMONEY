@@ -8,6 +8,8 @@ The buttons `live.mjs` hands out are in `engine/live-where.mjs`. Change them the
 ## Before anybody changes anything
 `up live` saves every setting the public can see in `live.json` under `before`: who keeps the settings, www, the plain address, MX, TXT, SPF, DMARC, the usual mail names and DKIM keys, CAA. Every `next` looks again (`after`) and says CAREFUL with the rows to put back when something changed that isn't www or the plain address. **It can't list rows with unusual names,** so Sean's picture of the whole page is still the first step.
 
+**A row that's gone can still look fine.** Public lists remember an answer for as long as its TTL says. So `live.mjs` first asks the company's own nameserver (port 53). Claude's computer can't do that: tried on 2026-12-24, port 53 is closed there. Then it asks the public lists, says how long they can remember, and wants another look an hour later and the next day. "I couldn't look" means nobody answered. It's never a yes.
+
 **The settings can be somewhere else than where the address was bought.** Change them where they're kept. Turning on forwarding at GoDaddy when they're kept elsewhere [moves all of them to GoDaddy](https://www.godaddy.com/help/forward-my-godaddy-domain-12123), and their email could stop.
 
 **Email that hangs on the plain address.** With old hosting, MX often points at `theirname.com` itself, or `mail` is a CNAME to it. Forwarding the plain address then kills the email. `live.mjs` sees that and only changes www. Leave it that way. They also can't cancel the old hosting.
@@ -31,6 +33,11 @@ The owner can let Sean in without giving a password: [GoDaddy's delegate access]
 ## Getting back in
 What to tap is in `live-where.mjs` under `lost`. Only GoDaddy says how long the hard way takes: [48 hours](https://www.godaddy.com/help/regain-access-to-my-account-when-i-do-not-have-access-to-the-original-account-email-address-43013). [Namecheap](https://www.namecheap.com/support/knowledgebase/article.aspx/299/44/i-forgot-the-password-username-to-my-namecheap-account-what-should-i-do-now/), [Squarespace](https://support.squarespace.com/hc/en-us/articles/360055624872-Recover-your-account-email-address), [Porkbun](https://kb.porkbun.com/article/42-how-to-reset-your-password-at-porkbun-com), [Wix](https://support.wix.com/en/article/unable-to-log-in-to-your-wix-account) and [Network Solutions](https://www.networksolutions.com/help/article/ns-request-a-domain-registrant-email-update) don't. It has to come from the owner. Never do it for them.
 
+## When it runs out, and the email to confirm
+- **Runs out:** every company has to [write about a month and about a week before](https://www.icann.org/resources/pages/domain-name-renewal-expiration-faqs-2018-12-07-en). At GoDaddy the website and email [stop 5 days after](https://www.godaddy.com/help/standard-domain-expiration-timeline-609), at Porkbun [after about 10](https://kb.porkbun.com/article/37-what-happens-after-a-domain-expires).
+- **The email to confirm:** no answer for 15 days, and the company [has to switch the address off or cancel it](https://www.icann.org/resources/pages/registration-data-accurate-2023-11-02-en). That's the rule for all of them. We found no page of Porkbun's own about it.
+- **The license at Porkbun:** [some new accounts](https://kb.porkbun.com/article/225-why-porkbun-id-verification) get checked by a company called Veriff. Porkbun deletes it after 15 days.
+
 ## What an address costs
 Porkbun: [$11.81 a year for a .com](https://porkbun.com/tld/com), same to renew, going up [about 7% a year until 2030](https://kb.porkbun.com/article/201-why-did-com-prices-go-up-and-how-high-will-they-go). Network Solutions: [$9.99 to $11.99, then $34.99](https://www.networksolutions.com/domains). GoDaddy, Namecheap and Wix: we couldn't read their prices.
 
@@ -38,6 +45,7 @@ Porkbun: [$11.81 a year for a .com](https://porkbun.com/tld/com), same to renew,
 | You see | It means | Do |
 |---|---|---|
 | Error 522 | www points at us, but Cloudflare doesn't have the address on the project ([it says so here](https://developers.cloudflare.com/pages/configuration/custom-domains/)) | Custom domains, Set up a custom domain, www |
+| Error 404 | the address is right, but there's no website behind it | Custom domains: www has to say Active. Deployments: the newest website has to be in Production |
 | "Not secure" or a lock error | the lock (certificate) isn't ready, or a CAA record blocks it | Wait an hour. Then look at CAA: it has to allow letsencrypt.org, pki.goog or ssl.com ([the list](https://developers.cloudflare.com/pages/configuration/custom-domains/#caa-records)) |
 | The old website | the change hasn't reached that phone yet | Another phone, off the wifi. Up to 48 hours |
 | Email stopped | an MX or TXT row changed, or the settings moved to another company | `status` names the rows to put back, right away. All of it: `undo`. Everything else waits |

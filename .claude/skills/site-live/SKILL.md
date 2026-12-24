@@ -1,6 +1,6 @@
 ---
 name: site-live
-description: Use when Sean wants a customer's website online, offline, back online or handed over, or anything about a customer's web address. Such as "start the practice run", "put Tony's on a practice link", "Tony said good to go", "put it live", "is Tony's up?", "they don't have a web address", "they lost the login", "who has tonys.com?", "their email stopped", "they paid in full", "take Tony's offline, they never paid", "they paid, turn it back on", "hand it over", "clean up", or GoDaddy, Namecheap, Squarespace, Porkbun, Wix, Network Solutions or Cloudflare.
+description: Use when Sean wants a customer's website online, offline, back online or handed over, or anything about a customer's web address. Such as "start the practice run", "go on with the practice run: saugus-garage-4821.pages.dev, step 4", "put Tony's on a practice link", "Tony said good to go", "put it live", "is Tony's up?", "they don't have a web address", "they lost the login", "who has tonys.com?", "their email stopped", "they paid in full", "take Tony's offline, they never paid", "they paid, turn it back on", "hand it over", "clean up", or GoDaddy, Namecheap, Squarespace, Porkbun, Wix, Network Solutions or Cloudflare.
 ---
 
 # Put a website online, take it offline, put it back, hand it over
@@ -8,16 +8,20 @@ description: Use when Sean wants a customer's website online, offline, back onli
 One program does all of it: `node engine/live.mjs`, from the customer's folder. It hands out **one step at a time**, looks for itself if the step worked, and writes it down in `live.json`. Don't go around it with your own wrangler, API or DNS advice.
 
 Sean has never done this and it's Sean's biggest worry. So:
-- **Send one step, never the list.** Word for word what `next` prints, with the "You'll see", "Careful" and "Say to the owner" lines. Leave out the lines meant for you: the commands in brackets and `(Claude: send Sean …)`. Send that file.
+- **Send one step, never the list.** Word for word what `next` prints, with the "You'll see", "Careful", "Say to the owner" and "Lost this chat?" lines. Leave out the lines meant for you: the commands in brackets and `(Claude: …)`. Send that file, under the name it has. Every new version has the next number, so Sean never uploads an old one.
 - **Sean says "done": run `next`.** It checks, then prints the next step. "Not yet" means tell Sean what's wrong and that one step again.
 - **"Not there yet" is normal.** Tell Sean there's nothing to do, and look again yourself in 20 minutes (`send_later`).
+- **"I couldn't look" is not a yes.** Never turn it into "it's fine" or "it's gone". Try again in a few minutes, or ask Sean to open it on the phone.
+- **After it's live, look twice more:** an hour later and the next day (`send_later`, then `next`). The internet can remember an email row that's already gone, so right away proves little. From here Claude can't ask the company itself: only public lists answer. The program says which of the two it was.
 - **A picture from Sean:** find the button on it and say where it is. If the screen really is different, fix the words in `engine/live-where.mjs` too.
 
 ## Never
 - **Live before the owner wrote "good to go"**, and the check says 0 bad. "Sean says it's fine" isn't the owner writing it. Send Sean the message to forward and stop there.
+- **Somebody's words made shorter or nicer.** `--ok`, `paid`, `handover --paid`, `on --paid` and `off --asked` get their real words, all of them. The program reads them back when it isn't a plain yes ("not yet", "half", "but", "will be"). Then the owner or Sean has to clear it up, not you.
+- **Down before day 30**, for any reason besides the owner asking for it. 10 days late isn't one. The program prints the reminder text: give Sean that.
 - **Files handed over before "paid in full".** Not the zip, not one page.
 - **Touch the owner's web address, email or old website.** They change their own address, with Sean next to them. Only www and the plain address, nothing marked MX or TXT.
-- **Go on after CAREFUL or STOP.** Email comes first. `--meant "…"` only with the words of who changed it.
+- **Go on after CAREFUL or STOP**, or when the check says something has to be on the page before it goes live, like a license number. Email comes first. `--meant "…"` only with the words of who changed it.
 - **`--seen "…"` as a way around.** Only when Sean or the owner looked and says so, in their words.
 - **A key or password in the chat, in a file or in live.json.** A business name in a practice link. A second Cloudflare account for Sean. Anything with a bill in Sean's name.
 - **Customer details in WAKEMONEY.** It's public. Everything stays in their private repo.
@@ -36,13 +40,15 @@ No folder yet, only a web address? From WAKEMONEY: `node tools/maker/engine/live
 
 | Sean says | First make sure | Run |
 |---|---|---|
-| "start the practice run" | nothing | `bash .claude/skills/site-live/practice.sh` from WAKEMONEY. Sean has the account already? Then `next` right away |
+| "start the practice run" | nothing | `bash .claude/skills/site-live/practice.sh` from WAKEMONEY. Sean's account is open and locked already? Then `next` two times |
+| "go on with the practice run: saugus-garage-4821.pages.dev, step 4" | nothing | `bash .claude/skills/site-live/practice.sh saugus-garage-4821.pages.dev 4`. No step? Leave it out, it looks at the link |
 | "done" | | `next`, or `next <word>` when it asks for a name or a link |
 | "who has tonys.com?" | | `who tonys.com` |
-| "they don't have an address" | | `buy` |
+| "they don't have an address" | | `buy`. Bought? Put it in site.json, build, check, and `up` first. Then `up live` |
 | "they lost the login" | | `lost` |
+| "where are we with Tony's?" | | `status`, then `next --again` |
 | "put it on a practice link" | it's built and checked | `up` |
-| "they said good to go" | you have the owner's words and the day | `up live --ok "good to go, by text, Dec 24"` |
+| "they said good to go" | you have the owner's words and the day | `up live --ok "<their words>, by text, Dec 24"` |
 | "somebody else does it" | who | the same, plus `--by "their old web person"` |
 | "is it up?" | | `next`, or `status` when nothing's waiting |
 | "their email stopped" | | `status`. It names the rows to put back. All of it: `undo` |
@@ -50,7 +56,8 @@ No folder yet, only a web address? From WAKEMONEY: `node tools/maker/engine/live
 | "they paid in full" | the money is in | `paid "paid in full, check, Dec 24"`, and `--plan "$10 a month"` if they have one |
 | "they'll pay on the 10th" | the owner agreed | `later 2027-02-10` |
 | "take it offline" | | `off`. It refuses before day 30 or after paid in full |
-| "they paid, put it back" | what they owed plus the $25 is in | `on --paid "…"` |
+| "the owner wants it down" | the owner wrote that | `off --asked "<their words>, by text, Dec 24"` |
+| "they paid, put it back" | all of it plus the $25 is in | `on --paid "paid in full plus $25, check, Jan 30"`. They agreed on a new day instead? `later`, then `on` |
 | "hand it over" | paid in full, and **no plan** | `handover` |
 | "move their address" | it's live, at Wix or Network Solutions | `move` |
 | "clean up", "they said no" | | `clean`, with `--why "said no, by text, Dec 24"` |
@@ -67,7 +74,7 @@ After every step that changed `live.json`: `git add -A && git commit -m "live: <
 - The owner opens their own Cloudflare account and types their own password. Cloudflare doesn't allow signing up for somebody else.
 
 ## 4. 100 websites and no more
-That's what one account holds, and Cloudflare doesn't usually raise it. With a key every command says how many are left. **At 80 tell Sean, and clean up:** practice ones, people who said no, handed over a month ago. `clean` refuses anything that's live. What to do past 100: "When it fills up" in `work/1-going-live.md`.
+That's what one account holds, and Cloudflare doesn't usually raise it. With a key every command says how many are left. **At 80 tell Sean, and clean up:** practice ones, people who said no, handed over a month ago. `clean` refuses anything that's live, and anything an owner's address still points at. What to do past 100: "When it fills up" in `work/1-going-live.md`.
 
 ## The key
 No key? Everything still works by hand. The steps for Sean are in `work/1-going-live.md`. Never ask for it in the chat. Use the tool `request_credential` with host `api.cloudflare.com`, then run with `CLOUDFLARE_API_TOKEN=saved-in-the-box`, which gets swapped for the real one on the way, and `CLOUDFLARE_ACCOUNT_ID` set to the account's number (not a secret).
@@ -77,4 +84,4 @@ No key? Everything still works by hand. The steps for Sean are in `work/1-going-
 ## Tell Sean
 What people see at the address right now, the one next step, and the words for the owner. Say "it's live" only after `next` or `status` saw it. Nothing here has touched a real account yet, so the first time, say that too.
 
-Something odd at a company, or a page that won't open: `addresses.md`.
+Something odd at a company, or a page that won't open: `addresses.md`. Changed `live.mjs`? `node tools/maker/tests/live.test.mjs` tries it against a pretend Cloudflare, under a minute, no internet.

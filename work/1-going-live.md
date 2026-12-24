@@ -1,154 +1,213 @@
 # Going live
-Ask the owner: “Do you have a web address, and can you sign in to it right now?”
-- **They don’t have one:** go to [Path 1](#path-1-they-have-no-web-address)
-- **They have one and can sign in:** go to [Path 2](#path-2-they-can-sign-in)
-- **They have one, but lost the login:** go to [Path 3](#path-3-they-lost-the-login)
+Ask the owner: “Do you have a web address, like theirname.com, and can you sign in to it right now?”
+- **They don’t have one:** do [the practice link](#first-for-every-owner-the-practice-link), then [Path 1](#path-1-they-have-no-web-address)
+- **They can sign in:** do [the practice link](#first-for-every-owner-the-practice-link), then [Path 2](#path-2-they-can-sign-in)
+- **They lost the login:** start [Path 3](#path-3-they-lost-the-login) today. Do [the practice link](#first-for-every-owner-the-practice-link) while you wait
 - **You’ve never done this:** do the [practice run](#practice-run) first
 
-**You never have to know what’s next.** Do one step, tell Claude “done”, and Claude looks if it worked. Then you get the next one. Does a screen look different? Send Claude a picture.
+**You never have to know what’s next.** Claude gives you one step. You do it and write “done”. Claude looks if it worked, then gives you the next one. These pages are the same steps, so you can read ahead.
+**Where you tell Claude:** open Claude Code, start a chat, and pick **WAKEMONEY**. One chat for each owner. Lost it? Start a new one and ask “where are we with Tony’s?”
+**Not sure about a button?** Send Claude a picture of the screen. A picture is always right, and guessing isn’t.
 
 The buttons are from each company’s own help pages, read December 24, 2026. Nobody has tapped them for real yet.
 
 ## Practice run
-About 20 minutes, before January 5. A pretend garage. No owner, no money, no web address. Use a computer: we don’t know if a phone can upload the files.
+A pretend garage, before January 5. No owner, no money, no web address.
+**Bring:** a computer, and your phone.
+**It takes:** about 30 minutes, all in one chat.
+
+**Lost the chat?** Every step ends with a line like “Go on with the practice run: saugus-garage-4821.pages.dev, step 4”. Paste that into a new chat, with WAKEMONEY picked. Lost the line too? The name is in Workers & Pages.
 
 ### 1. Open your account
-Do this part first. A brand new account can only make a few websites in its first two days.
-1. Open [dash.cloudflare.com/sign-up](https://dash.cloudflare.com/sign-up).
+Cloudflare is the company that keeps our websites online, for free.
+1. Open [dash.cloudflare.com/sign-up](https://dash.cloudflare.com/sign-up) on the computer.
 2. Type your work email and a new password.
-3. Tap **Create Account**. You’ll see: an email from Cloudflare.
-4. Open that email and tap the link.
-5. Tap **My Profile**, then **Authentication**.
-6. Next to **Mobile App Authentication**, tap **Add**. It may ask for your password again. This is two-step login, with an app on your phone.
-7. It has backup codes too. Save them somewhere safe.
+3. Tap **Create Account**.
+4. Open the email from Cloudflare and tap the link.
 
-It never needs a card. If it asks for a card or a web address, look for a way to skip it, or send Claude a picture.
+It never needs a card. It asks for a card or a web address? Look for a way to skip it.
 
-### 2. Put it online
-1. Tell Claude “start the practice run”. You’ll see: a name like saugus-garage-4821, and a file that ends in **break.zip**.
+### 2. Lock it
+This is two-step login. From now on nobody gets in with only your password.
+1. On your phone, get the app **Google Authenticator**.
+2. On the computer, in Cloudflare, tap the little person at the top.
+3. Tap **My Profile**, then **Authentication**.
+4. At **Two-Factor Authentication**, tap **Set up**.
+5. Next to **Mobile App Authentication**, tap **Add**. It may ask for your password again. You’ll see: a square full of dots.
+6. Open the app on your phone, add a new one, and point the camera at the square. You’ll see: 6 numbers in the app.
+7. Type the 6 numbers into Cloudflare.
+8. You’ll see: backup codes. Print them or write them down. They get you in if you lose your phone.
+9. Tap **Next** till it’s done.
+
+### 3. Put it online
+1. Tell Claude “start the practice run, my account is open”. You’ll see: a name like saugus-garage-4821, and a file that ends in **break.zip**. Tap the file to save it. It lands in your Downloads.
 2. Open [Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages).
 3. Tap **Create application**.
 4. Tap **Get started**.
 5. Tap **Drag and drop your files**.
 6. Type the name Claude gave you.
 7. Drop in the file that ends in **break.zip**.
-8. Tap **Deploy site**. You’ll see: a link that ends in .pages.dev.
-9. Tell Claude “done”. You’ll see: a second file, **website.zip**.
-10. Open the garage in Workers & Pages.
-11. Tap **Create a new deployment**, then **Production**.
-12. Drop in the file that ends in **website.zip**.
+8. Tap **Deploy site**. That’s their word for putting it online. You’ll see: a link that ends in .pages.dev.
+9. Tell Claude “done”. Is the name in the link different from Claude’s? Then send Claude the link. You’ll see: a second file that ends in **website-1.zip**.
+10. Tap **Create a new deployment**. A deployment is one upload.
+11. Tap **Production**. That’s the one everybody sees.
+12. Drop in the file that ends in **website-1.zip**.
 13. Tap **Save and Deploy**.
 14. Tell Claude “done”.
 15. Open the link on your phone. You’ll see: Petkus Auto Body.
 
+**The link ends in workers.dev?** That’s the wrong kind. Stop, and send Claude a picture.
+
 Why two files? The first one is a page that says “This website is taking a break.” It goes in first, so it’s there if you ever need it.
 
-### 3. Change it
-1. Tell Claude “done”. You’ll see: a new **website.zip**.
-2. Open the garage in Workers & Pages.
+### 4. Change it
+1. Tell Claude “done”. You’ll see: a new file that ends in **website-2.zip**. Every new version gets the next number, and the highest one is the right one.
+2. Open the garage in [Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages).
 3. Tap **Create a new deployment**, then **Production**.
-4. Drop in the new file.
+4. Drop in the file that ends in **website-2.zip**.
 5. Tap **Save and Deploy**.
 6. Open the link on your phone again. You’ll see: “You did it. This line is the change” at the top.
 7. Tell Claude “done”.
 
-### 4. Take it down
+### 5. Take it down
 1. Open the garage in Workers & Pages.
-2. Tap **Deployments**.
-3. Go to the one at the very bottom.
+2. Tap **Deployments**. You’ll see: everything you uploaded, newest first.
+3. Go to the one at the very bottom. That’s the break page.
 4. Tap the three dots next to it.
-5. Tap **Rollback to this deployment**, and confirm.
+5. Tap **Rollback to this deployment**, and confirm. Rollback means going back to that one.
 6. Open the link on your phone. You’ll see: “This website is taking a break.” and a phone number.
 7. Tell Claude “done”.
 
-### 5. Put it back
+### 6. Put it back
 1. Tap **Deployments** again.
 2. Go to the newest website, near the top. Not the break page.
 3. Tap the three dots next to it.
 4. Tap **Rollback to this deployment**, and confirm.
-5. Open the link on your phone. You’ll see: the garage again.
+5. Open the link on your phone. You’ll see: the garage again, with your line at the top.
 6. Tell Claude “done”.
 
-### 6. Take it away
+### 7. Take it away
 Your account holds 100 websites, so practice ones don’t stay.
 1. Open the garage in Workers & Pages. Check the name.
 2. Tap **Settings**, then **General**.
 3. Tap **Delete project**, and confirm.
 4. Tell Claude “done”.
 
-That’s all of it. A real customer is the same, plus their web address.
+That’s everything you do in Cloudflare for a real owner. The only new part is their web address.
+
+**Tip, the best rehearsal:** the practice run never touches a web address. When you’re ready to buy one for your own website, do Path 1 and Path 2 with it. It’s yours, and nobody’s email is on it.
+
+*From: [two-step login](https://developers.cloudflare.com/fundamentals/user-profiles/2fa/), [where My Profile is](https://developers.cloudflare.com/fundamentals/user-profiles/), [uploading](https://developers.cloudflare.com/pages/get-started/direct-upload/), [going back](https://developers.cloudflare.com/pages/configuration/rollbacks/).*
+
+## First, for every owner: the practice link
+The finished website, on a link only you and the owner have. Their web address isn’t touched yet.
+**Bring:** a computer. The owner doesn’t have to be there.
+**It takes:** 10 minutes, then you wait for the owner.
+1. Tell Claude “put Tony’s on a practice link”. You’ll see: a name, and a file that ends in **break.zip**.
+2. Open [Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages).
+3. Tap **Create application**, **Get started**, then **Drag and drop your files**.
+4. Type the name Claude gave you. It never has the owner’s name in it.
+5. Drop in the file that ends in **break.zip**, and tap **Deploy site**. You’ll see: a link that ends in .pages.dev. It ends in workers.dev? Stop, and send Claude a picture.
+6. Tell Claude “done”. You’ll see: a file that ends in **website-1.zip**.
+7. Tap **Create a new deployment**, then **Production**.
+8. Drop in the file that ends in **website-1.zip**, and tap **Save and Deploy**.
+9. Tell Claude “done”.
+10. Open the link on your phone, and tap every button.
+11. Tell Claude “done”, and text the owner: “Here’s your website: [link]. Take a good look at the prices, hours and phone number. If it’s all good, text me back “good to go” and I’ll put it live.”
+12. Wait for “good to go”. “Good to go, but” or “almost” isn’t it yet.
+
+**They want something changed?** Tell Claude what. You’ll see: a file with the next number. Upload it like steps 7 and 8, and send them the link again.
+
+**The zip files are only for uploading.** Never send one to the owner. They get the link.
 
 ## Path 1: they have no web address
-About 15 minutes, sitting with the owner. They buy it, not you. It’s about $12 a year for a .com at Porkbun.
+They buy it, not you. It’s about $12 a year for a .com at Porkbun, a company that sells web addresses.
+**Bring:** your computer. The owner needs their phone, their email open on it, their card and their license.
+**It takes:** about 15 minutes, sitting together. Path 2 comes right after.
+
+### Pick the name
 1. Say: “If somebody wanted to find you online, what would they type?”
-2. Tell Claude two or three names. You’ll see: which ones are free.
-3. The owner opens [porkbun.com](https://porkbun.com) on their own phone.
-4. They make an account, with their own name, email and phone number. Say: “This one’s yours, so it goes in your name and on your card. I never see the password.” You’ll see: maybe a question for a picture of their license. That’s normal.
-5. They type the name in the search box.
-6. They tap the **+** next to it.
-7. They tap **Checkout**.
-8. Read the name out loud, letter by letter. It can’t be changed after.
-9. Say no to **web hosting** and **email hosting**. Say: “You don’t need those. The website’s with me, and you can add email any time.”
-10. They tap **Continue to Billing** and pay with their own card.
-11. They open their email and tap the link that asks to confirm it. Skip this and the address gets switched off after 15 days.
-12. Tell Claude “they bought it”, with the name.
-13. Go to [Path 2](#path-2-they-can-sign-in), and pick Porkbun.
+2. Tell Claude “they don’t have a web address”, and two or three names. You’ll see: which ones are free.
+3. Pick one together. Read it out loud, letter by letter. It can’t be changed after.
 
-**What it costs:** $11.81 a year for a .com on December 24, 2026, and the same to renew. Privacy is free. It goes up a little: Porkbun expects about 7% a year until 2030.
+### They buy it
+1. The owner opens [porkbun.com](https://porkbun.com) on their phone.
+2. They tap **create account**, and type their own name, email and phone number. Say: “This one’s yours, so it goes in your name and on your card. I never see the password.”
+3. It may ask for a picture of their license. That’s normal.
+4. They type the name in the search box.
+5. They tap the **magnifying glass**, and wait a few seconds.
+6. They tap the **+** next to the name.
+7. They tap **Checkout**. Hold the name against what you picked.
+8. It offers web hosting and email hosting. Leave both out. Say: “You don’t need those. The website’s with me, and you can add email any time.”
+9. They tap **Continue to Billing**, and pay with their own card.
+10. They open their email, and tap the link in the one that asks to confirm. Nobody answers it for 15 days? Then the address gets switched off.
+11. Tell Claude “they bought it”. You’ll see: that it’s in their name now.
 
-**They want another company?** That’s fine. Look for “renews at” before they pay. Network Solutions is about $10 to $12 the first year and $34.99 a year after that. We couldn’t read GoDaddy’s, Namecheap’s or Wix’s prices. Anything that isn’t the web address itself is an extra. Say no.
+### Put their address in the website
+The website has to know its own address. So it goes up once more, before anything else.
+1. Claude sends you a file with the next number.
+2. Open the website in [Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages).
+3. Tap **Create a new deployment**, then **Production**.
+4. Drop in the new file, and tap **Save and Deploy**.
+5. Tell Claude “done”. You’ll see: that it’s the newest one.
+6. Go on with [Path 2](#path-2-they-can-sign-in). Their company is Porkbun.
 
-*From: [the price](https://porkbun.com/tld/com), [why it goes up](https://kb.porkbun.com/article/201-why-did-com-prices-go-up-and-how-high-will-they-go), [how to buy](https://kb.porkbun.com/article/212-how-to-register-a-domain-at-porkbun), [the email to confirm](https://support.squarespace.com/hc/en-us/articles/217963508), [Network Solutions’ price](https://www.networksolutions.com/domains).*
+*From: [how to buy](https://kb.porkbun.com/article/212-how-to-register-a-domain-at-porkbun), [the price](https://porkbun.com/tld/com), [the license](https://kb.porkbun.com/article/225-why-porkbun-id-verification), [the 15 days](https://www.icann.org/resources/pages/registration-data-accurate-2023-11-02-en), which is the rule for every company.*
 
 ## Path 2: they can sign in
-About 30 minutes, sitting with the owner.
+Their web address works like a sign that points somewhere. Today you turn the sign to the new website. That’s two small changes, and their email stays how it is.
+**Bring:** your computer, signed in to Cloudflare and Claude. The owner needs their login, their phone for a code, and their card.
+**It takes:** about 30 minutes, sitting together.
 
 ### Before you go
-1. The owner texts you “good to go”. Send it to Claude, with their web address.
-2. Claude looks it up and copies all its settings. You’ll see: which company it is, and where their email is.
-3. **Does Claude say STOP?** Then nobody changes anything that day.
+1. You have the owner’s “good to go”. Send it to Claude, word for word, with their web address.
+2. Claude looks the address up and copies its settings. You’ll see: which company to go to, and where their email is.
+3. Claude says something’s missing on the website, like a license number? Get that from the owner first.
+4. Claude says STOP? Then nobody changes anything that day.
+5. **Go to the company Claude named, even if the owner says another one.** People often pay one company while another one keeps the settings.
 
 ### In your Cloudflare
-Claude does this part if you have [the key](#the-key).
 1. Open the website in [Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages).
-2. Tap **Custom domains**.
-3. Tap **Set up a custom domain**.
-4. Type www. and their address, like www.theirname.com.
-5. Tap **Continue**. Does it offer to move the whole address to Cloudflare? Say no. Their email could stop.
+2. Tap **Custom domains**, then **Set up a custom domain**. A domain is a web address.
+3. Type www. and their address, like www.theirname.com.
+4. Tap **Continue**. It offers to move the whole address to Cloudflare? Say no. Their email could stop.
+5. Tell Claude “done”.
 
-### Then at their company
+### At their company
 The owner signs in. Say: “You type the password, I don’t need to see it. I’m only changing where your website goes. Your email stays how it is.”
 
-There are only two changes. One: the row called **www** points at the new website. Two: their address without the www sends people to the one with it.
-
-What you’ll see is a list of rows, each with a type, a name and a value.
+You’ll see a list of rows. Each one has a type, a name and a value.
 - **Take a picture of the whole list first.**
 - **MX** and **TXT** are their email. Hands off.
-- **CNAME** is the type of row we need.
-- **@** means their address without the www.
+- **CNAME** is the type you need. It means “this name points over there”.
+- **www** is the row you change. **@** means their address without the www.
 - **TTL** is how long phones remember the old one. Pick the shortest.
 
-Claude already knows which rows they have, and sends you only the steps that fit.
+Do only the step Claude sends you. It already knows which rows they have.
 
-Now pick their company: [GoDaddy](#godaddy), [Namecheap](#namecheap), [Squarespace](#squarespace), [Porkbun](#porkbun), [Wix](#wix), [Network Solutions](#network-solutions), [somebody else](#another-company-or-an-old-web-person).
+[GoDaddy](#godaddy) · [Namecheap](#namecheap) · [Squarespace](#squarespace) · [Porkbun](#porkbun) · [Wix](#wix) · [Network Solutions](#network-solutions) · [Somebody else has the login](#somebody-else-has-the-login)
 
 ### GoDaddy
 1. They sign in at godaddy.com.
-2. Tap **Domain Portfolio**.
-3. Tap their address.
-4. Tap **DNS**. You’ll see: the list of rows. Take the picture.
-5. Find the row called **www**. It says CNAME? Tap **Edit**. It says A? Delete that one row. No CNAME row? Tap **Add New Record**, type CNAME, name www.
+2. Tap **Domain Portfolio**, then their address.
+3. Tap **DNS**. You’ll see: the list of rows. Take the picture.
+4. **No rows, or it says something about nameservers?** Those say which company keeps the settings, and here it’s not GoDaddy. Stop, and don’t tap Forwarding. It would move all their settings, and their email could stop. Send Claude a picture.
+5. Do the one Claude sends you:
+   - **There’s a CNAME row named www:** tap **Edit** next to it.
+   - **There’s an A row named www:** delete that one row. Then tap **Add New Record**, pick CNAME, and type www as the name.
+   - **There’s no www row:** tap **Add New Record**, pick CNAME, and type www as the name.
 6. In **Value**, type the .pages.dev address Claude gave you, without https://.
 7. In **TTL**, pick the shortest.
 8. Tap **Save**. It may send the owner a code. They type it in.
 9. Tell Claude “done”. You’ll see: if it’s right.
 10. Still under DNS, tap **Forwarding**.
 11. Tap **Add Forwarding**, the one for the domain.
-12. Pick **https://** and type www.theirname.com.
+12. Pick **https://**, and type www.theirname.com.
 13. Pick **Permanent (301)**. No masking.
 14. Tap **Save**. You’ll see: the row with A and @ changes by itself and gets a lock. That’s right.
-15. Go back to the address. Switch on **Auto-renew**, then **Continue**. Say: “This is the one bill that keeps coming. If it runs out, your website goes off, and your email too.”
-16. Tell Claude “done”. Next: [Then you wait](#then-you-wait).
+15. Tell Claude “done”.
+16. Go back to the address. Switch on **Auto-renew**, then tap **Continue**. Say: “This is your one bill. If it runs out, your website and your email go off.”
+17. Tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
 *From: [www](https://www.godaddy.com/help/edit-a-cname-record-19237), [forwarding](https://www.godaddy.com/help/forward-my-godaddy-domain-12123), [auto-renew](https://www.godaddy.com/help/turn-on-auto-renew-for-my-domain-41085).*
 
@@ -156,21 +215,22 @@ Now pick their company: [GoDaddy](#godaddy), [Namecheap](#namecheap), [Squarespa
 1. They sign in at namecheap.com.
 2. On the left, tap **Domain List**.
 3. Next to their address, tap **Manage**.
-4. Tap **Advanced DNS**. You’ll see: a list called Host Records. Take the picture.
+4. Tap **Advanced DNS**. You’ll see: a list called Host Records. Take the picture. There’s no list you can change? Stop, and send Claude a picture.
 5. Is there a row where the host is **www**? Take it out.
 6. Tap **Add New Record**, and pick **CNAME Record**.
 7. In **Host**, type www.
 8. In **Value**, type the .pages.dev address Claude gave you, without https://.
-9. Tap **Save All Changes**.
-10. Tell Claude “done”. You’ll see: if it’s right. Namecheap says to give it 30 minutes.
-11. Find the rows where the host is **@**. Take out the ones marked **A** or **URL Redirect**. Not MX, not TXT.
-12. Tap **Add New Record**, and pick **URL Redirect Record**.
-13. In **Host**, type @.
-14. In **Value**, type https://www.theirname.com.
-15. Pick **Permanent (301)**.
-16. Tap **Save All Changes**.
-17. In Domain List, see that auto-renew is on. Say: “This is the one bill that keeps coming. If it runs out, your website goes off, and your email too.”
-18. Tell Claude “done”. Next: [Then you wait](#then-you-wait).
+9. In **TTL**, pick the shortest.
+10. Tap **Save All Changes**.
+11. Tell Claude “done”. You’ll see: if it’s right. Namecheap says to give it 30 minutes.
+12. Find the rows where the host is **@**. Take out the ones marked **A** or **URL Redirect**. Not MX, not TXT.
+13. Tap **Add New Record**, and pick **URL Redirect Record**.
+14. In **Host**, type @.
+15. In **Value**, type https://www.theirname.com.
+16. Pick **Permanent (301)**.
+17. Tap **Save All Changes**, and tell Claude “done”.
+18. In Domain List, see that auto-renew is on. Say: “This is your one bill. If it runs out, your website and your email go off.”
+19. Tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
 Print it **with** the www. At Namecheap, https://theirname.com without www doesn’t open.
 
@@ -182,8 +242,8 @@ Addresses that were with Google Domains are here now.
 2. Open **Domains**, and tap their address.
 3. Tap **DNS**, then **DNS settings**. You’ll see: a part called Squarespace Defaults, and one called Custom Records. Take the picture.
 4. Next to **Squarespace Defaults**, tap the red trash can. Only that one.
-5. Under **Custom Records**, tap **Add Record**. Is there already a row named www? Take that one out first.
-6. Pick **CNAME**.
+5. Under **Custom Records**, is there a row named www? Take that one out.
+6. Tap **Add Record**, and pick **CNAME**.
 7. In **Name**, type www.
 8. In **Data**, type the .pages.dev address Claude gave you, without https://.
 9. Tap **Save**.
@@ -193,8 +253,8 @@ Addresses that were with Google Domains are here now.
 13. In **Subdomain**, type @.
 14. In **Website URL**, type www.theirname.com, without https://.
 15. Pick **Permanent Redirect (301)** and **Maintain paths**.
-16. Tap **Save**. Squarespace says a day or two.
-17. On the address’s page, see that **Auto-renew** is on. Say: “This is the one bill that keeps coming. If it runs out, your website goes off, and your email too.”
+16. Tap **Save**, and tell Claude “done”. Squarespace says a day or two for this one.
+17. On the address’s page, see that **Auto-renew** is on. Say: “This is your one bill. If it runs out, your website and your email go off.”
 18. Tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
 *From: [www](https://support.squarespace.com/hc/en-us/articles/215744668-Point-a-Squarespace-domain-to-another-site), [forwarding](https://support.squarespace.com/hc/en-us/articles/214767107-Forward-a-domain-to-another-URL).*
@@ -202,21 +262,23 @@ Addresses that were with Google Domains are here now.
 ### Porkbun
 1. They sign in at porkbun.com.
 2. Under their address, tap **DNS**. You’ll see: a list of rows. Take the picture.
-3. Take out the rows that say **pixie.porkbun.com**. They’re only filler. Is there another row for www? Take that one out too.
-4. Tap **Add Record**, and pick **CNAME**.
-5. In **Host**, type www.
-6. In **Answer**, type the .pages.dev address Claude gave you, without https://.
-7. Tap **Add**.
-8. Tell Claude “done”. You’ll see: if it’s right.
-9. Go back to the list of addresses, and tap **Details**.
-10. Tap the pencil next to **URL Forwarding**.
-11. Leave **Hostname** empty.
-12. In **Forward Traffic To**, type https://www.theirname.com.
-13. Tap **Toggle advanced settings**.
-14. Pick **301 Permanent**, and tick **Include the requested URI path**.
-15. Tap **Submit**. You’ll see: it’s under Current Forwards. A red message means an old row is in the way. Take that row out first.
-16. In the list of addresses, tap the round arrow under **Renew**. Does it say **Enable Auto Renew**? Tap it. Say: “This is the one bill that keeps coming. If it runs out, your website goes off, and your email too.”
-17. Tell Claude “done”. Next: [Then you wait](#then-you-wait).
+3. Take out the rows that say **pixie.porkbun.com**. They’re only filler.
+4. Is there another row for www? Take that one out too.
+5. Tap **Add Record**, and pick **CNAME**.
+6. In **Host**, type www.
+7. In **Answer**, type the .pages.dev address Claude gave you, without https://.
+8. Tap **Add**.
+9. Tell Claude “done”. You’ll see: if it’s right.
+10. Go back to the list of addresses, and tap **Details**.
+11. Tap the pencil next to **URL Forwarding**.
+12. Leave **Hostname** empty.
+13. In **Forward Traffic To**, type https://www.theirname.com.
+14. Tap **Toggle advanced settings**.
+15. Pick **301 Permanent**, and tick **Include the requested URI path**.
+16. Tap **Submit**. You’ll see: it’s under Current Forwards. A red message means an old row is in the way. Take that row out first.
+17. Tell Claude “done”.
+18. In the list of addresses, tap the round arrow under **Renew**. It says **Enable Auto Renew**? Tap it. Say: “This is your one bill. If it runs out, your website and your email go off.”
+19. Tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
 *From: [www](https://kb.porkbun.com/article/231-how-to-add-dns-records-on-porkbun), [forwarding](https://kb.porkbun.com/article/39-how-to-forward-a-domain-url), [auto-renew](https://kb.porkbun.com/article/70-how-to-turn-off-auto-renew).*
 
@@ -225,15 +287,15 @@ Addresses that were with Google Domains are here now.
 2. Open **Domains**.
 3. Next to their address, tap the three dots.
 4. Tap **Manage DNS Records**. You’ll see: groups of rows. Take the picture.
-5. Under **CNAME (Aliases)**, find the row with **www**. Tap **Edit**. There isn’t one? Send Claude a picture.
-6. A message comes up. Tap **Got it**.
+5. Under **CNAME (Aliases)**, find the row with **www**. There isn’t one? Send Claude a picture.
+6. Tap **Edit** next to it. A message comes up. Tap **Got it**.
 7. In **Value**, type the .pages.dev address Claude gave you, without https://.
-8. Tap **Save**, then **Save Changes**. Does it say “Hostname already in use”? Stop and send Claude a picture.
+8. Tap **Save**, then **Save Changes**. It says “Hostname already in use”? Stop, and send Claude a picture.
 9. Tell Claude “done”. You’ll see: if it’s right.
-10. Open **Premium Subscriptions** and find the address. It has to show a date for the next payment. Say: “This is the one bill that keeps coming. If it runs out, your website goes off, and your email too.”
+10. Open **Premium Subscriptions** and find the address. It has to show a date for the next payment. Say: “This is your one bill. If it runs out, your website and your email go off.”
 11. Tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
-**One thing doesn’t work at Wix:** theirname.com without the www can’t go to the new website. It keeps showing the old Wix one. So print it **with** the www. To fix it for good, the owner [moves the address to Porkbun](#moving-an-address-to-porkbun) later.
+**One thing doesn’t work at Wix:** theirname.com without the www keeps showing the old Wix website. So print it **with** the www. To fix it for good, the owner [moves the address to Porkbun](#moving-an-address-to-porkbun) later.
 
 *From: [using a Wix address for a website somewhere else](https://support.wix.com/en/article/connecting-a-wix-domain-to-an-external-site), [the rows](https://support.wix.com/en/article/managing-dns-records-in-your-wix-account), [renewing](https://support.wix.com/en/article/checking-your-domain-subscription-renewal-date).*
 
@@ -242,46 +304,59 @@ Addresses that were with Google Domains are here now.
 2. On the left, tap **Domains**.
 3. Next to their address, tap **Manage**.
 4. Tap the **DNS** tab. You’ll see: a list of rows. Take the picture.
-5. Find the row for **www**, and tap the three dots next to it.
-6. It says CNAME? Tap **Edit**. It says A? Delete that one row, tap **+Add Record**, pick CNAME, and type www.
-7. In **Alias to**, type the .pages.dev address Claude gave you, without https://.
-8. In **TTL**, pick the smallest number.
-9. Tap **Add** or **Edit** to save it.
-10. Tell Claude “done”. You’ll see: if it’s right. They say up to two hours.
-11. On the address’s page, see that auto-renew is on. Say: “This is the one bill that keeps coming. If it runs out, your website goes off, and your email too.”
-12. Tell Claude “done”. Next: [Then you wait](#then-you-wait).
+5. Do the one Claude sends you:
+   - **There’s a CNAME row for www:** tap the three dots next to it, then **Edit**.
+   - **There’s an A row for www:** tap its three dots, and delete that one row. Then tap **+Add Record**, pick CNAME, and type www.
+   - **There’s no www row:** tap **+Add Record**, pick CNAME, and type www.
+6. In **Alias to**, type the .pages.dev address Claude gave you, without https://.
+7. In **TTL**, pick the smallest number.
+8. Tap **Add** or **Edit** to save it.
+9. Tell Claude “done”. You’ll see: if it’s right. They say up to two hours.
+10. On the address’s page, see that auto-renew is on. Say: “This is your one bill. If it runs out, your website and your email go off.”
+11. Tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
 **One thing costs extra here:** sending theirname.com without the www to the new website. It’s $19.49 the first year, then $29.99 a year. Don’t buy it. Print it **with** the www. To fix it for good, the owner [moves the address to Porkbun](#moving-an-address-to-porkbun) later. That’s cheaper too.
 
 *From: [the rows](https://www.networksolutions.com/help/article/manage-dns-adns-records), [what forwarding costs](https://www.networksolutions.com/help/article/secure-domain-forwarding). We didn’t find their page on auto-renew.*
 
-### Another company, or an old web person
+### Somebody else has the login
+“My nephew did it”, an old web person, or a company that isn’t on this list. They make the change, and you don’t need the login.
 1. Tell Claude “somebody else does it”. You’ll see: a message with their real address in it.
-2. The owner sends that message. Say: “Can you text this to whoever set up your old website? It’s only for the website. Your email stays how it is.”
+2. The owner sends it. Say: “Can you text this to whoever set up your old website? It’s only for the website. Your email stays how it is.”
 3. The owner gets an answer that it’s done.
-4. Tell Claude “done”. Next: [Then you wait](#then-you-wait).
+4. Tell Claude “done”. You’ll see: if it’s right.
+5. The owner asks the same person: “Does the address renew by itself, and whose card is it on?” It should be the owner’s own card.
+6. Tell Claude “done”. Next: [Then you wait](#then-you-wait).
+7. Is the address in that person’s name? After it’s live, the owner asks them to put it in the owner’s name.
+
+**They lost the login too?** Then the person whose name is on the account does the steps in [Path 3](#path-3-they-lost-the-login).
 
 ### Then you wait
-1. Say: “That’s all I need from you. It can take an hour till everybody sees it, sometimes two days. I didn’t touch your email.”
+1. Say: “That’s all I need from you. It can take an hour, sometimes two days. You may see an error for a little while. That’s normal. I didn’t touch your email.”
 2. In 20 minutes, ask Claude “is it up yet?”
-3. Open it on your phone, with the wifi off.
+3. Claude says it’s live? Open it on your phone, with the wifi off.
 4. Do they have email on that address? Send them one from your phone. Say: “Did you get my email?”
-5. Ask for the second half. It’s due today.
+5. The owner opens the website on their own phone.
+6. **Only after they’ve seen it,** ask for the second half. It’s due today.
 
-If they pay for an old website, they keep it for a month. Does Claude say their email is part of that plan? Then they can’t cancel it, or the email stops.
+Claude looks at their email settings again an hour later and the next day. You don’t have to do anything for that.
 
 ## Path 3: they lost the login
-Start the day they say yes. It can take days.
-1. Tell Claude the address. You’ll see: which company it’s with, and where the login is.
+It can take days, so start the day they say yes. The new website waits on the practice link, and the old one stays up.
+**Bring:** your computer. The owner needs their phone, every email they have, and their license.
+**It takes:** a few minutes if they still have the old email. Without it, days.
+1. Tell Claude “they lost the login”, and the address. You’ll see: which company has it. **Go to that one, even if the owner says another one.**
 2. Say: “Do you get an email once a year about renewing your web address?”
 3. The owner searches every inbox they have for the company’s name. The inbox that has it is the login.
-4. Nothing? Say: “Who made your old website? Do you still have their number?”
-5. An old web person has it? They don’t have to give it back today. Go to [another company, or an old web person](#another-company-or-an-old-web-person).
-6. Nobody has it? Pick the company below. The owner does it, because it’s their address.
+4. Nothing? Say: “Who made your old website? Do you still have their number?” That person has it? Go to [somebody else has the login](#somebody-else-has-the-login).
+5. Nobody has it? Pick the company below. The person whose name is on the account does the steps.
+6. They’re in? Go to [Path 2](#path-2-they-can-sign-in).
 
-**What the website does meanwhile:** the new one is done and waits on the practice link. The old one stays up. Say: “Your new website’s done. We’re only waiting on your login. Nothing breaks while we sort that out.”
+Say: “Your new website’s done. We’re only waiting on your login. Nothing breaks while we sort that out.”
 
-**It takes too long?** They buy a new address, about $12, and it’s usually live the same day. Say: “We can get you a new address today. If you get the old one back, we point it at the same website.” That’s [Path 1](#path-1-they-have-no-web-address).
+**It takes too long?** Say: “We can get you a new address today, about $12. If you get the old one back, we point it at the same website.” That’s [Path 1](#path-1-they-have-no-web-address).
+
+[GoDaddy](#back-into-godaddy) · [Namecheap](#back-into-namecheap) · [Squarespace](#back-into-squarespace) · [Porkbun](#back-into-porkbun) · [Wix](#back-into-wix) · [Network Solutions](#back-into-network-solutions)
 
 ### Back into GoDaddy
 **They need:** a color photo of their license or passport. If a business is named on the account, a business paper too, but nothing printed off a website.
@@ -354,7 +429,9 @@ Start the day they say yes. It can take days.
 
 *From: [user ID and password](https://www.networksolutions.com/help/article/forgot-user-id-and-password), [what the form needs](https://www.networksolutions.com/help/article/ns-request-a-domain-registrant-email-update).*
 
-## If their email stops
+## If something looks wrong
+
+### Their email stopped
 Fix this before anything else. Claude has a copy of every setting it could see, from before you started.
 1. Tell Claude “their email stopped”. You’ll see: exactly which rows to put back, and what to type.
 2. The owner signs in at the company again.
@@ -363,25 +440,52 @@ Fix this before anything else. Claude has a copy of every setting it could see, 
 5. Tell Claude “done”. You’ll see: if everything’s the way it was.
 6. Say: “It’s back the way it was. Email can take an hour to catch up.”
 
-Claude also looks at their email rows every time you say “done”, and speaks up if one changed.
+Claude also looks at their email rows every time you say “done”, and speaks up if one changed. A row that was just taken out can still look fine for a while, because the internet remembers. So Claude looks again an hour later and the next day.
+
+### Claude says “I couldn’t look”
+That’s not a yes and not a no. Nothing is broken. Wait a few minutes and say “done” again.
+
+### An error, or the old website
+In the first hour that’s normal. Look on another phone, with the wifi off. The next day it’s still there? Tell Claude what it says.
+
+## What owners ask
+**“Why does Porkbun want my license?”** Say: “They check some new accounts, to keep fakes out. They delete the picture after 15 days.” It’s [on their page](https://kb.porkbun.com/article/225-why-porkbun-id-verification).
+
+**“That email never came.”** Look in spam. Look if the email on the account is spelled right. Still nothing? The owner [calls Porkbun](https://kb.porkbun.com/article/106-how-to-get-phone-support), 1-855-767-5286, noon to 8 our time.
+
+**“The card on file is old.”** Change it today, while they’re signed in. Porkbun: **Account**, **Settings / Billing**, [Update Card](https://kb.porkbun.com/article/142-how-to-update-your-credit-card-billing-information). GoDaddy: **Payment Methods**, [Add Payment Method](https://www.godaddy.com/help/add-a-payment-method-to-my-godaddy-account-20037). Somewhere else? Send Claude a picture.
+
+**“Why do I see a lock error now?”** Say: “It’s brand new, and the lock is still being made. Give it an hour.” The next day it’s still there? Tell Claude.
+
+**“It runs out in January and I can’t get in.”** Start [Path 3](#path-3-they-lost-the-login) today, and renew it before you change anything. Search their email for the company’s name: every company has to [write about a month before, and again a week before](https://www.icann.org/resources/pages/domain-name-renewal-expiration-faqs-2018-12-07-en). After the last day there’s only a little time. At GoDaddy the website and the email [stop after 5 days](https://www.godaddy.com/help/standard-domain-expiration-timeline-609), at Porkbun [after about 10](https://kb.porkbun.com/article/37-what-happens-after-a-domain-expires).
+
+**“Do I keep paying for my old website?”** Say: “Keep it one more month, then cancel it. The web address you keep, that’s the one bill that stays.” Does Claude say their email is part of the old plan? Then they can’t cancel it, or the email stops.
+
+**“Can I buy it somewhere else?”** Yes. Look for “renews at” before they pay. [Network Solutions](https://www.networksolutions.com/domains) is about $10 to $12 the first year and $34.99 a year after that. We couldn’t read GoDaddy’s, Namecheap’s or Wix’s prices. Anything that isn’t the web address itself is an extra. Say no.
+
+**“Does the price go up?”** A little. It was [$11.81 a year](https://porkbun.com/tld/com) for a .com on December 24, 2026, and the same to renew. Porkbun expects [about 7% more a year until 2030](https://kb.porkbun.com/article/201-why-did-com-prices-go-up-and-how-high-will-they-go).
 
 ## The second half
-**It’s due the day it goes live.** Not paid 30 days later, and no new day agreed? The website comes down. When it’s paid, plus the $25, it goes back up. Claude keeps the days, and won’t take it down early.
+**It’s due the day it goes live,** once they’ve seen it on their phone. Not paid 30 days later, and no new day? Then it comes down. When all of it is paid, plus the $25, it goes back up.
+
+Claude keeps the days, and won’t take it down early for anything but the owner asking. Before day 30 you get the reminder text to send. They need more time? Tell Claude the new day.
 
 ### Take it down
+**Bring:** a computer.
 1. Take a picture of the website with the date.
 2. Tell Claude “take Tony’s offline”. You’ll see: the steps, or that it’s done if you have [the key](#the-key).
-3. Open the website in Workers & Pages.
+3. Open the website in [Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages).
 4. Tap **Deployments**.
 5. Go to the one at the very bottom, and tap the three dots.
 6. Tap **Rollback to this deployment**, and confirm. You’ll see: their name, “This website is taking a break.” and their phone number.
-7. Tell Claude “done”, and send the owner the message from “When they say yes”, part 6.
+7. Tell Claude “done”.
+8. Send the owner the message from “When they say yes”, part 6.
 
 Never touch their web address, their email or their old website.
 
 ### Put it back up
-1. Tell Claude “they paid, put it back”.
-2. Open the website in Workers & Pages.
+1. Tell Claude “they paid, put it back”, and how they paid.
+2. Open the website in [Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages).
 3. Tap **Deployments**.
 4. Go to the newest website, near the top, and tap the three dots.
 5. Tap **Rollback to this deployment**, and confirm.
@@ -392,23 +496,28 @@ Never touch their web address, their email or their old website.
 **No plan:** it goes to their own free Cloudflare account, like this.
 
 ### Hand it over
-About 20 minutes together. The website’s down for a few of them.
+**Bring:** your computer, and theirs if they have one. No? They sign in on yours, in a private window. They need their phone, their email, and their login for the web address.
+**It takes:** about 30 minutes together. The website’s down for a few of them.
 1. Tell Claude “paid in full, no plan, hand it over”.
-2. The day before: at their company, set the **TTL** of the www row to the shortest.
+2. The day before: at their company, set the **TTL** of the www row to the shortest. Then the gap is minutes and not an hour.
 3. The owner opens [dash.cloudflare.com/sign-up](https://dash.cloudflare.com/sign-up). Their email, their password. Say: “This is where your website lives from now on. It’s free, and it’s yours.”
-4. In their account: **Create application**, **Get started**, **Drag and drop your files**.
-5. Type a name that isn’t the business name, like the town and a number.
-6. Drop in the file that ends in **website.zip**, and tap **Deploy site**.
-7. Tell Claude the new link. You’ll see: if it’s right.
-8. In your account: **Custom domains**, the three dots, **Remove domain**. Now it’s down.
-9. In their account: **Custom domains**, **Set up a custom domain**, and type www.theirname.com.
-10. At their company, change the www row to the new .pages.dev address, without https://.
-11. Open it together. Say: “It’s all yours. The website, the files, the web address and the account.”
-12. Email them the zip Claude made.
-13. A month later, tell Claude “clean up Tony’s old copy”.
+4. The owner turns on two-step login, like you did in [Lock it](#2-lock-it).
+5. In their account: **Workers & Pages**, **Create application**, **Get started**, **Drag and drop your files**.
+6. Type a name that isn’t the business name, like the town and a number.
+7. Drop in the **website** file Claude sent, and tap **Deploy site**.
+8. Tell Claude the new link. You’ll see: if it’s right.
+9. In your account: **Custom domains**, the three dots, **Remove domain**. Now it’s down.
+10. In their account: **Custom domains**, **Set up a custom domain**, and type www.theirname.com.
+11. At their company, change the www row to the new .pages.dev address, without https://.
+12. Tell Claude “done”.
+13. Open it together. Say: “It’s all yours. The website, the files, the web address and the account.”
+14. Email them the file that ends in **handover.zip**. That’s the only one the owner ever gets.
+15. A month later, tell Claude “clean up Tony’s old copy”.
 
 ## Moving an address to Porkbun
 Only for Wix and Network Solutions, after it’s live. About $12, and it usually adds a year. Not in the first 60 days after they bought it.
+**Bring:** your computer. The owner needs their login, their email and their card.
+**It takes:** about 30 minutes, then 5 to 7 days by itself.
 1. Tell Claude “move their address”. Claude says no if their email could stop.
 2. The owner opens an account at porkbun.com.
 3. At the old company, save a copy of the settings. Wix: **Manage DNS Records**, **Export**. Network Solutions: the **DNS** tab, **Export File**.
@@ -454,6 +563,6 @@ Your free account holds [100 websites](https://developers.cloudflare.com/pages/p
 - **Never charge for “hosting”.** You sell the website, and looking after it. Cloudflare doesn’t allow selling their service.
 
 ## What’s been practiced
-**Works, tried here:** the whole practice run, with every mistake we could think of. All six companies, an old web person, buying, a lost login, email rows that go missing, day 30, paid and back up, handing over, moving to Porkbun, the count to 100. By hand and with a key. All of it against a pretend Cloudflare and pretend web addresses that we made from their guides.
+**Works, tried here:** the whole practice run, also from a new chat, with every mistake we could think of. All six companies, somebody else’s login, buying, a lost login, email rows that go missing, day 30, paid and back up, handing over, moving to Porkbun, the count to 100. By hand and with a key. All of it against a pretend Cloudflare and pretend web addresses that we made from their guides.
 
 **Never done:** a real Cloudflare account, a real sign in at any of the six companies, the real key, how long it’s really down when you hand it over. The practice run on your computer is the first real one.
