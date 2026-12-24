@@ -23,7 +23,7 @@ const tool = (site, h) => {
   if (k == 'book' && !site.book.url) return ['book', `<div class="t-in" data-use="book">${book.html(site, {}, h)}</div>`];
   if (k == 'order' || k == 'book') { const u = site[k]?.url, on = site[k]?.with, call = k == 'order' && !u && site.order?.how != 'text', word = call ? 'Call in your order' : k == 'book' ? `Book${on ? ` on ${on}` : ' a time'}` : `Order pickup${on ? ` on ${on}` : ''}`; return ['order', `${rows(site, h, 4)}${h.act(call ? 'call' : k, { cls: 'btn main bar', label: word, icon: call ? 'phone' : k == 'book' ? 'calendar-days' : 'shopping-bag' })}`]; }
   const call = `<div class="reach">${h.act('call', { cls: 'btn main bar', label: `Call ${site.phone}` })}${h.act('text', { cls: 'btn' })}${site.text ? '' : h.act('email', { cls: 'btn' })}${h.act('directions', { cls: 'btn' })}</div>`;
-  if (k == 'quote' && !site.quote.url) return ['quote', `${site.first == 'quote' ? '' : call}<div class="t-in" data-use="quote">${quote.html(site, {}, h)}</div>`];
+  if (k == 'quote' && !site.quote.url) return ['quote', `${site.first == 'quote' ? '' : call}<div class="t-in" data-use="quote">${quote.html({ ...site, quote: { ...site.quote, ask: site.quote.ask?.slice(-1) } }, {}, h)}</div>`];
   return ['call', `${call}${k ? h.act(k, { cls: 'btn' }) : ''}${rows(site, h, 4)}`];
 };
 const strip = (site, h) => `<ul class="strip" data-fact="hours" aria-label="Opening hours">${D.map(([d, n]) => { const H = site.hours[d] || [], all = H[0] == '0:00-24:00' || H[0] == '00:00-24:00'; return `<li data-days="${d}"${H.length ? '' : ' class="shutd"'}><b><span class="sr">${n}</span><span aria-hidden="true">${n.slice(0, 3)}</span></b>${!H.length || all ? `<em>${all ? 'All day' : 'Closed'}</em>` : H.map(s => { const [a, b] = s.split('-').map(t => h.time(t).replace('midnight', '12')); return `<span class="hr"><span>${a}</span><i><span class="sr">to</span></i><span>${b}</span></span>`; }).join('')}</li>`; }).join('')}</ul>`;
@@ -34,9 +34,12 @@ export default {
   fonts: ['Schibsted Grotesk'],
   colors: { main: '#0b6b50', second: '#f0b93a' },
   use: { said: { tone: 'tint' }, area: { tone: 'tint' }, order: { form: 'desk' }, book: { form: 'desk' } },
+  // the owner's second color becomes the ground, the main one is what you tap. Red with green would look like Christmas, then the ground comes from the main color
   vars(site, c, C) {
-    const hue = C.mix(c.main, '#7d7a78', .45), deep = C.read(C.mix(hue, '#0c0f14', .7), '#ffffff', 13), tint = C.mix('#ffffff', C.mix(c.main, '#7d7a78', .35), C.lum(c.main) > .4 ? .12 : .085);
-    return { '--ink': deep, '--soft': C.read(C.mix(deep, '#ffffff', .28), tint, 5), '--tint': tint, '--line': C.read(C.mix(tint, c.main, .3), '#ffffff', 1.9), '--tap': C.read(c.main, tint, 4.6), '--edge': C.contrast(c.main, '#ffffff') < 3 ? C.read(c.main, '#ffffff', 3) : c.main, '--press': C.mix(c.main, '#000000', .16), '--focus': deep, '--go': '#16803f', '--stop': '#c2331f' };
+    const hs = x => { const [r, g, b] = C.rgb(x).map(v => v / 255), M = Math.max(r, g, b), d = M - Math.min(r, g, b); return [d ? 60 * (M == r ? ((g - b) / d + 6) % 6 : M == g ? (b - r) / d + 2 : (r - g) / d + 4) : 0, M ? d / M : 0]; };
+    const W = '#ffffff', [h1] = hs(c.main), [h2, s2] = hs(c.second), red = h => h < 25 || h > 340, green = h => h > 75 && h < 170, own = s2 > .2 && !(red(h1) && green(h2) || green(h1) && red(h2)), pale = C.contrast(c.main, W) < 2.5, key = pale && C.contrast(c.second, W) > 4 ? c.second : c.main;
+    const l = C.lum(c.second), tint = own ? C.mix(W, c.second, l > .5 ? .3 : l > .2 ? .22 : .13) : C.mix(W, c.main, C.lum(c.main) > .4 ? .16 : .1), deep = C.read(C.mix(C.mix(key, '#7d7a78', .3), '#0c0f14', .68), tint, 12), strip = own ? c.second : deep;
+    return { '--ink': deep, '--soft': C.read(C.mix(deep, W, .26), tint, 5.2), '--tint': tint, '--line': C.read(C.mix(tint, deep, .3), W, 1.9), '--tap': C.read(key, tint, 4.8), '--edge': C.contrast(c.main, tint) < 3 ? C.read(c.main, tint, 3) : c.main, '--press': C.mix(c.main, '#000000', .16), '--focus': deep, '--strip': strip, '--onstrip': C.on(strip), '--go': '#16803f', '--stop': '#c2331f' };
   },
   header(site, h) {
     const home = h.here() == 'home';
@@ -44,7 +47,7 @@ export default {
   },
   hero(site, h) {
     const [k, html] = tool(site, h), pic = site.home.photo || site.photos?.[0]?.file, P = h.piece();
-    return `<section class="hero k-${k}" data-part="hero"><div class="h-words">${h.head(site.home.head, 'h1', 'hd')}<p class="say">${h.esc(site.home.say)}</p></div><div class="h-now"><div class="h-open">${h.openNow()}${today(site, h)}</div>${h.act('directions', { cls: 'where', label: h.place().replace(/&amp;/g, '&') })}${k == 'call' || k == 'quote' ? '' : h.act('call', { cls: 'btn ring', short: 1 })}</div><figure class="h-pic${P ? ' has-piece' : pic ? '' : ' none'}">${P || (pic ? h.pic(pic, { eager: 1, sizes: '(min-width: 900px) 40vw, 100vw' }) : '')}</figure><div class="tool acts">${html}</div></section>`;
+    return `<section class="hero k-${k}" data-part="hero"><div class="h-words">${h.head(site.home.head, 'h1', 'hd')}<p class="say">${h.esc(site.home.say)}</p></div><div class="h-now"><div class="h-open">${h.openNow()}${today(site, h)}</div>${h.act('directions', { cls: 'where', label: h.place().replace(/&amp;/g, '&') })}${k == 'call' || (k == 'quote' && site.first != 'quote') ? '' : h.act('call', { cls: 'btn ring', short: 1 })}</div><figure class="h-pic${P ? ' has-piece' : pic ? '' : ' none'}">${P || (pic ? h.pic(pic, { eager: 1, sizes: '(min-width: 900px) 40vw, 100vw' }) : '')}</figure><div class="tool acts">${html}</div></section>`;
   },
   title(site, p, h) {
     const shows = p.parts.some(([n, o]) => ['photos', 'about', 'people', 'homes', 'beforeafter'].includes(n) || o.photo || (n == 'list' && site.list?.some(g => g.items.some(i => i.photo)))), pic = p.photo || (shows ? '' : site.home.photo);
