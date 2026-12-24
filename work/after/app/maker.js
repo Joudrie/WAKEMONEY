@@ -146,7 +146,7 @@ const BOARD = (() => {
   // The days a plan picked today starts and runs to.
   const starts = (o, N, k, today) => {
     const P = planOf(o, N), on = has(o, 'live'), go = from => ({ from, till: years(from, 1) }), same = { from: P.from, till: P.till }; if (!k) return { from: '', till: '' };
-    if (P.k == null || P.k && !P.till) return go(add(on ? on.d : today, 30)); if (!P.k) return go(today); if (P.k == 'fr') return k == 'fr' ? same : go(P.till > today ? P.till : today);
+    if (P.k == null || P.k && !P.till) return go(add(on ? on.d : today, 30)); if (!P.k) return go([on ? add(on.d, 30) : today, today].sort()[1]); if (P.k == 'fr') return k == 'fr' ? same : go(P.till > today ? P.till : today);
     return P.mo && !/m$/.test(k) && P.from <= today ? go(today) : same;
   };
   // A friend they sent paid in full: a free year of Fix-it, or $50 off Year-round, which is 5 months of it by the month.

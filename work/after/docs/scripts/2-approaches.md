@@ -1,4 +1,6 @@
 # Walking in and other ways to approach
+**These are Sean's words.** Calling for Sean? Use **Book it** and **Close it**.
+
 Different owners need different first moves. Pick one per business.
 
 ## Which one to use
@@ -69,4 +71,4 @@ Leave a handwritten note:
 - Don't walk in on both of you talking. One talks, one shows the phone.
 - Don't run down their old site or the person who made it.
 - Don't bring up AI, code or hosting. Talk about their menu, their phone ringing, their customers. If they ask, tell the truth.
-- Don't open with "any price is fine." Say the number first.
+- They ask the price? "Whatever your budget is, we can make something work" is fine once. They ask again? Say the number.

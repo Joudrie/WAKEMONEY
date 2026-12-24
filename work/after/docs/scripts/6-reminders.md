@@ -1,9 +1,9 @@
 # Reminders
-What to send after a yes. **The board** tells you when. Always text from the Voice app.
+What to send after a yes. **The board** tells you when. These all come from Sean, from the Voice app.
 
 - **[half]** is the dollar amount on their agreement or receipt.
-- **[pay link]** is Venmo or PayPal, and the cash discount comes off if they use it. On an $800 job, $387 in cash is $412 by link. Paying cash or check? Take the link out and write "cash or check."
-- **[plan]** is Fix-it or Year-round, and **[plan price]** is what it costs. **[start day]** is 30 days after it went live. **[renew day]** is a year after that. **[last day to stop]** is the day before that. The board fills these in for you.
+- **[pay link]** is Venmo or PayPal, and the cash discount comes off if they use it. On an $800 job, $387 in cash is $412 by link. Paying cash or check? Take the link out and write "cash or check." **On a payment plan it's PayPal only,** because Venmo doesn't allow those.
+- **[plan]** is Fix-it or Year-round, and **[plan price]** is what it costs. **[start day]** is 30 days after it went live, or today if that's already past. **[renew day]** is a year after that. **[last day to stop]** is the day before that. The board fills these in for you.
 - **More than one location?** Where it says $50 a year, write $70. $100 a year is $140, and a $25 look is $35.
 - **On a payment plan?** Use the words under **Payment plan**, not the second half ones.
 
@@ -55,11 +55,18 @@ Give them a receipt too. If it's a check, wait for it to clear before you start.
 > 6. Anything you already use, like Toast, Square or Vagaro
 > 7. The one thing you want people to do: call, order or book
 
+**You're taking the photos?** Change number 3 to this:
+> 3. A morning that works for photos. It takes about an hour.
+
 **You're waiting on their photos or info**
 > Hey [owner's name], all I need from you is [what's missing]. A picture from your phone is fine. Can you send it by [day]?
 
 **No answer?** Ask again in a week, then call. After 30 days of nothing you can close the job (number 5 in the agreement). Call before you do. What goes back to them is number 11.
-> Hey [owner's name], I haven't heard from you in a month, so I'm closing the job for now. Text me if you want to pick it back up.
+**You hadn't started**
+> Hey [owner's name], I haven't heard from you in a month, so I'm closing the job for now. I hadn't started, so you get all [amount] back. How do you want it? Text me if you want to pick it back up.
+
+**You had started**
+> Hey [owner's name], I haven't heard from you in a month, so I'm closing the job for now. I keep [amount] for the work so far, like our agreement says[, and you get [amount] back]. Text me if you want to pick it back up.
 
 ## Show them the first look
 Send it around the day you said. [practice link] is the one that ends in pages.dev.
@@ -175,7 +182,7 @@ Call first if you can. It's number 11 in the agreement.
 The day they finish paying. If it's a check, the day it clears.
 
 **They have a plan.** It stays on our hosting. Email them a copy of the files, and tell them the day the plan starts.
-> It's all yours! I just emailed you a copy of the files. It stays on my hosting, so if anything breaks I can get right to it. Your [plan] starts [start day], and it's [plan price]. Changed your mind? Text me before then and you pay nothing.
+> It's all yours! I just emailed you a copy of everything. While you're on the plan I keep it online in my account, so if anything breaks I can get right to it. Stop any time and I move it to yours, free. Your [plan] starts [start day], and it's [plan price]. Changed your mind? Text me before then and you pay nothing.
 
 **No plan**
 > It's all yours! The website, the files, the web address and the account are in your name. If something I built isn't working right before [7 days after it went live], tell me and I'll fix it. After that a small fix is $25, or it's $50 for the whole year and I fix whatever breaks, no matter who broke it.
@@ -185,7 +192,7 @@ The day they finish paying. If it's a check, the day it clears.
 **You can't meet?** Do it on the phone. They open the free account, and you tell them what to tap.
 
 ## Ask for a review
-Send it the day they've paid in full. **Set up your free Google profile before your first yes,** to get the link. The steps are in **Instructions**, then **Where to go next**.
+Send it the day they've paid in full. **Set up your free Google profile before your first yes,** to get the link. The steps are in **Where to go next**, under **Getting known**.
 
 **The day they're paid in full**
 > Thanks again, [owner's name]. If you have a minute, would you leave me a Google review? Good or bad, just say how it went: [review link]
@@ -226,8 +233,8 @@ Still waiting on the second half? Get that first.
 **30 days after it's live, and they got the works.** The first year is in the price, so there's no bill.
 > Hey [owner's name], your Year-round plan starts today. The first year is in the price, so there's nothing to pay. It renews by itself on [renew day] for $100 a year. I'll remind you first, and you can stop any time with a text. If anything breaks, text me.
 
-**The works, the week it's live.** They get a month of posts too:
-> Hey [owner's name], here's your month of posts: what to take a picture of, what to say and what day. You just hit post.
+**The works, the week it's live.** They get a month of post ideas too:
+> Hey [owner's name], here's your month of post ideas: what to take a picture of, what to say and what day. You just hit post.
 
 **Paying by the month?** Make a PayPal invoice that repeats every month, starting that day. Then **[renew day]** in the text is the next month. Put this in the note. It goes on every monthly bill:
 > This is your [Fix-it plan, $5 a month]. It renews every month. Want to stop? Text (781) 281-9615 or email sitesbyseanj@gmail.com any time.
@@ -239,9 +246,9 @@ Send it 7 days after it's live. Skip it if they have one, and wait if they still
 > Hey [owner's name], the website's been up a week. Everything working right? From here a small fix is $25. Or it's $50 for the whole year, and I fix whatever breaks, no matter who broke it.
 
 **They say yes?** The plan has to be in writing. Send this, and wait for the "yes":
-> Great! It's the Fix-it plan, $50 a year, starting today. It renews by itself every year until you stop it. I'll remind you before it does, and you can stop any time by text or email. Text back "yes" and I'll send the bill. Do you want reminders by text or email?
+> Great! It's the Fix-it plan, $50 a year, starting [start day]. It renews by itself every year until you stop it. I'll remind you before it does, and you can stop any time by text or email. Text back "yes" and I'll send the bill. Do you want reminders by text or email?
 
-This one starts the day they say yes, not in 30 days.
+It starts 30 days after the website went live, the same as everybody's. Already past that? It starts today.
 
 **No answer?** Leave it. If they reported a problem that week, fix it free.
 

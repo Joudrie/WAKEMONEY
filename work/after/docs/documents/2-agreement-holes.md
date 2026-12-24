@@ -1,5 +1,5 @@
 # Holes in the agreement
-Five helpers played the worst customers we could think of and tried to get out of paying. **Most of it already held.** The small gaps are fixed in the new version, and it's still one sheet, front and back.
+We went through the agreement looking for anything that isn't clear, for the owner or for us. **Most of it was fine.** The small gaps are fixed in the new version, and it's still one sheet, front and back.
 
 **Five new rules are waiting for your yes.** They're right below. The first one matters most.
 
@@ -13,7 +13,7 @@ None of these are in the agreement yet. Say which ones you want and they go in.
 > If you sell or close, what's left is still owed, unless the new owner agrees in writing to take it over.
 3. **They never say it's done.** Today only 14 quiet days counts as a yes. Somebody who keeps writing "almost, one more thing" never has to pay the second half.
 > It also counts as a yes once you've used both rounds and everything on the list is done.
-4. **The business is an LLC.** Today only the company owes you, not the person. This makes it both. Some owners won't like it.
+4. **The business is an LLC.** Today only the company owes you, not the person. This makes it both.
 > "You" means the business and the person signing.
 5. **They get all their money back.** Today it doesn't say who keeps the website.
 > If you get all your money back, the website goes back to me.
@@ -23,11 +23,11 @@ None of these are in the agreement yet. Say which ones you want and they go in.
 ## What's already fixed
 These only make it clearer. The deal is the same.
 - **Number 4:** the 60 days start when you have their money **and** everything you need. Before, it didn't say when they start.
-- **Number 5:** if somebody says a photo, name or logo isn't theirs, you take it down until they sort it out.
+- **Number 5:** if somebody says a photo, name or logo isn't theirs, you take it down until they sort it out. They don't send photos if you're the one taking them.
 - **Number 6:** a round is one list, sent together. After two, changes are extra.
 - **Number 9:** a website only goes offline over the price of the website. Never over a $25 fix or a plan. It comes down 30 days after it went live if the second half isn't paid, unless you both agreed on a later day.
 - **Number 11:** half the price covers the time you set aside, so nobody can ask you to count hours.
-- **Number 12:** until it's paid, any copy of it is yours too.
+- **Number 12:** until it's paid, any copy of it is yours too. The day it's paid in full, they get a copy of all the files.
 - **Number 14, and the front:** the plan. It's right under the price, it says it renews by itself and how to stop it, and they put their initials next to it or cross it off.
 - **Number 17:** you don't promise it meets every law for their business.
 - **Number 18:** it's for a business, not for personal use. You can show it as your work even after it's theirs.
@@ -108,7 +108,7 @@ Massachusetts has [a rule for these](https://www.law.cornell.edu/regulations/mas
 - **They say they never agreed to a plan.** That's what the initials are for. Signing by text? They have to text back the plan too, not only the price
 - **"First month free."** Never say that. The plan starts 30 days after it's live, so before that there's no plan and no bill. A free start that turns into a bill has [extra rules](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-05), like the exact dates in writing before they sign, and we don't know those yet
 - **They forgot they picked a plan.** Tell them the exact day the day they've paid in full. They can stop before then and pay nothing
-- **They leave the plan and the website is on our hosting.** It's still theirs. Move it to their own free account, no charge. Never hold it back over a plan
+- **They leave the plan and the website is in our account.** It's still theirs. Move it to their own free account, no charge. Never hold it back over a plan
 - **A free year for sending a friend** ends by itself if they had no plan. It never turns into a bill
 - **You raise the price.** Tell them in writing at least 30 days before
 
@@ -124,10 +124,10 @@ Massachusetts has [a rule for these](https://www.law.cornell.edu/regulations/mas
 
 ## What a lawyer should look at
 An hour is plenty. In this order:
-1. **Taking a website offline** (9 and 10). It's the most likely thing to get called unfair.
+1. **Taking a website offline** (9 and 10). Is it fair, and clear enough?
 2. **When it becomes theirs** (12). Is your signed receipt enough? Can you still show it and reuse your layouts?
-3. **"The most I could owe you is what you paid"** (17). You don't have a company, so it's your own money. Should they cover you if a photo they gave you wasn't theirs?
-4. **14 quiet days counts as a yes, and then no refunds** (6 and 11). Fair enough to hold up?
+3. **"The most I could owe you is what you paid"** (17). Should they cover you if a photo they gave you wasn't theirs?
+4. **14 quiet days counts as a yes, and then no refunds** (6 and 11). Is that enough time?
 5. **Who owes you if it's an LLC, or the place is sold** (18 and 12).
 6. **The plan that renews by itself** (14 and the front). Is it clear enough?
 
@@ -142,7 +142,7 @@ The agreement already covers them.
 - They pay $20 here and there. It has to be a day and an amount you both agreed to.
 - "It didn't bring me any customers." You never promised that.
 - They break it themselves. A small fix is $25, unless they have a plan.
-- They say you promised more out loud. Only what's written counts.
+- Somebody remembers a promise that isn't on the paper. So write down **everything** you promise, the free things too.
 - They leave a bad review. Don't try to stop it with a rule. [That's not allowed.](https://www.law.cornell.edu/uscode/text/15/45b)
 
 **We couldn't find** a Massachusetts case about somebody taking a customer's website offline, or a higher court ruling that a plain text counts as signing. That's why those two are on the lawyer list.

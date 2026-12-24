@@ -9,11 +9,16 @@ cp work/after/files/*.pdf private/files/
 cp work/after/lists/prices.json private/prices.json
 cp work/after/app/{app.css,app.js,maker.js} private/app/
 node work/after/lists/one-price.mjs private
+node work/after/lists/old-pages.mjs private
 node tools/site.mjs build
 ```
 Other chats changed `app.js` or the same pages? Then compare first. The files here have everything up to commit `18de499`, with the "Questions for the owner" button.
 
 **Ready to merge.** Tried on a clean copy of your branch at `18de499`, and every test passed there.
+
+**The read-through is done.** What didn't match, and who fixes it: `work/4-path-check.md`. `old-pages.mjs` brings three older pages up to date (`1-plan`, `1b-ask-first`, `3-where-next`). They aren't mine, so leave that line out if you'd rather not.
+
+**The agreement's words changed,** so every copy of the PDFs has to be the new one, the binder's too.
 
 **Chat 8's build** needs a folder for the two new sheets in `tools/team/where.json`, under `files`:
 ```

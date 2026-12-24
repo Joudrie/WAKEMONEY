@@ -39,7 +39,7 @@ Call the next day.
 > Whatever your budget is, we can make something work. Could I stop by for five minutes and show you first? What day's good?
 
 **They ask again**
-> The whole website is $800, one time. With more than one location it's $1,000. Half to start, half when it's live. It's $25 off for cash or check, and $25 off if you pay it all at once. If that's more than you want to spend, tell me what works and we'll figure it out.
+> The whole website is $800, one time. With more than one location it starts at $1,000. Half to start, half when it's live. It's $25 off for cash or check, and $25 off if you pay it all up front. If that's more than you want to spend, tell me what works and we'll figure it out.
 
 ### "That's too much"
 > I hear you. Is it more than you want to spend, or more than you think it's worth? If it's the money, we can split it up or start with something smaller.
@@ -92,6 +92,8 @@ Mark it **Call back** and pick the day.
 ### "I have to ask my wife" or "my partner"
 > Makes sense. Here it is so you can show them: [their link]. When are you both around? I'll come to you.
 
+**Not Sean?** Send these to Sean to answer. They're in Sean's words.
+
 ## Who are you?
 ### "Who is this?"
 > It's Sean Joudrie. I'm a Wakefield resident and I design websites. I was looking up [business name] and noticed [the one thing you noticed], so I made you a sample front page. Want to see it?
@@ -99,13 +101,16 @@ Mark it **Call back** and pick the day.
 ### "Is this a scam?"
 > Fair question, I'd ask too. It's just me, I live in Wakefield. I'm not asking for a card or a password. Call me at [your number], or I'll stop by and you can meet me.
 
+**Did somebody call them for you?** Say so, or it sounds like the caller made it up.
+> Fair question, I'd ask too. I'm Sean, I live in Wakefield and I build every website myself. [Caller's name] works with me and makes calls. Nobody's asking for a card or a password. Call me at [your number] and I'll answer anything.
+
 ### "How did you get my email?"
 > It was on your [website / Facebook page]. If you'd rather I didn't use it, just say so and I won't.
 
 Only name the place you really found it.
 
 ### "Are you a company?"
-> Nope, it's just me. I design it, I build it, and I'm the one you'd talk to.
+> Nope, it's a small thing. I design every one, I build it, and I'm the one you'd talk to.
 
 ### "Have you done this before?"
 > I'm just starting out with local businesses, so you'd be one of my first. That's why I made your front page before asking you for anything.
@@ -124,7 +129,7 @@ Only name the place you really found it.
 **They'd rather do it all by email**
 > Awesome! We can do the whole thing by email.
 >
-> It's $800, one time. That's [list the parts]. Half now, half the day it's live. It's $25 off for cash or check, and $25 off if you pay it all today.
+> It's $800, one time. That's [list the parts]. Half now, half the day it's live. It's $25 off for cash or check, and $25 off if you pay it all up front.
 >
 > There's also a plan if you want one. It's $50 a year, starting 30 days after it's live, and if anything breaks, I fix it. It renews by itself every year, I remind you first, and you can stop any time.
 >

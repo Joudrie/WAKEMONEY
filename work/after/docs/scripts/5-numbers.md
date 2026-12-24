@@ -56,7 +56,7 @@ It's from 2011, and the size of each order barely changed. [Cornell, 372 restaur
 - "This price is only good today." It isn't true, and they'll remember it.
 
 ## What to throw in free
-The whole list, and when to offer it, is in **Documents**, then **What to throw in**.
+The whole list, and when to offer it, is in **What to throw in**.
 
 ## Who to go after first
 Best leads have most of these:
@@ -69,12 +69,12 @@ Best leads have most of these:
 A dead website can also mean the business is gone. I looked up 60 of them, and about 15 had closed, moved or joined another company. Most of the rest I couldn't confirm. So call first and see who picks up.
 
 ## How we get to $1,000
-- A website is $800, or $1,000 with more than one location. Paid in full with both discounts is $750. Half down in cash is $388.
+- A website is $800. More than one location starts at $1,000. Paid in full with both discounts is $750. Half down in cash is $388.
 - **One paid in full plus one half down is $1,138.** Three yeses with half down is $1,164.
 - Just the website for $700 is $338 half down in cash.
 - **A plan on every one adds up.** 100 websites on $5 a month is $500 a month, every month.
 - My guess is 1 in 10 says yes to a free sample, and 1 in 3 of those buys. That's **60 to 90 places**, so 3 to 5 days at 20 a day.
-- After 20 places, put your real numbers in **Documents, Money prompt** and it redoes the math.
+- After 20 places, put your real numbers in the **Money prompt** and it redoes the math.
 
 ## How to not be pushy
 - Lead with something useful: "the website I found isn't loading, do you have a newer one?"

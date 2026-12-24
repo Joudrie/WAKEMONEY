@@ -6,7 +6,7 @@ You do all of this right here on the team site.
 1. Put in your name. It goes in every script for you.
 2. Pick your town. **Only call places in your town,** so nobody gets called twice.
 3. Open the first place on your list. The card says what we noticed: **no website,** or **the website is down.** It says something else? Skip it and ask Sean.
-4. **Search their name and town first.** Did a good website come up? Mark it **Closed or wrong** and go to the next one.
+4. **Search their name and town first.** Did a good website come up? Mark that and go to the next one.
 5. Say the call out loud once, then dial.
 
 Ask Sean what you get paid before you start. It gets written down and you both sign it.
@@ -23,7 +23,7 @@ Ask Sean what you get paid before you start. It gets written down and you both s
 If they ask what it's about:
 > I'm [your name], I work with Sean Joudrie. It's about a website for the business. I'll try back then. Thanks!
 
-Mark it **Call back,** and write the name and time on the card. Don't pitch anybody but the owner.
+Mark it **Call back,** and write down the name and the time. Don't pitch anybody but the owner.
 
 **It's the owner, and they have no website**
 > Hey, I'm [your name], I work with Sean Joudrie. I saw you guys don't have a website. We design websites. We'd love to work with you, and we can work with your budget. Can I send you a link to our work?
@@ -79,9 +79,17 @@ Nobody picks up? Leave it there.
 > That's up to Sean. Tell Sean what you'd like to spend and you'll get a straight answer.
 
 ### "We do have a website"
-> Oh, sorry about that! I'll fix that on my list. Have a good one!
+> Oh nice, what's the address?
 
-Mark it **Closed or wrong.** Nobody calls them again.
+Open it while you talk.
+
+**It works**
+> Got it, sorry about that! I'll fix that on my list. Have a good one!
+
+Mark it that way, and nobody calls them again.
+
+**It doesn't open**
+> It isn't loading for me. Want Sean to take a look? It's a ten minute call.
 
 ### "Who are you with?"
 > I'm [your name], I work with Sean Joudrie. Sean lives in Wakefield, Massachusetts and builds every website. It's not a big company.
@@ -91,6 +99,9 @@ Mark it **Closed or wrong.** Nobody calls them again.
 
 ### "Is this a scam?"
 > I get it, I'd ask too. Look at our work first, and you can call Sean yourself at (781) 281-9615. Nobody asks you for money on this call.
+
+### "Are those real places?"
+> Those are samples Sean made. Sean's just getting started with local businesses, so you'd be one of the first.
 
 ### "I already have a Facebook page"
 > Keep it, it's good for you. A website's for the people who look you up and aren't on Facebook. Want to see one?

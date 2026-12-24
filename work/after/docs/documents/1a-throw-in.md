@@ -41,10 +41,10 @@ Pick **one** of these when they're almost there. They have a real price, so say 
 
 ## Don't throw these in
 They take real time, or they already have a price.
-- A new page, an animation, a month of posts
+- A new page, an animation, a month of post ideas
 - Anything in 3D
 - Setting up online ordering or booking from scratch
-- **A plan.** That's the money that keeps coming in. A free year is only for sending a friend
+- **A plan.** It has its own price. A free year is only for sending a friend
 - More than two rounds of changes
 
 If they push for one of these, trade it. Drop something else, or have them introduce you to another owner.

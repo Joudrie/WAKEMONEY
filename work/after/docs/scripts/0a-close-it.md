@@ -6,7 +6,8 @@ The whole sale, start to finish. This is for when Sean's busy and you want to do
 ## Before you start
 - Do a few from **Book it** first
 - Sign your own agreement with Sean
-- **Ask Sean how low you can go.** Sean tells you privately. Don't write it down anywhere, because owners can open this website
+- Ask Sean what to do when somebody has a smaller budget
+- Going in person? Do the visit with **The walk-in**. It has a part for people who aren't Sean
 - Have these open: the [question sheet](https://joudrie.github.io/WAKEMONEY/questions/), **Make an agreement**, and this page
 
 ## 1. Ask the questions
@@ -30,9 +31,9 @@ Ask this first, because it changes the price.
 > It's $700, one time. That's the whole website, with your photos. Half to start, half when it's live. It's $25 off for cash or check, and $25 off if you pay it all up front. Phone pictures are fine, five or ten good ones.
 
 **More than one place**
-> For more than one location it starts at $1,000, one time. Half to start, half when it's live. It's $25 off for cash or check, and $25 off if you pay it all up front.
+> For more than one location it's $1,000, one time. Half to start, half when it's live. It's $25 off for cash or check, and $25 off if you pay it all up front.
 
-If they want photos too, that's $150 more for all of them, if it's close enough for Sean to drive.
+That's for two places. **Three or more? Ask Sean first,** and say "it starts at $1,000." If they want photos too, that's $150 more for all of them, if it's close enough for Sean to drive.
 
 Then stop talking.
 
@@ -42,7 +43,13 @@ Then stop talking.
 **"How long does it take?"**
 > A few days, once the first half is in and Sean has your photos and prices. Sean will text you the day it's started.
 
-**One place, and they like everything?** The works is $950: the website, photos, one of them moving, the first year of the Year-round plan and a month of posts. There's no works price for more than one place.
+**"Why do I pay half up front?"**
+> Because once it's in, Sean sets the time aside and starts building. Change your mind before that, and you get it all back. Once Sean starts, up to half stays with Sean for the work.
+
+**"What if I don't like it?"**
+> You see a rough one first, and you get two rounds of changes before it goes live. So tell us early, and be picky. Once it's finished, the whole price is owed.
+
+**One place, and they like everything?** The works is $950: the website, photos, one of them moving, the first year of the Year-round plan and a month of post ideas. There's no works price for more than one place.
 
 | | Price | $25 off | $50 off |
 |---|---|---|---|
@@ -79,11 +86,11 @@ Go one step at a time, and stop when they say yes.
 3. **Split it up.** That's the payment plan up top. For $700 it's:
 > We can do $300 to start, and $200 a month for two months. It goes live once the first $200 is in.
 4. **Make it smaller.** Don't keep cutting the price on the same website.
-> Then let's do less. One page with your menu, your hours and a call button. That costs less, and we can add the rest later.
+> Then let's do less. One page with your menu, your hours and a call button. That costs less, and we can add the rest later. Let me get you a price from Sean.
 5. **Ask them.** Skip this if they already told you.
 > What would you feel good paying?
 
-**At or above the number Sean gave you? Say yes. Below it? Text Sean.** We almost never say no.
+**Can't do their number? Text Sean.** We almost never say no.
 > Let me check with Sean. If I don't hear right back, I'll text you.
 
 Text Sean this:
@@ -110,6 +117,9 @@ More than one place? It's $140 a year.
 
 **They took a lower price?** The plan's already in, so don't pitch it again:
 > You've got the Year-round plan in there. If anything breaks, we fix it. You also get one small change a month and four new looks a year.
+
+**Tell everybody with a plan where the website lives:**
+> While you're on the plan, we keep it online for you in our account, so we can get right to it. It's still yours. Stop any time and we move it to your own account, free.
 
 **They want to pay by the month?** One place only. Fix-it is $5 and Year-round is $10.
 > Sure, it's $5 a month, and it starts 30 days after you're live. Sean sends a PayPal bill every month. It keeps going until you stop it, and you can stop any time with a text. After the first year it can go to $5.99, and we'd tell you a month before.
@@ -138,7 +148,7 @@ Send it even if they already said yes, so it's in writing.
 ## 6. The agreement
 **It doesn't count until Sean signs it. Sean always signs last.** Don't tell them it's official before that, and never promise a day unless Sean gave you one.
 
-1. Open **Make an agreement** and fill it in. Business, owner, cell, email, the price you said, what's on the website, how they're paying, the plan, and how they want to be reminded.
+1. Open **Make an agreement** and fill it in. Business, owner, cell, email, the price you said, what's on the website, how they're paying, the plan, and how they want to be reminded. Leave **First look around** empty until Sean gives you a day.
 2. **What I'm making** has to have everything you promised, the free things too.
 3. Read it back to them. Go slow on the price, the plan, and the second half.
 4. Tap **Copy to text or email.** Email it to them and to sitesbyseanj@gmail.com in the same email.
@@ -147,7 +157,11 @@ Send it even if they already said yes, so it's in writing.
 > [Business] signed. It's in your email. They're paying [first half] by [how]. Can you sign it?
 6. **Sean writes back "Agreed. Sean Joudrie." Now it counts.**
 
-**Sitting with them?** They sign on your phone or on paper, and put their initials next to the plan or cross it off. Save it as a PDF, or take a picture of both sides, and email it to them and Sean. Sean signs last, the same way.
+**Sitting with them?** They sign on your phone or on paper, and put their initials next to the plan or cross it off. Leave Sean's line empty. Save it as a PDF, or take a picture of both sides, and email it to them and Sean. Then Sean writes back the same way.
+
+**On paper,** leave them one copy and bring the other one to Sean.
+
+**They signed?** Mark it **Said yes.** Sean marks it too, because your board may not show up on Sean's phone.
 
 **It's not the owner signing?** Get a text from the owner that says that person can.
 
@@ -160,14 +174,20 @@ Only after Sean signs. **The money always goes to Sean, never to you.**
 **A check.** It's made out to **Sean Joudrie**. Ask Sean where they should mail it.
 > It's official! The first half is [amount]. Make the check out to Sean Joudrie and mail it to [address from Sean]. Sean starts once it clears.
 
+**They're handing you the check?** That's fine if it's made out to Sean Joudrie and Sean already signed. Take a picture of it for Sean, and get it to Sean.
+
 **Cash?** Ask Sean first.
+
+**Nothing in two days?** Tell Sean. Sean sends the reminder, not you.
 
 Sean sends the receipt. Never write down a card number.
 
 ## 8. Hand it to Sean
 Get these from the owner. The text that asks for all of it is in **Reminders**, called **What you need from them**. Don't send the one that says "I'm starting on your website today." Sean sends that one.
 - Who has the login for their web address? This one holds things up the most
-- Logo, photos, and are they theirs to use
+- **Photos in the price?** Ask Sean which mornings work, then pick one with them. It takes about an hour
+- **No photos in the price?** 5 to 10 good ones. Are they theirs to use?
+- Their logo, or a picture of their sign
 - Menu or price list with today's prices
 - Hours, phone and email for the website
 
@@ -175,19 +195,19 @@ Then send it all to Sean in one text or email:
 > All yours! [Business] in [town], [owner's name], [phone], [email].
 > Signed [day]. First half is [amount], by [how].
 > Plan: [plan]. Remind by [text or email].
+> Photos: [the day, or they're sending theirs]
 > The question sheet: [paste it]
 > Still waiting on: [what's missing]
 
 And tell the owner:
 > You're all set! Sean has your info and will text you the day it's started. [We still need what's missing.] From here, text Sean at (781) 281-9615. Thanks for trusting us with it!
 
-**Mark it on the board,** and you're done.
+**Mark it Half paid on the board,** and you're done. Sean takes it from here.
 
 ## Never
 - Say a price that isn't on this page or in **Plans and extras,** unless Sean said OK
-- Tell them there's a lowest price
 - Say it's official before Sean signs
-- Take the money yourself
+- Take cash, or a check that isn't made out to Sean Joudrie
 - Promise more customers, a spot on Google, or a day Sean didn't give you
 - Say "first month free" about the plan. It starts 30 days later, that's all
 - Sign for Sean, or for the owner

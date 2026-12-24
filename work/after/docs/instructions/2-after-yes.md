@@ -1,4 +1,6 @@
 # When they say yes
+**This part is Sean's.** Calling for Sean? Your part ends at number 8 in **Close it**.
+
 **In order:** agreement, half the money, receipt, build it, show it, put it live, second half, receipt, hand it over.
 
 The site stays in **your** account until it's paid for. That's how you can take it down if they don't pay.
@@ -19,7 +21,7 @@ You already have what you need to get paid. No Stripe.
 Don't put client websites on GitHub's free hosting. [GitHub doesn't allow it](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) for running a business.
 
 ## 1. Get it signed and take half
-Tap **Documents**, then **Make an agreement**. Fill it in once and pick how they sign:
+Open **Make an agreement**. Fill it in once and pick how they sign:
 - **In person:** they sign on your phone with a finger, or you print it. Save it as a PDF and email them a copy.
 - **On the phone:** copy it, then email it to them. They write back the last line on it, the one that starts with "I agree," and their full name. That line has the price **and** the plan in it. You write back "Agreed. Sean Joudrie." [That counts in Massachusetts](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter110G/Section7). Take a picture of the whole chat.
 > Hey [owner's name], I just emailed you our agreement. It's [price] total, [due today] today. If it looks right, can you text back the last line on it, the one that starts with "I agree," and your full name?
@@ -30,7 +32,7 @@ Tap **Documents**, then **Make an agreement**. Fill it in once and pick how they
 
 It's one sheet, front and back. The front is the price and a short version. The back is the full agreement. Give them a copy and keep one in your folder. On paper, take a picture of both sides of both copies.
 
-Take the money the same day and give them a receipt. Tap **Documents**, then **Make a receipt**. It fills itself in from the agreement. **Don't build the full site until it's signed and paid.** Both.
+Take the money the same day and give them a receipt. Open **Make a receipt**. It fills itself in from the agreement. **Don't build the full site until it's signed and paid.** Both.
 
 **When they pay:**
 > Got it, thanks [owner's name]! That's [half] for the first half of your website. I'll text you the day I start.
@@ -46,7 +48,7 @@ Not sitting with them? The message that asks for all of it is in **Reminders**, 
 - Do they have email that ends in their web address, like info@theirname.com?
 - Logo, or a photo of their sign
 - **Are all the photos and the logo yours to use? Did somebody else take any of them?**
-- 5 to 10 photos. For anything that spins, they need to be sharp and from straight above. No good ones? Offer to take them for $100
+- No photos in the price? 5 to 10 of theirs. For anything that spins, they need to be sharp and from straight above. No good ones? Offer to take them for $100
 - Menu or price list with **today's** prices
 - Hours, including holidays
 - Phone number and email for the site
@@ -55,7 +57,7 @@ Not sitting with them? The message that asks for all of it is in **Reminders**, 
 - A site they like, any site
 - **Photos in the deal?** Pick the day now. Mornings work, and it takes about an hour
 - **Do they want the free Facebook page?** Do it on their login the day you go live
-- **The works?** They get a month of posts the week it's live. Put it in your calendar
+- **The works?** They get a month of post ideas the week it's live. Put it in your calendar
 - **A dentist, doctor or therapist?** Don't make a form that asks about health. Link to the one they already use
 
 ## 3. Their web address
@@ -77,13 +79,13 @@ No payment ever goes through a website we build. We never see or store a card nu
 - **A plan by the month:** a PayPal invoice that repeats every month. The words for the note are in **Reminders**, under **Start their plan**
 
 ## What to say about the price
-In **Make an agreement**, put the price you said out loud in the box called **Price you said**. It takes the discounts off and tells you what to say. **For most people that's 800.** Just the website? Put in 700. The works? 950, and pick the plan that says the first year is in the price. **More than one location? 1,000.**
-> It's $800, half now and half when it's live. Take $25 off for cash or check, and $25 off if you pay it all today.
+In **Make an agreement**, put the price you said out loud in the box called **Price you said**. It takes the discounts off and tells you what to say. **For most people that's 800.** Just the website? Put in 700. The works? 950, and pick the plan that says the first year is in the price. **Two locations? 1,000.** Three or more starts there, and the photos are extra.
+> It's $800, half now and half when it's live. Take $25 off for cash or check, and $25 off if you pay it all up front.
 
 | How they pay | On $800 |
 |---|---|
-| All today, cash or check | $750 |
-| All today, Venmo or card | $775 |
+| All up front, cash or check | $750 |
+| All up front, Venmo or card | $775 |
 | Half and half, cash or check | $775 |
 | Half and half, Venmo or card | $800 |
 | Payment plan | $800, no discounts |
@@ -162,8 +164,8 @@ You gave them more time? The two to send before it's due are in **Reminders**, u
 
 **If it's been 30 days since it went live,** it isn't paid and there's no later day you both agreed to, take it offline. On a payment plan, it's 30 days after any payment was due. Send them a picture of number 9 in the agreement with it.
 1. Take a picture of the site and the date, and save your messages.
-2. Save the whole website folder. Then in your Cloudflare account, remove their web address and delete the site. If you only remove the address, it still opens at theirname.pages.dev.
-3. Check both links on your phone.
+2. In a Claude chat, type "take [business] offline." It keeps a copy and tells you what to tap. People see a page with their name and phone number that says the website is taking a break.
+3. Check it on your phone.
 4. **Never touch their web address, email or old website.** Those are theirs, even if they owe you.
 5. Send this:
 
@@ -171,10 +173,8 @@ You gave them more time? The two to send before it's due are in **Reminders**, u
 
 **They paid? Put it back within 3 days.**
 1. Get what's owed plus $25. Put the $25 in the extras box on the receipt.
-2. Upload the folder you saved to Cloudflare, with the same name as before.
-3. Add their web address back.
-4. If Cloudflare gives it a new name, **www** has to point at the new one. They have to log in for that part.
-5. Check it on your phone, then text them. Paid in full? Go to number 7.
+2. Type "[business] paid, put it back."
+3. Check it on your phone, then text them. Paid in full? Go to number 7.
 
 Say the $25 covers your time. Don't say it's out of your control, because you're the one who turned it off. Keep a copy for 6 months. They still owe you for the work. **Only do this over the price of the website.** Never over a $25 fix or a plan. If it comes to it, [small claims court](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleI/Chapter218/Section21) covers up to $7,000.
 
@@ -195,7 +195,7 @@ Only after it's paid in full. A check has to clear first.
 5. Send the one that fits:
 
 **They have a plan**
-> It's all yours! I just emailed you a copy of the files. It stays on my hosting, so if anything breaks I can get right to it. Your [plan] starts [30 days after it went live], and it's [plan price]. Changed your mind? Text me before then and you pay nothing.
+> It's all yours! I just emailed you a copy of everything. While you're on the plan I keep it online in my account, so if anything breaks I can get right to it. Stop any time and I move it to yours, free. Your [plan] starts [30 days after it went live], and it's [plan price]. Changed your mind? Text me before then and you pay nothing.
 
 **No plan**
 > It's all yours! The website, the files, the web address and the account are in your name. If something I built isn't working right before [7 days after it went live], tell me and I'll fix it. After that a small fix is $25, or it's $50 for the whole year and I fix whatever breaks, no matter who broke it.
@@ -247,4 +247,4 @@ You're one person working for yourself. [That's a sole proprietor](https://www.s
 - **Post plan:** $40 for a month. We say what to post, they make it and post it
 - **Send a friend:** when the friend has paid in full, they get a free year of Fix-it
 
-All the prices are in **Documents, Plans and extras**.
+All the prices are in **Plans and extras**.

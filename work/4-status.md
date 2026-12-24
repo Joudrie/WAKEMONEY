@@ -31,11 +31,13 @@ A fresh reader played it all through as Sean and found 34 spots to fix. All fixe
 
 **Large print agreement:** `files/Agreement-large-print.pdf`. Same words, 13 point, 5 pages, room for three holes.
 
+**Read the whole path as a new caller and as an owner,** and fixed what was mine. The list for the other chats is `work/4-path-check.md`.
+
 ## Ready to merge
 I put everything into a clean copy of the command chat's branch, the way `MERGE.md` says, and ran the tests there. 0 bad:
-- Board 1,145 checks. Script maker 249,420 scripts. Callers' names 15,555.
+- Board 1,146 checks. Script maker 249,420 scripts. Callers' names 15,555.
 - Pages, swipe cards, day list, lists, agreement.
-- Chat 8's new site builds with it, once the two large print sheets have a folder.
+- Chat 8's new site builds with it, once the two large print sheets have a folder. Their own tests on it: 262 good, 0 bad, with all 26 towns.
 
 Sharing is switched off, so nobody signs in to anything.
 
@@ -52,6 +54,7 @@ Sharing is switched off, so nobody signs in to anything.
 ## Learned
 - 22 of the 34 emails are on a page the business runs. The other 12 say to ask on the phone.
 - The agreement held up. The biggest gap is that "all my rights" would give the first customer the template too. That's a yes or no for Sean.
-- Going offline has to mean deleting the site from Cloudflare. Taking off the web address isn't enough.
+- Taking off the web address isn't enough to take a site down. Chat 1's `site-live` puts up a "taking a break" page, so the scripts use that.
+- A page in Sean's own voice gets read by callers too. Say who it's for on top.
 - "Sites by Sean Joudrie" most likely needs a town certificate, $60 for four years.
 - Tables on the team site were showing as raw text. The new app fixes it.

@@ -1,4 +1,6 @@
 # Cold calls
+**These are Sean's words.** Calling for Sean? Use **Book it** and **Close it**.
+
 The call has one job: get a yes to a **free sample homepage** or five minutes in person. Don't sell the whole site on the phone.
 
 80 places already have a front page. What to say to them is on their **Leads** card, so use that first. These are for everybody else.
@@ -61,8 +63,8 @@ Keep it to 20 or 30 seconds. Most won't call back, so call again.
 ## They ask the price on the phone
 > Whatever your budget is, we can make something work. It's easier once you've seen it. The sample's free either way.
 
-If they ask again, tell them. Every website is the same price. With more than one location it's $1,000.
-> The whole thing is $800, one time. Half to start, half when it's live. It's $25 off for cash or check, and $25 off if you pay it all at once.
+If they ask again, tell them. Every website is the same price. More than one location starts at $1,000.
+> The whole thing is $800, one time. Half to start, half when it's live. It's $25 off for cash or check, and $25 off if you pay it all up front.
 
 ## They say yes
 > Great. Can you text me your logo and three or four photos you like? And what's the one thing you want people to do on the site: call, order or book? I'll be there at [day and time].

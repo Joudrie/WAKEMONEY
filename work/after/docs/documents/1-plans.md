@@ -1,10 +1,10 @@
 # Plans and extras
-The website is one price. **The big goal is a plan on every website,** because that's the money that keeps coming in.
+The website is one price. Everything else is up to them, one at a time or in a plan.
 
 ## The whole price list
 | What | One location | More than one |
 |---|---|---|
-| Website | $800 with photos, $700 for just the website | Starts at $1,000. Photos are extra |
+| Website | $800 with photos, $700 for just the website | Starts at $1,000. That's the price for two. Photos are $150 more |
 | **Fix-it plan** | $50 a year or $5 a month | $70 a year |
 | **Year-round plan** | $100 a year or $10 a month | $140 a year |
 | One seasonal look | $25 | $35 |
@@ -17,7 +17,7 @@ The website is one price. **The big goal is a plan on every website,** because t
 
 **Free with every website:** a Facebook page, if they want one. Start it from **their** login, then hand it over.
 
-**Two discounts, for everybody, on the website or package price:** $25 off for cash or check, and $25 off for paying it all today. On a lower price they're smaller, and **Make an agreement** tells you how much.
+**Two discounts, for everybody, on the website or package price:** $25 off for cash or check, and $25 off for paying it all up front. Not on plans or extras. On a lower price they're smaller, and **Make an agreement** tells you how much.
 
 **The one-location price is a real price.** Bigger places really do pay the other one. Never charge a big place the small price and still call it a discount.
 
@@ -33,7 +33,7 @@ These are for one location. More than one? Add it up from the list.
 > It's $800, one time. That's the whole website, and I come take the photos.
 
 **They like everything?**
-> The works is $950. That's the website, photos, one of them moving, a month of posts, and I look after it for the first year, with four new looks. After that it's $100 a year, and you can stop any time.
+> The works is $950. That's the website, photos, one of them moving, a month of post ideas, and I look after it for the first year, with four new looks. After that it's $100 a year, and you can stop any time.
 
 ## The plans
 **Fix-it: $50 a year, or $5 a month**
@@ -47,15 +47,15 @@ These are for one location. More than one? Add it up from the list.
 - Four looks one at a time is $100 already, so the rest is free
 
 **How they work**
-- They start **30 days after the website is live,** and the first payment is due that day. With the works, the first year is in the price, so the first payment is a year after that
+- They start **30 days after the website is live,** and the first payment is due that day. Somebody adds one later? Same day, or right away if the 30 days are over. With the works, the first year is in the price, so the first payment is a year after that
 - Text them the exact day it starts. They can stop before then and pay nothing
-- On a plan, the website stays on our free hosting, so we can get to it. It's still theirs, and so is the web address. They leave the plan? We move it to their own free account, no charge
+- On a plan, the website stays online in our account, so we can get to it. **Say that before they sign.** It's still theirs, and so is the web address. They leave the plan? We move it to their own free account, no charge
 - They renew by themselves until the owner stops them. A text is enough
 - We send a written reminder before a year renews. **The board** tells you when
 - After the first year, the $5 a month can go to $5.99. Tell them in writing at least 30 days before
 - A plan bill doesn't get paid? The plan ends after 30 days. **The website never comes down over a plan**
-- **Going under $700 for one place, or under $1,000 for more? The Year-round plan comes with the deal, and they pay for it.** That's how a small sale is still worth it. Say it before you agree on the number, and tell them they can stop any time
-- **Something breaks before the plan starts?** Just fix it. Don't promise that ahead of time
+- **Going under $700 for one place, or under $1,000 for more? The Year-round plan comes with the deal, and they pay for it.** Say it before you agree on the number, and tell them they can stop any time
+- **Something breaks before the plan starts?** We just fix it
 
 Offer the year first. It's one payment and one reminder, not twelve.
 
@@ -99,7 +99,7 @@ Ask before you photograph staff or customers.
 ## The post plan
 $40 for a month of what to post: what to take a picture of, the words, and what day. **They make it and post it.** We never need their password.
 
-> I'll send you a month of posts. What to shoot, what to say and what day. You just hit post. It's $40.
+> I'll send you a month of post ideas. What to shoot, what to say and what day. You just hit post. It's $40.
 
 It doesn't renew by itself. Ask again near the end of the month. Don't promise followers or sales.
 
@@ -123,14 +123,8 @@ On Year-round? Say "your next year is $50 off."
 
 It's for sending a friend, never for a review.
 
-## What it brings in
-- **100 websites on $5 a month is $500 a month.** That's the goal. If half of them pay $10, it's $750
-- **100 on $50 a year** is $5,000 a year. If half pick Year-round, it's $7,500
-- **By card, the year is better for you.** PayPal takes 2.99% plus 49 cents each time. That's 64 cents out of every $5, but only $1.99 out of $50. [PayPal's prices](https://www.paypal.com/us/business/accept-payments/invoice)
-- **Up front:** half down in cash on $800 is $388
-
 ## How to collect it
-- **A year:** cash, check, Venmo or a PayPal invoice
+- **A year:** cash, check, Venmo or a PayPal invoice. PayPal takes 2.99% plus 49 cents each time, so one yearly bill costs less than twelve small ones. [PayPal's prices](https://www.paypal.com/us/business/accept-payments/invoice)
 - **Every month:** a PayPal invoice that repeats. Start it on the day the plan starts. Put this in the note on it, because our agreement says every monthly bill has it:
 > This is your [Fix-it plan, $5 a month]. It renews every month. Want to stop? Text (781) 281-9615 or email sitesbyseanj@gmail.com any time.
 

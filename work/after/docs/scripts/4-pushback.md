@@ -1,9 +1,11 @@
 # When they push back
+**These are in Sean's words.** Not Sean? Say "Sean" where it's about building, photos or fixing, and leave out where you live if it isn't Wakefield.
+
 Listen all the way through. Say it back to them. Then answer. On price, go one step down the list each time they push. On anything else, two tries. If it's a no, thank them and go.
 
 ## "How much is it?"
 This is for when you're sitting with them. Before that, use **What to write back**.
-> It's $800, one time. That's your menu, your hours, [the other part], and I come take the photos. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today.
+> It's $800, one time. That's your menu, your hours, [the other part], and I come take the photos. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all up front.
 
 Say it and stop. Don't explain the number unless they ask.
 
@@ -54,10 +56,15 @@ If yes, wish them luck. If they say the person disappeared, that's your opening.
 > I'll set up your Facebook page too. That's free with the website.
 
 ## "Why do I have to pay half up front?"
-> Because once you've paid, I set the time aside and start building. If you change your mind before I start, you get it all back. The other half is due the day it's live, and you get two rounds of changes before that.
+> Because once you've paid, I set the time aside and start building. If you change your mind before I start, you get it all back. Once I start, I keep up to half for the work. The other half is due the day it's live, and you get two rounds of changes before that.
+
+## "What if I don't like it?"
+> You see a rough one first, and you get two rounds of changes before it goes live. So tell me early, and be picky. I'd rather fix it than have you unhappy. Once it's finished, the whole price is owed.
+
+Say that last part every time. It's in the agreement, and they should hear it from you first.
 
 ## "What if it breaks later?"
-> The first week, anything I built that isn't working right, I fix. After that it's yours. You can call me and a small fix is $25, or it's $50 for the whole year and I fix whatever breaks, no matter who broke it.
+> The first week, anything I built that isn't working right, I fix. After that it's yours. You can call me and a small fix is $25, or it's $50 for the whole year and I fix whatever breaks, no matter who broke it. I usually answer within two days.
 
 ## "We're busy enough"
 > That's a good problem. Then it's about your phone. How many calls a day are people asking your hours or what's on the menu? The site answers those.
@@ -77,7 +84,7 @@ Then pick a day.
 > Makes sense. Want me to text you the link so you can show them? When are you both in?
 
 ## "My nephew can do it" or "I'll use Wix"
-> You could. Wix is $17 to $39 a month and you'd be the one building it. This is done for you by [day], and you pay once.
+> You could. Wix is $17 to $39 a month and you'd be the one building it. This is done for you in a few days, and you pay once.
 
 Don't argue. Ask if you can check back in a month. A lot of those never get built.
 
@@ -90,18 +97,21 @@ Don't argue. Ask if you can check back in a month. A lot of those never get buil
 
 ## "Have you done this before?"
 Tell the truth.
-> I'm just starting out with businesses in town, so you'd be one of my first. That's why the price is what it is and why you got to see it before paying anything. Here are some samples I made.
+> I'm just starting out with businesses in town, so you'd be one of my first. That's why the price is what it is. Here are some samples I made.
 
 ## "Did AI make this?"
 > I use AI tools to build faster, yeah. I pick the design, I check every page, and I fix it when you want something changed.
 
 ## "What if you disappear?"
-> The web address is always in your name. The day you're paid up, so is the website, and I give you all the files. If I got hit by a bus, anybody could pick it up.
+> The web address is in your name from the first day. The day you're paid up, the website's yours too, and I email you a copy of all of it. So if something happened to me, anybody could pick it up. And if I can't finish it, you get all your money back.
 
 Make sure that's true: email them the files the day they finish paying, even if they're on a plan and it stays on our hosting. If it's a check, the day it clears.
 
+## "What if I sell the place?"
+> If it's paid for, it's yours, so it goes with the shop. If you still owe some, we'd settle that first.
+
 ## "What do I pay after this?"
-> Your web address, about $10 to $20 a year, straight to the company you register it with. Then there's the plan. It's $50 a year, starting 30 days after you're live, and if anything breaks, I fix it. For $100 I also make one small change a month and dress it up four times a year. It renews by itself, I remind you first, and you can stop any time.
+> Your web address, about $10 to $20 a year, straight to the company you register it with, on your own card. Then there's the plan. It's $50 a year, starting 30 days after you're live, and if anything breaks, I fix it. For $100 I also make one small change a month and dress it up four times a year. It renews by itself, I remind you first, and you can stop any time.
 
 If they want online ordering or booking, tell them that company charges its own fees.
 
