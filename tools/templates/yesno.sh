@@ -1,0 +1,8 @@
+# bash yesno.sh <out folder>   builds the hard cases in every style: everything off, almost nothing known, a long name. Then check with check.js
+D=$(cd "$(dirname "$0")" && pwd); O=${1:-$HOME/tout/yesno}; mkdir -p "$O"; cd "$D"; node -e '
+const fs=require("fs"),O=process.argv[1],rd=k=>JSON.parse(fs.readFileSync("sites/"+k+".json")),W={book:0,order:0,quote:0,gallery:0,reviews:0,faq:0,people:0,beforeafter:0};
+const no=rd("barber");no.wants=W; const nofood=rd("restaurant");nofood.wants=W; const noyard=rd("yard");noyard.wants=W;
+const bare={kind:"plumber",name:"Al’s Plumbing",phone:"(781) 555-0199",town:"Lynn",sample:1,home:{say:"Plumbing in Lynn."}}, food={kind:"restaurant",name:"The Original Lincoln Avenue Diner",phone:"(781) 555-0198",at:"9 Sample Street",town:"Saugus",sample:1,home:{say:"Breakfast and lunch."},hours:{mon:["6:00-14:00"],tue:["6:00-14:00"],wed:["6:00-14:00"],thu:["6:00-14:00"],fri:["6:00-14:00","17:00-21:00"],sat:["7:00-14:00"]},order:{with:"Toast",url:"https://www.toasttab.com/"},list:[{name:"Breakfast",items:[{name:"Two eggs",price:"$8"}]}]};
+const link=rd("salon");link.book={with:"Vagaro",url:"https://www.vagaro.com/"};
+for(const [n,s] of Object.entries({no,nofood,noyard,bare,food,link}))fs.writeFileSync(O+"/"+n+".json",JSON.stringify(s));' "$O"
+for n in no:barber nofood:restaurant noyard:yard bare:plumber food:restaurant link:salon; do for s in classic clean bold warm photo; do echo "${n%:*} ${n#*:} $s"; done; done | xargs -P4 -L1 bash -c 'node engine/build.mjs "$0/$1.json" "$0/s/$1/$3" --style $3 --shared ../../_ --photos photos/$2 2>&1 | grep -E "Error|: [0-9]+ pages" | sed "s/^/$1 /"' "$O"

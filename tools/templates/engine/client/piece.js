@@ -7,7 +7,7 @@ export default (el, d, t) => {
     try {
       const S = await (await import(new URL(d.file, document.baseURI).href)).default(el, d); el.classList.add('live'); if (t.still || !d.hint) return;
       const b = document.createElement('button'); b.type = 'button'; b.className = 'piece-hint'; b.textContent = d.hint; S.r.domElement.setAttribute('role', 'img'); S.r.domElement.setAttribute('aria-label', d.what || ''); el.removeAttribute('role'); el.removeAttribute('aria-label'); el.append(b);
-      S.touched = () => { S.touched = 0; b.classList.add('gone'); setTimeout(() => b.remove(), 400); }; b.onclick = () => { S.poke(); S.touched?.(); };
+      S.touched = () => { S.touched = null; b.classList.add('gone'); setTimeout(() => b.remove(), 400); }; b.onclick = () => { S.poke(); S.touched?.(); };
     } catch (e) { console.warn(e); flat(); }
   };
   const near = () => { const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { io.disconnect(); idle(start); } }, { rootMargin: '200px' }); io.observe(el); };

@@ -1,12 +1,13 @@
 // Photo: a wall of pictures edge to edge, with the facts set into it as flat color tiles. Words never lie on a photo, they are cut out of it.
-import about from '../../parts/about.mjs'; import hours from '../../parts/hours.mjs'; import book from '../../parts/book.mjs';
+import about from '../../parts/about.mjs'; import hours from '../../parts/hours.mjs'; import book from '../../parts/book.mjs'; import quote from '../../parts/quote.mjs';
 const low = s => (String(s || '').toLowerCase().match(/[a-z]{4,}/g) || []).map(w => w.replace(/s$/, '')), uniq = a => [...new Set(a.filter(Boolean))];
 const pool = site => uniq([site.home.photo, ...(site.photos || []).filter(p => !p.hide).map(p => p.file)]);
 const wall = (site, h) => { const [a, ...R] = pool(site), i = R.slice(0, 5).findIndex(f => h.shape(f) == 'tall'), tall = i >= 0 && R.length > 1 ? R.splice(i, 1)[0] : R.splice(1, 1)[0]; return [a, R[0], tall]; };   // big, middle, tall
 // the photo whose words fit best, else the next one not used yet
 const fit = (site, say, not = [], h, tall) => { const W = low(say), L = (site.photos || []).filter(p => !p.hide && !not.includes(p.file)), s = p => low(`${p.say} ${p.alt} ${p.file}`).filter(w => W.includes(w)).length * 3 + (tall && h.shape(p.file) == 'tall' ? 1 : 0); return L.sort((a, b) => s(b) - s(a))[0]?.file; };
+const wide = s => [...s].reduce((a, c) => a + (/[ilj'’.,!]/.test(c) ? .27 : /[mwMW&@]/.test(c) ? .84 : /[A-Z]/.test(c) ? .62 : c == ' ' ? .23 : /[frt]/.test(c) ? .38 : .54), 0);   // about how many letter heights long
 // breaks the name in lines and makes it as big as it goes: phone and computer
-const cut = (name, max = 3) => { const w = name.split(' '), wide = s => [...s].reduce((a, c) => a + (/[ilj'’.,!]/.test(c) ? .27 : /[mwMW&@]/.test(c) ? .84 : /[A-Z]/.test(c) ? .62 : c == ' ' ? .23 : /[frt]/.test(c) ? .38 : .54), 0); let best; const go = (i, L) => { if (i == w.length) { const m = Math.max(...L.map(wide)), p = Math.min(330 / m, 178 / L.length, 116), d = Math.min(690 / m, 290 / L.length, 200); if (!best || p > best.p * 1.04) best = { L, p, d }; return; } if (L.length < max) go(i + 1, [...L, w[i]]); if (L.length) go(i + 1, [...L.slice(0, -1), L.at(-1) + ' ' + w[i]]); }; go(0, []); return best; };
+const cut = (name, max = 3) => { const w = name.split(' '); let best; const go = (i, L) => { if (i == w.length) { const m = Math.max(...L.map(wide)), p = Math.min(330 / m, 178 / L.length, 116), d = Math.min(690 / m, 290 / L.length, 200); if (!best || p > best.p * 1.04) best = { L, p, d }; return; } if (L.length < max) go(i + 1, [...L, w[i]]); if (L.length) go(i + 1, [...L.slice(0, -1), L.at(-1) + ' ' + w[i]]); }; go(0, []); return best; };
 const cutHead = (L, h, small) => { const b = L.length > 1 ? { ...cut(L.reduce((a, l) => a.length > l.length ? a : l), 1), L } : cut(L[0]); if (L.length > 1) { b.p = Math.min(b.p, 178 / L.length); b.d = Math.min(b.d, 290 / L.length); } if (small) { b.p = Math.min(b.p, 78); b.d = Math.min(b.d, 140); } return `<h1 class="cut" style="--p:${(b.p / 3.9).toFixed(2)}vw;--d:${(b.d / 13.6).toFixed(2)}vw">${b.L.map(l => `<span><i>${h.esc(l)}</i></span>`).join(' ')}</h1>`; };
 const strong = (hex, C) => { const a = C.rgb(hex), m = (a[0] + a[1] + a[2]) / 3; return C.hex(a.map(v => m + (v - m) * 1.45)); };
 const big = (h, f, i, cls, sizes, x = {}) => `<button class="${cls}" type="button" data-big="${i}">${h.pic(f, { sizes, ...x })}</button>`;
@@ -16,6 +17,9 @@ const WALL = [, [[1, 12, 1, 6]], [[1, 8, 1, 6], [9, 4, 1, 6]], [[1, 7, 1, 6], [8
 const shown = new WeakMap();   // photos the home page's list already used
 const titled = new WeakMap();   // photos in the titles of the other pages, last one first
 const ratio = { wide: 1.5, square: 1, tall: .67 }, order = (a, S, h) => { let best, low = 1e9; const go = (left, L, s) => { if (s >= low) return; if (!left.length) { low = s; best = L; return; } const [, w, , v] = S[L.length]; left.forEach((p, i) => go(left.filter((_, k) => k != i), [...L, p], s + Math.abs(Math.log(w * 1.05 / v / ratio[h.shape(p.file)])) * Math.sqrt(w * v) + (!L.length && a[0] != p ? 1 : 0))); }; go(a, [], 0); return best; };
+
+// a form with a tall photo beside it
+const side = (x, site, h) => { const f = fit(site, [...(site.book?.what || []).flat(), ...(site.quote?.what || [])].join(' '), titled.get(site) || [], h, 1); return x && `<div class="with">${x}${f ? `<figure>${h.pic(f, { sizes: '42vw' })}</figure>` : ''}</div>`; };
 
 export default {
   says: 'Your photos fill the page, with hours, prices and directions set between them. For places with good pictures.',
@@ -28,13 +32,13 @@ export default {
   },
   hero(site, h) {
     const { esc, act, href, icon } = h, H = site.home, piece = h.piece(), [a, b, c] = piece ? [, ...wall(site, h)] : wall(site, h), k = h.kind.list, L = site.list || []; let n = 0;
-    const from = (H.parts.find(p => p[0] == 'list')?.[1].only || []), I = L.filter(g => !from.length || from.includes(g.name)).flatMap(g => g.items), P = I.filter(i => i.price && i.name.length < 15), show = (P.length > 2 ? P : I.filter(i => i.name.length < 24)).slice(0, 3);
+    const from = (H.parts.find(p => p[0] == 'list')?.[1].only || []), I = L.filter(g => !from.length || from.includes(g.name)).flatMap(g => g.items), T = I.map(i => ({ name: i.name, full: [].concat(i.price)[0], price: (nice(i.price) || '').replace(/^From (\S+)/, '$1+') })), row = T.filter(i => /\d/.test(i.price) && wide(i.name) + wide(i.price) < 9), three = row.length > 2, show = three ? row.slice(0, 3) : T.filter(i => wide(i.name) < 9.6 && wide(i.full || '') < 9.4).sort((a, b) => /\d/.test(b.full) - /\d/.test(a.full)).slice(0, 2);
     const acts = uniq([site.first, 'call', site.second, 'text', 'email']).filter(x => href(x) && ![k, 'directions', 'hours'].includes(x)).slice(0, 2), go = icon('arrow-right'), days = h.week();
     const say = x => x == 'call' ? site.phone : h.label(x), motif = '<span class="m-motif" aria-hidden="true"></span>';
-    return `<section class="hero wall${c ? '' : ' few'}" data-part="hero"><div class="m-big${piece ? ' has-piece' : ''}">${piece || (a ? big(h, a, n++, 'm-pic', '(min-width: 900px) 58vw, 100vw', { eager: 1, focus: H.focus }) : motif)}${cutHead([site.name], h)}</div>
+    return `<section class="hero wall" data-part="hero" style="--rest:${Math.ceil(wide(H.say || '') / 20) * 23 + 254}px;--n:${(site.notice?.say || '').length > 44 ? 57 : 48}px"><div class="m-big${piece ? ' has-piece' : ''}">${piece || (a ? big(h, a, n++, 'm-pic', '(min-width: 900px) 58vw, 100vw', { eager: 1, focus: H.focus }) : motif)}${cutHead([site.name], h)}</div>
 <p class="m-say">${esc(H.say)}</p>
 ${days.length ? `<a class="tile-f t-hours" href="${href('hours') || '#main'}" data-live><b><span data-open>Hours</span></b><span class="t-days">${days.map(d => `<span data-days="${d.days.join(' ')}">${d.say == 'Closed' ? 'Closed today' : `Today ${d.say}`}</span>`).join('')}</span>${go}</a>` : `<div class="tile-f t-hours"><b>${esc([site.what || h.kind.says?.split(',')[0], site.town].filter(Boolean).join(' in '))}</b></div>`}
-${show.length ? `<a class="tile-f t-list" href="${href(k)}">${show.map(i => `<span class="t-row"><span>${esc(i.name)}</span>${i.price ? `<b data-fact="price">${esc(nice(i.price))}</b>` : ''}</span>`).join('')}<span class="t-all">${h.label(k) == 'Menu' ? 'Whole menu' : `All ${h.label(k).toLowerCase()}`}${go}</span></a>` : `<div class="tile-f t-list">${motif}</div>`}
+${show.length ? `<a class="tile-f t-list${three ? '' : ' two'}" href="${href(k)}">${show.map(i => `<span class="t-row"><span>${esc(i.name)}</span>${i.full ? `<b data-fact="price">${esc(three ? i.price : i.full)}</b>` : ''}</span>`).join('')}<span class="t-all">${h.label(k) == 'Menu' ? 'Whole menu' : `All ${h.label(k).toLowerCase()}`}${go}</span></a>` : `<div class="tile-f t-list">${motif}</div>`}
 ${site.at ? `<a class="tile-f t-find" href="${esc(href('directions'))}" data-act="directions" target="_blank" rel="noopener"><b data-fact="address">${esc(site.at)},<br>${esc(site.town)}</b><span class="t-all">Directions${icon('map-pin')}</span></a>` : `<a class="tile-f t-find" href="${href('area') || href('contact') || href('call')}"><b>We come to you</b><span>${esc(h.and((site.area || [site.town]).slice(0, 3)))}</span></a>`}
 <div class="acts n${acts.length}">${acts.map(x => act(x, { cls: 'tile-f t-act', label: say(x) })).join('')}</div>
 <div class="m-b">${b ? big(h, b, n++, 'm-pic', '(min-width: 900px) 25vw, 60vw') : motif}</div><div class="m-c">${c ? big(h, c, n++, 'm-pic', '(min-width: 900px) 17vw, 40vw') : motif}</div>
@@ -65,6 +69,6 @@ ${site.at ? `<a class="tile-f t-find" href="${esc(href('directions'))}" data-act
     },
     about: (site, o, h) => { const f = o.photo || site.about?.photo; return about.html(site, o, h).replace('class="who', `class="who${f ? ' ' + h.shape(f) : ''}`); },
     hours: (site, o, h) => { const f = o.photo || fit(site, 'shop place room front office building table', [...wall(site, h), site.about?.photo, h.here() != 'home' && titled.get(site)?.[0]], h, 1); return hours.html(site, { ...o, photo: f }, h).replace('class="visit', `class="visit${f ? '' : ' nopic'}`); },
-    book: (site, o, h) => { const f = fit(site, (site.book?.what || []).flat().join(' '), titled.get(site) || [], h, 1), x = book.html(site, o, h); return x && `<div class="with">${x}${f ? `<figure>${h.pic(f, { sizes: '42vw' })}</figure>` : ''}</div>`; },
+    book: (site, o, h) => side(book.html(site, o, h), site, h), quote: (site, o, h) => side(quote.html(site, o, h), site, h),
   },
 };
