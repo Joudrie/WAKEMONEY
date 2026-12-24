@@ -34,6 +34,9 @@ for (const f of files) { const s = fs.statSync(f).size; if (/\.(webp|jpe?g|png|a
 // ---------- facts, both ways ----------
 const spoken = s => s.toLowerCase().replace(/\b(all one word|one word|all lower ?case|lower ?case|no spaces?|dot|at|underscore|dash|period)\b/g, '').replace(/[^a-z0-9]/g, ''), saidMail = e => A.includes(e.toLowerCase().replace(/\.$/, '')) || spoken(answers).includes(spoken(e.replace('@', ' at ')));
 const flat = s => s.toLowerCase().replace(/[’‘]/g, "'").replace(/[–—]/g, '-').replace(/\s+/g, ' '), A = flat(answers), digits = s => s.replace(/\D/g, ''), phoneRe = /(?:\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}(?!\d)/g;
+// numbers and emails the owner wants kept off: “his cell 781… <- just me”, “don't put this one on there”
+const HUSH = /\b(just (?:for )?me|only (?:for )?(?:me|you)|(?:for|between) (?:you|sean|us) only|personal|private|don'?t (?:put|post|list|share|give|use)|do not (?:put|post|list|share|give|use)|not (?:for|on|to go on) (?:the |my |our )?(?:site|website|web|page|customers|public)|keep (?:it|that|this) (?:off|to yourself)|off the (?:site|website|page))\b/, hush = new Map();
+for (const l of answers.replace(/[’‘]/g, "'").split('\n')) for (const m of l.matchAll(/(?:\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}(?!\d)|[\w.+-]+@[\w-]+\.[\w.]+/g)) { const after = l.slice(m.index + m[0].length, m.index + m[0].length + 46).split(/[.!?;]\s|\d{3}[\s.-]\d{4}/)[0], before = l.slice(Math.max(0, m.index - 34), m.index).split(/[.!?;]\s|\d{4}/).pop(); if (HUSH.test(after.toLowerCase()) || HUSH.test(before.toLowerCase())) hush.set(m[0].includes('@') ? m[0].toLowerCase() : m[0].replace(/\D/g, '').slice(-10), l.trim().slice(0, 70)); }
 const Aphones = new Set((A.match(phoneRe) || []).map(p => digits(p).slice(-10))), noPhones = s => s.replace(phoneRe, ' '), nums = s => (noPhones(s).replace(/(\d),(?=\d{3}\b)/g, '$1').match(/\d+(?:\.\d+)?/g) || []).map(n => String(+n)), Anum = new Set(nums(A)); const WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, noon: 12, midnight: 12, dozen: 12 }; for (const w in WORDS) if (new RegExp(`\\b${w}\\b`).test(A)) Anum.add(String(WORDS[w]));
 for (const m of A.matchAll(/\b(\d{1,2})(\d{2})\b/g)) if (+m[1] <= 12 && +m[2] < 60) { Anum.add(m[1]); Anum.add(String(+m[2])); }   // “930” is 9:30
 const okay = x => Object.entries(ok).some(([k]) => flat(k) == flat(String(x)) || digits(k) && digits(k) == digits(String(x)) && digits(k).length >= 2);
@@ -45,6 +48,8 @@ const notMoney = new Set(); for (const v of new Set([...(A.match(/\b(19|20)\d\d\
 const stem = w => flat(w).replace(/[- ]/g, '').replace(/(ies|y|s|ed|d)$/, ''), Astem = A.replace(/[- ]/g, '');
 const facts = (n, text) => {
   const t = text.replace(/\s+/g, ' ');
+  for (const p of t.match(phoneRe) || []) if (hush.has(digits(p).slice(-10)) && !okay(p)) no(n, `${p} is private. The answers say so: “${hush.get(digits(p).slice(-10))}”. Take it off, write it in \`left\``);
+  for (const e of t.match(/[\w.+-]+@[\w-]+\.[\w.]+/g) || []) if (hush.has(e.toLowerCase()) && !okay(e)) no(n, `${e} is private. The answers say so: “${hush.get(e.toLowerCase())}”`);
   for (const p of t.match(phoneRe) || []) if (!Aphones.has(digits(p).slice(-10)) && !okay(p)) no(n, `phone ${p} isn’t in the answers`);
   for (const e of t.match(/[\w.+-]+@[\w-]+\.[\w.]+/g) || []) if (!saidMail(e) && !okay(e)) no(n, `email ${e} isn’t in the answers`);
   const clean = noPhones(t.replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, ' ')).replace(/(\d),(?=\d{3}\b)/g, '$1');
