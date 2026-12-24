@@ -10,7 +10,7 @@ if (process.argv[2] == 'add') {
   const D = JSON.parse(rd(process.argv[3], 'utf8')), T = TOWNS.findIndex(t => t.n == D.town); if (T < 1) throw new Error('Put ' + D.town + ' in private/towns.json first.');
   const keep = A.map((a, i) => (a.tn || 0) == T ? -1 : i).filter(i => i >= 0), to = new Map(keep.map((i, j) => [i, j])), n = keep.length, key = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
   // What was checked by hand, and the cards in Leads, carry over to the new rows by name.
-  const HAND = ['k', 'w', 'u', 'q', 'p', 'a', 'e', 'i', 't', 'c', 'r'], was = new Map(A.filter(a => (a.tn || 0) == T && /^Yes/.test(a.k)).map(a => [key(a.n), a])), cards = L.filter(b => A[b.i].tn == T).map(b => [b, key(A[b.i].n)]);
+  const HAND = ['k', 'w', 'u', 'q', 'p', 'a', 'e', 'i', 't', 'c', 'r', 'vo', 'ph'], was = new Map(A.filter(a => (a.tn || 0) == T && /^Yes/.test(a.k)).map(a => [key(a.n), a])), cards = L.filter(b => A[b.i].tn == T).map(b => [b, key(A[b.i].n)]);
   F = keep.map(i => { const f = { ...F[i] }; if (f.t) { f.t = f.t.filter(j => to.has(j)).map(j => to.get(j)); if (!f.t.length) delete f.t; } return f; }); A = keep.map(i => A[i]); for (const b of L) b.i = to.get(b.i) ?? -1;
   const at = {}; A.forEach((a, i) => (at[key(a.n)] ||= []).push(i));
   D.all.forEach((a, i) => { const f = D.facts[i], t = (f.t || []).map(j => j + n), same = at[key(a.n)] || []; a.tn = T; if (same.length && !/chain|not a website/.test(a.w)) { t.push(...same); if (same.some(j => a.p && A[j].p == a.p)) f.d = 1; } if (t.length) f.t = t; const h = was.get(key(a.n)); if (h) for (const c of HAND) a[c] = h[c]; A.push(a); F.push(f); });
@@ -61,7 +61,8 @@ const COLS = [
   { k: 'find', n: 'How people find them', o: ['Searching online', 'Word of mouth', 'Driving by'] },
   { k: 'open', n: 'Open?', o: ['Yes, checked', 'Probably', 'Not sure', 'Maybe closed', 'Closed'] },
   { k: 'street', n: 'Street', o: ['Busy street', 'Side street', 'Office park', 'No address'] },
-  { k: 'age', n: 'Years open', o: ['20 or more', '6 or more', 'About 2 to 8', 'New', 'Don’t know'] }];
+  { k: 'age', n: 'Years open', o: ['20 or more', '6 or more', 'About 2 to 8', 'New', 'Don’t know'] },
+  { k: 'phone', n: 'Phone checked?', o: ['On their website', 'Looked up', 'Not confirmed', 'No phone'] }];
 const st = s => s.toLowerCase().replace(/^[\d\-\/ ]+[a-z]?\s+/, '').split(/[,#]| (?:ste|suite|unit|apt|fl|rm|rear|door)\b/)[0].replace(/\bstreet\b/, 'st').replace(/\bavenue\b/, 'ave').trim();
 const PARK = /edgewater|audubon|quannapowitt p|harvard mill|pleasure island|del carmine|bay state rd|teal rd/;
 const CHAIN = /^(the maids|club z|regus|experis|parallon|anheuser|osco|alamo|afc|radios? ?shack|edward jones|state farm|allstate|smart start|mediweightloss|medi ?weight ?loss|lapels|securities america|boston medical center|tufts medicine|liberty hospice|arbella|cross insurance|eastern insurance|crosscountry|u ?-?haul|blue rhino|western union|bank of america|atm\b|honey dew|dunkin|ups\b|united states postal|regalcare|cruises|sentinel|genesis|the center for medical weight|cvs|rsc |nxstage|kirkwood|remax|re\/max|century 21|coldwell|keller|aftermath|argo|jersey mike|great clips|supercuts|planet fitness|orangetheory|goldfish|kumon|mathnasium|sylvan|h&r block|jackson hewitt|liberty tax|valvoline|jiffy|midas|meineke|junkluggers|junk king|speedpro|gentle dental|kindercare|vca |vip petcare|radiocat|enterprise rent|extra space|rockland trust|embrace home loans|prudential|marriott|citizens|santander|td bank|eastern bank|salem five|the savings bank)/i;
@@ -88,14 +89,16 @@ const R = A.map((a, i) => {
   const [money, mz] = real(f.p ? f.p - 1 : null, size >= 2 ? 2 : size == 0 ? (pro ? 1 : 0) : poor && KIND[kk][1] < 2 || kk == kn('Hair') ? 0 : 1);
   const pay = money == 2 || KIND[kk][5] >= 27 && money > 0 ? 0 : money == 0 && KIND[kk][5] <= 21 ? 2 : 1;
   const come = /sells mostly to other/.test(a.w) ? BIZ : kd[2];
-  const web = b ? S2W[state(b.w, a.q)] : a.q == 'fine' || GOOD.test(a.w) ? 6 : a.q == 'old' && a.c == 'RED' ? 7 : Q2W[a.q] ?? 5, seen = b || /^Yes/.test(a.k) || a.q != 'none';
-  const done = f.d ? 'Listed twice' : b ? undefined : DONE.find(([, r]) => r.test(a.w))?.[0]; const said = /temporarily closed|may be closed|may be gone|not on google/i.test(T), sure = /it’s open|is open|review from (last week|about a week)|posted on google/i.test(T) && !/make sure/i.test(T);
-  const open = f.x || /(^|; ?)closed(;|$)|permanently closed|yelp says closed/i.test(a.w) || /^Yes, closed/.test(a.k) ? 4 : b?.c || sure && b || /^Open/.test(a.w) ? 0 : said || /record only|no recent reviews|could not confirm/i.test(T) ? (/no recent reviews/.test(T) && !said ? 2 : 3) : f.i || b && /looks open/i.test(T) ? 0 : f.o == 2 && !(web == 1 && !/^Yes/.test(a.k)) ? 1 : 2;
+  const web = b ? S2W[state(b.w, a.q)] : a.q == 'fine' || !a.vo && GOOD.test(a.w) ? 6 : a.q == 'old' && a.c == 'RED' ? 7 : Q2W[a.q] ?? 5, seen = b || /^Yes/.test(a.k) || a.q != 'none';
+  const done = f.d ? 'Listed twice' : b ? undefined : a.vo ? { moved: 'Moved or merged', no: 'Closed' }[a.vo] : DONE.find(([, r]) => r.test(a.w))?.[0]; const said = /temporarily closed|may be closed|may be gone|not on google/i.test(T), sure = /it’s open|is open|review from (last week|about a week)|posted on google/i.test(T) && !/make sure/i.test(T);
+  // vo is what looking them up one by one said, so it beats reading the notes.
+  const open = a.vo && !b ? { yes: 0, probably: 1, unsure: 3, no: 4, moved: 1 }[a.vo] : f.x || /(^|; ?)closed(;|$)|permanently closed|yelp says closed/i.test(a.w) || /^Yes, closed/.test(a.k) ? 4 : b?.c || sure && b || /^Open/.test(a.w) ? 0 : said || /record only|no recent reviews|could not confirm/i.test(T) ? (/no recent reviews/.test(T) && !said ? 2 : 3) : f.i || b && /looks open/i.test(T) ? 0 : f.o == 2 && !(web == 1 && !/^Yes/.test(a.k)) ? 1 : 2;
   const s = st(a.a || ''), street = !a.a || /^po box/i.test(a.a) ? 3 : PARK.test(s) || PARKS[a.tn || 0]?.test(s) ? 2 : BUSY[a.tn || 0].test(s) ? 0 : 1;
   const y = +(/(?:since|opened in|established|founded in|est\.?) (?:about )?((?:19|20)\d\d)/i.exec(T) || [])[1] || 0, yrs = y ? now - y : 0;
   const age = y ? (yrs >= 20 ? 0 : yrs >= 6 ? 1 : yrs >= 2 ? 2 : 3) : /brand new|just opened|new: license/i.test(T) ? 3 : f.n ? (f.y ? 2 : 1) : 4;
+  const phone = !(a.p || b?.p) ? 3 : a.ph ?? (b || /^Yes, (triple|searched|listed)/.test(a.k) ? 1 : 2);
   const fb = b?.fb || b?.ig || (chain ? '' : f.s || '');
-  return { a, b, f, i, dup, done, k: kk, web, seen, loc, size, sz, worth: KIND[kk][1] - 1, money, mz, pay, come, find: KIND[kk][3], open, street, age, star: +star || 0, rev: +rev || 0, fb, chain, person }; });
+  return { a, b, f, i, dup, done, k: kk, web, seen, loc, size, sz, worth: KIND[kk][1] - 1, money, mz, pay, come, find: KIND[kk][3], open, street, age, phone, star: +star || 0, rev: +rev || 0, fb, chain, person }; });
 
 // How many places like them in the same town already have a good website.
 const good = TOWNS.map((_, t) => KIND.map((_, k) => { const L = R.filter(r => (r.a.tn || 0) == t && r.k == k && r.open < 3 && r.dup === undefined && !r.chain && r.web != 5); return L.length < 5 ? null : Math.round(L.filter(r => r.web == 6).length / L.length * 100); }));
@@ -120,7 +123,7 @@ for (const r of R) {
   r.no = r.k == kn('Not a business') ? 'Not a business to sell to' : r.chain ? 'Chain' : r.open == 4 ? 'Closed' : r.done || (r.dup !== undefined ? 'Listed twice' : '');
 }
 // Everything new sits under S, so nothing else on the site changes: t score, v columns, pt points, k things we know, g what is a real number and not a guess.
-R.forEach(r => { const { a, b } = r; delete a.S; a.S = { t: r.t, v: [r.k, r.web, r.loc, r.size, r.worth, r.money, r.pay, r.come, r.find, r.open, r.street, r.age], pt: r.S.map(x => x[1]), k: r.know, g: (r.sz ? 1 : 0) + (r.mz ? 2 : 0) + (r.seen ? 4 : 0) };
+R.forEach(r => { const { a, b } = r; delete a.S; a.S = { t: r.t, v: [r.k, r.web, r.loc, r.size, r.worth, r.money, r.pay, r.come, r.find, r.open, r.street, r.age, r.phone], pt: r.S.map(x => x[1]), k: r.know, g: (r.sz ? 1 : 0) + (r.mz ? 2 : 0) + (r.seen ? 4 : 0) };
   if (r.no) a.S.no = r.no; if (r.star) a.S.rv = r.star.toFixed(1) + (r.rev ? ` (${r.rev})` : ''); if (r.fb) a.S.fb = r.fb; if (b?.fp) a.S.fp = 1;
   if (b) { b.sc = r.t; b.sw = r.S; b.st = state(b.w, a.q); b.lk ??= 0; } });
 // The ones with a front page stay on top, then best first.
