@@ -221,7 +221,7 @@ Each one is about that place and the front page you made them, and it starts fro
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/davis-painting/).
 > Here it is: https://joudrie.github.io/davis-painting/
 >
-> Pet the dog, then scroll and watch the room get painted. It's a sketch, so most of the buttons just tell you what they'd do, but See the work does open your Houzz page. Which mural is your favorite? I'll put that one first.
+> Pet the dog, then scroll and watch the room get painted. It's a sketch, so most of the buttons just tell you what they'd do, but See the work does open your Houzz page. Which mural is your favorite?
 >
 > Sean
 > (781) 281-9615
@@ -459,7 +459,7 @@ Each one is about that place and the front page you made them, and it starts fro
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/stylin-line-auto-body/).
 > Here it is: https://joudrie.github.io/stylin-line-auto-body/
 >
-> Scroll slow and watch the car get painted, then spin the photos at the bottom. It's a sample, so Get an estimate only tells you what it would do. Which of those cars should people see first?
+> Scroll slow and watch the car get painted, then spin the photos at the bottom. It's a sample, so Get an estimate only tells you what it would do. Do you do a lot of old cars like that coupe, or mostly newer ones?
 >
 > Sean
 > (781) 281-9615
@@ -651,7 +651,7 @@ Each one is about that place and the front page you made them, and it starts fro
 > (781) 281-9615
 
 ## Moe’s Barbershop
-**Subject:** The front page I made Moe's
+**Subject:** The front page I made for Moe's
 > Hi Moe,
 >
 > This is Sean Joudrie, from the phone a minute ago. I'm a Wakefield resident and I design websites.
@@ -763,7 +763,7 @@ Each one is about that place and the front page you made them, and it starts fro
 >
 > We just talked, it's Sean Joudrie. I'm a Wakefield resident and I design websites.
 >
-> You know the butterfly on your sign? I made you a front page with one made out of two hands. The fingers are the wings, and a drop of polish bounces across and paints all ten nails. Then ten toes pop up out of the foot bath.
+> I made you a front page with the butterfly from your sign, only this one is made out of two hands. The fingers are the wings, and a drop of polish bounces across and paints all ten nails. Then ten toes pop up out of the foot bath.
 >
 > It's only a sample, and you can change anything on it. I could stop in on Lowell Street and show you, or do a quick call. I can work with whatever budget you've got.
 >
@@ -842,7 +842,7 @@ Each one is about that place and the front page you made them, and it starts fro
 **Subject:** MG Fitness, from our call
 > Hi [owner's name],
 >
-> Sean Joudrie here, we just talked about the gym's website. I'm a Wakefield resident and I design them.
+> Sean Joudrie here, we just talked about the gym's website. I'm a Wakefield resident and I design websites.
 >
 > I put a front page together for MG already. A big arm curls a dumbbell on a bench that says MG Fitness, and the muscle blows up like a balloon. The red stars came from your logo. There's a spot for your class schedule too.
 >
@@ -859,7 +859,7 @@ Each one is about that place and the front page you made them, and it starts fro
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/mg-fitness/).
 > Here it is: https://joudrie.github.io/mg-fitness/
 >
-> Tap the arm and it flexes hard enough to rip the sleeve. It's a sketch, so the join button doesn't go anywhere yet. What hours should I put on it?
+> Tap the arm and it flexes hard enough to rip the sleeve. It's a sketch, so the join button doesn't go anywhere yet. I found 5am to 10pm for your weekday hours. Is that right?
 >
 > Sean
 > (781) 281-9615
@@ -1141,7 +1141,7 @@ Each one is about that place and the front page you made them, and it starts fro
 >
 > Thanks for picking up. It's Sean Joudrie, the Wakefield resident who designs websites.
 >
-> The front page I made for Leone's starts with a big shaggy ball of hair. The clippers run over it, and there's a barber pole hiding underneath. Book a cut goes to the booking page you already use, so that part stays the same.
+> The front page I made for Leone's starts with a big shaggy ball of hair. The clippers run over it, and there's a barber pole hiding underneath. Book a cut goes to the booking page you already use.
 >
 > Fair warning, it's a sample, and the shop photos on it are from 2016. I can come by Greenwood and show you between haircuts, or email it if you want. And don't worry about the budget, I'm flexible.
 >
@@ -1168,7 +1168,7 @@ Each one is about that place and the front page you made them, and it starts fro
 >
 > We just got off the phone, this is Sean Joudrie. I'm a Wakefield resident and I make websites.
 >
-> You know the cobbler doll in your shop window? I turned him into a wind-up toy, with a big key on the side, and put him on a front page for you. He hammers on a heel, fixes a zipper and saves a worn-out boot.
+> The cobbler doll in your shop window is on a front page I made for you. I turned him into a wind-up toy, with a big key on the side. He hammers on a heel, fixes a zipper and saves a worn-out boot.
 >
 > He's a sketch for now, and so is the page. I can walk in and show you, or just ask and I'll send it. Same with the budget, tell me what's comfortable and I'll work with that.
 >

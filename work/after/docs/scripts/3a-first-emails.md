@@ -390,7 +390,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/fringe-on-main/).
 > Here it is: https://joudrie.github.io/fringe-on-main/
 >
-> Give the fringe a spin, then keep scrolling until the box opens. It's a sketch, so Shop online doesn't go anywhere yet, and nobody can buy anything from it. Would you want people to order online, or would you rather they come in?
+> Give the fringe a spin, then keep scrolling until the box opens. It's a sketch, so Shop online doesn't go anywhere yet, and nobody can buy anything from it. Do you want to sell online at all, or do you like people coming in?
 >
 > Sean
 > (781) 281-9615
@@ -518,7 +518,7 @@ Only if they gave you their number and said yes to a text.
 >
 > The pumpkin with the towel on its head and the pink face mask is great.
 >
-> I'm Sean Joudrie, a Wakefield resident, and I make websites for a living. Your booking page was the only one I could find for Glow Theory, so I made you a front page to go with the pumpkin. It's a sleepy little sun getting a facial. It gets a mask and cucumbers, and by the time you've scrolled through, the night has turned into morning. Your prices are on there too, from the express facial down to a lip wax.
+> I'm Sean Joudrie, a Wakefield resident, and I make websites for a living. Your booking page was the only thing I could find for Glow Theory, so I made you a front page to go with the pumpkin. It's a sleepy little sun getting a facial. It gets a mask and cucumbers, and by the time you've scrolled through, the night has turned into morning. Your prices are on there too, from the express facial down to a lip wax.
 >
 > It's just a sketch to see what you think. I could call you, or stop by suite 3 and show you. If you end up wanting it, we'll find something that fits your budget.
 >
@@ -592,7 +592,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/mirrored-image/).
 > Here it is: https://joudrie.github.io/mirrored-image/
 >
-> Give the mirror a spin first, then scroll down to see your services. It's only a sketch, so most of the buttons don't go anywhere yet. Do people ask you more about color or about cuts? I'd put that one first.
+> Give the mirror a spin first, then scroll down to see your services. It's only a sketch, so most of the buttons don't go anywhere yet. Do people ask you more about color or about cuts?
 >
 > Sean
 > (781) 281-9615
@@ -606,7 +606,7 @@ Only if they gave you their number and said yes to a text.
 >
 > You know the jar of blue stuff the combs sit in? I made you a front page where it's a fish tank. The combs and scissors swim around, and if you tap the glass they all take off.
 >
-> I should back up. My name is Sean Joudrie, I'm a Wakefield resident, and making websites is what I do. I was looking up the barber shop next to Carousel Variety and all I could find was your Facebook page. If you do have a website and I missed it, tell me.
+> Anyway, hi. My name is Sean Joudrie, I'm a Wakefield resident, and making websites is what I do. I was looking for a website for the shop and all I could find was your Facebook page. If you do have one and I missed it, tell me.
 >
 > It's only a sample, with your name, your hours, and a button to ask for a time. I could swing by Water Street and show you, or call when the chair's empty. Whatever you'd want to spend, we can work with it.
 >
@@ -632,7 +632,7 @@ Only if they gave you their number and said yes to a text.
 **Subject:** Fred's Franks website says Account Suspended
 > Hi there,
 >
-> I went to look up what's on a Shnurble, and the Fred's Franks website just says "Account Suspended." Sometimes that's only a bill that didn't go through, so I figured I'd say something.
+> I went to look up what's on a Shnurble, and the Fred's Franks website just says "Account Suspended." It might be a quick fix, so I figured I'd say something.
 >
 > I'm Sean Joudrie, a Wakefield resident, and I design websites, so I made you a sample front page while I was at it. There's a big hot dog on it that gets its toppings as you scroll, and you can tap to load it up. Your menu's on there too, copied from a photo of your board, with the Shnurble first. One button is for checking if the truck is out today.
 >
@@ -660,7 +660,7 @@ Only if they gave you their number and said yes to a text.
 **Subject:** The Cat's Pajamas Inn website
 > Hi Patty,
 >
-> Cats only, music playing around the clock, and birds out the window. I read your whole website and it sounds better than most of my vacations. But on a phone the words come out really tiny.
+> Cats only, music playing around the clock, and birds out the window. I read your whole website and it sounds better than most of my vacations. But it's pretty hard to read on a phone.
 >
 > I'm Sean Joudrie, a Wakefield resident, and I design websites for a living. I already made you a sample front page. A gray tabby in striped pajamas checks in with a suitcase, gets tucked in, and wakes up to the birds. Your logo, your rates and your photo of the cat room are on it too, nice and big.
 >
@@ -746,7 +746,7 @@ Only if they gave you their number and said yes to a text.
 **Subject:** Your firm's website on a phone
 > Hi Steven,
 >
-> 1928 is a long time to keep a law office going. I was reading on your website about how it started as Viola and Singer. On a phone, though, the print comes up so small you have to zoom in to read it.
+> 1928 is a long time to keep a law office going. I was reading on your website about how it started as Viola and Singer. On a phone, though, I had a hard time reading it.
 >
 > I'm a Wakefield resident named Sean Joudrie, and I design websites. I already made a sample front page for the firm. It opens on an old red typewriter with your name on it, typing one letter at a time. Further down, a will folds into an envelope and gets a wax seal, and then there's a plain list of what you do.
 >
@@ -792,7 +792,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/curley-curley-monahan/).
 > Here it is: https://joudrie.github.io/curley-curley-monahan/
 >
-> Scroll and the pages turn. Tap the book and it snaps shut and springs back open. It's a sketch, so most of the buttons don't go anywhere yet. Do more people call you about houses or about wills? I'd put that one first.
+> Scroll and the pages turn. Tap the book and it snaps shut and springs back open. It's a sketch, so most of the buttons don't go anywhere yet. Should houses or wills come first?
 >
 > Sean
 > (781) 281-9615
@@ -827,6 +827,7 @@ Only if they gave you their number and said yes to a text.
 > (781) 281-9615
 
 ## Skin Glow Esthetics
+**Know first:** The newest review is about a year old and the name may have changed. Ask if they're still open and still called Skin Glow.
 **Address checked:** on their own Facebook page, December 24.
 **To:** skinglowestheticsspa@gmail.com
 **Subject:** A front page for Skin Glow
@@ -973,7 +974,7 @@ Only if they gave you their number and said yes to a text.
 **Subject:** CSS Architects website on a phone
 > Hi Kaja,
 >
-> I was looking at the CSS Architects website on my phone and the words come up really tiny. You have to zoom in to read about any of the projects, which is a shame, because you've been at this since 1980.
+> I was looking at the CSS Architects website on my phone, and I couldn't read about any of the projects without pinching the screen. That's a shame, because you've been at this since 1980.
 >
 > I'm Sean Joudrie, a Wakefield resident, and I design websites for a living. I've already made a sample front page for you. The three blue blocks from your logo are stacked up on it, and as you scroll they turn into little buildings: a public works garage, a brick front, a clock tower. Your own projects are underneath, like Capen Court.
 >
@@ -1000,7 +1001,7 @@ Only if they gave you their number and said yes to a text.
 **Subject:** Your old website doesn't load
 > Hi Steven,
 >
-> I tried to pull up the Vinci Electrical website and it doesn't load anymore. I didn't know if you let it go or if nobody had told you. Is there a newer one?
+> I tried to pull up the Vinci Electrical website and it doesn't load anymore. Is there a newer one?
 >
 > My name's Sean Joudrie, I'm a Wakefield resident, pretty much my whole life, and I design websites. I already made you a front page, and with the name Vinci it had to be one of Leonardo's flying machines. It's got canvas wings, wooden gears and light bulbs all over it. When you scroll, it lowers a little house down on ropes and wires it up.
 >
