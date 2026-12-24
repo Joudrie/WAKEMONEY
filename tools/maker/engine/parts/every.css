@@ -89,4 +89,8 @@ main>.speaks{border-bottom:1px solid var(--line)}
 .q-area,.q-far{display:block;margin-top:6px;font-size:1rem;line-height:1.35}.q-far{font-weight:600}.q-far:empty{display:none}
 /* what an answer means for them, under the choices */
 .q-then>div:not([hidden]){display:grid;justify-items:start;gap:10px;margin-top:12px;font-weight:600}.q-then p{margin:0}
+/* clean leaves name and number out of the form at the top on a phone: one that has to be filled in stays */
+@media(max-width:899px){[data-style=clean] .hero .b-reach{display:block}
+/* and its row of choices slides, which cut the question over it in half: the question is a line of the grid */
+[data-style=clean] .hero .quote .b-what{display:grid;grid-auto-flow:column;justify-content:start;row-gap:8px}[data-style=clean] .hero .quote .b-what>legend{float:left;grid-area:1/1;width:0;margin:0;white-space:nowrap}[data-style=clean] .hero .quote .b-what>:not(legend){grid-row:2}}
 .q-before{margin:0 0 18px;font-weight:600}.s-num{margin:0 0 12px}.s-num label{display:block;margin-bottom:6px;font-weight:600}.sendit .s-warn{margin:0 0 10px;font-weight:600}.sendit p:has(>.s-form){margin:16px 0 20px}.s-to b,.v-mail a{font-variant-numeric:normal}

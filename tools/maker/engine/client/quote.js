@@ -1,5 +1,5 @@
 // Asking for a price, or to be called back: writes the message from the answers. A price form keeps them if somebody comes back later, a plain one keeps nothing.
-import { finish, keep, carry, realPhone, realMail } from './send.js';
+import { finish, slides, keep, carry, realPhone, realMail } from './send.js';
 import { now, add, date, dayHours } from './when.js';
 import trial from './try.js';
 export const words = v => [`Hi${v.name ? `, this is ${v.name}` : ''}. ${v.first || v.price || 'Can I get a price?'}`, v.what && `${v.first ? 'It’s about' : 'For'}: ${v.what}`, ...v.a.filter(([, a]) => a).map(([q, a]) => `${q} ${a}`), v.phone && `My number: ${v.phone}`, v.reach && `My ${/@/.test(v.reach) ? 'email' : 'number'}: ${v.reach}`, v.note && `Message: ${v.note}`, v.photos && 'Photos are with this message.'].filter(Boolean).join('\n');
@@ -18,7 +18,7 @@ export default (el, _, t) => {
   // never behind the bar at the bottom of a phone
   const reveal = e => { const bar = $$('.dock.on,.tbar.on').find(x => x.getClientRects().length), b = e.getBoundingClientRect(), end = bar ? bar.getBoundingClientRect().top : innerHeight; if (b.height && (b.bottom > end - 8 || b.top < 0)) scrollBy({ top: b.top < 0 ? b.top - 90 : Math.min(b.bottom - end + 20, b.top - 90), behavior: t.still ? 'instant' : 'smooth' }); };
   // an answer that needs something else first: the words for it, right under it
-  const H = $$('.q-then [data-if]', f), then = show => H.forEach(e => { const on = e.closest('fieldset').querySelector('input:checked')?.value == e.dataset.if; if (e.hidden == !on) return; e.hidden = !on; if (on && show) reveal(e); }); if (H.length) { f.addEventListener('change', () => then(1)); then(); }
+  const H = $$('.q-then [data-if]', f), at = new Map(H.map(e => [e, e.closest('fieldset')])), then = show => H.forEach(e => { const on = at.get(e).querySelector('input:checked')?.value == e.dataset.if; if (e.hidden == !on) return; e.hidden = !on; if (on && show) reveal(e); }); if (H.length) { f.addEventListener('change', () => then(1)); then(); for (const s of new Set(at.values())) if (slides(s)) s.after($('.q-then', s)); }
   // something they don't take: say so and stop, there's nothing left to fill in or send
   const stop = () => { const r = what(), off = !!r?.hasAttribute('data-no'), was = off ? r.value : ''; if (no.dataset.was === was) return; no.dataset.was = was; no.textContent = ''; if (off) { const b = document.createElement('b'); b.textContent = no.dataset.sorry; no.append(b, r.dataset.no || no.dataset.say); } for (const c of f.children) if (c != kinds && c != again) c.hidden = off; if (off) reveal(no); };
   if (no) { f.addEventListener('change', stop); stop(); }

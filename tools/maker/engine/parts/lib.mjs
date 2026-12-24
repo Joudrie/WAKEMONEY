@@ -10,7 +10,7 @@ export const groups = (site, { only, max } = {}) => {
   if (names) for (const n of names) if (!L.some(g => g.name == n)) throw Error(`list: there is no group called “${n}”. There is: ${L.map(g => g.name).join(', ')}.`);
   const some = g => { const w = by?.[g.name], n = +w || max || 1e9; return !Array.isArray(w) ? g.items.length < n + 2 ? g.items : g.items.slice(0, n) : w.map(n => { const x = g.items.find(x => x.name == n); if (!x) throw Error(`list: there is no “${n}” in ${g.name}. There is: ${g.items.map(x => x.name).join(', ')}.`); return x; }); };
   const R = L.filter(g => (!names || names.includes(g.name)) && (g.items.length || g.note)).map(g => { const items = some(g); return { ...g, items, cut: g.items.length - items.length }; }).filter(g => g.items.length || (!max && g.note)); if (names || !max) return R;
-  let n = 0; return R.filter((g, i) => { const fits = !i || n + g.items.length <= max * 2; n = fits ? n + g.items.length : 1e9; return fits; });
+  let n = 0; return R.filter((g, i) => { const k = Math.min(g.items.length, max), fits = !i || n + k <= max * 2; n = fits ? n + k : 1e9; return fits; });
 };
 // One headline: a section that would say the page's title again has none. prep: once, or once(site, o, h) inside a prep
 const said = s => [].concat(s || []).join(' ').replace(/\s+/g, ' ').trim().toLowerCase();
