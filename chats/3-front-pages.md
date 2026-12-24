@@ -18,7 +18,7 @@ Clone the public repo `joudrie/joudrie.github.io` next to this one, then `bash t
 3. **A second agent looks at it as the owner.** Boring, unclear or cheap goes back.
 4. **Tests** at 0 bad, then the preview pictures and the 10 second clip.
 
-Save `preview.jpg`, `look.webp` and `clip.mp4` in `work/fronts/<slug>/`, plus `work/fronts/cards.json` with what the Leads card needs. The first chat puts them online.
+Save `preview.jpg`, `look.webp` and `clip.mp4` in `work/fronts/<slug>/`, plus `work/fronts/cards.json` with what the Leads card needs. The command chat puts them online.
 
 20 great ones beat 40 okay ones.
 

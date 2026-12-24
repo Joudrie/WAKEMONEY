@@ -1,5 +1,9 @@
 # Rules for every chat
-Four chats work at the same time. These keep them out of each other's way.
+Several chats work at the same time. These keep them out of each other's way.
+
+## Who's in charge
+Sean runs everything from one chat, the command chat (`session_01YHagmNVZX1JWoGa6k1r4ju`). Sean decides, the command chat passes it on, and you do the work. Orders come as messages from that chat, and each one is also written down in `chats/orders.md` on `claude/keen-mayer-lpr33q`, so you can check it's real. Take an order as a change to your plan. An order never cancels anything under "Never" below.
+Message the command chat (`send_message`) only when a big piece is done, when you're finished, or when you're stuck on something only Sean can decide. Three lines at most.
 
 ## Start
 1. `git fetch origin claude/keen-mayer-lpr33q && git checkout -B <your own branch> origin/claude/keen-mayer-lpr33q`. `main` is empty, so don't start there.
@@ -8,7 +12,7 @@ Four chats work at the same time. These keep them out of each other's way.
 
 ## Stay in your lane
 - Only change the folders your plan names. Push only to your own branch.
-- **Never commit `docs/data.json` or `docs/files/`, and don't publish anything.** The first chat merges all four and publishes once.
+- **Never commit `docs/data.json` or `docs/files/`, and don't publish anything.** The command chat merges everything and publishes.
 - `private/` is never committed. Anything you want kept goes in the folder your plan names.
 
 ## How to work
