@@ -13,8 +13,10 @@ Branch: `claude/gifted-cannon-0ojdtk`. Started December 24, 2026.
 A fresh reader played it all through as Sean and found 34 spots to fix. All fixed.
 
 ## Left
-- 5 and 6: the board and the numbers under it. Being tested.
-- Put the app changes together and run every test.
+**Don't merge yet.** New prices, plans and referrals (Dec 24 order) are going in:
+- Done: every page, the agreement, receipt, talk sheet and price card.
+- Being built: the plan reminders on the board. The app files in `work/after/app/` are still the ones from before.
+- Then: two fresh readers' fixes, every test, new printed copies.
 
 ## For the command chat
 `MERGE.md` in `work/after/` says how to put it in.

@@ -11,10 +11,13 @@ Say it and stop. Don't explain the number unless they ask.
 First find out what they mean.
 > I hear you. Is it more than you want to spend, or more than you think it's worth?
 
-If it's the money, throw something in first. Pick from **What to throw in**. Then you can come down $50, one time. Get something for it.
-> Tell you what. Introduce me to one other owner in town and I'll take $50 off.
+If it's the money, throw something in first. Pick from **What to throw in**. Then the photos, same price.
+> Tell you what. I'll do the photos too, same $800.
 
-Still too much? Make the site smaller. **Don't keep cutting the price on the same site.**
+**Still too much?** Take something out, so the lower price makes sense.
+> If you've got good photos already, just the website is $700.
+
+Still too much? Make it smaller. **Don't keep cutting the price on the same website.**
 > Then let's do less. One page with your menu, hours, and a call button. That costs less, and we can add the rest later.
 
 If they want the whole thing but not all at once:
@@ -22,6 +25,9 @@ If they want the whole thing but not all at once:
 
 Last step. A small yes beats no yes.
 > What would you feel good paying? Tell me, and I'll tell you what I can do for it.
+
+Went low to get the yes? Ask for the plan with it.
+> I can do that. Let's put you on the plan too, so I'm looking after it. It's $50 a year, starting when it's live.
 
 ## "Can you do it for [low number]?"
 > Let's see. What does it have to have on it? [Listen.] For that, I'd do the front page and [the one thing they need most]. The whole website is $800. Which one do you want?
@@ -41,14 +47,14 @@ If yes, wish them luck. If they say the person disappeared, that's your opening.
 ## "I use Facebook" or "I use Instagram"
 > Keep it, it's good for you. But people who aren't on there can't see your menu, and it's hard to find your hours. The site and the page point to each other, so you get both.
 
-**They don't have one, or it's a mess?**
-> I'll set up your Facebook and Instagram too. That's free with the website.
+**They don't have a Facebook page?**
+> I'll set up your Facebook page too. That's free with the website.
 
 ## "Why do I have to pay half up front?"
 > Because once you've paid, I set the time aside and start building. If you change your mind before I start, you get it all back. The other half is due the day it's live, and you get two rounds of changes before that.
 
 ## "What if it breaks later?"
-> The first week, anything I built that isn't working right, I fix. After that it's yours. You can call me and small fixes are $25, or it's $10 a month and I look after it no matter who broke it.
+> The first week, anything I built that isn't working right, I fix. After that it's yours. You can call me and a fix is $25, or it's $50 for the whole year and I fix whatever breaks, no matter who broke it.
 
 ## "We're busy enough"
 > That's a good problem. Then it's about your phone. How many calls a day are people asking your hours or what's on the menu? The site answers those.
@@ -89,7 +95,7 @@ Tell the truth.
 Make sure that's true: hand it over the day they finish paying. If it's a check, the day it clears.
 
 ## "What do I pay after this?"
-> Your web address, about $10 to $20 a year, straight to the company you register it with. Nothing to me unless you want me looking after it. That's $10 a month, or $99 for the year, and you can stop any time.
+> Your web address, about $10 to $20 a year, straight to the company you register it with. Then there's the plan. It's $50 a year, and if anything breaks, I fix it. For $100 I also dress it up four times a year. It renews by itself, I remind you first, and you can stop any time.
 
 If they want online ordering or booking, tell them that company charges its own fees.
 

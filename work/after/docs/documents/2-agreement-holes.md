@@ -25,10 +25,10 @@ These only make it clearer. The deal is the same.
 - **Number 4:** the 60 days start when you have their money **and** everything you need. Before, it didn't say when they start.
 - **Number 5:** if somebody says a photo, name or logo isn't theirs, you take it down until they sort it out.
 - **Number 6:** a round is one list, sent together. After two, changes are extra.
-- **Number 9:** a website only goes offline over the price of the website. Never over a $25 fix or a month of upkeep.
+- **Number 9:** a website only goes offline over the price of the website. Never over a $25 fix or a plan. It comes down 30 days after it went live if the second half isn't paid, unless you both agreed on a later day.
 - **Number 11:** half the price covers the time you set aside, so nobody can ask you to count hours.
 - **Number 12:** until it's paid, any copy of it is yours too.
-- **Number 14:** the upkeep year starts the day it goes live. Monthly stops when they text you.
+- **Number 14, and the front:** the plan. It's right under the price, it says it renews by itself and how to stop it, and they put their initials next to it.
 - **Number 17:** you don't promise it meets every law for their business.
 - **Number 18:** it's for a business, not for personal use. You can show it as your work even after it's theirs.
 - **The front:** a line for the legal name, address, cell and email, a date, a spot for initials by what's left to pay, and "First look **around**" and not "by."
@@ -52,8 +52,8 @@ These only make it clearer. The deal is the same.
 > Happy to. That's not on our list, so it'd be [price]. Want it now, or after we're live?
 - **They're six weeks late with the photos, then say you're late.** Number 4 covers it. Tell them what you're waiting on.
 > I still need [the photos and prices]. The clock starts when I have the last one. Want me to come take the photos? It's $100.
-- **Upkeep turns into a change every day.** It's one small change a month.
-> Your one for this month is done. The next ones are $25 each, or I can do it in [month].
+- **The plan turns into a change every day.** Fix-it is for things that break, not new things.
+> That one's a change, not a fix, so it's $25. Want me to do it?
 
 ## "I never agreed to that"
 - **"That's not my signature."** Their own words with the price in them are your best proof. Email them the agreement, then text this:
@@ -66,7 +66,7 @@ Then text back "Agreed. Sean Joudrie" and take a picture of the whole chat.
 
 ## "I sold the place"
 - **Money still owed.** That's new rule 2. It's another reason to get the second half the day it goes live.
-- **They already paid.** Then it's theirs to sell. Be nice to the new owner, they might want upkeep.
+- **They already paid.** Then it's theirs to sell. Be nice to the new owner, they might want the plan.
 - **Two partners fight over it.** Don't change anything until both text you the same answer.
 - **The owner gets sick or dies.** Call or stop by before you use the 14 days, the 30 days or take anything offline. Stop the clock.
 - **You get sick.** If you can't finish it, they get everything back. So don't spend the first half until they've seen the finished website.
@@ -90,11 +90,28 @@ Then text back "Agreed. Sean Joudrie" and take a picture of the whole chat.
 7. Give money back the same way they paid it, after it clears.
 8. When Cam starts helping, Cam signs one line: "Anything I make for Sean's customers belongs to Sean."
 
+## The plan that renews by itself
+Massachusetts has [a rule for these](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-05), since March 2025. It's [written for people buying for themselves](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-01), not businesses. **We follow it anyway.** A lot of our owners are one person, and it's just fair.
+
+**What it wants, and where we do it**
+- **Before they sign, in writing:** that they'll be charged, that it repeats, and how to stop. It's on the front, in bold, right by their initials
+- **Stopping has to be as easy as starting.** A text, an email, a call, or tell you in person
+- **A year:** a written reminder 5 to 30 days before their last day to stop. It has to say how much, for what, the day it renews, the last day to stop, and how. The words are in **Reminders**, and the board tells you when
+- **A month:** every bill has to say how much and how to stop. It goes in the note on the PayPal invoice
+- **They pick** if reminders come by text or email. Ask them, don't guess
+
+**What could go wrong**
+- **You forget the reminder.** Then it doesn't renew by itself. Ask first. The agreement says so too
+- **They say they never agreed to a plan.** That's what the initials are for. Signing by text? They have to text back the plan too, not only the price
+- **"First month free."** Don't offer that. A free start that turns into a bill has [extra rules](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-05), like the exact dates in writing before they sign, and we don't know the day it goes live yet. So the plan starts, and gets paid, the day it's live
+- **A free year for sending a friend** ends by itself if they had no plan. It never turns into a bill
+- **You raise the price.** Tell them in writing at least 30 days before
+
 ## What Massachusetts says
 - **A text or an email can count as a signature.** [The law](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter110G/Section7)
 - **Small claims court** goes up to [$7,000](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleI/Chapter218/Section21). It costs [$40 to $150](https://www.mass.gov/info-details/boston-municipal-court-and-district-court-filing-fees) to file and you don't need a lawyer. Yours is [Malden District Court](https://www.mass.gov/locations/malden-district-court), which is in Medford. You have [six years](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleV/Chapter260/Section2).
 - **You need their legal name and mailing address** to win there, so get both on the agreement.
-- **Playing dirty costs double or triple.** [That law](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter93A/Section11) covers businesses too. It's why you only take a site offline for the website price, after two reminders and 30 days.
+- **Playing dirty costs double or triple.** [That law](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter93A/Section11) covers businesses too. It's why you only take a site offline for the website price, after two reminders and 30 days live.
 - **The three days to cancel** is only for [personal things](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter93/Section48), not for a business. Somebody wants a wedding or family website? Don't use this agreement for it.
 - **The $25 to turn it back on** is very likely fine, because it's for your time. Never call it a late fee, and never let it grow.
 - **Your name.** "Sean Joudrie" alone, nothing to file. "Sites by Sean Joudrie" most likely needs a [certificate from the town clerk](https://www.wakefieldma.gov/463/Business-Certificate-FAQs), $60 for four years. One call settles it.
@@ -107,6 +124,7 @@ An hour is plenty. In this order:
 3. **"The most I could owe you is what you paid"** (17). You don't have a company, so it's your own money. Should they cover you if a photo they gave you wasn't theirs?
 4. **14 quiet days counts as a yes, and then no refunds** (6 and 11). Fair enough to hold up?
 5. **Who owes you if it's an LLC, or the place is sold** (18).
+6. **The plan that renews by itself** (14 and the front). Is it clear enough?
 
 **Where to go**
 - [Boston Bar referral](https://bostonbar.org/lawyer-referral/). They say the first half hour is $25 at most. Start here.
@@ -118,7 +136,7 @@ The agreement already covers them.
 - They change their mind the night before you start. They get everything back.
 - They pay $20 here and there. It has to be a day and an amount you both agreed to.
 - "It didn't bring me any customers." You never promised that.
-- They break it themselves. It's $25, unless they have upkeep.
+- They break it themselves. It's $25, unless they have a plan.
 - They say you promised more out loud. Only what's written counts.
 - They leave a bad review. Don't try to stop it with a rule. [That's not allowed.](https://www.law.cornell.edu/uscode/text/15/45b)
 

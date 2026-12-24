@@ -64,7 +64,7 @@ If they ask how many sites you've made, tell them you're just getting started an
 >
 > I came across the [business name] Facebook page and [one nice thing people say]. I couldn't find a website for you guys though.
 >
-> I design websites for a living, so when I noticed this, I figured I should probably reach out. I'd be happy to put together a quick little sketch of what I'd do, free, just so you can see it. I can give you a hand with Facebook, Instagram or your Google page too, if that's more what you need.
+> I design websites for a living, so when I noticed this, I figured I should probably reach out. I'd be happy to put together a quick little sketch of what I'd do, free, just so you can see it. I can give you a hand with your Facebook or Google page too, if that's more what you need.
 >
 > I don't want to send you any links, I know how annoying that is. If you're interested, we can do a quick call, or I can stop by and show you. Whatever your budget is, we can make something work.
 >
@@ -101,6 +101,8 @@ If they ask how many sites you've made, tell them you're just getting started an
 > You said you wanted [the change they asked for], so I put that in.
 >
 > The full site is $800, one time. That covers [list the parts]. It's half to start and half when it's live. Take $25 off for cash or check, and $25 off if you pay it all up front. Paid in full goes to the front of the line. I can have something to show you around [day].
+>
+> If you want me looking after it once it's live, that's $50 a year. If anything breaks, I fix it.
 >
 > Want me to go ahead?
 >

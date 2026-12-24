@@ -71,7 +71,8 @@ A dead website can also mean the business is gone. I looked up 60 of them, and a
 ## How we get to $1,000
 - Every website is $800. Paid in full with both discounts is $750. Half down in cash is $388.
 - **One paid in full plus one half down is $1,138.** Three yeses with half down is $1,164.
-- With the $50 off, it's $700 paid in full and $363 half down. That's $1,063 from two yeses.
+- Just the website for $700 is $338 half down in cash.
+- **A plan on every one adds up.** 100 websites on $5 a month is $500 a month, every month.
 - My guess is 1 in 10 says yes to a free sample, and 1 in 3 of those buys. That's **60 to 90 places**, so 3 to 5 days at 20 a day.
 - After 20 places, put your real numbers in **Documents, Money prompt** and it redoes the math.
 

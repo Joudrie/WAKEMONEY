@@ -53,7 +53,7 @@ Don't agree to a number by text. Get the visit first.
 > No catch. It's easier to show you than explain it. If you want the whole website, that part costs money, and you'd know the price first. If you don't, you don't owe me a thing.
 
 ### "Is there a monthly fee?"
-> Not from me, unless you want me to look after it. That's $10 a month, or $99 for the year, and you can stop any time. You'd also pay for your web address, about $10 to $20 a year, straight to the company you get it from.
+> You don't need one. If you want me looking after it, it's $5 a month or $50 for the year, and if anything breaks, I fix it. You can stop any time. You'd also pay for your web address, about $10 to $20 a year, straight to the company you get it from.
 
 ## They already have something
 ### "We already have a website"

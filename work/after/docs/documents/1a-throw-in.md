@@ -1,26 +1,33 @@
 # What to throw in
 Small extras that are quick for us and feel big to them. The point is to make the sale, so be generous with these.
 
+**Already free with every website:** a Facebook page, if they want one. Say so.
+
 ## When to offer them
 1. **They want custom things.** The first two cost extra, at the prices in **Plans and extras**. After that, start throwing the small ones in.
 > Those two I'd have to charge for. The rest, I'll just throw in.
 2. **They're stuck on the price.** Do this before you take any money off. Pick two or three that fit them.
-> Tell you what. If we do it today, I'll also [clean up your Google listing] and [make you a sign with a scan code for the counter], no charge.
+> Tell you what. If we do it today, I'll also [make you a sign with a scan code for the counter] and [write your About page], no charge.
 3. **The day it goes live.** Save one and don't mention it before. It's a nice surprise, right before you ask for a review.
 > I also made you [the extra]. No charge, I thought you'd like it.
 
 **Write what you promised** in the agreement, under "What I'm making." If it isn't in there, they can't be sure they'll get it, and you might forget.
 
+## The big one, to close the deal
+Pick **one** of these when they're almost there. They have a real price, so say it.
+- **Fix up their Google listing.** It's $50 on its own. Hours, photos, the website button, a few words about them. Do it together on their phone, because it's their login. [Google says](https://support.google.com/business/answer/10515606) people are 70% more likely to visit a place with a complete one
+- **One seasonal look.** It's $25 on its own
+- **The photos.** That's the $800 package, website and photos
+> If we do it today, I'll fix up your Google listing too. That's $50 on its own.
+
 ## Good for anybody
-- **Clean up their Google listing.** Hours, photos, the website button, a few words about them. Do it together on their phone, because it's their login. [Google says](https://support.google.com/business/answer/10515606) people are 70% more likely to visit a place with a complete one
 - **A sign with a scan code** for the counter, the door or the truck. It opens their website. You make it, they print it
 - **"Open now" at the top.** It changes by itself with their hours
-- **A holiday note.** One line at the top, like "Closed Jan 1." Once, while you're building it. After that it's $25, or part of upkeep
+- **A holiday note.** One line at the top, like "Closed Jan 1." Once, while you're building it. After that it's $25
 - **A little picture of their logo** in the browser tab, and on the phone if somebody saves the website
 - **A nice preview when somebody texts the link.** Their name and photo come up, not a blank box
 - **An "About us" written for them.** Ask two questions and write three sentences
 - **Their old photos cleaned up.** Straightened, brighter, cropped the same
-- **A Facebook or Instagram page,** if they don't have one
 - **A line that says they're hiring,** with the phone number
 
 ## Good for certain places
@@ -35,10 +42,10 @@ Small extras that are quick for us and feel big to them. The point is to make th
 
 ## Don't throw these in
 They take real time, or they already have a price.
-- Photos, a flyer, a holiday look, a new page
-- Anything that moves, or a 3D piece
+- A new page, an animation, a month of posts
+- Anything in 3D
 - Setting up online ordering or booking from scratch
-- A year of upkeep. The $60 deal is already the good one
+- **A plan.** That's the money that keeps coming in. A free year is only for sending a friend
 - More than two rounds of changes
 
 If they push for one of these, trade it. Drop something else, or have them introduce you to another owner.

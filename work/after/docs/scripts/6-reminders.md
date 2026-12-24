@@ -79,7 +79,7 @@ Paid it all already? Leave out the last part.
 Sitting with them? You don't need this one or the next one. Get the money before you leave.
 
 ## Second half due
-It's due the day it's live, unless you agreed on more time. **Gave them more time or a new day? Put that day on the board,** because everything below counts from the day it was due.
+It's due the day it's live, unless you agreed on more time. **Gave them more time or a new day? Put that day on the board,** because the reminders count from it. **It comes down 30 days after it went live,** unless you both agreed on a later day.
 
 **The day it's live**
 > You're live at [their web address]! The other [half] is due today. You can pay here: [pay link]. Once that's in, I'll put everything in your name.
@@ -97,10 +97,10 @@ It's due the day it's live, unless you agreed on more time. **Gave them more tim
 > Hey [owner's name], the other [half] was due [day]: [pay link]. If money's tight, tell me a day and an amount that works.
 
 **Three weeks late**
-> Hey [owner's name], I still need the other [half] for the website. If we don't set a new day by [30 days after it was due], I'll have to take it offline, and I really don't want to. Call me and we'll work something out.
+> Hey [owner's name], I still need the other [half] for the website. If we don't set a new day by [30 days after it went live], I'll have to take it offline, and I really don't want to. Call me and we'll work something out.
 
 **30 days, no payment and no new day**
-> Hey [owner's name], I took the website offline today. It's been 30 days since the payment was due and we didn't set a new day. That's number 9 in our agreement. Nothing's deleted. Once you're caught up, plus the $25 restart fee, I'll have it back up within 3 days. Call me and we'll sort it out.
+> Hey [owner's name], I took the website offline today. It's been 30 days since it went live, the other [half] isn't paid, and we didn't set a new day. That's number 9 in our agreement. Nothing's deleted. Once you're caught up, plus the $25 restart fee, I'll have it back up within 3 days. Call me and we'll sort it out.
 
 Before that last one, send at least two reminders and save them. The steps are in **When they say yes**, part 6.
 
@@ -119,7 +119,7 @@ The board doesn't count these, so put each day in your calendar.
 **A week late on one**
 > Hey [owner's name], the [amount] for [month] was due [day]. If money's tight, tell me a day and an amount that works.
 
-Two reminders, then the same 30 days as everybody.
+Two reminders, then it can come down 30 days after that payment was due.
 
 ## They want their money back
 Call first if you can. It's number 11 in the agreement.
@@ -135,11 +135,11 @@ Call first if you can. It's number 11 in the agreement.
 ## Hand it over
 The day they finish paying. If it's a check, the day it clears.
 
-**They have upkeep**
-> It's all yours! The website, the files, the web address and the account are in your name. I'm looking after it until [a year after it went live], so if anything breaks or you need a small change, just text me.
+**They have a plan**
+> It's all yours! The website, the files, the web address and the account are in your name. You're on [plan], so if anything breaks, just text me.
 
-**No upkeep**
-> It's all yours! The website, the files, the web address and the account are in your name. If something I built isn't working right before [7 days after it went live], tell me and I'll fix it. After that a small fix or change is $25, or it's $10 a month and I look after it no matter who breaks it.
+**No plan**
+> It's all yours! The website, the files, the web address and the account are in your name. If something I built isn't working right before [7 days after it went live], tell me and I'll fix it. After that a fix is $25, or it's $50 for the whole year and I fix whatever breaks, no matter who broke it.
 
 ## Ask for a review
 Send it the day they've paid in full. **Set up your free Google profile before your first yes,** to get the link. The steps are in **Instructions**, then **Where to go next**.
@@ -155,56 +155,88 @@ Send it the day they've paid in full. **Set up your free Google profile before y
 A few days after the review text.
 
 **A few days later**
-> Hey [owner's name], do you know anybody else who needs a website? They get $50 off, and I give you $50 cash the day they pay.
+> Hey [owner's name], do you know anybody else who needs a website? If they get one, you get a free year of the Fix-it plan. If anything breaks, I fix it, no charge.
 
-**They give you a name?** Ask if you can say they sent you. Bring them the $50 the day the friend pays. It's never for a review.
+**They give you a name?** Ask if you can say they sent you. The free year starts when the friend has **paid in full.** It's never for a review.
 
 **The friend paid**
-> Hey [owner's name], [friend's name] paid for their website, so I owe you $50. When can I drop it off?
+> Hey [owner's name], [friend's name] paid for their website, so your free year is on! It runs through [renew day]. Thanks for sending them.
+
+On **The board**, open them and tap **A friend they sent paid.** Already on Year-round? It's $50 off their next year instead.
 
 **No answer?** Let it go.
 
-## The free week is over
-Send it 7 days after it's live. Skip it if they have upkeep.
+## Start their plan
+Only if they picked one. It starts the day the website is live. **The works?** The first year is in the price, so there's no bill yet.
+
+**The day it's live**
+> Your [plan] starts today. It's [plan price]: [pay link]. If anything breaks, text me. It renews by itself on [renew day], and you can stop any time with a text.
+
+**Paying by the month?** Make a PayPal invoice that repeats, and put this in the note. The law wants it on every monthly bill:
+> This is your Fix-it plan, $5 a month. It renews every month. Want to stop? Text (781) 281-9615 or email sitesbyseanj@gmail.com any time.
+
+## Offer a plan
+Send it 7 days after it's live. Skip it if they have one.
 
 **7 days after it's live**
-> Hey [owner's name], the website's been up a week. Everything working right? From here a small fix is $25, or it's $10 a month and I look after it no matter who breaks it.
+> Hey [owner's name], the website's been up a week. Everything working right? From here a fix is $25. Or it's $50 for the whole year, and I fix whatever breaks, no matter who broke it.
+
+**They say yes?** The plan has to be in writing. Send this, and wait for the "yes":
+> Great! It's the Fix-it plan, $50 a year, starting today. It renews by itself every year until you stop it. I'll remind you before it does, and you can stop any time by text or email. Text back "yes" and I'll send the bill. Do you want reminders by text or email?
 
 **No answer?** Leave it. If they reported a problem that week, fix it free.
 
-## Upkeep due
-A year never renews by itself, so ask first. Count it from the day the website went live.
+## A plan is about to renew
+**The reminder has to go out 5 to 30 days before their last day to stop.** It's the law for plans that renew by themselves, and it's in our agreement. The board shows it 4 weeks ahead. Send it the way they picked, text or email, and keep a copy.
 
-**Two weeks before the year is up**
-> Hey [owner's name], your year of upkeep is up on [day]. Want to keep it going? It's $99 for the year, or $10 a month. If not, totally OK, the website stays up.
+**Yearly: 2 to 4 weeks before**
+> Hey [owner's name], it's Sean. Your [plan] for the website renews by itself on [renew day]. It'll be [plan price] that day, for another year. Want to keep it? You don't have to do anything. Want to stop? Text me or email sitesbyseanj@gmail.com by [last day to stop] and you won't be charged. The website stays up either way.
 
-If they're on Fresh, it's $350 for the year or $35 a month.
+**You forgot the reminder.** Then it can't renew by itself. Ask, and only bill them if they say yes.
+> Hey [owner's name], your year of [plan] is up on [renew day]. Want to keep it going? It's [plan price] for another year. If not, totally OK, just tell me. The website stays up either way.
 
-**A month didn't get paid**
-> Hey [owner's name], this month's upkeep didn't go through: [pay link]. If you'd rather stop, totally OK, just tell me.
+**The day it renews**
+> Hey [owner's name], your [plan] renewed today. It's [plan price] for the year: [pay link]. Changed your mind? Just tell me.
 
-**They never had a plan**
-> Hey [owner's name], it's Sean, I made your website. Are your hours and prices still right? A small change is $25, or it's $99 for the year and I keep an eye on it.
+**Monthly: a month before the first year is up.** You don't have to raise it. If you do, it has to be in writing, 30 days before.
+> Hey [owner's name], thanks for being on the Fix-it plan. Starting [renew day], it goes from $5 to $5.99 a month. Want to keep it? You don't have to do anything. Or it's $50 for the whole year, and no more monthly bills. Want to stop? Text me any time.
 
-**No answer?** Ask once more in a week, then stop the upkeep. **Never take the website down over it.**
+**A free year is almost up**
+> Hey [owner's name], your free year of Fix-it ends on [renew day]. It won't turn into a bill. Want to keep it going? It's $50 for the year.
+
+**A plan bill didn't get paid**
+> Hey [owner's name], I didn't get the [plan price] for your [plan] yet: [pay link]. If you'd rather stop, totally OK, just tell me.
+
+**30 days, still not paid.** The plan ends. **Never take the website down over it.**
+> Hey [owner's name], I ended your plan, since the last bill didn't get paid. Your website stays up. If something breaks, a fix is $25, and you can start the plan again any time.
+
+**They want to stop.** Stop it that day.
+> No problem, it's stopped. No more bills. You're covered until [renew day], and the website stays up.
+
+**They never had a plan.** Ask once a year.
+> Hey [owner's name], it's Sean, I made your website. Everything still working right? If you want me looking after it, it's $50 for the whole year, and I fix whatever breaks.
+
+## Seasonal looks
+Four times a year: the colors, a banner, a sale. The board tells you when.
+
+**They have Year-round**
+> Hey [owner's name], it's time for your [season] look! Anything you want on it, like a sale? I'll send you a picture before it goes up.
+
+**Everybody else**
+> Hey [owner's name], want the website dressed up for [season]? New colors, a banner, your sale. It's $25, and I put it back after. Or it's $100 for a whole year. That's four looks, and I fix whatever breaks.
+
+More than one location? It's $35, or $140 for the year.
 
 ## Holiday hours
-Text everybody who's live, two weeks before. **The board** reminds you about the big seven. The rest are for places with upkeep that close those days. Ask about days like Christmas Eve too.
+Text everybody who's live, two weeks before. **The board** reminds you about the big seven. The rest are for places that close those days. Ask about days like Christmas Eve too.
 
-**They have upkeep**
-> Hey [owner's name], [holiday]'s coming up. Are you closing or changing your hours? I'll put it on the website. It's your small change for the month, so nothing to pay.
+**They have Year-round**
+> Hey [owner's name], [holiday]'s coming up. Are you closing or changing your hours? I'll put it on the website's banner, nothing to pay.
 
-**No upkeep**
+**Everybody else**
 > Hey [owner's name], [holiday]'s coming up. If your hours are changing, put them on Google, it's free. If you want them on the website too, it's $25.
 
 [How to change them on Google](https://support.google.com/business/answer/6303076)
-
-### Dressing it up is separate
-**Everybody else**
-> Want the site dressed up for [holiday]? It's $60, and I put it back after.
-
-**They bought the $60 first year**
-> Your first year comes with one holiday look. Want to use it for [holiday]?
 
 ### Holidays in 2027
 The holiday, then the day to ask. State ones are [from the law](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter4/Section7).
@@ -232,8 +264,9 @@ The holiday, then the day to ask. State ones are [from the law](https://malegisl
 - **"Good to go":** pick a day, put it live, second half due
 - **Paid in full:** receipt, hand it over, ask for a review
 - **A few days later:** ask for a name
-- **7 days after it's live:** offer upkeep
-- **Second half late:** text at 1 week and 3 weeks, offline at 30 days after it was due
-- **Every month:** 10 minute check if they have upkeep
+- **The day it's live:** their plan starts, send the first bill
+- **7 days after it's live:** no plan? Offer one
+- **Second half late:** text at 1 week and 3 weeks. It comes down 30 days after it went live
+- **Four times a year:** seasonal looks
 - **2 weeks before a holiday:** ask about hours
-- **50 weeks after it's live:** ask about another year
+- **4 weeks before a plan renews:** send the reminder. This one's the law

@@ -50,30 +50,36 @@ The $1,000 to $5,000 is for a simple restaurant website from a freelancer, [from
 
 If it's the price, go in this order:
 1. **Throw something in.** Pick two or three that fit them from **What to throw in**.
-> Tell you what. If we do it today, I'll also [clean up your Google listing] and [make you a sign with a scan code for the counter], no charge.
-2. **Come down $50, one time, and get something for it.**
-> Introduce me to one other owner in town and I'll take $50 off. That's $700 if you do cash and pay it today.
-
-That takes the place of the $50 cash for sending a friend. They don't get both.
-3. **Split it up.**
+> Tell you what. If we do it today, I'll also [make you a sign with a scan code for the counter] and [write your About page], no charge.
+2. **Give them the photos.** Same $800.
+> I'll do the photos too, same price.
+3. **Just the website.**
+> If you've got good photos already, just the website is $700.
+4. **Split it up.**
 > Or we do $300 today, and $250 a month for two months. It goes live after the second one.
-4. **Make it smaller.**
+5. **Make it smaller.**
 > Or we start with one page, with your hours, menu and a call button. That costs less, and we can add the rest later.
-5. **Ask them.** A small yes beats no yes.
+6. **Ask them.** A small yes beats no yes.
 > What would you feel good paying? Tell me, and I'll tell you what I can do for it.
+
+Went low to get the yes? Ask for the plan with it. A small website that pays $50 every year is still a good one.
 
 Say it in your normal voice. Skip "between me and you." Owners here talk to each other, and you want the same story every time.
 
-## 7. After they say yes, offer one more thing
-Not before. Get the yes on the website first.
-> For $60 more, I'll look after it for the whole first year. If it breaks, I fix it. You get a small change every month, and I'll dress it up for one holiday. That's $159 if you buy them separately. So [their price plus $60] for everything.
+## 7. Then the plan, every time
+Get the yes on the website first. Then bring this up **every single time.** It's already picked on the agreement, so it's part of going over it.
+> Then there's the plan. It's $50 a year, starting the day it's live. If anything breaks, even if you break it, I fix it. For $100 I also dress it up four times a year, for a holiday or a sale.
 
-At $750, that's $810.
+**Say this part too:** it renews by itself, I remind you before it does, and you can stop any time with a text. Have them put their initials next to it.
 
-If they say no, that's fine. Offer the photos if theirs aren't good. **One or two extras, not the whole list.**
+**They want to pay by the month?** Fix-it is $5 a month.
+
+**They say no?** That's fine. Pick **No plan** and move on.
+
+Then offer the photos, if you haven't thrown them in. **They like everything? The works is $950:** the website, photos, an animation, a year of Year-round and a month of posts.
 
 ## 8. If they want something huge
-> I can do that. Let's get your main website up first, so you're not waiting on it. Then we'll add the fancy stuff after. Making it move is $100, and a 3D piece is $150.
+> I can do that. Let's get your main website up first, so you're not waiting on it. Then we'll add the fancy stuff after. Making your photos move is $100.
 
 If they want the **whole** website in 3D:
 > That's a much bigger job than a normal website. Let's get you a great one now, and I'll price the 3D one separately.
@@ -93,4 +99,4 @@ Never guess a number for that one on the spot. Look it over at home first.
 ## Don't say
 - **"This is usually $900."** Not until you've really charged somebody $900. In Massachusetts it has to be [a real price you offered](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-6-05), and it's on you to prove it. Use what other people charge, like in step 5.
 - **"It's a Christmas price."** Only if it really goes up after Christmas.
-- **"That's a $200 value."** The real number is $159, from our own price list.
+- **"The works is a $1,500 value."** The real number is $1,040, from our own price list, and only if the website by itself is $700.

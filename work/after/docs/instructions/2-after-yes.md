@@ -63,24 +63,26 @@ No payment ever goes through a website we build. We never see or store a card nu
 - **Cash or check:** best one. No fee. Checks go to Sean Joudrie. Put it in your bank, and wait for it to clear before you build
 - **Venmo:** 1.9% plus 10 cents on a business profile, so $7.70 out of $400. On your personal one they have to mark it "goods and services," and it's 2.99%, so $11.96. [Venmo's fees](https://venmo.com/legal/fees/)
 - **Card or online:** send them a PayPal invoice. They can pay with a card and [don't need a PayPal account](https://www.paypal.com/us/business/accept-payments/invoice). It's 2.99% plus 49 cents by card, so about $12.45 out of $400
-- **Monthly plan:** a PayPal invoice that repeats every month
+- **A plan by the month:** a PayPal invoice that repeats every month. The words for the note are in **Reminders**, under **Start their plan**
 
 ## What to say about the price
-In **Make an agreement**, put what you want to get in the box called **Price with both discounts**. It works out the rest and tells you what to say. **Put in 750.** That makes it $800, which is what you ask everybody. Took the $50 off? Put in 700.
+In **Make an agreement**, put the price you said out loud in the box called **Price you said**. It takes the discounts off and tells you what to say. **For most people that's 800.** Just the website? Put in 700.
 > It's $800, half now and half when it's live. Take $25 off for cash or check, and $25 off if you pay it all today.
 
-| How they pay | Price | With the $50 off |
-|---|---|---|
-| All today, cash or check | $750 | $700 |
-| All today, Venmo or card | $775 | $725 |
-| Half and half, cash or check | $775 | $725 |
-| Half and half, Venmo or card | $800 | $750 |
-| Payment plan | $800, no discounts | $750 |
+| How they pay | On $800 |
+|---|---|
+| All today, cash or check | $750 |
+| All today, Venmo or card | $775 |
+| Half and half, cash or check | $775 |
+| Half and half, Venmo or card | $800 |
+| Payment plan | $800, no discounts |
 
 - **Paid in full goes to the front of the line.** Then half down, then payment plans.
 - **Short on money?** Take what they can put down and set up monthly payments. Start building once a third is paid. Put it live once half is paid. Or sell them a smaller website.
 - **No payment plans on Venmo.** [Venmo doesn't allow them](https://venmo.com/legal/us-user-agreement/). Use cash, check or PayPal.
 - **Say both discounts to everybody, every time.** In Massachusetts you [can't add a fee because somebody pays by credit card](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140D/Section28A), but you can give a discount for cash or check if everybody is offered it up front. Never say "card fee" or "Venmo fee."
+
+**The plan goes on every agreement.** It's already picked when you open the form. Say what it is, say it renews by itself, ask if they want reminders by text or email, and have them put their initials next to it. No means **No plan**.
 
 **Their bills**
 - The web address is on **their** card, in **their** account, with automatic renewal turned on. About $12 a year
@@ -128,7 +130,7 @@ It's due the day it's live, unless you agreed on more time. Get it at the table 
 
 > You're live at [address]! The other [half] is due today. You can pay here: [link]. Once that's in, I'll put everything in your name.
 
-**If they haven't paid,** remind them at least twice. You promised that in number 9, so don't skip one. The board tells you when. **Gave them more time or a new day? Put that day on the board,** because the 30 days count from the day it was due.
+**If they haven't paid,** remind them at least twice. You promised that in number 9, so don't skip one. The board tells you when. **Gave them more time or a new day? Put that day on the board,** because the reminders count from it.
 
 > Hey [owner's name], hope the site's treating you well. Just a reminder that the other [half] is due [day]. Here's the link: [link]
 
@@ -137,16 +139,16 @@ It's due the day it's live, unless you agreed on more time. Get it at the table 
 **If they say "I'll pay you later,"** get a day and an amount. That's the only thing that counts.
 > No problem at all. What day works, and how much? Text it to me and I'll write it down.
 
-**If it's been 30 days since it was due** with no payment and no new day, take it offline. Send them a picture of number 9 in the agreement with it.
+**If it's been 30 days since it went live,** it isn't paid and there's no later day you both agreed to, take it offline. Send them a picture of number 9 in the agreement with it.
 1. Take a picture of the site and the date, and save your messages.
 2. Save the whole website folder. Then in your Cloudflare account, remove their web address and delete the site. If you only remove the address, it still opens at theirname.pages.dev.
 3. Check both links on your phone.
 4. **Never touch their web address, email or old website.** Those are theirs, even if they owe you.
 5. Send this:
 
-> Hey [owner's name], I took the website offline today. It's been 30 days since the payment was due and we didn't set a new day. That's number 9 in our agreement. Nothing's deleted. Once you're caught up, plus the $25 restart fee, I'll have it back up within 3 days. Call me and we'll sort it out.
+> Hey [owner's name], I took the website offline today. It's been 30 days since it went live, the other [half] isn't paid, and we didn't set a new day. That's number 9 in our agreement. Nothing's deleted. Once you're caught up, plus the $25 restart fee, I'll have it back up within 3 days. Call me and we'll sort it out.
 
-Say the $25 covers your time. Don't say it's out of your control, because you're the one who turned it off. Keep a copy for 6 months. They still owe you for the work. **Only do this over the price of the website.** Never over a $25 fix or a month of upkeep. If it comes to it, [small claims court](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleI/Chapter218/Section21) covers up to $7,000.
+Say the $25 covers your time. Don't say it's out of your control, because you're the one who turned it off. Keep a copy for 6 months. They still owe you for the work. **Only do this over the price of the website.** Never over a $25 fix or a plan. If it comes to it, [small claims court](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleI/Chapter218/Section21) covers up to $7,000.
 
 **Paid in full?** Open **Make a receipt**, check the name on top, and tap **Next payment**. It'll say the website is paid in full and that it's theirs now. **Sign it.** By law [that has to be in writing](https://www.law.cornell.edu/uscode/text/17/204). Give them that one before you hand anything over.
 
@@ -154,15 +156,15 @@ Say the $25 covers your time. Don't say it's out of your control, because you're
 Only after it's paid in full. A check has to clear first. About 20 minutes together.
 1. Open a free Cloudflare account with **their** email. They pick the password.
 2. Upload the finished site there. Take their web address off your copy, add it to theirs, and point **www** at the new one. It may be down for a few minutes.
-3. **They have upkeep?** Before you leave, have them [add you as a member](https://developers.cloudflare.com/fundamentals/manage-members/manage/) of their Cloudflare account, with your work email. That's how you make their changes. Never keep their password.
+3. **They have a plan?** Before you leave, have them [add you as a member](https://developers.cloudflare.com/fundamentals/manage-members/manage/) of their Cloudflare account, with your work email. That's how you fix things. Never keep their password.
 4. Email them the files in one zip. Keep your own copy, so you can put it back if they ruin it.
 5. Send the one that fits:
 
-**They have upkeep**
-> It's all yours! The website, the files, the web address and the account are in your name. I'm looking after it until [a year after it went live], so if anything breaks or you need a small change, just text me.
+**They have a plan**
+> It's all yours! The website, the files, the web address and the account are in your name. You're on [plan], so if anything breaks, just text me.
 
-**No upkeep**
-> It's all yours! The website, the files, the web address and the account are in your name. If something I built isn't working right before [7 days after it went live], tell me and I'll fix it. After that a small fix or change is $25, or it's $10 a month and I look after it no matter who breaks it.
+**No plan**
+> It's all yours! The website, the files, the web address and the account are in your name. If something I built isn't working right before [7 days after it went live], tell me and I'll fix it. After that a fix is $25, or it's $50 for the whole year and I fix whatever breaks, no matter who broke it.
 
 **Then ask for a review, by text.** A few days later, ask for a name. Both are in **Reminders**. Don't ask for them together, and ask everybody, not only the happy ones.
 
@@ -173,16 +175,16 @@ Look up whether they're on a plan.
 - **On a plan:** fix it.
 - **Not on a plan:** be nice, and give a price first.
 
-> Sorry that happened! I still have a copy from the day I gave it to you. I can put that back for $25. Or it's $99 for the year, and this one's covered.
+> Sorry that happened! I still have a copy from the day I gave it to you. I can put that back for $25. Or it's $50 for the year, and this one's covered.
 
 If it's more than a small fix, give them a price first.
 
-## What the monthly plan really is
-About 10 minutes a month for each place:
-- Open the site on your phone. Tap every button
-- Check the hours and prices are still right
-- Make their one small change
-- Check the web address isn't about to run out
+## What a plan really is
+**Fix-it:** you wait until something breaks, then you fix it. **Year-round:** the same, plus a new look four times a year. That's what keeps it easy with 100 websites.
+
+Once a year, before a plan renews, open the site on your phone and tap every button. Check the web address isn't about to run out.
+
+A plan that renews by itself needs a written reminder 5 to 30 days before. The board tells you when, and the words are in **Reminders**.
 
 If they don't pay for a plan, the site stays up. It's theirs. You just don't look after it.
 
@@ -203,9 +205,10 @@ You're one person working for yourself. [That's a sole proprietor](https://www.s
 - Sales tax: Massachusetts [generally doesn't tax custom software or professional services](https://www.law.cornell.edu/regulations/massachusetts/830-CMR-64H-1-3), but that rule doesn't mention websites or photo shoots by name. Ask a tax person before the money gets big
 
 ## Sell them more, later
-- **Updates:** $10 a month, or $99 for the year. More in **Documents, Plans and extras**
-- **Photos every season:** $40 a month, or $400 for the year
-- **Instagram post plan:** $50 a month. We say what to post, they post it
-- **Send a friend:** they get $50 off, and you give the sender $50 when the friend pays
-- **Facebook and Instagram ads:** $150 for a set. They pay Facebook for the ads
-- **Logo cleanup, print menus, more towns:** when they ask
+- **A plan,** if they don't have one: $50 a year, or $100 with four seasonal looks
+- **A seasonal look:** $25. Ask four times a year
+- **A new section or page:** $75
+- **Post plan:** $40 for a month. We say what to post, they make it and post it
+- **Send a friend:** when the friend has paid in full, they get a free year of Fix-it
+
+All the prices are in **Documents, Plans and extras**.
