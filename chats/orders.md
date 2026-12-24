@@ -2,6 +2,12 @@
 Newest first. Sean decided these in the command chat.
 
 ## Dec 24, 2026
+**Chat 1, going live:** Sean has never put a site online or connected a web address, and says it's the biggest worry. Make it impossible to get stuck.
+1. `site-live` does everything a computer can do. Sean only does what needs a person: one free Cloudflare account, once, and sitting with the owner while they buy or log in to their web address.
+2. Write one guide, `work/1-going-live.md`, for somebody who has never done it. Three paths: they have no web address, they have one and can log in, they lost the login. Each step says what to tap and what to say to the owner, for the big places: GoDaddy, Namecheap, Squarespace, Porkbun, Wix, Network Solutions. Check each at the company's own help page and give the date.
+3. Never break an owner's email. Look at what's set up first, change only what the website needs, and write down how to put it back.
+4. A practice run with no owner and no money: put a sample site on Cloudflare's free address, change it, take it down, put it back. Sean does it once with you before January 5.
+
 **Extras and plans (chats 1 and 4).** Sean said yes to these. They replace the old list of extras.
 
 | What | One location | More than one |
