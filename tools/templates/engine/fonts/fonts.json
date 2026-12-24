@@ -12,5 +12,20 @@
    "weight": "400 700",
    "style": "normal"
   }
+ ],
+ "Schibsted Grotesk": [
+  {
+   "file": "SchibstedGrotesk.woff2",
+   "weight": "400 800",
+   "style": "normal"
+  }
+ ],
+ "Anybody": [
+  {
+   "file": "Anybody.woff2",
+   "weight": "800",
+   "style": "normal",
+   "stretch": "50% 150%"
+  }
  ]
 }
