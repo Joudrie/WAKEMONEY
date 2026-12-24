@@ -32,9 +32,9 @@ cd ~/sites/<slug>                             # stay in this folder from here on
 Put the answers in `answers.txt` word for word, all of it. Put every picture in `photos/in/`. Then:
 ```
 node engine/read.mjs          # writes a first site.json, and says what it couldn't place
-python3 engine/photo.py       # fixes the pictures. Then look at shots/photos.jpg
+python3 engine/photo.py       # fixes the pictures. Then look at shots/photos.jpg and fill in photos/look.txt
 ```
-Look at `shots/photos.jpg` yourself, one picture at a time: **which way is up** (what hangs, hangs down; tile lies flat; letters read), what is it, who is it if the answers say so ("Burr is the gray one"), sharp enough to be big, nobody's face or plate that shouldn't be there. `python3 engine/photo.py look <name>` shows one big, `set <name> turn -90` (or `crop`, `blur`, `bright`) fixes it, and `logo <name>` cuts out a logo. All of it: `photo.py --help`. A picture of a menu or price list: read it line by line into `list`.
+Look at `shots/photos.jpg` yourself, one picture at a time: **which way is up** (what hangs, hangs down; tile lies flat; letters read), what is it, who is it if the answers say so ("Burr is the gray one"), sharp enough to be big, nobody's face or plate that shouldn't be there. Write it down in `photos/look.txt`, one line per picture. `python3 engine/photo.py look <name>` shows one big, `set <name> turn -90` (or `crop`, `blur`, `bright`) fixes it, and `logo <name>` cuts out a logo. All of it: `photo.py --help`. A picture of a menu or price list: read it line by line into `list`.
 
 ## 2. Write site.json
 Read `engine/SITE.md` (every field), and run `node engine/kinds.mjs <kind>`: one screen with what customers of this kind want first, the pages and sections, what the law wants shown, what never to say. No kind that fits: take the nearest.

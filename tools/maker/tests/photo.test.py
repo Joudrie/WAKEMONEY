@@ -56,6 +56,28 @@ def wall():  # a stone wall in the sun: round light stones, dark gaps, rough all
 def badge():
     im = Image.new('RGB', (1000, 600), 'white'); d = ImageDraw.Draw(im); d.ellipse((380, 40, 620, 280), fill='#c8102e'); d.text((430, 95), 'PP', fill='white', font=font(100)); d.text((110, 340), 'Pretend Pizza', fill='#1b2a49', font=font(120)); return im
 
+def chair():  # a woven chair by a paneled wall: rows and rows of small dark strokes, but no writing
+    R = random.Random(9); im = Image.new('RGB', (1200, 1500), '#d9cdb0'); d = ImageDraw.Draw(im)
+    for x in range(0, 1200, 46): d.line((x, 0, x, 1500), fill='#b9ab8a', width=4)
+    d.rounded_rectangle((420, 300, 1190, 1490), 80, fill='#cfc6ae')
+    for y in range(330, 1470, 15):
+        for x in range(440 + y % 30, 1170, 30): z = R.randint(-4, 4); d.line((x, y + z, x + 13, y + 9 + z), fill='#4b4436', width=3)
+    d.rectangle((0, 900, 400, 1500), fill='#3a2a1c'); return im.filter(ImageFilter.GaussianBlur(.7))
+
+def table():  # a menu on a dark table: the page fills most of the picture
+    im = Image.new('RGB', (1500, 2000), '#3b2a1e'); q = menu().resize((1350, 1800)).convert('RGBA').rotate(2, Image.BICUBIC, expand=True); im.paste(q, ((1500 - q.width) // 2, (2000 - q.height) // 2), q); return im
+
+def haze(name): im = demo(name); im = im.resize((1400, round(im.height * 1400 / im.width))); return Image.blend(im, Image.new('RGB', im.size, '#cfcac4'), .38)
+def moved(name): im = demo(name); im = im.resize((1500, round(im.height * 1500 / im.width))); return im.resize((44, im.height), Image.BOX).resize(im.size, Image.BICUBIC)  # the hand moved sideways
+def grass():  # heavy: every blade is sharp, with something to look at in the middle
+    R = random.Random(4); im = Image.new('RGB', (1600, 1200), '#2c4a18'); d = ImageDraw.Draw(im)
+    for _ in range(60000): x, y, t = R.randrange(1600), R.randrange(1200), R.randint(-50, 90); d.line((x, y, x + R.randint(-9, 9), y - R.randint(8, 26)), fill=(70 + t, 110 + t, max(0, 30 + t // 2)), width=2)
+    im.paste(demo('meatballs').resize((700, 1054)), (450, 70)); return im
+
+def post():  # a post saved off a phone: a line of words above, the photo with a flat sky, likes right under it
+    im = Image.new('RGB', (738, 1600), 'white'); d = ImageDraw.Draw(im); d.text((40, 24), '9:26', fill='black', font=font(30)); [d.rectangle((590 + i * 14, 52 - i * 6, 600 + i * 14, 56), fill='black') for i in range(4)]; d.rectangle((660, 30, 700, 54), fill='black'); d.text((60, 110), 'Pretend Pizza', fill='black', font=font(36)); d.text((30, 220), 'another one out the door', fill='black', font=font(30))
+    q = demo('hcut').resize((738, 560)); q.paste('#dfe9f4', (0, 0, 738, 130)); im.paste(q, (0, 320)); d.text((30, 892), '41 likes', fill='#555', font=font(28)); d.text((430, 892), '6 comments   2 shares', fill='#555', font=font(28)); return im
+
 class Photo(unittest.TestCase):
     @classmethod
     def setUpClass(c):
@@ -65,6 +87,9 @@ class Photo(unittest.TestCase):
         demo('meatballs').resize((700, 1054)).save(i + 'good again.jpg', quality=70); menu().save(i + 'menu.jpg', quality=88); lamp().save(i + 'lamp.jpg', quality=88, exif=camera()); fender().save(i + 'fender.jpg', quality=92, exif=camera()); badge().save(i + 'our logo.png'); story('p4').save(i + 'story.jpg', quality=85); story('hcut', 1080, 2340, 0).save(i + 'tall.jpg', quality=85); flash('dental').save(i + 'flash.jpg', quality=90, exif=camera())
         gray = ImageEnhance.Contrast(demo('hcut').convert('L').convert('RGB')); gray.enhance(.35).filter(ImageFilter.GaussianBlur(30)).save(i + 'gray fog.jpg', quality=88, exif=camera()); demo('hcut').convert('L').save(i + 'gray good.jpg', quality=90, exif=camera())
         night('plate-spaghetti', .4, 13).save(i + 'night plate.jpg', quality=93, exif=camera()); night('meatballs', .3, 14).save(i + 'night balls.jpg', quality=93, exif=camera()); wall().save(i + 'wall.jpg', quality=92, exif=camera())
+        chair().save(i + 'chair.jpg', quality=92, exif=camera()); table().save(i + 'table.jpg', quality=88, exif=camera()); haze('p4').save(i + 'haze.jpg', quality=92, exif=camera()); moved('meatballs').save(i + 'moved.jpg', quality=92); grass().save(i + 'grass.jpg', quality=95); post().save(i + 'post.png')
+        up = Image.Exif(); up[0x010f] = 'Pretend'; up[0x0112] = 1; demo('p4').save(i + 'marked 7001.jpg', quality=90, exif=up)
+        with open(f'{c.dir}/answers.txt', 'w') as f: f.write('Pretend Paws\nRex is the gray one, hes 11\nphotos coming!!\nuse 7001 for the front, thats my best picture\n\npics he sent me:\n - the white kitchen is NOT OURS\n - rest is whatever\n\nmy cell for photos is 781 555 0164\n')
         with open(i + 'broken.jpg', 'w') as f: f.write('nope')
         t = time.time(); c.out = c.run_(); c.took = time.time() - t
 
@@ -90,7 +115,7 @@ class Photo(unittest.TestCase):
         was = light(ImageEnhance.Brightness(demo('p4')).enhance(.4)); self.assertGreater(light(im), was * 1.15); self.assertLess(light(im), light(demo('p4')) * 1.25)
 
     def test_says_the_truth(self):
-        for name, word in (('blurry', 'blurry'), ('tiny', 'tiny'), ('menu', 'look: could be paper'), ('lamp', 'look: could be paper'), ('good-again', 'nearly the same as good'), ('our-logo', 'looks like a logo'), ('story', 'looks like a screenshot: ask for the photo itself'), ('tall', 'look: as tall as a phone’s screen'), ('flash', 'look: washed out')): self.assertIn(word, self.row(name))
+        for name, word in (('blurry', 'blurry'), ('tiny', 'tiny'), ('menu', 'look: could be paper'), ('lamp', 'look: could be paper'), ('table', 'look: could be paper'), ('good-again', 'nearly the same as good'), ('our-logo', 'looks like a logo'), ('story', 'looks like a screenshot: ask for the photo itself'), ('tall', 'look: as tall as a phone’s screen'), ('flash', 'look: washed out')): self.assertIn(word, self.row(name))
         for name in ('blurry', 'tiny', 'story'): self.assertIn('don’t use', self.row(name))
         for name in ('menu', 'lamp', 'fender'): self.assertNotIn('don’t', self.row(name))
         self.assertNotIn('paper', self.row('fender'))
@@ -105,8 +130,40 @@ class Photo(unittest.TestCase):
         self.assertIn('bright 1.3, clean', out); self.assertLess(rough(done), rough(lit) * .75); self.assertLess(rough(mine), rough(lit) * .75); self.assertGreater(light(done), light(mine) * 1.1)
 
     def test_big_enough_to_judge(self):
-        with Image.open(f'{self.dir}/shots/photos.jpg') as im: self.assertGreaterEqual(im.width, 1800)
+        with Image.open(f'{self.dir}/shots/photos.jpg') as im: self.assertGreaterEqual(im.width, 1600); self.assertLessEqual(im.height, 2000)
         self.assertTrue(os.path.exists(f'{self.dir}/shots/photos-2.jpg')); self.assertIn('photos-2.jpg', self.out)
+
+    def test_not_paper(self):  # a page has to fill most of the picture, with lines of writing on it
+        for name in ('chair', 'fender', 'wall', 'good', 'haze'): self.assertNotIn('paper', self.row(name))
+
+    def test_soft_and_hazy_stay_small(self):
+        for name, word in (('haze', 'looks hazy'), ('moved', 'blurry')):
+            self.assertNotIn(' big ', self.row(name)); self.assertIn(word, self.row(name)); self.assertLessEqual(max(self.pic(name).size), 900)
+        for name in ('good', 'marked-7001', 'grass'): self.assertNotIn('hazy', self.row(name)); self.assertIn(' big', self.row(name))
+
+    def test_light_files(self):
+        W = [f for f in os.listdir(f'{self.dir}/photos') if f.endswith('.webp')]; self.assertGreater(len(W), 15)
+        for f in W: self.assertLessEqual(os.path.getsize(f'{self.dir}/photos/{f}'), 300_000, f)
+
+    def test_photo_in_a_screenshot(self):  # 320 to 880 of 1600: the flat sky is in, the line of likes is out
+        x, y, w, h = map(float, self.row('post').split('crop ')[1].split()[0].split(',')); self.assertAlmostEqual(y, 20, delta=.9); self.assertAlmostEqual(y + h, 55, delta=.9)
+
+    def test_which_way_is_up(self):  # turned left and right next to every photo the file says nothing about
+        self.assertIn('WHICH WAY IS UP?', self.out); l = next(l for l in self.out.splitlines() if l.startswith('WHICH WAY')); n = l.split('for ')[1]; self.assertTrue('good' in n or n[0].isdigit()); self.assertNotIn('marked', n)
+        with Image.open(f'{self.dir}/shots/photos.jpg') as im: red = im.convert('RGB').getcolors(1 << 24); self.assertGreater(sum(k for k, (r, g, b) in red if r > 180 and g < 45 and b < 45), 4000)
+
+    def read_(self):
+        with open(f'{self.dir}/photos/look.txt', encoding='utf-8') as f: return f.read()
+    def list_(self): return {l.split(':')[0]: [x.strip() for x in l.split(':', 1)[1].split('|')] for l in self.read_().splitlines() if not l.startswith('#')}
+    def test_the_list_to_fill_in(self):
+        f = f'{self.dir}/photos/look.txt'; L = self.list_(); t = self.read_(); self.assertEqual(L['good'], ['', '', '', '']); self.assertEqual(L['haze'][2], 'no: hazy'); self.assertEqual(L['moved'][2], 'no: blurry'); self.assertIn('what hangs, hangs down', t); self.assertIn('Then fill in photos/look.txt', self.out)
+        self.assertIn('7001', L['marked-7001'][3]); self.assertIn('# > Rex is the gray one, hes 11', t); self.assertIn('# > the white kitchen is NOT OURS', t); self.assertIn('# > rest is whatever', t); self.assertNotIn('0164', t); self.assertNotIn('coming', t)
+        def warn(used, big=()): return json.loads(subprocess.run(['node', '--input-type=module', '-e', f'import {{ notLooked }} from "{os.path.join(HERE, "..", "engine", "looks.mjs")}"; console.log(JSON.stringify(notLooked({json.dumps(self.dir)}, {json.dumps(list(used))}, {json.dumps(list(big))})))'], capture_output=True, text=True).stdout)
+        w = warn(['good', 'logo']); self.assertEqual(len(w), 1); self.assertIn('which way is up', w[0])
+        with open(f, 'w', encoding='utf-8') as o: o.write(t.replace('good:  |  |  | ', 'good: a plate of meatballs | the plate lies flat | yes | -'))
+        self.assertEqual(warn(['good.webp']), []); self.assertIn('no: hazy', warn(['good'], ['haze'])[0])
+        self.run_('set', 'good', 'as', 'the-meatballs'); L = self.list_(); self.assertEqual(L['the-meatballs'][0], 'a plate of meatballs'); self.assertNotIn('good', L); self.run_('set', 'the-meatballs', 'as', 'good')
+        self.run_(); self.assertEqual(self.list_()['good'], ['a plate of meatballs', 'the plate lies flat', 'yes', '-'])  # what's filled in stays
 
     def test_old_names(self):
         self.run_('set', 'IMG_1', 'as', 'truck'); self.run_('set', 'truck', 'as', 'the plow'); out = self.run_('set', 'truck', 'warm', '2'); self.assertIn('photos/the-plow.webp', out)

@@ -664,7 +664,7 @@ def sheet(R, said=()):  # four on one picture: big, with its name. Next to it th
         p = 'shots/photos.jpg' if not n else f'shots/photos-{n // 4 + 1}.jpg'; S.save(p, quality=86); files.append(p)
     return files
 
-# ---------- photos/look.txt: what only somebody who looks can say. engine/look.mjs reads it, and the build warns while a line that's used is empty
+# ---------- photos/look.txt: what only somebody who looks can say. engine/looks.mjs reads it, and the build warns while a line that's used is empty
 def said(path='answers.txt'):  # what the answers say about the photos: "the gray one is Rex", "dont use the silver one", and the list under "pics:"
     if not os.path.exists(path): return []
     out = []; under = 0; PIC_ = r'\b(?:photos?|pics?|pictures?|headshots?|before (?:and|&|\+|n) after)\b'
@@ -724,7 +724,7 @@ def everything():
     loose = [r['name'] for r in ok if r['doubt']]
     if loose: print('WHICH WAY IS UP? The file doesn’t say for ' + (', '.join(loose) if len(loose) < 13 else f'{len(loose)} of them') + '. What hangs has to hang down, water falls, letters read. If not: photo.py set <name> turn 90')
     if files: print(f'Now LOOK at {" and ".join(files)}. Sideways, faces of customers and kids, number plates and phone numbers are for you to spot. Then: photo.py set <name> …')
-    if empty: print(f'\nThen fill in {LOOK}, {len(empty)} lines have an empty spot:\n' + open(LOOK, encoding='utf-8').read().rstrip())
+    if empty: print(f'\nThen fill in {LOOK}, {len(empty)} lines have an empty spot:\n' + '\n'.join(l for l in open(LOOK, encoding='utf-8').read().splitlines()))
 
 # ---------- one by one
 def words(a, E0):  # the words behind set / look / logo, on top of what was already chosen
