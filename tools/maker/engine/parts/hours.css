@@ -1,5 +1,6 @@
 /* Hours: the holiday line is easy to see */
-.week th{padding-right:16px;vertical-align:top}
-.holiday{margin:0 0 10px}
-.holiday.today{font-weight:700}
+:where(.p-hours) .week th{padding-right:16px}
+:where(.week) :is(th,td){vertical-align:top}
+:where(.p-hours .holiday){margin:0 0 10px}
+:where(.holiday.today){font-weight:700}
 .v-mail a{display:inline-flex;align-items:center;min-height:48px;overflow-wrap:anywhere}

@@ -1,4 +1,4 @@
 /* Somebody without a photo, next to people who have one */
-.crew .c-start{background:color-mix(in srgb,currentColor 9%,transparent)}
+.c-start{background:color-mix(in srgb,currentColor 9%,transparent)}
 .crew{align-items:start}
-.crew.n1{grid-template-columns:minmax(0,420px)}
+.crew:where(.n1){grid-template-columns:minmax(0,420px)}

@@ -54,7 +54,7 @@ export default ({ site, kind = {}, files, S, c, warn, notes }) => {
     return { v, band, on, acc, two, main: m };
   };
   for (const s of L) { const id = `${s.look}${s.quiet ? '-quiet' : ''}`; made[id] ??= (() => {
-    const p = paint(s), A = art[s.look](p, C, s.quiet), diff = Object.entries(p.v).filter(([k, x]) => x != was[k]).map(([k, x]) => `${k}:${x}`), img = n => A[n] && !(s.quiet && n != 'trim' && n != 'glow') ? [`--s-${n}:url("${uri(A[n].svg)}")`, `--s-${n}-w:${A[n].w}px`, `--s-${n}-h:${A[n].h}px`] : [];
+    const p = paint(s), A = art[s.look](p, C, s.quiet), diff = Object.entries(p.v).filter(([k, x]) => x != was[k]).map(([k, x]) => `${k}:${x}`), img = n => A[n] && !(s.quiet && n != 'trim' && n != 'glow') ? [`--s-${n}:url("${uri(A[n].svg)}")`, `--s-${n}-w:${A[n].w}px`, `--s-${n}-h:${A[n].h}px`, ...A[n].one ? [`--s-${n}-one:1`] : []] : [];
     const css = `:root[data-season]{${[...diff, `--s-band:${p.band}`, `--s-on:${p.on}`, `--s-acc:${C.read(p.acc, p.band)}`, ...['trim', 'glow', 'hero', 'foot'].flatMap(img)].join(';')}}\n` + fs.readFileSync(import.meta.dirname + '/seasons/season.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '');
     const js = fs.readFileSync(import.meta.dirname + '/client/season.js', 'utf8').replace(/^\s*\/\/.*\n/gm, ''), put = (n, b) => { const f = `a/${n.replace('.', `-${hash(b)}.`)}`; files.set(f, b); return f; };
     if ((Buffer.byteLength(css) + Buffer.byteLength(js)) > 12288) warn.push(`season: the ${id} look is ${Math.round((css.length + js.length) / 1024)} KB, that’s over 12.`);

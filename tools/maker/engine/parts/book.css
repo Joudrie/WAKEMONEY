@@ -1,4 +1,3 @@
-/* On a computer the days and times go on more lines, there's nothing to swipe with */
+/* The note and the other ways to send, under the button */
 .b-more .field{margin-top:6px}
 .b-more p{padding-bottom:6px}
-@media (min-width:900px){.days,.times{flex-wrap:wrap}}

@@ -1,5 +1,5 @@
 /* Photos: small ones aren't blown up when you open them, and which one you're on */
-.shot img{background:var(--tint)}
+:where(.shot img){background:var(--tint)}
 .viewing{overflow:hidden}
 .big .reel{touch-action:pan-x pinch-zoom}
 .big .reel figure{scroll-snap-stop:always;min-width:0}

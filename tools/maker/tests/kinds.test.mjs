@@ -31,8 +31,9 @@ for (const [k, t] of ALL) {
   ok(p.ask.length >= 3 && p.ask.length <= 6, `${w}: ${p.ask.length} things to ask`); ok(p.never.length >= 3, `${w}: never`); ok(p.must.length >= 1 && p.must.every(Boolean), `${w}: a law name that isn’t in LAW`);
   for (const g of p.guess) ok(g.guess == 1 && g.items.length && g.items.every(i => i.guess == 1 && i.name && !('price' in i)), `${w}: a guess without its mark, or with a price`);
   for (const [where, s] of words({ ...p, must: 0, never: 0 })) { ok(!/[–—!]|\w'\w/.test(s), `${w}${where}: a long dash, a ! or a straight ’ in “${s}”`); ok(!NOT.test(s), `${w}${where}: “${s}” sounds like an ad`); ok(!/\{|\|/.test(s), `${w}${where}: “${s}” wasn’t taken apart`); }
+  const L = p.actions[p.list]; ok(/^[A-Z][a-z]+$/.test(L.label) && [undefined, L.label].includes(p.pages.find(x => x.id == p.list)?.nav), `${w}: the list’s button has to be one plain word, the same as in the menu bar (${L.label})`);
   // the way chat 5's build and styles ask
-  const o = kindOf({ ...full, kind: k, type: t }); ok(typeof o.says == 'string' && typeof o.pages == 'function', `kindOf(site) ${w}`); same(o.pages({ ...full }).length, p.pages.length, `${w}: pages with everything filled in`);
+  const o = kindOf({ ...full, kind: k, type: t }); ok(typeof o.says == 'string' && typeof o.pages == 'function', `kindOf(site) ${w}`); ok(o.says ? /^[A-Z][\w’ ]+$/.test(o.says) : ['office', 'stay'].includes(w), `${w}: “${o.says} in Saugus” doesn’t read right`); same(o.pages({ ...full }).length, p.pages.length, `${w}: pages with everything filled in`);
   const few = o.pages({ name: 'x', town: 'y' }).map(x => x.id); same(few.join(), 'contact', `${w}: pages with nothing filled in`); ok(!o.pages({ ...full, wants: { quote: 0, book: 0, gallery: 0 } }).some(x => ['quote', 'book', 'photos'].includes(x.id)), `${w}: a no doesn’t take the page off`);
   for (const [x] of p.home) if (x != 'note') ok(headOf(x, { kind: k, type: t, at: 1 }), `${w}: headOf ${x}`);
 }

@@ -1,9 +1,9 @@
 /* The slip: what you picked stands out, and a bar follows you to the end of a long list */
-.o-item>span:first-child,.o-group{min-width:0}
+:where(.o-item>span:first-child,.o-group){min-width:0}
 .o-note{display:block;font-size:1rem;font-weight:400;opacity:.85}
-.o-item.in>span:first-child{font-weight:700}
+:where(.o-item.in>span:first-child){font-weight:700}
 .o-item.in .count output{color:inherit}
-.count button:disabled{opacity:.35;cursor:default}
+:where(.count) button:disabled{opacity:.35;cursor:default}
 .o-sum:focus{outline:0}
 .o-shut{font-weight:600}
 .order .o-end>*{grid-column:1/-1}

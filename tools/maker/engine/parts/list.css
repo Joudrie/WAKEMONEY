@@ -1,12 +1,12 @@
 /* The list: the jump links stay in reach, and the group you're in is marked */
-.jump{position:sticky;top:var(--top,0px);z-index:5;background:var(--bg)}
-.tone-tint .jump{background:var(--tint)}
-.tone-main .jump{background:var(--main)}
-.tone-ink .jump{background:var(--ink)}
-.jump a[aria-current]{box-shadow:inset 0 -4px}
-.g-cols i,.i-prices:has(.i-price+.i-price) .i-price{min-width:var(--cw);text-align:right}
-.group{scroll-margin-top:calc(var(--top,0px) + 80px);min-width:0}
-.group h3:focus{outline:0}
-.i-name,.i-note{overflow-wrap:break-word;min-width:0}
+:where(.jump){position:sticky;top:var(--top,0px);z-index:5;background:var(--bg)}
+:where(.tone-tint .jump){background:var(--tint)}
+:where(.tone-main .jump){background:var(--main)}
+:where(.tone-ink .jump){background:var(--ink)}
+:where(.jump a[aria-current]){box-shadow:inset 0 -4px}
+:where(.g-cols i,.i-prices:has(.i-price+.i-price) .i-price){min-width:var(--cw,3.1rem);text-align:right}
+:where(.group){scroll-margin-top:calc(var(--top,0px) + 80px);min-width:0}
+:where(.group h3:focus){outline:0}
+:where(.i-name,.i-note){overflow-wrap:break-word;min-width:0}
 .item{grid-template-columns:minmax(0,auto) 1fr auto}
 @media print{.jump,.p-list .more{display:none!important}.groups{display:block!important;columns:2;column-gap:36px}.item{break-inside:avoid}.group{margin-bottom:24px}.g-top{break-after:avoid}.i-pic{display:none}}

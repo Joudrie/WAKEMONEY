@@ -1,5 +1,5 @@
 /* Opens smoothly where the browser can */
-.qs details{interpolate-size:allow-keywords}
+:where(.qs details){interpolate-size:allow-keywords}
 .qs details::details-content{height:0;overflow:clip;transition:height .28s ease,content-visibility .28s allow-discrete}
 .qs details[open]::details-content{height:auto}
 @media print{.qs details::details-content{height:auto;content-visibility:visible}}

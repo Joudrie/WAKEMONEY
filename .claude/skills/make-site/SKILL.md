@@ -37,7 +37,7 @@ python3 engine/photo.py       # fixes the pictures. Then look at shots/photos.jp
 Look at `shots/photos.jpg` yourself: turned the right way, nobody's face or plate that shouldn't be there. `python3 engine/photo.py look <name>` shows one big, `set <name> turn -90` (or `crop`, `blur`, `bright`) fixes it, and `logo <name>` cuts out a logo. All of it: `photo.py --help`. A picture of a menu or price list: read it line by line into `list`.
 
 ## 2. Write site.json
-Read `engine/SITE.md` (every field), and the part of `engine/kinds.mjs` for this kind of business: what customers want first, which sections, what the law wants shown, what not to say.
+Read `engine/SITE.md` (every field), and run `node engine/kinds.mjs <kind>`: one screen with what customers of this kind want first, the pages and sections, what the law wants shown, what never to say. No kind that fits: take the nearest.
 
 - **Read the answers twice.** Everything the owner said ends up on the site, in `ask`, or in `left` with the reason.
   - Two answers to one question (closes at 5, closes at 6): use the clearer or later one, and put it in `ask`.
@@ -46,7 +46,8 @@ Read `engine/SITE.md` (every field), and the part of `engine/kinds.mjs` for this
   - "Whatever you think": decide, and go on.
 - **The yes and no taps are orders.** No gallery means no gallery.
 - **What they already use wins.** A Toast, Square, Vagaro or Booksy link becomes the button. No link: leave `url` out, and the site writes the text message for the customer.
-- **Style:** the one in the answers. None there: pick from `engine/styles/` by the line in each `style.mjs`, the way this owner talks and looks. Their colors go in `colors`. What they said about color wins, unless nobody could read it; then get as close as you can and say so.
+- **Style:** the word in the answers. "You pick": `grep -h "says:" engine/styles/*/style.mjs` tells who each one suits. Pick the one that fits how this owner talks, looks and what pictures there are. Build it in two styles when you can't decide (it's one word) and keep the better one.
+- **Colors:** what they said about color wins, unless nobody could read it; then as close as you can get, and say so. Nothing said: take them from their logo, sign or pictures.
 - **Words:** plain and short, like the owner talking, in their own phrases. The first headline says what they do and where. No "elevate", "seamless", "crafted", "passion", "experience", "trusted", no exclamation marks, no long dashes. ’ for apostrophes. Every page needs a reason to be there: a page with two sentences on it isn't a page.
 - **Pictures:** only the ones marked good. A bad picture makes a good site look cheap, and a site with none can look finished. The best one goes on top. Say in `alt` what you see. No faces of customers, no kids, no readable plates: `photo.py set <name> blur …`. A blurry logo gets redrawn cleanly with the same words, shapes and colors, or left out. Never invent one.
 
