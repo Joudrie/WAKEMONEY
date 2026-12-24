@@ -3291,6 +3291,29 @@
   "looks": 1
  },
  {
+  "id": "Med-574",
+  "name": "Atlantic Travel Agency Medford",
+  "open": "unsure",
+  "why": "Company site shows a Dorchester address and other phone numbers, not the Medford ones",
+  "site": "fine",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://atlantic4travel.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "atlantic4travel.com lists 2026 tours from 1446 Dorchester Ave, Dorchester. Our Medford address and phone did not show on the page read; later visits hit a bot check.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://atlantic4travel.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-600",
   "name": "The IV Hub",
   "open": "yes",
@@ -3440,6 +3463,30 @@
   "looks": 1
  },
  {
+  "id": "Med-839",
+  "name": "Medford Properties",
+  "open": "probably",
+  "why": "Listing and our record agree on phone and address; nothing dated 2026",
+  "site": "page",
+  "phone": "(781) 395-1600",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Listed as Medford Properties Design and Construction. Only web page found is a directory-made localsearch.com page.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "photos of your design and building work",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/medford-ma/mip/medford-properties-design-and-construction-6019925",
+   "http://medfordpropertiesdesignandconstruction.localsearch.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-842",
   "name": "Angelo B Veneziano Associates",
   "open": "unsure",
@@ -3482,6 +3529,30 @@
   "source": [
    "https://www.wesleaf.com/",
    "http://www.wesleafdesignsanddecor.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-931",
+  "name": "Healey Bros",
+  "open": "probably",
+  "why": "Listing and our record agree on name, phone and town; listing gives no street; nothing dated 2026",
+  "site": "page",
+  "phone": "(781) 316-6133",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Listed as Healey Brothers Windows. Only web page found is a directory-made localsearch.com page.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "window photos and a free estimate button",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/medford-ma/mip/healey-brothers-windows-497341033",
+   "http://healeybrotherswindows.localsearch.com"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3530,6 +3601,30 @@
   "source": [
    "https://www.fleetrefrigeration.com/",
    "https://www.fleetrefrigeration.com/contact-us"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-939",
+  "name": "Omjoza Construction Inc",
+  "open": "probably",
+  "why": "Listing and our record agree on phone and address; nothing dated 2026",
+  "site": "page",
+  "phone": "(781) 395-1444",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Only web page found is a directory-made localsearch.com page with address, phone and hours.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "project photos and a call button",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/medford-ma/mip/omjoza-construction-inc-17148601",
+   "http://omjozaconstructioninc.localsearch.com"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3675,6 +3770,32 @@
    "https://npiprofile.com/npi/1073934204",
    "https://npifinder.com/1073934204/degre-chiropractic-llc",
    "https://npiscan.com/npi/1073934204"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1073",
+  "name": "Highland Development",
+  "open": "probably",
+  "why": "Own site shows the same phone and address; newest sitemap date is 2025",
+  "site": "old",
+  "phone": "(781) 393-0006",
+  "phone_ok": "site",
+  "website": "https://www.highlanddevelopment.net/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Construction management and development firm. Site is tiny on a phone. Its team page lists Ben Rogan as president.",
+  "skip": "",
+  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
+  "offer": "photos of your finished building projects",
+  "hours": "",
+  "source": [
+   "https://www.highlanddevelopment.net/",
+   "https://www.highlanddevelopment.net/contact",
+   "https://www.highlanddevelopment.net/team",
+   "https://www.highlanddevelopment.net/sitemap.xml"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3852,6 +3973,56 @@
   "looks": 1
  },
  {
+  "id": "Med-1182",
+  "name": "Mystic Valley Travel",
+  "open": "probably",
+  "why": "Own site shows the same phone and address; newest footer seen says 2022",
+  "site": "old",
+  "phone": "(781) 396-0710",
+  "phone_ok": "site",
+  "website": "https://mysticvalleytravel.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Site is tiny on a phone, and the contact page still carries a 2015 note about Saturdays.",
+  "skip": "",
+  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
+  "offer": "your upcoming tours and a call button",
+  "hours": "Mon-Fri 9am-6pm",
+  "source": [
+   "https://mysticvalleytravel.com/",
+   "https://mysticvalleytravel.com/contact.php",
+   "https://mysticvalleytravel.com/services.html"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1215",
+  "name": "JANET MAGLIOZZI DBA",
+  "open": "unsure",
+  "why": "Phone and address belong to Riverside Sheet Metal & Contracting, not the name on record",
+  "site": "fine",
+  "phone": "(781) 396-0070",
+  "phone_ok": "site",
+  "website": "https://riversidesheetmetal.net/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "This number and address are Riverside Sheet Metal & Contracting, which has a working phone-friendly site.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/medford-ma/mip/riverside-sheet-metal-contracting-inc-6358983",
+   "https://riversidesheetmetal.net/",
+   "https://riversidesheetmetal.net/contact/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1231",
   "name": "Hair by Mirian Marques",
   "open": "unsure",
@@ -3974,6 +4145,31 @@
   "looks": 1
  },
  {
+  "id": "Med-1300",
+  "name": "The Gutter Giants",
+  "open": "probably",
+  "why": "Listing shows our phone and address; nothing dated 2026",
+  "site": "down",
+  "phone": "(857) 829-9852",
+  "phone_ok": "listed",
+  "website": "http://theguttergiants.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "theguttergiants.com shows \"Site not found\". The listing also gives (857) 288-8808 as the main number. The other web address on record stops at a bot check.",
+  "skip": "",
+  "wrong": "theguttergiants.com shows a \"Site not found\" page.",
+  "offer": "a free estimate button for gutter work",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/medford-ma/mip/the-gutter-giants-531727909",
+   "http://theguttergiants.com",
+   "http://amerikanskiuluci.bg/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1301",
   "name": "Eyebrows Threading Houses",
   "open": "probably",
@@ -4021,6 +4217,30 @@
   "looks": 1
  },
  {
+  "id": "Med-1321",
+  "name": "J P Pino General Contracting",
+  "open": "probably",
+  "why": "Listing and our record agree on phone and address; nothing dated 2026",
+  "site": "page",
+  "phone": "(781) 395-3948",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Only web page found is a directory-made localsearch.com page. The listing also gives (781) 396-0611.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "job photos and a call button",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/medford-ma/mip/j-p-pino-general-contracting-3463037",
+   "http://jppinogeneralcontracting.localsearch.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1340",
   "name": "Automotive Services of Boston",
   "open": "probably",
@@ -4042,6 +4262,30 @@
    "http://www.medfordautomotive.com/",
    "http://automotiveservicesofboston.localsearch.com",
    "http://asoboston.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1355",
+  "name": "Wolrd of colors inc",
+  "open": "unsure",
+  "why": "No listing; only a similarly named painter site with different phone and street",
+  "site": "ask",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "bestpaintingboston.com is a good Medford painting site with a similar email name, but it shows 37 1st St and (857) 233-0316 and never says World of Colors. Not confirmed as theirs.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://bestpaintingboston.com",
+   "https://bestpaintingboston.com/about"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -4475,6 +4719,31 @@
   "looks": 1
  },
  {
+  "id": "Med-1524",
+  "name": "Remodeling Experts",
+  "open": "unsure",
+  "why": "Same phone and address are listed as AMR Construction & Remodeling",
+  "site": "down",
+  "phone": "(508) 246-7576",
+  "phone_ok": "listed",
+  "website": "https://www.remodelingexpertselitellc.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "The number and address are listed under AMR Construction & Remodeling, so ask which name they use. The web address on record has expired.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/medford-ma/mip/amr-construction-remodeling-495317703",
+   "http://amrconstructionremodeling.localsearch.com",
+   "https://www.remodelingexpertselitellc.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1531",
   "name": "Randy's Car Wash",
   "open": "no",
@@ -4636,6 +4905,31 @@
   "source": [
    "http://maurojoseph.localsearch.com",
    "https://www.yellowpages.com/medford-ma/mip/mauro-joseph-17932096"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1601",
+  "name": "Delta Design & Construction",
+  "open": "probably",
+  "why": "Listing and our record agree on phone and address; nothing dated 2026",
+  "site": "down",
+  "phone": "(781) 395-0600",
+  "phone_ok": "listed",
+  "website": "https://deltaconstruct.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "deltaconstruct.com goes to a for-sale page. The listing also shows the name Brazcon Construction and a second number, (781) 223-2370.",
+  "skip": "",
+  "wrong": "Your web address, deltaconstruct.com, now goes to a page offering it for sale.",
+  "offer": "photos of your design-build projects",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/medford-ma/mip/delta-design-construction-inc-16215574",
+   "http://deltadesignconstructioninc.localsearch.com",
+   "https://deltaconstruct.com"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -5097,6 +5391,30 @@
   "source": [
    "https://debontheweb.com",
    "https://www.mctaguerealtygroup.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-2661",
+  "name": "Boston Smart Construction",
+  "open": "unsure",
+  "why": "Listing has the same address but a different phone; web address is dead",
+  "site": "down",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.bostonsmartconstruction.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "bostonsmartconstruction.com does not resolve. The listing gives (781) 666-4043, our record (857) 991-2298.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/medford-ma/mip/boston-smart-construction-561009619",
+   "http://www.bostonsmartconstruction.com/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -12573,7 +12891,7 @@
   "page": "",
   "note": "Small law firm. The web address on its Birdeye listing shows 'Site not found'. Use 233-9191.",
   "skip": "",
-  "wrong": "The website listed for your firm on Birdeye just says 'Site not found.'",
+  "wrong": "The website listed for your firm just says 'Site not found.'",
   "offer": "practice areas and a consultation request",
   "hours": "",
   "source": [
@@ -14007,7 +14325,7 @@
   "page": "",
   "note": "Weak lead: under the construction banner there is a working, phone-friendly site with menu, gallery and hours. Family name on site: Oliviero.",
   "skip": "",
-  "wrong": "Your website has a big \"Website Under Construction\" banner across the top of the pages.",
+  "wrong": "Your website has a big 'Website Under Construction' banner across the top of the pages.",
   "offer": "your menu and hours, with no banner",
   "hours": "Thu 4-10pm (Christmas Eve may differ)",
   "source": [
@@ -17171,7 +17489,7 @@
   "page": "",
   "note": "Now goes by Kutchin Law Group.",
   "skip": "",
-  "wrong": "I opened kutchinlawgroup.com and all it says is “Hello world! Welcome to WordPress.”",
+  "wrong": "I opened kutchinlawgroup.com and all it says is 'Hello world! Welcome to WordPress.'",
   "offer": "who you are, what cases you take and a call button",
   "hours": "",
   "source": [

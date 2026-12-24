@@ -7,10 +7,10 @@ import json,re,datetime as dt,collections
 J=lambda f:json.load(open(f)); A,T,CO,CARDS,X,S=J('private/all.json'),J('private/towns.json'),J('private/cols.json'),J('private/calls.json'),{x['id']:x for x in J('work/leads/fixes.json')},J('work/leads/plan.json')
 KIND=CO['cols'][0]['o']; code=lambda t:t.replace(' ','')[:3]; n=[0]*len(T); card={b['i']:b for d in CARDS['days'] for b in d['l']}; DONE=set(S.get('done',[]))
 # group: heading, when to call (order in the day, words, short), the words that stay the same all day, kinds in it
-G=[('Heating, plumbing, electric, roofs',1,'8 to 9 AM, before the first job',"When something breaks at home, people call the first company that looks real.",['Plumber']),
+G=[('Heating, plumbing, electric, roofs',1,'8 to 10 AM, before the day gets busy',"When something breaks at home, people call the first company that looks real.",['Plumber']),
 ('Garages, body shops, car places',4,'9 to 11 AM',"When a car breaks down, people call the first place they can find.",['Garage','Car or']),
-('Builders and remodelers',1,'8 to 9 AM, before the first job',"People want to see your work before they call.",['Remodeler']),
-('Painters, yards, cleaning, movers',1,'8 to 9 AM, before the first job',"People want to see your work before they call.",['Painter','Mover']),
+('Builders and remodelers',1,'8 to 10 AM, before the day gets busy',"People want to see your work before they call.",['Remodeler']),
+('Painters, yards, cleaning, movers',1,'8 to 10 AM, before the day gets busy',"People want to see your work before they call.",['Painter','Mover']),
 ('Hair, nails, barbers, spas',5,'10 to 11:30 AM, not Mondays',"People want your prices and a way to book from their phone.",['Hair']),
 ('Gyms, classes, daycares',8,'12:30 to 2:30 PM, before classes and at nap time',"Parents and new members look up the schedule before they call.",['Classes','Daycare']),
 ('Dentists, doctors, health',6,'10 AM to noon. Ask for the office manager',"New patients look you up before they call.",['Dentist','Doctor','Home care','Chiropractor','Counselor']),

@@ -15,7 +15,7 @@ Read `chats/0-rules.md` and `chats/orders.md` first. They win over this file. Ne
 ```
 git fetch origin && git status          # your own branch, started from the one README.md names
 node tools/site.mjs open                # puts the working files in private/
-S=.claude/skills/add-town; mkdir -p ~/leads/in ~/leads/out ~/towns; cp $S/{lookup,first,check,direct}.md $S/open.{js,sh} ~/leads/
+S=.claude/skills/add-town; mkdir -p ~/leads/in ~/leads/out ~/towns; cp $S/{lookup,first,check,direct,again}.md $S/open.{js,sh} ~/leads/
 ```
 Look in `work/leads/towns.json`, `work/towns/` and `private/towns.json`. If the town is already in, this is a refresh: skip to step 4.
 
@@ -51,13 +51,20 @@ python3 -I $S/split.py ~/leads/in/danvers.json ~/leads/in/danvers-probe.json dan
 Read the names once. Anything that isn't a business to sell to goes back to step 3. Never skip the guesser and the Yellow Pages: they find good websites and new numbers the records missed.
 
 ## 5. Look up every green
-**Searches first.** One turn has 1,000 web searches for you and all your agents together, and gets about 100 back an hour. One name takes one to two. If there are more names than that, send the best scores with searches and the rest with `direct.md`.
+**Searches run out.** One turn has about 1,000 web searches for you and all your agents together, and a name takes one or two. So one town at a time, best scores first. When they're used up, don't wait and don't get around it: do the rest without searches (below), and tell Sean to type “continue” another day for what's left.
 
 One agent per pile, 10 to 15 at a time, `sonnet`, with this and nothing more:
 
 > Read /root/leads/first.md and do what it says. Your pile is dan01.
 
-Put today's date in `first.md` and `direct.md` first. When searches are used up, the same line with `direct.md`.
+Put today's date in the copies of `first.md`, `direct.md` and `again.md` in `~/leads` first.
+
+**Without searches:** keep only the names that have something to open, and use `direct.md` in that line instead of `first.md`.
+```
+python3 -I $S/greens.py Danvers ~/leads/in/danvers2.json && python3 -I $S/listings.py Danvers ~/leads/in/danvers2.json
+python3 -I $S/cut.py ~/leads/in/danvers2.json ~/leads/in/danvers-probe.json ~/leads/in/danvers3.json ~/leads/in/danvers-later.json
+```
+The names in `danvers-later.json` go in your status file. Agents write “unsure” when they just couldn't search. Take those out before you merge, or nobody ever looks again.
 
 Then `python3 -I $S/merge.py ~/leads/in/danvers.json ~/leads/out/dan*.json`. It checks what they handed in. **Look at every line it flags.** Merge each file once. A name nobody could look up stays out of the file, so `greens.py` lists it again next time.
 
@@ -65,7 +72,7 @@ Then `python3 -I $S/merge.py ~/leads/in/danvers.json ~/leads/out/dan*.json`. It 
 ```
 python3 -I $S/greens.py --again Danvers ~/leads/in/danvers2.json      # the ones that passed
 ```
-Pile those the same way (prefix `danb`). New agents: "Read lookup.md, then check.md, and do what check.md says. Today is [date]. Input ..., output ..., scratch folder ...". They try to prove the first look wrong. About one in six fails here, so don't skip it.
+Run `listings.py` on that list too, then pile it the same way (prefix `danb`). New agents: "Read /root/leads/lookup.md, then /root/leads/check.md, and do what check.md says. Today is [date]. Input ..., output ..., scratch folder ...". Without searches: "Read /root/leads/again.md and do what it says. Your pile is danb01." They try to prove the first look wrong. About one in six fails here, so don't skip it.
 
 ## 6. Check it yourself
 ```

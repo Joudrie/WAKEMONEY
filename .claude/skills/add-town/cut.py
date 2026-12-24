@@ -1,9 +1,12 @@
-import json,sys,re
-town,out=sys.argv[1:3]; H=json.load(open('/root/leads/hints.json')); P=json.load(open(f'/root/leads/in/{town}-probe.json')); G=json.load(open(f'/root/leads/in/{town}2.json')); go=[];later=[]
+#!/usr/bin/env python3
+"""python3 -I cut.py <list.json> <probe.json> <go.json> <later.json>    For when web searches run out. Puts names with something to open (a Yellow Pages entry, a website, a guess that loaded, their own email domain, a hint) in go.json and the rest, which need a search, in later.json.
+Hints from earlier rounds: ~/leads/hints.json, {"Dan-12": "what somebody found"}."""
+import json,sys,re,os
+G,P=(json.load(open(a)) for a in sys.argv[1:3]); h=os.path.expanduser('~/leads/hints.json'); H=json.load(open(h)) if os.path.exists(h) else {}; go=[]; later=[]
 for d in G:
     if d['ID'] in H: d['hint']=H[d['ID']]
-    dom=re.sub(r'.*@','',d.get('Email') or ''); free=re.search(r'gmail|yahoo|aol|hotmail|comcast|verizon|outlook|icloud|msn|live\.',dom)
-    dead="doesn't resolve" in d.get('hint','')
-    ok=d.get('listing') or d['ID'] in P or (d.get('Website on record') and not dead and not re.search('facebook|instagram',d['Website on record'])) or (dom and not free and not dead) or (d.get('hint') and not dead and 'bot check' not in d['hint'])
+    dead="doesn't resolve" in d.get('hint',''); web=d.get('Website on record') or ''; dom=re.sub(r'.*@','',d.get('Email') or ''); own=dom and not re.search(r'gmail|yahoo|aol|hotmail|comcast|verizon|outlook|icloud|msn|live\.',dom)
+    ok=d.get('listing') or d['ID'] in P or (not dead and ((web and not re.search('facebook|instagram',web)) or own or (d.get('hint') and 'bot check' not in d['hint'])))
     (go if ok else later).append(d)
-json.dump(go,open(out,'w'),indent=1,ensure_ascii=False); json.dump([d['ID'] for d in later],open(f'/root/leads/in/{town}-later.json','w')); print(len(go),'can be checked directly,',len(later),'need a search')
+for f,L in zip(sys.argv[3:5],(go,later)): json.dump(L,open(f,'w'),indent=1,ensure_ascii=False)
+print(len(go),'can be checked without a search,',len(later),'need one')
