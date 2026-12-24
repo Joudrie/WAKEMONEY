@@ -20,5 +20,5 @@ Words are in `src/words.mjs`. Then `cd src && node build.mjs`.
 - **The logo:** `src/logo.svg`, one color, `fill="currentColor"` so it's white on red and black on yellow.
 - **Sean's photo:** save it as `site/img/wall/sean.jpg` and build. It shows up in "Hey, I'm Sean".
 - **A real review:** one line in `REVIEWS` in `src/words.mjs`. The block shows up by itself.
-- **Newer samples from chat 5:** build them with `tools/templates/all.mjs`, then `node src/samples.mjs <that folder>`, and with the site running (see Test) `node src/pics.mjs` for new pictures.
+- **Newer samples from chat 5:** build them with `STILL=1 node tools/templates/all.mjs` (skips the moving versions), then `node src/samples.mjs <that folder>`, and with the site running (see Test) `node src/pics.mjs` for new pictures.
 - **Test:** `cd site && python3 -m http.server 8124`, then `node src/test.mjs taps`, and `names 390`, `names 1280`, `links`, `slow`.
