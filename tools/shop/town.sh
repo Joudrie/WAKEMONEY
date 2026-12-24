@@ -1,7 +1,7 @@
 # bash tools/shop/town.sh Peabody 01960 -71.02,-70.90,42.50,42.58 ~/towns/peabody
 # Gets the public records for one town and runs tools/town.py on them until it's done. The box is west,east,south,north. Safe to run again: it keeps what it has.
 # The first town reads 13 big loan files and keeps only this area's rows, so run it in the background. Towns next to each other in ~/towns share them.
-T=$1; Z=$2; B=$3; mkdir -p "$4"; D=$(cd "$4" && pwd); R=$(cd "$(dirname "$0")/../.." && pwd); export P=$(dirname "$D")/loans; mkdir -p "$P"; cd "$D"
+T=$1; Z=$2; B=$3; mkdir -p "$4"; D=$(cd "$4" && pwd); R=$(cd "$(dirname "$0")/../.." && pwd); export P=$(dirname "$D")/loans; mkdir -p "$P"; cd "$D"; echo "${T// /_} $Z $B" > args.txt
 PY=$(dirname "$D")/py; [ -x "$PY/bin/duck" ] || { python3 -m venv "$PY" && "$PY/bin/pip" -q install --disable-pip-version-check duckdb numpy pandas && ln -s python "$PY/bin/duck"; } || exit 1
 one(){ [ -f "$P/$1.txt" ] && return; curl -sS --retry 3 -m 1500 "https://data.sba.gov/sites/default/files/distribution/SBA-OCA-2022-07-001/$1.csv" | grep -iE ',"?(woburn|peabody|medford|malden|burlington|danvers|winchester|middleton|wilmington|north reading|lynn|revere|everett|salem|beverly|swampscott|arlington)"?,"?MA' > "$P/$1.part"; [ "${PIPESTATUS[0]}" = 0 ] && mv "$P/$1.part" "$P/$1.txt"; echo "$1 $(wc -l < "$P/$1.txt")"; }; export -f one
 (echo public_150k_plus_240930; seq -f 'public_up_to_150k_%g_240930' 1 12) | xargs -P 4 -I{} bash -c 'one {}'
@@ -17,4 +17,4 @@ ok=[r for r in ids.values() if any(a['address_purpose']=='LOCATION' and a['city'
 print('health registry',len(ok),'| loans',sum(1 for f in glob.glob('ppp/*.txt') for r in csv.reader(open(f,errors='ignore')) if len(r)==53 and r[6].strip().upper()==T and r[7]=='MA'))
 P
 for i in $(seq 1 25); do env -u AWS_ACCESS_KEY_ID -u AWS_SECRET_ACCESS_KEY -u AWS_SESSION_TOKEN timeout 240 "$PY/bin/python" -I "$R/tools/town.py" "$T" "$Z" "$B" . > run.log 2>&1; tail -n 2 run.log | cut -c1-200; grep -q "more to do" run.log || break; done
-ls -la town.json; echo "Next: node tools/look.js $D, run this once more, then read README.md on adding a town."
+ls -la town.json; echo "Next: bash .claude/skills/add-town/look.sh $D, then the add-town skill, step 3."
