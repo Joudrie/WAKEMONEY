@@ -968,6 +968,29 @@
   "looks": 1
  },
  {
+  "id": "Mal-539",
+  "name": "Children's Academy Childcare",
+  "open": "unsure",
+  "why": "Only an undated Winnie daycare listing",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Winnie lists a small home daycare, license P-264235, weekdays 7 to 5. No phone or website found.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://winnie.com/place/childrens-academy-malden"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-588",
   "name": "Drx Malden Professionals P.c",
   "open": "probably",
@@ -1035,6 +1058,30 @@
   "source": [
    "http://www.llserv.com",
    "https://www.llserv.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-642",
+  "name": "Gallagher And Associates Pc",
+  "open": "unsure",
+  "why": "Only undated lawyer directory listings",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Avvo lists Gallagher & Associates, P.C. at 14 Summer St Ste 102. No phone or website confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.avvo.com/attorneys/02148-ma-julia-gallagher-1430210.html",
+   "https://www.avvo.com/attorneys/02148-ma-owen-gallagher-1366747.html"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -1130,6 +1177,31 @@
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/conti-philip-b-dmd-527603382",
    "https://www.yellowpages.com/malden-ma/mip/mccormack-jr-christopher-dmd-552378522"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-725",
+  "name": "T&J Auto Service, Inc.",
+  "open": "probably",
+  "why": "Birdeye and BBB listings agree on 36 Charles St; no dated 2026 proof",
+  "site": "down",
+  "phone": "(781) 397-0801",
+  "phone_ok": "listed",
+  "website": "http://www.tjautoservice.com",
+  "ask_for": "",
+  "stars": "4.6 (93)",
+  "page": "",
+  "note": "Listed at 36 Charles St, not 30. The listing phone differs from the one on record, (781) 322-4343, which was not confirmed.",
+  "skip": "",
+  "wrong": "I typed in tjautoservice.com, the web address listed for you, and got an auto shop in Arlington, Virginia.",
+  "offer": "your repair and auto glass services",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/t-j-auto-services-inc-156036515651036",
+   "https://bbb.org/us/ma/malden/category/auto-repair/accredited",
+   "https://tjautoservice.com"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -1349,6 +1421,31 @@
   "looks": 1
  },
  {
+  "id": "Mal-921",
+  "name": "Autos Bazaar",
+  "open": "probably",
+  "why": "Birdeye listing with 272 Google reviews, the ones shown about a year old; nothing says closed",
+  "site": "down",
+  "phone": "(781) 786-2922",
+  "phone_ok": "listed",
+  "website": "https://www.autosbazaar.com/",
+  "ask_for": "",
+  "stars": "4.8 (272)",
+  "page": "",
+  "note": "Used car dealer. Their old web address now shows a 'domain is no longer active' notice. Another auto business is listed at the same address. No review dated 2026 seen.",
+  "skip": "",
+  "wrong": "I went to autosbazaar.com and it says the domain is no longer active.",
+  "offer": "your cars for sale with photos and prices",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/autos-bazaar-corp-167733328634894",
+   "https://reviews.birdeye.com/d/automotive/malden-ma",
+   "https://www.autosbazaar.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-947",
   "name": "Darien Home Health Care",
   "open": "unsure",
@@ -1418,6 +1515,31 @@
    "https://birengoldlaw.com",
    "https://www.yellowpages.com/malden-ma/mip/goldberg-jeffrey-p-aty-542750140",
    "https://www.yellowpages.com/malden-ma/mip/birenbaum-goldberg-llp-497578042"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-971",
+  "name": "Ronald A Pressman",
+  "open": "probably",
+  "why": "lawyer directory listings agree on address and phone; undated",
+  "site": "page",
+  "phone": "(781) 324-1111",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/407432086120909",
+  "note": "Personal injury lawyer, Suite 202. The directories are all from one network, and nothing dated 2026 was seen.",
+  "skip": "",
+  "wrong": "I looked you up and couldn't find a website for your practice, only lawyer directory listings.",
+  "offer": "what injury cases you take, call button",
+  "hours": "",
+  "source": [
+   "https://lawyers.justia.com/lawyer/ronald-a-pressman-1493181",
+   "https://lawyers.law.cornell.edu/lawyer/ronald-a-pressman-1493181",
+   "https://lawyers.oyez.org/lawyers/massachusetts/malden"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -1566,6 +1688,53 @@
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/cc-cruz-carpentry-corp-481309073",
    "http://gosafeh20.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-1088",
+  "name": "Boston North Services",
+  "open": "unsure",
+  "why": "No listing found; only the record and a Facebook page we could not open",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Nothing found to confirm the business or its phone. The web address from their email does not load.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://bostonnorthservices.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-1100",
+  "name": "Best Electrical, LLC",
+  "open": "probably",
+  "why": "undated Angi and HomeAdvisor listings at 26 Watts St",
+  "site": "page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/103020458074361",
+  "note": "Listings show the business but no phone number.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://angi.com/companylist/us/ma/malden/best-electrical-llc-reviews-1.htm",
+   "https://match.angi.com/rated.BestElectrical.98994749.html"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -1813,6 +1982,29 @@
   "looks": 1
  },
  {
+  "id": "Mal-1246",
+  "name": "Eco Framing & Roofing",
+  "open": "unsure",
+  "why": "no listing found",
+  "site": "down",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://ecoframingma.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/179491631910301",
+  "note": "The email's domain, ecoframingma.com, shows a Hostinger parked page.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://ecoframingma.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-1257",
   "name": "DJ's Martial Arts Center",
   "open": "probably",
@@ -1879,6 +2071,29 @@
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/sasso-landscaping-inc-4276146",
    "https://www.sassolandscapinginc.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-1305",
+  "name": "Rajit Shrestha",
+  "open": "unsure",
+  "why": "one undated Realty.com office listing",
+  "site": "page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/1149724288539400",
+  "note": "Listed as an agent on the team at 360 Realty LLC, 671 Salem St.",
+  "skip": "part of a bigger one",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.realty.com/office/81572/360_realty_llc"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2005,6 +2220,30 @@
   "looks": 1
  },
  {
+  "id": "Mal-1364",
+  "name": "Doris Family Daycare",
+  "open": "unsure",
+  "why": "No listing for this name or address found in search",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Hardly any trace found. The Facebook page on record asks for a login, so the phone is not confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://winnie.com/malden-ma/in-home-daycares",
+   "https://www.care.com/family-child-care/malden-ma-page2"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-1378",
   "name": "John Cacciatore Plumbing & Heating Inc",
   "open": "probably",
@@ -2024,6 +2263,29 @@
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/jc-plumbing-heating-542035985",
    "https://jcplumbingheatingma.localsearch.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-1387",
+  "name": "North Shore Details",
+  "open": "unsure",
+  "why": "Only an undated car wash directory listing; it also shows a Revere address",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Way.com lists this name in Malden and also in Revere. Phone not confirmed; Facebook asks for a login.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.way.com/carwashdetails/8128625/North-Shore-Details"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2072,6 +2334,52 @@
   "source": [
    "https://easytaxinc.com/pt/",
    "https://easytaxinc.com/pt/contato/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-1408",
+  "name": "Tire Center William",
+  "open": "probably",
+  "why": "Birdeye listing with Google reviews; newest seen about a year old (2025)",
+  "site": "page",
+  "phone": "(857) 266-2701",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "4.9 (15)",
+  "page": "https://www.facebook.com/100903302886379",
+  "note": "Tire shop in a very small garage. Broadway Auto Motors is listed at the same address.",
+  "skip": "",
+  "wrong": "I looked you up and couldn't find a website for you, only review listings.",
+  "offer": "call button for tires, with directions",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/tire-center-william-167815517198094"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-1409",
+  "name": "Broadway Auto Motors",
+  "open": "unsure",
+  "why": "one Birdeye listing; reviews seen are two or more years old",
+  "site": "page",
+  "phone": "(857) 500-4442",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "4.2 (41)",
+  "page": "https://www.facebook.com/275668920913250",
+  "note": "No dated sign from 2026. Tire Center William is listed at the same address.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/broadway-auto-motors-167748906607915"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2198,6 +2506,29 @@
   "looks": 1
  },
  {
+  "id": "Mal-1434",
+  "name": "Malden Music Studio",
+  "open": "unsure",
+  "why": "Only an undated guitar teacher listing in search; that page no longer loads",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "A search excerpt showed a Malden guitar teacher under this name, without a street address or phone.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://playguitar.com/teachers/profile/malden-music-studio"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-1441",
   "name": "Nally Plumbing",
   "open": "probably",
@@ -2243,6 +2574,31 @@
    "https://www.yellowpages.com/malden-ma/mip/boston-masonry-restoration-531535211",
    "http://bostonmasonryrestoration.localsearch.com",
    "https://www.bostonmasonry.com/contact/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-1471",
+  "name": "F F Motorsports",
+  "open": "probably",
+  "why": "FF Family & Friends Auto Repair site at 17 Charles St says 2026; appears to be the same FF shop",
+  "site": "fine",
+  "phone": "(781) 480-3315",
+  "phone_ok": "site",
+  "website": "https://fffamilyfriendsautorepair.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Appears to go by FF Family & Friends Auto Repair now (same address, FF initials; the link is inferred). It already has a good website. The old listing shows (781) 420-2592.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://fffamilyfriendsautorepair.com",
+   "https://reviews.birdeye.com/ff-motorsports-corp-167686528686459",
+   "https://www.yellowpages.com/malden-ma/mip/ff-family-friends-auto-repair-538672261"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3438,6 +3794,30 @@
   "looks": 1
  },
  {
+  "id": "Med-797",
+  "name": "Nunzio's Upholstering",
+  "open": "probably",
+  "why": "Birdeye and an upholstery directory agree on 204 Salem St; newest reviews seen are about a year old, nothing against it",
+  "site": "none",
+  "phone": "(781) 396-7224",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "5.0 (14)",
+  "page": "",
+  "note": "Upholstery shop with strong Google reviews, as shown on Birdeye. No dated 2026 sign seen; no website found.",
+  "skip": "",
+  "wrong": "I looked you up and couldn't find a website for you, only listings like Birdeye.",
+  "offer": "before and after photos of your reupholstery",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/nunzios-upholstering-156046425031892",
+   "https://upholsteryshops.pages.dev/massachusetts/medford/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-806",
   "name": "Syracuse Surge Corp.",
   "open": "unsure",
@@ -3534,6 +3914,30 @@
   "looks": 1
  },
  {
+  "id": "Med-921",
+  "name": "Medford Plumbing & Co.",
+  "open": "unsure",
+  "why": "one undated Superpages listing",
+  "site": "none",
+  "phone": "(617) 440-9208",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "medfordplumbingco.com is a lead-generation site with another number, not this business.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://cars.superpages.com/medford-ma/plumbing-drain-sewer-cleaning",
+   "https://medfordplumbingco.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-931",
   "name": "Healey Bros",
   "open": "probably",
@@ -3553,6 +3957,30 @@
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/healey-brothers-windows-497341033",
    "http://healeybrotherswindows.localsearch.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-932",
+  "name": "Supreme Property Management",
+  "open": "unsure",
+  "why": "only trace seen is a Boston Thumbtack profile with this name, reviews 2015-2016, not clearly the same business",
+  "site": "page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/144691512573041",
+  "note": "Nothing recent found and the number isn't confirmed. Their Facebook page on record asks for a login.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.thumbtack.com/ma/boston/property-management/supreme-property-management/service/230514142371931203",
+   "https://www.facebook.com/144691512573041"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3679,6 +4107,52 @@
   "looks": 1
  },
  {
+  "id": "Med-962",
+  "name": "Anthony Morelli Electric",
+  "open": "unsure",
+  "why": "only an undated BBB category listing",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Little trace found. The record's Facebook page was not opened.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://prod.bbb.org/us/ma/winchester/category/electrician"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-978",
+  "name": "H K Tailoring",
+  "open": "yes",
+  "why": "Yelp review shown on MapQuest as 7 months old, about spring 2026",
+  "site": "none",
+  "phone": "(781) 483-3340",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "A tailor shop (alterations, repairs, leather work), not a remodeler. MapQuest shows 20 reviews.",
+  "skip": "",
+  "wrong": "I couldn't find a website for your shop, only directory listings like MapQuest.",
+  "offer": "your alterations list and shop hours",
+  "hours": "",
+  "source": [
+   "https://www.mapquest.com/us/massachusetts/hk-tailoring-21051832"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-980",
   "name": "Fantasia's Automotive, Body & Frame Inc.",
   "open": "unsure",
@@ -3697,6 +4171,30 @@
   "hours": "",
   "source": [
    "https://obsautoservice.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-988",
+  "name": "Brooks Law",
+  "open": "probably",
+  "why": "several lawyer directories agree on the address; no dated 2026 proof",
+  "site": "ask",
+  "phone": "(617) 245-8090",
+  "phone_ok": "listed",
+  "website": "https://brookslawfirm.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "A directory links brookslawfirm.com, which refused our request. Check it before calling. Listed number differs from the one on record.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://lawyers.uslegal.com/attorney/brooks-law-83722083/",
+   "https://lawyers.law.cornell.edu/lawyer/arinda-rae-brooks-1640089"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3820,6 +4318,30 @@
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/mas-painting-527651056",
    "https://www.maspainting.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1077",
+  "name": "Paul F. Levy, D.d.s., Pc",
+  "open": "probably",
+  "why": "several dental listings agree on address and phone; no dated 2026 proof",
+  "site": "none",
+  "phone": "(781) 395-2000",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Periodontist (gum specialist). Listings disagree on whether new patients are accepted.",
+  "skip": "",
+  "wrong": "I couldn't find a website for your office, only directory listings.",
+  "offer": "a new patient and referral page",
+  "hours": "",
+  "source": [
+   "https://www.npino.org/npi/levy-paul-frank-1891861498.html",
+   "https://npifinder.com/1891861498/paul-frank-levy"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3998,6 +4520,31 @@
   "looks": 1
  },
  {
+  "id": "Med-1214",
+  "name": "Puccio Electric",
+  "open": "probably",
+  "why": "several directory listings agree; no dated 2026 proof",
+  "site": "ask",
+  "phone": "(781) 391-6057",
+  "phone_ok": "listed",
+  "website": "http://www.puccioelectric.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Their website shows a bot check, so we could not judge it.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.regionaldirectory.us/ma/10586015.htm",
+   "https://lantern.llc/b/puccio-electric-medford",
+   "http://www.puccioelectric.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1215",
   "name": "JANET MAGLIOZZI DBA",
   "open": "unsure",
@@ -4091,6 +4638,30 @@
   "source": [
    "http://www.customtees.biz/",
    "http://www.customtees.biz/contact_us.htm"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1271",
+  "name": "Carr-Dee Test Boring and Construction",
+  "open": "probably",
+  "why": "business directory and Harvard archive entries; no dated 2026 proof",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Test drilling firm (soil borings), not a home remodeler. Phone not confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://naicslist.com/company-profile/carr-dee-corporation-medford-ma-02155",
+   "https://www.thedriller.com/articles/86096-carr-dee-gets-to-the-bottom-of-it"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -4314,6 +4885,29 @@
   "looks": 1
  },
  {
+  "id": "Med-1365",
+  "name": "First Choice Electric",
+  "open": "unsure",
+  "why": "search found no listing at this address",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "No listing found. A HomeAdvisor profile for 'First Choice Electric Service Co' may or may not be them.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.homeadvisor.com/rated.firstchoiceelectricserviceco.155639822.html"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1369",
   "name": "Kwik Auto Body Supplies",
   "open": "probably",
@@ -4379,6 +4973,29 @@
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/peter-needham-electrical-457951312",
    "https://peterneedhamelectrical.net/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1386",
+  "name": "Garber's Home Improvement",
+  "open": "unsure",
+  "why": "search found no listing for this name or address",
+  "site": "ask",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "The email domain on record, pegconstruction.com, forwards to pegcompanies.com, which shows a bot check. The number on record has a 607 area code.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://pegconstruction.com"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -4574,6 +5191,29 @@
   "looks": 1
  },
  {
+  "id": "Med-1445",
+  "name": "J & J Building and Remodeling",
+  "open": "unsure",
+  "why": "only undated BBB category listing with a Medford ZIP; no street or phone seen",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Phone and Grant Ave address not confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://bbb.org/us/ma/medford/category/remodel-contractors"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1464",
   "name": "Wellness The Center For Muscular Therapy",
   "open": "unsure",
@@ -4616,6 +5256,30 @@
   "source": [
    "https://practicefinder.newpatientsinc.com/dental/dr-ali-mashayekhi-dmd-medford-ma/",
    "https://npifinder.com/1740941426/ali-mashayekhi-dmd-family-dentistry-pc"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1482",
+  "name": "Law Office of Michael A. Dixon",
+  "open": "probably",
+  "why": "Birdeye page with a Google review marked a year old; no dated 2026 proof",
+  "site": "ask",
+  "phone": "(781) 391-7117",
+  "phone_ok": "listed",
+  "website": "http://attorneymichaeldixon.com/",
+  "ask_for": "",
+  "stars": "5.0 (9)",
+  "page": "",
+  "note": "Has a web address, attorneymichaeldixon.com, that shows a bot check. Call 391-7117, not the number on record.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/law-offices-of-michael-a-dixon-155661957656167",
+   "http://attorneymichaeldixon.com/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -4886,6 +5550,31 @@
   "looks": 1
  },
  {
+  "id": "Med-1596",
+  "name": "Little Stars Family Daycare",
+  "open": "probably",
+  "why": "undated MapQuest and Trustedcare listings agree on address",
+  "site": "ask",
+  "phone": "(781) 322-6535",
+  "phone_ok": "listed",
+  "website": "http://denyslittlestars.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/357406407706321",
+  "note": "Their website shows a bot check, so look at it on a phone before calling.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://startpage.mapquest.com/us/massachusetts/little-stars-family-day-care-652551025",
+   "https://trustedcare.com/ma/medford/daycares/little-stars-family-daycare-ZyqPNVfrc",
+   "http://denyslittlestars.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1600",
   "name": "Joseph Mauro",
   "open": "unsure",
@@ -5028,6 +5717,29 @@
    "http://georgesrealtyservices.com/",
    "https://www.yellowpages.com/medford-ma/mip/georges-realty-services-516996382",
    "http://georgesrealtyservices.localsearch.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1653",
+  "name": "Johns Auto And Tire Repair",
+  "open": "unsure",
+  "why": "no listing found; Superpages shows a plumbing company at 514 Riverside Ave",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/1007971949369592",
+  "note": "Couldn't find this garage in any listing. Check it exists before calling.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.superpages.com/medford-ma/heating-contractors"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -5296,6 +6008,30 @@
   "source": [
    "https://www.ronaynerealty.com/",
    "https://www.yellowpages.com/medford-ma/mip/ronayne-realty-487882865"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-2532",
+  "name": "Global Mechanical",
+  "open": "unsure",
+  "why": "only undated Superpages and YellowPages listings; old web address is dead",
+  "site": "down",
+  "phone": "(781) 391-2500",
+  "phone_ok": "listed",
+  "website": "http://globalmechanical.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/117620528298291",
+  "note": "Listed as Global Mechanical Inc, established 1996. No dated sign from 2026.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.superpages.com/medford-ma/bpp/global-mechanical-inc-8016291",
+   "https://www.yellowpages.com/medford-ma/mip/global-mechanical-inc-8016291"
   ],
   "date": "2026-12-24",
   "looks": 1
