@@ -14,8 +14,8 @@ Real times, start to finish, from the clock in each folder. The judge plays the 
 | Lawyer | classic | 8 | 8 of 10, small fixes first | Name ran out of its frame on big screens, phone menu crooked, “what I don’t take” was too low |
 | Body shop | bold | 9 | 7 of 10, fix first | Said “closed” and “come till 6” on one page, “no oil changes” was too low, photos were hard to send |
 | Nail salon | warm, with a moving piece | 15 | 7 of 10, fix first | Prices in cursive are hard to read, “door on the left” wasn’t on the first screen, sign said open on Christmas |
-| Dance studio | clean, with a moving piece | 17 | being judged | |
-| Pizza and subs | warm, with a moving piece | 19 | being judged | |
+| Dance studio | clean, with a moving piece | 17 | 7 of 10, fix first | Every time and age right. On a phone, tapping Jazz said “nothing that day”; teachers filled in where she never said one |
+| Pizza and subs | warm, with a moving piece | 19 | 8 of 10, fix first | All 69 dishes and 107 prices right. The front said “Pepperoni $11” without saying it’s a small one |
 | Electrician | clean | 12 | 7 of 10, fix first | Said “we” for a one-person business, the text button on a computer gave a blank note |
 
 Every fault goes into the maker or the check, so the next site can’t have it. Then everybody gets built again.

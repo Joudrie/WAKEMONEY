@@ -82,3 +82,5 @@ A moving piece is one of a kind: that's what the owner is told. Never make one t
 - **typewriter**: A 1920s typewriter in ruby enamel that really types, letter by letter
 - **popup**: A big hardcover that opens, and the firm's own white Victorian pops up out of the pages
 - **gloves**: Two hockey gloves with the shop's name on the cuffs drop off, and the ten nails under them get painted and spell the ten letters of the name
+- **recital**: The circle of a dance school’s logo tips over into a stage, and slippers, tap shoes and sneakers each dance on it
+- **bomb**: A steak bomb sub with a lit fuse goes off, lands back in the roll and gets boxed

@@ -10,7 +10,7 @@ description: Use when Sean pastes an owner's answers (the prompt from the questi
 **The aim:** a customer on a phone finds the hours, the prices and the phone number in five seconds, and the owner thinks it looks expensive.
 
 Two rules above everything else:
-1. **Only true things.** A fact, price, year, review or claim is in the answers, or it isn't on the site. The one exception is a list of services nobody gave us, marked `"guess": 1`.
+1. **Only true things.** A fact, price, year, review or claim is in the answers, or it isn't on the site. The one exception is a list of services nobody gave us, marked `"guess": 1`. A blank you could fill in yourself (which teacher, small or large, how fast they answer) is a question for `ASK.md`. The same goes for a promise: “we'll call you back”, “not listed? call us”.
 2. **Nothing about a customer goes in the WAKEMONEY repo.** It's public. Their folder is `~/sites/<slug>`, and it gets its own private repo.
 
 | By | Done |
@@ -41,7 +41,7 @@ Read `engine/SITE.md` (every field), and run `node engine/kinds.mjs <kind>`: one
 
 - **Read the answers twice.** Everything the owner said ends up on the site, in `ask`, or in `left` with the reason.
   - Two answers to one question (closes at 5, there till 6): pick the safe one, print only that one, everywhere, and put it in `ask`. Never both on the site.
-  - Private things (a home address, a cell that's "just for you", a child's name) stay off the site: `left`.
+  - Private things (a home address, a cell that's "just for you", a child's name) stay off the site: `left`. So does the child's story without the name. In a small town everybody knows who it is.
   - Something we don't do (pay on the site, "number one on Google") goes in `ask`, with what we do instead.
   - "Whatever you think": decide, and go on.
 - **The yes and no taps are orders.** No gallery means no gallery.
