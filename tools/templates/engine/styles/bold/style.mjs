@@ -2,7 +2,7 @@
 import fs from 'fs'; import list from '../../parts/list.mjs'; import photos from '../../parts/photos.mjs'; import { kindOf } from '../../kinds.mjs';
 // how wide each capital is at the narrowest (50) and widest (150) setting, in thousandths. In between it's a straight line, so lines are fitted here, before the page loads
 const W = JSON.parse(fs.readFileSync(new URL('widths.json', import.meta.url))), at = {}; [...W.chars].forEach((c, i) => at[c] = [W.thin[i] / 1000, W.wide[i] / 1000]); const CAP = .6875;
-const wide = s => [...s.toUpperCase()].reduce(([a, b], c) => { const [x, y] = at[c] || at.N; return [a + x, b + y]; }, [-.03, -.09]);
+const wide = s => [...s.toUpperCase()].reduce(([a, b], c) => { const [x, y] = at[c] || at.N; return [a + x, b + y - (c == ' ' ? .16 : 0)]; }, [-.03, -.09]);
 const line = (s, H) => { const [a, b] = wide(s), fs = Math.min(100 / a, Math.max(100 / b, H / CAP)), w = 50 + 100 * (100 / fs - a) / (b - a); return { s, fs, w, h: fs * CAP }; };
 // every way to break the words into lines; the winner comes closest to the height we want (H, in % of the width) with lines about as tall as each other
 const split = (text, H, gap, max = 4) => { const T = text.trim().split(/\s+/), n = T.length; let best; for (let m = 0; m < 1 << Math.min(n - 1, 12); m++) { const L = [[T[0]]]; for (let i = 1; i < n; i++) m >> (i - 1) & 1 ? L.push([T[i]]) : L.at(-1).push(T[i]); if (L.length > max) continue;
@@ -33,7 +33,7 @@ export default {
     return { ...((site.motif || kindOf(site).motif) == 'plain' && { '--motif': stripes }), '--second': second, '--bg': '#ffffff', '--ink': K, '--bar': K, '--on': on, '--on2': on2, '--price': C.read(main, '#ffffff'), '--sign': !near && far(main, second, 3) ? second : on, '--sign2': far(main, second, 3) ? main : on2, '--signk': far(second, K, 4.5) ? second : far(main, K, 4.5) ? main : '#ffffff',
       '--go-bg': near ? '#ffffff' : far(main, second, 1.6) ? second : on, '--go-on': near ? K : far(main, second, 1.6) ? on2 : main, '--slat': C.mix(main, C.lum(main) > .5 ? '#000000' : '#ffffff', .16) };
   },
-  header(site, h) { const home = h.here() == 'home', now = h.openNow(home ? 1 : 0); return `<header class="top">${site.logo?.file ? brand(site, h) + now : home && now ? now : `<a class="name" href="./">${home ? h.place() || h.name() : h.name()}</a>${now}`}<nav class="nav" id="pages" aria-label="Pages">${h.nav()}</nav>${h.act('call', { cls: 'tel', label: site.phone })}<button class="burger" type="button" aria-expanded="false" aria-controls="pages" aria-label="All pages"><i></i><i></i></button></header>`; },
+  header(site, h) { const home = h.here() == 'home', now = h.openNow(home ? 1 : 0); return `<header class="top">${site.logo?.file ? brand(site, h) + now : home && now ? now : `<a class="name" href="./">${home ? h.place() || h.name() : h.name()}</a>${now}`}<nav class="nav" id="pages" aria-label="Pages">${h.nav()}</nav>${h.act('call', { cls: 'tel' + (site.first == 'call' ? ' btn main' : ''), label: site.phone })}${site.first == 'call' ? '' : h.act(site.first, { cls: 'btn main', icon: 0, short: 1 })}<button class="burger" type="button" aria-expanded="false" aria-controls="pages" aria-label="All pages"><i></i><i></i></button></header>`; },
   hero(site, h) {
     h.head = (L, tag = 'h2') => L?.length ? fit(h, L, tag, 'hd', [38, 3.4]) : '';   // from here on, every heading on the site is fitted the same way
     paint(site.home.parts); const lead = site.home.head.filter(x => x != site.name).join(' '), S = some(site), pc = h.piece(), pic = site.home.photo, name = site.name;

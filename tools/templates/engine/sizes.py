@@ -9,7 +9,7 @@ def one(n):
         o = f'{out}/{n}-{w}.webp'
         if os.path.exists(o) and os.path.getmtime(o) >= os.path.getmtime(f): continue
         if im is None: im = ImageOps.exif_transpose(Image.open(f)); im = im.convert('RGBA' if 'A' in im.getbands() else 'RGB')
-        m = im.copy(); m.thumbnail((w, 2 * w)); m.save(f'{o}.{os.getpid()}', 'WEBP', quality=74 if w < 1600 else 70, method=4); os.replace(f'{o}.{os.getpid()}', o)
+        m = im.copy(); m.thumbnail((w, 2 * w)); m.save(f'{o}.{os.getpid()}', 'WEBP', quality=70 if w < 1600 else 58, method=4); os.replace(f'{o}.{os.getpid()}', o)
 if __name__ == '__main__':
     os.makedirs(out, exist_ok=True)
     with ProcessPoolExecutor(3) as p: bad = [b for b in p.map(one, names) if b]
