@@ -9,23 +9,28 @@ export const clock = (m, full) => { m = (m + 1440) % 1440; const h = Math.floor(
 export const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 const appt = H => [].concat(H ?? []).includes('appt');   // “by appointment” that day: no times to count with
 const ofDay = d => { const k = iso(d), h = (site.holidays || []).find(x => x.on <= k && k <= (x.until || x.on)); return h?.hours ? h.hours : site.hours?.[DAYS[d.getDay()]]; };
-export const hoursOn = d => { const H = ofDay(d); return appt(H) ? [] : H; };
+export const hoursOn = d => { if (unsure(site, iso(d))) return null; const H = ofDay(d); return appt(H) ? [] : H; };
 export const plus = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
 // { on, until, next }: open right now, until when, or when it opens next. null = hours unknown
 export const open = (at = now()) => {
-  if (!site.hours || appt(ofDay(at))) return null; const m = at.getHours() * 60 + at.getMinutes(), span = d => (hoursOn(d) || []).map(s => s.split('-').map(mins)).map(([a, b]) => [a, b <= a ? b + 1440 : b]);
+  if (!site.hours || appt(ofDay(at)) || unsure(site, iso(at))) return null; const m = at.getHours() * 60 + at.getMinutes(), span = d => (hoursOn(d) || []).map(s => s.split('-').map(mins)).map(([a, b]) => [a, b <= a ? b + 1440 : b]);
   for (const [a, b] of span(plus(at, -1))) if (b > 1440 && m < b - 1440) return { on: true, until: clock(b, 1) };
   for (const [a, b] of span(at)) if (m >= a && m < b) return { on: true, until: clock(b, 1), soon: b - m <= 45 };
-  for (let i = 0; i < 8; i++) for (const [a] of span(plus(at, i))) if (i || a > m) return { on: false, next: clock(a, 1), day: i == 0 ? 'today' : i == 1 ? 'tomorrow' : LONG[plus(at, i).getDay()], today: !i };
+  for (let i = 0; i < 8; i++) { if (unsure(site, iso(plus(at, i)))) break; for (const [a] of span(plus(at, i))) if (i || a > m) return { on: false, next: clock(a, 1), day: i == 0 ? 'today' : i == 1 ? 'tomorrow' : LONG[plus(at, i).getDay()], today: !i }; }
   return { on: false };
 };
+// closed now, and a day that's by appointment comes before it opens again: { today: true } or { day: 'Saturday' }. null = no such day
+export const byAppt = (at = now()) => { if (appt(ofDay(at))) return { today: true }; const o = open(at); if (!o || o.on || o.today) return null; for (let i = 1; i < 8; i++) { const d = plus(at, i); if (appt(ofDay(d))) return { day: LONG[d.getDay()] }; if (hoursOn(d)?.length) return null; } return null; };
 export const toast = s => { let e = $('.toast'); if (!e) { e = document.createElement('div'); e.className = 'toast'; e.setAttribute('role', 'status'); document.body.append(e); } e.textContent = s; e.classList.add('on'); clearTimeout(e.t); e.t = setTimeout(() => e.classList.remove('on'), 3600); };
 export const dialog = (html, cls = '') => { const d = document.createElement('dialog'); d.className = 'pop ' + cls; d.innerHTML = html + '<button class="shut" type="button" aria-label="Close"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>'; document.body.append(d); d.addEventListener('click', e => { if (e.target == d || e.target.closest('.shut')) d.close(); }); d.addEventListener('close', () => d.remove()); d.showModal(); return d; };
-import { send as post } from './send.js';
+import { send as post } from './send.js'; import { unsure } from './when.js';
 export const send = o => post(o, t);
 export const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-export const t = { $, $$, still, now, open, toast, dialog, send, site, clock, mins, iso, hoursOn, plus, DAYS, LONG, esc };
+export const t = { $, $$, still, now, open, byAppt, toast, dialog, send, site, clock, mins, iso, hoursOn, plus, DAYS, LONG, esc };
 
-{ const b = $('.burger'), m = $('#pages'); if (b && m) { const set = v => { b.setAttribute('aria-expanded', v); m.classList.toggle('open', v); document.documentElement.classList.toggle('menu-open', v); }; b.onclick = () => set(b.getAttribute('aria-expanded') != 'true'); addEventListener('keydown', e => { if (e.key == 'Escape' && m.classList.contains('open')) { set(false); b.focus(); } }); m.addEventListener('click', e => e.target.closest('a') && set(false)); matchMedia('(min-width: 900px)').addEventListener('change', () => set(false)); } }
-// the bar at the bottom of a phone shows once the first screen's own buttons are gone
-{ const k = $('.dock'), h = $('.hero .acts') || $('.top'); if (k && h) new IntersectionObserver(([e]) => { const on = !e.isIntersecting; k.classList.toggle('on', on); k.inert = !on; }).observe(h); }
+{ const b = $('.burger'), m = $('#pages'); if (b && m) { const set = v => { b.setAttribute('aria-expanded', v); if (v) m.style.setProperty('--by', Math.round(b.getBoundingClientRect().top) + 'px'); m.classList.toggle('open', v); document.documentElement.classList.toggle('menu-open', v); }; b.onclick = () => set(b.getAttribute('aria-expanded') != 'true'); addEventListener('keydown', e => { if (e.key == 'Escape' && m.classList.contains('open')) { set(false); b.focus(); } }); m.addEventListener('click', e => e.target.closest('a') && set(false)); matchMedia('(min-width: 900px)').addEventListener('change', () => set(false)); } }
+// the bar at the bottom of a phone shows whenever none of the first screen's own buttons is on the screen, whole
+{ const b = $('.tbar'), h = $('.top'); if (b && h) new IntersectionObserver(([e]) => { const on = !e.isIntersecting; b.classList.toggle('on', on); b.inert = !on; }).observe(h); }
+{ const k = $('.dock'), own = $$('.hero :is(.btn,.slab,.t-act)'), whole = new Map(), h = $('.top'), show = on => { k.classList.toggle('on', on); k.inert = !on; }; if (k && !own.length && document.body.classList.contains('page')) show(true); else if (k && (own.length || h)) { const io = new IntersectionObserver(L => { L.forEach(e => whole.set(e.target, e.intersectionRatio > .97)); show(![...whole.values()].some(Boolean)); }, { threshold: [0, .5, .98] }); (own.length ? own : [h]).forEach(e => io.observe(e)); } }
+// how tall the strip at the top is right now, so the first screen can leave room for it
+{ const n = $('.notice'), set = () => document.documentElement.style.setProperty('--strip', (n.offsetHeight || 0) + 'px'); if (n) { set(); new ResizeObserver(set).observe(n); } }

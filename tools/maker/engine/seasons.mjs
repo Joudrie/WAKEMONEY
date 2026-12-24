@@ -57,7 +57,7 @@ export default ({ site, kind = {}, files, S, c, vars, warn, notes }) => {
   };
   const [CSS, JS] = ['seasons/season.css', 'client/season.js'].map(f => { const t = fs.readFileSync(`${import.meta.dirname}/${f}`, 'utf8'), r = spawnSync('node_modules/.bin/esbuild', ['--loader=' + f.split('.').at(-1), '--minify', '--target=chrome111,safari16.4', '--log-level=error'], { input: t, encoding: 'utf8' }); return (r.status === 0 ? r.stdout : t).trim(); });
   for (const s of L) { const id = `${s.look}${s.quiet ? '-quiet' : ''}`; made[id] ??= (() => {
-    const p = paint(s), A = art[s.look](p, C, s.quiet), diff = Object.entries(p.v).filter(([k, x]) => x != was[k] && k in vars && !own.includes(k + ':')).map(([k, x]) => `${k}:${x}`), img = n => A[n] && !(s.quiet && n != 'trim' && n != 'glow') ? [`--s-${n}:url("${uri(A[n].svg)}")`, `--s-${n}-w:${A[n].w}px`, `--s-${n}-h:${A[n].h}px`, ...A[n].one ? [`--s-${n}-one:1`] : []] : [];
+    const p = paint(s), A = art[s.look](p, C, s.quiet), diff = Object.entries(p.v).filter(([k, x]) => x != was[k] && k in vars && !own.includes(k + ':')).map(([k, x]) => `${k}:${String(x).replace(/url\("data:image\/svg\+xml,([^"]+)"\)/g, (m, u) => { try { return `url("${uri(decodeURIComponent(u))}")`; } catch { return m; } })}`), img = n => A[n] && !(s.quiet && n != 'trim' && n != 'glow') ? [`--s-${n}:url("${uri(A[n].svg)}")`, `--s-${n}-w:${A[n].w}px`, `--s-${n}-h:${A[n].h}px`, ...A[n].one ? [`--s-${n}-one:1`] : []] : [];
     const css = `:root[data-season]{${[...diff, `--s-band:${p.band}`, `--s-on:${p.on}`, `--s-acc:${C.read(p.acc, p.band)}`, ...['trim', 'glow', 'hero', 'foot'].flatMap(img)].join(';')}}\n` + CSS;
     const js = JS, put = (n, b) => { const f = `a/${n.replace('.', `-${hash(b)}.`)}`; files.set(f, b); return f; };
     if ((Buffer.byteLength(css) + Buffer.byteLength(js)) > 12288) warn.push(`season: the ${id} look is ${Math.ceil((css.length + js.length) / 1024)} KB, that’s over 12.`);
@@ -66,7 +66,7 @@ export default ({ site, kind = {}, files, S, c, vars, warn, notes }) => {
   const head = HEAD(L.map((s, i) => [s.look, s.from, s.until, i, ...s.files])), sum = t => `'sha256-${crypto.createHash('sha256').update(t).digest('base64')}'`;
   for (const [f, html] of files) if (f.endsWith('.html')) {
     const r = f == '404.html' ? '/' : '../'.repeat(f.split('/').length - 1), text = String(html), go = to => !to ? '' : /^https?:/.test(to) ? to : files.has(`${to}/index.html`) ? `${r}${to}/` : text.match(new RegExp(`href="([^"]+)" data-act="${to}"`))?.[1]?.replace(/&amp;/g, '&') || '';
-    const lines = L.map(s => { const u = go(s.to); return u ? `<a class="s-say" href="${esc(u)}">${esc(s.say)}</a>` : `<p class="s-say">${esc(s.say)}</p>`; }).join('');
+    const lines = L.map(s => { const u = go(s.to); if (s.to && !u && f == 'index.html') warn.push(`season: the line for ${s.look} should go to “${s.to}”, and there’s no page or button like that, so it isn’t a link.`); return u ? `<a class="s-say" href="${esc(u)}">${esc(s.say)}</a>` : `<p class="s-say">${esc(s.say)}</p>`; }).join('');
     files.set(f, text.replace(/<\/style>(?=\s*<script type="module")/, m => `${m}<script data-r="${r}">${head}</script>`).replace(/(<a class="skip"[^>]*>[^<]*<\/a>\s*(?:<aside class="notice"[\s\S]*?<\/aside>)?)/, (m) => `${m}<template>${lines}</template><script>${BAND}</script>`));
   }
   if (files.has('_headers')) files.set('_headers', String(files.get('_headers')).replace("script-src 'self'", `script-src 'self' ${sum(head)} ${sum(BAND)}`));

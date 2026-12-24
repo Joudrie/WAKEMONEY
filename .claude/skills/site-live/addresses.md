@@ -12,7 +12,7 @@ The buttons `live.mjs` hands out are in `engine/live-where.mjs`. Change them the
 
 **The settings can be somewhere else than where the address was bought.** Change them where they're kept. Turning on forwarding at GoDaddy when they're kept elsewhere [moves all of them to GoDaddy](https://www.godaddy.com/help/forward-my-godaddy-domain-12123), and their email could stop.
 
-**Email that hangs on the plain address.** With old hosting, MX often points at `theirname.com` itself, or `mail` is a CNAME to it. Forwarding the plain address then kills the email. `live.mjs` sees that and only changes www. Leave it that way. They also can't cancel the old hosting.
+**Email that hangs on the plain address.** With old hosting, MX often points at `theirname.com` itself, or `mail` is a CNAME to it. Forwarding the plain address then kills the email. `live.mjs` sees that and only changes www. Leave it that way. Somebody forwards it anyway? It says CAREFUL and which row to put back. They also can't cancel the old hosting.
 
 **Kept at Cloudflare, in somebody else's account:** we don't know how that behaves with our project. Send the change to whoever has that account, and look at the result.
 
@@ -48,7 +48,7 @@ Porkbun: [$11.81 a year for a .com](https://porkbun.com/tld/com), same to renew,
 | Error 404 | the address is right, but there's no website behind it | Custom domains: www has to say Active. Deployments: the newest website has to be in Production |
 | "Not secure" or a lock error | the lock (certificate) isn't ready, or a CAA record blocks it | Wait an hour. Then look at CAA: it has to allow letsencrypt.org, pki.goog or ssl.com ([the list](https://developers.cloudflare.com/pages/configuration/custom-domains/#caa-records)) |
 | The old website | the change hasn't reached that phone yet | Another phone, off the wifi. Up to 48 hours |
-| Email stopped | an MX or TXT row changed, or the settings moved to another company | `status` names the rows to put back, right away. All of it: `undo`. Everything else waits |
+| Email stopped | an MX or TXT row changed, or the settings moved to another company | `undo` names the rows to put back, right away. The website can stay. Still no email: `undo` again, for all of it. Everything else waits |
 | It went off by itself | the web address ran out | `status` says until when it's paid. The owner renews it |
 
 ## Cloudflare

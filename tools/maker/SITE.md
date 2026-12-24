@@ -20,8 +20,11 @@ Commands, all from inside `<site>/`:
 | | |
 |---|---|
 | `node engine/build.mjs` | site.json → site/ |
+| `node engine/build.mjs --quick` | the same without new pictures (share picture, icon, still of the piece): a second instead of waiting for a browser. Run it once without before you hand over |
 | `node engine/look.mjs home services` | whole pages, phone and computer, in `shots/look.png` |
-| `node engine/look.mjs piece 0,1,2,3` | the moving piece at each scroll step, in `shots/look.png` |
+| `node engine/look.mjs home --at "Mon 10:00"` | the same, as if it were that time. Also `"2026-12-25 10:00"` |
+| `node engine/look.mjs piece 0,1,2,3` | the moving piece at each scroll step, in `shots/look.png`. The one before it stays as `shots/before.png` |
+| `node engine/look.mjs home --tap ".btn"` | the same page after a tap on something |
 | `python3 engine/photo.py` | fixes everything in photos/in, says which are too small or blurry, and makes `shots/photos.jpg` |
 | `node engine/check.mjs` | the one check. Ends with `0 bad` or a list of what to fix |
 | `node engine/live.mjs` | online, off, back on, hand over (skill `site-live`) |
@@ -38,41 +41,50 @@ Plain facts, exactly as the owner gave them. Something they didn't say is left o
   "style": "classic",                   // a folder in engine/styles. Left out = the one that suits the kind
   "wants": { "book": 1, "quote": 1, "order": 0, "gallery": 1, "moving": 0 },   // the owner's yes and no taps. 0 takes a section off even if there's something to show
 
-  "name": "Tony’s Garage", "full": "Tony’s Garage, Inc.",
-  "at": "12 Lincoln Ave", "town": "Saugus", "state": "MA", "zip": "01906", "spot": "Next to the car wash",   // no "at" = they come to you
+  "name": "Tony’s Garage", "full": "Tony’s Garage, Inc.",     // name = what's on the sign, short: it's the big lettering. full = the whole name, for Google, the footer and the small print. A name of more than about 25 letters belongs in full
+  "voice": "I",                         // one person? Then every sentence of ours says I and me, not we and us. The owner's own words never change
+  "at": "12 Lincoln Ave", "town": "Saugus", "state": "MA", "zip": "01906", "spot": "Next to the car wash",   // no "at" = they come to you. spot = how to find the door: it's under the address on the first screen, in the hours and at the bottom
   "area": ["Saugus", "Lynn", "Melrose"],
   "phone": "(781) 555-0142", "text": "(781) 555-0143", "email": "tony@example.com",   // text = a number that gets texts
   "phones": [{ "number": "(781) 555-0177", "label": "Northgate Towing", "say": "Need a tow?" }],   // other numbers, and whose they are. With a label it's a button under the address ("Call Northgate Towing"), without one it's only allowed on the site
   "voice": "I",                         // somebody who works alone: our own sentences say I, me and my. Left out = we
+  "phones": [{ "number": "(781) 555-0188", "label": "Northgate Towing" }],   // another number people may need, and whose it is
   "web": "https://www.tonysgarage.com",                              // the final address, when there is one
   "social": { "facebook": "https://…", "instagram": "https://…", "google": "https://…", "yelp": "https://…" },
-  "license": ["Repair shop RS 1234"],
+  "license": ["Repair shop RS 1234"],   // at the bottom of every page. One without a long number (“Master electrician since 2006”) is on the first screen too
   "hours": { "mon": ["8:00-17:00"], "sat": ["8:00-12:00"], "sun": [], "wed": "appt" },   // 24 hour clock. [] = closed, "appt" = by appointment. Missing day = we don't know. Two stretches: ["11:00-14:00", "17:00-21:00"]
-  "hoursNote": "Drop off any time, there’s a key slot",   // no hours, only this (“Visits are by appointment”) = the site says By appointment where the hours go
+  "hoursNote": "Drop off any time, there’s a key slot",   // no hours, only this (“Visits are by appointment”) = the site says By appointment where the hours go, and the first sentence (up to 64 letters) is the big headline over them. So make that one short and good on its own
   "holidays": [{ "on": "2026-12-25", "name": "Christmas", "hours": [] }, { "on": "2026-12-28", "until": "2027-01-03", "name": "winter break", "hours": [] }],   // until = several days. Shows two weeks before, and changes "Open now". A big holiday that isn't in here: the site says "Holiday, call first" that day. Without a year ("12-25") it comes back every year, only for December 25, January 1 and July 4
   "break": "12:00-13:00",              // open, but nobody picks up the phone then (or { "mon": "12:00-13:00" }). The sign says "Phones are back at 1 pm". Really closed for lunch = two spans in hours
   "kitchen": 15,                       // the kitchen stops 15 minutes before closing, or "21:45", or { "fri": "21:45" }. The open sign then says "Kitchen’s closed, open until 10". Read from hoursNote by itself when it says so
   "notice": { "say": "Closed for vacation July 1 to 7", "from": "2027-06-20", "until": "2027-07-07", "to": "contact" },   // strip across the top. Comes and goes by itself. More than one: a list
 
-  "colors": { "main": "#b3261e", "second": "#ffc21a" },              // the owner's colors. The style works out the rest and keeps every word readable
-  "fonts": [],                          // [headline, text] to use other lettering than the style's own. The build sets it as wide as the style's, so it always fits
+  "colors": { "main": "#b3261e", "second": "#ffc21a", "third": "#17306b" },   // the owner's colors, third only when they named three. The style works out the rest and keeps every word readable
+                                        // or a ready set by name: "colors": "navy" (navy brick forest teal plum rose sun charcoal, in engine/colors.json). A set with one change: { "set": "navy", "second": "#f2b705" }
+  "vars": { "bg": "#fff8ee" },          // any other color of the style (names in “A style” below, without the --). Reaches the phone's browser bar, the sharing picture and the icon too
+  "fonts": [],                          // [headline, text] to use other lettering than the style's own, or { "head": "", "text": "", "name": "" }: name = only the business name. The build measures it, so it always fits
+                                        // any Google font: node engine/font.mjs "Lobster" "wght@400" (or "wght@400..800" when it has weights) puts it in engine/fonts, then its name works here
   "motif": "",                          // another trade pattern than the kind's (names in engine/motifs.mjs), "plain" for none
   "what": "Auto body shop",             // what goes in “… in Saugus”. Left out = from the kind
   "letters": "",                        // "large" = everything a size up, for places with older customers
   "styles": { "warm": { "home": { "photo": "door" } } },             // small changes that only count in one style
   "logo": { "file": "logo", "plate": 0 },                            // their own logo, never an invented one. plate = it's a rectangle, not a cut-out
-  "piece": { "file": "piece.js", "what": "A tow truck that …", "hint": "Honk", "opt": {} },   // only when they want something that moves
+                                        // a drawing with small words under it gets unreadable at the top of a phone: cut out only the drawing, "logo": { "mark": "logo-drawing" }, and it sits next to the name in real letters
+  "piece": { "file": "piece.js", "what": "A tow truck that …", "hint": "Honk", "opt": {} },   // only when they want something that moves. With a home.photo the photo stays big and the piece sits small in its corner. "big": 1 = the piece takes the photo's place
+                                        // a logo that moves has to be drawn exactly the way the owner's logo is: the same shapes, the same number of them, the same colors. Can't? Then the piece is something else, not the logo. A drawing is never bigger than the owner's real photo of the same thing
 
   "home": { "head": ["Honest car repair", "in Saugus"], "say": "One or two plain sentences.", "photo": "bay", "parts": [ …sections, in order… ],
-    "rows": [["First meeting, 45 minutes", "$150"]],                 // up to 2 extra lines on the first screen, next to the address and hours
+    "rows": [["First meeting, 45 minutes", "$150"]],                 // up to 2 extra lines on the first screen, next to the address and hours. The second value counts as a price only with a $ in it
     "google": "" },                                                  // the text under the name in Google, when it should be another one than "say"
-  "first": "book",                      // the button customers need most
-  "second": "call",                      // any button here, in second and in do can also be the id of one of your own pages: "second": "new"
+  "hero": { "above": "New patients welcome" },                       // one short line right before the call button on a phone's first screen and on the contact page
+  "first": "book",                      // the button customers need most. first and second are always the two on the first screen, in that order, in every style
+  "second": "call",
+  "dock": ["prices", "directions", "call"],                          // the bar at the bottom of a phone, after "first". Left out = the list, directions, call                      // any button here, in second and in do can also be the id of one of your own pages: "second": "new"
   "do": ["services", "directions", "hours"],                         // the other quick buttons
-  "actions": { "book": { "label": "Book a time", "short": "Book", "url": "https://…" } },   // only to change one
+  "actions": { "book": { "label": "Book a time", "short": "Book", "url": "https://…" } },   // only to change one. short = the word where there's little room (the top bar, the bar at the bottom), up to 10 letters. "icon": "truck" = another icon (any lucide name)
 
   "list": [{ "name": "Brakes", "note": "", "cols": [], "items": [{ "name": "Front pads", "note": "Most cars", "price": "$180" }] }], "listAsOf": "Prices checked December 2026",   // listAsOf only when the owner said it, never by yourself
-  "photos": [{ "file": "bay", "alt": "A Civic on the lift", "say": "New struts", "in": ["Suspension"], "focus": "50% 20%" }],   // focus = the spot that has to stay in when the photo is cut: from the left, from the top
+  "photos": [{ "file": "bay", "alt": "A Civic on the lift", "say": "New struts", "in": ["Suspension"], "focus": "50% 20%" }],   // focus = the spot that has to stay in when the photo is cut: from the left, from the top. "hide": 1 = not in the photo sections, for a picture that is only used in one place
   "beforeAfter": [{ "before": "dent-1", "after": "dent-2", "say": "Shopping cart, one afternoon" }],
   "book": { "with": "Square", "url": "https://…" },                  // no url: { "what": ["Oil change"], "lead": 1 } and they ask for a time by text or email. All options: under Sections
   "quote": { "ask": ["What car is it?", "What happened?"], "photos": 1, "url": "" },   // "type": "ask" = no prices, only "get back to me". "type": "try" = try a class
@@ -92,7 +104,7 @@ Plain facts, exactly as the owner gave them. Something they didn't say is left o
   ],
 
   "ask": ["Do you do inspections?"],    // the owner's real decisions, most important first. The first 6 are on top of ASK.md, the rest under Later. Never on the website
-  "asked": ["hours"],                   // questions the build adds by itself and that are answered already. It prints their names after every build
+  "asked": ["hours"],                   // questions the build adds by itself and that the owner answered already. It prints their names after every build
   "ok": { "24": "their phone line is 24 hours" },                    // a number or claim the check stopped at that is fine, and why
   "left": { "781-555-0199": "his own cell, he said not to post it" },   // something the owner gave us that is kept off the site, and why
   "gift": "https://…", "jobs": "https://…",                          // links, only when they have them
@@ -117,7 +129,7 @@ Looks: `christmas` `newyear` `valentines` `spring` `july4` `summer` `fall` `hall
 - `quiet` 1 = only the line, the trim and a hint of color. That's how lawyers, dentists, clinics and accountants get it. 0 = everything.
 - Look at it any day: `?look=christmas` at the end of the address. `?look=none` = without.
 
-Many sites at once, from WAKEMONEY. Changes only `season` in each site.json, builds, takes a picture of every front page and says which ones to look at. It never uploads, it prints how. 100 sites take about 2 minutes, four looks each about 6:
+Many sites at once, from WAKEMONEY. Changes only `season` in each site.json, builds, takes a picture of every front page and says which ones to look at. It never uploads, it prints how. Measured with three browsers and nothing else running: 100 sites in 1 minute 44, four looks each in 6 minutes. It uses two, so expect about half as long again:
 ```
 node tools/maker/season.mjs christmas --from 2026-12-01 --until 2026-12-27 ~/sites/*
 node tools/maker/season.mjs --year ~/sites/*              spring, summer, Halloween (fall for the quiet ones), Christmas
@@ -127,7 +139,8 @@ node tools/maker/season.mjs --off christmas ~/sites/*     takes it out again
 `--plan` with any of these = only customers on the year-round plan (`plan` in live.json, from `node engine/live.mjs paid "…" --plan "year-round, $10 a month"`). `--year` keeps the looks a site already has and fills up to four. `--workers 1` = one browser, when something else is running on this computer.
 
 ## Changes for one customer
-`parts/<name>.mjs` (+ `.css`, `.js`) in the customer's own folder goes before the engine's section with that name, or adds a new one. `styles/<name>/` does the same with a whole style: copy it from `engine/styles` first. For a few lines, `extra.css` is enough: it comes last.
+`parts/<name>.mjs` (+ `.css`, `.js`) in the customer's own folder goes before the engine's section with that name, or adds a new one. `styles/<name>/` does the same with a whole style: copy it from `engine/styles` first. For a few lines, `extra.css` is enough: it comes last. `client/<name>.js` in the customer's folder is the script for a section of their own (or in place of ours).
+Your own section with the same name as ours keeps our css and script until you bring your own `<name>.css` or `<name>.js`. Want none of ours: give it another name, or an empty file.
 
 ## Sections (parts)
 `list` `declines` `facts` `photos` `beforeafter` `book` `quote` `order` `classes` `hours` `find` `area` `about` `people` `faq` `said` `homes` `docs` `insurance` `note` `do` `html`. What each one takes is in the table under this.
@@ -177,10 +190,11 @@ export default { html(site, o, h) {
   return `<p class="big">${h.esc(o.line)}</p>${h.pic(o.photo)}<div class="row">${h.act('call', { cls: 'btn main' })}</div>`;
 } };
 ```
-Words through `h.esc`, pictures through `h.pic`, buttons through `h.act`. A form uses `ends()`, `field()` and `picks()` from `engine/parts/send.mjs` and `finish()` from `engine/client/send.js`: those know texts, emails and what a computer can't do. **A child's full name, or their age together with a class or street, never goes on a site.**
+Words through `h.esc`, pictures through `h.pic`, buttons through `h.act`. `h.act('prices')` with the id of a page is a button to that page and says what the menu says. `h.page('prices')` is only its address, '' when there is no such page. `h.here()` is the page it's on. Give the section its own background in `parts/<name>.css` (`.p-plates{background:#17306b}`) and the headline and words get the color that reads best on it. What you write there beats the style. A form uses `ends()`, `field()` and `picks()` from `engine/parts/send.mjs` and `finish()` from `engine/client/send.js`: those know texts, emails and what a computer can't do. **A child's full name, or their age together with a class or street, never goes on a site.**
 
 ## A style
-A folder `engine/styles/<name>/` with `style.mjs`, `style.css` and sometimes `client.js`. Chat 5 makes them (`tools/templates`, how: STYLE-BRIEF.md there). `bash tools/maker/styles.sh` copies the newest into `engine/`, together with the `base.css`, motifs, icons and lettering they stand on. Never change those copies here: what our engine adds is in `engine/box.css` and `engine/parts/*.css`.
+Which one: `bold` a big headline that fills the screen, for garages, gyms, trades. `classic` a sign on a dark wall, for lawyers, barbers, old restaurants. `clean` white, with the form right there, for home trades, clinics, offices. `photo` their own photos first, only when they have good ones. `warm` a drawn shop with an awning and an open sign, for places people walk into: shops, food, kids, pets. Not for somebody who works alone and comes to you: they have no shop, so take clean or bold.
+A folder `engine/styles/<name>/` with `style.mjs`, `style.css` and sometimes `client.js`. Chat 5 makes them, on their own branch. `bash tools/maker/styles.sh` copies the newest into `engine/`, together with the `base.css`, motifs, icons and lettering they stand on. Never change those copies here: what our engine adds is in `engine/box.css` and `engine/parts/*.css`.
 ```js
 // style.mjs
 export default {
@@ -194,10 +208,11 @@ export default {
   js: 1,                                                          // 1 = also has client.js: export default t => {…}, run after the sections
 }
 ```
-What counts, first to last: `base.css`, `box.css`, the colors from `vars`, the sections' css, `style.css`, the owner's own lettering, `extra.css`. After `vars` the build checks the words on every background and moves the words, never the owner's color, and says so in one line. An owner's color never stops the build.
+What counts, first to last: `base.css`, `box.css`, the colors from `vars`, the sections' css, `style.css`, `fixes.css` (ours), the css of a section of their own, the owner's own lettering, `extra.css`. After `vars` the build checks the words on every background and moves the words, never the owner's color, and says so in one line. An owner's color never stops the build.
 Colors: `--bg` `--ink` (page), `--tint` (a light band), `--main` `--on` (their color and the words on it), `--second` `--on2`, `--line`, `--motif` (the trade pattern), and `--face` `--text` (lettering), `--w` (headline weight), `--ls` `--lh`, `--rad` (corners), `--pad` (page edges), `--gap` (between sections), `--max` (widest), `--h1` `--h2` (headline sizes).
 Shared pieces: `.btn` `.btn.main` `.row` `.field` `.pick` `.part` `.part>header` `.tone-main` `.tone-tint` `.tone-ink` `.top` `.nav` `.burger` `.hero` `.piece` `.now` `.week` `.notice` `.foot` `.dock` (the bar at the bottom of a phone).
-The moving piece goes where the style prints `h.piece()`. It shows a still picture first, takes at most a third of a phone's screen, and everything has to look finished without it.
+The moving piece goes where the style prints `h.piece()`. It shows a still picture first, takes at most a third of a phone's screen, and everything has to look finished without it. `h.piece({ small: 1 })` inside the photo's box is the small one, only there when there is a photo. A tap or its button runs `S.tap`: the button is gone while the thing plays and comes back after 4 seconds, or after `S.show` ms, or while `S.busy` is true. `S.front = 1` for a sign or a logo: it stays facing people and only sways a little. The build says how much the piece draws and warns above 150 draws or 250,000 triangles. Scrolling plays it: `k` in `step(dt, t, k)` goes from 0 (all in view) to 3, and it is 3 while two thirds of the piece is still on the screen. So let the ending happen at `k` 3, not after, and make it look good at rest there.
+On a computer a slim bar (`.tbar`) with the name, the pages, the number and the first button stays at the top once the header is gone. A phone has `.dock` for that.
 
 ## How a section is made
 `engine/parts/<name>.mjs`

@@ -17,7 +17,7 @@ Sean has never done this and it's Sean's biggest worry. So:
 
 ## Never
 - **Live before the owner wrote "good to go"**, and the check says 0 bad. "Sean says it's fine" isn't the owner writing it. Send Sean the message to forward and stop there.
-- **Somebody's words made shorter or nicer.** `--ok`, `paid`, `handover --paid`, `on --paid` and `off --asked` get their real words, all of them. The program reads them back when it isn't a plain yes ("not yet", "half", "but", "will be"). Then the owner or Sean has to clear it up, not you.
+- **Somebody's words made shorter or nicer.** `--ok`, `paid`, `handover --paid`, `on --paid` and `off --asked` get their real words, all of them. The program reads them back when it isn't a plain yes ("not yet", "half", "but", "will be"). Then the owner or Sean has to clear it up, not you. Happy extras ("can't wait", "no changes") are fine for `--ok`. It refuses something that is a plain yes? Ask for one more text with only "good to go", never cut it yourself.
 - **Down before day 30**, for any reason besides the owner asking for it. 10 days late isn't one. The program prints the reminder text: give Sean that.
 - **Files handed over before "paid in full".** Not the zip, not one page.
 - **Touch the owner's web address, email or old website.** They change their own address, with Sean next to them. Only www and the plain address, nothing marked MX or TXT.
@@ -51,7 +51,7 @@ No folder yet, only a web address? From WAKEMONEY: `node tools/maker/engine/live
 | "they said good to go" | you have the owner's words and the day | `up live --ok "<their words>, by text, Dec 24"` |
 | "somebody else does it" | who | the same, plus `--by "their old web person"` |
 | "is it up?" | | `next`, or `status` when nothing's waiting |
-| "their email stopped" | | `status`. It names the rows to put back. All of it: `undo` |
+| "their email stopped" | | `status` first, it names what changed. Email rows missing: `undo` gives only those, and the website stays up. None missing, or "still no email": `undo` gives the rest, and the old website comes back |
 | "Friday closes at 5 now" and it's live | that's the skill `change-site`, then | `up` |
 | "they paid in full" | the money is in | `paid "paid in full, check, Dec 24"`, and `--plan "$10 a month"` if they have one |
 | "they'll pay on the 10th" | the owner agreed | `later 2027-02-10` |

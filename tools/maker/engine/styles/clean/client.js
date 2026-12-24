@@ -1,5 +1,7 @@
 // The chosen what, day and time slide into the button. Book and Add in a list carry their line along to the picker.
 export default t => {
+  // a pale cut-out logo can't be seen on white: look at its pixels, give it a dark plate
+  t.$$('.mark:not(.own,.pale) img').forEach(m => m.decode().then(() => { const c = document.createElement('canvas'), x = c.getContext('2d'); c.width = c.height = 40; x.drawImage(m, 0, 0, 40, 40); const p = x.getImageData(0, 0, 40, 40).data; let n = 0, l = 0; for (let i = 0; i < p.length; i += 4) { n += p[i + 3]; l += p[i + 3] * (p[i] * .3 + p[i + 1] * .59 + p[i + 2] * .11); } m.parentNode.classList.toggle('pale', n > 0 && l / n > 205); }).catch(() => { }));
   const { $, $$ } = t, now = t.now();
   $$('form.book').forEach(f => {
     const b = $('button[type=submit]', f), ask = b.textContent.trim(), days = $('.days', f), times = $('.times', f), Q = [];

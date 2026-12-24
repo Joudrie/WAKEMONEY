@@ -1,6 +1,6 @@
 ---
 name: change-site
-description: Use when Sean asks for a change to a customer's website that already exists, such as "Tony's closes at 5 on Fridays now", new prices, a new photo, holiday hours, a notice across the top, a page added or taken off, a holiday look, or "the button goes to the wrong place".
+description: Use when Sean asks for a change to a customer's website that already exists, such as "Tony's closes at 5 on Fridays now", new prices, a new photo, holiday hours, a notice across the top, a page added or taken off, a holiday look or a sale (for one or "for everybody"), or "the button goes to the wrong place".
 ---
 
 # Change a customer's website
@@ -26,9 +26,14 @@ Everything is in `site.json` (`engine/SITE.md` says what each field is). Add wha
 | "new menu" | read it line by line into `list`. Say how many items changed, came in and went out |
 | "new photo" | put it in `photos/in/`, `python3 engine/photo.py`, look at it, then use it |
 | "we use Square now" | the `url` of `book` or `order` |
-| "make it Christmas-y" | `colors`, and one small thing in `extra.css`. Do it as one commit of its own, so it goes back with one `git revert` |
+| "make it Christmas-y", "the spring look" | `season`: `[{ "look": "christmas", "from": "2026-12-01", "until": "2026-12-27" }]`. It goes away by itself. More in `engine/SITE.md`, Seasonal looks |
+| "a sale for Dani's this weekend" | `season` with `"look": "sale"`, both dates, and the owner's own words in `say`, the same words in `answers.txt`. What's on sale or how much is missing: ask Sean, never make it up |
 | "I don't like the look" | another word in `style`. The facts stay as they are. Send Sean both pictures |
 | "add a page about…" | `pages`. Only when there's enough to say for a page |
+
+**"Turn on Christmas for everybody"** means everybody on the year-round plan. Get every `site-…` repo into `~/sites/` (step 1), then from WAKEMONEY:
+`node tools/maker/season.mjs christmas --from 2026-12-01 --until 2026-12-27 --plan ~/sites/*`   (four for the year: `--year --plan`, out again: `--off christmas`)
+Send Sean the one picture it makes and what it says to look at. After Sean says yes: commit and push each site, then the command it prints puts them up.
 
 If the change makes something else untrue (new hours but the front page says "open till 6"), change that too. A new design, a new page or a 3D piece isn't a small change: it has a price, so do it only when Sean says so.
 

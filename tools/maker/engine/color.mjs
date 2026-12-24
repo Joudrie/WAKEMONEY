@@ -14,6 +14,8 @@ export const alpha = (c, a) => `rgb(${rgb(c).join(' ')} / ${a})`;
 // ---------- the build's own ----------
 const NAMES = { black: '#111111', white: '#ffffff', red: '#c8281e', green: '#1f7a3d', blue: '#1d4fb8', navy: '#17306b', yellow: '#ffd21f', gold: '#d9a520', orange: '#f07c1a', pink: '#e6478f', 'hot pink': '#e6007a', purple: '#6b2fa0', brown: '#6b4226', gray: '#6b7078', grey: '#6b7078', silver: '#b8bcc2', teal: '#0f7f86', maroon: '#7a1f2b', tan: '#c9a87c', lime: '#a6f000' };
 // what the owner wrote → #rrggbb, or '' when nobody can tell
+// "navy", { set: 'navy', second: '#…' } or their own { main, second, third } -> the colors themselves. sets = colors.json
+export const named = (c, sets = {}) => { const s = typeof c == 'string' ? c : c?.set, own = typeof c == 'string' ? {} : Object.fromEntries(Object.entries(c || {}).filter(([n, v]) => n != 'set' && v)); if (!s) return own; const k = s.trim().toLowerCase(), { name, ...x } = sets[k] || Object.values(sets).find(v => v.name.toLowerCase() == k) || {}; return { ...(x.main ? x : clean(s) ? { main: s } : {}), ...own }; };
 export const clean = c => known(c || '') || NAMES[String(c || '').trim().toLowerCase()] || '';
 const color = x => /^#[0-9a-f]{3,8}$/i.test(x || '');
 // the pairs every page uses. Moves the words or the light band until they read, never the owner's color. One line for each thing it moved
