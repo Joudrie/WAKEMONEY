@@ -1,5 +1,5 @@
 # Chat 6 status
-Working on: the last lookups, Rowley and the small towns.
+Working on: nothing, finished Dec 24, 2026.
 
 ## How it runs
 1. `tools/shop/town.sh` gathers a town (raw records in `~/towns/<town>`, never committed).
@@ -8,7 +8,7 @@ Working on: the last lookups, Rowley and the small towns.
 
 ## Done
 - Lists for all 20: the eight close towns, the four in New Hampshire, seven on the coast, and one shared list for the small towns.
-- The best 40 looked up in every list, except the ones still "not looked up yet" in `work/towns/README.md`.
+- The best 40 looked up in every list: 800 places, 215 ready to call. The numbers are in `work/towns/README.md`.
 - Personal email addresses taken out of the current files. The old ones are still in this branch's history, so copy the files over instead of merging the branch.
 
 ## Left, if Sean wants more

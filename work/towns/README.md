@@ -25,8 +25,8 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Salisbury | 865 | 23 | 40 | 13 |
 | Rowley | 599 | 15 | 40 | 8 |
 | Georgetown | 537 | 14 | 40 | 12 |
-| Small towns | 3,846 | 55 | 0 | 0 |
-| **All** | **42,645** | **783** | **760** | **208** |
+| Small towns | 3,846 | 55 | 40 | 7 |
+| **All** | **42,645** | **783** | **800** | **215** |
 
 ## The five best in each town
 
@@ -70,7 +70,7 @@ Best first, only from the ones we looked up.
 
 **Georgetown:** Repairs Unlimited, (978) 352-6808; Rose Paganelli Me Time Wellness, (978) 729-5955; B and B Auto Clinic, (978) 352-6001; Family Care Associates, (978) 352-7780; Mansfield Plumbing & Heating, (978) 352-5493
 
-**Small towns:** not looked up yet
+**Small towns:** Standley's Garage, Manchester-by-the-Sea, (978) 526-4906; Den-Mar Health and Rehabilitation Center, Rockport, (978) 546-6311; Burbank Auto Repair, Rockport, (978) 546-7645; Egan Law Center, Manchester-by-the-Sea, (978) 225-0765; Spring Tide Farm, Newbury, (978) 317-1826
 
 "Small towns" is one list for Topsfield, Essex, Rockport, Boxford, Hamilton, Manchester-by-the-Sea, Newbury and Wenham. Each place says its town.
 
