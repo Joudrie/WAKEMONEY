@@ -1,0 +1,813 @@
+[
+ {
+  "id": "Glo-32",
+  "name": "Cleanpro",
+  "open": "yes",
+  "why": "Own website dated 1995-2026",
+  "phone": "(978) 281-3939",
+  "phone_ok": "site",
+  "website": "https://cpcleanpro.com/",
+  "website_state": "fine",
+  "note": "New-looking, phone-friendly website. Cleaning and restoration company; nothing to sell here.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://cpcleanpro.com/",
+   "https://cpcleanpro.com/about"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-124",
+  "name": "Gloucester Auto Body and Sales",
+  "open": "yes",
+  "why": "Yelp review on MapQuest dated '8 months ago', about April 2026",
+  "phone": "(978) 283-2442",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Only a directory-made page (gloucesterautobodysalesinc.localsearch.com), no site of their own found. Stars are from Birdeye.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (65)",
+  "page": "",
+  "source": [
+   "https://startpage.mapquest.com/us/massachusetts/gloucester-auto-body-and-sales-inc-304387318",
+   "https://www.yellowpages.com/gloucester-ma/auto-repair",
+   "http://gloucesterautobodysalesinc.localsearch.com",
+   "https://reviews.birdeye.com/d/body-shops/gloucester-ma"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-136",
+  "name": "Grove Street Auto & Welding",
+  "open": "probably",
+  "why": "Directory and BBB listings, both undated; nothing against",
+  "phone": "(978) 281-8633",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "No website of their own found. grovestreetauto.com shows a blank 'under construction' page that does not name them.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.8 (17)",
+  "page": "",
+  "source": [
+   "https://www.cybo.com/US/gloucester/welder",
+   "https://bbb.org/us/ma/gloucester/category/welding",
+   "http://www.grovestreetauto.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-143",
+  "name": "Monograms By Diane",
+  "open": "probably",
+  "why": "Directory listing and BBB category page agree; no dated 2026 proof",
+  "phone": "(978) 281-2823",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Embroidery and monogramming. No website found. The Facebook page on record asks for a login, so it was not checked.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (4)",
+  "page": "https://www.facebook.com/391576027840760",
+  "source": [
+   "https://v0-create-static-directory.vercel.app/listing/monograms-by-diane-881",
+   "https://lib.www.bbb.org/us/ma/gloucester/category/embroidery"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-197",
+  "name": "Family Car Care",
+  "open": "probably",
+  "why": "Carfax, Checkbook and other listings agree on address and phone; no dated 2026 proof",
+  "phone": "(978) 281-2500",
+  "phone_ok": "listed",
+  "website": "http://familycarcare.com",
+  "website_state": "down",
+  "note": "An old directory lists familycarcare.com, which did not resolve. One Birdeye listing gives 168 Eastern Ave instead of Pond Rd.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.9 (121)",
+  "page": "",
+  "source": [
+   "https://www.carfax.com/Reviews-Family-Car-Care-Gloucester-MA_KYFPCYD001",
+   "https://www.checkbook.org/ma/gloucester/auto-repair-shops/family-car-care/fqej7",
+   "https://www.ibegin.com/directory/visit/5892082",
+   "https://reviews.birdeye.com/family-car-care-149676405708078"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-446",
+  "name": "Cunningham & Cunningham",
+  "open": "probably",
+  "why": "FindLaw listing marked updated 02/15/2026",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://cunningham.cc",
+  "website_state": "uc",
+  "note": "Website only says it is under construction. The number on record could not be confirmed; FindLaw shows only a fax, (978) 281-7400.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://cunningham.cc",
+   "https://lawyers.findlaw.com/profile/view/1638407_1"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-461",
+  "name": "Vawter Law Llc",
+  "open": "unsure",
+  "why": "Only an undated Avvo profile",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Lawyer Thomas Vawter; listed with a PO box, and no phone number found. vawterlaw.com did not load and is not confirmed as theirs.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.avvo.com/attorneys/01930-ma-thomas-vawter-1312129.html"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-515",
+  "name": "Melody Phaneuf Paintings",
+  "open": "probably",
+  "why": "Own site and Discover Gloucester listing agree; no dated 2026 sign from the business",
+  "phone": "(617) 236-4322",
+  "phone_ok": "site",
+  "website": "https://melodytheartist.com/",
+  "website_state": "fine",
+  "note": "Painter and studio-gallery (art, not house painting). Site fits a phone; footer says 2020. Studio hours listed as weekends, Memorial Day to Christmas, or by appointment.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://melodytheartist.com/",
+   "https://discovergloucester.com/directory/melody-phaneuf-paintings"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-600",
+  "name": "Snow Harbor Graphics",
+  "open": "unsure",
+  "why": "No Gloucester listing found; a BBB listing puts the name in Danvers",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://snowharborgraphics.com",
+  "website_state": "ask",
+  "note": "snowharborgraphics.com refused our request, so it needs a look by hand. BBB shows a Danvers address and (978) 774-2477; not confirmed as current.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://snowharborgraphics.com",
+   "https://prod.bbb.org/us/ma/south-hamilton/category/graphic-designer"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-602",
+  "name": "Hoop University",
+  "open": "unsure",
+  "why": "No Gloucester listing found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Basketball training; a Boston-area Lessons.com profile has a similar name, not confirmed as the same. The Facebook page on record asks for a login, so it was not checked.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/104544298473152",
+  "source": [
+   "https://lessons.com/ma/boston/basketball-training/hoop-university-inc"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-630",
+  "name": "Direct Electric",
+  "open": "unsure",
+  "why": "Only undated profiles; its Thumbtack profile is no longer active",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Has a HomeAdvisor profile, no website found. Number on record is unconfirmed. The Direct Electric in Epsom, NH is a different listing.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.homeadvisor.com/rated.directelectricllc.130410682.html",
+   "https://thumbtack.com/ma/gloucester/wiring-installation/direct-electric/service/422485568935378965",
+   "https://angi.com/companylist/us/nh/epsom/direct-electric-llc-reviews-1.htm"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-646",
+  "name": "Gloucester Boxing Club",
+  "open": "yes",
+  "why": "Google reviews shown on Birdeye about 8 and 10 months old (2026)",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://gloucesterboxingclub.org",
+  "website_state": "down",
+  "note": "Volunteer-run nonprofit club. gloucesterboxingclub.org is now a parked GoDaddy page. Phone not confirmed: listings show other numbers, (978) 879-8794 (2019 magazine) and (978) 836-0953 (charity listing).",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (9)",
+  "page": "https://www.facebook.com/Gloucester-Boxing-Club-100934958894470",
+  "source": [
+   "https://reviews.birdeye.com/gloucester-boxing-club-168015637364772",
+   "https://gloucesterboxingclub.org",
+   "https://www.nshoremag.com/bons19/renew/boxing/",
+   "https://causes.benevity.org/causes/840-473362937"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-687",
+  "name": "Horvitz & Frisch",
+  "open": "probably",
+  "why": "Own website and listings agree; no dated sign from 2026 found",
+  "phone": "(978) 281-2639",
+  "phone_ok": "site",
+  "website": "https://horvitzfrisch.com/",
+  "website_state": "old",
+  "note": "CPA firm. Website is a short page that shows up tiny on a phone.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://horvitzfrisch.com/",
+   "https://ptin.org/tax-firms/massachusetts/gloucester-ma/230660/horvitz-and-frisch-pc/howard-m-frisch"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-690",
+  "name": "Andree Robert",
+  "open": "unsure",
+  "why": "No listing or dated sign of life found",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Found no agent profile under this name. An Engel & Volkers team in Gloucester called Andree Gillian Group is not confirmed to be the same person.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.realtrends.com/team-profile/andre-egilliangroup-massachusetts-engelvolkers"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-735",
+  "name": "Senior Care Center",
+  "open": "unsure",
+  "why": "Only an undated directory listing at this address",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Unclear what this is. It may be tied to SeniorCare Inc., the regional nonprofit elder-services agency (49 Blackburn Center, 978-281-1750); Yellow Pages lists that agency's site with 31 Prospect St, shown as Beverly. Number on record unconfirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.miradorliving.com/assisted-living/massachusetts/gloucester",
+   "https://www.yellowpages.com/gloucester-ma/assisted-living-facilities",
+   "https://seniorcareinc.org/contact/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-736",
+  "name": "Adventures by Jennifer",
+  "open": "unsure",
+  "why": "Only one undated directory listing",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Travel agent; hardly any trace online. Phone not confirmed. The Facebook page on record asks for a login, so it was not checked.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/355821125228399",
+  "source": [
+   "https://travelagencyselma.com/travel-agency/adventures-by-jennifer"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-737",
+  "name": "Sara Lovegreen",
+  "open": "unsure",
+  "why": "No listing or dated sign of life found",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Found no agent profile or brokerage for this name, so the number is unconfirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.redfin.com/sitemap/MA/01930/street/Proctor+St"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-761",
+  "name": "Cazeault Solar & Home",
+  "open": "unsure",
+  "why": "Newest review found is Feb 2025; website address no longer works; listings are undated",
+  "phone": "(978) 281-4625",
+  "phone_ok": "listed",
+  "website": "https://www.cazeaultsolarhome.com/",
+  "website_state": "down",
+  "note": "Website is dead. Listings give several other numbers and also 20 Gee Ave, so check they are still operating. Cazeault Roofing (cazeault.com, Cape Cod and Plymouth) is a different site.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/gloucester-ma/roofing-contractors",
+   "https://energysage.com/supplier/25637/cazeault-solar-and-home",
+   "https://findenergy.com/solar/cazeault-solar-and-home/",
+   "https://www.cazeaultsolarhome.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-764",
+  "name": "Seasonal Control",
+  "open": "probably",
+  "why": "Yellow Pages and Bryant dealer listings agree on name and address; neither is dated",
+  "phone": "(978) 281-2530",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Heating and cooling contractor, a Bryant dealer. Bryant shows (978) 309-5003, possibly a forwarding number. seasonalcontrol.com belongs to a Minnesota company.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/gloucester-ma/air-conditioning-contractors-systems",
+   "https://www.bryant.com/en/us/dealers/ma/gloucester/10-cleveland-place-bry-9037267-loc",
+   "http://www.seasonalcontrol.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-765",
+  "name": "Cranston Electric Inc",
+  "open": "unsure",
+  "why": "BBB and Birdeye listings at the same address; newest reviews about 2 years old",
+  "phone": "(978) 283-6777",
+  "phone_ok": "listed",
+  "website": "https://www.cranstonelectricinc.com",
+  "website_state": "down",
+  "note": "Website shows \"Site not found\". BBB lists it as Sean Cranston Electricians with (978) 283-6777, not the number on record. Only one listing for that number.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (3)",
+  "page": "",
+  "source": [
+   "https://www.cranstonelectricinc.com",
+   "https://reviews.birdeye.com/cranston-electric-inc-166349988854409",
+   "https://prod.bbb.org/us/ma/gloucester/category/electrician"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-768",
+  "name": "JAS Electric Inc.",
+  "open": "unsure",
+  "why": "Only undated Yellow Pages entries",
+  "phone": "(978) 479-4263",
+  "phone_ok": "listed",
+  "website": "http://Jaselectricalcontractor.com/",
+  "website_state": "down",
+  "note": "Old website address is dead. A directory-made page (jaselectric.localsearch.com) shows the same number.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/gloucester-ma/electricians",
+   "https://www.yellowpages.com/gloucester-ma/mip/j-a-s-electric-496078019",
+   "http://jaselectric.localsearch.com",
+   "http://Jaselectricalcontractor.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-842",
+  "name": "Taormina Architects",
+  "open": "unsure",
+  "why": "No listing or dated sign of life found",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://taormina-architects.com",
+  "website_state": "ask",
+  "note": "The domain from their email timed out in both curl and the browser, so the site's state is unknown. Number on record is unconfirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://taormina-architects.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-843",
+  "name": "Silva and Son Masonry",
+  "open": "unsure",
+  "why": "No listing found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "No trace found online. Phone not confirmed. The Facebook page on record asks for a login, so it was not checked.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/560176354116722",
+  "source": [
+   "https://local.yahoo.com/masonry/ma/gloucester"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-851",
+  "name": "Seaport Plastering LLC",
+  "open": "unsure",
+  "why": "No listing found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "No trace found online. Phone not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.homeadvisor.com/tloc/Gloucester-MA/Plaster-Repair"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-855",
+  "name": "Bertone General Contracting",
+  "open": "unsure",
+  "why": "No listing found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "No trace found online. Phone not confirmed. The Facebook page on record asks for a login, so it was not checked.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/1611231575840531",
+  "source": [
+   "https://bbb.org/us/ma/gloucester/category/general-contractor"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-894",
+  "name": "Pope Cabinets",
+  "open": "probably",
+  "why": "Several directory listings agree on the address; no dated 2026 proof",
+  "phone": "(978) 283-8400",
+  "phone_ok": "listed",
+  "website": "http://pope-cabinets.com/",
+  "website_state": "ask",
+  "note": "Their site shows a visitor-verification check, so it was not judged. A directory gives (978) 283-8400; the number on record, (978) 979-7379, was not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://pope-cabinets.com/",
+   "https://www.mapquest.com/us/massachusetts/pope-cabinets-356899116",
+   "https://custom-kitchen-cabinets.com/?p=52172"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-897",
+  "name": "Lee Pasture Farm",
+  "open": "unsure",
+  "why": "No listing or dated sign of life found",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Found nothing for this business name, so what it does and its phone number are unconfirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.landandfarm.com/property/4-acres-in-essex-county-32705170"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-902",
+  "name": "M31 Dental Studio",
+  "open": "unsure",
+  "why": "No listing or dated sign of life found",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Nothing found under this name, including the federal provider registry. The number on record has a California area code; may be a dental lab rather than a dentist office.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=M31*&state=MA"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-920",
+  "name": "Magnolia Service Station",
+  "open": "probably",
+  "why": "Carfax, Birdeye and MapQuest agree; newest dated review seen about 1 year old",
+  "phone": "(978) 525-3461",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Auto repair. No website found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (58)",
+  "page": "",
+  "source": [
+   "https://www.carfax.com/Reviews-Magnolia-Service-Station-Gloucester-MA_W5E3OXF001",
+   "https://startpage.mapquest.com/us/massachusetts/magnolia-service-station-279457670"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-924",
+  "name": "Tori Flavin Realtor",
+  "open": "probably",
+  "why": "Current Compass agent profile with the same phone; no dated 2026 proof",
+  "phone": "(978) 879-8397",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Goes by Tori (Victoria) Flavin. A real estate agent at Compass, not a separate firm; the profile is a Compass page.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/111560465153265",
+  "source": [
+   "https://www.compass.com/agents/tori-flavin/",
+   "https://compass.com/agents/victoria-flavin"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-928",
+  "name": "Green Heron Home Care",
+  "open": "probably",
+  "why": "Care.com listing and federal provider registry agree on the address; neither is dated 2026",
+  "phone": "(978) 290-7225",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Home care agency, registered as Green Heron Solutions Inc. No website found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.care.com/b/l/green-heron-home-care-corporation/gloucester-ma",
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=Green+Heron*&state=MA"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-940",
+  "name": "Tom's Auto Center",
+  "open": "probably",
+  "why": "Yellow Pages, BBB and Birdeye listings; newest reviews seen are years old",
+  "phone": "(978) 281-0818",
+  "phone_ok": "listed",
+  "website": "http://tomsautocenter.org",
+  "website_state": "down",
+  "note": "Old site is dead, and the address Yellow Pages gives (tomsauto.org) is a parked page. Yellow Pages and Birdeye show 148 Eastern Ave, BBB shows 73 Essex Ave, so ask where they are.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.8 (289)",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/gloucester-ma/auto-repair",
+   "https://reviews.birdeye.com/toms-auto-center-149408760945746",
+   "https://bbb.org/us/ma/gloucester/category/auto-repair",
+   "https://www.tomsauto.org/contact",
+   "http://tomsautocenter.org"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-954",
+  "name": "Sully's Auto Body",
+  "open": "yes",
+  "why": "Yelp review shown on MapQuest about 9 months old (2026)",
+  "phone": "(978) 283-3829",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Auto body shop. No website found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.6 (18)",
+  "page": "",
+  "source": [
+   "https://startpage.mapquest.com/us/massachusetts/sullys-auto-body-129153",
+   "https://checkbook.org/ma/gloucester/auto-body-shops/sully-s-auto-body/l1147"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-1018",
+  "name": "Harbor Health Group",
+  "open": "yes",
+  "why": "Own website copyright 2026; Google reviews a few months old",
+  "phone": "(978) 281-4977",
+  "phone_ok": "site",
+  "website": "https://www.harborhealthgroup.com/",
+  "website_state": "fine",
+  "note": "Good phone-friendly website. The number on record differs from the one on their site. Dr. Suzanne Gosselin is the chiropractor there.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (24)",
+  "page": "",
+  "source": [
+   "https://www.harborhealthgroup.com/",
+   "https://reviews.birdeye.com/harbor-health-group-148165925808665",
+   "https://npifinder.com/1558915272/harbor-health-group-pc"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-1039",
+  "name": "Bayly Charters",
+  "open": "unsure",
+  "why": "No listing found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "No trace found of the business at Harbor Loop. Phone on record (518 area code) not confirmed. The Facebook page on record asks for a login, so it was not checked.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/100824351290596",
+  "source": [
+   "https://bbb.org/us/ma/gloucester/category/charter-boat"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-1050",
+  "name": "Thomas S. Pearce Md, P.c",
+  "open": "probably",
+  "why": "MDVIP profile and Superpages agree; newest review seen is 2024",
+  "phone": "(978) 282-5448",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Solo family doctor in the MDVIP network; its profile page is the only site found. NPI registry has the number on record, (978) 282-4600.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (28)",
+  "page": "",
+  "source": [
+   "https://www.mdvip.com/doctors/tompearcemd",
+   "https://www.superpages.com/gloucester-ma/bpp/tom-pearce-md-11278720"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-1131",
+  "name": "Ocean Optical",
+  "open": "yes",
+  "why": "Yelp review on MapQuest dated '2 months ago', about Oct 2026",
+  "phone": "(978) 282-1923",
+  "phone_ok": "listed",
+  "website": "http://www.oceanopticalcapeann.com/",
+  "website_state": "ask",
+  "note": "Optician shop. Their website blocked us with a security check, so look at it on a phone before calling. It was previously recorded as not mobile friendly.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://phoenix.aws.mapquest.com/us/massachusetts/ocean-optical-276698896",
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=Ocean+Optical*&state=MA",
+   "http://www.oceanopticalcapeann.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-1147",
+  "name": "Seaside Glass & Mirror",
+  "open": "probably",
+  "why": "Several listings agree; newest review seen is about a year old",
+  "phone": "(978) 283-2198",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Only a directory-made page (seasideglassmirror.localsearch.com). Listings show 2 Pond Rd A or 2B.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/gloucester-ma/mirrors",
+   "http://seasideglassmirror.localsearch.com",
+   "https://startpage.mapquest.com/us/massachusetts/seaside-glass-mirror-129284"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-1196",
+  "name": "Gloucester Taxi and Livery Service",
+  "open": "unsure",
+  "why": "Only undated listings; its web domain is gone",
+  "phone": "(978) 283-0099",
+  "phone_ok": "listed",
+  "website": "http://www.gloucestertaxiandlivery.com/",
+  "website_state": "down",
+  "note": "Website no longer resolves. The number on record appears on a BBB directory page, but check it: that page was hard to read.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.gloucestertaxiandlivery.com/",
+   "https://www.bbb.org/us/ma/gloucester/category/taxi"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Glo-1952",
+  "name": "Nicholas S Taormina Electrical INC",
+  "open": "yes",
+  "why": "Own website dated 2026",
+  "phone": "(978) 381-5355",
+  "phone_ok": "site",
+  "website": "https://www.nstaorminaelectric.com",
+  "website_state": "fine",
+  "note": "Trades as NST Electrical and has a new, phone-friendly website at a new address. Not much to sell here.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/NSTelectrical/",
+  "source": [
+   "https://www.nstaorminaelectric.com",
+   "https://www.nstaorminaelectric.com/about",
+   "https://www.yellowpages.com/gloucester-ma/electricians"
+  ],
+  "date": "2026-12-24"
+ }
+]

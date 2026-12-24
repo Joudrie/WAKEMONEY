@@ -18,15 +18,15 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Salem NH | 3,564 | 56 | 40 | 8 |
 | Hudson NH | 1,581 | 35 | 40 | 15 |
 | Windham NH | 1,163 | 16 | 40 | 8 |
-| Gloucester | 2,697 | 53 | 0 | 0 |
+| Gloucester | 2,697 | 53 | 40 | 13 |
 | Newburyport | 2,565 | 30 | 40 | 4 |
-| Amesbury | 1,464 | 18 | 0 | 0 |
+| Amesbury | 1,464 | 18 | 40 | 13 |
 | Ipswich | 1,193 | 19 | 0 | 0 |
 | Salisbury | 865 | 23 | 0 | 0 |
 | Rowley | 599 | 15 | 0 | 0 |
 | Georgetown | 537 | 14 | 0 | 0 |
 | Small towns | 3,846 | 55 | 0 | 0 |
-| **All** | **42,645** | **783** | **520** | **137** |
+| **All** | **42,645** | **783** | **600** | **163** |
 
 ## The five best in each town
 
@@ -56,11 +56,11 @@ Best first, only from the ones we looked up.
 
 **Windham NH:** Thompson's Sewer Service, (603) 898-7016; Golden Blasting Inc, (603) 437-3714; Independence Therapy Associates, (603) 952-4560; Windham Marine and Powersports, (603) 893-7032; Dmt Electric & Communications, (603) 458-2577
 
-**Gloucester:** not looked up yet
+**Gloucester:** Gloucester Auto Body and Sales, (978) 283-2442; Sully's Auto Body, (978) 283-3829; Grove Street Auto & Welding, (978) 281-8633; Tom's Auto Center, (978) 281-0818; Green Heron Home Care, (978) 290-7225
 
 **Newburyport:** Newburyport Periodontics, (978) 358-7522; Paul's Auto Service, (978) 255-7951; Cebula Design, (978) 462-6984; Parkhurst Charters, (781) 858-0219
 
-**Amesbury:** not looked up yet
+**Amesbury:** Rap'n Tap School of Dance, (978) 388-9779; Eddie's Barbershop, (978) 792-5891; Felco Car Wash, (978) 388-6262; Hillside Rest Home, (978) 388-1010; Brothers Auto Center, (978) 388-6514
 
 **Ipswich:** not looked up yet
 
