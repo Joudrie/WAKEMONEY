@@ -1,6 +1,6 @@
 make the site
 Kind: dentist (dentist)
-Style: you pick
+Style: classic
 Business: Kowalczyk & Rao Family Dental
 Town: Woburn
 Phone: (781) 555-0110

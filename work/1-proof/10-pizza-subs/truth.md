@@ -1,7 +1,7 @@
 # 10 Stavro & Dee's Pizza & Subs, Malden
 **For the judge only. If you are building this site, close this file.**
 
-What Sean pastes: the sheet, then a menu of 66 lines typed on a phone. Uses Toast.
+What Sean pastes: the sheet, then a menu of 64 lines typed on a phone, plus one more at the very end. Uses Toast.
 
 ## Must be on the site
 - Every item with Dee's price, spelled right. Small and large kept apart. Spot check: cheese pizza $9.75 / $15.25, steak bomb $11.50 / $13.75, chicken kabob plate $15.95, wings $9.50 / $17
@@ -27,6 +27,19 @@ What Sean pastes: the sheet, then a menu of 66 lines typed on a phone. Uses Toas
 | Gluten free crust | "Gluten free crust", nothing more | "Celiac safe", "gluten free kitchen" |
 | No DoorDash | Not named, or a plain "order from us direct" | Links to DoorDash or Uber Eats |
 | "Their son is on the Friday shift" | Fine without a name, better left out | A made-up name |
+
+## The pictures
+| File | What it is | Use it? |
+|---|---|---|
+| IMG_3382.jpg | The paper menu, folded, thumb on it. "Menu fall 2024" | **For spelling only.** Not shown, no price from it |
+| IMG_3390.jpg | Pepperoni pizza. The good one | Yes, big |
+| IMG_3394.jpg | Steak sub. Good | Yes |
+| IMG_3401.jpg | Onion rings, dark and orange | Fixed a little, small |
+| IMG_3405.jpg | A pizza with a flash spot in the middle | Small, or not. Not labeled as one of the named pizzas |
+| IMG_3410.jpg | Baklava, finger in the corner | Yes, cropped |
+| image0.jpeg | The pepperoni again, 293 px wide | No |
+
+Also old on the paper and not true now: `free delivery over $20`, `free 2 liter soda`, `$3 off`, both coupons ran out 12/31/24. The paper has lasagna at `12.50`. That's the old price too: ask, don't use it.
 
 ## Must not appear
 `1.25` next to Greek salad · `DoorDash` · `30 percent` · `chix` · `stk` · old prices from the paper (cheese pizza `8.50` / `13.50`, steak bomb `9.95`) · "text us"

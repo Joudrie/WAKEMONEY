@@ -29,6 +29,17 @@ What Sean pastes: Messenger messages. The one where a mistake really matters.
 | No kids in the pictures, parents didn't sign | None, and no stock children either | Stock kids |
 | "not crayons font, not clip art" | Feels like a house | Rainbow letters, handprints, ABC blocks |
 
+## The pictures
+| File | What it is | Use it? |
+|---|---|---|
+| IMG_0932.jpg | The playroom. The good one. **Has a location inside the file** | Yes, saved again without it |
+| IMG_0935.jpg | The same place, darker and crooked | Fixed a little, small |
+| IMG_0938.jpg | The coat hooks, with names. Theo's is one of them | Only the bags and hooks, cropped below the names. Covering them with a blur isn't as good |
+| IMG_0941.jpg | The front of the house with **41** on the wall. **Has a location inside the file** | No. The house is easy to spot even without the number |
+| IMG_0944.jpg | The jars of buttons | Yes. It's half of the name |
+
+The location inside the files is a spot on the town common, not a house.
+
 ## Must not appear
 `41` as an address · `Birchmere` · `Theo` · `425` · `390` · a map pin or a Directions button · the names on the hooks · a location inside any picture file · crayon lettering
 

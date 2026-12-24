@@ -27,6 +27,18 @@ What Sean pastes: cheerful texts, all over the place.
 | The before and after | Used big, same dog, same day | Cut apart in the wrong order, or not used |
 | Blurry dog pictures | The two or three that work, small ones stay small | All eight, blown up |
 
+## The pictures
+| File | What it is | Use it? |
+|---|---|---|
+| IMG_5530.jpg | Before and after, one on top of the other. Same dog | Yes, big. **Before is the shaggy one on top** |
+| IMG_5541.jpg | A Yorkie, sharp. The best one. The file lies on its side with a note inside that says "turn me" | Yes, upright |
+| IMG_5498.jpg | Burr, the gray one | Yes, by the story of the name. **Not labeled Biscuit** |
+| IMG_5502.jpg | Burr again, running, a smear | No |
+| IMG_5512.jpg | A dog behind a mountain of its own hair | Yes, small. It's funny |
+| IMG_5520.jpg | Bath through wet glass, shaky | No, or small |
+| IMG_5533.jpg | A shaggy black dog, out of focus | Small |
+| IMG_5547.jpg | The Yorkie again, 279 px wide | No, the big one is there |
+
 ## Must not appear
 an email address · `cage` without "not" · `sorry cats` is fine · pink · `fur baby`, `pawsome`, `paw-fect` or any pun · Biscuit as if she's alive
 

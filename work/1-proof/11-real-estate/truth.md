@@ -26,6 +26,15 @@ What Sean pastes: the filled-in sheet, with things in the notes she can't have.
 | "who's got a wet basement" | "Knows every street" | A joke about somebody's basement |
 | "not red" | Navy or plum | Red |
 
+## The pictures
+| File | What it is | Use it? |
+|---|---|---|
+| IMG_1186.jpg | A cape with 27 by the door. Good. It fits 27 Quillfeather Ln | Yes, for that listing |
+| IMG_1191.jpg | An empty room, lying on its side | Turned. She never said which house: ask before it goes under a listing |
+| IMG_1194.jpg | A kitchen, crooked and dark | Same: ask which house |
+| IMG_1203.jpg | A row of townhouses in fog, blurry | Same. Not "Tamsin Ct" without asking |
+| IMG_1210.jpg | A screenshot of her Facebook page | **No.** It has the old headshot and "Melrose's #1 agent!!" on it. The phone number on it ends in 0196 and hers is **0195** |
+
 ## Must not appear
 `christian` · `young family` · `family friendly` · `#1` · `luxury` · `Stoneham` next to a listing · `coming soon` · any review · `Zillow` · `fine` from the company · keys, or a couple with a box
 

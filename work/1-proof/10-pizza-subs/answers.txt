@@ -1,6 +1,6 @@
 make the site
 Kind: food (pizza and subs)
-Style: standard
+Style: you pick
 Business: Stavro & Dee’s Pizza & Subs
 Town: Malden
 Phone: (781) 555-0188

@@ -1,6 +1,6 @@
 make the site
 Kind: classes (dance studio)
-Style: standard
+Style: clean
 Business: Miss Odette’s School of Dance
 Town: Stoneham
 Phone: (781) 555-0144

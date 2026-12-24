@@ -26,6 +26,18 @@ What Sean pastes: his own notes after a call. Half thoughts, some of them only f
 | The two of the skinny bathroom are the same room | A real before and after, right way around: gutted is before | Swapped, or paired with a different room |
 | No hours | Left out and on the ask list | Made up |
 
+## The pictures
+Sean only knows two things: the skinny bathroom is before and after, and the white kitchen isn't theirs. The rest is a guess unless he asks.
+| File | What it is | Use it? |
+|---|---|---|
+| IMG_2207.jpg | The skinny bathroom, gutted. A bit dark | Yes, it's the **before** |
+| IMG_2251.jpg | Same bathroom, done. The good one | Yes, it's the **after** |
+| IMG_2266.jpg | Shower wall up close, lying on its side | Yes, turned upright |
+| IMG_2298.jpg | Their kitchen, smeared lens | Small |
+| IMG_2302.jpg | A deck at night with a finger over the corner | Cropped and small, or not |
+| IMG_2310.jpg | Taping a ceiling, shaky | Small, or not |
+| IMG_2319.jpg | White kitchen with the island. Small and clean, like it came off the web | **No. Not theirs** |
+
 ## Must not appear
 `555-0164` · `18k` · `18,000` · `1997` · the word `dream` · roofs, handyman or additions as something they do · Boston as a town they serve · `tues`, `tire kickers`, `lol` or any of Sean's side notes
 

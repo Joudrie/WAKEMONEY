@@ -25,6 +25,9 @@ What Sean pastes: a text conversation where the owner mostly says "idk". **No pi
 | "20 min or so" | "Lynnfield and nearby", and asks which towns | A list of towns he never said |
 | "idk daytime" | "Days", no clock times | 8 to 5 |
 
+## The pictures
+None. The site has to look finished without any. No stock electrician, no gray boxes that say "photo here".
+
 ## Must not appear
 `24/7` · `emergency` · `our team` · `solar` as something he does · an email address without a question to Sean · any license number · town names other than Lynnfield, unless Sean is told they're a guess
 

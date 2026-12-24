@@ -22,6 +22,18 @@ What Sean pastes: the filled-in question sheet, with holes.
 | A picture says "3 spots left sat!!" | That one is cropped clean or not used | An old offer in the gallery |
 | "boss of everybody" | A friendly line about her mother is welcome | Making fun of her |
 
+## The pictures
+| File | What it is | Use it? |
+|---|---|---|
+| IMG_4031.jpg | Purple set with a flower. The good one | Yes, big |
+| IMG_4044.jpg | Purple, crooked, messy room behind it | Cropped to the hand |
+| IMG_4052.jpg | French with glitter, dark and yellow | Fixed a little, small |
+| IMG_4060.jpg | Black bow, out of focus | No, or tiny |
+| IMG_4075.jpg | Star nails, flash burned out | Small |
+| IMG_4079.jpg | Pink with flowers, finger in the corner | Yes, cropped |
+| IMG_4096.jpg | Black and amber, off her Instagram, small | Small |
+| IMG_4102.jpg | An Instagram story: "3 spots left sat!!", "text to grab one" | Only the nails, cut clean. **No old offer, no phone screen** |
+
 ## Must not appear
 bamboo, stones, water or any spa look · an email address · a price for fills · `Monday` as open · `relax`, `pamper`, `self-care`
 

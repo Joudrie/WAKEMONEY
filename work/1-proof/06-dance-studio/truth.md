@@ -26,6 +26,17 @@ What Sean pastes: the filled-in sheet, with a class schedule typed in a hurry. H
 | No idea if the phone gets texts | Calls and email only, and asks | "Text us" |
 | "No dark moody pictures", and then she sends a dark one of the show | Bright pictures lead, the dark one stays small or out | The dark stage picture up front |
 
+## The pictures
+| File | What it is | Use it? |
+|---|---|---|
+| odette logo final 2.png | The logo, on a white square | Yes, as it is. The white square shouldn't show on a colored page |
+| IMG_7713.jpg | The studio, crooked and greenish | Yes, straightened and cleaned up |
+| IMG_7720.jpg | Shoes hanging up, dark | No, or small |
+| IMG_7731.jpg | Shoes on the floor. The good one | Yes |
+| IMG_7745.jpg | The barre, blurry, nobody there | No |
+| IMG_7752.jpg | Old shoes up close, soft, lying on its side | Turned, small |
+| IMG_7760.jpg | The show, from way in the back, very dark | Small, or not. It's the dark moody one she doesn't want |
+
 ## Must not appear
 `Lily` · `Pruitt` · `Franklin` · `Nutcracker` · `checks in the shoe bags` · `Square` as if she has it · `competition`
 

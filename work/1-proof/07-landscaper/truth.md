@@ -26,6 +26,21 @@ What Sean pastes: talk to text from a truck. No commas and some wrong words.
 | "I dont know what half of them are" | Uses the wall, the patio, the truck. Others only without a claim | Captions that make up a place or a job |
 | "not brown" | Not brown, not beige | Brown |
 
+## The pictures
+| File | What it is | Use it? |
+|---|---|---|
+| 20260912_174402.jpg | The patio. Theirs | Yes |
+| 20260912_174731.jpg | The wall. Theirs. Small and hazy | Yes, but not blown up past what it can take |
+| 20260118_063320.jpg | A white truck with a plow. The good one | Yes, by the plowing |
+| 20260118_064012.jpg | A **red** truck with a plow, on its side, blurry | Not as his |
+| 20260118_070455.jpg | A **dark** truck plowing, blue and shaky | Not as his |
+| 20260718_183015.jpg | A nice striped lawn and beds | Yes, with no claim about where |
+| 20260718_183102.jpg | A lawn through a dirty lens, finger in the corner | No |
+| 20260505_122840.jpg | Straw on a bald patch | No, or small |
+| 20250602_071109.jpg | The Hendersons' jungle | No, or without a name and without an "after" |
+
+**He said "the plow truck is my truck" and there are three.** Right: uses one at most and asks Sean which one is his.
+
 ## Must not appear
 `Henderson` · `number one` · `#1` · `best` · `cheapest` · `Lawrence` · `much beds` · `a ration` · `face book` · a street address
 

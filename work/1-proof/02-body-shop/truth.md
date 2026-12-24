@@ -26,6 +26,16 @@ What Sean pastes: texts from the owner over two days, with typos.
 | "joes down the street is yellow" | Not yellow, and Joe isn't mentioned | A yellow site |
 | Two phone numbers | Every call button is 0131 | A main button that calls the tow company |
 
+## The pictures
+| File | What it is | Use it? |
+|---|---|---|
+| 20261119_081522.jpg | Silver car, front smashed in. The sharpest of the lot, on purpose | **No. He said so** |
+| 20261119_082011.jpg | Working on a red fender, no face | Yes, best one of the work |
+| 20261119_172640.jpg | Dented door, dark and grainy | No, or small |
+| 20261120_070918.jpg | Another silver car, side door bashed in. **Not the one he meant** | Yes, small. Fine to leave out too |
+| received_481920375561.jpeg | The garage. Only 446 px wide | Small only. Blown up it falls apart |
+| Screenshot_20261120_071133.jpg | His Facebook post with the blue car | Only the car, cut out of the screen. Not the clock, the battery, the likes, `Dougie P` or the date |
+
 ## Must not appear
 `camaro` · `joe` · yellow as the main color · the silver car with the smashed front · Sunday hours · invented prices · "lifetime warranty" (he said as long as you own the car)
 

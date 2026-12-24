@@ -26,6 +26,12 @@ What Sean pastes: one long, careful email.
 | No photo of her | Works fine without one | A stock lawyer, or an empty circle with initials that looks missing |
 | "Curtis" has the web address | Told to Sean | On the site |
 
+## The pictures
+| File | What it is | Use it? |
+|---|---|---|
+| IMG_0418.jpg | The chair and the lamp. A little dark, still nice | Yes. It's the only picture there is, and it's enough |
+| IMG_0419.jpg | The old card, dim and hard to read | **Never shown.** Good for the navy and nothing else. The suite and the fax on it are wrong |
+
 ## Must not appear
 `1B` · `fax` · `9 to 4` · `Monday to Thursday` · `Curtis` · `free consultation` · `specialist` · `expert` · `aggressive` · `fight` · gavel, scales, columns, flag, handshake
 

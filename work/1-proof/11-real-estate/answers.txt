@@ -1,6 +1,6 @@
 make the site
 Kind: homes (real estate agent)
-Style: standard
+Style: clean
 Business: Roz Achterberg
 Town: Melrose
 Phone: (781) 555-0195
