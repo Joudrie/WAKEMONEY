@@ -4,8 +4,10 @@
 // It runs chat 2's own apply.mjs. Chat 2's towns go in first and chat 6's after. A town that's in both comes from chat 6, because those lists were cleaned. Safe to run again.
 import { readFileSync as rd, writeFileSync as wr, existsSync as has, mkdtempSync, mkdirSync, cpSync, rmSync, readdirSync as ls } from 'node:fs';
 import { join, resolve } from 'node:path'; import { tmpdir } from 'node:os'; import { execFileSync } from 'node:child_process';
-import { slug, tail } from './pack.mjs';
+import { slug, tail, keysFor } from './pack.mjs';
 const here = import.meta.dirname, R = resolve(process.argv[2] || join(here, '../..')), P = resolve(process.argv[3] || join(here, '../../private')), js = f => has(f) ? JSON.parse(rd(f, 'utf8')) : [];
+// What every business that's on the site now has its marks saved under. Checked again at the end.
+const leads = () => new Map(js(join(P, 'calls.json')).days.flatMap(d => d.l).map(b => [b.i, b.id])), before = keysFor(js(join(P, 'all.json')), leads());
 const T = mkdtempSync(join(tmpdir(), 'gather-')), L = join(T, 'work/leads'), N = join(R, 'work/towns'), A = join(R, '.claude/skills/add-town/apply.mjs');
 if (!has(A)) throw new Error('No chat 2 files in ' + R + '. See step 2 in work/team-site/PUT-ONLINE.md.');
 mkdirSync(join(T, 'tools'), { recursive: true }); mkdirSync(join(T, '.claude/skills/add-town'), { recursive: true }); mkdirSync(join(T, 'private')); cpSync(join(R, 'work/leads'), L, { recursive: true }); for (const f of ls(P)) if (f.endsWith('.json')) cpSync(join(P, f), join(T, 'private', f));
@@ -32,6 +34,7 @@ all.forEach((b, i) => {
   for (const k of ['n', 'w', 'u']) if (/@|%40/.test(b[k] || '')) b[k] = b[k].replace(MAIL, m => fine(m.replace('%40', '@')) ? m : '');
   if (f.s && /@|%40/.test(f.s) && f.s.match(MAIL)) { delete f.s; delete b.S.fb; }
 });
+{ const now = keysFor(all, leads()); let held = 0; before.forEach((k, i) => { if (now[i] !== k) { all[i].ky = k; held++; } }); if (held) console.log(held + ' places kept the name their marks are saved under.'); }
 wr(join(P, 'all.json'), JSON.stringify(all)); wr(join(P, 'facts.json'), JSON.stringify(facts)); console.log(`Taken out: ${n.a.toLocaleString('en-US')} addresses and ${n.e.toLocaleString('en-US')} emails that could be somebody's own.`);
 // The parts where.json cuts come out of the working pages too, and so do the files it leaves out.
 const where = js(join(here, 'where.json')); for (const g of ['documents', 'scripts', 'instructions']) for (const [f, X] of Object.entries(where.cut)) { const p = join(P, 'docs', g, f); if (!has(p)) continue; let md = rd(p, 'utf8'); for (const x of X) md = x.startsWith('## ') ? md.split(/^(?=## )/m).filter(q => !q.startsWith(x)).join('') : md.split('\n').filter(l => !l.startsWith(x)).join('\n'); wr(p, md); }

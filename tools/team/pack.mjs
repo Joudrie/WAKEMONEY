@@ -18,6 +18,6 @@ export const tail = a => { let h = 7; for (const c of (a.a || '') + a.n) h = h *
 export const keysFor = (all, lead) => {
   const G = new Map(), K = new Array(all.length);
   all.forEach((a, i) => { const s = slug(a.n) + '-' + (a.tn || 0); G.has(s) ? G.get(s).push(i) : G.set(s, [i]); });
-  for (const [s, L] of G) for (const i of L) { let k = s; if (L.length > 1) k += '-' + (all[i].hk || tail(all[i])); K[i] = lead.get(i) || k; }
+  for (const [s, L] of G) for (const i of L) { let k = s; if (L.length > 1) k += '-' + (all[i].hk || tail(all[i])); K[i] = all[i].ky || lead.get(i) || k; }
   return K;
 };

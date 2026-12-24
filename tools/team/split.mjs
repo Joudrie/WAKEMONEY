@@ -6,7 +6,7 @@
 import { existsSync as has, readFileSync as rd, writeFileSync as wr, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
-import { planDays } from './calls.mjs'; import { pack, slug, keysFor, checked } from './pack.mjs';
+import { planDays, newNames } from './calls.mjs'; import { pack, slug, keysFor, checked } from './pack.mjs';
 const here = import.meta.dirname, P = process.argv[3] || join(here, '../../private'), O = process.argv[2] || join(P, 'team'), js = f => JSON.parse(rd(f, 'utf8'));
 const all = js(join(P, 'all.json')), batch = js(join(P, 'batch.json')), calls = js(join(P, 'calls.json')), cols = js(join(P, 'cols.json')), who = js(join(here, 'who.json')), B = js(join(here, 'borders.json'));
 const OLD = ['x', 'm', 's', 'l', 'j'];                                    // the old prices by type
@@ -15,7 +15,9 @@ rmSync(join(O, 'towns'), { recursive: true, force: true }); mkdirSync(join(O, 't
 const sizes = [], put = (f, o) => { const s = JSON.stringify(o); wr(join(O, f), s); sizes.push([f, s.length, gzipSync(s).length]); };
 
 // A place that was checked by hand has better words in batch.json. The app used to mix them in every time.
-const full = all.map(({ b, hk, ...a }) => { if (b == null) return a; const h = Object.fromEntries(Object.entries(batch[b]).filter(([k]) => !OLD.includes(k))); return { ...a, ...h, q: a.q, i: a.i }; });
+const full = all.map(({ b, hk, ky, ...a }) => { if (b == null) return a; const h = Object.fromEntries(Object.entries(batch[b]).filter(([k]) => !OLD.includes(k))); return { ...a, ...h, q: a.q, i: a.i }; });
+// The names chat 2 brought up to date. Marks stay under the old short name, because that's what's saved on the phones.
+const PLAN = process.env.PLAN || join(here, '../../work/leads/call-plan.json'), near = f => { const p = join(PLAN, '..', f); return has(p) ? js(p) : undefined; }, names2 = has(PLAN) ? newNames({ settings: near('plan.json'), fixes: near('fixes.json'), all, towns: js(join(P, 'towns.json')) }) : new Map(); for (const [i, n] of names2) full[i].n = n;
 const lead = new Map(calls.days.flatMap(d => d.l).map(x => [x.i, x.id])), keys = keysFor(all, lead);
 const names = [], count = [];
 cols.towns.forEach((n, t) => {
@@ -25,7 +27,7 @@ cols.towns.forEach((n, t) => {
   names.push({ n: ix.map(i => full[i].n), g: ix, i: ix.map(i => full[i].i), c: ix.map(i => 'GYCR'.indexOf(full[i].c[0])).join(''), k: Object.fromEntries(ix.flatMap((i, j) => keys[i] === slug(full[i].n) + '-' + t ? [] : [[j, keys[i]]])) }); count.push({ n: ix.length, g: ix.filter(i => all[i].S.t >= 65).length, l: ix.filter(i => all[i].S.t >= 65 && checked(full[i])).length, r: ix.filter(i => checked(full[i]) == 2).length });
 });
 put('names.json', names);
-const PLAN = process.env.PLAN || join(here, '../../work/leads/call-plan.json'), base = has(PLAN) ? planDays({ plan: js(PLAN), all, full, towns: js(join(P, 'towns.json')), kinds: cols.cols[0].o, calls, keys }) : calls.days;
+const base = has(PLAN) ? planDays({ plan: js(PLAN), names: names2, all, full, towns: js(join(P, 'towns.json')), kinds: cols.cols[0].o, calls, keys }) : calls.days;
 const days = base.map(d => ({ ...d, l: d.l.map(b => { const c = { ...b }; if ('x' in c && 'm' in c) for (const k of ['x', 'm', 's']) delete c[k]; return { ...c, z: { ...full[b.i], key: keys[b.i], gi: b.i } }; }) }));
 put('leads.json', { days });
 
