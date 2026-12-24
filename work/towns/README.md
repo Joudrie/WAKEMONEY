@@ -13,7 +13,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | North Reading | 1,430 | 29 | 40 | 10 |
 | Middleton | 1,178 | 22 | 0 | 0 |
 | Marblehead | 1,759 | 37 | 40 | 13 |
-| Swampscott with Nahant | 1,196 | 28 | 0 | 0 |
+| Swampscott with Nahant | 1,196 | 28 | 40 | 12 |
 | Pelham NH | 718 | 22 | 40 | 10 |
 | Salem NH | 3,564 | 60 | 0 | 0 |
 | Hudson NH | 1,581 | 38 | 0 | 0 |
@@ -24,9 +24,9 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Ipswich | 1,193 | 20 | 0 | 0 |
 | Salisbury | not yet | | | |
 | Rowley | not yet | | | |
-| Georgetown | not yet | | | |
+| Georgetown | 537 | 14 | 0 | 0 |
 | Small towns | not yet | | | |
-| **All** | **36,798** | **719** | **280** | **77** |
+| **All** | **37,335** | **733** | **320** | **89** |
 
 ## The five best in each town
 
@@ -46,7 +46,7 @@ Best first, only from the ones we looked up.
 
 **Marblehead:** James U Rice DMD, (781) 631-3162; Atlantic Motor Works, (781) 990-3122; HND Architects, (781) 631-7299; Oceanside Cabinets, (781) 639-4199; Marblehead Children's Center, (781) 631-1954
 
-**Swampscott:** not looked up yet
+**Swampscott:** Oceanside Dental Associates, (781) 598-0040; Teremok Family Daycare, (781) 731-5890; Cosmetic and Family Dentistry of the North Shore, (781) 593-1180; Raffaele's Hair Salon, (781) 592-1145; Poulin Electric Company, Inc., (781) 581-1186
 
 **Pelham NH:** Woody's Auto Repair and Towing, (603) 635-3371; Chippaway Art Glass, (603) 893-2286; The Perfect Place for Children, (603) 635-9207; Bob's Tees, (603) 635-8510; Sunrise Farm, (603) 635-7631
 
@@ -63,6 +63,8 @@ Best first, only from the ones we looked up.
 **Amesbury:** not looked up yet
 
 **Ipswich:** not looked up yet
+
+**Georgetown:** not looked up yet
 
 "Small towns" is one list for Topsfield, Essex, Rockport, Boxford, Hamilton, Manchester-by-the-Sea, Newbury and Wenham. Each place says its town.
 

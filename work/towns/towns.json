@@ -106,5 +106,12 @@
   "busy": "high st|main st|market st|turnpike rd|mitchell rd|central st|county rd|essex rd|topsfield rd|hayward st|linebrook rd|green st|hammatt st|old right rd|argilla rd|elm st",
   "dir": "ipswich",
   "code": "Ips"
+ },
+ {
+  "n": "Georgetown",
+  "busy": "main st|central st|andover st|north st|jewett st|library st|moulton st",
+  "park": "carleton dr|tenney st|martel way|searle st|jackman st",
+  "dir": "georgetown",
+  "code": "Geo"
  }
 ]
