@@ -20,14 +20,26 @@ export const digits = n => String(n || '').replace(/\D/g, '').replace(/^1(?=\d{1
 export const SOCIAL = Object.keys(LOGO);
 const good = u => /^https?:\/\//.test(u || '');
 
+// The best way to break a headline in a box of W by H pixels, at most `max` lines and `cap` big. The owner’s own lines win when they’re nearly as good.
+const BOX = { h1: { p: { W: 362, H: 210, cap: 66, max: 4 }, d: { W: 620, H: 350, cap: 118, max: 4 } }, h2: { p: { W: 362, H: 150, cap: 46, max: 3 }, d: { W: 620, H: 190, cap: 72, max: 2 } } };
+const WEAK = /^(a|an|and|the|in|on|of|or|to|for|by|at|with|your|our|we|no|&|&amp;)$/i;
+const lay = (L, K, { W, H, cap, max }, own) => {
+  const T = L.flatMap(l => l.split(' ')), lh = parseFloat(K.letters.lh) || 1, ends = []; L.reduce((a, l) => (ends.push(a += l.split(' ').length), a), 0); let best;
+  const seg = (a, b) => K.wide(T.slice(a, b).join(' ')), rate = cuts => { let a = 0, w = 0, bad = 0; for (const c of [...cuts, T.length]) { w = Math.max(w, seg(a, c)); if (c < T.length && WEAK.test(T[c - 1])) bad += .1; if (c == T.length && c - a == 1 && T[a].length < 4 && cuts.length) bad += .1; a = c; } const n = cuts.length + 1, size = Math.min(cap, W * .985 / w, H / n / lh), mine = cuts.length == ends.length - 1 && cuts.every((c, i) => c == ends[i]); const score = size * (1 - .035 * (n - 1) - bad + (mine ? own ? .14 : .05 : 0)) - w * .01; if (!best || score > best.score) best = { score, cuts, fit: +Math.min(98.5 / w, 100 * H / n / lh / W).toFixed(2) }; };
+  const go = (from, cuts) => { rate(cuts); if (cuts.length < max - 1) for (let c = from + 1; c < T.length; c++) go(c, [...cuts, c]); };
+  if (T.length <= 14) go(0, []); else rate(ends.slice(0, -1)); return { at: new Set(best.cuts), fit: best.fit };
+};
+
 // site = site.json with the gaps filled in. K = what the build knows (see build.mjs)
 export default (site, K, page) => {
   const h = { esc, plain, site, pageId: page.id, root: page.id == 'home' ? '' : page.id == '404' ? '/' : '../', has: p => !!K.where(p), kind: K.kind, style: K.style, pages: K.pages };
   let n = 0; h.uid = () => `${page.id}-${++n}`;
-  // Every line knows how wide it is (--z = the size, in % of the box, that fills it), so a style can stretch it with plain CSS and nothing jumps
-  h.head = (L, tag = 'h2', cls = '') => {
-    if (L == null || !L.length) return ''; if (!Array.isArray(L)) L = [L]; const q = L.map(l => 99 / K.wide(plain(l)));
-    return `<${tag} class="hd${cls && ' ' + cls}" style="--s:${q.reduce((a, b) => a + Math.min(b, 42), 0).toFixed(2)};--m:${Math.min(...q).toFixed(2)};--n:${L.length}">${L.map((l, i) => `<span style="--z:${q[i].toFixed(2)}">${words(l)}</span>`).join(' ')}</${tag}>`;
+  // A headline. It’s broken into lines twice, once for a phone (br.bp) and once for a computer (br.bd), so the words get as big as they can: --p and --d are the size that just fits, in % of the box, --h1 and --h2 are the most it may be.
+  // Every line the owner wrote is also a span that knows its own width (--z), for a style that wants to stretch each line. cls 'fill' does that
+  h.head = (L, tag = 'h2', cls = '', box) => {
+    if (L == null || !L.length) return ''; if (!Array.isArray(L)) L = [L]; const q = L.map(l => 99 / K.wide(plain(l))), P = lay(L.map(plain), K, box?.p || BOX[tag]?.p || BOX.h2.p, 0), D = lay(L.map(plain), K, box?.d || BOX[tag]?.d || BOX.h2.d, 1); let n = 0;
+    const last = L.length - 1, body = L.map((l, i) => `<span style="--z:${q[i].toFixed(2)}">${words(l).split(' ').map(w => { n++; return w + (P.at.has(n) ? '<br class="bp">' : '') + (D.at.has(n) ? '<br class="bd">' : ''); }).join(' ')}</span>`).join(' ');
+    return `<${tag} class="hd${cls && ' ' + cls}" style="--s:${q.reduce((a, b) => a + Math.min(b, 42), 0).toFixed(2)};--m:${Math.min(...q).toFixed(2)};--n:${L.length};--p:${P.fit};--d:${D.fit}"><span class="w">${body}</span></${tag}>`;
   };
   h.icon = name => { K.icon(name); return `<svg class="ico" aria-hidden="true"><use href="#i-${name}"/></svg>`; };
   h.logo = (name, cls = '') => LOGO[name] ? `<svg${cls && ` class="${cls}"`} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${LOGO[name][1]}</svg>` : '';
@@ -48,7 +60,7 @@ export default (site, K, page) => {
     switch (id) {
       case 'call': return L.phone ? h.tel() : ''; case 'text': return L.text ? h.sms() : ''; case 'email': return L.email ? h.mail() : ''; case 'directions': return h.map;
       case 'book': if (good(L.book?.url)) return L.book.url; break; case 'quote': if (good(L.quote?.url)) return L.quote.url; break; case 'order': if (good(L.order?.url)) return L.order.url; break; case 'classes': if (good(L.classesUrl) && !K.where('classes')) return L.classesUrl; break;
-      case 'services': case 'menu': case 'prices': { const p = K.pages.find(p => p.id == id && K.on(p.id).includes('list')); if (p) return p.id == page.id ? '#list' : h.page(p.id); break; }
+      case 'services': case 'menu': case 'prices': { const p = K.pages.find(p => p.id == id && K.on(p.id).includes('list')); if (p) return p.id == page.id ? '#list' : h.page(p.id); const w = K.where('list', page.id); if (w && w != page.id && w != 'home' && K.on(w)[0] == 'list') return h.page(w); break; }
     }
     if (L.social?.[id]) return L.social[id]; const p = K.pages.find(p => p.id == id && K.on(p.id).length); if (p) return p.id == page.id ? '#main' : h.page(p.id); // the page with that name
     for (const part of PART[id] || []) { const u = at(part); if (u) return u; }
@@ -56,6 +68,9 @@ export default (site, K, page) => {
   };
   h.say = (id, short) => { const a = site.actions?.[id] || {}, d = ACT[id] || [LOGO[id]?.[0] || id, LOGO[id]?.[0] || id, 'arrow-up-right']; return short ? a.short || (a.label && a.label.length < 10 ? a.label : d[1]) : a.label || d[0]; };
   h.act = (id, o = {}) => { const u = h.href(id); if (!u) return ''; const t = o.label || h.say(id, o.short), out = /^https?:/.test(u), ic = o.icon === true ? site.actions?.[id]?.icon || ACT[id]?.[2] || 'arrow-up-right' : o.icon; return `<a class="${o.cls ?? 'btn'}" href="${esc(u)}" data-act="${id}"${out ? ' rel="noopener"' : ''}${o.style ? ` style="${o.style}"` : ''}>${ic ? LOGO[id] && o.icon === true ? h.logo(id, 'ico') : h.icon(ic) : ''}${o.raw || (ic ? `<span>${esc(t)}</span>` : esc(t))}</a>`; };
+  // One line of real facts for a button: how many photos, which towns, the first few things on the list
+  const few = (L, n = 3) => { L = L.filter(Boolean).map(plain); return L.length <= n ? L.join(', ') : `${L.slice(0, n - 1).join(', ')} and ${L.length - n + 1} more`; };
+  h.hint = id => { const S = site, things = (S.list || []).filter(g => g.name).length > 1 ? S.list.map(g => g.name) : (S.list || []).flatMap(g => (g.items || []).map(i => i.name || i)); return { call: S.phone, text: S.text, email: S.email, directions: [S.at, S.town].filter(Boolean).join(', '), hours: '', book: S.book?.with ? `On ${S.book.with}` : '', order: S.order?.with ? `On ${S.order.with}` : '', quote: S.quote?.photos ? 'Send a photo' : '', services: few(things), menu: few(things), prices: few(things), photos: S.photos?.length ? `${S.photos.length} photos` : '', people: few((S.people || []).map(p => p.name.split(' ')[0])), area: few(S.area || []), docs: few((S.docs || []).map(d => d.name)), classes: few([...new Set((S.classes || []).map(c => c.group || c.name))]), faq: S.faq?.[0]?.[0] || '', about: '' }[id] || ''; };
   return h;
 };
 // the drawing of an icon: ours, or any one from the Lucide set

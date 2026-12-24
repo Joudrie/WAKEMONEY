@@ -1,0 +1,127 @@
+<script>
+/*kinds: put here by make-known.mjs*/
+/*end kinds*/
+/*words: put here by make-known.mjs*/
+const DAY = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'], cap = s => s && s[0].toUpperCase() + s.slice(1);
+const flat = s => s.replace(/[’‘`´]/g, "'").replace(/[“”]/g, '"').replace(/[–—−]/g, '-').replace(/[\u00a0\t]/g, ' ');
+const curl = s => s.replace(/(^|[\s("])'(?=\w)/g, '$1‘').replace(/'/g, '’').replace(/‘(?=\d\ds?\b|til\b|n\b)/g, '’');
+const IDK = /^\W*(?:(?:i |we |they |he |she )?(?:really )?(?:don'?t|dont|do not|doesn'?t) know|idk|dunno|not sure|no idea|no clue)?[\s,.]*(?:yet|(?:whatever|what ever)(?: you(?:'re)? (?:think|want|like|thinking))?(?: is (?:fine|good|best))?|up to you|you (?:guys )?(?:pick|choose|decide)(?: it)?|your call|surprise (?:me|us)|any ?thing'?s? ?(?:is )?(?:fine|good)?)?\W*$/i;
+const idk = s => !!s.trim() && IDK.test(flat(s));
+
+// ---- phone numbers
+const PHONE = /(?<![\d/.-])(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s./-]*(\d{3})[\s./-]*(\d{4})(?!\d)/g;
+const phones = s => [...flat(s).matchAll(PHONE)].map(m => `(${m[1]}) ${m[2]}-${m[3]}`);
+
+// ---- hours. Times are minutes after midnight. A day is a list like ['8:00-17:00'], [] for closed, or 'appt' for by appointment
+const hm = t => Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'), mins = s => s.split(':').reduce((h, m) => h * 60 + +m, 0);
+const span = (a, b, food) => { // two times as said -> [open, close, 1 when it could be read two ways]
+  const n = t => t.h % 12 * 60 + t.m, abs = t => t.h > 12 || t.h === 0; let o, c, u = 0;
+  if (abs(a)) o = a.h * 60 + a.m; else if (a.x) o = n(a) + (a.x == 'p' ? 720 : 0);
+  else if (b.x == 'p' && !abs(b) && n(a) < n(b)) { o = n(a) + (a.h < 6 || a.h == 12 ? 720 : 0); if (a.h >= 6 && a.h < 12) u = 1; }
+  else if (b.x == 'a' && b.h != 12) { o = n(a) + (n(a) >= n(b) && a.h < 11 ? 720 : 0); if (n(a) >= n(b) && a.h >= 6) u = 1; }
+  else if (a.h == 12 || a.h < 4) o = n(a) + 720;
+  else if (a.h < 6) { const early = !b.x && !abs(b) && n(b) <= n(a) && b.h != 12; o = n(a) + (early ? 0 : 720); u = early ? +(a.h == 4) : +(a.h == 5 && !food); }
+  else o = n(a);
+  if (abs(b)) c = b.h * 60 + b.m; else if (b.x) c = b.x == 'p' ? n(b) + 720 : n(b) || 1440;
+  else { c = n(b) + 720; if (o >= 720 && c <= o) { c = b.h == 12 ? 1440 + b.m : n(b); if (b.h != 12 && !food) u = 1; } }
+  return [o, c % 1440 || 1440, u];
+};
+const E = '(?![a-z0-9])', DW = 'mon(?:day)?s?|tue(?:s|sday)?s?|wed(?:s|nesday)?s?|thu(?:r|rs|rsday)?s?|fri(?:day)?s?|sat(?:urday)?s?|sun(?:day)?s?', D2 = 'mo?|tu?|we?|th|fr?|sat?|sun?|s', TOO = '\\s*(?:-|to|thru|&|/)\\s*';
+const HW = [['all24', `24\\s*/\\s*7${E}`], ['h24', `(?:24[\\s-]*(?:hours?|hrs?)(?: a day)?|around the clock)${E}`], ['rest', `(?:(?:all |any |every )?other days?|(?:the )?rest(?: of the week)?|otherwise|every ?day else)${E}`], ['every', `(?:(?:7|seven) days(?: (?:a|per) week)?|every ?day|daily|all week)${E}`], ['wk', `(?:week ?days?|weeknights?)${E}`], ['we', `weekends?${E}`],
+  ['mwf', `m/?w/?f${E}`], ['day', `(?:${DW})${E}`], ['short', `(?:${D2})(?=${TOO}(?:${D2}|${DW})${E})|(?<=(?:^|[^a-z])(?:${D2}|${DW})${TOO})(?:${D2})${E}|(?:th|tu)${E}`],
+  ['time', "(\\d{1,2})(?:[:.]?([0-5]\\d))?(?: ?(a|p)\\.?m\\b\\.?|(a|p)(?![a-z]))?( ?ish\\b)?(?![\\d$%])"], ['noon', `(?:noon|midday)${E}`], ['mid', `midnight${E}`],
+  ['until', `(?:until|till|'?til|up to|closes?(?= (?:at )?(?:\\d|noon)))${E}`], ['to', `-|(?:to|thru|through)${E}`], ['and', `[&+/]|(?:and|plus)${E}`], ['but', `(?:except(?: for| on)?|but not)${E}`], ['sep', `[,;\\n]|\\.(?!\\d)|then${E}`],
+  ['shut', `(?:closed|not open|off|close)${E}`], ['appt', `(?:(?:by|with) |w/ ?)?(?:an )?(?:appointments?|appts?)\\b\\.?(?: only)?`], ['about', `(?:about|around|roughly|approx(?:imately)?|or so|ish|usually|mostly|like)${E}`], ['from', `(?:from|opens?(?: up)?(?= at| \\d)|start(?:s|ing)?(?: at)?)${E}`],
+  ['fill', `[:=()"']|(?:(?:for |at )?lunch|hours?|hrs|open|opens|we're|we|i'm|are|is|on|the|at|o'?clock|our|it's|i|but|also|both|only|dinner|breakfast|all day|a|an|of|in the (?:morning|afternoon|evening)|every|days?)${E}`], ['word', '[^\\s,;]+']].map(([k, r]) => [k, new RegExp(r, 'y')]);
+const dayNo = w => ({ m: 0, mo: 0, t: 1, tu: 1, w: 2, we: 2, th: 3, f: 4, fr: 4, s: 5, sa: 5, su: 6 })[w] ?? DAY.indexOf(w.slice(0, 3));
+const readHours = (text, food) => { // { days, ask: what to ask, left: words it couldn't use, at: where they are, some: 1 when it found any hours }
+  const s = flat(text).toLowerCase(), T = []; let i = 0;
+  while (i < s.length) {
+    if (/[ \r]/.test(s[i])) { i++; continue; } let hit = 0;
+    for (const [k, r] of HW) { r.lastIndex = i; const m = r.exec(s); if (!m?.[0] || /[a-z]/.test(m[0][0]) && /[a-z']/.test(s[i - 1] || '') || k == 'time' && (+m[1] > 24 || /^[a-z]/.test(s.slice(i + m[0].length)))) continue; T.push({ k, s: m[0], a: i, b: i += m[0].length, m }); hit = 1; break; }
+    if (!hit) i++;
+  }
+  let rest; const X = [], time = t => !t ? null : t.k == 'time' ? { h: +t.m[1], m: +(t.m[2] || 0), x: t.m[3] || t.m[4] || '', ish: t.m[5] } : t.k == 'noon' ? { h: 12, m: 0, x: 'p' } : t.k == 'mid' ? { h: 12, m: 0, x: 'a' } : null, skip = (q, ...k) => { while (k.includes(T[q]?.k)) q++; return q; }, day = t => t?.k == 'day' || t?.k == 'short';
+  for (let j = 0; j < T.length; j++) { // days, and stretches of time
+    const t = T[j], n = T[j + 1], put = (k, v, to = j) => { X.push({ k, v, a: t.a, b: T[to].b }); j = to; };
+    if (t.k == 'all24') { put('D', [0, 1, 2, 3, 4, 5, 6]); X.push({ k: 'V', v: { all: 1 }, a: t.a, b: t.b }); }
+    else if (t.k == 'h24') put('V', { all: 1 }); else if (t.k == 'every') put('D', [0, 1, 2, 3, 4, 5, 6]); else if (t.k == 'rest') { const L = [0, 1, 2, 3, 4, 5, 6].filter(d => !X.some(x => x.k == 'D' && x.v.includes(d))); L.length && X.length ? (put('D', L), rest = t) : put('W'); } else if (t.k == 'wk') put('D', [0, 1, 2, 3, 4]); else if (t.k == 'we') put('D', [5, 6]); else if (t.k == 'mwf') put('D', [0, 2, 4]);
+    else if (day(t)) { const z = T[j + 2]; if ((n?.k == 'to' || n?.s == 'until') && day(z)) { const L = [], e = dayNo(z.s); for (let d = dayNo(t.s); ; d = (d + 1) % 7) { L.push(d); if (d == e) break; } put('D', L, j + 2); } else put('D', [dayNo(t.s)], n?.s == '-' && time(z) ? j + 1 : j); }
+    else if (time(t)) { const q = skip(j + 1, 'about'), am = T[q]?.s.startsWith('in the ') ? T[q].s.slice(7) : '', q2 = am ? q + 1 : q, z = skip(q2 + 1, 'about', 'fill'), a = time(t); if (am && !a.x) a.x = am == 'morning' ? 'a' : 'p';
+      if ((T[q2]?.k == 'to' || T[q2]?.k == 'until') && time(T[z])) put('V', { from: a, to: time(T[z]), about: a.ish || time(T[z]).ish || q > j + 1 || T[q2 + 1].k == 'about' || X.at(-1)?.k == 'about' }, z);
+      else X.at(-1)?.k == 'W' ? put('W') : put('V', { from: a, half: 1 }); }
+    else if (t.k == 'until') { const q = skip(j + 1, 'about', 'fill'); time(T[q]) ? put('V', { to: time(T[q]), half: 1 }, q) : put('W'); }
+    else if (t.k == 'shut') { const q = skip(j + 1, 'from', 'fill', 'about'); time(T[q]) && T[q + 1]?.k == 'to' && time(T[q + 2]) ? put('V', { cut: 1, from: time(T[q]), to: time(T[q + 2]) }, q + 2) : put('V', { shut: 1 }); }
+    else if (t.k == 'appt') put('V', { appt: 1 }); else put({ sep: 'S', and: 'A', but: 'B', about: 'about', from: 'F', fill: 'F', to: 'F' }[t.k] || 'W');
+  }
+  const out = { days: {}, ask: [], left: [], some: 0 }, quote = (a, b) => '“' + text.slice(a, b).trim() + '”', full = L => L.length == 7 ? 'every day' : sayDays([...L].sort());
+  const put = (V, runs) => { const L = [...new Set(runs.flatMap(r => r.v))]; let first = 1; for (const x of V) { const v = x.v; let r, u = 0;
+    if (!L.length) { if (v.all) { DAY.forEach(d => out.days[d] = ['0:00-24:00']); out.some = 1; } else { out.ask.push(`Which days are you open ${quote(x.a, x.b)}?`); out.left.push([x.a, x.b]); } continue; }
+    const whole = quote(Math.min(x.a, runs[0].a), Math.max(x.b, runs.at(-1).b)); out.some = 1;
+    if (v.half) { out.ask.push(`What time do you ${v.to ? 'open' : 'close'} on ${full(L)}? All we have is ${whole}.`); continue; }
+    if (v.all) r = '0:00-24:00'; else if (v.from) { const q = span(v.from, v.to, food || x.more); u = q[2]; r = hm(q[0]) + '-' + hm(q[1]); }
+    if (x.more && L.some(d => (out.days[DAY[d]] || []).some?.(y => { const [a, b] = y.split('-').map(mins), [c, e] = r.split('-').map(mins); return c < (b > a ? b : 1440) && (e > c ? e : 1440) > a; }))) { out.ask.push(`When is it ${quote(x.a, x.b)}?`); out.left.push([x.a, x.b]); continue; }
+    for (const d of L) { const n = DAY[d]; out.days[n] = v.shut ? [] : v.appt ? 'appt' : first && !x.more ? [r] : [...Array.isArray(out.days[n]) ? out.days[n] : [], r]; }
+    if (u || v.about) out.ask.push(`Are you open ${r.split('-').map(t => said(mins(t), 1)).join(' to ')} on ${full(L)}? You said ${quote(x.a, x.b)}.`); first = 0; } };
+  let runs = [], got = 0, pend = null, soft = 0; const near = (j, by) => { do j += by; while (X[j]?.k == 'F' || X[j]?.k == 'about'); return X[j]; };
+  X.forEach((x, j) => { const v = x.v, p = near(j, -1), n = near(j, 1);
+    if (x.k == 'B') { if (pend) put(pend, runs); pend = [{ ...x, v: { shut: 1 } }]; soft = 1; runs = []; got = 0; }
+    else if (x.k == 'D') { if (!pend && got) { runs = []; got = 0; } runs.push({ ...x, and: p?.k == 'A' }); }
+    else if (x.k == 'W') { const l = out.left.at(-1); l && !/[,;\n]|\.\s/.test(s.slice(l[1], x.a)) && x.a - l[1] < 14 ? l[1] = x.b : out.left.push([x.a, x.b]); }
+    else if (x.k != 'V') return;
+    else if (v.cut) { const [o, c] = span(v.from, v.to, 1), L = runs.length ? runs.flatMap(r => r.v).map(d => DAY[d]) : Object.keys(out.days); if (!L.length) return void out.left.push([x.a, x.b]); for (const d of L) if (Array.isArray(out.days[d])) out.days[d] = out.days[d].flatMap(r => { const [a, b] = r.split('-').map(mins); return a < o && b > c ? [hm(a) + '-' + hm(o), hm(c) + '-' + hm(b)] : [r]; }); }
+    else if (pend) {
+      if (soft && runs.length) { pend = null; soft = 0; put([x], runs); got = 1; }
+      else if (!runs.length) pend = pend[0].v.from && v.from ? [...pend, { ...x, more: 1 }] : [x];
+      else if (p?.k == 'D' && runs.length > 1 && !runs.at(-1).and) { const l = runs.pop(); put(pend, runs); pend = null; runs = [l]; put([x], runs); got = 1; }
+      else { put(pend, runs); pend = [x]; runs = []; got = 0; } }
+    else if (runs.length && !got) { put([x], runs); got = 1; }
+    else if (!got) pend = [x];
+    else if (n?.k == 'D' && (v.shut || v.appt || v.all || p?.k == 'S' || p?.k == 'W')) { pend = [x]; runs = []; got = 0; }
+    else if (v.from && v.to) put([{ ...x, more: 1 }], runs); else if (v.half) put([x], runs); else out.left.push([x.a, x.b]);
+  });
+  if (pend) runs.length || pend.some(x => x.v.all || x.v.from && x.v.to) ? put(pend, runs) : pend.forEach(x => out.left.push([x.a, x.b])); else if (runs.length && !got) runs.forEach(x => out.left.push([x.a, x.b]));
+  if (rest) out.ask.push(`Does ${quote(rest.a, rest.b)} mean ${full(X.find(x => x.a == rest.a).v)}?`);
+  out.at = out.left.sort((a, b) => a[0] - b[0]); out.left = out.at.map(([a, b]) => text.slice(a, b).trim()); return out;
+};
+const said = (t, ap) => { t %= 1440; if (ap && !t) return 'midnight'; if (ap && t == 720) return 'noon'; const h = Math.floor(t / 60) % 12 || 12, m = t % 60; return h + (m ? ':' + String(m).padStart(2, '0') : '') + (ap ? t < 720 ? 'am' : 'pm' : ''); };
+const saySpan = r => { if (r == '0:00-24:00') return '24 hours'; const [a, b] = r.split('-').map(mins); for (const [x, y] of [[0, 0], [1, 0], [0, 1]]) { const w = said(a, x) + ' to ' + said(b, y), v = readHours('mon ' + w); if (!v.ask.length && !v.left.length && v.days.mon?.[0] == r) return w; } return said(a, 1) + ' to ' + said(b, 1); };
+const sayDays = L => { if (L.length == 7) return 'Every day'; const R = [], w = d => cap(DAY[d]); for (const d of L) R.at(-1)?.at(-1) == d - 1 ? R.at(-1).push(d) : R.push([d]); return R.flatMap(r => r.length > 2 ? [w(r[0]) + ' to ' + w(r.at(-1))] : r.map(w)).join(', '); };
+const sayDay = v => v == 'appt' ? 'by appointment' : v.length ? v.map(saySpan).join(' and ') : 'closed';
+const sayHours = days => { const G = []; DAY.forEach((d, i) => { if (!days[d]) return; const w = sayDay(days[d]), g = G.find(g => g.w == w); g ? g.L.push(i) : G.push({ w, L: [i] }); }); return G.map(g => sayDays(g.L) + ' ' + g.w).join(', '); };
+
+// ---- services and menus: "oil change 45, brakes start at 180" -> [{ name: '', items: [{ name: 'Oil change', price: '$45' }, …] }]
+const PER = 'axle|tooth|dish|tire|window|stop|hour|hr|person|month|mo|week|day|class|session|visit|sq\\.? ?ft|square foot|foot|ft|yard|load|lb|pound|night|game|kid|child|mile|car|room|cat|dog|dozen|pair', NUM = '(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d{1,2})?';
+const PRICE = new RegExp(`((?:prices? )?(?:from|starts?(?: at| from)?|starting(?: at| from)?|begins? at|as low as)|about|around)?\\s*(\\$)?\\s*(${NUM})(?!\\d|\\s*(?:am|pm)\\b)(?:\\s*(?:-|to)\\s*(\\$)?\\s*(${NUM}))?(?:\\s*(dollars?|bucks)\\b)?(?:\\s*(\\+|(?:and|&) up\\b|or more\\b))?(\\s*(?:\\/|per |an? )\\s*(?:${PER})\\b|\\s*(?:each|ea)\\b)?`, 'gi');
+const UNIT = /^\s*(?:"|''|%|x\b|\/|-|inch|in\b|oz\b|lbs?\b|pcs?\b|pieces?|packs?\b|pk\b|mins?\b|minutes?|hrs?\b|hours?|qts?\b|quarts?|ct\b|people|persons?|wheels?\b|points?\b|yrs?\b|years?|mm\b|ft\b|feet|foot|sq\b|cyl|st\b|nd\b|rd\b|th\b|days?\b|weeks?\b|months?\b|miles?|gal|liters?|ml\b|[a-z]*\d)/i;
+const money = n => { n = n.replace(/\.0{1,2}$/, ''); return '$' + (/\.\d$/.test(n) ? n + '0' : n); };
+const prices = seg => { // the prices in a stretch of words, with where they are. Words in brackets are a note
+  seg = seg.replace(/\([^()]*\)/g, x => '_'.repeat(x.length)); const all = [...seg.matchAll(PRICE)], sure = m => m[2] || m[4] || m[6] || /\.\d/.test(m[3]) || /from|start|begin|low/i.test(m[1] || '') || m[7] || m[8], some = all.some(m => m[2] || m[4] || /\.\d/.test(m[3])); let from = 0;
+  return all.filter(m => { const i = m.index, was = seg.slice(from, i), word = was.trimEnd().match(/\S*$/)[0], after = seg.slice(i + m[0].length);
+    const ok = sure(m) || !some && /[a-z]/i.test(was) && !/^(?:under|over|ages?|size|no\.?|number|route|rt\.?|type|grade|since|#|\S*#)$/i.test(word) && !/^[a-z]/i.test(after) && !UNIT.test(after) && (parseFloat(m[3]) >= 5 || !after.trim());
+    if (ok) from = i + m[0].length; return ok; });
+};
+const tidy = s => cap(s.replace(/^[\s\-•*·.,:;=)/]+|[\s\-•*·.,:;=(]+$/g, '').replace(/^(?:(?:and|also|plus|then|or|so|um|uh)\b[\s,]*)+/i, '').replace(/^(?:we|i|they)(?:'ll)? (?:also )?(?:do|offer|charge|sell|fix|have|get)\b(?: (?:like|for|an?)\b)?\s*/i, '').replace(/\s*(?:\b(?:is|are|for|costs?|runs?|goes for|go for|at|usually|like|it's|they're|will be)|[=:-]|\.{2,})\s*$/i, '').replace(/\s+/g, ' ').trim());
+const readList = (text, food) => {
+  const rows = flat(text).split('\n').map(x => x.trim()), lines = rows.filter(Boolean).length, G = []; let g = null; const on = n => G.push(g = { name: n, items: [] });
+  const item = (words, m) => { let note = ''; words = words.replace(/\s*\(([^()]*)\)\s*/g, (_, n) => { note = n.trim(); return ' '; }); const d = !note && words.match(/^(.*?[a-z].*?)\s+-\s+(.*[a-z].*)$/i); if (d) [, words, note] = d; const name = tidy(words); let price = '';
+    if (m) { const per = (m[8] || '').trim().replace(/^(?:\/|per |an? )\s*/i, '').toLowerCase(); price = (/from|start|begin|low/i.test(m[1] || '') || m[7] ? 'from ' : m[1] ? 'about ' : '') + money(m[3]) + (m[5] ? ' to ' + money(m[5]) : '') + (!per ? '' : /^ea/.test(per) ? ' each' : ` ${/^h(ou)?r$/.test(per) ? 'an' : 'a'} ${{ hr: 'hour', mo: 'month' }[per] || per}`); }
+    if (!name && !price) return; if (!g) on(''); note = note.replace(/^[\s-]+|[\s-]+$/g, ''); g.items.push({ name: name || '?', ...note && { note }, ...price && { price } }); };
+  const seg = s => { const P = prices(s), abc = x => /[a-z]/i.test(x); if (!P.length) return void (abc(s) && item(s));
+    if (!abc(s.slice(0, P[0].index)) && abc(s.slice(P[0].index + P[0][0].length))) return P.forEach((m, i) => item(s.slice(m.index + m[0].length, P[i + 1]?.index ?? s.length), m)); // "$45 oil change"
+    let at = 0; for (const m of P) { let words = s.slice(at, m.index); at = m.index + m[0].length; const t = s.slice(at).match(/^\s*(\([^()]*\))/); if (t) { words += ' ' + t[1]; at += t[0].length; } item(words, m); } if (abc(s.slice(at))) item(s.slice(at)); };
+  rows.forEach((r, i) => { let l = r.replace(/^(?:[-•*·]\s*|\d{1,2}[.)]\s+)/, '').replace(/\((\$?[\d.,]+\+?)\)/g, '$1'); if (!l) return; const has = x => prices(x || '').length;
+    if (/^[^$]*:$/.test(l) || lines > 2 && !has(l) && has(rows[i + 1]) && (/^[^a-z]*[A-Z]{3}[^a-z]*$/.test(l) || i && !rows[i - 1] && has(rows[i + 2]))) return on(tidy(l));
+    const c = l.match(/^([^:$\d]{2,40}):\s*(.+)$/); if (c && has('x ' + c[2])) { if (prices(c[2]).length > 1) { on(tidy(c[1])); l = c[2]; } else l = c[1] + ' ' + c[2]; }
+    const P = prices(l), z = P.at(-1); if (food && lines > 2 && P.length == 1 && /,/.test(l.slice(0, z.index)) && z.index + z[0].length >= l.length - 1) { const w = l.slice(0, z.index).split(/,\s*/); return item(`${w[0]} (${w.slice(1).join(', ').trim()})`, z); }
+    const S = l.split(/,(?!\d{3}(?!\d))|;|\s\/\s|\s\|\s|•|\.\s+(?=[a-z])/i).filter(x => x.trim()); S.forEach((x, j) => j && j == S.length - 1 && !P.length && / and | & /.test(x) ? x.split(/ and | & /).forEach(seg) : seg(x)); });
+  return G.filter(x => x.name || x.items.length);
+};
+const sayItem = x => x.name + (x.note ? ` (${x.note})` : '') + (x.price ? ': ' + x.price : ''), sayList = G => G.flatMap(g => [...g.name ? [g.name + ':'] : [], ...g.items.map(sayItem)]);
+const ofItem = l => { const m = l.match(/^(.*?)(?: \(([^()]*)\))?(?:: ([^:]*\$[^:]*))?$/); return { name: m[1], ...m[2] && { note: m[2] }, ...m[3] && { price: m[3] } }; }; // the sheet's own line, back to what it was
+
+// ---- what the sheet calls things
+const WANT = { book: 'Online booking', order: 'Online ordering', quote: 'Quote form', gallery: 'Photo gallery', beforeafter: 'Before and after', said: 'Reviews', prices: 'Show prices', classes: 'Class schedule', people: 'Meet the team', faq: 'Questions and answers', docs: 'Forms', homes: 'Homes for sale', area: 'Towns on a map', about: 'About them page', emergency: 'Emergency calls', moving: 'Something that moves' };
+const PART = { do: 'quick buttons', list: 'services', photos: 'photos', beforeafter: 'before and after', book: 'booking', quote: 'quote form', order: 'ordering', classes: 'class schedule', hours: 'hours', find: 'find us', area: 'towns', about: 'about', people: 'the team', faq: 'questions', said: 'reviews', homes: 'homes', docs: 'forms', note: 'one big sentence', piece: 'something that moves' };
+const BTN = { book: 'Book a time|Book a table|Book a visit|Book a call|Book a class|Book a tour|Book a showing|Book a groom|Check a date', quote: 'Get a quote|Get an estimate|Get a price|Ask about catering|What’s my home worth?', order: 'Order online|Shop online', call: 'Call', text: 'Text us', email: 'Email us', menu: 'Menu|See the menu', services: 'Services|What we do|What we sell|What we handle', prices: 'Prices', photos: 'Photos|See our work', classes: 'Classes|Class schedule', people: 'Meet the team|Meet the teachers', docs: 'Forms', directions: 'Directions', hours: 'Hours', area: 'Where we work|Where we go', homes: 'Homes|See homes', contact: 'Contact|Ask a question', about: 'About us', faq: 'Questions', facebook: 'Facebook', instagram: 'Instagram' };
+/*end words*/

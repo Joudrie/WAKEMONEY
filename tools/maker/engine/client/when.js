@@ -9,6 +9,8 @@ export const apart = (a, b) => Math.round((utc(b) - utc(a)) / 864e5);
 // { iso: '2026-12-24', day: 4, min: 930 }, min = minutes since midnight
 export const now = (at = new Date()) => { const p = Object.fromEntries(ZONE.formatToParts(at).map(x => [x.type, x.value])), iso = `${p.year}-${p.month}-${p.day}`; return { iso, day: weekday(iso), min: +p.hour * 60 + +p.minute }; };
 // 'Friday, December 25'. short = 'Fri, Dec 25'
+// 'Friday, December 25', 'January 4 to 8' or 'December 28 to January 2'
+export const dates = (a, b) => !b || b <= a ? date(a) : `${date(a).split(', ')[1]} to ${a.slice(0, 7) == b.slice(0, 7) ? +b.slice(8) : date(b).split(', ')[1]}`;
 export const date = (iso, short) => { const [, m, d] = iso.split('-'), w = NAME[weekday(iso)], M = MONTH[m - 1]; return short ? `${w.slice(0, 3)}, ${M.slice(0, 3)} ${+d}` : `${w}, ${M} ${+d}`; };
 
 const mins = s => { const m = /^\s*(\d{1,2})(?::(\d\d))?\s*$/.exec(s); if (!m || m[1] > 30 || m[2] > 59) throw Error(`Hours: can’t read “${s}”. Write them like 9:00-17:00.`); return m[1] * 60 + +(m[2] || 0); };
@@ -17,8 +19,8 @@ export const time = (t, ap) => { const n = typeof t == 'number' ? t : mins(t), m
 // '8:00-17:00' → [480, 1020]. Past midnight goes over 1440
 export const span = s => { const p = String(s).split(/\s*[-–]\s*/); if (p.length != 2) throw Error(`Hours: can’t read “${s}”. Write them like 9:00-17:00.`); const a = mins(p[0]), b = mins(p[1]); return [a, b <= a ? b + 1440 : b]; };
 const spans = L => L == null ? null : L.map(span).sort((a, b) => a[0] - b[0]);
-// The hours of one date. spans: [] = closed, null = we don't know
-export const dayHours = (site, iso) => { const o = (site.holidays || []).find(x => x.on == iso), h = site.hours || {}; return { iso, day: weekday(iso), name: o ? o.name || 'Holiday' : '', spans: spans(o ? o.hours : h[DAY[weekday(iso)]]) }; };
+// A holiday can be one day (on) or several (on, until). The hours of one date. spans: [] = closed, null = we don't know
+export const dayHours = (site, iso) => { const o = (site.holidays || []).find(x => x.on <= iso && iso <= (x.until || x.on)), h = site.hours || {}; return { iso, day: weekday(iso), name: o ? o.name || 'Holiday' : '', spans: spans(o ? o.hours : h[DAY[weekday(iso)]]) }; };
 export const allDay = L => L?.length == 1 && L[0][1] - L[0][0] >= 1440;
 // '8 to 5', '11 to 2, 5 to 9', 'Closed', '' when we don't know
 export const text = L => L == null ? '' : !L.length ? 'Closed' : allDay(L) ? 'Open 24 hours' : L.map(([a, b]) => `${time(a)} to ${time(b)}`).join(', ');

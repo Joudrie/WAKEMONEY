@@ -17,8 +17,9 @@ HELP = """Run it inside the customer's folder.
       corners                   top left, top right, bottom right, bottom left of the sign, in percent
       wide 1.2                  stretch it back sideways when the sign was photographed from the side
       whole                     keep the background (a painted board that belongs to the sign)
-Needs only Pillow. HEIC also needs pillow-heif, heif-convert, ImageMagick or a Mac. PDF needs pdftoppm (poppler). Without them it says so and goes on."""
-import sys, os, re, json, math, io, time, shutil, subprocess, tempfile
+Needs only Pillow. Two extras, and without them it says so and goes on: PDF needs pdftoppm (poppler). iPhone pictures (HEIC) need pillow-heif: the first
+time there's one and nothing here can open it, this does `pip install pillow-heif` by itself, into a folder of its own (~/.cache/photo-heic)."""
+import sys, os, importlib, re, json, math, io, time, shutil, subprocess, tempfile
 from concurrent.futures import ProcessPoolExecutor
 try:
     from PIL import Image, ImageChops, ImageCms, ImageDraw, ImageFile, ImageFilter, ImageFont, ImageMath, ImageOps, ImageStat
@@ -28,6 +29,7 @@ Image.MAX_IMAGE_PIXELS = 400_000_000
 BIG, Q = 1600, 82  # build.mjs makes the smaller sizes itself
 PIC, HEIC = {'.jpg', '.jpeg', '.jfif', '.png', '.webp', '.gif', '.bmp', '.tif', '.tiff', '.avif', '.mpo'}, {'.heic', '.heif', '.hif'}
 IN, OUT, EDITS = 'photos/in', 'photos', 'photos/edits.json'
+HEIF = os.path.expanduser('~/.cache/photo-heic')
 KEYS = ['turn', 'straighten', 'corners', 'wide', 'crop', 'blur', 'bright', 'warm', 'bw', 'asis', 'cut', 'whole']
 SQ = [i * i for i in range(256)]
 clamp = lambda v, a, b: max(a, min(b, v))
@@ -38,14 +40,21 @@ def run(*cmd):
     try: return subprocess.run(cmd, capture_output=True, timeout=90).returncode == 0
     except (OSError, subprocess.TimeoutExpired): return False
 
+def heif():
+    if os.path.isdir(HEIF) and HEIF not in sys.path: sys.path.append(HEIF); importlib.invalidate_caches()
+    try: import pillow_heif; pillow_heif.register_heif_opener(); return 1
+    except Exception: return 0
+
+def get_heif():  # once, before the work starts
+    if heif() or any(map(shutil.which, ('heif-dec', 'heif-convert', 'sips'))): return
+    print('iPhone pictures (HEIC): getting pillow-heif for them, once…', flush=True); run(sys.executable, '-m', 'pip', 'install', '-q', '--no-deps', '--target', HEIF, 'pillow-heif>=1,<2')
+
 def heic(path, tmp):
+    if heif(): return path
     out = os.path.join(tmp, 'h.png')
-    try:
-        import pillow_heif; pillow_heif.register_heif_opener(); return path
-    except ImportError: pass
     for cmd in (['heif-dec', path, out], ['heif-convert', path, out], ['sips', '-s', 'format', 'png', path, '--out', out], ['magick', path + '[0]', out], ['convert', path + '[0]', out]):
         if shutil.which(cmd[0]) and run(*cmd) and os.path.exists(out): return out
-    raise ValueError('can’t open HEIC on this computer. pip install pillow-heif, or ask for it as a JPG')
+    raise ValueError('can’t open HEIC on this computer. Do pip install pillow-heif, or ask for it as a JPG')
 
 def load(path, need=BIG):  # the picture the right way up, in normal web colors, plus what the camera wrote in it
     with tempfile.TemporaryDirectory() as tmp:
@@ -228,7 +237,7 @@ def kind(im, info, crop):  # photo, shot (screenshot), paper, or art (a logo, a 
     plain = 0 if info['camera'] else one_color(im); art = plain > .5 or not info['camera'] and f > .65 and sum(shift(im.convert('L'), 1, 0).histogram()[40:]) > .025 * w * h
     if share > .38 and (text > .2 or not art): return 'paper'
     if art: return 'art'
-    return 'shot' if png and not info['camera'] and not crop and W > H and W >= 1000 and f > .45 else 'photo'
+    return 'shot' if png and not info['camera'] and not crop and W > H and W >= 1000 and f > .5 and text > .05 else 'photo'
 
 def median(g, p=.5):
     n = 0; h = g.histogram(); t = sum(h) * p
@@ -345,35 +354,39 @@ def cut(im, how=1):
     calc = getattr(ImageMath, 'unsafe_eval', None) or ImageMath.eval
     matte = calc(f'convert(min(max(min(((d - {low}) / max(n - {low}, 1) - .14) * 354, (d / max(w, 1) - .13) * 2500), 0), 255), "L")', d=D.convert('F'), n=near.convert('F'), w=wide.convert('F'))  # the second part drops the dirt a jpg leaves around letters
     # which of the background is really outside
-    bg = bytes(1 if v < low * 1.6 else 0 for v in D.resize((w, h), Image.BOX).tobytes()); part = [0] * (w * h); inks = {}; holes = {}
+    ds = D.resize((w, h), Image.BOX).tobytes(); bg = bytes(1 if v < low * 1.6 else 0 for v in ds); part = [0] * (w * h); inks = {}; holes = {}
     def fill(a, k, v):  # every pixel of the same sort that touches this one
-        part[a] = k; todo = [a]; x0 = x1 = a % w; y0 = y1 = a // w; near = {}; n = 0
+        part[a] = k; todo = [a]; x0 = x1 = a % w; y0 = y1 = a // w; near = {}; n = peak = 0
         while todo:
-            n += 1; i = todo.pop(); x = i % w; y = i // w; x0 = min(x0, x); x1 = max(x1, x); y0 = min(y0, y); y1 = max(y1, y)
+            i = todo.pop(); n += 1; peak = max(peak, ds[i]); x = i % w; y = i // w; x0 = min(x0, x); x1 = max(x1, x); y0 = min(y0, y); y1 = max(y1, y)
             for j in (i - 1 if x else -1, i + 1 if x < w - 1 else -1, i - w, i + w):
                 if 0 <= j < w * h and not part[j]:
                     if bg[j] == v: part[j] = k; todo.append(j)
                 elif 0 <= j < w * h and part[j] != k: near[part[j]] = near.get(part[j], 0) + 1
-        return n, x0, y0, x1, y1, max(near, key=near.get) if near else 0
+        return n, x0, y0, x1, y1, max(near, key=near.get) if near else 0, peak
     for a in [i for i in range(w * h) if i < w or i >= w * (h - 1) or i % w in (0, w - 1)]:
         if bg[a] and not part[a]: fill(a, 1, 1)
     for a in range(w * h):
         if not bg[a] and not part[a]: inks[-a - 2] = fill(a, -a - 2, 0)
     for a in range(w * h):
         if not part[a]:
-            f = fill(a, a + 2, 1)
-            if f[0] > 3: holes.setdefault(f[5], []).append((a + 2, *f))
-    X = [v for f in inks.values() if f[0] > 9 for v in (f[1], f[3])]; Y = [v for f in inks.values() if f[0] > 9 for v in (f[2], f[4])]; W, H = (max(X) - min(X) + 1, max(Y) - min(Y) + 1) if X else (w, h); keep = {1}; kept = 0
-    for owner, L in holes.items():  # the hole in an O shows what's behind the logo. White letters on a red badge, or a white panel in a frame, belong to it
-        n, x0, y0, x1, y1, _ = inks.get(owner, (1, 0, 0, w, h, 0)); size = n + sum(o[1] for o in L); full = size / ((x1 - x0 + 1) * (y1 - y0 + 1)); real = [o for o in L if o[1] > .012 * size]
-        island = lambda o: sum(p < 0 and p != owner for y in range(o[3], o[5] + 1) for p in part[y * w + o[2]:y * w + o[4] + 1]) > .03 * o[1]
-        badge = full > .6 and (len(real) > 3 or any(island(o) for o in real))
+            f = fill(a, a + 2, 1); holes.setdefault(f[5], []).append((a + 2, *f))
+    top = max((f[6] for f in inks.values()), default=0); dirt = {k for k, f in inks.items() if f[0] < 13 and f[6] < .4 * top}; real = [f for k, f in inks.items() if k not in dirt] or [(1, 0, 0, w, h)]
+    W, H = max(f[3] for f in real) - min(f[1] for f in real) + 1, max(f[4] for f in real) - min(f[2] for f in real) + 1; out = {1}; kept = 0
+    for owner in sorted(inks, reverse=True):  # from the outside in. The hole in an O shows what's behind the logo. White letters on a red badge, or a white panel in a frame, belong to it
+        n, x0, y0, x1, y1, _, _ = inks[owner]; L = holes.get(owner, []); first = -owner - 2; free = first < w or part[first - w] in out; small = max(x1 - x0, y1 - y0) < 60
+        size = n + sum(o[1] for o in L); full = size / ((x1 - x0 + 1) * (y1 - y0 + 1)); real = [o for o in L if o[1] > max(6, .0015 * size)]
+        island = lambda o: sum(p < 0 and p != owner and p not in dirt for y in range(o[3], o[5] + 1) for p in part[y * w + o[2]:y * w + o[4] + 1]) > .03 * o[1]
+        badge = full > .45 and (len(real) > 3 or any(island(o) for o in real))
         for o in L:
             panel = o[4] - o[2] > .4 * W and o[5] - o[3] > .4 * H
-            if how == 'all' or how != 'edge' and not badge and not panel: keep.add(o[0])
+            if how == 'all' or how != 'edge' and free and not badge and not panel and (o[1] > 3 or small): out.add(o[0])
             elif o[1] > 30: kept += 1
-    outside = Image.frombytes('L', (w, h), bytes(255 if p in keep else 0 for p in part)).filter(ImageFilter.MaxFilter(5)).resize(im.size, Image.BILINEAR).point(lambda v: 255 if v > 40 else 0)
+        if free and small and not badge and how != 'edge': out.add(owner)  # small letters: the soft edge decides everywhere
+    outside = Image.frombytes('L', (w, h), bytes(255 if p in out else 0 for p in part)).filter(ImageFilter.MaxFilter(5)).resize(im.size, Image.BILINEAR).point(lambda v: 255 if v > 40 else 0)
     alpha = Image.composite(matte, Image.new('L', im.size, 255), outside)
+    dirt = {k for k in dirt if -k - 2 < w or part[-k - 2 - w] in out}
+    if dirt: shape = lambda S: Image.frombytes('L', (w, h), bytes(255 if p in S else 0 for p in part)); alpha.paste(0, (0, 0), ImageChops.darker(shape(dirt).filter(ImageFilter.MaxFilter(5)), shape(dirt | {p for p in out if p > 0})).resize(im.size, Image.NEAREST))
     solid = alpha.point(lambda v: 255 if v > 245 else 0); im = Image.composite(im, spread_near(im, solid), solid); im.putalpha(alpha)
     b = alpha.point(lambda v: 255 if v > 60 else 0).getbbox()
     if not b: raise ValueError('nothing is left after taking the background away')
@@ -446,7 +459,7 @@ def judge(r):
     if r['side']: W.append('maybe on its side: look')
     if r['tilt']: W.append(f'crooked: straighten {-r["tilt"]:g}'.replace('--', ''))
     if r['finger']: W.append(f'maybe a finger, {r["finger"]}: crop')
-    if info['cutoff']: W.append('the file is cut off, ask for it again')
+    if info['cutoff']: r['good'] = 'don’t use'; W.append('the file is cut off: ask for it again')
     if r['note']: W.append(r['note'])
     r['score'] = None if s is None else round(100 * (1 - math.exp(-max(0, s - .05) / .06)))
     return r
@@ -466,7 +479,9 @@ def edits():
 
 def sources(tmp, only=None):  # [key, path, name] for every picture, pdf pages one by one, and what was left alone
     S, left, used = [], [], set()
-    for f in sorted(os.listdir(IN)) if os.path.isdir(IN) else []:
+    files = sorted(os.listdir(IN)) if os.path.isdir(IN) else []
+    if any(os.path.splitext(f)[1].lower() in HEIC for f in files): get_heif()
+    for f in files:
         p, x = f'{IN}/{f}', os.path.splitext(f)[1].lower()
         if f.startswith('.') or x in ('.aae', '.db', '.ini') or os.path.isdir(p): continue
         n = slug(os.path.splitext(f)[0]); n = n if n not in used else f'{n}-{x[1:]}'
@@ -674,4 +689,6 @@ def main(a):
             logo(path, new, e); E[new] = e; keep(E)
     except ValueError as x: sys.exit(str(x))
 
-if __name__ == '__main__': main(sys.argv[1:])
+if __name__ == '__main__':
+    try: main(sys.argv[1:])
+    except BrokenPipeError: os._exit(0)

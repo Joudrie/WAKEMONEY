@@ -4,7 +4,7 @@ import { open } from './when.js';
 export const usd = c => '$' + (c / 100).toFixed(2);
 // L = [{ what, n, cost in cents or null }]
 export const total = L => L.every(x => x.cost != null) ? L.reduce((a, x) => a + x.cost * x.n, 0) : null;
-export const words = (L, name, note) => [`Hi, this is ${name || '…'}. Can I order this to pick up?`, ...L.map(x => `${x.n} x ${x.what}`), note && `Note: ${note}`].filter(Boolean).join('\n');
+export const words = (L, name, note) => [`Hi${name ? `, this is ${name}` : ''}. Can I order this to pick up?`, ...L.map(x => `${x.n} x ${x.what}`), note && `Note: ${note}`].filter(Boolean).join('\n');
 export default (el, data, t) => {
   const { $, $$ } = t, slip = $('.p-order-slip', el); if (!slip) return; const list = $('.p-order-list', slip), sum = $('.p-order-sum', slip), bar = $('.p-order-bar', el), A = $$('.p-order-add', el), mem = keep('order', .5), K = new Map(), E = n => $(`[name=${n}]`, slip), S = $('.send', slip) && sender($('.send', slip), data.to), say = $('.p-order-none', slip), shut = $('.p-order-shut', slip);
   const item = b => ({ b, what: b.dataset.what, cost: b.dataset.cost == null ? null : Math.round(b.dataset.cost * 100), n: 0 }), L = () => [...K.values()];

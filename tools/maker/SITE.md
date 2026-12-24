@@ -34,6 +34,7 @@ Plain facts, exactly as the owner gave them. Something they didn't say is left o
 ```js
 {
   "kind": "garage",                     // one of the names in engine/kinds.mjs. Fills in the pages, sections and buttons that are left out here
+  "type": "body",                       // the smaller kind inside it (types in engine/kinds.mjs). Left out = worked out from the name
   "style": "standard",                  // a folder in engine/styles
   "wants": { "book": 1, "quote": 1, "order": 0, "gallery": 1, "moving": 0 },   // the owner's yes and no taps. 0 takes a section off even if there's something to show
 
