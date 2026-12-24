@@ -52,6 +52,8 @@ On top of chat 1's format:
 |---|---|
 | `node check.js ~/out all all 0/8` … `7/8` | every page on a phone and a computer: too wide, tiny text, small buttons, colors nobody can read, dead links, weight |
 | `node do.test.js ~/out` | taps everything: books, orders, asks for a price, opens photos, checks open or closed on different days |
+| `node slow.js ~/out barber/bold gym/warm` | how fast a front page opens on a slow phone and a slow connection. Eight tried on Dec 24, 2026: 1.0 to 1.8 seconds |
+| `node moves.test.js ~/out` | the moving piece shows up for every kind |
 | `node grid.js out.jpg ~/out barber,gym bold,warm` | first screens next to each other |
 | `node look.js out.png ~/out barber/bold gym/warm/classes.html` | whole pages |
 Start each through `bash slot.sh …` so there are never more than three browsers.
