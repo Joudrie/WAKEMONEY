@@ -74,7 +74,7 @@ if STEP in('all','web','phone'):
 if STEP in('all','web','phone','save','redo'):
     d,C=clean(); fx=OUT+'fixes.json'
     rows,e=score(d['all'],d['facts']); os.makedirs(OUT,exist_ok=True); [r.pop('tn',0) for r in rows]; [(r['S'].pop('m',0)) for r in rows]
-    json.dump(dict(town=T,made='2026-12-24',busy=e['busy'],park=e.get('park',''),all=rows,facts=d['facts']),open(OUT+'town.json','w'),separators=(',',':'),ensure_ascii=False)
+    json.dump(dict(town=T,made='2026-12-24',busy=e['busy'],park=e.get('park',''),all=rows,facts=d['facts']),open(D+'/out.json','w'),separators=(',',':'),ensure_ascii=False); os.replace(D+'/out.json',OUT+'town.json')
     B=R+'/work/towns/towns.json'
     with open(H+'lock2','w') as l: fcntl.flock(l,fcntl.LOCK_EX); X=[t for t in (J(B) if os.path.exists(B) else []) if t['n']!=T]+[e]; json.dump(X,open(B,'w'),indent=1)
     print(S,len(rows),'places |',sum(r['S']['t']>=70 for r in rows),'green |',dict(C),'|',collections.Counter(r['S'].get('no') for r in rows))

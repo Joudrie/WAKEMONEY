@@ -7,14 +7,14 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Town | Places | Green | Looked up | Ready to call |
 |---|---|---|---|---|
 | Lynn | 4,504 | 140 | 0 | 0 |
-| Salem | 4,065 | 68 | 0 | 0 |
-| Beverly | not yet | | | |
-| Danvers | not yet | | | |
-| North Reading | not yet | | | |
-| Middleton | not yet | | | |
-| Marblehead | not yet | | | |
-| Swampscott | not yet | | | |
-| Pelham NH | not yet | | | |
+| Salem | 4,065 | 67 | 0 | 0 |
+| Beverly | 4,309 | 74 | 0 | 0 |
+| Danvers | 3,412 | 53 | 0 | 0 |
+| North Reading | 1,430 | 29 | 0 | 0 |
+| Middleton | 1,178 | 22 | 0 | 0 |
+| Marblehead | 1,759 | 37 | 0 | 0 |
+| Swampscott with Nahant | 1,196 | 28 | 0 | 0 |
+| Pelham NH | 718 | 23 | 0 | 0 |
 | Salem NH | not yet | | | |
 | Hudson NH | not yet | | | |
 | Windham NH | not yet | | | |
@@ -26,7 +26,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Rowley | not yet | | | |
 | Georgetown | not yet | | | |
 | Small towns | not yet | | | |
-| **All** | **8,569** | **208** | **0** | **0** |
+| **All** | **22,571** | **473** | **0** | **0** |
 
 ## The five best in each town
 
@@ -35,6 +35,20 @@ Best first, only from the ones we looked up.
 **Lynn:** not looked up yet
 
 **Salem:** not looked up yet
+
+**Beverly:** not looked up yet
+
+**Danvers:** not looked up yet
+
+**North Reading:** not looked up yet
+
+**Middleton:** not looked up yet
+
+**Marblehead:** not looked up yet
+
+**Swampscott:** not looked up yet
+
+**Pelham NH:** not looked up yet
 
 "Small towns" is one list for Topsfield, Essex, Rockport, Boxford, Hamilton, Manchester-by-the-Sea, Newbury and Wenham. Each place says its town.
 
