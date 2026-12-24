@@ -29,6 +29,17 @@ def fender():  # hands on a red car: one big flat color, two hands, drops and du
         d.rounded_rectangle((x - 6, 740, x + 250, 1000), 70, fill=(206, 150, 118))
     return im.filter(ImageFilter.GaussianBlur(1))
 
+def story(name, w=1170, h=2532, bars=1):  # a story saved off a phone's screen: the time and battery over the photo, a name, a sticker
+    im = demo(name); k = max(w / im.width, h / im.height); im = im.resize((round(im.width * k) + 1, round(im.height * k) + 1)); x, y = (im.width - w) // 2, (im.height - h) // 2; im = im.crop((x, y, x + w, y + h)); d = ImageDraw.Draw(im)
+    if bars:
+        d.text((90, 62), '9:41', fill='white', font=font(50)); [d.rectangle((830 + i * 18, 100 - i * 9, 842 + i * 18, 112), fill='white') for i in range(4)]; d.rounded_rectangle((1000, 72, 1075, 112), 10, outline='white', width=4); d.rectangle((1006, 78, 1056, 106), fill='white')
+        [d.rectangle((24 + i * 378, 160, 390 + i * 378, 166), fill='white') for i in range(3)]; d.text((150, 210), 'pretendnails  3h', fill='white', font=font(40)); d.rounded_rectangle((180, 1500, 900, 1640), 30, fill='white'); d.text((230, 1530), 'NEW SET', fill='#e6007a', font=font(70))
+    return im
+
+def flash(name):  # a flash too close: burned out from the middle
+    im = demo(name); g = Image.new('L', (64, 64)); g.putdata([int(255 * max(0, 1 - (math.hypot(i % 64 / 63 - .5, i // 64 / 63 - .5) / .75) ** 2)) for i in range(4096)])
+    return Image.composite(im.point(lambda v: min(255, int(v * 3.2 + 30))), im.point(lambda v: int(v * .9)), g.resize(im.size, Image.BICUBIC))
+
 def badge():
     im = Image.new('RGB', (1000, 600), 'white'); d = ImageDraw.Draw(im); d.ellipse((380, 40, 620, 280), fill='#c8102e'); d.text((430, 95), 'PP', fill='white', font=font(100)); d.text((110, 340), 'Pretend Pizza', fill='#1b2a49', font=font(120)); return im
 
@@ -38,7 +49,7 @@ class Photo(unittest.TestCase):
         c.tmp = tempfile.TemporaryDirectory(); c.dir = c.tmp.name; i = f'{c.dir}/photos/in/'; os.makedirs(i)
         dark = ImageEnhance.Brightness(demo('p4')).enhance(.4); dark.transpose(Image.ROTATE_90).save(i + 'IMG_1.JPG', exif=phone(), quality=90)
         demo('margherita').filter(ImageFilter.GaussianBlur(14)).save(i + 'blurry.jpg'); demo('hback').resize((200, 133)).save(i + 'tiny.jpg'); demo('meatballs').save(i + 'good.jpg', quality=92)
-        demo('meatballs').resize((700, 1054)).save(i + 'good again.jpg', quality=70); menu().save(i + 'menu.jpg', quality=88); lamp().save(i + 'lamp.jpg', quality=88, exif=camera()); fender().save(i + 'fender.jpg', quality=92, exif=camera()); badge().save(i + 'our logo.png')
+        demo('meatballs').resize((700, 1054)).save(i + 'good again.jpg', quality=70); menu().save(i + 'menu.jpg', quality=88); lamp().save(i + 'lamp.jpg', quality=88, exif=camera()); fender().save(i + 'fender.jpg', quality=92, exif=camera()); badge().save(i + 'our logo.png'); story('p4').save(i + 'story.jpg', quality=85); story('hcut', 1080, 2340, 0).save(i + 'tall.jpg', quality=85); flash('dental').save(i + 'flash.jpg', quality=90, exif=camera())
         with open(i + 'broken.jpg', 'w') as f: f.write('nope')
         t = time.time(); c.out = c.run_(); c.took = time.time() - t
 
@@ -64,10 +75,11 @@ class Photo(unittest.TestCase):
         was = light(ImageEnhance.Brightness(demo('p4')).enhance(.4)); self.assertGreater(light(im), was * 1.15); self.assertLess(light(im), light(demo('p4')) * 1.25)
 
     def test_says_the_truth(self):
-        for name, word in (('blurry', 'blurry'), ('tiny', 'tiny'), ('menu', 'look: could be paper'), ('lamp', 'look: could be paper'), ('good-again', 'nearly the same as good'), ('our-logo', 'looks like a logo')): self.assertIn(word, self.row(name))
-        for name in ('blurry', 'tiny'): self.assertIn('don’t use', self.row(name))
+        for name, word in (('blurry', 'blurry'), ('tiny', 'tiny'), ('menu', 'look: could be paper'), ('lamp', 'look: could be paper'), ('good-again', 'nearly the same as good'), ('our-logo', 'looks like a logo'), ('story', 'looks like a screenshot: ask for the photo itself'), ('tall', 'look: as tall as a phone’s screen'), ('flash', 'look: washed out')): self.assertIn(word, self.row(name))
+        for name in ('blurry', 'tiny', 'story'): self.assertIn('don’t use', self.row(name))
         for name in ('menu', 'lamp', 'fender'): self.assertNotIn('don’t', self.row(name))
         self.assertNotIn('paper', self.row('fender'))
+        self.assertIn('small only', self.row('flash')); self.assertNotIn('washed', self.row('good')); self.assertNotIn('look:', self.row('good'))
         self.assertIn(' big', self.row('good')); self.assertIn('broken: NOT DONE', self.out); self.assertTrue(os.path.exists(f'{self.dir}/shots/photos.jpg'))
 
     def test_fast(self): self.assertLess(self.took, 15)

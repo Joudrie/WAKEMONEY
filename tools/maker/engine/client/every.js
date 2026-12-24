@@ -1,6 +1,6 @@
 // Runs once on every page: open or closed right now, today in every list of hours, the holidays coming up, the notice, and the buttons that copy something.
 import { now, add, open, dayHours, DAY } from './when.js';
-import { copy } from './send.js';
+import { copy, links } from './send.js';
 export default t => {
   const { $, $$, site } = t, first = new Map(); let last = '';
   const paint = () => {
@@ -9,7 +9,7 @@ export default t => {
     $$('[data-days]').forEach(e => { const on = e.dataset.days.split(' ').includes(d) && !(off && e.matches('tr')); e.classList.toggle('today', on); });
     $$('.holiday').forEach(e => { e.hidden = e.dataset.until < n.iso || (e.dataset.on || e.dataset.until) > add(n.iso, 14); e.classList.toggle('today', (e.dataset.on || e.dataset.until) <= n.iso); });
   };
-  paint(); setInterval(paint, 20000); document.addEventListener('visibilitychange', paint);
+  links(t); paint(); setInterval(paint, 20000); document.addEventListener('visibilitychange', paint);
   const b = $('.notice'); if (b) $('.n-shut', b)?.addEventListener('click', () => { try { localStorage.setItem('notice', $('.n-say:not([hidden])', b)?.textContent || ''); } catch {} b.hidden = true; $('header a, main a')?.focus({ preventScroll: true }); });
   document.addEventListener('click', async e => { const b = e.target.closest('[data-copy]'); if (!b) return; b.dataset.was ??= b.textContent; b.textContent = await copy(b.dataset.copy) ? 'Copied' : b.dataset.copy; clearTimeout(b.wait); b.wait = setTimeout(() => { b.textContent = b.dataset.was; }, 2500); });
 };

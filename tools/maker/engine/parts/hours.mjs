@@ -1,9 +1,9 @@
 // Hours, address, phone and directions together: the thing people come for. Open now, today and the holidays are painted by client/every.js.
-import { week, guess, noHours } from './lib.mjs';
+import { week, guess, noHours, callWho } from './lib.mjs';
 import { dates, text, dayHours, appt, DAY } from '../client/when.js';
 const cap = s => s[0].toUpperCase() + s.slice(1);
-// Another number they want people to call, with whose it is: phones: [{ number, label, say }]. A plain number in there is only allowed on the page, not shown here
-export const phones = (site, o, h) => { const L = [].concat(site.phones || []).filter(x => x?.number); return L.length ? `<div class="v-also">${L.map(x => `<p>${x.label ? `<b>${h.esc(x.label)}</b> ` : ''}<a class="tel" href="${h.tel(x.number)}" data-fact="phone">${h.esc(x.number)}</a>${x.say ? `<span>${h.esc(x.say)}</span>` : ''}</p>`).join('')}</div>` : ''; };
+// Another number they want people to call, and whose it is. site.phones: [{ number, label: 'Northgate Towing', say }]. A plain number in there may be on the page, but isn't shown here
+export const phones = (site, o, h) => { const L = [].concat(site.phones || []).filter(x => x?.number && x.label); return L.length ? `<div class="v-also">${L.map(x => `<p>${x.say ? `<span>${h.esc(x.say)}</span>` : ''}<a class="btn" href="${h.tel(x.number)}" data-fact="phone">${h.icon('phone')}<span>${h.esc(callWho(site, x.number))}</span></a><span class="v-num2">${h.esc(x.number)}</span></p>`).join('')}</div>` : ''; };
 // Where they are and how to reach them. Used here and in find
 export const where = (site, h) => {
   const city = [site.town, [site.state || 'MA', site.zip].filter(Boolean).join(' ')].filter(Boolean).join(', '), ask = !site.at && !site.area?.length;
@@ -17,7 +17,8 @@ export const nowLine = '<p class="now" data-live><span class="dot" aria-hidden="
 // Only a note and no hours: the note is the headline, and what’s after its first sentence goes under it
 export const note = (site, h) => { const n = String(site.hoursNote || '').trim(), m = /^(.{4,64}?)[.!]\s+(\S.*)$/s.exec(n), big = m ? m[1] : n.length < 70 ? n.replace(/\.$/, '') : noHours(site) || 'Hours'; return `<p class="v-big">${h.esc(big)}</p>${m || big != n.replace(/\.$/, '') ? `<p class="h-note">${h.esc(m ? m[2] : n)}</p>` : ''}`; };
 export const known = site => week(site).some(d => d.spans);
-export default { mine: site => DAY.some(d => appt(site.hours?.[d])) || (!known(site) && !!site.hoursNote), after: phones, html(site, o, h) {
+// mine: hours that only this one can say, so a style that draws its own steps aside (photo only wraps this one). after: what goes under a style's own
+export default { mine: (site, o, h) => h?.style != 'photo' && (DAY.some(d => appt(site.hours?.[d])) || (!known(site) && !!site.hoursNote)), after: phones, html(site, o, h) {
   const K = known(site); if (!K && !site.hoursNote && !site.at) return ''; const act = K ? '' : [site.first, 'book', 'quote', 'call', 'text', 'email'].find(a => ['book', 'quote', 'call', 'text', 'email'].includes(a) && h.href(a));
   return `<div class="visit">${K || site.hoursNote ? `<div class="v-hours${K ? '' : ' no-hours'}"${guess(site.hours, 'hours', h)}>${K ? `${nowLine}${holidays(site, h)}${table(site, h)}${site.hoursNote ? `<p class="h-note">${h.esc(site.hoursNote)}</p>` : ''}` : `${note(site, h)}${holidays(site, h)}${act ? `<div class="row">${h.act(act, { cls: 'btn main' })}</div>` : ''}`}</div>` : ''}${where(site, h)}${o.photo ? `<div class="v-pic">${h.pic(o.photo, { sizes: 'auto, (min-width: 900px) 40vw, 100vw' })}</div>` : ''}</div>`;
 } };

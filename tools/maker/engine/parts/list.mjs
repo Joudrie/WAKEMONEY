@@ -2,9 +2,13 @@
 import { groups, guess, whole, spots, lines } from './lib.mjs';
 // How wide a column has to be, so the sizes sit right over their prices
 const wide = g => (Math.max(...[...g.cols, ...g.items.flatMap(x => x.p.length > 1 ? x.p : [])].map(s => String(s).length)) * .6 + .1).toFixed(1);
-// A style that draws its own list doesn't know index
-export default { js: 1, mine: (site, o) => !!o?.index, html(site, o, h) {
-  if (o.index) { const G = groups(site).filter(g => g.name && (!o.only || o.only.includes(g.name))); return G.length ? lines(site, h, G.map(g => ({ name: g.name, say: g.note || (g.items.length > 1 ? g.items.slice(0, 3).map(x => x.name).join(', ') + (g.items.length > 3 ? ` and ${g.items.length - 3} more` : '') : ''), to: g.name }))) : ''; }
+// The front page never repeats a list that has its own page: without prices it's the groups, with prices about half of it. A style that draws its own list doesn't know index, so then ours is used
+const brief = (site, o, h) => {
+  if (o.index != null || o.only || !o.max || h.here?.() != 'home' || !whole(h, h.kind?.list || 'services', 'x')) return; const G = groups(site), I = G.flatMap(g => g.items); if (I.length > o.max || I.length < 5) return;
+  if (G.length > 1 && G.every(g => g.name) && !I.some(x => x.p.length)) o.index = 1; else o.max = Math.max(3, Math.ceil(I.length / 2));
+};
+export default { js: 1, mine: (site, o, h) => { brief(site, o, h); return !!o.index; }, html(site, o, h) {
+  if (o.index) { const G = groups(site).filter(g => g.name && (!o.only || o.only.includes(g.name))); return G.length ? lines(site, h, G.map(g => ({ name: g.name, say: g.note || (g.items.length > 1 || g.items[0]?.name != g.name ? g.items.slice(0, 3).map(x => x.name).join(', ') + (g.items.length > 3 ? ` and ${g.items.length - 3} more` : '') : ''), to: g.name }))) : ''; }
   const kind = h.kind?.list || 'services', all = groups(site), short = o.only || (o.max && o.max < all.reduce((n, g) => n + g.items.length, 0)), more = short ? whole(h, kind, o.more || `The whole ${kind == 'menu' ? 'menu' : 'list'}`) : '';
   // Nothing is ever cut off without a way to see the rest
   const L = groups(site, { only: o.only, max: more ? o.max : 0 }); if (!L.length) return ''; const at = spots(L); L.forEach((g, i) => { g.id = more || (o.only && (h.here?.() ?? 'home') == 'home') ? h.uid() : at[i]; });

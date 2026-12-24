@@ -13,7 +13,7 @@ export const picks = (h, n, k, legend, L, cls = 'b-what', first = 1, end = '') =
 // The buttons when the shop already uses something: go there, or call
 export const out = (site, h, id, label, how) => `<div class="row b-out">${h.act(id, { cls: 'btn main', label })}${site.phone ? h.act('call', { cls: 'btn', label: `Call ${site.phone}` }) : ''}</div>${how ? `<p class="b-how">${h.esc(how)}</p>` : ''}`;
 // One link that asks about one thing (a class, a house): a text on a phone, the words to copy on a computer
-export const askLink = (site, h, { label, words, subject, cls = 'btn' }) => {
+export const askLink = (site, h, { label, words, subject, cls = 'btn', photos = 0 }) => {
   const { text, email, call } = reach(site), href = text ? h.sms(text, words) : email ? `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(words)}` : call ? h.tel(call) : ''; if (!href) return '';
-  return `<a class="${cls}" href="${h.esc(href)}"${text || email ? ` data-ask="${h.esc(words)}" data-subject="${h.esc(subject)}"` : ''}>${label}</a>`;
+  return `<a class="${cls}" href="${h.esc(href)}"${text || email ? ` data-ask="${h.esc(words)}" data-subject="${h.esc(subject)}"${photos ? ' data-photos' : ''}` : ''}>${label}</a>`;
 };

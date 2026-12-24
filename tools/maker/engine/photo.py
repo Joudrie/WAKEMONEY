@@ -222,6 +222,22 @@ def bar(im):  # the strip with the time and the battery at the top of a phone's 
     part = lambda a, b: ImageStat.Stat(s.crop((int(w * a), 0, int(w * b), s.height))).mean[0] / 255
     return sum(H[max(0, c - 8):c + 9]) > .6 * sum(H) and part(0, .34) > .008 and part(.66, 1) > .008 and part(.34, .66) < .5
 
+def over(im):  # the time on the left and the battery on the right, white or black, laid over a photo (a story, a full screen picture)
+    g = fit(im.convert('L'), 1300); w, h = g.size; g = g.crop((0, 0, w, round(h * .07)))
+    for q in (g, ImageChops.invert(g)):
+        m = ImageChops.darker(ImageChops.subtract(q, q.filter(ImageFilter.GaussianBlur(w / 40))).point(lambda v: 255 if v > 34 else 0), q.point(lambda v: 255 if v > 222 else 0))
+        L, R = [m.crop((round(w * a), 0, round(w * b), g.height)).resize((1, g.height), Image.BOX).tobytes() for a, b in ((.04, .36), (.64, .97))]; y = 0; busy = [a > 4 or b > 4 for a, b in zip(L, R)]
+        while y < len(busy):
+            a = y
+            while any(busy[y:y + 4]): y += 1
+            if .006 * h < y - a < .03 * h and a > 2 and y < len(busy) and sum(l > 3 and r > 3 for l, r in zip(L[a:y], R[a:y])) > .5 * (y - a): return 1
+            y += 1
+    return 0
+
+def washed(im):  # how much of it is burned out to white, in the whole picture and in the middle of it
+    s = fit(im.convert('RGB'), 400); hi = ImageChops.lighter(ImageChops.lighter(*s.split()[:2]), s.getchannel(2)).point(lambda v: 255 if v > 251 else 0); m = ImageChops.darker(hi, s.convert('L').point(lambda v: 255 if v > 224 else 0)); w, h = s.size
+    return ImageStat.Stat(m).mean[0] / 255, ImageStat.Stat(m.crop((w // 4, h // 4, w - w // 4, h - h // 4))).mean[0] / 255
+
 def one_color(im):  # how much of it is the same color as the background
     s = im.convert('RGB').resize((80, 80), Image.NEAREST); q = s.quantize(24, dither=0); h = q.histogram(); k = max(range(24), key=lambda i: h[i]) * 3
     d = ImageChops.difference(s, Image.new('RGB', s.size, tuple(q.getpalette()[k:k + 3]))).split(); return sum(ImageChops.lighter(ImageChops.lighter(d[0], d[1]), d[2]).histogram()[:13]) / 6400
@@ -235,7 +251,7 @@ def kind(im, info, crop):  # photo, shot (screenshot), paper, or art (a logo, a 
     f = flat(im); w, h = im.size; share, text, rows, strokes = writing(im); info['strokes'] = strokes; W, H = info['size']; png = info['fmt'] == 'PNG'
     if info['pdf']: return 'paper' if text > .05 else 'art'
     if not info['camera'] and not crop:
-        if info['shot'] or (H / W > 1.9 or H / W > 1.7 and W in (640, 720, 750, 828, 1080, 1125, 1170, 1179, 1206, 1242, 1260, 1284, 1290, 1320, 1440)) and (f > .65 or f > .3 and (png or bar(im))): return 'shot'
+        if info['shot'] or (H / W > 1.9 or H / W > 1.7 and W in (640, 720, 750, 828, 1080, 1125, 1170, 1179, 1206, 1242, 1260, 1284, 1290, 1320, 1440)) and (f > .65 or f > .3 and (png or bar(im))) or H / W > 1.7 and over(im): return 'shot'
     plain = 0 if info['camera'] else one_color(im); art = plain > .5 or not info['camera'] and f > .65 and sum(shift(im.convert('L'), 1, 0).histogram()[40:]) > .025 * w * h
     if (share > .38 and (text > .2 or rows > .74 or not art) or not art and share > .3 and text > .165) and pale(im) > .5: return 'paper'
     if art: return 'art'
@@ -425,8 +441,10 @@ def make(path, e, logo=0, key=''):
     L = lines(rgb) if what == 'photo' and max(im.size) > 300 else None
     r['tilt'] = crooked(L) if L and not e.get('straighten') else 0
     r['side'] = 'turn' not in e and (info['strokes'] < .95 if what == 'paper' else what == 'photo' and not info['marked'] and min(im.size) > 200 and sideways(rgb))
+    a, b = washed(before) if what == 'photo' else (0, 0); r['wash'] = round(100 * b) if b > .24 and a > .06 or a > .35 else 0
+    W, H = info['size']; r['tall'] = what == 'photo' and not info['camera'] and not c and not e.get('corners') and (2 if H / W > 1.95 else H * 9 == W * 16 and W in (720, 1080))
     r['finger'] = what == 'photo' and not c and finger(rgb)
-    r['inside'] = inside(full) if what == 'shot' else None
+    r['inside'] = inside(full) if what == 'shot' and (bar(rgb) or not over(rgb)) else None
     r['sig'] = list(rgb.convert('L').resize((24, 24), Image.BOX).tobytes())
     if what in ('photo', 'paper') or not (logo and info['camera']) and (e.get('bright') or e.get('warm')):
         lit, how = light(rgb, e if what in ('photo', 'paper') else {**e, 'asis': 1}, what == 'paper')
@@ -449,7 +467,7 @@ def judge(r):
     r['good'] = 'big' if px >= 740 else 'small only' if px >= 330 else 'don’t use'
     if k == 'shot':
         r['good'] = 'don’t use'; c = r['inside']
-        W.append('looks like a screenshot' + (': the photo in it is  crop ' + ','.join(f'{v:g}' for v in c) + '  (better: ask for the photo itself)' if c else ''))
+        W.append('looks like a screenshot' + (': the photo in it is  crop ' + ','.join(f'{v:g}' for v in c) + '  (better: ask for the photo itself)' if c else ': ask for the photo itself'))
     if k == 'paper' and info['pdf']: r['good'] = 'don’t use'; W.append('a page to read: type it in, don’t show it')
     elif k == 'paper': W.append('look: could be paper. If it’s a menu or a list, type it in')
     if k == 'art': W.append('looks like a logo or a drawing, not a photo: try  logo')
@@ -461,6 +479,8 @@ def judge(r):
         if r['light'] < 9 and r['good'] == 'big': r['good'] = 'small only'
     if r['side']: W.append('maybe on its side: look')
     if r['tilt']: W.append(f'crooked: straighten {-r["tilt"]:g}'.replace('--', ''))
+    if r['wash']: W.append(f'look: washed out, {r["wash"]}% of the middle is plain white and can’t be brought back. Ask for one with no flash'); r['good'] = 'small only' if r['good'] == 'big' else r['good']
+    if r['tall']: W.append('look: as tall as a phone’s screen, could be a screenshot' if r['tall'] == 2 else 'look: the shape of a story, could have words or stickers on it')
     if r['finger']: W.append(f'maybe a finger, {r["finger"]}: crop')
     if info['cutoff']: r['good'] = 'don’t use'; W.append('the file is cut off: ask for it again')
     if r['note']: W.append(r['note'])

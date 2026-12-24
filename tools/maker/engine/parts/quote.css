@@ -4,7 +4,12 @@
 .q-pics input:checked+.btn{background:var(--main);border-color:var(--main);color:var(--on)}
 .tone-main .q-pics input:checked+.btn{background:var(--on);color:var(--main)}
 .q-pics input:focus-visible+.btn{outline:3px solid var(--focus,var(--ink));outline-offset:3px}
-.q-pics,.q-again{grid-column:1/-1}
+.q-add{flex:1 1 14rem}
+.q-fast{padding-bottom:4px}
+.q-fast .btn{width:100%;font-size:1.2rem;min-height:64px}
+.q-to{white-space:nowrap}
+.q-fast p{margin-top:20px;font-weight:700}
+.q-fast,.q-pics,.q-again{grid-column:1/-1}
 .q-no:not(:empty){grid-column:1/-1;margin-top:10px;padding:18px 20px;border:1.5px solid currentColor;border-radius:var(--rad);font-size:1.1rem}
 .q-no b{display:block;margin-bottom:4px;font-size:1.25rem}
 @media (scripting:none){.q-pics{display:none}}

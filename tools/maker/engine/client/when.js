@@ -21,8 +21,12 @@ export const span = s => { const p = String(s).split(/\s*[-–]\s*/); if (p.leng
 // 'appt' instead of hours: that day is by appointment
 export const appt = L => [].concat(L)[0] == 'appt';
 const spans = L => L == null ? null : appt(L) ? [] : L.map(span).sort((a, b) => a[0] - b[0]);
+const said = (site, iso) => (site.holidays || []).find(x => x.on <= iso && iso <= (x.until || x.on));
+const easter = y => { const a = y % 19, b = Math.floor(y / 100), c = y % 100, h = (19 * a + b - (b >> 2) - Math.floor((b - Math.floor((b + 8) / 25) + 1) / 3) + 15) % 30, l = (32 + 2 * (b % 4) + 2 * (c >> 2) - h - c % 4) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451), n = h + l - 7 * m + 114; return `${y}-0${Math.floor(n / 31)}-${String(n % 31 + 1).padStart(2, '0')}`; };
+// The five days most places close. 'Christmas Day' when the owner never said what they do that day and they'd be open by the usual hours, else ''. Nothing on the site says open or closed then
+export const unsure = (site, iso) => { const [y, m, d] = iso.split('-').map(Number), w = weekday(iso), H = site.hours?.[DAY[w]], name = m == 1 && d == 1 ? 'New Year’s Day' : m == 7 && d == 4 ? 'July 4' : m == 11 && w == 4 && d > 21 && d < 29 ? 'Thanksgiving' : m == 12 && d == 25 ? 'Christmas Day' : (m == 3 || m == 4) && iso == easter(y) ? 'Easter Sunday' : ''; return name && H?.length && !appt(H) && !said(site, iso) ? name : ''; };
 // A holiday can be one day (on) or several (on, until). The hours of one date. spans: [] = closed, null = we don't know
-export const dayHours = (site, iso) => { const o = (site.holidays || []).find(x => x.on <= iso && iso <= (x.until || x.on)), h = site.hours || {}; return { iso, day: weekday(iso), name: o ? o.name || 'Holiday' : '', appt: appt(o ? o.hours : h[DAY[weekday(iso)]]), spans: spans(o ? o.hours : h[DAY[weekday(iso)]]) }; };
+export const dayHours = (site, iso) => { const o = said(site, iso), u = unsure(site, iso), H = u ? null : o ? o.hours : (site.hours || {})[DAY[weekday(iso)]]; return { iso, day: weekday(iso), name: o ? o.name || 'Holiday' : u, unsure: !!u, appt: appt(H), spans: spans(H) }; };
 const cap = s => s && s[0].toUpperCase() + s.slice(1);
 export const allDay = L => L?.length == 1 && L[0][1] - L[0][0] >= 1440;
 // '8 to 5', '11 to 2, 5 to 9', 'Noon to 8', 'Closed', '' when we don't know
@@ -37,7 +41,7 @@ export const open = (site, at = now()) => {
     let end = cur[1], iso = at.iso, n = 0; while (end >= 1440 && n < 8) { iso = add(iso, 1); const j = dayHours(site, iso).spans?.find(([a]) => a <= end - 1440); if (!j) break; end = j[1]; n++; }
     const all = n > 6 || allDay([cur]), soon = !all && !n && end - at.min <= 45, say = all ? 'Open 24 hours' : `${soon ? 'Closing at' : 'Open until'} ${time(end, 1)}`; return { ...none, known: true, on: true, soon, until: all ? null : time(end, 1), name: T.name, long: say, short: say };
   }
-  if (!T.spans) return none; if (T.appt) return { ...none, name: T.name, long: 'By appointment today', short: 'By appointment today' };
+  if (T.unsure) { const say = `Holiday, ${site.phone ? 'call' : 'ask'} first`; return { ...none, name: T.name, long: say, short: say }; } if (!T.spans) return none; if (T.appt) return { ...none, name: T.name, long: 'By appointment today', short: 'By appointment today' };
   const out = { ...none, known: true, name: T.name }, why = T.name && !T.spans.length ? `Closed for ${T.name}` : 'Closed';
   for (let i = 0; i < 15; i++) { const d = i ? dayHours(site, add(at.iso, i)) : T; if (!d.spans) break; const s = d.spans.find(([a]) => i || a > at.min); if (!s) continue; const when = `${!i ? '' : i == 1 ? 'tomorrow ' : i < 7 ? NAME[d.day] + ' ' : date(d.iso).split(', ')[1] + ' '}at ${time(s[0], 1)}`; return { ...out, next: { iso: d.iso, day: d.day, in: i, at: time(s[0], 1) }, long: `${why}. Opens ${when}`, short: i ? `Opens ${when}` : `Closed. Opens ${when}` }; }
   return { ...out, long: why == 'Closed' ? 'Closed now' : why, short: why == 'Closed' ? 'Closed now' : why };
