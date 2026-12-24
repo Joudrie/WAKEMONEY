@@ -7,4 +7,4 @@ Every real customer gets one private repo in Sean's own GitHub, called `site-<sl
 4. `git remote add origin https://github.com/<owner>/site-<slug>.git && git push -u origin HEAD:main`.
 5. Open it once with `gh api repos/<owner>/site-<slug> --jq .private`. It has to say `true`.
 
-Then add one line to `tools/maker/taken.md` in WAKEMONEY, with no name, no town and nothing about the customer: kind of business, lettering, first color, hero, and what the piece is. Commit that on this chat's own branch.
+Made a moving piece? Add one line to `tools/maker/taken.md` in WAKEMONEY so nobody else gets the same one, with no name, no town and nothing about the customer. Commit that on this chat's own branch.

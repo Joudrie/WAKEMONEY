@@ -15,21 +15,22 @@ cd ~/sites/<slug> && bash engine/ready.sh      # puts the tools in place on a ne
 ```
 
 ## 2. Change it
-Everything is in `site.mjs` (`engine/SITE.md` says what each field is). Add what Sean said, word for word with the date, to the bottom of `answers.txt` first. The check holds the website against that file, so without it the new number counts as made up. When a new fact replaces an old one, write `(was: …)` after it.
+Everything is in `site.json` (`engine/SITE.md` says what each field is). Add what Sean said, word for word with the date, to the bottom of `answers.txt` first. The check holds the website against that file, so without it the new number counts as made up. When a new fact replaces an old one, write `(was: …)` after it.
 
 | They say | Change |
 |---|---|
-| "closes at 5 on Fridays now" | `hours.fri`. Look for the old time in words too: `grep -n "Friday\|6" site.mjs` |
+| "closes at 5 on Fridays now" | `hours.fri`. Look for the old time in words too: `grep -n "Friday\|6" site.json` |
 | "closed Christmas", "open late the 23rd" | `holidays`. It shows two weeks before and goes away by itself |
 | "closed next week, tell people" | `notice` with `from` and `until`, and `holidays` for each day so "Open now" is right |
 | "brakes are 200 now" | the price in `list`, everywhere it's said, and `listAsOf` |
 | "new menu" | read it line by line into `list`. Say how many items changed, came in and went out |
 | "new photo" | put it in `photos/in/`, `python3 engine/photo.py`, look at it, then use it |
 | "we use Square now" | the `url` of `book` or `order` |
-| "make it Christmas-y" | a new `look.bg` and `back`, and one small thing in the piece. Keep the old look in `look.was`, so it goes back in one line |
+| "make it Christmas-y" | `colors`, and one small thing in `extra.css`. Do it as one commit of its own, so it goes back with one `git revert` |
+| "I don't like the look" | another word in `style`. The facts stay as they are. Send Sean both pictures |
 | "add a page about…" | `pages`. Only when there's enough to say for a page |
 
-If the change makes something else untrue (new hours but the front page says "open till 6"), change that too. If it's more than a small change (new design, new page, a 3D piece), do it only when Sean says so: it has a price.
+If the change makes something else untrue (new hours but the front page says "open till 6"), change that too. A new design, a new page or a 3D piece isn't a small change: it has a price, so do it only when Sean says so.
 
 ## 3. Check it and put it up
 ```
