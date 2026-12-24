@@ -1,5 +1,6 @@
 .docs{display:grid;gap:10px}
 .docs a{display:flex;gap:14px;align-items:center;min-height:60px;height:100%;padding:12px 16px;border:1.5px solid var(--line);border-radius:var(--rad);text-decoration:none}
 .docs a:hover b{text-decoration:underline;text-underline-offset:.25em}
-.d-size{font-style:normal;font-size:1rem;opacity:.85}
+.d-size{font-style:normal;font-size:1rem}
+:where(.d-size){opacity:.85}
 @media (min-width:900px){.docs{grid-template-columns:1fr 1fr}}

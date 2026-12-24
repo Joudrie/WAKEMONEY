@@ -1,3 +1,7 @@
 [
-  { "id": "standard", "name": "Standard", "line": "Clean and plain", "colors": ["#ffffff", "#2563eb", "#ffd43b"] }
+  { "id": "clean", "name": "Clean", "line": "White, simple, the buttons first", "colors": ["#ffffff", "#eef2ff", "#2563eb"] },
+  { "id": "classic", "name": "Classic", "line": "Like a good printed card", "colors": ["#17306b", "#ffffff", "#c99a1b"] },
+  { "id": "warm", "name": "Warm", "line": "Like a painted shopfront", "colors": ["#c62828", "#fff7ea", "#2f6b45"] },
+  { "id": "bold", "name": "Bold", "line": "Like the side of a truck", "colors": ["#ffd43b", "#16181d", "#ffffff"] },
+  { "id": "photo", "name": "Photo", "line": "Their pictures, edge to edge", "colors": ["#8a9ba8", "#d8a15b", "#2b3a42"] }
 ]

@@ -1,6 +1,7 @@
 /* The slip: what you picked stands out, and a bar follows you to the end of a long list */
 :where(.o-item>span:first-child,.o-group){min-width:0}
-.o-note{display:block;font-size:1rem;font-weight:400;opacity:.85}
+.o-note{display:block;font-size:1rem;font-weight:400}
+:where(.o-note){opacity:.85}
 :where(.o-item.in>span:first-child){font-weight:700}
 .o-item.in .count output{color:inherit}
 :where(.count) button:disabled{opacity:.35;cursor:default}

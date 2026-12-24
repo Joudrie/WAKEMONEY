@@ -1,0 +1,8 @@
+/* Small repairs on top of chat 5's styles, until their own copy has them. When it does, the line goes */
+@media(max-width:899px){footer.foot:not(:has(~.credit)){padding-bottom:104px}}
+[data-style=clean] a.now{min-height:44px;margin:-10px 0;padding:0}
+[data-style=clean] .h-pic.none{display:none}
+[data-style=clean] main:has(.p-hours) .hero.small .h-open{display:none}
+[data-style=clean] .g-top:not(:has(h3:not(:empty),.g-note,.g-cols)){display:none}
+[data-style=clean] .qs{align-content:start}
+@media(min-width:900px){[data-style=clean] .hero:has(.h-pic.none) .tool{grid-column:1/-1}[data-style=clean] .g-top:not(:has(h3:not(:empty)))~.items{grid-column:1/-1}}

@@ -7,7 +7,8 @@
 .c-day li{display:grid;grid-template-columns:7.2em 1fr auto;gap:2px 14px;padding:14px 0;border-bottom:1px solid var(--line)}
 .c-day time{grid-row:1/4;font-variant-numeric:tabular-nums}
 .c-day time span{display:block;opacity:.8}
-.c-who{grid-column:2;opacity:.85}
+.c-who{grid-column:2}
+:where(.c-who){opacity:.85}
 .c-price{grid-row:1;grid-column:3;font-weight:700}
 .c-join{grid-column:2/-1;justify-self:start;display:inline-flex;align-items:center;min-height:48px;font-weight:600;text-underline-offset:.25em}
 @media (min-width:900px){.c-days{display:none}.c-groups{flex-wrap:wrap;margin-inline:0;padding-inline:0}.week-of{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:20px}.c-day,.c-day.on{display:block}.c-day li{grid-template-columns:minmax(0,1fr)}.c-day time,.c-price,.c-who,.c-join{grid-row:auto;grid-column:auto}.c-day time span{display:inline}.c-day.today h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.3em}}

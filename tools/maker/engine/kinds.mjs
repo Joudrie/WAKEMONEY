@@ -271,7 +271,7 @@ const look = (w, only) => {
   return only && only != kind ? NONE : { kind, type: read(rest, kind).type || type };
 };
 // which kind and type a site is. site.kind can be any of the names
-const which = (site = {}) => { const said = [site.type, site.full || site.name].filter(Boolean).join('. '), [a, b] = nameOf(site.kind), k = a || look(said).kind || 'shop', T = K[k].types || {}; return [k, Object.hasOwn(T, site.type ?? '') ? site.type : b || look(said, k).type]; };
+const which = (site = {}) => { const said = [site.type, site.full || site.name].filter(Boolean).join('. '), [a, b] = nameOf(site.kind), k = a || look(said).kind || 'shop', T = K[k].types || {}, own = nameOf(site.type); if (own[0] && own[0] != k) return [...own]; return [k, Object.hasOwn(T, site.type ?? '') ? site.type : b || look(said, k).type]; };
 const has = (s, n) => { const v = { photos: s.photos?.length > 3, beforeafter: s.beforeAfter, classes: s.classes?.length ? s.classes : s.classesUrl, about: s.about?.text, order: s.order && !s.order.url && s.order.how == 'text', book: s.book && !s.book.url, quote: s.quote && !s.quote.url }[n] ?? s[n]; return Array.isArray(v) || typeof v == 'string' ? v.length > 0 : !!v; };
 
 // no address to come to: nothing on the site may say “find us”
