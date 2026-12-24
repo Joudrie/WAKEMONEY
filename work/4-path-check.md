@@ -56,8 +56,16 @@ It builds with the new files, and `site.test.js` is 262 good, 0 bad with all 26 
 node work/after/lists/old-pages.mjs private
 ```
 
+## Online ordering, decided December 24
+In the price: an Order button to what they already use, or orders by text with pay at pickup. Card orders on Square: $75, or $100 for more than one location. It's in every script, sheet and page of mine, and in `old-pages.mjs` for `1b-ask-first`. Left for others:
+1. **Chat 8,** `tools/team/prices.json`, under `rows`:
+```
+["Card orders on Square", "$75", "$100", "We set it up with them. An Order button, or orders by text, is in the price"]
+```
+2. **Chat 1, the question sheet.** It still calls ordering set up from nothing an extra (`XB`, `syncX`). Orders by text are in the price now. Card orders on Square go in `COST`: $75, $100. The website maker already does orders by text (`"order": { "how": "text", "pay": 1 }`).
+3. **Chat 9, the binder.** Order for pickup: add "No ordering now? Orders come to your phone as a text." The new price card and talk sheet are in `work/after/files/`. The agreement didn't change.
+
 ## Only Sean can decide
-1. **The name.** "Sites by Sean Joudrie" is on the binder cover. In Massachusetts that most likely needs a town certificate, $60 for four years. Just "Sean Joudrie" is free.
-2. **A price for setting up ordering** for a place that has nothing. An old page said $200. Until there's an answer, the scripts say "let me check the price with Sean."
-3. **"Once it's finished, the whole price is owed."** Our pretend owner wouldn't sign over that one. They hear it before they sign now, and they see a rough one and get two rounds first. Keep it, or soften it?
-4. The five agreement rules in `2-agreement-holes`, still waiting.
+1. The five agreement rules in `2-agreement-holes`, still waiting.
+
+Decided by the command chat until Sean says otherwise: the name stays "Sites by Sean Joudrie," and "once it's finished, the whole price is owed" stays, said out loud before they sign.

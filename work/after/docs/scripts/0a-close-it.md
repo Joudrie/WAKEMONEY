@@ -14,8 +14,18 @@ The whole sale, start to finish. This is for when Sean's busy and you want to do
 Use the question sheet. It's mostly yes or no, and it takes about five minutes.
 > I'm going to ask you some quick ones, and then I'll give you a price. Do you want a menu or a price list on it? Photos? A way to order or book?
 
-**They want people to order or book online?** Ask what they use now, like Square, Toast or Vagaro. We put a button to it, and that's in the price. They don't use anything yet?
-> Yes, we can do that. You'd open an account in your name, like Square, and we put the Order button on your website. Setting that up with you is extra. Let me check the price with Sean, and I'll text you today.
+**They want people to order online?** Ask what they use now.
+
+- **Toast, Square or another one:**
+> Great, keep it. We put an Order button on your website, and it opens yours. That's in the price.
+- **Nothing yet:**
+> People pick from your menu, and the order comes to your cell as a text. They pay when they pick it up. That's in the price too. Is there somebody who'd watch that phone?
+- **They want people to pay by card:**
+> Sean can set that up on Square with you for $75. You make the account, because it needs your bank info. There's no monthly fee. Square keeps 3.3% plus 30 cents of each online order.
+
+More than one place? It's $100. A regular landline can't get orders by text.
+
+**They want people to book?** If they use an app like Vagaro, we put a button to it. If they don't, people ask for a time by text. Both are in the price.
 
 At the end it makes a rough outline. Show them, or text it to them.
 > This is just the outline. The real one will have your colors, your photos and your words.
@@ -73,7 +83,7 @@ Then stop talking.
 
 **Half doesn't come out even?** The first half is the bigger one. $675 is $338 to start and $337 when it's live.
 
-Other extras, like a new page or a Google listing, are in **Plans and extras**.
+**Setting them up on Square,** a new page or a Google listing goes on top of the price. Those are in **Plans and extras**, and the $25 discounts don't change.
 
 ## 3. If it's too much
 > I hear you. Is it more than you want to spend, or more than you think it's worth?

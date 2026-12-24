@@ -55,6 +55,11 @@ Don't agree to a number by text. Get the visit first.
 ### "Is there a monthly fee?"
 > You don't need one. If you want me looking after it, it's $5 a month or $50 for the year, and if anything breaks, I fix it. It starts 30 days after the website's live, and you can stop any time. You'd also pay for your web address, about $10 to $20 a year, straight to the company you get it from.
 
+### "Can people order on it?"
+> Yeah! If you use Toast or Square, the Order button opens yours. If you don't, the order comes to your cell as a text and they pay at pickup. Both are in the price. If you want people to pay by card, I can set you up on Square for $75. What do you use now?
+
+More than one location? It's $100.
+
 ## They already have something
 ### "We already have a website"
 > Oh nice, what's the address? [The one I found isn't loading / I couldn't find one], so other people might be running into that too.

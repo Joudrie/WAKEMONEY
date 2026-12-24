@@ -13,6 +13,8 @@ The website is one price. Everything else is up to them, one at a time or in a p
 | Their photos turned into an animation | $100 | $100 |
 | Post plan, one month | $40 | $40 |
 | Google listing set up or fixed | $50 | $50 each |
+| Order button, or orders by text | In the price | In the price |
+| Ordering set up on Square, so people can pay by card | $75 | $100 |
 | Small fix or change, no plan | $25 | $25 |
 
 **Free with every website:** a Facebook page, if they want one. Start it from **their** login, then hand it over.
@@ -104,6 +106,26 @@ $40 for a month of what to post: what to take a picture of, the words, and what 
 It doesn't renew by itself. Ask again near the end of the month. Don't promise followers or sales.
 
 **We don't do:** ads, logos, posting for people, or making videos.
+
+## Online ordering
+Ask first: "How do people order now?"
+
+**1. They already use Toast, Square or another one.** In the price.
+> You keep what you've got. I put an Order button on your website, and it opens yours. That's in the price.
+
+**2. They have nothing.** Also in the price. People tap what they want on the menu, and the website writes the text. They hit send, it goes to the owner's phone, and they pay at pickup.
+> People pick from your menu, and the order comes to your phone as a text. They pay when they pick it up. That's in the price too.
+
+- It has to go to a cell phone. A regular landline doesn't get texts
+- Somebody has to watch that phone and text back "got it"
+- Nobody has paid yet, so somebody might not show up. Tell the owner that
+
+**3. They want people to pay by card on the website.** $75, or $100 for more than one location. We sit down and set it up on Square together.
+> I can set that up on Square with you for $75. You make the account, because it needs your bank info. There's no monthly fee. Square keeps 3.3% plus 30 cents of each online order, so on a $40 order that's $1.62.
+
+That's Square's free plan, from [Square's prices](https://squareup.com/us/en/pricing), read December 24, 2026. The owner pays Square, not us. Look again before you quote it.
+
+**We don't build anything custom into a register.** If they use Toast or Clover at the counter, they turn on ordering there, and we add the button. How to set each one up is in **What we offer and how to do it**.
 
 ## Custom things
 Almost every website is the same price. When somebody wants something special:

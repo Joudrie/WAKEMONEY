@@ -53,6 +53,7 @@ Not sitting with them? The message that asks for all of it is in **Reminders**, 
 - Hours, including holidays
 - Phone number and email for the site
 - What they already use: Toast, Square, OpenTable, Vagaro
+- **Orders by text?** Which cell phone they go to, and who watches it
 - The one thing they want people to do: call, order or book
 - A site they like, any site
 - **Photos in the deal?** Pick the day now. Mornings work, and it takes about an hour
@@ -104,7 +105,8 @@ In **Make an agreement**, put the price you said out loud in the box called **Pr
 
 **Their customers paying them**
 - The Order, Book or Pay button opens their own Toast, Square or booking page. The money goes straight to them
-- They have none? They open a free Square account in their name. Setting it up with them isn't in the $800, so agree on a price for that first
+- They have none? Orders come to their cell as a text, and people pay at pickup. That's in the price
+- They want people to pay by card? They open a free Square account in their name, because it needs their bank info. Setting it up with them is $75, or $100 for more than one location
 
 If somebody asks us to build our own checkout, say no.
 
@@ -244,6 +246,7 @@ You're one person working for yourself. [That's a sole proprietor](https://www.s
 - **A plan,** if they don't have one: $50 a year, or $100 with a small change a month and four seasonal looks
 - **A seasonal look:** $25. Ask four times a year
 - **A new section or page:** $75
+- **Ordering set up on Square,** so people can pay by card: $75
 - **Post plan:** $40 for a month. We say what to post, they make it and post it
 - **Send a friend:** when the friend has paid in full, they get a free year of Fix-it
 

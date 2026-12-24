@@ -23,6 +23,8 @@ A fresh reader played it all through as Sean and found 34 spots to fix. All fixe
 
 **The walk-in with the binder:** `docs/scripts/2b-walk-in.md`.
 
+**Online ordering, done everywhere:** a button to what they use, or orders by text, is in the price. Card orders on Square are $75, or $100 for more than one location. What other chats still have to change is in `work/4-path-check.md`.
+
 **The plan reminders on the board,** done and tested.
 
 **The board for any number of people,** done and tested. Everybody has their own name and town. It counts calls, booked and sales for each one.
@@ -46,7 +48,6 @@ Sharing is switched off, so nobody signs in to anything.
 ## Left
 - Sean's yes on sharing the board, about 5 minutes on a laptop: `docs/instructions/4-share-the-board.md`.
 - Sean's yes or no on the five agreement rules: `docs/documents/2-agreement-holes.md`.
-- **The price for setting up ordering.** The command chat asked Sean about $200. When there's an answer, it goes in these at once: `2-after-yes` (number 3, ordering), `0a-close-it` (part 1), `2b-walk-in` (the Order button), `1-plans` (a new line), `lists/old-pages.mjs`, and Chat 8's `prices.json`. Until then the scripts say "let me check the price with Sean."
 - **Decided by the command chat until Sean says otherwise:** the name stays "Sites by Sean Joudrie," with the $60 town certificate on Sean's list. "Once it's finished, the whole price is owed" stays, said out loud before they sign.
 
 ## For the command chat
