@@ -1,7 +1,7 @@
 // node build.mjs <folder with img/> [logo]   writes binder.html there, a picture of every page, and Binder.pdf
 import fs from 'fs'; import { createRequire } from 'module'; import pages from './pages.mjs';
 const { chromium } = createRequire('/')('playwright'), D = new URL('.', import.meta.url).pathname, O = fs.realpathSync(process.argv[2]), P = pages({ logo: process.argv[3], face: fs.existsSync(O + '/img/sean.jpg') ? 'img/sean.jpg' : '' });
-fs.mkdirSync(O + '/fonts', { recursive: true }); fs.mkdirSync(O + '/pages', { recursive: true }); fs.copyFileSync(D + 'fonts/MonaSans.woff2', O + '/fonts/MonaSans.woff2');
+fs.mkdirSync(O + '/fonts', { recursive: true }); fs.rmSync(O + '/pages', { recursive: true, force: true }); fs.mkdirSync(O + '/pages', { recursive: true }); fs.copyFileSync(D + 'fonts/MonaSans.woff2', O + '/fonts/MonaSans.woff2');
 fs.writeFileSync(O + '/binder.html', `<!doctype html><html lang="en"><meta charset="utf-8"><title>Sites by Sean Joudrie</title><style>${fs.readFileSync(D + 'pages.css', 'utf8')}</style>${P.map(p => p.html).join('\n')}</html>`);
 const b = await chromium.launch(), g = await b.newPage({ viewport: { width: 816, height: 1056 }, deviceScaleFactor: 2 }); await g.goto('file://' + O + '/binder.html'); await g.evaluate(() => document.fonts.ready);
 // anything that runs past the safe area or out of its box
