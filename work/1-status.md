@@ -30,7 +30,7 @@ Every fault goes into the maker or the check, so the next site can’t have it. 
 | Body shop | bold | 6 | 9 min, 7 of 10 | 7.5 of 10, fix first | A blurry picture shown big that looked like a mechanic’s, “text us about your car” for an owner who’s sick of texts |
 | Contractor | classic | 9 | – | 6.5 of 10, fix first | The tile photo hung sideways on the front page, and the first screen said what they don’t do before what they do |
 | Lawyer | classic | 8½ | 8 min, 8 of 10 | being judged | |
-| Electrician | bold | 9 (4 of it waiting for a browser) | 12 min, 7 of 10 | being judged | |
+| Electrician | bold | 9 (4 of it waiting for a browser) | 12 min, 7 of 10 | 8 of 10, small fixes first | “Panels” looked like a button and did nothing, phone numbers didn’t line up on a computer, $95 just under the first phone screen |
 
 **Changing a finished site:** a fresh chat did five changes from one text message (price, closed days, a new line, Christmas look, a photo off) in under 6 minutes, 0 bad.
 
