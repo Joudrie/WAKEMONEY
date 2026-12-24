@@ -92,9 +92,9 @@
    "file": "detail",
    "w": 1067,
    "h": 1600,
-   "alt": "Pomade tins, comb and a straight razor",
-   "focus": "60% 45%",
-   "tone": "#5e544c"
+   "alt": "Barber's hand running a gold comb through hair",
+   "focus": "50% 45%",
+   "tone": "#5d5447"
   },
   {
    "file": "oldschool",
@@ -534,9 +534,9 @@
    "file": "place",
    "w": 1600,
    "h": 1067,
-   "alt": "Busy repair shop with cars up on lifts",
+   "alt": "Repair shop with cars up on lifts",
    "focus": "50% 55%",
-   "tone": "#747272"
+   "tone": "#685f5c"
   },
   {
    "file": "work1",
@@ -617,6 +617,14 @@
    "alt": "Wrenches hanging on a wooden wall",
    "focus": "60% 50%",
    "tone": "#8c694f"
+  },
+  {
+   "file": "wheel",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Impact wrench tightening a wheel",
+   "focus": "65% 50%",
+   "tone": "#6d6367"
   }
  ],
  "body": [
@@ -631,10 +639,10 @@
   {
    "file": "place",
    "w": 1600,
-   "h": 932,
-   "alt": "Truck in a dim workshop with lights on",
-   "focus": "55% 50%",
-   "tone": "#242a2b"
+   "h": 1069,
+   "alt": "Old car bodies being worked on in a shop",
+   "focus": "60% 55%",
+   "tone": "#6e685e"
   },
   {
    "file": "work1",
@@ -800,11 +808,11 @@
   },
   {
    "file": "work1",
-   "w": 1600,
-   "h": 1060,
-   "alt": "Carpenter cutting a board with a miter saw",
-   "focus": "55% 45%",
-   "tone": "#5f5d55"
+   "w": 1067,
+   "h": 1600,
+   "alt": "Gloved hands working on a board at a bench",
+   "focus": "50% 50%",
+   "tone": "#997e64"
   },
   {
    "file": "plans",
@@ -826,9 +834,17 @@
    "file": "detail",
    "w": 1600,
    "h": 1067,
-   "alt": "Saws and hand tools on a workbench",
-   "focus": "50% 50%",
-   "tone": "#9b7359"
+   "alt": "Hand tools in neat rows on a dark wall",
+   "focus": "50% 45%",
+   "tone": "#29221c"
+  },
+  {
+   "file": "deck",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Wide wood deck behind a house at dusk",
+   "focus": "40% 65%",
+   "tone": "#858274"
   }
  ],
  "plumber": [
@@ -919,6 +935,22 @@
    "alt": "Chrome tub faucet close up",
    "focus": "60% 45%",
    "tone": "#584f4d"
+  },
+  {
+   "file": "heat",
+   "w": 1600,
+   "h": 1065,
+   "alt": "White radiator under a window",
+   "focus": "50% 60%",
+   "tone": "#7a7068"
+  },
+  {
+   "file": "thermostat",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Round thermostat on a white wall",
+   "focus": "65% 45%",
+   "tone": "#a9abab"
   }
  ],
  "electrician": [
@@ -981,10 +1013,10 @@
   {
    "file": "hands",
    "w": 1600,
-   "h": 1000,
-   "alt": "Hands wiring a row of terminals",
-   "focus": "55% 60%",
-   "tone": "#5a4935"
+   "h": 1068,
+   "alt": "Gloved hands opening an electrical box",
+   "focus": "60% 45%",
+   "tone": "#726558"
   },
   {
    "file": "person",
@@ -1039,10 +1071,10 @@
   {
    "file": "work4",
    "w": 1600,
-   "h": 1067,
-   "alt": "House with a metal roof and dormers",
-   "focus": "55% 50%",
-   "tone": "#667575"
+   "h": 900,
+   "alt": "Long low house with a new shingle roof at sunset",
+   "focus": "50% 45%",
+   "tone": "#808373"
   },
   {
    "file": "work5",
@@ -1106,7 +1138,7 @@
    "file": "work2",
    "w": 1067,
    "h": 1600,
-   "alt": "Curved stone path through garden beds at night",
+   "alt": "Curved stone path through shaded garden beds",
    "focus": "50% 60%",
    "tone": "#373e25"
   },
@@ -1143,12 +1175,12 @@
    "tone": "#526652"
   },
   {
-   "file": "trim",
+   "file": "gardener",
    "w": 1600,
-   "h": 1292,
-   "alt": "Worker trimming the edge of a front lawn",
-   "focus": "45% 40%",
-   "tone": "#9d977d"
+   "h": 1067,
+   "alt": "Gardener in a sun hat working by a raised bed",
+   "focus": "60% 35%",
+   "tone": "#9fa975"
   },
   {
    "file": "hands",
@@ -1161,10 +1193,10 @@
   {
    "file": "person",
    "w": 1600,
-   "h": 1067,
-   "alt": "Gardener in a sun hat working outside",
-   "focus": "60% 35%",
-   "tone": "#9fa975"
+   "h": 1292,
+   "alt": "Smiling groundskeeper trimming a front lawn",
+   "focus": "45% 35%",
+   "tone": "#9d977d"
   },
   {
    "file": "plant",
@@ -1181,6 +1213,14 @@
    "alt": "Garden scoop full of dark soil",
    "focus": "50% 45%",
    "tone": "#4a4c4c"
+  },
+  {
+   "file": "path",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Stone slab path across a lawn",
+   "focus": "50% 60%",
+   "tone": "#91998a"
   }
  ],
  "cleaner": [
@@ -1398,11 +1438,11 @@
   },
   {
    "file": "person",
-   "w": 1600,
-   "h": 1067,
-   "alt": "Older man with glasses in a green shirt",
-   "focus": "50% 35%",
-   "tone": "#9a9897"
+   "w": 1067,
+   "h": 1600,
+   "alt": "Smiling woman in a green top outside an office",
+   "focus": "50% 25%",
+   "tone": "#918f8f"
   },
   {
    "file": "detail",
@@ -1411,6 +1451,14 @@
    "alt": "Glasses on a notebook in soft light",
    "focus": "55% 50%",
    "tone": "#7e7670"
+  },
+  {
+   "file": "place2",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Cozy study with bookshelves and a plaid armchair",
+   "focus": "60% 50%",
+   "tone": "#62574d"
   }
  ],
  "dentist": [
@@ -1474,9 +1522,9 @@
    "file": "person",
    "w": 1067,
    "h": 1600,
-   "alt": "Smiling woman in teal scrubs",
-   "focus": "50% 25%",
-   "tone": "#93aaaf"
+   "alt": "Smiling man in a white coat and glasses",
+   "focus": "55% 35%",
+   "tone": "#a3a2a4"
   },
   {
    "file": "detail",
@@ -1499,10 +1547,10 @@
   {
    "file": "place",
    "w": 1600,
-   "h": 1089,
+   "h": 1396,
    "alt": "Clean clinic front desk",
    "focus": "50% 50%",
-   "tone": "#abb0b0"
+   "tone": "#abb0b1"
   },
   {
    "file": "work1",
@@ -1526,7 +1574,7 @@
    "h": 1058,
    "alt": "Nurse giving an older patient a shot",
    "focus": "55% 40%",
-   "tone": "#a59ea2"
+   "tone": "#a59ea3"
   },
   {
    "file": "work4",
@@ -1581,10 +1629,10 @@
   {
    "file": "place",
    "w": 1600,
-   "h": 900,
-   "alt": "Open gym floor with weight machines",
+   "h": 1060,
+   "alt": "Bright gym with a wood floor and treadmills",
    "focus": "50% 55%",
-   "tone": "#797471"
+   "tone": "#b6a28d"
   },
   {
    "file": "work1",
@@ -1792,11 +1840,11 @@
   },
   {
    "file": "living",
-   "w": 1067,
+   "w": 1318,
    "h": 1600,
-   "alt": "Living room with a stone fireplace by the window",
-   "focus": "50% 50%",
-   "tone": "#a09692"
+   "alt": "Living room with a white fireplace and built-in shelves",
+   "focus": "50% 45%",
+   "tone": "#a9978a"
   },
   {
    "file": "porch",
