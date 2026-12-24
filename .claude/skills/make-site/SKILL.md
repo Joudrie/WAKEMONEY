@@ -70,6 +70,7 @@ Fix it. Then `node engine/check.mjs`. It opens every page on a phone and a compu
 **Second look-over: as the owner who's paying real money for it.** Look at `shots/check.jpg`, every page on phone and computer.
 - Would I be proud to send this to my mother and my best customer?
 - Is there anything here I never said? Anything I said that's missing?
+- Is every line on the first screen still true on a Sunday night, on a holiday and at lunch? “Call now” isn't, when nobody picks up.
 - Does it talk like me? One person says I, not we. A lawyer doesn't talk like a pizza shop.
 - If the name were swapped, would it still fit any other shop? Then put more of this owner in: their words, their prices, their street, their way of working.
 
@@ -82,5 +83,5 @@ Fix the worst things, run the check once more, and stop.
    - send `shots/check.jpg`, and the practice address if there is one (the skill `site-live` puts it there),
    - how long it took,
    - the look you picked and why, in one line,
-   - what's in `ASK.md`, ready to text to the owner: at most 6, the ones that hold up the site first, then every guess they have to OK,
+   - what's in `ASK.md`, ready to text to the owner: at most 6, the ones that hold up the site first, then every guess they have to OK, An old web person or email on their web address goes on top: “don't cancel anything and don't touch the email settings yet”.
    - anything you left out, and why.
