@@ -78,7 +78,7 @@ Run `listings.py` on that list too, then pile it the same way (prefix `danb`). N
 ```
 node tools/site.mjs open && node $S/apply.mjs && python3 -I $S/plan.py && node $S/verify.js && python3 -I $S/cross.py
 ```
-`verify.js` opens every website on the plan again and says where "what's wrong" may not be true anymore. `cross.py` holds the plan against the Yellow Pages lists and shows every other phone number or website. Look at each one it prints. Then open ten random names by hand: website, phone, proof that they're open. If two or more are wrong, that pile gets done again.
+Run `python3 -I $S/probe.py --plan ~/leads/wide.json` too, in the background: it tries name + trade addresses for everybody without a working website, and a hit marked phone is nearly always theirs. `verify.js` opens every website on the plan again and says where "what's wrong" may not be true anymore. `cross.py` holds the plan against the Yellow Pages lists and shows every other phone number or website. Look at each one it prints. Then open ten random names by hand: website, phone, proof that they're open. If two or more are wrong, that pile gets done again.
 
 ## 7. The call plan
 Settings are in `work/leads/plan.json`: who calls which towns, how many a day, the first day, days off, and `done`, the IDs already called. One person per town, so nobody gets called twice. Names from a new town fill the days that are still open. The rest wait under "Next", grouped by kind.
