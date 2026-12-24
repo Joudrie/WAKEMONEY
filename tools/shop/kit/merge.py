@@ -30,7 +30,13 @@ open(R+'icons.mjs','w').write(i)
 for x in os.listdir(W+'src'):
     if not os.path.exists(R+'src/'+x): shutil.copy(W+'src/'+x,R+'src/'+x); print('src',x)
     elif x!='main.js' and open(W+'src/'+x,'rb').read()!=base('src/'+x):
-        if base('src/'+x): print('!! changed shared src',x)
+        if x=='kit.js': print('!! changed kit.js: port by hand')
+        elif base('src/'+x):  # an existing piece: take it, or mix both changes if the repo's copy moved on too
+            if open(R+'src/'+x,'rb').read()==base('src/'+x): shutil.copy(W+'src/'+x,R+'src/'+x); print('src changed',x)
+            else:
+                open(T+'/b','wb').write(base('src/'+x)); q=sp.run(['git','merge-file','-p',R+'src/'+x,T+'/b',W+'src/'+x],capture_output=True)
+                if q.returncode==0: open(R+'src/'+x,'wb').write(q.stdout); print('src mixed',x)
+                else: print('!! both changed src',x,': port by hand')
         else: shutil.copy(W+'src/'+x,R+'src/'+x); print('src again',x)
 for x in os.listdir(W+'art'):
     same=lambda a,b: os.path.isdir(b) and sorted(os.listdir(a))==sorted(os.listdir(b)) and all(open(a+'/'+q,'rb').read()==open(b+'/'+q,'rb').read() for q in os.listdir(a))
