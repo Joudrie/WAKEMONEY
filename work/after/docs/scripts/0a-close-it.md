@@ -40,7 +40,7 @@ Then stop talking.
 > Your web address, about $10 to $20 a year. It's in your name, and you pay that company, not us. If people order or book online, that company charges its own fee too.
 
 **"How long does it take?"**
-> Most take one to two weeks, once the first half is in and Sean has your photos and prices. Sean will text you the day it's started.
+> A few days, once the first half is in and Sean has your photos and prices. Sean will text you the day it's started.
 
 **One place, and they like everything?** The works is $950: the website, photos, one of them moving, the first year of the Year-round plan and a month of posts. There's no works price for more than one place.
 

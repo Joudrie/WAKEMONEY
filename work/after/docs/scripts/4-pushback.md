@@ -82,7 +82,7 @@ Then pick a day.
 Don't argue. Ask if you can check back in a month. A lot of those never get built.
 
 ## "How long does it take?"
-> Most take one to two weeks, once I have the first half and your photos and prices. You see it before it goes live.
+> A few days, once I have the first half and your photos and prices. You see it before it goes live.
 
 ## "Will it get me more customers?"
 **Never promise this.**
