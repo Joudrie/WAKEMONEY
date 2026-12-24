@@ -135,7 +135,7 @@ Only name the place you really found it.
 > 4. Yes or no on the plan. If it's yes, do you want the reminder by text or email?
 
 **Then send the agreement.** Fill in **Make an agreement**, tap copy, and put this on top:
-> Here's the agreement. The price and your plan are near the top. If it looks right, reply with the last sentence on it and your full name. That's your signature. I'll send the bill for [amount] right after.
+> Here's the agreement. The price and your plan are near the top. If it looks right, reply with the last line on it and your full name. That's your signature. I'll sign last and send you the bill for [amount].
 
 ### "I don't like it"
 > Totally OK, that's why I show it first. What's off: the colors, the pictures, or the whole thing? I can change it and show you again. And if it's just not for you, that's fine too.

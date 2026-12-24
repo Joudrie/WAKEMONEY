@@ -40,6 +40,12 @@ Then stop talking. Let them go first.
 **Now ask for the call.** This is the whole job.
 > Would you do a quick call with Sean too? It's about ten minutes. You say what you'd want and what you'd like to spend. What's a good day, sometime before 2:30?
 
+**They say tonight?**
+> Sean's calls are all before 2:30. How's [the next weekday], in the morning or around 1?
+
+**Only nights work?** Text Sean right away.
+> Let me ask Sean, and I'll text you today.
+
 Any weekday before 2:30 works. You don't have to check with Sean. Say the day, the time and their number back to them.
 
 > Perfect, Sean will call you [day] at [time]. Have a good one!

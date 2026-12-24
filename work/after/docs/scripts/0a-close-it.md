@@ -13,7 +13,8 @@ The whole sale, start to finish. This is for when Sean's busy and you want to do
 Use the question sheet. It's mostly yes or no, and it takes about five minutes.
 > I'm going to ask you some quick ones, and then I'll give you a price. Do you want a menu or a price list on it? Photos? A way to order or book?
 
-**They want people to order or book online?** Ask what they use now, like Square, Toast or Vagaro. We put a button to it, and that's in the price. They don't use anything yet? Text Sean before you say a price.
+**They want people to order or book online?** Ask what they use now, like Square, Toast or Vagaro. We put a button to it, and that's in the price. They don't use anything yet?
+> Yes, we can do that. You'd open an account in your name, like Square, and we put the Order button on your website. Setting that up with you is extra. Let me check the price with Sean, and I'll text you today.
 
 At the end it makes a rough outline. Show them, or text it to them.
 > This is just the outline. The real one will have your colors, your photos and your words.
@@ -36,7 +37,10 @@ If they want photos too, that's $150 more for all of them, if it's close enough 
 Then stop talking.
 
 **"Is there anything else to pay?"**
-> Just your web address, about $10 to $20 a year. It's in your name, and you pay that company, not us.
+> Your web address, about $10 to $20 a year. It's in your name, and you pay that company, not us. If people order or book online, that company charges its own fee too.
+
+**"How long does it take?"**
+> Most take one to two weeks, once the first half is in and Sean has your photos and prices. Sean will text you the day it's started.
 
 **One place, and they like everything?** The works is $950: the website, photos, one of them moving, the first year of the Year-round plan and a month of posts. There's no works price for more than one place.
 
@@ -74,7 +78,9 @@ Go one step at a time, and stop when they say yes.
 > If you've got good photos already, just the website is $700.
 3. **Split it up.** That's the payment plan up top. For $700 it's:
 > We can do $300 to start, and $200 a month for two months. It goes live once the first $200 is in.
-4. **Ask them.** Skip this if they already told you.
+4. **Make it smaller.** Don't keep cutting the price on the same website.
+> Then let's do less. One page with your menu, your hours and a call button. That costs less, and we can add the rest later.
+5. **Ask them.** Skip this if they already told you.
 > What would you feel good paying?
 
 **At or above the number Sean gave you? Say yes. Below it? Text Sean.** We almost never say no.
@@ -86,10 +92,12 @@ Text Sean this:
 **Sean came back with a number?**
 > Sean can do [number]. Want me to write it up?
 
-**Going under $700 for one place, or under $1,000 for more?** Then the Year-round plan comes with the deal, and they pay for it. Say it before you agree on the number:
-> We can do [number] if you take the Year-round plan with it. That's $100 a year, it starts 30 days after you're live, and you can stop any time.
+**Is it under $700 for one place, or under $1,000 for more?** Then the Year-round plan goes with it, and they pay for it. Say it together, before they say yes:
+> Sean can do [number] if you take the Year-round plan with it. That's $100 a year, it starts 30 days after you're live, and you can stop any time. Want me to write it up?
 
-More than one place? It's $140 a year. A lower price is the final price, so there's no $25 off on top.
+More than one place? It's $140 a year.
+
+**A lower price still gets both discounts, just smaller ones.** Type the price into **Make an agreement** and it tells you what to say.
 
 ## 4. The plan, every time
 **One place**
@@ -100,8 +108,17 @@ More than one place? It's $140 a year. A lower price is the final price, so ther
 **They got the works:**
 > The first year of the plan is in your price. After that it's $100 a year, and you can stop any time.
 
-**Say this part too, every time:**
-> It renews by itself. We'll remind you before it does, and you can stop any time with a text. Do you want reminders by text or email?
+**They took a lower price?** The plan's already in, so don't pitch it again:
+> You've got the Year-round plan in there. If anything breaks, we fix it. You also get one small change a month and four new looks a year.
+
+**They want to pay by the month?** One place only. Fix-it is $5 and Year-round is $10.
+> Sure, it's $5 a month, and it starts 30 days after you're live. Sean sends a PayPal bill every month. It keeps going until you stop it, and you can stop any time with a text. After the first year it can go to $5.99, and we'd tell you a month before.
+
+**By the year, say this part too, every time:**
+> It renews by itself. We'll remind you before it does, and you can stop any time with a text.
+
+**Then ask everybody with a plan:**
+> Do you want to hear from us by text or email?
 
 They say no? That's fine at a regular price. Pick **No plan**.
 
@@ -125,7 +142,7 @@ Send it even if they already said yes, so it's in writing.
 2. **What I'm making** has to have everything you promised, the free things too.
 3. Read it back to them. Go slow on the price, the plan, and the second half.
 4. Tap **Copy to text or email.** Email it to them and to sitesbyseanj@gmail.com in the same email.
-> Here's the agreement. The price and your plan are near the top. If it looks right, hit reply all with the last sentence on it and your full name. That's your signature. Sean signs last, and then it's official.
+> Here's the agreement. The price and your plan are near the top. If it looks right, hit reply all with the last line on it and your full name. That's your signature. Sean signs last, and then it's official.
 5. Their answer comes to both of you. Then text Sean:
 > [Business] signed. It's in your email. They're paying [first half] by [how]. Can you sign it?
 6. **Sean writes back "Agreed. Sean Joudrie." Now it counts.**

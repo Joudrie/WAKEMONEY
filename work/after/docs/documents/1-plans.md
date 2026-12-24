@@ -17,7 +17,7 @@ The website is one price. **The big goal is a plan on every website,** because t
 
 **Free with every website:** a Facebook page, if they want one. Start it from **their** login, then hand it over.
 
-**Two discounts, for everybody, on the website or package price:** $25 off for cash or check, and $25 off for paying it all today.
+**Two discounts, for everybody, on the website or package price:** $25 off for cash or check, and $25 off for paying it all today. On a lower price they're smaller, and **Make an agreement** tells you how much.
 
 **The one-location price is a real price.** Bigger places really do pay the other one. Never charge a big place the small price and still call it a discount.
 

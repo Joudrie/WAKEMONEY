@@ -60,7 +60,7 @@ Year-round gets one small change a month.
 
 ## "I never agreed to that"
 - **"That's not my signature."** Their own words with the price in them are your best proof. Email them the agreement, then text this:
-> Hey [owner's name], I just emailed you our agreement. It's [price] total, [due today] today. If it looks right, can you text back the last sentence on it, the one that starts with "I agree," and your full name?
+> Hey [owner's name], I just emailed you our agreement. It's [price] total, [due today] today. If it looks right, can you text back the last line on it, the one that starts with "I agree," and your full name?
 Then text back "Agreed. Sean Joudrie" and take a picture of the whole chat.
 - **"He just started without a paper."** Never start until it's **signed and paid**. Both.
 - **"Your copy says something different."** Take a picture of both sides of both copies before you leave.

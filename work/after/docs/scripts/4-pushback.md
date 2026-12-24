@@ -12,7 +12,7 @@ First find out what they mean.
 > I hear you. Is it more than you want to spend, or more than you think it's worth?
 
 If it's the money, throw something in first. Pick from **What to throw in**.
-> Tell you what. I'll also [make you a sign with a scan code for the counter], no charge.
+> Tell you what. I'll also [make you a sign with a scan code for the counter, and you just print it], no charge.
 
 **Still too much?** Take something out, so the lower price makes sense.
 > If you've got good photos already, just the website is $700.
@@ -80,6 +80,9 @@ Then pick a day.
 > You could. Wix is $17 to $39 a month and you'd be the one building it. This is done for you by [day], and you pay once.
 
 Don't argue. Ask if you can check back in a month. A lot of those never get built.
+
+## "How long does it take?"
+> Most take one to two weeks, once I have the first half and your photos and prices. You see it before it goes live.
 
 ## "Will it get me more customers?"
 **Never promise this.**

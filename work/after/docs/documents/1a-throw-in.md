@@ -7,7 +7,7 @@ Small extras that are quick for us and feel big to them. The point is to make th
 1. **They want custom things.** The first two cost extra, at the prices in **Plans and extras**. After that, start throwing the small ones in.
 > Those two I'd have to charge for. The small stuff, I'll just throw in.
 2. **They're stuck on the price.** Do this before you take any money off. Pick two or three that fit them.
-> Tell you what. I'll also [make you a sign with a scan code for the counter] and [write a few words about you for the front page], no charge.
+> Tell you what. I'll also [make you a sign with a scan code for the counter, and you just print it] and [write a few words about you for the front page], no charge.
 3. **The day it goes live.** Save one and don't mention it before. It's a nice surprise. Don't mention a review when you give it.
 > I also made you [the extra]. No charge, I thought you'd like it.
 

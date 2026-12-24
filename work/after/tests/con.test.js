@@ -13,7 +13,7 @@ const s=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]);
   if(!sign){ok(await p.evaluate(()=>window.__p)==0,n+' warns first');console.log(await p.textContent('.warn'));await pr.click()}ok(await p.evaluate(()=>window.__p)==1,n+' prints');
   const f=await p.pdf({path:S+'con_'+n+'.pdf',preferCSSPageSize:true,printBackground:true});ok((f.toString('latin1').match(/\/Type\s*\/Page[^s]/g)||[]).length==2,n+' is one sheet, front and back');
   await p.click('.chip:text-is("Copy to text or email")');const t=await p.evaluate(()=>navigator.clipboard.readText());fs.writeFileSync(S+'con_'+n+'.txt',t);
-  ok(/reply with "I agree to \$/.test(t)&&/Date: /.test(t),n+' text');
+  ok(/\nI agree to \$[^\n]+$/.test(t.trim())&&/Date: /.test(t),n+' text');
   // A plan that renews by itself has to say so, and how to stop it, before they sign.
   if(+data.plan)ok(/renews by itself every/.test(t)&&/To stop, text \(781\) 281-9615 or email/.test(t)&&/remind you in writing 5 to 30 days ahead|Every monthly bill shows/.test(t)&&/30 days after your website is live/.test(t)&&/and the plan \(/.test(t),n+' says the plan renews and how to stop');else ok(/No plan\. After the first 7 days/.test(t)&&!/renews by itself every/.test(t),n+' no plan');
   let asked=0;p.on('dialog',d=>{asked++;d.dismiss()});await p.click('.chip:text-is("Start a new one")');ok(asked==1&&await p.inputValue('[data-k=biz]')==data.biz,n+' asks before wiping');await c.close()};

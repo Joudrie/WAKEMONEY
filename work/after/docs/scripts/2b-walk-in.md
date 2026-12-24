@@ -5,6 +5,7 @@ This is for when you walk in with the binder. **About ten minutes, and let them 
 - The binder, with the page for their kind of place in front
 - A dry-erase marker and something to wipe with
 - 2 blank agreements, 2 receipts, 2 pens
+- 2 price cards. Write on each one: "Website and photos, $800, one time. Just the website, $700"
 - Look them up in the parking lot. Do they have a website? Does it load?
 - Go when it's slow. Restaurants right at 2:00. Never in a rush
 
@@ -34,7 +35,7 @@ One line each, then quiet. Skip any page they don't care about.
 > Same shop, five different looks. Which one feels like your place?
 
 **The colors, and mixing them**
-> Now pick your colors. You can put any of these on any of those. We're carpenters, not a cookie cutter, so if you want something that isn't in here, just tell me.
+> Now pick your colors. You can put any of these on any of those. We're carpenters, not a cookie cutter, so if you want something that isn't in here, just tell me. The only limit is your imagination.
 
 **Your kind of place**
 > This is what I'd do for a place like yours. What do people call and ask you the most?
@@ -50,18 +51,20 @@ Whatever they say goes on the website. Write it down.
 **It's yours**
 > The web address is in your name. When you're paid up, the whole website's yours.
 
+**The price page** comes next. Flip past it and say "we'll come back to that one."
+
 ## 4. Build yours
 Go to the wipe-off page and hand **them** the marker if they'll take it.
 > Let's build yours. What goes at the top, your name or a picture?
 
 Then fill in the rest together: the style, the colors, the first button (call, order or book), and what else they want.
 
-**Take a picture of it before you wipe it off.** That's your plan for the website.
+**Take a picture after you write the price on it, and before you wipe it off.** That's your plan for the website.
 
 > That's your website right there. What would you change?
 
 ## 5. The price
-Turn to the price page.
+Now turn back to the price page.
 > Is it just this place, or do you have another one?
 
 **One place**
@@ -82,26 +85,54 @@ Then stop talking.
 ## 6. The plan
 > Then there's the plan. It's $50 a year, and it doesn't start until 30 days after you're live. If anything breaks, even if you break it, I fix it. For $100 I also make one small change a month and dress it up four times a year.
 
-It renews by itself, you remind them first, and they can stop any time with a text. Say that part out loud.
+**Say this part too, every time:**
+> It renews by itself every year. I remind you first, and you can stop any time with a text. Do you want that reminder by text or email? The only other bill is your web address, about $10 to $20 a year. That's in your name, and you pay that company, not me.
 
 ## 7. The agreement
-> Here's the agreement. The first page is the whole deal in plain words. Take your time.
+**Ask this first,** because it goes on the front:
+> Do you want to pay it all today, or half now? And is that cash, a check, or Venmo?
 
-Fill it in from the wipe-off page. They put their initials next to the plan or cross it off. They sign, **then you sign last.** Do both copies, one for each of you.
+| | $800 | $700 |
+|---|---|---|
+| Half now, cash or check | $388, then $387 | $338, then $337 |
+| Half now, Venmo | $400, then $400 | $350, then $350 |
+| All today, cash or check | $750 | $650 |
+| All today, Venmo | $775 | $675 |
+
+Another price? Type it into **Make an agreement** and it does the math.
+
+Fill it in from the wipe-off page, then turn it to them.
+> Here's the agreement. The front is the price and the short version. The back is all the rules, and the back is what counts. Take your time.
+
+**English isn't their first language?** Go slow, and offer this:
+> Do you want somebody in your family to read it with you? I can wait, or I can come back tomorrow.
+
+They put their initials next to the plan or cross it off. They sign, **then you sign last.** Do both copies, one for each of you.
 
 ## 8. Half to start
-> So it's [first half] to start. Do you want to do cash, a check, or Venmo?
+> So it's [first half] to start. A check goes to Sean Joudrie, and I start once it clears.
 
-Give them a receipt right there. Then pick the photo day:
+Give them a receipt right there.
+
+**They paid for photos?** Pick the day:
 > When can I come take the photos? Mornings are best, and it takes about an hour.
 
-Before you leave:
+**Just the website?**
+> Can you email me five or ten good photos? If you don't have any, I can come take them for $100.
+
+**Before you leave, ask about the web address.** It holds things up the most.
+> Do you have a web address now? Can you log in to it for me? If you don't have one, we'll buy one together on your card, in your name.
+
 > Thank you, really. I'll text you when I start, and you'll see a first look before anything goes live.
 
-## They want to think about it
-> Of course. I'll leave you my number. Can I stop back on [day]?
+The rest of the list is in **When they say yes**, part 2. Then put them on the board as **Half paid**.
 
-Leave a price card, and send them the picture of the page you filled in together. It's hard to forget something you drew yourself.
+## They want to think about it
+> Of course. What's the part you're not sure about?
+
+> Here's a card with the prices and my number. What's a good cell for you? I'll text you the picture of your page. I'll stop by [day], and if it's a no, just tell me no.
+
+It's hard to forget something you drew yourself.
 
 ## On FaceTime
 Same thing, with the screen version of the binder. Share your screen, and let them say "stop" or "next."

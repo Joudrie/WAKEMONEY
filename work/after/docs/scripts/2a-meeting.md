@@ -55,7 +55,7 @@ The $1,000 to $5,000 is for a simple restaurant website from a freelancer, [from
 
 If it's the price, go in this order:
 1. **Throw something in.** Pick two or three that fit them from **What to throw in**.
-> Tell you what. I'll also [make you a sign with a scan code for the counter] and [write a few words about you for the front page], no charge.
+> Tell you what. I'll also [make you a sign with a scan code for the counter, and you just print it] and [write a few words about you for the front page], no charge.
 2. **Just the website.**
 > If you've got good photos already, just the website is $700.
 3. **Split it up.**

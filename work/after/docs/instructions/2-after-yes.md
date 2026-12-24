@@ -21,8 +21,8 @@ Don't put client websites on GitHub's free hosting. [GitHub doesn't allow it](ht
 ## 1. Get it signed and take half
 Tap **Documents**, then **Make an agreement**. Fill it in once and pick how they sign:
 - **In person:** they sign on your phone with a finger, or you print it. Save it as a PDF and email them a copy.
-- **On the phone:** copy it, then email it to them. They write back the last sentence on it, the one that starts with "I agree," and their full name. That sentence has the price **and** the plan in it. You write back "Agreed. Sean Joudrie." [That counts in Massachusetts](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter110G/Section7). Take a picture of the whole chat.
-> Hey [owner's name], I just emailed you our agreement. It's [price] total, [due today] today. If it looks right, can you text back the last sentence on it, the one that starts with "I agree," and your full name?
+- **On the phone:** copy it, then email it to them. They write back the last line on it, the one that starts with "I agree," and their full name. That line has the price **and** the plan in it. You write back "Agreed. Sean Joudrie." [That counts in Massachusetts](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter110G/Section7). Take a picture of the whole chat.
+> Hey [owner's name], I just emailed you our agreement. It's [price] total, [due today] today. If it looks right, can you text back the last line on it, the one that starts with "I agree," and your full name?
 - **A bigger job:** save the PDF and send it with [SignWell](https://www.signwell.com/pricing/). It's free for three a month and keeps a record of who signed and when.
 
 **Somebody besides the owner is signing?** Text the owner first, and wait for the answer. Then put the signer's name and job in the **Owner** box.
@@ -102,7 +102,7 @@ In **Make an agreement**, put the price you said out loud in the box called **Pr
 
 **Their customers paying them**
 - The Order, Book or Pay button opens their own Toast, Square or booking page. The money goes straight to them
-- They have none? They open a free Square account in their name
+- They have none? They open a free Square account in their name. Setting it up with them isn't in the $800, so agree on a price for that first
 
 If somebody asks us to build our own checkout, say no.
 
