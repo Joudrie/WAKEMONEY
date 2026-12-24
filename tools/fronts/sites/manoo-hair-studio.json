@@ -6,10 +6,11 @@
   "moving": 1
  },
  "name": "Manoo Hair Studio",
- "at": "4 Railroad Ave, Suite 209",
+ "at": "4 Railroad Ave",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
+ "spot": "Suite 209",
  "phone": "(857) 417-4724",
  "hours": {
   "tue": ["9:30-14:45"],
@@ -76,7 +77,7 @@
  "about": {
   "text": [
    "Knotless braids, cornrows, sisterlocks, a silk press, a short cut or a whole new color. Pick one, or send a picture of what you want.",
-   "Book your own time on Booksy. The studio is in Suite 209 at 4 Railroad Ave."
+   "Book your own time on Booksy. The studio is in Suite 209 at 4 Railroad Ave."
   ],
   "photo": "card"
  },

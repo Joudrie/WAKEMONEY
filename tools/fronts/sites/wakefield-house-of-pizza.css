@@ -1,2 +1,4 @@
 /* the hidden word Small or Large stays inside its price */
 .i-price{position:relative}.i-price .sr{left:0}
+/* on a phone the black bar lay over the last line about allergies */
+@media(max-width:899px){.p-list>header:has(.say)+.list .jump{margin-top:0}}

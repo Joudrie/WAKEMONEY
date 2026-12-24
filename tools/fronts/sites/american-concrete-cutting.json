@@ -45,7 +45,7 @@
     { "name": "Slab sawing", "note": "Floors, garages and driveways", "guess": 1 },
     { "name": "Wall sawing", "guess": 1 },
     { "name": "Core drilling", "note": "Round holes for pipes, vents and wires", "guess": 1 },
-    { "name": "Openings", "note": "For doors and windows", "guess": 1 }
+    { "name": "Door & window openings", "guess": 1 }
    ]
   }
  ],

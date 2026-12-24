@@ -47,9 +47,9 @@
   {
    "name": "",
    "items": [
-    { "name": "Rooms", "note": "One, or the whole house" },
+    { "name": "Room painting", "note": "One, or the whole house" },
     { "name": "Kids’ murals", "note": "Mountains, soccer, stripes" },
-    { "name": "Small businesses", "note": "Studios and offices", "photo": "studio" },
+    { "name": "Studios and offices", "photo": "studio" },
     { "name": "Doors and trim", "photo": "entry" },
     { "name": "Kitchen cabinets" },
     { "name": "Wallpaper removal and patching" },

@@ -33,6 +33,7 @@
   "photo": "front",
   "parts": ["do", ["list", { "head": ["What we do"] }], "photos", "about", "hours", ["note", { "line": "Ready for a change?" }]]
  },
+ "book": { "what": ["Haircut", "Color", "Perm", "Updo"] },
  "first": "book",
  "second": "call",
  "do": ["prices", "photos", "meet-the-stylists", "weddings-prom", "gift-cards", "directions"],

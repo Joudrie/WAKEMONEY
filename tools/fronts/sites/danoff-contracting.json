@@ -15,10 +15,6 @@
   "second": "#1d2a5e"
  },
  "what": "Home remodeling",
- "logo": {
-  "file": "logo",
-  "pale": 1
- },
  "piece": {
   "use": "house",
   "hint": "Spin it",
@@ -51,7 +47,7 @@
     { "name": "Additions & decks", "guess": 1 },
     { "name": "Tile & drywall", "guess": 1 },
     { "name": "Doors & windows", "guess": 1 },
-    { "name": "Paint", "guess": 1 }
+    { "name": "Painting", "guess": 1 }
    ]
   }
  ],

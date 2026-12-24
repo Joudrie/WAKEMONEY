@@ -1,2 +1,2 @@
 /* the small boot goes to the left, off the words on the window */
-.hero .piece.piece.piece.small{right:auto;left:20px}
+[data-style] .hero .piece.piece.piece.piece.small{right:auto;left:20px}

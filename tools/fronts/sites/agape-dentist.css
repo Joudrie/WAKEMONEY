@@ -1,0 +1,2 @@
+/* the wide logo in the bar of the other pages, as wide as the picture the style loads for it */
+@media(min-width:900px){[data-style=classic] .top .name .logo-box{--lh:48px}}

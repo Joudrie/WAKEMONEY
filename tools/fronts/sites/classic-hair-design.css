@@ -2,3 +2,5 @@
 @media(min-width:900px){[data-style=warm] .hero .piece.piece.piece.small{left:auto;right:12px}}
 /* the photos page already has this headline on top */
 [data-part=title]~.p-photos>header{display:none}
+/* small phones: the big phone number fits, and Book in the footer is wide enough to tap */
+.f-nav a{min-width:48px}@media(max-width:374px){.v-find .v-tel .tel{font-size:min(1.9rem,8.6vw)}}

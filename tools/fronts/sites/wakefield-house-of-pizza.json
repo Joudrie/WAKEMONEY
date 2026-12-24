@@ -124,7 +124,7 @@
     { "name": "Spaghetti with meat sauce", "price": "$12.75" },
     { "name": "Spaghetti with meatballs, sausage or eggplant", "price": "$16.25" },
     { "name": "Spaghetti with veal or chicken cutlet", "price": "$16.25" },
-    { "name": "Any of those, parm style", "price": "$20.50" }
+    { "name": "Spaghetti, parm style", "price": "$20.50", "note": "With any of the above" }
    ]
   },
   {
@@ -152,8 +152,7 @@
   "text": [
    "Family owned for more than 50 years, at 43 Tuttle St in Wakefield. We make our own dough here every day.",
    "There are 19 kinds of subs too, with calzones, spaghetti dinners and salads. Try your sub toasted."
-  ],
-  "photo": "about"
+  ]
  },
  "pages": [
   {

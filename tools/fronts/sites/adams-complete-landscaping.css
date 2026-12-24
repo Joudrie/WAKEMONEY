@@ -1,2 +1,2 @@
-/* photo: next to the logo the long name was three lines and got cut off on the other pages */
-@media(max-width:899px){.page .top .name{font-size:1rem;line-height:1.1}}
+/* photo: next to the logo the long name was three lines and got cut off on the other pages, and on a small laptop it pushed the phone number off */
+.page .top .name{font-size:1rem;line-height:1.1}@media(min-width:1200px){.page .top .name{font-size:1.5rem}}

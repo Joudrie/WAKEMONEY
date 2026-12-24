@@ -24,6 +24,7 @@
   "say": "Cuts, color and keratin for the whole family, on General Way in Reading.",
   "parts": ["do", ["list", { "head": ["What we do"] }], "about", "hours", ["note", { "line": "Take a seat" }]]
  },
+ "book": { "what": ["Haircut", "Color", "Keratin", "Something else"] },
  "first": "book",
  "second": "call",
  "do": ["show-us", "photos", "prices", "gift-cards", "reviews", "directions"],

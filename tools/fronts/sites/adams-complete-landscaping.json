@@ -70,7 +70,7 @@
   }
  ],
  "photos": [
-  { "file": "adams", "alt": "The orange chipper and the black Adam’s dump truck, seen from up in the bucket", "focus": "50% 25%" },
+  { "file": "adams", "alt": "The black Adam’s dump truck, seen from up in the bucket", "focus": "50% 55%" },
   { "file": "steps", "alt": "New granite steps next to a stone wall" },
   { "file": "logs", "alt": "Huge logs from a tree that just came down" },
   { "file": "walk", "alt": "A paver walk with a dark border" },
@@ -102,10 +102,10 @@
  },
  "pages": [
   { "id": "photos", "nav": "Photos", "head": ["Jobs we’ve done"], "parts": [["beforeafter", {  }], ["photos", { "head": ["More jobs"] }], ["note", { "line": "Tree, stone or yard?" }]] },
-  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {  }], ["note", { "line": "Tree, stone or yard?" }]] },
-  { "id": "quote", "nav": "Estimate", "head": ["Tell us what it needs"], "say": "A few words and a photo is plenty.", "parts": [["quote", {  }]] },
+  { "id": "services", "nav": "Services", "head": ["What we do"], "photo": "logs", "parts": [["list", {  }], ["note", { "line": "Tree, stone or yard?" }]] },
+  { "id": "quote", "nav": "Estimate", "head": ["Tell us what it needs"], "photo": "edge", "say": "A few words and a photo is plenty.", "parts": [["quote", {  }]] },
   { "id": "about", "nav": "About", "head": ["Trees and stone"], "parts": [["about", {  }], ["note", { "line": "Tree, stone or yard?" }]] },
-  { "id": "contact", "nav": "Contact", "head": ["Where we work"], "parts": [["area", {  }]] }
+  { "id": "contact", "nav": "Contact", "head": ["Where we work"], "photo": "drive1", "parts": [["area", {  }]] }
  ],
  "notes": {
   "beats": [

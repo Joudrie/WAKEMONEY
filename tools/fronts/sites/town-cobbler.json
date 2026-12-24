@@ -9,8 +9,8 @@
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
+ "spot": "Open Tuesday to Saturday",
  "phone": "(781) 245-8937",
- "hoursNote": "Open Tuesday to Saturday.",
  "colors": { "main": "#3a1d0c", "second": "#f7b733" },
  "piece": { "use": "boot", "hint": "New color" },
  "home": {
@@ -53,7 +53,7 @@
   { "file": "before", "alt": "Black boots with worn-out soles", "say": "Before" },
   { "file": "after", "alt": "The same boots with fresh soles and a shine", "say": "After" },
   { "file": "soles", "alt": "The old soles, off for good", "say": "The old soles" },
-  { "file": "front", "alt": "The Town Cobbler sign and shop window on Albion Street" }
+  { "file": "front", "alt": "The Town Cobbler sign and shop window on Albion Street", "focus": "20% 14%" }
  ],
  "about": {
   "text": [

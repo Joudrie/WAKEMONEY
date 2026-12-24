@@ -52,8 +52,8 @@
  ],
  "photos": [
   { "file": "room", "alt": "The whole Planet X course glowing under black light, with painted space walls and neon lanes" },
-  { "file": "sun", "alt": "A painted solar system glowing over the course" },
-  { "file": "desert", "alt": "An astronaut swinging a golf club, painted on a glowing wall", "focus": "100% 60%" },
+  { "file": "sun", "alt": "A painted solar system glowing over the course", "focus": "50% 4%" },
+  { "file": "golfer", "alt": "An astronaut swinging a golf club, painted on a glowing wall", "focus": "62% 60%" },
   { "file": "cave", "alt": "A yellow slot machine hole, a purple car and an astronaut painted on the wall" },
   { "file": "putters", "alt": "Putters on the rack, next to an orange lane" }
  ],
@@ -62,7 +62,7 @@
    "Planet X is 18 holes of mini golf under black light, inside Square One Mall. Admission covers three rounds, so whoever loses the first one gets two more chances.",
    "Four big space scenes are painted on the walls. Look closely at the astronauts. They’re playing golf too."
   ],
-  "photo": "desert"
+  "photo": "golfer"
  },
  "pages": [
   { "id": "services", "nav": "What you get", "head": ["What you get"], "parts": [["list", {}], ["note", { "line": "Got a birthday coming up?" }]] },

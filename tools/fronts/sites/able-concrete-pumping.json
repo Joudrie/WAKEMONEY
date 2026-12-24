@@ -44,7 +44,7 @@
    "items": [
     { "name": "Foundations", "guess": 1 },
     { "name": "Floors & slabs", "guess": 1 },
-    { "name": "Walls", "guess": 1 },
+    { "name": "Concrete walls", "guess": 1 },
     { "name": "Patios & pool decks", "note": "Around back, over the house", "guess": 1 },
     { "name": "Upper floors", "guess": 1 },
     { "name": "Hard to reach spots", "guess": 1 }

@@ -1,2 +1,2 @@
-/* their logo is nearly square, so it may be taller */
-.lh-bar .lh-pic{height:66px}@media(min-width:900px){.lh-bar .lh-pic{height:76px}}
+/* their logo is nearly square: without a height it filled half the first screen */
+.lh-bar .lh-pic.lh-pic.lh-pic{width:auto;height:72px}@media(min-width:900px){.lh-bar .lh-pic.lh-pic.lh-pic{height:84px}}

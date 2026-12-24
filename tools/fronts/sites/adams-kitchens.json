@@ -24,7 +24,7 @@
   "photo": "doors",
   "parts": [
    "do",
-   ["photos", { "head": ["Look around"], "only": ["modern", "bath", "granite", "faucet", "glass"] }],
+   ["photos", { "head": ["Look around"], "only": ["modern", "bath", "granite", "glass"] }],
    ["facts", { "head": ["Six steps", "to a new kitchen"], "steps": 1, "items": [
     { "name": "A quick conversation", "say": "Your goals, your budget and when you want it." },
     { "name": "We come to your home", "say": "We look at the room and talk it through." },
@@ -35,7 +35,7 @@
    ] }],
    ["list", { "head": ["What we do"] }],
    ["about", { "head": ["In Stoneham", "since 1970"] }],
-   ["hours", { "head": ["Come see", "the doors"] }],
+   ["hours", { "head": ["Come see", "the doors"], "photo": "faucet" }],
    ["note", { "line": "Ready when you are" }]
   ]
  },

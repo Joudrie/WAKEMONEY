@@ -34,6 +34,7 @@
   "say": "Facials, peels, lashes and brows on Albion Street in Wakefield.",
   "parts": ["do", "list", "about", "hours", ["note", { "line": "Treat yourself" }]]
  },
+ "ok": { "40": "the times are on the price list in our facts, art.mjs", "50": "the times are on the price list in our facts, art.mjs", "60": "the times are on the price list in our facts, art.mjs", "90": "the times are on the price list in our facts, art.mjs" },
  "first": "book",
  "second": "call",
  "do": ["which-facial", "free-skin-analysis", "before-after", "gift-cards", "reviews", "directions"],

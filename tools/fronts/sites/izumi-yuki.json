@@ -37,6 +37,8 @@
   "photo": "lotus",
   "parts": ["do", ["list", { "head": ["What we do"] }], "about", ["hours", { "photo": "desk" }], ["note", { "line": "Where does it hurt?" }]]
  },
+ "ok": { "80": "the Signature Combo is 80 to 90 minutes in our facts, art.mjs", "90": "the same line" },
+ "book": { "what": ["Deep tissue massage", "Shiatsu", "Reflexology", "Something else"] },
  "first": "book",
  "second": "call",
  "do": ["prices", "which-massage", "first-visit", "photos", "gift-cards", "directions"],

@@ -59,8 +59,7 @@
   "text": [
    "Look for the pink house at 68 Albion St. It’s a small shop with packed racks, and we have wigs, scarves and jewelry too.",
    "For a bra that fits, get measured and helped one to one, with no rush."
-  ],
-  "photo": "sign"
+  ]
  },
  "pages": [
   { "id": "services", "nav": "In store", "head": ["What we carry"], "parts": [["list", {}], ["note", { "line": "Need a dress?" }]] },

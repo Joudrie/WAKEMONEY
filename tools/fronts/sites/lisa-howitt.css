@@ -1,0 +1,2 @@
+/* two long buttons beside “Thinking of selling?” don’t fit next to each other on a small computer */
+@media(min-width:900px) and (max-width:1150px){.p-note .row{max-width:380px;flex-wrap:wrap}}

@@ -1,2 +1,0 @@
-/* clean, a form without photos: the button is as wide as the field */
-.hero .quote:not(:has(.q-pics)) .btn.main{grid-column:1/-1}

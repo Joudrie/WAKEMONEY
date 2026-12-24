@@ -62,7 +62,7 @@
   { "file": "boards", "alt": "Wooden boards with lettering burned in" },
   { "file": "shells", "alt": "Hand painted clam shells" },
   { "file": "potholders", "alt": "Pink and blue potholders covered in flip-flops" },
-  { "file": "front", "alt": "The little pink shop on Main Street, with the Fringe sign over the window" }
+  { "file": "front", "alt": "The little pink shop on Main Street, with the Fringe sign over the window", "focus": "50% 42%" }
  ],
  "about": {
   "text": [

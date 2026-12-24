@@ -19,7 +19,6 @@
   "thu": []
  },
  "colors": { "main": "#3b1d10", "second": "#f4b92f" },
- "logo": { "big": "card", "file": "logo", "plate": 0 },
  "piece": { "use": "pins", "hint": "Tap to bowl" },
  "home": {
   "say": "Candlepin on Water Street in Wakefield since the 1950s. Bring cash.",

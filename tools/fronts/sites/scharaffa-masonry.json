@@ -49,11 +49,11 @@
   {
    "name": "",
    "items": [
-    { "name": "Walls & pillars" },
+    { "name": "Stone walls & pillars" },
     { "name": "Fireplaces & chimneys" },
     { "name": "Patios & fire pits", "photo": "patio" },
     { "name": "Walkways" },
-    { "name": "Stairs" },
+    { "name": "Stone steps" },
     { "name": "Driveways", "photo": "drive" },
     { "name": "Stone & brick veneer", "photo": "veneer" },
     { "name": "Repointing", "note": "Brick and stone" }

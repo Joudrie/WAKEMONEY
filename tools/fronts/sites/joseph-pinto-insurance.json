@@ -35,11 +35,11 @@
   "meet-the-team": { "label": "Meet the team", "icon": "users", "soon": "A photo and a few words about each person will go here." }
  },
  "list": [
-  { "name": "Insurance", "items": [{ "name": "Car insurance" }, { "name": "Home insurance" }, { "name": "Business insurance" }] },
+  { "name": "", "items": [{ "name": "Car insurance" }, { "name": "Home insurance" }, { "name": "Business insurance" }] },
   {
    "name": "Have this ready for a quote",
    "items": [
-    { "name": "Your current policy", "note": "So you can compare the two side by side", "guess": 1 },
+    { "name": "Your current policy", "guess": 1 },
     { "name": "Your car’s details", "note": "Year, model and the VIN on the dash", "guess": 1 },
     { "name": "Everyone’s license numbers", "note": "For all the drivers in the house", "guess": 1 },
     { "name": "Your home’s details", "note": "The address, and how old the roof is", "guess": 1 }

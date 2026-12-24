@@ -68,7 +68,7 @@
  },
  "pages": [
   { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Not sure if it can wait? Call and ask.", "act": "call" }]] },
-  { "id": "photos", "nav": "The clinic", "head": ["Down the", "driveway"], "parts": [["photos", { "only": ["clinic", "sign", "donkey"] }], ["about", {}]] },
+  { "id": "photos", "nav": "The clinic", "head": ["Down the", "driveway"], "parts": [["photos", { "only": ["clinic", "sign", "donkey"] }], ["about", { "head": ["The little white clinic"] }]] },
   { "id": "contact", "nav": "Find us", "head": ["Hours and", "directions"], "parts": [["hours", {}]] }
  ],
  "ok": { "1950": "started 1950, on MapQuest and Superpages (76 years in business)" },

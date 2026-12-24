@@ -83,7 +83,7 @@
   { "id": "photos", "nav": "Homes", "head": ["Homes that sold", "in Melrose"], "say": "Lisa had the listing on each of these, some of them together with teammates.", "parts": [["photos", {}], ["note", { "line": "Yours could be next." }]] },
   { "id": "services", "nav": "My help", "head": ["How I can help"], "photo": "tudor", "parts": [["list", {}], ["note", { "line": "Not sure where to start? Call me.", "act": "call" }]] },
   { "id": "quote", "nav": "Selling", "head": ["What’s my", "home worth?"], "photo": "porch", "say": "Tell me the address and I’ll call you back.", "parts": [["quote", {}]] },
-  { "id": "contact", "nav": "Reach me", "head": ["Reach me"], "photo": "columns", "say": "Call, email, or come by the office.", "parts": [["find", { "photo": "stone" }], ["about", { "head": ["Who you’d work with"] }]] }
+  { "id": "contact", "nav": "Contact", "head": ["Reach me"], "photo": "columns", "say": "Call, email, or come by the office.", "parts": [["find", { "photo": "stone" }], ["about", { "head": ["Who you’d work with"] }]] }
  ],
  "ok": { "Accredited": "Accredited Staging Professional, on the Compass profile", "30": "over 30 years in real estate, on the Compass profile" },
  "notes": { "src": "The photos are from homes on your own Compass page, without the addresses." }
