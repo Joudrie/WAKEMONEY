@@ -1,0 +1,35 @@
+# Ten more towns
+
+Winchester, Burlington, Andover, North Andover, Methuen, Dracut, Billerica, Waltham, Lexington and Tewksbury, all in Massachusetts.
+
+Each town has its own folder. `town.json` is every place, scored. `fixes.json` is what we found when we looked up the best ones one by one. `towns.json` is each town's busy streets and the letters its IDs start with.
+
+Green is 70% or more. "Ready to call" means open, no good website, and the phone checked out. "Second look" is how many of those a second person tried to prove wrong and couldn't.
+
+| Town | Places | Green | Looked up | Ready to call | Second look |
+|---|---|---|---|---|---|
+| Winchester | 1,607 | 13 | 0 | 0 | 0 |
+| Burlington | not yet | | | | |
+| Andover | not yet | | | | |
+| North Andover | not yet | | | | |
+| Methuen | not yet | | | | |
+| Dracut | not yet | | | | |
+| Billerica | not yet | | | | |
+| Waltham | not yet | | | | |
+| Lexington | not yet | | | | |
+| Tewksbury | not yet | | | | |
+| **All** | **1,607** | **13** | **0** | **0** | **0** |
+
+## The five best in each town
+
+Best first, only from the ones we looked up.
+
+**Winchester:** not looked up yet
+
+## To put these on the site
+
+1. Add the lines of `towns.json` to the end of the towns list, in this order, so no ID changes. The IDs use the `code` in each line, because Winchester and North Andover would clash with other towns.
+2. For each one: `node tools/columns.mjs add work/towns2/<dir>/town.json`. It scores them again.
+3. In `fixes.json`, `website_state` is what chat 2 calls `site`: none, page (only a Facebook or booking page), down, old, fine, uc (being built), ask (could not open it). `looks` is 2 when it had a second look.
+
+Addresses that only come from loan or nonprofit records are left out, because they are often somebody's house. So are personal emails.
