@@ -1,10 +1,23 @@
 # Chat 5 status: templates
-## Decided
-- Built to chat 1's format (`tools/maker/SITE.md` on its branch): same `site.json`, same names for sections, buttons and styles. A style folder or a section from `tools/templates/engine/` can go straight into the maker.
-- Five styles: classic (brass plate), clean (the booking tool is the first screen), bold (side of a truck), warm (a drawn shopfront), photo (a wall of pictures with the facts in it).
-- Each trade has its own pattern (`engine/motifs.mjs`) and its own colors, so two trades in one style don't look the same.
-- Samples hold no made-up reviews: the review spot says what goes there.
 ## Done
-- Base, all sections, patterns, 22 kinds of business, photos for barber and restaurant. Study: food.
-## Left
-- Styles, `styles.jpg`, the other samples, the moving piece, the picker, checks, README, study.md.
+- **Study:** 158 real sites, nine groups, `work/templates/study.md`. What Sean's Codex is good for: `work/templates/codex.md`.
+- **Five styles, frozen Dec 24, 2026:** classic (brass plate), clean (book or order on the first screen), bold (side of a truck), warm (a drawn shopfront), photo (a wall of pictures with the facts in it). Only real bugs get fixed now.
+- **22 kinds of business** in all five styles from one settings file each. Changing the style is one word.
+- **Eight named color sets:** navy, brick, forest, teal, plum, rose, sun, charcoal (`engine/colors.json`).
+- **Own logo, six quick buttons, and a small moving piece** in the corner of the photo (56 to pick from, off by default).
+- **The flip-through page:** `docs/templates/index.html`.
+- **Checks:** `check.js` (every page, phone and computer), `do.test.js` (everything you can tap), `yesno.sh` (everything off, almost nothing known, a long name).
+- Pictures: `work/templates/styles.jpg`, `colors.jpg`, `kinds.jpg`.
+## Decided
+- Built to chat 1's `site.json`. Chat 1's engine in `tools/maker/engine` runs these styles; class names stay as they are.
+- Samples hold no made-up reviews: the review spot says what goes there.
+- Prices, promises and rules in the samples are made up or from memory. They come out before a real customer gets the site.
+## Ideas for later
+- Clean: a name box in the phone's booking picker.
+- Very wide logos (over 5 to 1) come out under 44px high on a phone.
+- Warm: a work van as the drawing for trades. With yellow as the main color its price board turns olive.
+- Photo: with only 3 or 4 photos the same ones come back. "From" prices sit tight on a phone.
+- Classic: a bigger photo on phones when there's a logo.
+- Pick the corner of the moving piece per photo.
+- Real pairs for before and after; the samples use a faded copy and say so.
+- Nobody has tried it on a real phone yet.
