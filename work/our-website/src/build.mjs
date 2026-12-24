@@ -1,12 +1,13 @@
 // node build.mjs   writes the whole site into ../site (the samples come from samples.mjs)
 import fs from 'fs'; import * as T from './words.mjs';
 const D = p => new URL(p, import.meta.url), O = p => D('../site/' + p), { NAV, HOW, GET, PRICE, PLANS, EXTRAS, FAQ, ABOUT, NOTE, REVIEWS, KINDS, STYLES, HERO, ME, CALL, say } = T, URL0 = 'https://joudrie.github.io/';
+const logo = fs.readFileSync(D('logo.svg'), 'utf8').trim(); // chat 9's logo 1, in whatever color the bar's words are
 const map = (a, f) => a.map(f).join(''), css = fs.readFileSync(D('site.css'), 'utf8').replace(/\n/g, ''), kindOf = Object.fromEntries(KINDS.map(k => [k[0], k]));
 const svg = p => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg>`, ic = { text: svg('M3 5h18v12H10l-5 4v-4H3z'), call: svg('M7 3h3l1.500 5-2.300 1.700a13 13 0 0 0 5.100 5.100L16 12.500l5 1.500v3c0 2.200-1.600 4-4 4C10 21 3 14 3 7c0-2.400 1.800-4 4-4z') };
 const sms = `sms:+17812819615?&amp;body=${encodeURIComponent(say(''))}`, text = `<a class="btn text" href="${sms}">${ic.text}<span>Text me</span></a>`, call = s => `<a class="btn call" href="${CALL}">${ic.call}<span>${s}</span></a>`, act = `<div class="act">${text}${call(ME.phone)}</div>`;
 const page = (file, up, { title, desc, cls, body, js = '', head = '', index = 1, mark }) => { fs.mkdirSync(O(file).pathname.replace(/[^/]+$/, ''), { recursive: true });
   const url = URL0 + file.replace(/index\.html$/, ''), nav = `<nav aria-label="Pages">${map(NAV, ([t, h]) => `<a href="${up}${h.replace(/^\.\//, up ? '' : './')}"${t == mark ? ' aria-current="page"' : ''}>${t}</a>`)}</nav>`;
-  const top = `<header><a class="me" href="${up || './'}">Sean Joudrie</a>${nav}<a class="tel" href="${CALL}">${ME.phone}</a><button class="menu" aria-expanded="false">Menu</button></header>`;
+  const top = `<header><a class="me" href="${up || './'}" aria-label="Sites by Sean Joudrie, front page">${logo}</a>${nav}<a class="tel" href="${CALL}">${ME.phone}</a><button class="menu" aria-expanded="false">Menu</button></header>`;
   fs.writeFileSync(O(file), `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${title}</title><meta name="description" content="${desc}">${index ? `<link rel="canonical" href="${url}">` : '<meta name="robots" content="noindex">'}

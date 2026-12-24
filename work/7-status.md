@@ -7,8 +7,8 @@
 - `our-website/PUT-ONLINE.md`: what to copy and how to undo it.
 - Tests in `our-website/src/test.mjs`: every button, long and short names, links, old `?for=&kind=` links, five screen widths, slow phone.
 ## Left
-- The command chat puts the samples update online.
-- Sean's changes. The logo, once Sean picks one (chat 9 has three in `work/binder/logos/`): top left on every page, the small icon and the preview picture.
+- **One more push, then the command chat puts it online once:** the logo is in, the last samples swap waits for chat 5 to finish round two (last used: 5698c16).
+- Sean's changes. Logo 1 (the sign) is at the top of every page, in `our-website/src/logo.svg`, unless Sean picks another.
 - Chat 5 isn't finished with round two. Copy the samples again when it is.
 - Sean's photo, whenever it comes.
 - Not tested on a real iPhone, only Chrome set to phone size.
