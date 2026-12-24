@@ -2,6 +2,31 @@
 Newest first. Sean decided these in the command chat.
 
 ## Dec 24, 2026
+**Extras and plans (chats 1 and 4).** Sean said yes to these. They replace the old list of extras.
+
+| What | One location | More than one |
+|---|---|---|
+| Website | ask $800, aim for $700 | $1,000 |
+| Fix-it plan | $5 a month or $50 a year | $70 a year |
+| Year-round plan: fix-it and 4 seasonal looks | $100 a year | $140 a year |
+| One seasonal look: colors, banner, sale | $25 | $35 |
+| New section or page | $75 | $100 |
+| Photo shoot with a website | $100 | $150 |
+| Their photos turned into an animation | $100 | $100 |
+| Post plan: a month of what to post, they make it | $40 | $40 |
+| Google listing set up or fixed | $50 | $50 each |
+
+- Free with a website: a Facebook page we set up and hand over.
+- Packages: just the website $700, website and photos $800, everything $950.
+- **The goal is a plan on every single website.** It goes on every agreement and Sean brings it up every time. 100 websites on $5 a month is $500 a month. After the first year it may go to $5.99, with a heads up first.
+- **Referral:** when a friend they sent pays for a website, they get a free year of the fix-it plan.
+- The lower price for one location is real, because bigger places really pay the higher one. Never call it a discount if that stops being true.
+- Second half not paid 30 days after it's live: the website comes down.
+- Cut: our own Instagram, making content, posting for people, ads, logos.
+
+**Chat 4:** put this in the plans page, the scripts, the meeting sheet, the agreement and the reminders.
+**Chat 1:** the question sheet offers these as yes or no, with the plan already picked. Build the seasonal looks so one switch changes a whole site and puts it back after.
+
 **Everybody: prices.** Every website is the same price now: ask $800, aim for $700. Custom things cost extra for the first couple, then throw in a bunch of small ones for free. The point is to make the sale. The lowest Sean will go is in the memories. Never write it in this repo or on any page, because owners can open both. The other prices (upkeep, photos, holiday looks) stay as they are.
 
 **Chat 2, call list:** first calls are Tuesday, January 5, 2027. Woburn is Sean's. Make one call plan, for Sean, 20 a day starting that day, and skip Saturdays. No list for Cam yet. Cam lives on the South Shore and hasn't started, so that's Cam's area later.
