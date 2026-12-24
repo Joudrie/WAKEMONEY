@@ -1,20 +1,51 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#ffffff">
 <title>WAKEMONEY</title>
-<style>:root{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}body{margin:0;font:14px/1.4 Arial,Helvetica,sans-serif}#msg{padding:16px}</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2315121c'/%3E%3Cpath d='M6 12h20v14H6z' fill='%2319b36b'/%3E%3Cpath d='M6 17h20v9H6z' fill='%23ffd02e'/%3E%3Cpath d='M6 22h20v4H6z' fill='%23b69bff'/%3E%3C/svg%3E">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('wm-theme')=='dark'?'dark':'light';if(localStorage.getItem('wm-start')||localStorage.getItem('wm-log')||localStorage.getItem('wm-calls'))document.documentElement.dataset.old=1}catch(e){document.documentElement.dataset.theme='light'}window.WMV={"app.js":"ed5f370f","app.css":"b760de3a","core.json":"22ad4899","leads.json":"0a3e1c54","names.json":"07bc0dcc","map.json":"9504f3c6","towns/amesbury.json":"828d3e33","towns/beverly.json":"b5a95307","towns/danvers.json":"e326a54d","towns/georgetown.json":"33088d0b","towns/gloucester.json":"edc6ae6c","towns/hudson-nh.json":"2a524e44","towns/ipswich.json":"0b6d311e","towns/lynn.json":"b83864aa","towns/lynnfield.json":"aa5b898f","towns/malden.json":"55d0581d","towns/marblehead.json":"fa07c542","towns/medford.json":"4485b408","towns/melrose.json":"c18629ba","towns/middleton.json":"81f9a8de","towns/newburyport.json":"a4e2b56b","towns/north-reading.json":"41bc968b","towns/peabody.json":"b9d8267e","towns/pelham-nh.json":"eb100ec7","towns/reading.json":"5b647399","towns/rowley.json":"ecaad386","towns/salem-nh.json":"fe2897c1","towns/salem.json":"2e8050cd","towns/salisbury.json":"a60d4768","towns/saugus.json":"a0c946ec","towns/small-towns.json":"2be1c8be","towns/stoneham.json":"06c7e4c3","towns/swampscott.json":"076037db","towns/wakefield.json":"8af62ad8","towns/windham-nh.json":"2020bc57","towns/woburn.json":"4c15e6f0"};if(location.hash.length>1)document.documentElement.dataset.in=1</script>
+<style>@font-face{font-family:Bric;src:url(team/font.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--pa:#fff;--in:#15121c;--pill:#15121c;--pt:#fff;color-scheme:light}:root[data-theme=dark]{--pa:#1b1823;--in:#f3f0f8;--pill:#f3f0f8;--pt:#15121c;color-scheme:dark}
+*{box-sizing:border-box}html{background:var(--pa);-webkit-tap-highlight-color:transparent}body{margin:0;font-family:Bric,"Trebuchet MS",system-ui,sans-serif;color:var(--in);background:var(--pa)}[hidden]{display:none!important}
+#home{position:relative;display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;background:var(--pa);padding-top:max(16px,env(safe-area-inset-top))}
+html[data-in] #home{display:none}
+#home h1{position:static;width:auto;height:auto;clip-path:none;overflow:visible;margin:6px 24px 16px;font:800 32px/1 Bric,"Trebuchet MS",sans-serif;letter-spacing:-.035em}
+html:not([data-old]) #home h1{display:none}html[data-old] #hstart{display:none}
+#home a{color:#15121c;text-decoration:none;-webkit-user-select:none;user-select:none}
+#hstart{margin:2px 16px 14px;height:62px;border-radius:31px;background:var(--pill);display:flex;justify-content:space-between;align-items:center;padding:0 24px}#home #hstart{color:var(--pt)}#hstart b{font-size:25px;font-weight:800;letter-spacing:-.035em}#hstart span{font-size:16px;font-weight:600}
+.fd{flex:1 0 82px;max-height:140px;margin-bottom:-34px;padding:0 24px 34px;border-radius:34px 34px 0 0;background:var(--f);display:flex;justify-content:space-between;align-items:center}.fd:nth-last-of-type(2){flex-grow:1;max-height:none;padding-bottom:104px;margin:0}
+.fd b{font-size:clamp(33px,10.6vw,42px);font-weight:800;letter-spacing:-.035em;line-height:.95;white-space:nowrap}.fd span{font-size:15.5px;font-weight:600;text-align:right;line-height:1.15;padding-left:10px}
+#hfind{position:sticky;bottom:max(16px,env(safe-area-inset-bottom));margin:-76px 16px 16px;height:60px;border-radius:30px;background:#15121c;display:flex;align-items:center;gap:12px;padding:0 22px;font-size:18px;font-weight:600}#home #hfind{color:#fff}
+#home a:active{filter:brightness(.94)}#home a:focus-visible{outline:4px solid var(--in);outline-offset:-5px}
+#msg{margin:0;position:fixed;left:16px;right:16px;top:16px;z-index:50;padding:14px 18px;border-radius:20px;background:var(--pill);color:var(--pt);font-weight:600;font-size:17px}
+@media(max-height:700px){.fd{flex-basis:68px}.fd b{font-size:32px}#hstart{height:52px;margin-bottom:10px}}
+@media(min-width:1000px){html[data-in] #home,#home{display:flex;position:fixed;left:0;top:0;bottom:0;width:370px;min-height:0;overflow:auto;border-right:1px solid light-dark(#e6e3ec,#332e3f)}.fd b{font-size:36px}.fd span{font-size:14px}#home h1{font-size:28px}#hstart b{font-size:21px}#app{margin-left:370px}}
+</style>
+<link rel="preload" href="team/font.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="team/core.json?22ad4899" as="fetch" crossorigin><link rel="preload" href="team/leads.json?0a3e1c54" as="fetch" crossorigin>
+<link rel="stylesheet" href="team/app.css?b760de3a" media="print" onload="this.media='all'">
+<script defer src="team/app.js?ed5f370f"></script>
 </head><body>
-<p id="msg" role="status">Loading…</p>
-<script type="module">
-const store = { get(n) { try { return localStorage.getItem(n) } catch { return null } }, set(n, v) { try { localStorage.setItem(n, v) } catch {} } };
-document.documentElement.dataset.theme = store.get('wm-theme') == 'dark' ? 'dark' : 'light';
-if (location.hash) history.replaceState(history.state, '', location.pathname);
-const grab = async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw Error(u); return r };
-try {
-  const D = await (await grab('data.json')).json(), [css, html, js] = D.app, one = (d, L) => async i => (await grab(d + encodeURIComponent(L[i]))).blob();
-  const s = document.createElement('style'); s.textContent = css; document.head.append(s); document.body.innerHTML = html;
-  window.WM = { D, store, file: one('files/', D.files), photo: one('photos/', D.photos) };
-  const j = document.createElement('script'); j.textContent = js; document.body.append(j);
-} catch { document.getElementById('msg').textContent = 'The site did not load. Check your signal and reload.' }
-</script></body></html>
+<nav id="home" aria-label="Home">
+<h1>What do you need?</h1>
+<a id="hstart" href="#start"><b>New? Start here</b><span>5 minutes</span></a>
+<a class="fd" style="--f:#19b36b" href="#leads"><b>Leads</b><span id="hl">Who to call</span></a>
+<a class="fd" style="--f:#4db8ff" href="#map"><b>Map</b><span>Who has which town</span></a>
+<a class="fd" style="--f:#ffd02e" href="#prices"><b>Prices</b><span>$800 with photos</span></a>
+<a class="fd" style="--f:#ff8fb8" href="#call"><b>On a call</b><span>What to say</span></a>
+<a class="fd" style="--f:#ff7a45" href="#papers"><b>Papers</b><span>Agreement, receipt</span></a>
+<a class="fd" style="--f:#b69bff" href="#how"><b>How do I...?</b><span>Step by step</span></a>
+<a id="hfind" href="#find"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>Find anything</a>
+</nav>
+<div id="app" hidden><header id="top"><h1 id="tt"></h1><button id="x" aria-label="Back"></button></header>
+<main id="v"></main>
+<div id="e" hidden><nav id="tabs" hidden></nav><div id="bar"><button id="back" hidden></button><h2 id="ttl" hidden></h2><input id="q" type="search" placeholder="Search" aria-label="Search name, type or street"></div>
+<p id="cnt" role="status"></p><div id="tools"></div><div id="sh"></div>
+<table id="list"><thead><tr id="hd"></tr></thead><tbody id="tb"></tbody></table><button id="more">Show 200 more</button>
+<div id="doc"></div>
+<div id="pp"><div id="pf" class="two"></div><div id="pr"><button id="cp">Copy it</button><span id="cs" role="status">Paste it into any Claude chat and fill in the top.</span></div><textarea id="pt" readonly aria-label="Price prompt"></textarea></div>
+<button id="mode" hidden></button></div></div>
+<p id="msg" role="status" hidden></p>
+<script>addEventListener('hashchange',function(){if(!window.WMR&&location.hash.length>1){var m=document.getElementById('msg');m.textContent='Loading…';m.hidden=false}})</script>
+</body></html>
