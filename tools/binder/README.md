@@ -9,6 +9,6 @@ node overview.mjs <build>                           # work/binder/pages.jpg
 node screen.mjs <build>                             # work/binder/screen/
 node screen.test.js <pictures>                      # turns and taps every page on two phones and a computer, and opens it with no signal
 ```
-Copy `one/` from the build folder to `work/binder/`, and join `Binder.pdf` with chat 4's `Agreement.pdf` (`pdfunite`).
+Copy `one/` from the build folder to `work/binder/`, and join `Binder.pdf` with chat 4's `Agreement-large-print.pdf` (`pdfunite`).
 `wire-p.webp`, the outline on page 8, comes from chat 7's `work/our-website/looks/img/`; put it in `<shots>/raw` first. Put a photo of Sean at `<build>/img/sean.jpg` and it goes on the cover.
 The pizza that moves needs `tools/fronts` and `node_modules` with `three` next to chat 5's templates.
