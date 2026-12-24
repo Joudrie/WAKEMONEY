@@ -11,5 +11,52 @@
   "park": "technology way|swampscott rd|jefferson ave park",
   "dir": "salem",
   "code": "Sal"
+ },
+ {
+  "n": "Beverly",
+  "busy": "cabot st|rantoul st|dodge st|hale st|enon st|elliott st|herrick st|park st|essex st|conant st|west st",
+  "park": "cummings ctr|cummings center|dunham rd|dunham ridge|sohier rd|tozer rd|brimbal ave|enon st park",
+  "dir": "beverly",
+  "code": "Bev"
+ },
+ {
+  "n": "Danvers",
+  "busy": "newbury\\ st|andover\\ st|maple\\ st|endicott\\ st|independence\\ way|high\\ st|sylvan\\ st|elm\\ st|conifer\\ hill\\ dr|water\\ st|liberty\\ st|centre\\ st|garden\\ st",
+  "park": "electronics ave|corporate pl|southside rd|liberty tree mall|rosewood dr|prince pl|cherry hill dr|ferncroft rd|constitution ln|conant st",
+  "dir": "danvers",
+  "code": "Dan"
+ },
+ {
+  "n": "North Reading",
+  "busy": "main st|park st|north st|lowell rd|haverhill st|washington st|pluff ave|bow st|central st",
+  "park": "concord st|riverpark dr|river park dr",
+  "dir": "north-reading",
+  "code": "Nor"
+ },
+ {
+  "n": "Middleton",
+  "busy": "main st|village rd|maple st|central st|river st|birch rd",
+  "park": "de bush ave|log bridge rd|sharpners pond rd",
+  "dir": "middleton",
+  "code": "Mid"
+ },
+ {
+  "n": "Marblehead",
+  "busy": "atlantic ave|pleasant st|washington st|bessom st|tioga way|front st|humphrey st|doaks ln|sewall st|widger rd|school st|beacon st",
+  "dir": "marblehead",
+  "code": "Mar"
+ },
+ {
+  "n": "Swampscott",
+  "busy": "paradise rd|humphrey st|nahant rd|essex st|burrill st|monument ave|columbia st|railroad ave|paradise road|new ocean st|salem st|elm pl|forest ave",
+  "dir": "swampscott",
+  "code": "Swa"
+ },
+ {
+  "n": "Pelham NH",
+  "busy": "bridge st|main st|atwood rd|windham rd|marsh rd|mammoth rd|dick tracy dr|nashua rd",
+  "park": "pulpit rock rd|industrial park dr|bridge st park",
+  "dir": "pelham-nh",
+  "code": "Pel"
  }
 ]
