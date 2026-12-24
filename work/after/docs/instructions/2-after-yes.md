@@ -11,7 +11,7 @@ Every text to send after this, ready to copy, is in **Reminders**. **The board**
 You already have what you need to get paid. No Stripe.
 1. **Venmo:** your personal one works if they mark it "goods and services" when they pay. A business profile is free, costs less per payment and is easier for them. Never ask anybody to send it as friends and family.
 2. **PayPal:** practice making one invoice so you know where it is. That's how people pay with a card. Skip the $14.99 a month invoice subscription. **PayPal can hold a new seller's money for [up to 21 days](https://www.paypal.com/us/brc/article/funds-availability),** so don't count on card money this week.
-3. **Cloudflare:** open an account at [cloudflare.com](https://www.cloudflare.com). This is where the websites live. The free plan covers a small business site.
+3. **Cloudflare:** open an account at [cloudflare.com](https://www.cloudflare.com). This is where the websites live, and it's free. One account [holds 100 websites](https://developers.cloudflare.com/pages/platform/limits/), and practice ones count, so delete those when you're done.
 4. **Two-step login:** turn it on for your email, GitHub, Cloudflare, PayPal and Venmo. Those logins are what somebody would try to break into.
 5. **Practice once:** put a sample site online from start to finish, and hand it over, before a real owner is waiting. Ask Claude to walk you through it.
 6. **Google reviews:** set up your free Google profile so the first review has somewhere to go. The steps are in **Where to go next**.
@@ -97,7 +97,7 @@ In **Make an agreement**, put the price you said out loud in the box called **Pr
 
 **Their bills**
 - The web address is on **their** card, in **their** account, with automatic renewal turned on. About $10 to $20 a year
-- Where the site lives is free. It's in your account until they've paid, then in theirs
+- Where the site lives is free. It's in your account until they've paid. After that it stays there if they're on a plan, or moves to theirs if they're not
 - Never put a client's bill on your card, even if they'd pay you back
 
 **Their customers paying them**
@@ -128,7 +128,7 @@ If somebody asks us to build our own checkout, say no.
 
 Paid it all, or got more time? Leave out the last part.
 
-**They picked a plan?** The first payment is due that day too. Tell them the day before, and put it in the plan box on the receipt.
+**They picked a plan?** It starts 30 days from today, and that's when it's paid. Don't collect it now. Tell them the exact day when they've paid in full.
 
 **You two can't meet?** Send the pay link that morning. Then get on the phone, or have them add you as a helper (number 3), and do the same six steps. When they've paid in full, get on the phone once more to hand it over.
 
@@ -147,7 +147,7 @@ It's due the day it's live, unless you agreed on more time. Get it at the table 
 
 **The link is Venmo or PayPal,** and the cash discount comes off if they use it (number 2). On an $800 job, $387 in cash is $412 by link. Paying cash or check? Take the link out and write "cash or check."
 
-> You're live at [address]! The other [half] is due today. You can pay here: [link]. Once that's in, I'll put everything in your name.
+> You're live at [address]! The other [half] is due today. You can pay here: [link]. Once that's in, it's all yours.
 
 **If they haven't paid,** remind them at least twice. You promised that in number 9, so don't skip one. The board tells you when. **Gave them more time or a new day? Put that day on the board,** because the reminders count from it.
 
@@ -183,15 +183,19 @@ Say the $25 covers your time. Don't say it's out of your control, because you're
 ## 7. Hand it over
 **Did somebody send them?** Check the note on the board. If so, open the one who sent them and tap **A friend they sent paid.**
 
-Only after it's paid in full. A check has to clear first. About 20 minutes together.
+Only after it's paid in full. A check has to clear first.
+
+**They have a plan?** Leave the website where it is, in your account. Email them the files in one zip, keep your own copy, and send the first text below. That's it.
+
+**No plan, or they stopped it?** Move it to their own account. About 20 minutes together.
 1. Open a free Cloudflare account with **their** email. They pick the password.
 2. Upload the finished site there. Take their web address off your copy, add it to theirs, and point **www** at the new one. It may be down for a few minutes.
-3. **They have a plan?** Before you leave, have them [add you as a member](https://developers.cloudflare.com/fundamentals/manage-members/manage/) of their Cloudflare account, with your work email. That's how you fix things. Never keep their password.
+3. Never keep their password.
 4. Email them the files in one zip. Keep your own copy, so you can put it back if they ruin it.
 5. Send the one that fits:
 
 **They have a plan**
-> It's all yours! The website, the files, the web address and the account are in your name. You're on [plan], so if anything breaks, just text me.
+> It's all yours! I just emailed you a copy of the files. It stays on my hosting, so if anything breaks I can get right to it. Your [plan] starts [30 days after it went live], and it's [plan price]. Changed your mind? Text me before then and you pay nothing.
 
 **No plan**
 > It's all yours! The website, the files, the web address and the account are in your name. If something I built isn't working right before [7 days after it went live], tell me and I'll fix it. After that a small fix is $25, or it's $50 for the whole year and I fix whatever breaks, no matter who broke it.
@@ -207,12 +211,12 @@ Look up whether they're on a plan.
 
 > Sorry that happened! I still have a copy from the day I gave it to you. I can put that back for $25. Or it's $50 for the year, and this one's covered.
 
-**With no plan, you're not in their account.** Once they say yes to the price, have them add you as a member (number 7, step 3), or sit with them. Then upload your copy and check it on your phone. They took the plan? Send the words under **Offer a plan** in **Reminders**.
+**With no plan, you're not in their account.** Once they say yes to the price, have them [add you as a member](https://developers.cloudflare.com/fundamentals/manage-members/manage/) of their Cloudflare account with your work email, or sit with them. Then upload your copy and check it on your phone. They took the plan? Send the words under **Offer a plan** in **Reminders**, and move it back to your account when you can.
 
 If it's more than a small fix, give them a price first.
 
 ## What a plan really is
-**Fix-it:** you wait until something breaks, then you fix it. **Year-round:** the same, plus a new look four times a year. That's what keeps it easy with 100 websites.
+**Fix-it:** you wait until something breaks, then you fix it. **Year-round:** the same, plus one small change a month and a new look four times a year. That's what keeps it easy with 100 websites.
 
 Once a year, before a plan renews, open the site on your phone and tap every button. Check the web address isn't about to run out.
 
@@ -237,7 +241,7 @@ You're one person working for yourself. [That's a sole proprietor](https://www.s
 - Sales tax: Massachusetts [generally doesn't tax custom software or professional services](https://www.law.cornell.edu/regulations/massachusetts/830-CMR-64H-1-3), but that rule doesn't mention websites or photo shoots by name. Ask a tax person before the money gets big
 
 ## Sell them more, later
-- **A plan,** if they don't have one: $50 a year, or $100 with four seasonal looks
+- **A plan,** if they don't have one: $50 a year, or $100 with a small change a month and four seasonal looks
 - **A seasonal look:** $25. Ask four times a year
 - **A new section or page:** $75
 - **Post plan:** $40 for a month. We say what to post, they make it and post it

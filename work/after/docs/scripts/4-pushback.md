@@ -29,8 +29,8 @@ Still too much? Make it smaller. **Don't keep cutting the price on the same webs
 Last step. A small yes beats no yes.
 > What would you feel good paying? Tell me, and I'll tell you what I can do for it.
 
-Went low to get the yes? Ask for the plan with it.
-> I can do that. Let's put you on the plan too, so I'm looking after it. It's $50 a year, starting when it's live.
+**Lower than the regular price? The Year-round plan comes with it.**
+> I can do that. At that price the Year-round plan comes with it, so I'm the one looking after it. It's $100 a year or $10 a month, starting 30 days after it's live.
 
 ## "Can you do it for [low number]?"
 > Let's see. What does it have to have on it? [Listen.] For that, I'd do the front page and [the one thing they need most]. The whole website is $800. Which one do you want?
@@ -95,10 +95,10 @@ Tell the truth.
 ## "What if you disappear?"
 > The web address is always in your name. The day you're paid up, so is the website, and I give you all the files. If I got hit by a bus, anybody could pick it up.
 
-Make sure that's true: hand it over the day they finish paying. If it's a check, the day it clears.
+Make sure that's true: email them the files the day they finish paying, even if they're on a plan and it stays on our hosting. If it's a check, the day it clears.
 
 ## "What do I pay after this?"
-> Your web address, about $10 to $20 a year, straight to the company you register it with. Then there's the plan. It's $50 a year, and if anything breaks, I fix it. For $100 I also dress it up four times a year. It renews by itself, I remind you first, and you can stop any time.
+> Your web address, about $10 to $20 a year, straight to the company you register it with. Then there's the plan. It's $50 a year, starting 30 days after you're live, and if anything breaks, I fix it. For $100 I also make one small change a month and dress it up four times a year. It renews by itself, I remind you first, and you can stop any time.
 
 If they want online ordering or booking, tell them that company charges its own fees.
 

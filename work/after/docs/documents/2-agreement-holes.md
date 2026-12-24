@@ -28,7 +28,7 @@ These only make it clearer. The deal is the same.
 - **Number 9:** a website only goes offline over the price of the website. Never over a $25 fix or a plan. It comes down 30 days after it went live if the second half isn't paid, unless you both agreed on a later day.
 - **Number 11:** half the price covers the time you set aside, so nobody can ask you to count hours.
 - **Number 12:** until it's paid, any copy of it is yours too.
-- **Number 14, and the front:** the plan. It's right under the price, it says it renews by itself and how to stop it, and they put their initials next to it.
+- **Number 14, and the front:** the plan. It's right under the price, it says it renews by itself and how to stop it, and they put their initials next to it or cross it off.
 - **Number 17:** you don't promise it meets every law for their business.
 - **Number 18:** it's for a business, not for personal use. You can show it as your work even after it's theirs.
 - **The front:** a line for the legal name, address, cell and email, a date, a spot for initials by what's left to pay, and "First look **around**" and not "by."
@@ -54,6 +54,9 @@ These only make it clearer. The deal is the same.
 > I still need [the photos and prices]. The clock starts when I have the last one. Want me to come take the photos? It's $100.
 - **The plan turns into a change every day.** Fix-it is for things that break, not new things.
 > That one's a change, not a fix, so it's $25. Want me to do it?
+
+Year-round gets one small change a month.
+> Your one for this month is done. The next one's $25, or I can do it in [month].
 
 ## "I never agreed to that"
 - **"That's not my signature."** Their own words with the price in them are your best proof. Email them the agreement, then text this:
@@ -103,7 +106,9 @@ Massachusetts has [a rule for these](https://www.law.cornell.edu/regulations/mas
 **What could go wrong**
 - **You forget the reminder.** Then it doesn't renew by itself. Ask first. The agreement says so too
 - **They say they never agreed to a plan.** That's what the initials are for. Signing by text? They have to text back the plan too, not only the price
-- **"First month free."** Don't offer that. A free start that turns into a bill has [extra rules](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-05), like the exact dates in writing before they sign, and we don't know the day it goes live yet. So the plan starts, and gets paid, the day it's live
+- **"First month free."** Never say that. The plan starts 30 days after it's live, so before that there's no plan and no bill. A free start that turns into a bill has [extra rules](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-05), like the exact dates in writing before they sign, and we don't know those yet
+- **They forgot they picked a plan.** Tell them the exact day the day they've paid in full. They can stop before then and pay nothing
+- **They leave the plan and the website is on our hosting.** It's still theirs. Move it to their own free account, no charge. Never hold it back over a plan
 - **A free year for sending a friend** ends by itself if they had no plan. It never turns into a bill
 - **You raise the price.** Tell them in writing at least 30 days before
 

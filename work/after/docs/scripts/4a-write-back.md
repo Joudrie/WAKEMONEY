@@ -53,7 +53,7 @@ Don't agree to a number by text. Get the visit first.
 > No catch. It's easier to show you than explain it. If you want the whole website, that part costs money, and you'd know the price first. If you don't, you don't owe me a thing.
 
 ### "Is there a monthly fee?"
-> You don't need one. If you want me looking after it, it's $5 a month or $50 for the year, and if anything breaks, I fix it. You can stop any time. You'd also pay for your web address, about $10 to $20 a year, straight to the company you get it from.
+> You don't need one. If you want me looking after it, it's $5 a month or $50 for the year, and if anything breaks, I fix it. It starts 30 days after the website's live, and you can stop any time. You'd also pay for your web address, about $10 to $20 a year, straight to the company you get it from.
 
 ## They already have something
 ### "We already have a website"
@@ -126,7 +126,7 @@ Only name the place you really found it.
 >
 > It's $800, one time. That's [list the parts]. Half now, half the day it's live. It's $25 off for cash or check, and $25 off if you pay it all today.
 >
-> There's also a plan if you want one. It's $50 a year, starting the day it's live, and if anything breaks, I fix it. It renews by itself every year, I remind you first, and you can stop any time.
+> There's also a plan if you want one. It's $50 a year, starting 30 days after it's live, and if anything breaks, I fix it. It renews by itself every year, I remind you first, and you can stop any time.
 >
 > Send me these and I'll send the agreement:
 > 1. The full name of whoever's signing

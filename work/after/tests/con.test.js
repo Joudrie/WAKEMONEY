@@ -15,13 +15,14 @@ const s=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]);
   await p.click('.chip:text-is("Copy to text or email")');const t=await p.evaluate(()=>navigator.clipboard.readText());fs.writeFileSync(S+'con_'+n+'.txt',t);
   ok(/reply with "I agree to \$/.test(t)&&/Date: /.test(t),n+' text');
   // A plan that renews by itself has to say so, and how to stop it, before they sign.
-  if(+data.plan)ok(/renews by itself every/.test(t)&&/To stop, text \(781\) 281-9615 or email/.test(t)&&/remind you in writing 5 to 30 days ahead|Every monthly bill shows/.test(t)&&/and the plan \(/.test(t),n+' says the plan renews and how to stop');else ok(/No plan\. After the first 7 days/.test(t)&&!/renews by itself every/.test(t),n+' no plan');
+  if(+data.plan)ok(/renews by itself every/.test(t)&&/To stop, text \(781\) 281-9615 or email/.test(t)&&/remind you in writing 5 to 30 days ahead|Every monthly bill shows/.test(t)&&/30 days after your website is live/.test(t)&&/and the plan \(/.test(t),n+' says the plan renews and how to stop');else ok(/No plan\. After the first 7 days/.test(t)&&!/renews by itself every/.test(t),n+' no plan');
   let asked=0;p.on('dialog',d=>{asked++;d.dismiss()});await p.click('.chip:text-is("Start a new one")');ok(asked==1&&await p.inputValue('[data-k=biz]')==data.biz,n+' asks before wiping');await c.close()};
  const base={biz:'Fake Place Pizza, 1 Example Street',owner:'Pat Example',cell:'(781) 555-0100',mail:'pat@fakeplacepizza.example',price:'800',look:'2026-12-30',wait:'0',plan:'1',rem:'text',what:'Homepage, menu page with prices, photo page, order button that opens Toast, hours, reviews, map and call button',how:'half',by:'cash',down:'',n:'2',on:'2026-12-23'};
  await run('phone',{viewport:{width:390,height:780},deviceScaleFactor:2},base,false);
  await run('desk',{viewport:{width:1280,height:900}},base,true);
  await run('none',{viewport:{width:390,height:780}},{...base,plan:'0',rem:'',wait:'30'},true);
  await run('month',{viewport:{width:390,height:780}},{...base,plan:'2',price:'700',how:'full'},true);
+ await run('yrmonth',{viewport:{width:390,height:780}},{...base,plan:'7'},true);
  await run('works',{viewport:{width:390,height:780}},{...base,plan:'4',price:'950',rem:'mail'},true);
  await run('plan',{viewport:{width:390,height:780}},{...base,how:'plan',down:'250',n:'3',by:'card'},true);
  console.log('bad',bad);await b.close();s.close()});

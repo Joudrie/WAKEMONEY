@@ -23,26 +23,30 @@ Tests: copy `work/after/tests/*.test.js` into `tools/shop/tests/`, run `tools/sh
 ## Prices and plans (your order from Dec 24)
 - $800 everywhere, $750 with both discounts, $700 for just the website, $950 for everything. The lowest number isn't on any page.
 - Every price and rule is on `documents/1-plans`. The scripts, the talk sheet, the agreement, the receipt, the reminders, the board and both prompts say the same thing.
-- **New sheet:** `Price-card.pdf`, two sides. `tools/card.js` makes it again if a price changes.
+- **I picked two things your order didn't say.** Change them if Sean wants something else:
+  - $800 is the website **and** photos, because that's the package. So a yes at $800 gets the photos, and $100 for photos is only with the $700 website.
+  - The packages are for one location. Two or more adds it up from the list.
+- **New sheet:** `Price-card.pdf`, two sides. To make the sheets again: `node work/after/tools/pdfs.js "$PWD" /some/folder/` and `node work/after/tools/card.js "$PWD" /some/folder/Price-card.pdf`, after a build.
 - **The old prices are gone:** $10 a month, $99, $35, $60, flyers, ads, Instagram set-up, 3D piece, $50 off or $50 cash for sending a friend.
 - `one-price.mjs` takes the old prices off the leads, so owners can't find them in the site's files. **Chat 2 has to leave those five fields (x, m, s, l, j) out of any new list,** or run it again after.
 
-## The plan starts the day it's live, not 30 days after
-You were asking Sean about 30 days after. **Please don't.** Massachusetts treats a free start that turns into a bill as a trial offer, and that needs exact dates in writing before they sign. We don't know the live date yet. So it starts, and the first payment is due, the day it's live. The rule is [940 CMR 38.05](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-05), read December 24, 2026.
+## How the plans work
+It's all in, the way you wrote it: Fix-it covers broken things, Year-round adds one small change a month and the four looks at $100 a year or $10 a month, it starts 30 days after the site is live, plan customers stay on our free hosting, and a lower price comes with Year-round.
 
-It's written for people buying for themselves, not for a business. The agreement follows it anyway:
-- The price, that it renews by itself, and how to stop are on the front, next to their initials
-- They pick text or email for reminders
-- A written reminder goes out 5 to 30 days before their last day to stop. The board says when
-- They can stop by text, email, a call or in person
-- $5.99 after the first year, with 30 days' notice in writing
+**Three things to know**
+1. **Never say "first month free."** Starting 30 days later is fine. A free start that turns into a bill is a trial offer in Massachusetts, and that needs exact dates in writing before they sign. Please keep those words off every page. [940 CMR 38.03](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-03) and [38.05](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-38-05), read December 24, 2026.
+2. **Cloudflare holds 100 websites on one account,** and practice ones count. [They say](https://developers.cloudflare.com/pages/platform/limits/) they don't usually raise it. That's fine for now, but 100 plan customers is the goal, so chat 1 should plan for it.
+3. **A plan that renews by itself has rules.** They're written for people buying for themselves, not for a business. The agreement follows them anyway:
+   - The price, that it renews by itself, and how to stop are on the front. They put their initials next to it or cross it off
+   - They pick text or email for reminders
+   - A written reminder goes out 5 to 30 days before their last day to stop. The board says when
+   - They can stop by text, email, a call or in person
+   - $5.99 after the first year, with 30 days' notice in writing
 
 ## Waiting for Sean's yes
-Built so either answer is one small change.
-1. **Six switches in the agreement.** `const RULE={reuse:0,sold:0,rounds:0,person:0,refund:0,change:0}` in `app.js`. Change a 0 to 1, then print new PDFs. All six on still fits on one sheet. The first five are explained in **Holes in the agreement**. **`reuse` matters most:** chat 5 is making templates, and today's agreement gives "all my rights" to the first customer who pays. `change` adds one small change a month to Year-round.
-2. **The plan is already picked** on the form (Fix-it, $50 a year). To stop that, change the starting value of `plan` in `app.js` to 0.
-3. **Asking for a plan when somebody pays a low price.** It's one line in the talk sheet page and one in the push back page.
-4. **Keeping plan customers on our own hosting.** Not built. The pages still move every paid website to the owner's own account.
+**Five rules for the agreement.** `const RULE={reuse:0,sold:0,rounds:0,person:0,refund:0}` in `app.js`. Change a 0 to 1, then print new PDFs. All five on still fits on one sheet. They're explained in **Holes in the agreement**. **`reuse` matters most:** chat 5 is making templates, and today's agreement gives "all my rights" to the first customer who pays.
+
+Fix-it at $50 a year is already picked on the form. To change that, it's the starting value of `plan` in `drawCon`.
 
 ## The emails and the new front pages
 The emails say what's on each page today, useful part first. When chat 3 changes the layout, these have to stay or the email is wrong:

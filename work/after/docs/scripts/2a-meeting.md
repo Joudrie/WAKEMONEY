@@ -71,17 +71,18 @@ At $700, it's $300 today and $200 a month for two months.
 
 On a smaller price, the two discounts are smaller too. **Make an agreement** tells you how much.
 
-Went low to get the yes? Ask for the plan with it. A small website that pays $50 every year is still a good one.
+**Lower than the regular price? The Year-round plan comes with it.**
+> I can do that. At that price the Year-round plan comes with it, so I'm the one looking after it. It's $100 a year or $10 a month, starting 30 days after it's live.
 
 Say it in your normal voice. Skip "between me and you." Owners here talk to each other, and you want the same story every time.
 
 ## 7. Then the plan, every time
 Get the yes on the website first. Then bring this up **every single time.** It's already picked on the agreement, so it's part of going over it.
-> Then there's the plan. It's $50 a year, starting the day it's live. If anything breaks, even if you break it, I fix it. For $100 I also dress it up four times a year, for a holiday or a sale.
+> Then there's the plan. It's $50 a year, and it doesn't start until 30 days after you're live. If anything breaks, even if you break it, I fix it. For $100 I also make one small change a month, like your hours or a price, and dress it up four times a year.
 
-**Say this part too:** it renews by itself, I remind you before it does, and you can stop any time with a text. Have them put their initials next to it.
+**Say this part too:** it renews by itself, I remind you before it does, and you can stop any time with a text. Have them put their initials next to it, or cross it off.
 
-**They want to pay by the month?** Fix-it is $5 a month.
+**They want to pay by the month?** Fix-it is $5 a month and Year-round is $10.
 
 **They say no?** That's fine. Pick **No plan** and move on.
 
