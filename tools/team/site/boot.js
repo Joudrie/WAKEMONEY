@@ -6,7 +6,7 @@ const WX=(()=>{const all=[],stub=[],names=[],got=new Map();let C=null,NM=null,KY
  const put=b=>{all[b.gi]=b;names[b.gi]=plain0(b.n);WX.loaded++;KY=null};
  // Two people tapping, or one tapping twice, still loads it once. A failed one can be tried again.
  const once=(k,f)=>{if(!got.has(k))got.set(k,f().catch(e=>{got.delete(k);throw e}));return got.get(k)};
- return{all,names,loaded:0,q:'',set core(c){C=c},get core(){return C},put,at:i=>all[i]||stub[i],has:i=>!!all[i],
+ return{all,names,ready:checked,loaded:0,q:'',set core(c){C=c},get core(){return C},put,at:i=>all[i]||stub[i],has:i=>!!all[i],
   town:t=>once('t'+t,async()=>{const f=slug(C.cols.towns[t]),L=ahead?.[0]==f&&await ahead[1]||await grab('towns/'+f+'.json');for(const b of unpack(L))put(b)}),
   every:()=>Promise.all(C.cols.towns.map((_,t)=>WX.town(t))),
   allNames:()=>once('n',async()=>{const N=await grab('names.json');N.forEach((L,t)=>L.g.forEach((gi,j)=>{if(all[gi])return;stub[gi]={n:L.n[j],gi,i:L.i[j],c:['GREEN','YELLOW','CHECK','RED'][L.c[j]],tn:t,key:L.k[j]||slug(L.n[j])+'-'+t};names[gi]=plain0(L.n[j])}));WX.loaded++;KY=null}),

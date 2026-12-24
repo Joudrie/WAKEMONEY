@@ -1,6 +1,6 @@
 // node --test tools/team/split.test.mjs     (after split.mjs) Nothing got lost or changed on the way into the small files.
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { readFileSync as rd } from 'node:fs'; import { join } from 'node:path'; import { unpack, slug } from './pack.mjs';
+import { readFileSync as rd } from 'node:fs'; import { join } from 'node:path'; import { unpack, slug, checked } from './pack.mjs';
 const P = process.env.PRIVATE || join(import.meta.dirname, '../../private'), O = process.env.OUT || join(P, 'team'), js = (d, f) => JSON.parse(rd(join(d, f), 'utf8'));
 const all = js(P, 'all.json'), batch = js(P, 'batch.json'), cols = js(P, 'cols.json'), calls = js(P, 'calls.json'), T = cols.towns.map(n => unpack(js(O, `towns/${slug(n)}.json`)));
 // The old site's own way of naming each business, copied from its app.js, so this isn't checking our copy against itself.
@@ -12,5 +12,6 @@ test('every business is there, the same as before', () => {
 });
 test('the names for the search box line up with the lists', () => js(O, 'names.json').forEach((L, t) => { assert.deepEqual(L.n, T[t].map(b => b.n)); assert.deepEqual(L.g, T[t].map(b => b.gi)); assert.deepEqual(L.n.map((n, j) => L.k[j] || slug(n) + '-' + t), T[t].map(b => b.key)); assert.deepEqual([...L.c].map(c => 'GYCR'[c]), T[t].map(b => b.c[0])); }));
 test('every lead carries its own business', () => { for (const d of js(O, 'leads.json').days) for (const b of d.l) { assert.equal(b.z.key, b.id); assert.equal(b.z.a, (all[b.i].b == null ? all[b.i].a : batch[all[b.i].b].a)); } });
+test('ready to call means what it says', () => { let n = 0; for (const t of T) for (const b of t) if (checked(b) == 2) { n++; assert.ok(b.p && b.ph !== 2 && b.S.t > 0 && !/^(fine|ask)$/.test(b.q) && !/^(no|moved|unsure)$/.test(b.vo || '') && !/closed|moved|could not|Not/.test(b.k), b.n); } assert.ok(n > 0); });
 test('no old prices, no loan facts', () => { for (const d of js(O, 'leads.json').days) for (const b of d.l) for (const k of ['x', 'm', 's']) assert.ok(!(k in b), b.n + ' ' + k); for (const t of T) for (const b of t) for (const k of ['x', 'm', 'l', 'j']) assert.ok(!(k in b), b.n + ' ' + k) });
 test('the map counts match', () => { const M = js(O, 'map.json'); cols.towns.forEach((n, t) => { const m = M.towns.find(x => x.n === n); assert.equal(m.c, T[t].length); assert.equal(m.g, T[t].filter(b => b.S.t >= 65).length); assert.equal(m.f, slug(n)) }) });

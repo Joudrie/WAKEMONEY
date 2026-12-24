@@ -12,6 +12,8 @@ export const hook = (maker, app) => {
   swap('board search', 'const r=refAt(i),a=D.all[i];', 'const r=refAt(i),a=WX.at(i);');
   swap('pick a town', "v=x===''?'all':'all:'+x;SH.t=x===''?null:+x;history.replaceState({g,v},'')", "go('documents',x===''?'all':'all:'+x)");
   swap('list row', "m.onclick=()=>go('scripts','make:'+IX.get(b));x.append(m);return r};", "m.onclick=()=>go('scripts','make:'+IX.get(b));x.append(m,WX.interested(refAt(b.gi),b));return r};");
+  swap('ready mark', "c(b.n,'s-n');", "c((WX.ready(b)==2?'✓ ':'')+b.n,'s-n');");
+  swap('ready words', "are'} green. Gray means a guess.`", "are'} green, ${num(SR.filter(b=>WX.ready(b)==2).length)} ready to call (✓). Gray means a guess.`");
   swap('card in the deck', "call.draggable=false;bd.append(call);", "call.draggable=false;bd.append(call,WX.interested(refOf(b),b));");
   swap('back from the cards', "bk.onclick=()=>go('documents','')", "bk.onclick=()=>WX.back()");
   swap('old menu', 'v||menu();return}', 'v;return}');

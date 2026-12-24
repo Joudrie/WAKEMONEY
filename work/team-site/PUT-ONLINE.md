@@ -2,13 +2,18 @@
 For the command chat, after Sean says yes. About 10 minutes. Nothing in `docs/` was changed by chat 8.
 
 ## Before you start
-- Merge `claude/chat-8-team-site` and chat 4's branch. **Chat 4's app and pages have to be in,** because the new front runs on them.
-- New towns from chats 2 and 6 go in first, the usual way: `private/towns.json`, then `node tools/columns.mjs add <folder>/town.json`. New towns go at the **end** of `towns.json`. The place in that list is part of the name each mark is saved under.
+- Merge `claude/chat-8-team-site`, chat 4's branch, chat 2's (`sleepy-dijkstra-w91v8v`), chat 6's and chat 9's. **Chat 4's app and pages have to be in,** because the new front runs on them.
+- The towns and lookups go in with one command, below. It puts chat 2's towns first and chat 6's after, because a town's place in the list is part of the name each mark is saved under. It takes under a minute, and prints the front pages whose card needs a look by hand.
+- **Leave `Helper-agreement.pdf` out of `private/files/`.** It's about pay, and everything in `docs/` is public.
+- `docs/data.json` is public too, and still has two old lines about paying friends and Cam. Take them out of `private/docs/` before `site.mjs build`: the part **Friends** in `instructions/3-where-next.md`, and the line **Paying Cam** in `documents/2-agreement-holes.md`.
 
 ## Switch over
 ```
 node tools/site.mjs open                      # working files into private/
 # put in chat 4's things: work/after/MERGE.md, every line except the last one
+rm -f private/files/Helper-agreement.pdf
+node tools/team/gather.mjs                    # every new town and every lookup
+python3 tools/sheet.py                        # the same in the spreadsheet
 node tools/site.mjs build                     # keeps docs/data.json, the store that "open" reads
 cp docs/index.html work/team-site/old-index.html
 mkdir -p docs/binder && cp work/binder/screen/* work/binder/Binder.pdf docs/binder/      # chat 9's binder, if it's merged. Papers links to it by itself

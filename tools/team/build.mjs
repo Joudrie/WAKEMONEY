@@ -4,23 +4,26 @@
 // It writes index.html and a folder called team/ into out. files/, photos/, demo/ and questions/ stay where they are, next to it.
 import { readFileSync as rd, writeFileSync as wr, readdirSync as ls, mkdirSync, copyFileSync, existsSync, rmSync } from 'node:fs';
 import { join } from 'node:path'; import { execFileSync } from 'node:child_process'; import { gzipSync } from 'node:zlib'; import { createHash } from 'node:crypto';
-import { hook } from './engine.mjs'; import { load, check } from './guides.mjs';
+import { slug } from './pack.mjs'; import { hook } from './engine.mjs'; import { load, check } from './guides.mjs';
 const here = import.meta.dirname, P = process.argv[3] || join(here, '../../private'), O = process.argv[2] || join(P, 'site'), T = join(O, 'team'), txt = f => rd(f, 'utf8'), js = f => JSON.parse(txt(f)), site = f => join(here, 'site', f);
 rmSync(T, { recursive: true, force: true }); mkdirSync(T, { recursive: true });
 execFileSync('node', [join(here, 'split.mjs'), T, P], { stdio: 'pipe' });
 
-const docs = ['documents', 'scripts', 'instructions'].flatMap(g => ls(join(P, 'docs', g)).filter(f => f.endsWith('.md')).sort().map(f => ({ g, f, md: txt(join(P, 'docs', g, f)) })));
+// Some parts of old pages don't belong here anymore. where.json lists them: a heading takes its whole part out, anything else takes out that one line.
+const where = js(join(here, 'where.json')), cut = (f, md) => { for (const x of where.cut[f] || []) md = x.startsWith('## ') ? md.split(/^(?=## )/m).filter(p => !p.startsWith(x)).join('') : md.split('\n').filter(l => !l.startsWith(x)).join('\n'); return md; };
+const docs = ['documents', 'scripts', 'instructions'].flatMap(g => ls(join(P, 'docs', g)).filter(f => f.endsWith('.md')).sort().map(f => ({ g, f, md: cut(f, txt(join(P, 'docs', g, f))) })));
 const guides = load(), bad = check(guides, join(P, 'docs')); if (bad.length) throw new Error('Guides: ' + bad.join('; '));
-const where = js(join(here, 'where.json')); for (const d of docs) if (!where.pages[d.f]) throw new Error(`${d.f} has no home. Give it one in tools/team/where.json.`);
+for (const d of docs) if (!where.pages[d.f]) throw new Error(`${d.f} has no home. Give it one in tools/team/where.json.`);
 // The lines the new screens borrow from chat 4's pages. If one gets a new name, the build says so.
 for (const [f, L] of Object.entries({ '0-book-it.md': ['they have no website', 'their website is down', 'They ask again', 'They only want the link', 'Two days later', 'Text the owner', "The owner's not in", 'Nobody picks up'], '0a-close-it.md': ['One place', 'More than one', "3. If it's too much"] })) { const md = docs.find(d => d.f === f)?.md || ''; for (const x of L) if (!md.split('\n').some(l => /^(\*\*|#)/.test(l) && l.replace(/’/g, "'").toLowerCase().includes(x.toLowerCase()))) throw new Error(`${f} has no part called "${x}" anymore. The new screens use it: fix it in tools/team/site/shell.js.`); }
-const files = ls(join(P, 'files')).sort(), photos = ls(join(P, 'photos')).sort(); for (const f of files) if (!where.files[f]) throw new Error(`${f} has no home. Give it one in tools/team/where.json.`);
+const files = ls(join(P, 'files')).filter(f => !where.leaveOut.includes(f)).sort(), photos = ls(join(P, 'photos')).sort(); for (const f of files) if (!where.files[f]) throw new Error(`${f} has no home. Give it one in tools/team/where.json.`);
 const cols = js(join(T, 'cols.json')); rmSync(join(T, 'cols.json'));
-const M = js(join(T, 'map.json')), stat = cols.towns.map(n => { const t = M.towns.find(t => t.n === n); return { n, f: t.f, c: t.c, g: t.g, w: t.w, ...(t.by ? { by: t.by } : {}) }; });
+const M = js(join(T, 'map.json')), stat = cols.towns.map(n => { const t = M.towns.find(t => t.n === n) || M.towns.find(t => t.f === slug(n)); return { n, f: t.f, c: t.c, g: t.g, l: t.l, r: t.r, w: t.w, ...(t.by ? { by: t.by } : {}) }; });
 const core = { binder: existsSync(join(O, 'binder/index.html')) ? existsSync(join(O, 'binder/Binder.pdf')) ? 2 : 1 : 0, stat, camStarted: M.cam, docs, guides, where, files, photos, cols, prices: js(join(P, 'prices.json')), script: js(join(P, 'script.json')), batch: js(join(P, 'batch.json')).map(({ x, m, s, l, j, ...b }) => ({ ...b, ...(typeof j == 'number' ? { j } : {}) })), money: js(join(here, 'prices.json')) };
 // Nothing private goes out. These are checked in every file that's written.
-const all = JSON.stringify(core), never = [/first month free/i, /lowest (price|number) is/i];
-for (const r of never) for (const g of guides) if (r.test(JSON.stringify(g))) throw new Error('A guide says ' + r);
+const all = JSON.stringify(core), never = [/\bcommissions?\b/i, /\byour pay\b/i, /what to pay\b/i, /paying cam/i];
+for (const r of never) for (const [n, t] of [...docs.map(d => [d.f, d.md]), ...guides.map(g => [g.id, JSON.stringify(g)]), ['shell.js', txt(site('shell.js'))]]) if (r.test(t)) throw new Error(`${n} talks about what callers get paid (${r}). Take it out, or add it to cut in tools/team/where.json.`);
+for (const g of guides) if (/first month free/i.test(JSON.stringify(g))) throw new Error(g.id + ' says first month free');
 const hide = existsSync(join(P, 'keep-out.txt')) ? txt(join(P, 'keep-out.txt')).split('\n').map(x => x.trim()).filter(Boolean) : [];
 wr(join(T, 'core.json'), all);
 const mod = f => txt(join(here, f)).replace(/^export /gm, '').replace(/^import .+$/gm, '');

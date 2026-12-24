@@ -6,7 +6,7 @@
 import { readFileSync as rd, writeFileSync as wr, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
-import { pack, slug, keysFor } from './pack.mjs';
+import { pack, slug, keysFor, checked } from './pack.mjs';
 const here = import.meta.dirname, P = process.argv[3] || join(here, '../../private'), O = process.argv[2] || join(P, 'team'), js = f => JSON.parse(rd(f, 'utf8'));
 const all = js(join(P, 'all.json')), batch = js(join(P, 'batch.json')), calls = js(join(P, 'calls.json')), cols = js(join(P, 'cols.json')), who = js(join(here, 'who.json')), B = js(join(here, 'borders.json'));
 const OLD = ['x', 'm', 's', 'l', 'j'];                                    // the old prices by type
@@ -22,18 +22,19 @@ cols.towns.forEach((n, t) => {
   const ix = []; all.forEach((a, i) => { if ((a.tn || 0) === t) ix.push(i); });
   ix.sort((x, y) => all[x].S.o - all[y].S.o);
   put(`towns/${slug(n)}.json`, { town: n, t, ...pack(ix.map(i => ({ ...full[i], key: keys[i], gi: i }))) });
-  names.push({ n: ix.map(i => full[i].n), g: ix, i: ix.map(i => full[i].i), c: ix.map(i => 'GYCR'.indexOf(full[i].c[0])).join(''), k: Object.fromEntries(ix.flatMap((i, j) => keys[i] === slug(full[i].n) + '-' + t ? [] : [[j, keys[i]]])) }); count.push({ n: ix.length, g: ix.filter(i => all[i].S.t >= 65).length });
+  names.push({ n: ix.map(i => full[i].n), g: ix, i: ix.map(i => full[i].i), c: ix.map(i => 'GYCR'.indexOf(full[i].c[0])).join(''), k: Object.fromEntries(ix.flatMap((i, j) => keys[i] === slug(full[i].n) + '-' + t ? [] : [[j, keys[i]]])) }); count.push({ n: ix.length, g: ix.filter(i => all[i].S.t >= 65).length, l: ix.filter(i => all[i].S.t >= 65 && checked(full[i])).length, r: ix.filter(i => checked(full[i]) == 2).length });
 });
 put('names.json', names);
 const days = calls.days.map(d => ({ ...d, l: d.l.map(b => { const c = { ...b }; if ('x' in c && 'm' in c) for (const k of ['x', 'm', 's']) delete c[k]; return { ...c, z: { ...full[b.i], key: keys[b.i], gi: b.i } }; }) }));
 put('leads.json', { days });
 
-const nice = t => t.n + (t.s && !t.n.endsWith(' NH') ? ' NH' : ''), seen = new Set(), at = new Map(cols.towns.map((n, i) => [n, i]));
+// One list can cover a few small towns. who.json says which, under lists.
+const shared = new Map(Object.entries(who.lists || {}).flatMap(([l, L]) => L.map(n => [n, l]))), nice = t => t.n + (t.s && !t.n.endsWith(' NH') ? ' NH' : ''), seen = new Set(), at = new Map(cols.towns.map((n, i) => [n, i]));
 // Any other word is a caller's first name, and the town is theirs.
 const by = w => !w || /^(sean|cam|next|later)$/.test(w) ? { w: w || '' } : { w: 'call', by: w };
 for (const [n, w] of Object.entries(who.towns)) if (!/^[A-Za-z][A-Za-z .'-]{0,20}$/.test(w)) throw new Error(`${n} says "${w}". Use sean, cam, next, later or a first name.`);
-const towns = B.towns.map(t => { const n = nice(t), i = at.get(n); seen.add(n); return { n, d: t.d, x: t.x, y: t.y, r: t.r, ...by(who.towns[n]), ...(i == null ? {} : { t: i, f: slug(n), ...count[i].n ? { c: count[i].n, g: count[i].g } : {} }) }; });
-for (const n of [...Object.keys(who.towns), ...cols.towns]) if (!seen.has(n)) throw new Error(`${n} isn't on the map. Is it spelled like the Census does?`);
+const towns = B.towns.map(t => { const n = nice(t), i = at.get(n) ?? at.get(shared.get(n)); seen.add(n); return { n, d: t.d, x: t.x, y: t.y, r: t.r, ...by(who.towns[n]), ...(i == null ? {} : { t: i, f: slug(cols.towns[i]), ...count[i].n ? { c: count[i].n, g: count[i].g, l: count[i].l, r: count[i].r } : {} }) }; });
+for (const n of [...Object.keys(who.towns), ...cols.towns]) if (!seen.has(n) && !(who.lists || {})[n]) throw new Error(`${n} isn't on the map. Is it spelled like the Census does?`);
 put('map.json', { w: B.w, h: B.h, cam: who.camStarted, towns });
 const { towns: _, ...rest } = cols; put('cols.json', { towns: cols.towns, ...rest });
 for (const [f, a, b] of sizes) console.log(f.padEnd(24), String(Math.round(a / 1024)).padStart(5) + ' KB', String(Math.round(b / 1024)).padStart(5) + ' KB sent');

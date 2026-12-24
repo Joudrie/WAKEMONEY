@@ -24,12 +24,16 @@
     "2-after-yes.md": ["how", "Everything after the yes, in one long page"],
     "4-share-the-board.md": ["how", "Once, 5 minutes, free. Then every phone sees the same board"]
   },
+  "cut": {
+    "3-where-next.md": ["## Friends"],
+    "2-agreement-holes.md": ["- **Paying Cam.**"]
+  },
+  "leaveOut": ["Helper-agreement.pdf"],
   "files": {
     "Agreement.pdf": ["papers", "Blank agreement", "Print 2 for each meeting"],
     "Talk-sheet.pdf": ["papers", "Talk sheet", "Write on it while you talk"],
     "Receipt.pdf": ["papers", "Blank receipt", "Two on a page"],
     "Price-card.pdf": ["papers", "Price card", "Everything they can add"],
-    "Helper-agreement.pdf": ["papers", "Helper agreement", "Between Sean and somebody who makes calls"],
     "Agreement-sample.pdf": ["papers", "Sample agreement", "Filled in with a made-up business"],
     "Talk-sheet-sample.pdf": ["papers", "Sample talk sheet", "Filled in with a made-up business"],
     "Wakefield-leads.xlsx": ["leads", "The spreadsheet", "Every town, every column"]

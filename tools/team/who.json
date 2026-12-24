@@ -1,6 +1,10 @@
 {
   "how": "One line per town. sean, cam, next or later, or a caller's first name. One caller per town. First names only, because anybody can see this. A town that isn't here is not now. Cam's towns show as 'Cam's, not started' until camStarted is true. New Hampshire towns end in NH. Then run: node tools/team/split.mjs",
   "camStarted": false,
+  "lists": {
+    "Swampscott": ["Nahant"],
+    "Small towns": ["Topsfield", "Essex", "Rockport", "Boxford", "Hamilton", "Manchester-by-the-Sea", "Newbury", "Wenham"]
+  },
   "towns": {
     "Wakefield": "sean",
     "Woburn": "sean",

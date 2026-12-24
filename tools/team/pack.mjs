@@ -11,6 +11,8 @@ export const unpack = ({ n, top, s }) => Array.from({ length: n }, (_, i) => {
   for (const k in s) { if (k == 'v' || k == 'pt') S[k] = s[k].map(c => c[i]); else if (s[k][i] !== null) S[k] = s[k][i]; }
   o.S = S; return o;
 });
+// Did a person look this one up, and is it worth a call? 2 is ready: open, no good website, a phone number that checked out. 1 is looked up, but something's off. 0 is nobody has looked yet.
+export const checked = b => { if (!/^Yes/.test(b.k || '')) return 0; const open = b.vo ? /^(yes|probably)$/.test(b.vo) : /^Yes, (triple checked|searched online|listed as active|looked up)/.test(b.k) && b.c != 'RED'; return open && b.p && b.ph != 2 && !/^(fine|ask)$/.test(b.q || '') && b.S.t > 0 ? 2 : 1; };
 // The short name each business is saved under on a phone. It has to come out the same as the old site made it, or the marks get lost.
 export const keysFor = (all, lead) => {
   const G = new Map(), K = new Array(all.length);
