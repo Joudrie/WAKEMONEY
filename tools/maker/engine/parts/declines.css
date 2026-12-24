@@ -1,0 +1,7 @@
+/* What they don't do: the look of the list, with a small cross */
+.nots .i-name{display:flex;align-items:center;gap:.6em}
+.nots .ic{width:1.1em;height:1.1em;stroke-width:3;opacity:.6}
+:where(.nots) .item{min-height:0}
+:where(.nots .i-note){padding-left:1.7em}
+.no-say{margin-top:22px;max-width:38rem;font-size:1.15rem}
+@media(min-width:900px){.nots:not(.n1,.n2,.n3){display:grid;grid-template-columns:1fr 1fr;column-gap:64px}}

@@ -24,7 +24,7 @@
   "second": "call",
   "list": [
     {
-      "name": "What we fix",
+      "name": "Body work",
       "items": [
         { "name": "Collision repair" },
         { "name": "Dents" },
@@ -44,6 +44,6 @@
     [ "Do you work with my insurance?", "All of them. We call the adjuster." ],
     [ "Do you do oil changes, brakes or stickers?", "No, only body work and paint." ]
   ],
-  "ok": { "Sample website": "it is one, for practicing", "Guaranteed": "they wrote it: paint is garanteed as long as u own the car" },
+  "ok": { "sample": "it is one, for practicing", "Guaranteed": "they wrote it: paint is garanteed as long as u own the car" },
   "left": { "(781) 555-0132": "the towing company’s number" }
 }

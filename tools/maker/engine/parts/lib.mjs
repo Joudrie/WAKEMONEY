@@ -21,7 +21,17 @@ export const reach = site => ({ name: site.name, call: site.phone || '', text: s
 export const clock = site => ({ hours: site.hours || {}, holidays: site.holidays || [] });
 // A link to the page that has all of it, for a short version on another page. '' when there isn't one
 export const whole = (h, id, label) => { const u = h.href(id); return u && u[0] != '#' && !/^(https?|tel|sms|mailto):/.test(u) ? `<p class="more">${h.act(id, { cls: 'btn', label })}</p>` : ''; };
-// The week, days with the same hours together, days nobody told us about too: [{ days, name, spans }]. spans: null = we don't know
-export const week = site => { const R = []; for (const i of [1, 2, 3, 4, 5, 6, 0]) { const spans = dayHours({ hours: site.hours }, `2026-02-0${i + 1}`).spans, k = JSON.stringify(spans), l = R.at(-1); if (l && l.k == k) l.D.push(i); else R.push({ k, spans, D: [i] }); } return R.map(r => ({ days: r.D.map(i => DAY[i]), name: r.D.length == 7 ? 'Every day' : r.D.length == 1 ? NAME[r.D[0]] : `${NAME[r.D[0]]} ${r.D.length == 2 ? 'and' : 'to'} ${NAME[r.D.at(-1)]}`, spans: r.spans })); };
+// The spot of every group on the page with the whole list, and a link to one of them. '' when no group has that name
+export const spots = L => { const n = {}; return L.map(g => { const s = 'l-' + slug(g.name); n[s] = (n[s] || 0) + 1; return n[s] > 1 ? `${s}-${n[s]}` : s; }); };
+export const spot = (site, h, name) => { const L = groups(site), i = L.findIndex(g => g.name && g.name == name), u = h.href(h.kind?.list || 'services'); return i < 0 || !u ? '' : u.split('#')[0] + '#' + spots(L)[i]; };
+// Lines that each go somewhere, with an arrow: [{ name, say, to }]. to = a group of the list, a page, a button of the site, or 'page#spot'. A page that has the list, and a group with this name: straight to that group
+export const lines = (site, h, L) => {
+  const list = (h.href(h.kind?.list || 'services') || '').split('#')[0], find = x => { const [p, s] = String(x.to).split('#'), u = s ? h.page(p) && `${h.page(p).split('#')[0]}#${s}` : spot(site, h, x.to) || h.page(p) || h.href(p); if (!u) throw Error(`“${x.to}” isn’t a group of the list, a page or a button.`); return !s && u.split('#')[0] == list && spot(site, h, x.name) || u; };
+  return `<ul class="goes">${L.map(x => { const u = x.to && find(x), T = u ? 'a' : 'div'; return `<li><${T}${u ? ` href="${h.esc(u)}"` : ''}><span class="g-t">${h.esc(x.name)}</span>${x.say ? `<span class="g-s">${h.esc(x.say)}</span>` : ''}${u ? h.icon('arrow-right') : ''}</${T}></li>`; }).join('')}</ul>`;
+};
+// The week, days with the same hours together, days nobody told us about too: [{ days, name, spans, appt }]. spans: null = we don't know, appt = by appointment
+export const week = site => { const R = []; for (const i of [1, 2, 3, 4, 5, 6, 0]) { const { spans, appt } = dayHours({ hours: site.hours }, `2026-02-0${i + 1}`), k = JSON.stringify([spans, appt]), l = R.at(-1); if (l && l.k == k) l.D.push(i); else R.push({ k, spans, appt, D: [i] }); } return R.map(r => ({ days: r.D.map(i => DAY[i]), name: r.D.length == 7 ? 'Every day' : r.D.length == 1 ? NAME[r.D[0]] : `${NAME[r.D[0]]} ${r.D.length == 2 ? 'and' : 'to'} ${NAME[r.D.at(-1)]}`, spans: r.spans, appt: r.appt })); };
+// What to say where the hours would be, for a place that only gave a note: 'By appointment', or the note when it’s short. '' when there are hours, or nothing to say
+export const noHours = site => { const n = String(site.hoursNote || '').trim(); return !n || DAY.some(d => site.hours?.[d]) ? '' : /appointment/i.test(n) ? 'By appointment' : n.length < 27 ? n.replace(/\.$/, '') : ''; };
 // The parts on the page that's being made
 export const onPage = (h, site, part) => { if (h.on) return h.on(part); const id = h.here?.() ?? h.pageId, p = id == 'home' ? site.home : h.pages?.find(p => p.id == id) || site.pages?.find(p => p.id == id); return (p?.parts || []).some(x => (Array.isArray(x) ? x[0] : x) == part); };

@@ -1,6 +1,8 @@
-/* Hours: the holiday line is easy to see */
+/* Hours: the holiday line is easy to see. A place with only a note gets that note big */
 :where(.p-hours) .week th{padding-right:16px}
 :where(.week) :is(th,td){vertical-align:top}
 :where(.p-hours .holiday){margin:0 0 10px}
 :where(.holiday.today){font-weight:700}
+.no-hours .h-note{margin-top:12px;font-size:1.15rem}
+.no-hours .row{margin-top:22px}
 .v-mail a{display:inline-flex;align-items:center;min-height:48px;overflow-wrap:anywhere}

@@ -7,11 +7,13 @@ export const now = () => { const f = Object.fromEntries(new Intl.DateTimeFormat(
 export const mins = t => { const [h, m] = t.split(':'); return h * 60 + +m; };
 export const clock = (m, full) => { m = (m + 1440) % 1440; const h = Math.floor(m / 60), q = m % 60; return m == 720 && !full ? 'noon' : `${h % 12 || 12}${q ? ':' + String(q).padStart(2, '0') : ''}${full ? h < 12 ? ' am' : ' pm' : ''}`; };
 export const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-export const hoursOn = d => { const k = iso(d), h = (site.holidays || []).find(x => x.on <= k && k <= (x.until || x.on)); return h?.hours ? h.hours : site.hours?.[DAYS[d.getDay()]]; };
+const appt = H => [].concat(H ?? []).includes('appt');   // “by appointment” that day: no times to count with
+const ofDay = d => { const k = iso(d), h = (site.holidays || []).find(x => x.on <= k && k <= (x.until || x.on)); return h?.hours ? h.hours : site.hours?.[DAYS[d.getDay()]]; };
+export const hoursOn = d => { const H = ofDay(d); return appt(H) ? [] : H; };
 export const plus = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
 // { on, until, next }: open right now, until when, or when it opens next. null = hours unknown
 export const open = (at = now()) => {
-  if (!site.hours) return null; const m = at.getHours() * 60 + at.getMinutes(), span = d => (hoursOn(d) || []).map(s => s.split('-').map(mins)).map(([a, b]) => [a, b <= a ? b + 1440 : b]);
+  if (!site.hours || appt(ofDay(at))) return null; const m = at.getHours() * 60 + at.getMinutes(), span = d => (hoursOn(d) || []).map(s => s.split('-').map(mins)).map(([a, b]) => [a, b <= a ? b + 1440 : b]);
   for (const [a, b] of span(plus(at, -1))) if (b > 1440 && m < b - 1440) return { on: true, until: clock(b, 1) };
   for (const [a, b] of span(at)) if (m >= a && m < b) return { on: true, until: clock(b, 1), soon: b - m <= 45 };
   for (let i = 0; i < 8; i++) for (const [a] of span(plus(at, i))) if (i || a > m) return { on: false, next: clock(a, 1), day: i == 0 ? 'today' : i == 1 ? 'tomorrow' : LONG[plus(at, i).getDay()], today: !i };

@@ -14,6 +14,24 @@ a.n-say:hover{text-decoration:underline;text-underline-offset:.25em}
 :where(.tone-main,.tone-ink) :is(.says footer,.o-item i){opacity:1}
 :where(.days:empty){min-height:72px}
 :where(.times:empty){min-height:60px}
+.goes{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--line)}
+.goes li{border-bottom:1.5px solid var(--line)}
+.goes li>*{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;align-items:center;min-height:64px;padding:18px 0;color:inherit;text-decoration:none}
+.g-t{grid-column:1;font:var(--w) 1.5rem/1.15 var(--face),serif;letter-spacing:var(--ls)}
+.g-s{grid-column:1;font-size:1.1rem}
+.goes .ic{grid-area:1/2/span 2;width:28px;height:28px;transition:transform .15s}
+.g-t:nth-last-child(2)~.ic{grid-row:1}
+.goes a:hover .ic{transform:translateX(6px)}
+.goes a:hover .g-t{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.18em}
+@media (min-width:900px){.goes li>*{grid-template-columns:minmax(0,5fr) minmax(0,6fr) auto;gap:32px;padding:24px 0}.g-t{font-size:1.9rem}.g-s{grid-area:1/2}.goes .ic{grid-area:1/3}}
+.v-big{font:var(--w) clamp(1.7rem,6.4vw,2.6rem)/1.12 var(--face),serif;letter-spacing:var(--ls);text-wrap:balance}
+.v-also{margin:10px 0}
+.v-also p{padding:6px 0}
+.v-also b,.v-also span{display:block}
+.v-also .tel{display:inline-flex;align-items:center;min-height:48px;font-size:1.25rem}
+.beside{display:grid;grid-template-columns:minmax(0,1fr)}
+.b-side{display:none}
+@media (min-width:900px){.beside{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:72px;align-items:start}.b-side{display:grid;gap:16px;position:sticky;top:32px}.b-side img{width:100%;max-height:640px;border-radius:var(--rad)}.b-side .v-big{font-size:2.2rem}.b-side .now{font-size:1.25rem}}
 .b-told{font-weight:600}
 .b-told:empty{display:none}
 .b-opt{font-weight:400;opacity:.85}
@@ -27,7 +45,10 @@ a.n-say:hover{text-decoration:underline;text-underline-offset:.25em}
 .b-more summary::before{content:"+";width:.7em;font-size:1.3em;line-height:1;font-weight:400}
 .b-more[open] summary::before{content:"–"}
 .b-say{padding:14px 16px;border:1.5px solid var(--line);border-radius:var(--rad);white-space:pre-line;overflow-wrap:anywhere}
-.sendit p+.row{margin-top:18px}
+.sendit p+.row,.sendit .field+.row{margin-top:18px}
+.s-to{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-bottom:16px}
+.s-to span{flex-basis:100%}
+.s-to b{font-size:1.45rem;line-height:1.2;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
 .sendit .b-told:not(:empty){margin-top:14px}
 @media (min-width:900px){.days,.times{flex-wrap:wrap}}
 @media (scripting:none){.b-day,.b-time,.book [type=submit],.quote [type=submit],.order [type=submit],.b-ways button,.count{display:none!important}}

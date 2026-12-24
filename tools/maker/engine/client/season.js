@@ -8,7 +8,7 @@
   const place = () => {
     const hero = D.querySelector('.home .hero'), foot = D.querySelector('.foot'), W = E.clientWidth, top = $$('.top,.s-band').flatMap(e => busy(e));
     if (hero) { // hangs from a top corner of the photo, or of the first screen
-      const pic = $$('img', hero).filter(i => !i.matches('.logo')).map(i => { const a = box(i), b = box(i.parentNode); return [i, [Math.max(a[0], b[0]), Math.max(a[1], b[1]), Math.min(a[2], b[2]), Math.min(a[3], b[3])]]; }).filter(([, r]) => wide(r) > 150 && tall(r) > 90).sort((a, b) => wide(b[1]) * tall(b[1]) - wide(a[1]) * tall(a[1]))[0], h = box(hero), hang = r => [(w, h) => [r[2] - w, r[1], r[2], r[1] + h], (w, h) => [r[0], r[1], r[0] + w, r[1] + h, 1]], R = pic?.[1] || h;
+      const pic = $$('img', hero).filter(i => !i.closest('.logo,.piece')).map(i => { const a = box(i), b = box(i.parentNode); return [i, [Math.max(a[0], b[0]), Math.max(a[1], b[1]), Math.min(a[2], b[2]), Math.min(a[3], b[3])]]; }).filter(([, r]) => wide(r) > 150 && tall(r) > 90).sort((a, b) => wide(b[1]) * tall(b[1]) - wide(a[1]) * tall(a[1]))[0], h = box(hero), hang = r => [(w, h) => [r[2] - w, r[1], r[2], r[1] + h], (w, h) => [r[0], r[1], r[0] + w, r[1] + h, 1]], R = pic?.[1] || h;
       show('hero', [...hang(R), ...pic ? hang(h) : []].filter((_, i) => i % 2 == 0 || !css.getPropertyValue('--s-hero-one')), [...busy(hero, pic?.[0]), ...top], pic ? Math.max(84, Math.min(wide(R) * .42, tall(R) * .78)) : W * .3);
     }
     if (foot) { // stands on the top edge of the footer, or else at the bottom of it

@@ -3,11 +3,11 @@ import { now, add, dayHours, date, weekday, DAY, NAME } from './when.js';
 import { finish, keep } from './send.js';
 const PART = [['Morning', 0, 720], ['Afternoon', 720, 1020], ['Evening', 1020, 1800]], two = n => String(n).padStart(2, '0');
 export const clock = m => { m %= 1440; const h = Math.floor(m / 60); return `${(h + 11) % 12 + 1}${m % 60 ? ':' + two(m % 60) : ''} ${h < 12 ? 'am' : 'pm'}`; };
-// The times to pick from on one day. step = how long one visit takes: then it's exact times only. Without it, morning or afternoon comes first and every half hour after. If we don't know any hours it's only morning or afternoon
+// The times to pick from on one day. step = how long one visit takes: then it's exact times only. Without it, morning or afternoon comes first and every half hour after. A day by appointment, or no hours at all: only morning or afternoon
 export const times = (site, iso, step = 0, at = now()) => {
-  const sure = DAY.some(d => site.hours?.[d]), d = dayHours(site, iso), S = d.spans || (sure || d.name ? null : [[540, 1020]]), k = step || 30, from = iso == at.iso ? at.min + 30 : -1, T = []; if (!S) return [];
-  for (const [a, b] of S) for (let x = a; x + k <= b; x += k) if (x > from) T.push(x); if (!T.length || step && sure) return T.map(clock);
-  const P = PART.filter(([, a, b]) => T.filter(x => x >= a && x < b).length > 1).map(p => p[0]); return [...(P.length > 1 || !sure ? P : []), ...(sure ? T.map(clock) : [])];
+  const sure = DAY.some(d => site.hours?.[d]), d = dayHours(site, iso), soft = !sure || d.appt, S = d.appt ? [[540, 1020]] : d.spans || (sure || d.name ? null : [[540, 1020]]), k = step || 30, from = iso == at.iso ? at.min + 30 : -1, T = []; if (!S) return [];
+  for (const [a, b] of S) for (let x = a; x + k <= b; x += k) if (x > from) T.push(x); if (!T.length || step && !soft) return T.map(clock);
+  const P = PART.filter(([, a, b]) => T.filter(x => x >= a && x < b).length > 1).map(p => p[0]); return [...(P.length > 1 || soft ? P : []), ...(soft ? [] : T.map(clock))];
 };
 // The next days that have a time left, from `lead` days on
 export const days = (site, lead = 0, step = 0, at = now(), want = 7) => { const L = []; for (let i = Math.max(0, lead); i < lead + 45 && L.length < want; i++) { const iso = add(at.iso, i); if (times(site, iso, step, at).length) L.push(iso); } return L; };

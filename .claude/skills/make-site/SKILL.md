@@ -40,11 +40,12 @@ Look at `shots/photos.jpg` yourself: turned the right way, nobody's face or plat
 Read `engine/SITE.md` (every field), and run `node engine/kinds.mjs <kind>`: one screen with what customers of this kind want first, the pages and sections, what the law wants shown, what never to say. No kind that fits: take the nearest.
 
 - **Read the answers twice.** Everything the owner said ends up on the site, in `ask`, or in `left` with the reason.
-  - Two answers to one question (closes at 5, closes at 6): use the clearer or later one, and put it in `ask`.
+  - Two answers to one question (closes at 5, there till 6): pick the safe one, print only that one, everywhere, and put it in `ask`. Never both on the site.
   - Private things (a home address, a cell that's "just for you", a child's name) stay off the site: `left`.
   - Something we don't do (pay on the site, "number one on Google") goes in `ask`, with what we do instead.
   - "Whatever you think": decide, and go on.
 - **The yes and no taps are orders.** No gallery means no gallery.
+- **The first phone screen says what this owner says most.** What people like best about them ("we call the adjuster") is the headline. What they're sick of explaining ("no oil changes", "I don't take divorce cases") sits right above the Call button.
 - **What they already use wins.** A Toast, Square, Vagaro or Booksy link becomes the button. No link: leave `url` out, and the site writes the text message for the customer.
 - **Style:** the word in the answers. "You pick": `grep -h "says:" engine/styles/*/style.mjs` tells who each one suits. Pick the one that fits how this owner talks, looks and what pictures there are. Build it in two styles when you can't decide (it's one word) and keep the better one.
 - **Colors:** what they said about color wins, unless nobody could read it; then as close as you can get, and say so. Nothing said: take them from their logo, sign or pictures.

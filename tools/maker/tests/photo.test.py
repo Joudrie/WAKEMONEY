@@ -1,5 +1,5 @@
 # Tests for engine/photo.py: makes bad pictures out of the demo ones in a temporary folder, runs the tool, checks what it says and saves. Run: python3 tests/photo.test.py
-import json, math, os, subprocess, sys, tempfile, time, unittest
+import json, math, os, random, subprocess, sys, tempfile, time, unittest
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageStat
 
 HERE = os.path.dirname(os.path.abspath(__file__)); TOOL = os.path.join(HERE, '..', 'engine', 'photo.py'); DEMO = os.path.join(HERE, '..', '..', '..', 'docs', 'demo', 'img')
@@ -10,10 +10,24 @@ font = lambda s: ImageFont.load_default(s)
 def phone():  # what a phone writes into a picture: lies on its side, and where it was taken
     x = Image.Exif(); x[0x0112] = 6; x[0x010f] = 'Pretend'; g = x.get_ifd(0x8825); g[1] = 'N'; g[2] = (1.0, 2.0, 3.0); return x
 
+def camera(): x = Image.Exif(); x[0x010f] = 'Pretend'; return x
+
 def menu():
     im = Image.new('RGB', (1500, 2000), '#f6f2e6'); d = ImageDraw.Draw(im)
     for i in range(34): d.text((90, 90 + i * 54), ['Cheese pizza', 'Garden salad', 'Chicken parm', 'Steak tips'][i % 4], fill='#222', font=font(34)); d.text((1250, 90 + i * 54), f'${9 + i}.50', fill='#222', font=font(34))
     return im
+
+def lamp():  # the same menu under a warm lamp
+    r, g, b = menu().split(); return Image.merge('RGB', (r.point(lambda v: v * .92), g.point(lambda v: v * .78), b.point(lambda v: v * .56)))
+
+def fender():  # hands on a red car: one big flat color, two hands, drops and dust all over it
+    R = random.Random(3); c = (178, 24, 28); im = Image.new('RGB', (1500, 1000)); d = ImageDraw.Draw(im); near = lambda k, t=0: tuple(max(0, min(255, int(v * k) + t)) for v in c)
+    for y in range(1000): d.line((0, y, 1500, y), fill=near(.82 + .3 * math.sin(y / 385)))
+    for _ in range(2500): x, y, r = R.randrange(1500), R.randrange(1000), R.choice((2, 3, 3, 4, 5)); d.ellipse((x - r, y - r, x + r, y + r), fill=near(1, R.choice((60, -55, 90))))
+    for x in (260, 900):
+        for i in range(4): d.rounded_rectangle((x + i * 62, 560, x + i * 62 + 52, 820), 26, fill=(214, 160, 128))
+        d.rounded_rectangle((x - 6, 740, x + 250, 1000), 70, fill=(206, 150, 118))
+    return im.filter(ImageFilter.GaussianBlur(1))
 
 def badge():
     im = Image.new('RGB', (1000, 600), 'white'); d = ImageDraw.Draw(im); d.ellipse((380, 40, 620, 280), fill='#c8102e'); d.text((430, 95), 'PP', fill='white', font=font(100)); d.text((110, 340), 'Pretend Pizza', fill='#1b2a49', font=font(120)); return im
@@ -24,7 +38,7 @@ class Photo(unittest.TestCase):
         c.tmp = tempfile.TemporaryDirectory(); c.dir = c.tmp.name; i = f'{c.dir}/photos/in/'; os.makedirs(i)
         dark = ImageEnhance.Brightness(demo('p4')).enhance(.4); dark.transpose(Image.ROTATE_90).save(i + 'IMG_1.JPG', exif=phone(), quality=90)
         demo('margherita').filter(ImageFilter.GaussianBlur(14)).save(i + 'blurry.jpg'); demo('hback').resize((200, 133)).save(i + 'tiny.jpg'); demo('meatballs').save(i + 'good.jpg', quality=92)
-        demo('meatballs').resize((700, 1054)).save(i + 'good again.jpg', quality=70); menu().save(i + 'menu.jpg', quality=88); badge().save(i + 'our logo.png')
+        demo('meatballs').resize((700, 1054)).save(i + 'good again.jpg', quality=70); menu().save(i + 'menu.jpg', quality=88); lamp().save(i + 'lamp.jpg', quality=88, exif=camera()); fender().save(i + 'fender.jpg', quality=92, exif=camera()); badge().save(i + 'our logo.png')
         with open(i + 'broken.jpg', 'w') as f: f.write('nope')
         t = time.time(); c.out = c.run_(); c.took = time.time() - t
 
@@ -50,8 +64,10 @@ class Photo(unittest.TestCase):
         was = light(ImageEnhance.Brightness(demo('p4')).enhance(.4)); self.assertGreater(light(im), was * 1.15); self.assertLess(light(im), light(demo('p4')) * 1.25)
 
     def test_says_the_truth(self):
-        for name, word in (('blurry', 'blurry'), ('tiny', 'tiny'), ('menu', 'paper or a menu'), ('good-again', 'nearly the same as good'), ('our-logo', 'looks like a logo')): self.assertIn(word, self.row(name))
-        for name in ('blurry', 'tiny', 'menu'): self.assertIn('don’t use', self.row(name))
+        for name, word in (('blurry', 'blurry'), ('tiny', 'tiny'), ('menu', 'look: could be paper'), ('lamp', 'look: could be paper'), ('good-again', 'nearly the same as good'), ('our-logo', 'looks like a logo')): self.assertIn(word, self.row(name))
+        for name in ('blurry', 'tiny'): self.assertIn('don’t use', self.row(name))
+        for name in ('menu', 'lamp', 'fender'): self.assertNotIn('don’t', self.row(name))
+        self.assertNotIn('paper', self.row('fender'))
         self.assertIn(' big', self.row('good')); self.assertIn('broken: NOT DONE', self.out); self.assertTrue(os.path.exists(f'{self.dir}/shots/photos.jpg'))
 
     def test_fast(self): self.assertLess(self.took, 15)

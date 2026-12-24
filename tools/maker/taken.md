@@ -81,3 +81,4 @@ A moving piece is one of a kind: that's what the owner is told. Never make one t
 - **blocks**: Three solid blue cubes with the letters C, S and S, like the firm's logo
 - **typewriter**: A 1920s typewriter in ruby enamel that really types, letter by letter
 - **popup**: A big hardcover that opens, and the firm's own white Victorian pops up out of the pages
+- **gloves**: Two hockey gloves with the shop's name on the cuffs drop off, and the ten nails under them get painted and spell the ten letters of the name

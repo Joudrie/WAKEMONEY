@@ -45,8 +45,8 @@ Plain facts, exactly as the owner gave them. Something they didn't say is left o
   "web": "https://www.tonysgarage.com",                              // the final address, when there is one
   "social": { "facebook": "https://…", "instagram": "https://…", "google": "https://…", "yelp": "https://…" },
   "license": ["Repair shop RS 1234"],
-  "hours": { "mon": ["8:00-17:00"], "sat": ["8:00-12:00"], "sun": [] },   // 24 hour clock. [] = closed. Missing day = we don't know. Two stretches: ["11:00-14:00", "17:00-21:00"]
-  "hoursNote": "Drop off any time, there’s a key slot",
+  "hours": { "mon": ["8:00-17:00"], "sat": ["8:00-12:00"], "sun": [], "wed": "appt" },   // 24 hour clock. [] = closed, "appt" = by appointment. Missing day = we don't know. Two stretches: ["11:00-14:00", "17:00-21:00"]
+  "hoursNote": "Drop off any time, there’s a key slot",   // no hours, only this (“Visits are by appointment”) = the site says By appointment where the hours go
   "holidays": [{ "on": "2026-12-25", "name": "Christmas", "hours": [] }],   // shows two weeks before, and changes "Open now"
   "notice": { "say": "Closed for vacation July 1 to 7", "from": "2027-06-20", "until": "2027-07-07", "to": "contact" },   // strip across the top. Comes and goes by itself
 
@@ -54,18 +54,21 @@ Plain facts, exactly as the owner gave them. Something they didn't say is left o
   "fonts": [],                          // [headline, text] to use other lettering than the style's own. The build sets it as wide as the style's, so it always fits
   "motif": "",                          // another trade pattern than the kind's (names in engine/motifs.mjs), "plain" for none
   "what": "Auto body shop",             // what goes in “… in Saugus”. Left out = from the kind
+  "letters": "",                        // "large" = everything a size up, for places with older customers
   "styles": { "warm": { "home": { "photo": "door" } } },             // small changes that only count in one style
   "logo": { "file": "logo", "plate": 0 },                            // their own logo, never an invented one. plate = it's a rectangle, not a cut-out
   "piece": { "file": "piece.js", "what": "A tow truck that …", "hint": "Honk", "opt": {} },   // only when they want something that moves
 
-  "home": { "head": ["Honest car repair", "in Saugus"], "say": "One or two plain sentences.", "photo": "bay", "parts": [ …sections, in order… ] },
+  "home": { "head": ["Honest car repair", "in Saugus"], "say": "One or two plain sentences.", "photo": "bay", "parts": [ …sections, in order… ],
+    "rows": [["First meeting, 45 minutes", "$150"]],                 // up to 2 extra lines on the first screen, next to the address and hours
+    "google": "" },                                                  // the text under the name in Google, when it should be another one than "say"
   "first": "book",                      // the button customers need most
   "second": "call",
   "do": ["services", "directions", "hours"],                         // the other quick buttons
   "actions": { "book": { "label": "Book a time", "short": "Book", "url": "https://…" } },   // only to change one
 
   "list": [{ "name": "Brakes", "note": "", "cols": [], "items": [{ "name": "Front pads", "note": "Most cars", "price": "$180" }] }], "listAsOf": "Prices checked December 2026",
-  "photos": [{ "file": "bay", "alt": "A Civic on the lift", "say": "New struts", "in": ["Suspension"] }],
+  "photos": [{ "file": "bay", "alt": "A Civic on the lift", "say": "New struts", "in": ["Suspension"], "focus": "50% 20%" }],   // focus = the spot that has to stay in when the photo is cut: from the left, from the top
   "beforeAfter": [{ "before": "dent-1", "after": "dent-2", "say": "Shopping cart, one afternoon" }],
   "book": { "with": "Square", "url": "https://…" },                  // no url: { "what": ["Oil change"], "lead": 1 } and they ask for a time by text or email
   "quote": { "ask": ["What car is it?", "What happened?"], "photos": 1, "url": "" },
@@ -82,7 +85,8 @@ Plain facts, exactly as the owner gave them. Something they didn't say is left o
     { "id": "services", "nav": "Services", "head": ["What we fix"], "say": "One plain sentence.", "photo": "", "parts": [["list", {}], ["faq", { "head": ["Good to know"] }]] }
   ],
 
-  "ask": ["Do you do inspections?"],    // goes in ASK.md, never on the website
+  "ask": ["Do you do inspections?"],    // the owner's real decisions, most important first. The first 6 are on top of ASK.md, the rest under Later. Never on the website
+  "asked": ["hours"],                   // questions the build adds by itself and that are answered already. It prints their names after every build
   "ok": { "24": "their phone line is 24 hours" },                    // a number or claim the check stopped at that is fine, and why
   "left": { "781-555-0199": "his own cell, he said not to post it" },   // something the owner gave us that is kept off the site, and why
   "gift": "https://…", "jobs": "https://…",                          // links, only when they have them
@@ -93,6 +97,9 @@ Plain facts, exactly as the owner gave them. Something they didn't say is left o
 
 ## Buttons (actions)
 `call` `text` `email` `directions` `hours` `book` `quote` `order` `services` `menu` `prices` `photos` `classes` `about` `contact` `people` `faq` `area` `homes` `docs` `facebook` `instagram`. Each one goes where it really can: a phone call, a text, the owner's own booking or ordering page, or the page on this site that has it. One that can't go anywhere is left out by itself. There are no buttons that do nothing.
+
+## Changes for one customer
+`parts/<name>.mjs` (+ `.css`, `.js`) in the customer's own folder goes before the engine's section with that name, or adds a new one. `styles/<name>/` does the same with a whole style: copy it from `engine/styles` first. For a few lines, `extra.css` is enough: it comes last.
 
 ## Sections (parts)
 `do` `list` `photos` `beforeafter` `book` `quote` `order` `classes` `hours` `find` `area` `about` `people` `faq` `said` `homes` `docs` `note` `piece` `html`

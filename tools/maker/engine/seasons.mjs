@@ -32,7 +32,7 @@ export const read = (season, { kind = '', warn = [] } = {}) => [].concat(season 
   if (typeof s == 'string') s = { look: s }; const L = LOOKS[s?.look], no = m => (warn.push(`season: ${m}`), []); if (!L) return no(`there’s no look called “${s?.look ?? ''}”. There is: ${Object.keys(LOOKS).join(', ')}.`);
   const say = String(s.say || L.say).trim(); if (!say) return no('the sale look needs the owner’s own words in “say” (what’s on sale, how much, until when), so it was left out.');
   let { from = '', until = '' } = s; if (s.look == 'sale' && !(from && until)) return no('the sale look needs “from” and “until”, so it was left out.');
-  for (const d of [from, until]) if (d && (!DAY.test(d) || isNaN(num(d)))) return no(`${s.look}: “${d}” isn’t a date. Write it like 2026-12-01.`);
+  for (const d of [from, until]) if (d && (!DAY.test(d) || new Date(num(d) * 864e5).getUTCDate() != d.slice(-2))) return no(`${s.look}: “${d}” isn’t a date. Write it like 2026-12-01.`);
   if (!from != !until || from.length != until.length) { const y = +(from || until).slice(0, 4), full = (from || until).length > 5; if (!from) from = (full ? `${L.from > until.slice(5) ? y - 1 : y}-` : '') + L.from; else if (!until) until = (full ? `${L.until < from.slice(5) ? y + 1 : y}-` : '') + L.until; else return no(`${s.look}: write both dates with the year, or both without.`); }
   if (!from) ({ from, until } = L); if (from.length > 5 && from > until) return no(`${s.look}: it ends (${until}) before it starts (${from}), so it was left out.`);
   return [{ look: s.look, from, until, say, to: s.to || '', quiet: s.quiet ?? (QUIET.includes(kind) ? 1 : 0), days: (num(until) - num(from) + 365) % 365 }];

@@ -226,6 +226,10 @@ def one_color(im):  # how much of it is the same color as the background
     s = im.convert('RGB').resize((80, 80), Image.NEAREST); q = s.quantize(24, dither=0); h = q.histogram(); k = max(range(24), key=lambda i: h[i]) * 3
     d = ImageChops.difference(s, Image.new('RGB', s.size, tuple(q.getpalette()[k:k + 3]))).split(); return sum(ImageChops.lighter(ImageChops.lighter(d[0], d[1]), d[2]).histogram()[:13]) / 6400
 
+def pale(im):  # how much of it is light with little color, next to its own lightest part. Paper is, under a warm lamp too. A red fender isn't
+    s = fit(im.convert('RGB'), 240).filter(ImageFilter.MaxFilter(5)).resize((40, 40), Image.BOX).tobytes(); P = [s[i:i + 3] for i in range(0, len(s), 3)]; top = max(90, sorted(max(p) for p in P)[len(P) * 95 // 100])
+    return sum(max(p) > .55 * top and max(p) - min(p) < .5 * max(p) for p in P) / len(P)
+
 def kind(im, info, crop):  # photo, shot (screenshot), paper, or art (a logo, a drawing)
     if im.mode == 'RGBA': return 'art'
     f = flat(im); w, h = im.size; share, text, rows, strokes = writing(im); info['strokes'] = strokes; W, H = info['size']; png = info['fmt'] == 'PNG'
@@ -233,7 +237,7 @@ def kind(im, info, crop):  # photo, shot (screenshot), paper, or art (a logo, a 
     if not info['camera'] and not crop:
         if info['shot'] or (H / W > 1.9 or H / W > 1.7 and W in (640, 720, 750, 828, 1080, 1125, 1170, 1179, 1206, 1242, 1260, 1284, 1290, 1320, 1440)) and (f > .65 or f > .3 and (png or bar(im))): return 'shot'
     plain = 0 if info['camera'] else one_color(im); art = plain > .5 or not info['camera'] and f > .65 and sum(shift(im.convert('L'), 1, 0).histogram()[40:]) > .025 * w * h
-    if share > .38 and (text > .2 or rows > .74 or not art) or not art and share > .3 and text > .165: return 'paper'
+    if (share > .38 and (text > .2 or rows > .74 or not art) or not art and share > .3 and text > .165) and pale(im) > .5: return 'paper'
     if art: return 'art'
     return 'shot' if png and not info['camera'] and not crop and W > H and W >= 1000 and f > .5 and text > .05 else 'photo'
 
@@ -446,7 +450,8 @@ def judge(r):
     if k == 'shot':
         r['good'] = 'don’t use'; c = r['inside']
         W.append('looks like a screenshot' + (': the photo in it is  crop ' + ','.join(f'{v:g}' for v in c) + '  (better: ask for the photo itself)' if c else ''))
-    if k == 'paper': r['good'] = 'don’t use'; W.append('a page to read: type it in, don’t show it' if info['pdf'] else 'looks like paper or a menu: read it, type it in, don’t show it')
+    if k == 'paper' and info['pdf']: r['good'] = 'don’t use'; W.append('a page to read: type it in, don’t show it')
+    elif k == 'paper': W.append('look: could be paper. If it’s a menu or a list, type it in')
     if k == 'art': W.append('looks like a logo or a drawing, not a photo: try  logo')
     if math.sqrt(w * h) < 330: W.append('tiny: ask for the original')
     elif math.sqrt(w * h) < 740 and k == 'photo': W.append('small file: ask for the original')

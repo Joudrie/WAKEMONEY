@@ -10,3 +10,11 @@
 [data-style=clean] .g-top:not(:has(h3:not(:empty),.g-note,.g-cols)){display:none}
 [data-style=clean] .qs{align-content:start}
 @media(min-width:900px){[data-style=clean] .g-top:not(:has(h3:not(:empty)))~.items{grid-column:1/-1}}
+/* bold: the + on a colored question list, and two gaps between the words over the hours */
+[data-style=bold] .p-faq:is(.tone-tint,.tone-main,.tone-ink) .qs summary::after{color:inherit}[data-style=bold] .p-hours>header .l{margin-right:0}
+/* classic: a long address ran out of the frame */
+[data-style=classic] .line:not([data-fact=hours])>span{flex:0 1 auto}
+/* classic on a computer: a longer menu broke in two, on top of the name */
+@media(min-width:900px){[data-style=classic] .home .nav{font-size:clamp(15px,calc((50vw - 180px - 18px*(var(--nav-n) - 1))/(var(--nav-c)*.55)),1rem)}[data-style=classic][data-menu=long] .frame{padding-top:124px}}
+/* classic: a two-line name in the open menu stood to the left */
+@media(max-width:899px){[data-style=classic] .nav a{text-align:center;text-wrap:balance}}
