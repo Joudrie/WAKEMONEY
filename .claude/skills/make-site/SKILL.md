@@ -49,7 +49,9 @@ Read `engine/SITE.md` (every field), and run `node engine/kinds.mjs <kind>`: one
 - **Style:** the word in the answers. "You pick": `grep -h "says:" engine/styles/*/style.mjs` tells who each one suits. Pick the one that fits how this owner talks, looks and what pictures there are. Build it in two styles when you can't decide (it's one word) and keep the better one.
 - **Colors:** what they said about color wins, unless nobody could read it; then as close as you can get, and say so. Nothing said: take them from their logo, sign or pictures.
 - **Words:** plain and short, like the owner talking, in their own phrases. The first headline says what they do and where. No "elevate", "seamless", "crafted", "passion", "experience", "trusted", no exclamation marks, no long dashes. ’ for apostrophes. Every page needs a reason to be there: a page with two sentences on it isn't a page.
-- **Pictures:** only the ones marked good. A bad picture makes a good site look cheap, and a site with none can look finished. The best one goes on top. Say in `alt` what you see. No faces of customers, no kids, no readable plates: `photo.py set <name> blur …`. A blurry logo gets redrawn cleanly with the same words, shapes and colors, or left out. Never invent one.
+- **Pictures:** `photo.py` only guesses. Look at every one yourself; you decide. An owner's best real picture that's a bit small beats a sharp dull one. A bad picture makes a good site look cheap, and a site with none can look finished. The best one goes on top. Say in `alt` what you see. No faces of customers, no kids, no readable plates: `photo.py set <name> blur …`. A blurry logo gets redrawn cleanly with the same words, shapes and colors, or left out. Never invent one.
+
+- **Something this owner needs that no section does:** write your own in the site's `parts/` folder (SITE.md shows how). What makes them different is worth 5 minutes.
 
 `node engine/build.mjs`, and fix what it says. Look right away: `node engine/look.mjs home`.
 
@@ -72,7 +74,7 @@ Fix the worst things, run the check once more, and stop.
 
 ## 5. Save and show
 1. `node engine/build.mjs --done` writes the end time.
-2. **Save it.** Pretend owners (the answers say so) stay on this computer. A real customer gets a private repo of their own: [save.md](save.md).
+2. **Save it.** Pretend owners (the answers say so) stay on this computer, with `"sample": 1` in `site.json`. A real customer gets a private repo of their own: [save.md](save.md).
 3. **Show Sean**, in the fewest words possible:
    - send `shots/check.jpg`, and the practice address if there is one (the skill `site-live` puts it there),
    - how long it took,
