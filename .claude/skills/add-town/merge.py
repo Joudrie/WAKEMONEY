@@ -34,6 +34,10 @@ for f in sys.argv[2:]:
         if x['open'] not in('yes','probably') or x['site'] in('fine','ask') or x['phone_ok']=='no': x['wrong']=x['offer']=''   # nothing to say to somebody we don't call
         x['source']=s[:8]; X[i]={k:x.get(k,'') for k in KEEP}
 L=sorted(X.values(),key=lambda x:(x['id'].split('-')[0],int(x['id'].split('-')[1]))); os.makedirs('work/leads',exist_ok=True)
+NA=set(json.load(open('work/leads/no-address.json'))) if os.path.exists('work/leads/no-address.json') else set()
+for x in L:   # a home daycare's license page has the person's name in its address and their street on it, so we link the town's list instead
+    if re.search('home daycare',x['note'],re.I) and x['id'] not in NA: bad.append(f"{x['id']} {x['name']}: a home daycare, add it to work/leads/no-address.json")
+    if x['id'] in NA: x['source']=list(dict.fromkeys(re.sub(r'(childcarecenter\.us)/provider_detail/.*[-_]((?:north[-_])?[a-z]+)[-_]ma$',r'\1/massachusetts_homecare/\2_ma_city',u) for u in x['source']))
 json.dump(L,open(OUT,'w'),indent=1,ensure_ascii=False); C=collections.Counter
 print(len(L),'in',OUT,dict(C(x['open'] for x in L)),dict(C(x['site'] for x in L)),dict(C(x['phone_ok'] for x in L)))
 good=[x for x in L if x['open'] in('yes','probably') and x['site']not in('fine','ask') and not x['skip'] and x['phone'] and x['phone_ok']!='no']; print(len(good),'are ready to call:',dict(C(x['id'].split('-')[0] for x in good)))
