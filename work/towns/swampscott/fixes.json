@@ -1,0 +1,819 @@
+[
+ {
+  "id": "Swa-14",
+  "name": "Raffaele's Hair Salon",
+  "open": "probably",
+  "why": "Listings agree; newest dated items are a 2017 magazine profile and 2020-era news",
+  "phone": "(781) 592-1145",
+  "phone_ok": "listed",
+  "website": "http://raffaeleshairsalon.com",
+  "website_state": "down",
+  "note": "Long-running salon, open since 1977 by its listing. The website in the listing no longer resolves.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/swampscott-ma/beauty-salons",
+   "https://01907themagazine.com/life-is-beautiful-for-four-decades-raffaele-balducci-has-been-a-cut-above/",
+   "http://raffaeleshairsalon.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-51",
+  "name": "Enzos Nahant Garage",
+  "open": "yes",
+  "why": "Google review shown on Birdeye as 3 months old (about Sep 2026)",
+  "phone": "(781) 581-0011",
+  "phone_ok": "listed",
+  "website": "https://www.nahantgarage.com",
+  "website_state": "ask",
+  "note": "A listing links nahantgarage.com, which shows a bot check, so it was not viewed and could be a real site. enzosgarage.com is a parked domain.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (22)",
+  "page": "",
+  "source": [
+   "https://reviews.birdeye.com/enzos-nahant-garage-166548872445243",
+   "https://www.superpages.com/nahant-ma/auto-repair",
+   "https://www.nahantgarage.com",
+   "https://enzosgarage.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-101",
+  "name": "All About Dance",
+  "open": "probably",
+  "why": "Directory listings agree; nothing dated 2026 found, nothing against",
+  "phone": "(781) 592-3262",
+  "phone_ok": "listed",
+  "website": "https://www.allaboutdanceswampscott.com/",
+  "website_state": "ask",
+  "note": "Both its web addresses (also allaboutdance1.com) showed a bot check, so the site was not judged. A script's earlier read saw a 2016 copyright.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.allaboutdanceswampscott.com/",
+   "https://www.allaboutdance1.com/",
+   "https://patch.com/massachusetts/swampscott/directory/listing/9602/all-about-dance"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-168",
+  "name": "Ultra Hair & Nail Design",
+  "open": "unsure",
+  "why": "Fresha now lists a different salon, Revive Hair Design, at 177 Essex St",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "May have closed or changed names. Recorded phone not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.fresha.com/lp/en/bt/spas/in/us-boston/swampscott",
+   "https://patch.com/massachusetts/swampscott/bp--prom-is-in-the-air"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-204",
+  "name": "All Eye Care Pc",
+  "open": "probably",
+  "why": "NPI, Demandforce and Birdeye listings agree; nothing dated 2026",
+  "phone": "(339) 440-5105",
+  "phone_ok": "listed",
+  "website": "https://visionsource-avcma.com/",
+  "website_state": "down",
+  "note": "Appears to trade as Advanced Vision Center (same address and phone). Its listed web address now forwards to the Vision Source doctor finder.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.8 (339)",
+  "page": "",
+  "source": [
+   "https://npifinder.com/1760655591/all-eye-care-pc",
+   "https://local.demandforce.com/b/advancedvisioncenterswampscott",
+   "https://reviews.birdeye.com/advanced-vision-center-155756397809366",
+   "https://visionsource-avcma.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-206",
+  "name": "Michael Faynzilberg Dmd Pc",
+  "open": "yes",
+  "why": "Practice website is taking bookings for 2027, seen Dec 2026",
+  "phone": "(781) 595-0596",
+  "phone_ok": "site",
+  "website": "https://whitingdentalarts.com/",
+  "website_state": "fine",
+  "note": "Trades as Whiting Dental Arts, which Dr. Faynzilberg owns. It has a good, phone-friendly website.",
+  "skip": "",
+  "ask_for": "Michael Faynzilberg",
+  "stars": "4.9 (65)",
+  "page": "",
+  "source": [
+   "https://whitingdentalarts.com/",
+   "https://reviews.birdeye.com/kropa-dental-assoc-146428184897934"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-212",
+  "name": "Schedio Group Inc",
+  "open": "unsure",
+  "why": "Hardly any trace; no listing ties the firm to this address",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "ask",
+  "note": "No phone on record and none found. A schediogroup.com address showed a bot check and is not confirmed as theirs.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.schediogroup.com/",
+   "https://www.crunchbase.com/organization/schedio-grp"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-259",
+  "name": "Poulin Electric Company, Inc.",
+  "open": "probably",
+  "why": "Several directory listings agree; no 2026 item found",
+  "phone": "(781) 581-1186",
+  "phone_ok": "listed",
+  "website": "http://www.poulinelectriccoinc.com/",
+  "website_state": "down",
+  "note": "Own domain no longer resolves. Only an automatic directory page at poulinelectriccoinc.localsearch.com was found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.8 (14)",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/nahant-ma/electric-companies",
+   "https://poulinelectriccoinc.localsearch.com/",
+   "https://www.bestprosintown.com/ma/nahant/electricians/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-260",
+  "name": "Herman Allen & Tricia",
+  "open": "unsure",
+  "why": "No trace found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Nothing found for this name, and the phone could not be confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/nahant-ma/general-contractors"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-276",
+  "name": "Nahant Roofing",
+  "open": "unsure",
+  "why": "Only an undated roofing directory listing",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "The number on record, (857) 888-9980, is listed under Amancio Painting at the same address, whose listed website is dead. May be the same operator; ask who you have reached.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://roofing-directory.vercel.app/in/massachusetts/roofing-companies-nahant",
+   "https://www.superpages.com/nahant-ma/general-contractors"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-280",
+  "name": "Swampscott Family Child Care",
+  "open": "unsure",
+  "why": "A directory says it is no longer in current state licensing data; other listings are undated",
+  "phone": "(781) 599-7189",
+  "phone_ok": "listed",
+  "website": "http://www.swampscottfamilychildcare.com",
+  "website_state": "ask",
+  "note": "May no longer be licensed. The listed website only returned an error or reset the connection, so it may be dead.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "3.5 (3)",
+  "page": "",
+  "source": [
+   "https://childcarecenter.us/provider_detail/swampscott_family_childcare_swampscott_ma",
+   "https://www.care.com/b/l/swampscott-family-child-care/swampscott-ma",
+   "http://swampscottfamilychildcare.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-281",
+  "name": "Aleph Academy",
+  "open": "probably",
+  "why": "On a Boston JCC school list posted March 2026; other listings agree",
+  "phone": "(781) 581-3833",
+  "phone_ok": "listed",
+  "website": "http://www.thealephacademy.com/",
+  "website_state": "down",
+  "note": "Its website shows 'Website Expired' and no newer one was found. A preschool housed at Chabad of the North Shore.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.thealephacademy.com/",
+   "https://www.bostonjcc.org/wp-content/uploads/2026/03/jewish-ed.pdf",
+   "https://cjp.org/our-work/future-generations/families-with-young-children/jewish-preschools-and-day-schools/jewish-p"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-285",
+  "name": "Red Rock Dental",
+  "open": "probably",
+  "why": "Listings agree; Birdeye reviews about a year old, nothing against",
+  "phone": "(781) 590-3606",
+  "phone_ok": "listed",
+  "website": "http://www.redrockdental.org",
+  "website_state": "ask",
+  "note": "Its website showed a bot check, so it was not judged. Other listings also give (781) 599-4505. redrockdental.com is a domain for sale, not theirs.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (172)",
+  "page": "",
+  "source": [
+   "http://www.redrockdental.org",
+   "https://startpage.mapquest.com/us/massachusetts/red-rock-dental-21028147",
+   "https://local.demandforce.com/b/redrockdental",
+   "https://reviews.birdeye.com/red-rock-dental-parisa-safaei-dmd-165596883814143"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-288",
+  "name": "Cosmetic and Family Dentistry of the North Shore",
+  "open": "probably",
+  "why": "Several listings agree; newest review seen is about 3 years old",
+  "phone": "(781) 593-1180",
+  "phone_ok": "listed",
+  "website": "https://www.bryancousindmd.com/",
+  "website_state": "down",
+  "note": "The web address is now a parked GoDaddy page. Listings also show (781) 443-8268 (the number on record) and (781) 598-1108.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.8 (97)",
+  "page": "",
+  "source": [
+   "https://www.bryancousindmd.com/",
+   "https://practicefinder.newpatientsinc.com/dental/cosmetic-and-family-dentistry-of-the-north-shore-pc-swampscott-ma/",
+   "https://www.superpages.com/swampscott-ma/dentists",
+   "https://reputation.recallmax.com/cosmetic-family-dentistry-of-the-north-shore-167372129449800",
+   "https://startpage.mapquest.com/us/massachusetts/cousin-bryan-p-dmd-358614329"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-292",
+  "name": "Swampscott Glass Co",
+  "open": "probably",
+  "why": "Listings agree on name and phone; newest dated review mentioned is from 2023",
+  "phone": "(781) 599-7600",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "No website of their own found; quest.com on record is unrelated. One directory also shows a different address, so confirm they are still trading.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://startpage.mapquest.com/us/massachusetts/swampscott-glass-company-123098",
+   "https://prod.bbb.org/us/ma/swampscott/category/window-glass"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-306",
+  "name": "On Motors",
+  "open": "unsure",
+  "why": "No listing found under this name in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://on-motors.square.site/",
+  "website_state": "ask",
+  "note": "The Square page shows a bot check, so it was not viewed. A directory lists Paradise Auto Service at the same address, and the phone could not be confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://on-motors.square.site/",
+   "https://bbb.org/us/ma/swampscott/category/auto-repair"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-321",
+  "name": "Melissa D. Lee",
+  "open": "probably",
+  "why": "On the Dalton & Finegold law firm's team page, seen Dec 2026; page not dated",
+  "phone": "(617) 637-8219",
+  "phone_ok": "site",
+  "website": "https://www.dfllp.com/team/melissa-lee/",
+  "website_state": "fine",
+  "note": "An associate at the Dalton & Finegold law firm, not an own practice. The firm has its own site and lists no Swampscott office.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.instagram.com/attorneymelissadlee/",
+  "source": [
+   "https://www.dfllp.com/team/melissa-lee/",
+   "https://www.dfllp.com/our-team/",
+   "https://www.dfllp.com/locations/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-323",
+  "name": "Rainbow Family Daycare",
+  "open": "probably",
+  "why": "Care.com and BeAKid listings agree; no dated activity seen",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Home daycare with only listing pages (Care.com, BeAKid; Facebook on record). Phone not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (4)",
+  "page": "",
+  "source": [
+   "https://www.care.com/family-day-care/swampscott-ma",
+   "https://beakid.com/ma/swampscott/rainbow-family-daycare-address"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-330",
+  "name": "Paradise gym",
+  "open": "unsure",
+  "why": "Only undated listings; newest reviews about 8 years old and its domain is for sale",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.paradisegym.com",
+  "website_state": "down",
+  "note": "paradisegym.com is for sale. Recorded phone not confirmed; check it is still a gym at 21 Elm Pl before pitching.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.1 (7)",
+  "page": "",
+  "source": [
+   "https://www.paradisegym.com/lander",
+   "https://reviews.birdeye.com/paradise-gym-170152766154227"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-336",
+  "name": "CGP Landscaping",
+  "open": "unsure",
+  "why": "No dated activity or listing found; old web address is parked",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://CGPLandscaping.com/",
+  "website_state": "down",
+  "note": "CGPLandscaping.com is now a parked page with someone else's (833) number; don't call that one. Recorded phone not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://CGPLandscaping.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-337",
+  "name": "Rick Alex Home Repair",
+  "open": "unsure",
+  "why": "Own website and a directory listing, neither dated",
+  "phone": "(781) 268-3030",
+  "phone_ok": "site",
+  "website": "http://www.rickalex.com/",
+  "website_state": "old",
+  "note": "Very dated site: tiny on a phone, with a hit counter. It gives a different number from the one on record, (781) 670-7282.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.rickalex.com/",
+   "http://www.rickalex.com/6215.html",
+   "https://lantern.llc/b/rick-alex-home-repair-swampscott"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-391",
+  "name": "Joseph Marino Landscaping",
+  "open": "unsure",
+  "why": "Only trace is a Checkbook listing with one 2016 review",
+  "phone": "(781) 592-8213",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "No website, only a Checkbook listing. May or may not still be working.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.checkbook.org/ma/swampscott/landscapers/joseph-marino-landscaping/xyrsn"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-392",
+  "name": "Hawthorne's Crossing",
+  "open": "unsure",
+  "why": "No listing for this agency found; results only show the condo complex of the same name",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://hawthorne-s-crossing.hub.biz/",
+  "website_state": "page",
+  "note": "Only a hub.biz directory page (bot check, not read) and a Facebook address on record. May be tied to the condo complex; phone not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://hawthorne-s-crossing.hub.biz/",
+   "https://www.compass.com/building/hawthornes-crossing-swampscott-ma/796543291644985261/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-393",
+  "name": "Umka Academy Daycare",
+  "open": "unsure",
+  "why": "No trace found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "ask",
+  "note": "Nothing found, and the phone could not be confirmed. www.umkaacademy.com shows a bot check and was not viewed; we don't know it is theirs.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.umkaacademy.com/",
+   "https://umkaacademy.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-403",
+  "name": "Faina Snitkovsky Core Real Estate",
+  "open": "probably",
+  "why": "Zillow profile shows recent sales; reviews mention 2025",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "An individual agent with CORE RE, not a separate business. Zillow profile only; phone not confirmed.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.zillow.com/profile/Faina Snitkovsky"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-404",
+  "name": "Teremok Family Daycare",
+  "open": "probably",
+  "why": "State child care license (issued Nov 2024) shown as active on a directory; not dated 2026",
+  "phone": "(781) 731-5890",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Home daycare with an Instagram profile and no website found. Teremok Inc on Burrill St is a separate listing.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.instagram.com/teremok.swampscott/",
+  "source": [
+   "https://childcarecenter.us/provider_detail/nadtocheva-nina-swampscott-ma",
+   "https://www.instagram.com/teremok.swampscott/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-410",
+  "name": "Ford Painting and Wallpapering",
+  "open": "unsure",
+  "why": "No trace found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Nothing found for this name, and the phone could not be confirmed. A directory shows a different painter, Presto Painting, at the same address.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://bbb.org/us/ma/swampscott/category/painting-contractors"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-412",
+  "name": "Masscoast Landscape",
+  "open": "probably",
+  "why": "Directory listing with one undated review; nothing against it",
+  "phone": "(781) 593-3293",
+  "phone_ok": "listed",
+  "website": "http://masscoastlandscape.com",
+  "website_state": "ask",
+  "note": "The site refused our request (error 406), so it was not viewed. Check it in a normal browser before pitching.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (1)",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/swampscott-ma/landscape-designers-consultants",
+   "http://masscoastlandscape.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-417",
+  "name": "Oceanside Dental Associates",
+  "open": "probably",
+  "why": "Several directory listings agree; newest review seen is about 7 years old",
+  "phone": "(781) 598-0040",
+  "phone_ok": "listed",
+  "website": "http://oceansidedental.comcastbiz.net",
+  "website_state": "down",
+  "note": "Its listed Comcast web address no longer resolves. One directory gives (781) 324-6997 instead.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (5)",
+  "page": "https://www.facebook.com/pages/Oceanside-Dental-Associates/124760654244458",
+  "source": [
+   "https://doctor.webmd.com/practice/oceanside-dental-associates-pc-dd457152-4c73-4170-9800-2c985c5c9492",
+   "https://reviews.birdeye.com/oceanside-dental-asscociates-146481415439781",
+   "https://practicefinder.newpatientsinc.com/dental/oceanside-dental-associates-p-c-swampscott-ma/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-421",
+  "name": "A Touch Of Health Chiropractic",
+  "open": "probably",
+  "why": "Several listings agree; reviews seen are 8 or more years old",
+  "phone": "(781) 592-7600",
+  "phone_ok": "listed",
+  "website": "https://doctoramar.com/",
+  "website_state": "down",
+  "note": "The website listed for them is now a parked GoDaddy page. They have a Facebook page.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (150)",
+  "page": "https://www.facebook.com/atouchofhealthchiro",
+  "source": [
+   "https://reviews.birdeye.com/a-touch-of-health-chiropractic-155725351546829",
+   "https://doctoramar.com/",
+   "https://startpage.mapquest.com/us/massachusetts/a-touch-of-health-21028230"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-423",
+  "name": "Autobahn Motor Werks",
+  "open": "probably",
+  "why": "Own site and listings agree; newest review seen about a year old",
+  "phone": "(781) 595-0005",
+  "phone_ok": "site",
+  "website": "https://www.autobahnmotorwerks.com/",
+  "website_state": "old",
+  "note": "Has its own site that fits a phone but is just one short, very plain page.",
+  "skip": "",
+  "ask_for": "Ed Albrecht",
+  "stars": "4.9 (14)",
+  "page": "",
+  "source": [
+   "https://www.autobahnmotorwerks.com/",
+   "https://reviews.birdeye.com/autobahn-motor-werks-167708706975607",
+   "https://startpage.mapquest.com/us/massachusetts/autobahn-motor-werks-123394"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-432",
+  "name": "Kropa Dental Associates",
+  "open": "moved",
+  "why": "Whiting Dental Arts' site says Dr. Kropa now practices there (seen Dec 2026)",
+  "phone": "(781) 595-0596",
+  "phone_ok": "site",
+  "website": "https://whitingdentalarts.com/",
+  "website_state": "fine",
+  "note": "The practice has joined Whiting Dental Arts at 990 Paradise Rd. Don't call as a separate business.",
+  "skip": "same as Swa-206",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://whitingdentalarts.com/about/",
+   "https://reviews.birdeye.com/kropa-dental-assoc-146428184897934"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-450",
+  "name": "Reinold Contracting",
+  "open": "probably",
+  "why": "BuildZoom shows a 2025 project; listings agree on address and phone",
+  "phone": "(617) 590-1504",
+  "phone_ok": "listed",
+  "website": "https://www.reinoldcontracting.com/",
+  "website_state": "old",
+  "note": "Website is live but not made for phones (tiny text) and very dated. Also listed as James Reinold Construction.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (3)",
+  "page": "",
+  "source": [
+   "https://www.reinoldcontracting.com/",
+   "https://www.zoominfo.com/c/reinold-contracting/410385957",
+   "https://www.buildzoom.com/contractor/james-reinold-construction",
+   "https://reviews.birdeye.com/reinold-contracting-167479313456586"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-452",
+  "name": "Sudsy Sponge",
+  "open": "unsure",
+  "why": "No trace found in search; its Facebook page asks for login",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Only the Facebook address on our record, which could not be read. Phone not confirmed anywhere.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/2270329216571553",
+  "source": [
+   "https://www.facebook.com/2270329216571553"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-464",
+  "name": "Step By Step Child Daycare Center",
+  "open": "unsure",
+  "why": "No listing found under this name at this address in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "A directory lists New Sunrise Preschool at this address, so the name may have changed. The phone could not be confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://thedaycarebook.pages.dev/daycare/new-sunrise-preschool"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-465",
+  "name": "Federal Environmental Group, Inc",
+  "open": "no",
+  "why": "BBB lists it as believed out of business (undated)",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://fedenvironmentalgroup.com",
+  "website_state": "down",
+  "note": "BBB says it is believed to be out of business, and the web address no longer resolves.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://prod.bbb.org/us/ma/swampscott/profile/asbestos-removal/federal-environmental-group-inc-0021-455980",
+   "https://fedenvironmentalgroup.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-472",
+  "name": "Shirat Hayam Preschool",
+  "open": "yes",
+  "why": "Its website lists 2026 High Holy Days; Boston JCC school list posted March 2026",
+  "phone": "(781) 598-3311",
+  "phone_ok": "listed",
+  "website": "https://shirathayam.org/center-for-early-education/",
+  "website_state": "fine",
+  "note": "Preschool run by Congregation Shirat Hayam, with a good phone-friendly page on the congregation's site. The site shows (781) 599-8005 for the congregation.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://shirathayam.org/center-for-early-education/",
+   "https://www.bostonjcc.org/wp-content/uploads/2026/03/jewish-ed.pdf",
+   "https://cjp.org/our-work/future-generations/families-with-young-children/jewish-preschools-and-day-schools/jewish-p"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-489",
+  "name": "Atlantic Crossing",
+  "open": "unsure",
+  "why": "No agency listing found; the name matches a housing development built around 2014",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.atlanticcrossinghomes.com/",
+  "website_state": "down",
+  "note": "Looks like the sales name for the Atlantic Crossing homes, not a realty office. Its web address is dead and the phone is not confirmed.",
+  "skip": "not a business",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.atlanticcrossinghomes.com/",
+   "https://www.redfin.com/sitemap/MA/01907/street/Atlantic+Xing",
+   "https://raveis.com/property/flyer/19322968"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-614",
+  "name": "benevento insurance agency",
+  "open": "moved",
+  "why": "Cross Insurance says the agency became part of Cross in 2025",
+  "phone": "(781) 599-3411",
+  "phone_ok": "listed",
+  "website": "https://www.beneventoinsurance.com/",
+  "website_state": "down",
+  "note": "Now part of Cross Insurance, still listed at 497 Humphrey St. Its old web address forwards to Cross's page.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.crossagency.com/locations/swampscott-massachusetts/",
+   "https://www.beneventoinsurance.com/",
+   "https://startpage.mapquest.com/us/massachusetts/benevento-insurance-agency-123128"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Swa-710",
+  "name": "Colanto Hvac, Inc.",
+  "open": "probably",
+  "why": "MapQuest and BBB listings agree; nothing dated, nothing against",
+  "phone": "(781) 593-1855",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "No website found, only directory listings (MapQuest, BBB).",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://phoenix.aws.mapquest.com/us/massachusetts/colanto-hvac-inc-123438",
+   "https://bbb.org/us/ma/swampscott/category/heating-and-air-conditioning"
+  ],
+  "date": "2026-12-24"
+ }
+]

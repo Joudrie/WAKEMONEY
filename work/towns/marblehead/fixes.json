@@ -1,0 +1,814 @@
+[
+ {
+  "id": "Mar-43",
+  "name": "Marblehead Boatyard Associates",
+  "open": "probably",
+  "why": "Listings agree; nothing dated 2026",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://marbleheadboatyard.com/",
+  "website_state": "ask",
+  "note": "marbleheadboatyard.com refused to load here; an earlier script saw it working and phone-friendly, so likely little to sell. marbleheadtrading.com is a tenant yard's site. Number not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/365729283920941",
+  "source": [
+   "https://marbleheadboatyard.com/",
+   "https://startpage.mapquest.com/us/massachusetts/marblehead-boat-yard-288257817",
+   "http://www.marbleheadtrading.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-73",
+  "name": "Gilbert & Cole Building Products",
+  "open": "probably",
+  "why": "Own website, Andersen dealer locator and directories agree; no dated 2026 proof",
+  "phone": "(781) 631-0222",
+  "phone_ok": "site",
+  "website": "http://gilbertandcole.com/",
+  "website_state": "old",
+  "note": "Old site, tiny on a phone. The site signs off as Matthew and Jeremy.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://gilbertandcole.com/",
+   "https://locations.andersenwindows.com/united-states/ma/marblehead/gilbert-cole-building-supply,-inc/57622"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-123",
+  "name": "Bartlett's Garage Inc",
+  "open": "no",
+  "why": "News story, March 2023: closed March 30, 2023 and the owners retired",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Closed in 2023. Old directory listings still show it. Do not call.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.9 (18)",
+  "page": "",
+  "source": [
+   "https://itemlive.com/2023/03/23/bartletts-garage-closes-its-doors-on-march-30/",
+   "https://reviews.birdeye.com/bartletts-garage-inc-156040227222154"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-177",
+  "name": "James U Rice DMD",
+  "open": "yes",
+  "why": "Google reviews about 9 months old (roughly March 2026) on Birdeye",
+  "phone": "(781) 631-3162",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Solo dentist. Some listings still show an old address, 100 Pleasant St. A guessed domain, jamesricedmd.com, shows an unnamed under-construction page that may not be theirs.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (8)",
+  "page": "",
+  "source": [
+   "https://reviews.birdeye.com/james-u-rice-dmd-pc-169112257918178",
+   "https://practicefinder.newpatientsinc.com/dental/james-u-rice-dmd-pc-marblehead-ma/",
+   "https://npifinder.com/1164580478/james-u-rice-dmd-pc"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-225",
+  "name": "Lawrence J Digiammarino, Attorney At Law, Llc",
+  "open": "probably",
+  "why": "Justia and Avvo listings agree; no dated 2026 proof",
+  "phone": "(781) 631-0849",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Real estate lawyer. Only directory listings (hub.biz, Justia, Avvo).",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://lawyers.justia.com/lawyer/lawrence-john-digiammarino-1782011",
+   "https://www.avvo.com/all-lawyers/ma/marblehead.html",
+   "https://lawrence-j-digiammarino-attorney-at-law-llc.hub.biz"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-240",
+  "name": "Law Offices Of Heather Gold, Pc",
+  "open": "probably",
+  "why": "Several listings agree; FindLaw profile updated March 2026",
+  "phone": "(781) 639-4105",
+  "phone_ok": "listed",
+  "website": "https://lawhg.com",
+  "website_state": "ask",
+  "note": "Email domain lawhg.com refused to load, so check for a website before pitching. A directory also gives (781) 631-0050 as main number.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/marblehead-ma/bpp/law-offices-of-heather-gold-pc-15482976",
+   "https://lawyers.findlaw.com/profile/view/3360198_1",
+   "https://lawhg.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-250",
+  "name": "Bruce P. Bolen, D.m.d., L.l.c.",
+  "open": "no",
+  "why": "Looks closed",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Looks closed. Do not call.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/marblehead-ma/dentists"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-310",
+  "name": "R. Hartley & Sons Landscaping",
+  "open": "unsure",
+  "why": "Only undated traces",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Number not confirmed. Facebook page asks for a login. An old Angi listing for 'Hartley's' on the same street may or may not be them.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/367548363291712",
+  "source": [
+   "https://angi.com/companylist/us/ma/marblehead/hartley%27s-reviews-84684.htm"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-321",
+  "name": "Propulsion Data Services, Inc.",
+  "open": "unsure",
+  "why": "Own website only, copyright 2017; no 2026 sign found",
+  "phone": "(781) 631-8020",
+  "phone_ok": "site",
+  "website": "http://www.propulsiondata.com/",
+  "website_state": "old",
+  "note": "Naval architects and marine engineers, not builders. Site is tiny on a phone and gives 40 Tioga Way, Suite 200.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.propulsiondata.com/",
+   "https://www.propulsiondata.com/contact.html"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-326",
+  "name": "Boston Leather Upholstery",
+  "open": "unsure",
+  "why": "Only one undated directory listing",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "One directory lists it at this address, with no phone. The domain in their email does not resolve.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://upholsteryshops.pages.dev/massachusetts/marblehead/",
+   "https://www.facebook.com/265969316608123"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-334",
+  "name": "European Dog Grooming",
+  "open": "probably",
+  "why": "Several listings agree; nothing dated 2026",
+  "phone": "(781) 631-7300",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Listings say it has been at the same location since 1980. No website of their own found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/134326946619705",
+  "source": [
+   "https://www.superpages.com/marblehead-ma/bpp/european-dog-grooming-11634767",
+   "https://startpage.mapquest.com/us/massachusetts/european-dog-grooming-132403"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-336",
+  "name": "Marblehead Children's Center",
+  "open": "probably",
+  "why": "Listings agree; a directory page dated Jan 2026 (seen in search); no other dated 2026 proof",
+  "phone": "(781) 631-1954",
+  "phone_ok": "site",
+  "website": "https://marbleheadchildrenscenter.com/",
+  "website_state": "old",
+  "note": "Their site is half broken on a phone: wider than the screen, menu overlaps the page and an image is missing.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://marbleheadchildrenscenter.com/",
+   "https://enrichment.kids/ma/marblehead/marblehead-childrens-center-mcc",
+   "https://www.northshorekid.com/story/clone-marblehead-childrens-center"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-341",
+  "name": "Great Circle Sails",
+  "open": "unsure",
+  "why": "Newest trace found is a 2018 Seahorse magazine article",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Sailmaker, not a car dealer. The domain in their email, greatcirclesails.com, does not resolve. Phone not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.seahorsemagazine.com/article/november-2018/not-so-new-face",
+   "https://www.facebook.com/318770038247414"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-344",
+  "name": "Treasured Child",
+  "open": "probably",
+  "why": "Care.com shows a license check dated Feb 2026",
+  "phone": "(781) 771-9662",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Small home daycare. The number on record, (781) 631-1303, was not confirmed; a BeAKid listing gives 771-9662.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/552988858051332",
+  "source": [
+   "https://www.care.com/b/l/the-treasured-child/marblehead-ma",
+   "https://beakid.com/ma/marblehead/treasured-child-address"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-346",
+  "name": "Scott Willard Plumbing & Heating",
+  "open": "unsure",
+  "why": "Only an undated Porch listing turned up in search",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Could not confirm the phone. The Facebook page on record needs a login.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://pro.porch.com/salem-ma/plumbers/cp",
+   "https://www.facebook.com/250322128868847"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-353",
+  "name": "Sherman Realty",
+  "open": "unsure",
+  "why": "RateMyAgent profile with 3 reviews, no date seen",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "One agent under the Sherman Realty name. Listed sales are in other towns. Has a RateMyAgent profile; phone not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.ratemyagent.com/real-estate-agent/liliya-sherman-fh045/sales",
+   "https://www.ratemyagent.com/real-estate-agency/sherman-realty-al422/sales"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-374",
+  "name": "Jc Construction & Contracting, Inc",
+  "open": "unsure",
+  "why": "No listing found for this name, address or phone",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Nothing found beyond the Facebook page on record, which needs a login. Similarly named JC firms are different businesses.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.facebook.com/131953677472074"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-395",
+  "name": "Accelerated Physical Therapy",
+  "open": "yes",
+  "why": "Birdeye shows reviews about 5 months old (roughly July 2026); website updated Aug 2026",
+  "phone": "(617) 697-7371",
+  "phone_ok": "site",
+  "website": "http://accelpt.com",
+  "website_state": "fine",
+  "note": "Website fits a phone and is looked after. The physical therapist there is Ara Sakayan. Some directories show other numbers.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (79)",
+  "page": "",
+  "source": [
+   "http://accelpt.com/index.html",
+   "http://accelpt.com/clinical-staff.html",
+   "https://reviews.birdeye.com/accelerated-physical-therapy-157265167792462"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-403",
+  "name": "Janet's Daycare",
+  "open": "unsure",
+  "why": "No listing found",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Nothing found under this name apart from the Facebook page on record, which asks for a login. Number not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/500481943633420",
+  "source": [
+   "https://www.care.com/day-care/marblehead-ma"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-456",
+  "name": "Carlton Electrical Construction Corporation",
+  "open": "probably",
+  "why": "BBB and Homeyou listings and their own website agree; no dated 2026 proof",
+  "phone": "(781) 631-2729",
+  "phone_ok": "site",
+  "website": "https://carltonecc.com",
+  "website_state": "old",
+  "note": "Old site that does not fit a phone. Does commercial and heavy electrical work such as pumping stations and street lighting.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://carltonecc.com/",
+   "https://carltonecc.com/about.html",
+   "https://homeyou.com/carlton-electrical-construction-corporation-marblehead-ma",
+   "https://bbb.org/us/ma/marblehead/category/electrician"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-464",
+  "name": "Anderson Street Auto Body",
+  "open": "probably",
+  "why": "Several listings agree; nothing dated 2026",
+  "phone": "(781) 631-2691",
+  "phone_ok": "listed",
+  "website": "http://andersonstreetautobodyinc.com/",
+  "website_state": "down",
+  "note": "Old web address no longer exists; no newer one found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.6 (39)",
+  "page": "https://www.facebook.com/680419158720975",
+  "source": [
+   "https://www.superpages.com/marblehead-ma/auto-body-shop",
+   "https://startpage.mapquest.com/us/massachusetts/anderson-street-auto-body-132637",
+   "https://reviews.birdeye.com/d/automotive/marblehead-ma",
+   "http://andersonstreetautobodyinc.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-495",
+  "name": "Christopher Michael Salon",
+  "open": "unsure",
+  "why": "No Marblehead listing found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Nothing found beyond the Facebook page on record, which needs a login. Salons with the same name in other states are unrelated.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.facebook.com/268834189854022"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-497",
+  "name": "Tim Knauer - Realtor",
+  "open": "probably",
+  "why": "Active agent profile on Compass; no dated 2026 proof",
+  "phone": "(617) 470-7577",
+  "phone_ok": "site",
+  "website": "",
+  "website_state": "page",
+  "note": "An agent at Compass, not a separate business. Profile is on compass.com.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.compass.com/agents/tim-knauer/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-498",
+  "name": "Organic Nail and Spa",
+  "open": "unsure",
+  "why": "Only one undated directory page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "One directory lists it at 40D Atlantic Ave with no phone.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.atly.com/location/Organic-Nail-Spa1",
+   "https://www.facebook.com/2277069849240759"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-513",
+  "name": "Winkler Ellen Law Firm",
+  "open": "unsure",
+  "why": "Website is up but dated about 2006; no 2026 sign found",
+  "phone": "(781) 631-6404",
+  "phone_ok": "site",
+  "website": "http://www.emwinklerlaw.com",
+  "website_state": "old",
+  "note": "Site is tiny on a phone and nearly blank apart from name and contacts. It gives a Swampscott P.O. box, not a Marblehead office.",
+  "skip": "",
+  "ask_for": "Ellen Winkler",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://emwinklerlaw.com/",
+   "https://www.martindale.com/attorney/ellen-m-winkler-682216/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-580",
+  "name": "Willard & Son",
+  "open": "probably",
+  "why": "Town harbor manual 2025 lists them; nothing from 2026 seen",
+  "phone": "(781) 631-2707",
+  "phone_ok": "listed",
+  "website": "http://www.willardandsons.com/",
+  "website_state": "old",
+  "note": "Mooring service, not printing or signs. Site is not built for phones. The 631-2386 on their site is the Harbormaster's number.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/111412748870084",
+  "source": [
+   "http://www.willardandsons.com/",
+   "https://marbleheadma.gov/wp-content/uploads/2025/04/2025-Manual-for-Marblehead-Water.pdf"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-582",
+  "name": "Oceanside Cabinets",
+  "open": "probably",
+  "why": "BBB, Houzz and Birdeye listings agree; newest reviews seen are not from 2026",
+  "phone": "(781) 639-4199",
+  "phone_ok": "listed",
+  "website": "https://oceansidecabinets.com",
+  "website_state": "down",
+  "note": "Their website's security certificate expired Oct 14, 2026, so visitors get a warning or an error. Cabinet showroom.",
+  "skip": "",
+  "ask_for": "Matthew Desmond",
+  "stars": "4.6 (11)",
+  "page": "",
+  "source": [
+   "https://www.houzz.com/pro/matt-desmond",
+   "https://reviews.birdeye.com/oceanside-cabinets-428349632",
+   "https://prod.bbb.org/us/ma/marblehead/profile/kitchen-cabinets-and-equipment/oceanside-cabinets-inc-0021-75220",
+   "https://oceansidecabinets.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-589",
+  "name": "Atlantic Motor Works",
+  "open": "yes",
+  "why": "Google reviews about 4 months old (roughly Aug 2026) on Birdeye",
+  "phone": "(781) 990-3122",
+  "phone_ok": "listed",
+  "website": "http://atlanticmotorworks.com",
+  "website_state": "down",
+  "note": "Their domain only frames an old Google business site that now returns 'not found', so visitors see a blank page.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.6 (31)",
+  "page": "",
+  "source": [
+   "http://atlanticmotorworks.com/",
+   "https://atlantic-motor-works.business.site",
+   "https://reviews.birdeye.com/atlantic-motor-works-167479250932728",
+   "https://phoenix.aws.mapquest.com/us/massachusetts/atlantic-motor-works-428932918"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-603",
+  "name": "Ronnie Orris Northrop",
+  "open": "unsure",
+  "why": "No listing found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "An agent recorded at RE/MAX Advantage, so not a separate business. Phone not confirmed.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.facebook.com/189317651131827"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-614",
+  "name": "Holly Cameron",
+  "open": "probably",
+  "why": "Listed as a William Raveis Marblehead agent; no dated 2026 item seen",
+  "phone": "(561) 703-6664",
+  "phone_ok": "site",
+  "website": "",
+  "website_state": "page",
+  "note": "Agent in the William Raveis office; web presence is a Raveis brokerage page.",
+  "skip": "part of a bigger one",
+  "ask_for": "Holly Cameron",
+  "stars": "",
+  "page": "https://www.facebook.com/1518435765145624",
+  "source": [
+   "https://raveis.com/agent/HollyCameron",
+   "https://www.zillow.com/profile/holly cameron"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-622",
+  "name": "Lindsey McCarthy Real Estate",
+  "open": "yes",
+  "why": "Zillow shows a sale closed Feb 2026",
+  "phone": "(781) 608-6721",
+  "phone_ok": "site",
+  "website": "https://lindseymccarthy.com/",
+  "website_state": "fine",
+  "note": "Coldwell Banker agent with a personal site that fits phones.",
+  "skip": "part of a bigger one",
+  "ask_for": "Lindsey McCarthy",
+  "stars": "",
+  "page": "https://www.facebook.com/152111558810398",
+  "source": [
+   "https://lindseymccarthy.com/contact/",
+   "https://www.zillow.com/profile/Lindsey McCarthy01",
+   "https://www.coldwellbankerhomes.com/ma/marblehead/agent/lindsey-mccarthy/aid_183325/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-628",
+  "name": "Jonathan Brewster carpentry",
+  "open": "unsure",
+  "why": "Only directory listings; a Homeyou page updated May 2026 still lists them",
+  "phone": "(781) 631-1408",
+  "phone_ok": "listed",
+  "website": "http://www.jonathanbrewstercarpentry.com",
+  "website_state": "down",
+  "note": "Old web address is now a parked page selling flooring leads. The number on record, (781) 608-6434, could not be confirmed; directory lists 631-1408.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/118831091323698",
+  "source": [
+   "https://www.superpages.com/marblehead-ma/bpp/jonathan-brewster-fine-carpentry-26189469",
+   "http://www.jonathanbrewstercarpentry.com/",
+   "https://www.homeyou.com/ma/carpenter-marblehead-costs"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-670",
+  "name": "Molly Booth Interiors",
+  "open": "unsure",
+  "why": "No listing found for this name or address",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Nothing found beyond the Facebook page on record, which needs a login.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.facebook.com/259654150781807"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-691",
+  "name": "Jeffrey A Newman, P.c",
+  "open": "yes",
+  "why": "Own website shows a 2026 Boston Magazine Top Lawyers badge",
+  "phone": "(617) 823-3217",
+  "phone_ok": "listed",
+  "website": "https://jeffnewmanlaw.com/",
+  "website_state": "fine",
+  "note": "Has a modern site that fits a phone. National whistleblower law practice. Another listing shows a Boston office with a different number.",
+  "skip": "",
+  "ask_for": "Jeffrey Newman",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://jeffnewmanlaw.com/",
+   "https://lawyers.justia.com/firm/jeffrey-newman-law-54391",
+   "https://lawyers.uslegal.com/attorney/jeff-newman-law-whistleblower-lawyers-41520476"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-712",
+  "name": "Pond St. Motors, Inc.",
+  "open": "probably",
+  "why": "Several listings agree; newest reviews seen are about 5 years old",
+  "phone": "(781) 631-8322",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Only a directory-made page (pondstmotors.localsearch.com), no website of their own found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.5 (12)",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/marblehead-ma/bpp/pond-st-motors-2770702",
+   "https://pondstmotors.localsearch.com/",
+   "https://reviews.birdeye.com/pond-st-motors-inc-166074720388636"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-742",
+  "name": "HND Architects",
+  "open": "probably",
+  "why": "Houzz, MapQuest and BBB listings agree; no dated 2026 proof",
+  "phone": "(781) 631-7299",
+  "phone_ok": "listed",
+  "website": "http://www.hndarchitects.com",
+  "website_state": "down",
+  "note": "Houzz lists www.hndarchitects.com, but the address does not resolve. Listings differ on the street number (52A or 59 Atlantic Ave).",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.houzz.com.au/pro/hndarch1/hnd-architects",
+   "https://phoenix.aws.mapquest.com/us/massachusetts/hnd-architects-356320773",
+   "https://prod.bbb.org/us/ma/marblehead/category/architect"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-999",
+  "name": "Greystone Property Tax Advisors",
+  "open": "moved",
+  "why": "Ryan press release, May 2022: Ryan acquired Greystone",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://www.greystoneproptax.com",
+  "website_state": "down",
+  "note": "Now part of Ryan, a national tax firm. The old web address forwards to Ryan.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://ryan.com/insights/press-room/ryan-acquires-greystone-property-tax-advisors-expanding-property-tax",
+   "http://www.greystoneproptax.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-1058",
+  "name": "Herlihy Electric",
+  "open": "unsure",
+  "why": "Only undated directory listings",
+  "phone": "(781) 631-7235",
+  "phone_ok": "listed",
+  "website": "https://www.herlihyelectric.com",
+  "website_state": "down",
+  "note": "Website shows 'Site not found'. Directories still list the company and number; nothing dated shows it is working now.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.herlihyelectric.com",
+   "https://www.superpages.com/marblehead-ma/bpp/herlihy-electric-inc-459208701",
+   "https://www.yellowpages.com/marblehead-ma/electricians"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-1135",
+  "name": "Marblehead Living",
+  "open": "yes",
+  "why": "Own website and Coldwell Banker page carry 2026",
+  "phone": "(339) 927-4173",
+  "phone_ok": "site",
+  "website": "https://www.carlsoncoastalliving.com/",
+  "website_state": "fine",
+  "note": "Liz Carlson, a Coldwell Banker agent. Has a personal site besides the Linktree.",
+  "skip": "part of a bigger one",
+  "ask_for": "Liz Carlson",
+  "stars": "",
+  "page": "https://www.facebook.com/1056998754432658",
+  "source": [
+   "https://linktr.ee/lizcarlson",
+   "https://carlsoncoastalliving.com/",
+   "https://www.coldwellbankerhomes.com/ma/marblehead/agent/liz-carlson/aid_22979/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mar-1172",
+  "name": "A. Robinson and Son Electricians",
+  "open": "unsure",
+  "why": "No current listing found",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://arobinsonandson.com/",
+  "website_state": "down",
+  "note": "Web address no longer exists and the number could not be confirmed anywhere.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/115388986915",
+  "source": [
+   "http://arobinsonandson.com/"
+  ],
+  "date": "2026-12-24"
+ }
+]
