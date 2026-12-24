@@ -21,7 +21,14 @@ export const span = s => { const p = String(s).split(/\s*[-–]\s*/); if (p.leng
 // 'appt' instead of hours: that day is by appointment
 export const appt = L => [].concat(L)[0] == 'appt';
 const spans = L => L == null ? null : appt(L) ? [] : L.map(span).sort((a, b) => a[0] - b[0]);
-const said = (site, iso) => (site.holidays || []).find(x => x.on <= iso && iso <= (x.until || x.on));
+// Without a year ('12-25') a holiday is every year. Only for these three. The others need their year, and end with it
+export const FIXED = ['12-25', '01-01', '07-04'];
+const every = on => /^\d\d-\d\d$/.test(on || '');
+// The same list with the years written out, ten years on
+export const yearly = (L, from = now().iso) => [].concat(L || []).flatMap(x => { if (!every(x?.on)) return x; if (!FIXED.includes(x.on)) throw Object.assign(Error(`holidays: “${x.on}” needs a year, like ${from.slice(0, 4)}-${x.on}. Only December 25, January 1 and July 4 can go without.`), { known: 1 }); return Array.from({ length: 11 }, (_, i) => ({ ...x, on: `${+from.slice(0, 4) + i}-${x.on}` })).filter(x => x.on >= from); });
+const said = (site, iso) => (site.holidays || []).find(x => every(x.on) ? x.on == iso.slice(5) : x.on <= iso && iso <= (x.until || x.on));
+// When the kitchen stops, in minutes since midnight of that day. site.kitchen: 15 = that many minutes before closing, '21:45', or { fri: '21:45' }
+const stops = (site, iso, [a, b]) => { const K = site.kitchen, k = K && typeof K == 'object' ? K[DAY[weekday(iso)]] : K; if (k == null || k === '') return null; const m = typeof k == 'number' ? b - k : mins(k), e = m < a ? m + 1440 : m; return e > a && e < b ? e : null; };
 const easter = y => { const a = y % 19, b = Math.floor(y / 100), c = y % 100, h = (19 * a + b - (b >> 2) - Math.floor((b - Math.floor((b + 8) / 25) + 1) / 3) + 15) % 30, l = (32 + 2 * (b % 4) + 2 * (c >> 2) - h - c % 4) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451), n = h + l - 7 * m + 114; return `${y}-0${Math.floor(n / 31)}-${String(n % 31 + 1).padStart(2, '0')}`; };
 // The five days most places close. 'Christmas Day' when the owner never said what they do that day and they'd be open by the usual hours, else ''. Nothing on the site says open or closed then
 export const unsure = (site, iso) => { const [y, m, d] = iso.split('-').map(Number), w = weekday(iso), H = site.hours?.[DAY[w]], name = m == 1 && d == 1 ? 'New Year’s Day' : m == 7 && d == 4 ? 'July 4' : m == 11 && w == 4 && d > 21 && d < 29 ? 'Thanksgiving' : m == 12 && d == 25 ? 'Christmas Day' : (m == 3 || m == 4) && iso == easter(y) ? 'Easter Sunday' : ''; return name && H?.length && !appt(H) && !said(site, iso) ? name : ''; };
@@ -39,6 +46,8 @@ export const open = (site, at = now()) => {
   const cur = late ? [late[0] - 1440, late[1] - 1440] : T.spans?.find(([a, b]) => at.min >= a && at.min < b);
   if (cur) { // runs on over midnight into the next day's hours, for places that never close
     let end = cur[1], iso = at.iso, n = 0; while (end >= 1440 && n < 8) { iso = add(iso, 1); const j = dayHours(site, iso).spans?.find(([a]) => a <= end - 1440); if (!j) break; end = j[1]; n++; }
+    const stop = n ? null : stops(site, late ? add(at.iso, -1) : at.iso, late || cur), food = stop == null ? null : late ? stop - 1440 : stop;
+    if (food != null && at.min >= food - 45) { const say = at.min < food ? `Kitchen open until ${time(food, 1)}` : `Kitchen’s closed, open until ${time(end, 1)}`; return { ...none, known: true, on: true, soon: true, until: time(end, 1), name: T.name, long: say, short: say }; }
     const all = n > 6 || allDay([cur]), soon = !all && !n && end - at.min <= 45, say = all ? 'Open 24 hours' : `${soon ? 'Closing at' : 'Open until'} ${time(end, 1)}`; return { ...none, known: true, on: true, soon, until: all ? null : time(end, 1), name: T.name, long: say, short: say };
   }
   if (T.unsure) { const say = `Holiday, ${site.phone ? 'call' : 'ask'} first`; return { ...none, name: T.name, long: say, short: say }; } if (!T.spans) return none; if (T.appt) return { ...none, name: T.name, long: 'By appointment today', short: 'By appointment today' };

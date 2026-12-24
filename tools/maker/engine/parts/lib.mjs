@@ -4,11 +4,13 @@ import { DAY, NAME, dayHours } from '../client/when.js';
 export const prices = p => (Array.isArray(p) ? p : p == null || p === '' ? [] : [p]).map(x => typeof x == 'number' ? '$' + (x % 1 ? x.toFixed(2) : x) : String(x));
 // '$1,250.50' → 1250.5, anything that isn’t one plain number → null
 export const plain = p => { const m = /^\s*\$?\s*(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?\s*$/.exec(p); return m ? +(m[1].replace(/,/g, '') + (m[2] || '')) : null; };
-// The list with every shortcut filled in. An item can be just a name. only = names of groups, max = how many things in all
+// The list with every shortcut filled in. An item can be just a name. only = names of groups, or { Pizza: 6, Subs: ['Italian', 'Meatball'] }. max = how many of each group. Without only it stops after the groups that make about two times max
 export const groups = (site, { only, max } = {}) => {
-  let left = max || 1e9; const L = (site.list || []).map(g => ({ ...g, name: g.name || '', cols: g.cols?.length ? g.cols : null, items: (g.items || []).map(x => typeof x == 'string' ? { name: x } : x).filter(x => x?.name).map(x => ({ ...x, p: prices(x.price) })) }));
-  if (only) for (const n of only) if (!L.some(g => g.name == n)) throw Error(`list: there is no group called “${n}”. There is: ${L.map(g => g.name).join(', ')}.`);
-  return L.filter(g => (!only || only.includes(g.name)) && (g.items.length || g.note)).map(g => { const items = g.items.slice(0, left); left -= items.length; return { ...g, items, cut: g.items.length - items.length }; }).filter(g => g.items.length || (!max && g.note));
+  const by = only && !Array.isArray(only) ? only : null, names = by ? Object.keys(by) : only, L = (site.list || []).map(g => ({ ...g, name: g.name || '', cols: g.cols?.length ? g.cols : null, items: (g.items || []).map(x => typeof x == 'string' ? { name: x } : x).filter(x => x?.name).map(x => ({ ...x, p: prices(x.price) })) }));
+  if (names) for (const n of names) if (!L.some(g => g.name == n)) throw Error(`list: there is no group called “${n}”. There is: ${L.map(g => g.name).join(', ')}.`);
+  const some = g => { const w = by?.[g.name]; return !Array.isArray(w) ? g.items.slice(0, +w || max || 1e9) : w.map(n => { const x = g.items.find(x => x.name == n); if (!x) throw Error(`list: there is no “${n}” in ${g.name}. There is: ${g.items.map(x => x.name).join(', ')}.`); return x; }); };
+  const R = L.filter(g => (!names || names.includes(g.name)) && (g.items.length || g.note)).map(g => { const items = some(g); return { ...g, items, cut: g.items.length - items.length }; }).filter(g => g.items.length || (!max && g.note)); if (names || !max) return R;
+  let n = 0; return R.filter((g, i) => { const fits = !i || n + g.items.length <= max * 2; n = fits ? n + g.items.length : 1e9; return fits; });
 };
 export const slug = s => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'x';
 export const guess = (x, words, h) => x?.guess ? ` data-guess="${h.esc(words)}"` : '';
@@ -33,6 +35,25 @@ export const lines = (site, h, L) => {
 export const week = site => { const R = []; for (const i of [1, 2, 3, 4, 5, 6, 0]) { const { spans, appt } = dayHours({ hours: site.hours }, `2026-02-0${i + 1}`), k = JSON.stringify([spans, appt]), l = R.at(-1); if (l && l.k == k) l.D.push(i); else R.push({ k, spans, appt, D: [i] }); } return R.map(r => ({ days: r.D.map(i => DAY[i]), name: r.D.length == 7 ? 'Every day' : r.D.length == 1 ? NAME[r.D[0]] : `${NAME[r.D[0]]} ${r.D.length == 2 ? 'and' : 'to'} ${NAME[r.D.at(-1)]}`, spans: r.spans, appt: r.appt })); };
 // What to say where the hours would be, for a place that only gave a note: 'By appointment', or the note when it’s short. '' when there are hours, or nothing to say
 export const noHours = site => { const n = String(site.hoursNote || '').trim(); return !n || DAY.some(d => site.hours?.[d]) ? '' : /appointment/i.test(n) ? 'By appointment' : n.length < 27 ? n.replace(/\.$/, '') : ''; };
+// Our own sentences for an owner who works alone (site.voice: 'I'): we → I, us → me, our → my
+const ME = { We: 'I', we: 'I', Our: 'My', our: 'my', Us: 'Me', us: 'me' };
+export const me = (site, s) => site?.voice != 'I' ? s : s.replace(/\b[Ww]e’re\b/g, 'I’m').replace(/\b(We|we|Our|our|Us|us)\b/g, w => ME[w]);
+// A price away from its list has to say what it's for: 'Cheese pizza, small'. x = an item, g = its group
+const ONE = { pizzas: 'pizza', calzones: 'calzone', subs: 'sub', sandwiches: 'sandwich', salads: 'salad', wraps: 'wrap', burgers: 'burger', soups: 'soup', bowls: 'bowl', platters: 'platter', plates: 'plate' };
+export const fullName = (g, x) => { const size = Array.isArray(x.price) && x.price.length > 1 && g.cols?.[0], k = slug(g.name), one = ONE[k] || (Object.values(ONE).includes(k) ? k : ''); return !size ? x.name : `${x.name}${one && !slug(x.name).split('-').some(w => w == one || ONE[w] == one) ? ` ${one}` : ''}, ${size.toLowerCase()}`; };
+// The same site for a first screen that shows a few prices by themselves: every price is one price, and its name says the size
+export const onePrice = site => !site.list ? site : { ...site, list: site.list.map(g => ({ ...g, items: g.items.map(x => Array.isArray(x.price) && x.price.length > 1 ? { ...x, name: fullName(g, x), price: x.price.find(p => p !== '' && p != null) } : x) })) };
+// When the kitchen stops, from site.kitchen or read from the note under the hours
+export const kitchen = site => { if (site.kitchen != null) return site.kitchen; const m = /kitchen[^.]*?(\d+) ?min/i.exec(site.hoursNote || ''); return m ? +m[1] : undefined; };
+// A sentence of the owner with links in it: 'Order online, or call the store'
+export const linked = (h, text) => { let s = h.esc(text); for (const [id, re] of [['order', /\border online\b/i], ['call', /\bcall (?:the (?:store|shop|office)|us|me)\b/i], ['text', /\btext (?:the (?:store|shop|office)|us|me)\b/i]]) { const u = h.href(id); if (u && u[0] != '#') s = s.replace(re, w => `<a href="${h.esc(u)}" data-act="${id}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${w}</a>`); } return s; };
+// Two buttons that do the same thing: the same address, or "Text us" next to a form that only writes a text
+export const same = (site, a, b, h) => a == b || !!h && h.href(a) == h.href(b) || [a, b].includes('quote') && site.quote?.type == 'ask' && !/^https?:/.test(site.quote.url || '') && [a, b].includes(site.text ? 'text' : site.email ? 'email' : 'call');
+// The ages a class is for: [3, 4], from ages, or read from who: 'Ages 7 to 9', '11 and up', 'Grownups'. null = it doesn't say, so it's for everybody
+export const ages = c => {
+  if (c.ages != null) { const L = [].concat(c.ages).map(Number); return L.length < 2 ? [L[0], L[0]] : [Math.min(...L), Math.max(...L)]; } const s = String(c.who || ''); if (/month/i.test(s)) return null;
+  let m = /(\d+)\s*(?:\+|(?:and|or|&) (?:up|older|over))/i.exec(s); if (m) return [+m[1], 99]; if (m = /(\d+)\s*(?:to|-|–|and|or|&)\s*(\d+)/i.exec(s)) return [+m[1], +m[2]]; if (m = /under (\d+)/i.exec(s)) return [0, m[1] - 1]; if (/adult|grown/i.test(s)) return [18, 99]; if (/teen/i.test(s)) return [13, 17]; return (m = /\bages? (\d+)/i.exec(s)) ? [+m[1], +m[1]] : null;
+};
 // What a button to a number says: whose number it is. 'Call Northgate Towing'
 export const callWho = (site, n) => { const d = x => String(x).replace(/\D/g, '').slice(-10), w = [].concat(site.phones || []).find(x => x?.label && d(x.number) == d(n))?.label; return !w ? `Call ${n}` : /^(call|text)\b|\?$/i.test(w) ? w : `Call ${w}`; };
 // The parts on the page that's being made

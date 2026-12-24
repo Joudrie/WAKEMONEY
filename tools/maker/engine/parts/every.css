@@ -25,17 +25,23 @@ a.n-say:hover{text-decoration:underline;text-underline-offset:.25em}
 .goes a:hover .ic{transform:translateX(6px)}
 .goes a:hover .g-t{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.18em}
 @media (min-width:900px){.goes li>*{grid-template-columns:minmax(0,5fr) minmax(0,6fr) auto;gap:32px;padding:24px 0}.g-t{font-size:1.9rem}.g-s{grid-area:1/2}.goes .ic{grid-area:1/3}}
+.v-find .spot{margin:14px 0 6px;color:inherit;opacity:1;font-size:1.1rem}
+.v-find .spot b{display:block;font:var(--w) 1.7rem/1.15 var(--face),serif;letter-spacing:var(--ls);text-wrap:balance}
+.v-find.has-spot address,.v-find.has-spot address b{font-size:1.25rem;line-height:1.35}
 [data-style=photo] .p-list .goes li>*{padding-inline:var(--pad)}
 /* a colored band: these styles have no words or buttons for it, so they'd be the color of the band */
 [data-style=classic] :is(.tone-main,.tone-ink) :is(h2,h3){color:inherit}
 :is([data-style=classic],[data-style=clean],[data-style=photo]) :is(.tone-main,.tone-ink) :is(.facts,.more) .btn:not(.main){background:none;color:inherit;border:1.5px solid currentColor}
 .v-big{font:var(--w) clamp(1.7rem,6.4vw,2.6rem)/1.12 var(--face),serif;letter-spacing:var(--ls);text-wrap:balance}
 .v-also{margin:14px 0}
-.v-also p{display:grid;gap:8px;justify-items:start;padding:6px 0}
+.v-also p{padding:6px 0}
+.v-also p>span{display:block}
+.v-also .btn{margin:8px 0}
 .v-num2{font-weight:600;font-variant-numeric:tabular-nums}
 .beside{display:grid;grid-template-columns:minmax(0,1fr)}
 .b-side{display:none}
 @media (min-width:900px){.beside{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:72px;align-items:start}.b-side{display:grid;gap:16px;position:sticky;top:32px}.b-side img{width:100%;max-height:640px;border-radius:var(--rad)}.b-side .v-big{font-size:2.2rem}.b-side .now{font-size:1.25rem}}
+.slides:not(:has(.j-do)){-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),#0000);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),#0000)}
 .b-told{font-weight:600}
 .b-told:empty{display:none}
 .b-opt{font-weight:400;opacity:.85}
@@ -48,12 +54,21 @@ a.n-say:hover{text-decoration:underline;text-underline-offset:.25em}
 .b-more summary::-webkit-details-marker{display:none}
 .b-more summary::before{content:"+";width:.7em;font-size:1.3em;line-height:1;font-weight:400}
 .b-more[open] summary::before{content:"–"}
+.b-lead{font-weight:700;margin-bottom:8px}
 .b-say{padding:14px 16px;border:1.5px solid var(--line);border-radius:var(--rad);white-space:pre-line;overflow-wrap:anywhere}
 .sendit p+.row,.sendit .field+.row{margin-top:18px}
+.pick .p-no{font-size:1rem;font-weight:400;text-align:right}
 .s-to{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-bottom:16px}
 .s-to span{flex-basis:100%}
 .s-to b{font-size:1.45rem;line-height:1.2;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.sendit textarea.field{resize:vertical}
 .sendit .b-told:not(:empty){margin-top:14px}
 @media (min-width:900px){.days,.times{flex-wrap:wrap}}
 @media (scripting:none){.b-day,.b-time,.book [type=submit],.quote [type=submit],.order [type=submit],.b-ways button,.count{display:none!important}}
 @media print{.b-ways,.book [type=submit],.v-copy{display:none!important}}
+/* plain lines with the answer on the right: the insurance plans, and people who are only a name and a job */
+.plain-rows{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--line);text-align:left}
+.plain-rows li{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:14px 0;border-bottom:1.5px solid var(--line);font-size:1.15rem}
+.plain-rows b{font-weight:600}
+.plain-rows span{flex:0 1 auto;max-width:60%;text-align:right}
+@media (min-width:900px){.plain-rows{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}.plain-rows li{padding:18px 0;font-size:1.25rem}.plain-rows li:only-child{grid-column:1/-1}}

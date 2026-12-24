@@ -1,2 +1,5 @@
-# bash slot.sh <command …>   waits for one of the three browser places on this computer, then runs the command
-D=${TMPDIR:-/tmp}/maker-slots; mkdir -p "$D"; while :; do for i in 1 2 3; do exec 9>"$D/$i"; if flock -n 9; then "$@"; exit $?; fi; exec 9>&-; done; sleep .5; done
+# bash slot.sh <command …>   waits for one of the three browser places on this computer, then runs the command. Whoever asked first goes first. Says so after 5 seconds, and tells the command how long it waited (SLOT_WAIT, seconds)
+D=${TMPDIR:-/tmp}/maker-slots; Q=$D/line; mkdir -p "$Q"; t=$(date +%s); me=$Q/$(date +%s%N)-$$; : > "$me"; n=0; trap 'rm -f "$me"' EXIT; trap 'exit 130' INT TERM HUP
+# nobody before me? One that was stopped while it waited doesn't count
+turn() { local f; for f in "$Q"/*; do [ "$f" = "$me" ] && return 0; case "$(ps -o args= -p "${f##*-}" 2>/dev/null)" in *slot.sh*) return 1;; *) rm -f "$f";; esac; done; }
+while :; do if turn; then for i in 1 2 3; do exec 9>"$D/$i"; if flock -n 9; then rm -f "$me"; trap - EXIT INT TERM HUP; exec 3>&-; export SLOT_WAIT=$(($(date +%s)-t)); "$@"; exit $?; fi; exec 9>&-; done; fi; sleep .4; n=$((n+1)); if [ $n = 12 ]; then m="Waiting for a free browser. Three are busy on this computer, $(($(ls "$Q" | wc -l)-1)) others in line."; { echo "$m" >&3; } 2>/dev/null || echo "$m" >&2; fi; done

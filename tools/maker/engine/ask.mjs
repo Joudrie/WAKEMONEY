@@ -6,7 +6,7 @@ const TOPICS = [
   ['privacy', /privacy (notice|law)/i, s => s.docs], ['forms', /new patient forms|which forms/i, s => s.docs],
   ['booking', /booking app|sign up now/i, s => s.book?.url || s.classesUrl || no(s, 'book')], ['ordering', /order link|sell online/i, s => s.order?.url || no(s, 'order')],
   ['prices', /today’s prices|does it cost by size|what does it cost|which prices are fixed|by the hour or by the house/i, s => priced(s) || no(s, 'prices')],
-  ['visit fee', /charge to come/i, /free (estimate|quote|visit)|estimates? (is|are) free|(charge|fee|\$\d+) .{0,30}(come|visit|look|travel|trip)|come (out|look) (for )?free/i],
+  ['visit fee', /charge to come/i, /free (estimate|quote|visit)|estimates? (is|are) free|(charge|fee|\$\d+) .{0,30}(come|visit|look|travel|trip)|come (out|look) (for )?free|free to (come|look|visit|stop by|take a look)|(no|not|n’t|n't|never) charge .{0,12}(come|look|visit)/i],
   ['before and after', /before and after/i, s => s.beforeAfter || no(s, 'beforeafter')], ['work photos', /finished jobs|photos of the front/i, s => s.photos?.length > 4],
   ['photo ok', /people in the photos|yes for photos|owners to show|OK with photos|show a tooth|listing photos/i, s => !s.photos],
   ['reviews', /with their reviews/i, s => !s.said], ['towns', /which towns/i, s => s.area], ['emergency', /emergency calls/i, s => 'emergency' in (s.wants || {}) || /emergenc|24.?7|after.hours|day or night/i],

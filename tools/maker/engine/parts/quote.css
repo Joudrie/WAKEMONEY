@@ -10,6 +10,22 @@
 .q-to{white-space:nowrap}
 .q-fast p{margin-top:20px;font-weight:700}
 .q-fast,.q-pics,.q-again{grid-column:1/-1}
+.q-try .q-age{display:grid;grid-template-columns:repeat(auto-fill,minmax(6.4rem,1fr));gap:8px;margin:0;padding:0;overflow:visible}
+.q-try .q-age .pick,.q-try .q-class .pick{margin:0}
+:is(.q-age,.q-class) legend{grid-column:1/-1}
+.q-try .q-age .pick span{justify-content:center;border-width:1.5px;padding-inline:6px;font-size:1rem;text-align:center;white-space:nowrap}
+.q-class{display:grid;gap:8px;min-width:0}
+.q-class .pick[hidden]{display:none}
+.q-class .pick span{white-space:normal}
+.q-class :is(i,em){font-style:normal}
+.q-class i{display:grid;gap:2px}
+.q-class small{font-size:1rem;font-weight:400}
+.q-class em{flex:none;font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.q-hint{margin-bottom:4px}
+:is(.q-age,.q-class) .b-miss{grid-column:1/-1}
+.q-soon{display:block;font-weight:600}
+.q-soon:not(:empty){margin-top:8px}
+.q-day .field{min-width:100%;appearance:none;-webkit-appearance:none}
 .q-no:not(:empty){grid-column:1/-1;margin-top:10px;padding:18px 20px;border:1.5px solid currentColor;border-radius:var(--rad);font-size:1.1rem}
 .q-no b{display:block;margin-bottom:4px;font-size:1.25rem}
 @media (scripting:none){.q-pics{display:none}}

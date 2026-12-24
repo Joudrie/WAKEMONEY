@@ -117,3 +117,5 @@ export const roastbeef = (o = {}) => {
   if (o.sauce !== false) { const k = C(o.sauce || '#8a2408'); add(one(skin.wet({ side: THREE.DoubleSide, roughness: .3, clearcoat: .45, specularIntensity: .4 }), drape(drips([[.4, .3], [1.3, .16], [1.75, .34], [2.6, .22], [3.7, .3], [4.5, .2], [5.5, .3]], .9, .13), .84, { rb: .05, th: .04, n: 84, m: 16, drop: .035, wave: (a, g) => .02 * sin(g * 16 + a * 2), c: () => k })), .05); } const T = bunTop(.92, .54, 115), top = add(group(mesh(fuse([T.g, T.crumb]), bread), mesh(T.seeds, skin.soft())), .5), rest = L.map(l => l.position.y);
   return fin(A, { top, bottom, layers: L }, k => L.forEach((l, i) => { const q = pop(clamp(k * 1.4 - i / L.length * .4)); l.position.y = rest[i] + q * (i * .06 + (l == top ? .22 : 0)); l.rotation.y = q * i * .35; }), { lean: o.lean ?? 0 });
 };
+// the shape helpers, for a dish that isn't in here: import { sheet, lump, one, skin, fin } from './engine/props/food.js'
+export { nz, ramp, norms, sheet, hue, at, lump, fuse, copies, stick, spots, tube, drape, drips, frill, leafy, skin, rev, can, one, strands, fin };

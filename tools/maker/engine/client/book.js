@@ -1,6 +1,6 @@
 // Asking for a time: shows only the days and times they're open, never one that has passed, and writes the message as you pick.
 import { now, add, dayHours, date, weekday, DAY, NAME } from './when.js';
-import { finish, keep } from './send.js';
+import { finish, keep, realPhone } from './send.js';
 const PART = [['Morning', 0, 720], ['Afternoon', 720, 1020], ['Evening', 1020, 1800]], two = n => String(n).padStart(2, '0');
 export const clock = m => { m %= 1440; const h = Math.floor(m / 60); return `${(h + 11) % 12 + 1}${m % 60 ? ':' + two(m % 60) : ''} ${h < 12 ? 'am' : 'pm'}`; };
 // The times to pick from on one day. step = how long one visit takes: then it's exact times only. Without it, morning or afternoon comes first and every half hour after. A day by appointment, or no hours at all: only morning or afternoon
@@ -22,6 +22,6 @@ export default (el, o, t) => {
   const fill = () => { if (!D.length) return; const p = pick('.times'), T = times(site, pick('.days'), o.step, at), k = Math.max(0, T.indexOf(p)); tbox.innerHTML = T.map((x, i) => pill('time', 'time', x, i == k, x)).join(''); tbox.scrollLeft = 0; }; box.addEventListener('change', fill); fill();
   const now_ = () => ({ go: o.go, what: pick('.b-what') || val('what'), iso: pick('.days'), time: pick('.times'), ...Object.fromEntries(K.map(k => [k, val(k)])) });
   if (was.what) { const r = $$('.b-what input', f).find(x => x.value == was.what); if (r) r.checked = true; else if (E('what')) E('what').value = was.what; } K.forEach(k => { if (was[k] && E(k)) E(k).value = was[k]; }); if (was.note) $('.b-more', f).open = true;
-  const seen = k => E(k)?.getClientRects().length && !val(k), row = k => E(k).closest('p,fieldset');
-  finish(f, t, { words: () => words(now_()), subject: () => `Asking for a time${D.length ? ', ' + date(pick('.days')) : ''}`, sent: () => { const { iso, time, go, ...v } = now_(); mem.set(v); }, missing: () => seen('what') ? [row('what'), 'What do you need?'] : seen('name') ? [row('name'), 'What’s your name?'] : o.go && seen('where') ? [row('where'), 'Where should we come?'] : null });
+  const there = k => E(k)?.getClientRects().length, seen = k => there(k) && !val(k), row = k => E(k).closest('p,fieldset');
+  finish(f, t, { words: () => words(now_()), subject: () => `Asking for a time${D.length ? ', ' + date(pick('.days')) : ''}`, sent: () => { const { iso, time, go, ...v } = now_(); mem.set(v); }, missing: () => seen('what') ? [row('what'), 'What do you need?'] : seen('name') ? [row('name'), 'What’s your name?'] : o.go && seen('where') ? [row('where'), 'Put in the address.'] : there('phone') && val('phone') && !realPhone(val('phone')) ? [row('phone'), 'Put in the whole phone number, with the area code.'] : null });
 };

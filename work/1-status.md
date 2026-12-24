@@ -17,7 +17,7 @@ Real times, start to finish, from the clock in each folder. The judge plays the 
 | Dance studio | clean, with a moving piece | 17 | 7 of 10, fix first | Every time and age right. On a phone, tapping Jazz said “nothing that day”; teachers filled in where she never said one |
 | Pizza and subs | warm, with a moving piece | 19 | 8 of 10, fix first | All 69 dishes and 107 prices right. The front said “Pepperoni $11” without saying it’s a small one |
 | Electrician | clean | 12 | 7 of 10, fix first | Said “we” for a one-person business, the text button on a computer gave a blank note |
-| Landscaper | bold | 16 | being judged | About 7 of the 16 minutes went to waiting for a free browser |
+| Landscaper | bold | 16 | 7 of 10, fix first | No phone number on the first phone screen, and the form had “Mowing” picked already for everybody |
 | Dentist | classic, with a moving piece | 20 | 8 of 10, small fixes first | Told people with a toothache to call while the office was closed, and “open” while the phones were off for lunch |
 
 Every fault goes into the maker or the check, so the next site can’t have it. Then everybody gets built again.

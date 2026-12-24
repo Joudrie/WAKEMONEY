@@ -15,7 +15,7 @@
       let e = foot, p; while ((p = e.previousElementSibling || (e.parentNode != D.body && e.parentNode.previousElementSibling)) && p.matches('[aria-hidden]') && p.offsetHeight < 100) e = p; const y = box(e)[1], pad = Math.max(16, (W - 1200) / 2), last = $$('main>*').at(-1), low = box(foot)[3], at = y => [w => W - pad - w, () => pad, w => (W - w) / 2, w => W * .72 - w / 2].map(f => (w, h) => [f(w), y - h, f(w) + w, y]); show('foot', [...at(y), ...at(low)], [...last ? busy(last) : [], ...busy(foot)], W);
     }
   };
-  let t; const again = () => { cancelAnimationFrame(t); t = requestAnimationFrame(place); }; new ResizeObserver(again).observe(D.body); addEventListener('load', again); D.fonts?.ready.then(again); again();
+  let t; const again = () => { cancelAnimationFrame(t); t = requestAnimationFrame(place); }; const ro = new ResizeObserver(place); [D.body, ...$$('.hero,.foot')].forEach(e => ro.observe(e)); addEventListener('load', again); D.fonts?.ready.then(again); again();
   // looking at it with ?look=: the other pages show it too
   if (q) $$('a[href]').forEach(a => { if (a.protocol == location.protocol && a.host == location.host && a.pathname != location.pathname) a.search = q[0].slice(1); });
 })();

@@ -42,13 +42,16 @@ Plain facts, exactly as the owner gave them. Something they didn't say is left o
   "at": "12 Lincoln Ave", "town": "Saugus", "state": "MA", "zip": "01906", "spot": "Next to the car wash",   // no "at" = they come to you
   "area": ["Saugus", "Lynn", "Melrose"],
   "phone": "(781) 555-0142", "text": "(781) 555-0143", "email": "tony@example.com",   // text = a number that gets texts
+  "phones": [{ "number": "(781) 555-0177", "label": "Northgate Towing", "say": "Need a tow?" }],   // other numbers, and whose they are. With a label it's a button under the address ("Call Northgate Towing"), without one it's only allowed on the site
+  "voice": "I",                         // somebody who works alone: our own sentences say I, me and my. Left out = we
   "web": "https://www.tonysgarage.com",                              // the final address, when there is one
   "social": { "facebook": "https://…", "instagram": "https://…", "google": "https://…", "yelp": "https://…" },
   "license": ["Repair shop RS 1234"],
   "hours": { "mon": ["8:00-17:00"], "sat": ["8:00-12:00"], "sun": [], "wed": "appt" },   // 24 hour clock. [] = closed, "appt" = by appointment. Missing day = we don't know. Two stretches: ["11:00-14:00", "17:00-21:00"]
   "hoursNote": "Drop off any time, there’s a key slot",   // no hours, only this (“Visits are by appointment”) = the site says By appointment where the hours go
-  "holidays": [{ "on": "2026-12-25", "name": "Christmas", "hours": [] }],   // shows two weeks before, and changes "Open now"
-  "notice": { "say": "Closed for vacation July 1 to 7", "from": "2027-06-20", "until": "2027-07-07", "to": "contact" },   // strip across the top. Comes and goes by itself
+  "holidays": [{ "on": "2026-12-25", "name": "Christmas", "hours": [] }, { "on": "2026-12-28", "until": "2027-01-03", "name": "winter break", "hours": [] }],   // until = several days. Shows two weeks before, and changes "Open now". A big holiday that isn't in here: the site says "Holiday, call first" that day. Without a year ("12-25") it comes back every year, only for December 25, January 1 and July 4
+  "kitchen": 15,                       // the kitchen stops 15 minutes before closing, or "21:45", or { "fri": "21:45" }. The open sign then says "Kitchen’s closed, open until 10". Read from hoursNote by itself when it says so
+  "notice": { "say": "Closed for vacation July 1 to 7", "from": "2027-06-20", "until": "2027-07-07", "to": "contact" },   // strip across the top. Comes and goes by itself. More than one: a list
 
   "colors": { "main": "#b3261e", "second": "#ffc21a" },              // the owner's colors. The style works out the rest and keeps every word readable
   "fonts": [],                          // [headline, text] to use other lettering than the style's own. The build sets it as wide as the style's, so it always fits
@@ -63,19 +66,21 @@ Plain facts, exactly as the owner gave them. Something they didn't say is left o
     "rows": [["First meeting, 45 minutes", "$150"]],                 // up to 2 extra lines on the first screen, next to the address and hours
     "google": "" },                                                  // the text under the name in Google, when it should be another one than "say"
   "first": "book",                      // the button customers need most
-  "second": "call",
+  "second": "call",                      // any button here, in second and in do can also be the id of one of your own pages: "second": "new"
   "do": ["services", "directions", "hours"],                         // the other quick buttons
   "actions": { "book": { "label": "Book a time", "short": "Book", "url": "https://…" } },   // only to change one
 
-  "list": [{ "name": "Brakes", "note": "", "cols": [], "items": [{ "name": "Front pads", "note": "Most cars", "price": "$180" }] }], "listAsOf": "Prices checked December 2026",
+  "list": [{ "name": "Brakes", "note": "", "cols": [], "items": [{ "name": "Front pads", "note": "Most cars", "price": "$180" }] }], "listAsOf": "Prices checked December 2026",   // listAsOf only when the owner said it, never by yourself
   "photos": [{ "file": "bay", "alt": "A Civic on the lift", "say": "New struts", "in": ["Suspension"], "focus": "50% 20%" }],   // focus = the spot that has to stay in when the photo is cut: from the left, from the top
   "beforeAfter": [{ "before": "dent-1", "after": "dent-2", "say": "Shopping cart, one afternoon" }],
-  "book": { "with": "Square", "url": "https://…" },                  // no url: { "what": ["Oil change"], "lead": 1 } and they ask for a time by text or email
-  "quote": { "ask": ["What car is it?", "What happened?"], "photos": 1, "url": "" },
-  "order": { "with": "Toast", "url": "https://…" },                  // no url: { "how": "call" }
-  "classes": [{ "name": "Ballet 1", "day": "mon", "from": "16:00", "to": "16:45", "who": "Ages 5 to 7", "price": "$18", "with": "Dana", "group": "Ballet" }], "classesUrl": "",
+  "book": { "with": "Square", "url": "https://…" },                  // no url: { "what": ["Oil change"], "lead": 1 } and they ask for a time by text or email. All options: under Sections
+  "quote": { "ask": ["What car is it?", "What happened?"], "photos": 1, "url": "" },   // "type": "ask" = no prices, only "get back to me". "type": "try" = try a class
+  "order": { "with": "Toast", "url": "https://…" },                  // no url: { "how": "call" } or "text"
+  "declines": ["Divorce", { "name": "Solar", "note": "Night calls too" }],   // what they don't do
+  "classes": [{ "name": "Ballet 1", "day": "mon", "from": "16:00", "to": "16:45", "who": "Ages 5 to 7", "price": "$18", "with": "Dana", "group": "Ballet", "ages": [5, 7] }], "classesUrl": "",   // ages only when "who" doesn't say it
   "about": { "text": ["paragraph"], "photo": "shop" },
   "people": [{ "name": "Tony", "job": "Owner", "say": "", "photo": "tony" }],
+  "insurance": { "takes": ["Delta Dental", "MetLife"], "some": [["MassHealth", "Kids only"]], "no": [], "else": ["Anything else", "Call and we’ll look it up"] },   // dentists, doctors, counselors. Only plans they named. some = yes, but. else = their words
   "faq": [["Do you take walk-ins?", "Yes, before noon."]],
   "said": [{ "say": "Fixed it same day.", "who": "Maria, Saugus" }], // only reviews the owner gave us to use
   "homes": [{ "at": "9 Elm St", "town": "Lynn", "price": "$599,000", "facts": "3 bed, 2 bath", "status": "For sale", "photo": "elm", "url": "" }],
@@ -98,14 +103,74 @@ Plain facts, exactly as the owner gave them. Something they didn't say is left o
 ## Buttons (actions)
 `call` `text` `email` `directions` `hours` `book` `quote` `order` `services` `menu` `prices` `photos` `classes` `about` `contact` `people` `faq` `area` `homes` `docs` `facebook` `instagram`. Each one goes where it really can: a phone call, a text, the owner's own booking or ordering page, or the page on this site that has it. One that can't go anywhere is left out by itself. There are no buttons that do nothing.
 
+## Seasonal looks
+```jsonc
+"season": [
+  { "look": "christmas", "from": "2026-12-01", "until": "2026-12-27" },
+  { "look": "sale", "from": "2027-03-05", "until": "2027-03-07", "say": "20% off all color, Friday to Sunday", "to": "book" }
+]
+```
+Looks: `christmas` `newyear` `valentines` `spring` `july4` `summer` `fall` `halloween` `sale`. A look changes the second color, puts a line across the top and adds two small drawings where nothing is written. It comes on and goes off by the date in Massachusetts, in the visitor's browser, with no new upload. On every other day the site is exactly what it was. Facts, prices and hours never change.
+- `from` and `until` left out = the look's usual dates, every year. `12-01` without a year = every year too. When two are on, the shorter one shows.
+- `say` = the line at the top. Left out, it's a plain greeting (“Merry Christmas and happy holidays”). **A sale has no words or dates of its own: they're the owner's, and without them the sale stays off and the build says so.** `to` makes the line a link: a page, a button from the list above, or an https address.
+- `quiet` 1 = only the line, the trim and a hint of color. That's how lawyers, dentists, clinics and accountants get it. 0 = everything.
+- Look at it any day: `?look=christmas` at the end of the address. `?look=none` = without.
+
+Many sites at once, from WAKEMONEY. Changes only `season` in each site.json, builds, takes a picture of every front page and says which ones to look at. It never uploads, it prints how. 100 sites take about 2 minutes, four looks each about 6:
+```
+node tools/maker/season.mjs christmas --from 2026-12-01 --until 2026-12-27 ~/sites/*
+node tools/maker/season.mjs --year ~/sites/*              spring, summer, Halloween (fall for the quiet ones), Christmas
+node tools/maker/season.mjs --year spring,july4,fall,christmas ~/sites/<one>
+node tools/maker/season.mjs --off christmas ~/sites/*     takes it out again
+```
+`--plan` with any of these = only customers on the year-round plan (`plan` in live.json, from `node engine/live.mjs paid "…" --plan "year-round, $10 a month"`). `--year` keeps the looks a site already has and fills up to four. `--workers 1` = one browser, when something else is running on this computer.
+
 ## Changes for one customer
 `parts/<name>.mjs` (+ `.css`, `.js`) in the customer's own folder goes before the engine's section with that name, or adds a new one. `styles/<name>/` does the same with a whole style: copy it from `engine/styles` first. For a few lines, `extra.css` is enough: it comes last.
 
 ## Sections (parts)
-`do` `list` `photos` `beforeafter` `book` `quote` `order` `classes` `hours` `find` `area` `about` `people` `faq` `said` `homes` `docs` `note` `piece` `html`
+`list` `declines` `facts` `photos` `beforeafter` `book` `quote` `order` `classes` `hours` `find` `area` `about` `people` `faq` `said` `homes` `docs` `insurance` `note` `do` `html`. What each one takes is in the table under this.
 
-Every section takes plain data and can have `head: ["Two", "lines"]`, `say: "one sentence"`, `tone: "plain" | "tint" | "main" | "ink"` (which of the style's backgrounds). A section with nothing to show is left out by itself.
-`list` on the home page can be short: `{ "only": ["Brakes"], "max": 6 }`, with a button to the whole list. `photos` too: `{ "max": 6 }`.
+A section is `["name", { options }]`. Every one can have `head: ["Two", "lines"]`, `say: "one sentence"`, `tone: "plain" | "tint" | "main" | "ink"` (which of the style's backgrounds) and `id` (its spot on the page, for a link). One with nothing to show is left out by itself. *From* = what it reads in site.json. An option that's in both: the one in the section wins, unless it says otherwise.
+
+| | |
+|---|---|
+| `list` | The menu, prices or services. From `list`. `only: ["Pizza", "Subs"]` or `{ "Pizza": 6, "Subs": ["Italian", "Meatball"] }`, `max: 6` = six of each group (without `only` it stops at about twice that), `more` = the words on the button to the whole list, `index: 1` = only the names of the groups, each one a link to its own spot. On the front page it never repeats the whole list. A long menu or list has the order or booking button next to the names of the groups. One price in a group with sizes stands under all of them. Food: the state's allergy line comes under the whole menu by itself |
+| `declines` | What they don't do. From `declines`: a list, or `{ items, text }`. `items`, `text` (the kind sentence under it, `""` = none), `act` = a button under it, `label` |
+| `facts` | Short facts, or steps. `items`: `"A fact"` or `{ name, say }`, with one of `act` (a button), `tel`, `words` (a text or email that starts like this), `url`, and `label` for its words. `to: "Brakes"` (a group, a page or `page#spot`) makes the whole line a link. `steps: 1` = numbered. `more: ["about", "Words"]` |
+| `photos` | From `photos`. `only: ["bay"]`, `max`, `more`. A tap opens them big, Back closes. `"small": 1` in a photo = never shown bigger than it is, on a phone too |
+| `beforeafter` | From `beforeAfter`. A slider. Only one of the two: just that one. `max` |
+| `book` | Asks for a time, never says booked. From `book`: `url` + `with` + `how` (their own booking), or `what: ["Haircut", ["Skin fade", "$32"]]`, `ask` (the question over it), `lead` (days ahead), `step` (minutes between times), `label`, `how` (the line under the button), `photo`. Section: `beside` |
+| `quote` | Writes a text or email that asks for a price. From `quote`: `url` + `with` + `how`, or `what` + `whatAsk` (things to pick from), `ask: ["What car is it?", { ask: "Does it run?", pick: ["Yes", "No"] }, { ask: "Anything else?", long: 1 }]`, `photos: 1`, `label`, `how`, `photo`. `about: "catering"` = what the price is for (by itself when its button or page says catering). `notice: 2` = days ahead: “What day?” becomes a date, and one that’s too close says so before anything is sent (`date: 1` in a question = a date too). With only a phone number the words are on the page and the button calls. Section: `beside` |
+| `quote`, `type: "ask"` | "Get back to me", no word about prices, keeps nothing. Also `words` (its first sentence, "Can you get back to me?"), `message: 1` or its label, `{ name: "Solar", no: 1 }` in `what` = says it's not for them and stops (`no: "Words"` = your own). Section: `pick: 1` = the first one is picked already |
+| `quote`, `type: "try"` | Try a class: pick an age, see only the ones that fit, and it writes the message. From `classes` (`try: 0` leaves one out. When the words say free, a class with a `price` is left out too, unless it has `try: 1`), or `what: ["Toddler room", { name, ages: [1, 2], say }]`. `whatAsk` ("How old is the dancer?"), `words` ("We'd like to try a free class.", only if it's free), `message`, `label`, `how`, `photo` |
+| `order` | From `order`: `url` + `with` + `how`, or `how: "call"` or `"text"`, `only`, `pay: 1` ("You pay when you pick it up.") or your own words, `label`. Never takes a card. Adds up only when every price is one plain number |
+| `classes` | The week. From `classes`, `classesUrl` (one sign up page for all, or `url` in a class). `group: "Ballet"` = only those. A class with a `note` (“Miss Odette has to say yes first”) or `ask: 1` says Call first and never Sign up. `with` = the teacher, only where the owner named one |
+| `hours` | Hours, address, phone, directions. `photo` |
+| `find` | Only the address and how to reach them, with a drawn sign. `photo` |
+| `area` | The towns. `ask: "Not on the list? Call me."` = the owner’s words about other towns, with a button. Without it there’s only the list |
+| `about` | From `about`: `text`, `photo`, `caption`, `sign`. `max: 2` + `more` = a short one with a button |
+| `people` | From `people`. `max`. Nobody has a photo: a name with only a job is one line, not a block |
+| `insurance` | “Do you take my insurance?”, a line per plan with the answer next to it. From `insurance`. `act` (the button, by itself Call when there is an `else`), `label` |
+| `faq` | From `faq`. `items` = other ones, `max` |
+| `said` | From `said`. `max`. Only real reviews the owner gave us |
+| `homes` | From `homes`. `status: "For sale"` = only those, `max`, `more` |
+| `docs` | From `docs`: `name`, `file` (in `docs/`) or `url`, `say` |
+| `note` | One big line and a button. `line`, `act`. Never a button to the page they're already on |
+| `do` | The quick buttons. `do: ["call", "hours"]` = other ones than `site.do` |
+| `html` | `html: "<p>…"` or `file` |
+
+`beside` (on a computer, next to `book` and `quote`): by itself the hours and phone, or a photo. `beside: "hours"`, `"photo-name"` or `0` for nothing.
+
+**A section of your own**, when none of these fits: `parts/<name>.mjs` in the customer's folder, then `["<name>", { … }]` in a page.
+```js
+// parts/plates.mjs                      its look goes in parts/plates.css (colors only as var(--main), var(--line) …), its script in client/plates.js with js: 1
+import list from '../engine/parts/list.mjs';              // ours can be used inside it, with .html(site, options, h)
+export default { html(site, o, h) {
+  return `<p class="big">${h.esc(o.line)}</p>${h.pic(o.photo)}<div class="row">${h.act('call', { cls: 'btn main' })}</div>`;
+} };
+```
+Words through `h.esc`, pictures through `h.pic`, buttons through `h.act`. A form uses `ends()`, `field()` and `picks()` from `engine/parts/send.mjs` and `finish()` from `engine/client/send.js`: those know texts, emails and what a computer can't do. **A child's full name, or their age together with a class or street, never goes on a site.**
 
 ## A style
 A folder `engine/styles/<name>/` with `style.mjs`, `style.css` and sometimes `client.js`. Chat 5 makes them (`tools/templates`, how: STYLE-BRIEF.md there). `bash tools/maker/styles.sh` copies the newest into `engine/`, together with the `base.css`, motifs, icons and lettering they stand on. Never change those copies here: what our engine adds is in `engine/box.css` and `engine/parts/*.css`.
@@ -136,6 +201,8 @@ export default { js: 1,                       // 1 = also has engine/client/<nam
 The build wraps it: `<section class="part p-list tone-plain" id="list" data-part="list">` (+ `as-<form>`) + `<header>` with the headline and `.say` + this. Its own style is `engine/parts/<name>.css` (only sent when used). Its script is `engine/client/<name>.js`: `export default (el, data, t) => {…}`, run once for every such section, and for every `data-use="<name>"` box a style put the section in.
 Helpers in `h`: `esc(text)` · `head(lines, tag, cls)` a headline · `pic(name, { alt, sizes, cls, eager, focus })` a real `<img>`, throws when the picture is missing · `shape(name)` wide, tall or square · `tone(name)` its color · `icon(name)` · `act(id, { cls, label, icon, short })` a finished `<a>` for a button, or '' (icon 0 = none) · `href(id)` where it goes, or '' · `label(id)` `short(id)` · `page(id)` link to a page, or '' · `here()` this page · `on(section)` is it on this page · `has(section)` is it anywhere · `kind` (`kind.list` = menu, prices or services) · `tel(number)` `sms(number, words)` `mail(words, subject)` · `place()` · `file(name)` `bytes(name)` something in docs/ · `data(object)` hands it to the script · `uid()` · `time('17:00')` → `5` / `5:30` / `noon` · `span(hours)` `hoursText(day)` · `week()` days with the same hours together · `openNow()` · `and(list)` · `wants(id)` · `nav()` `name()` `piece()`.
 In the script `t` has: `$` `$$` `still` (motion turned off) `now()` the time in Massachusetts · `open(at)` → `{ on, until }` or `{ on: false, next }` · `hoursOn(date)` `mins` `clock` `iso` `plus` `DAYS` `LONG` `esc` · `toast(words)` · `dialog(html)` · `send({ to, words, subject })` opens a text, or an email, or offers to copy it on a computer. `engine/client/every.js` runs on every page and keeps `[data-open]`, today in the hours, the notice and the holidays right.
+More a section can say about itself: `head: ["What we don’t do"]` when site.json gives none · `prep(site, o, h)` gives back the site this section sees · `mine(site, o, h)` true = draw ours, even when the style has its own · `after(site, o, h)` = what goes under the one a style drew.
+**Extra bits a style may want to touch** (class names of ours that chat 5's styles don't have, all drawn with the colors above): `.notice .n-say .n-shut` · `.now .holiday.today .v-copy .v-mail .v-num .v-num2 .v-also .v-big .no-hours .has-spot` · forms: `.b-told .b-miss .is-miss .b-opt .b-more .b-say .b-ways .b-out .b-clear .b-where .b-phone .b-reach` (all inside `.b-how` or a field) `.pick .p-no` · `.beside .b-side` · the box on a computer: `.sendit .s-to` · quote: `.q-pics .q-add .q-one .q-again .q-fast .q-to .q-no .q-try .q-age .q-class .q-hint` · order: `.o-note .o-shut .o-bar .o-help .o-name .o-when` · classes: `.c-off .c-join .c-start` · `.home-*` · `.d-size` · `.ba .no-before .no-after` · `.towns.is-many` · `.plain-rows .names .plans` · `.jump .j-do` · `.slides` (a row that goes on to the right) · `.nots .no-say` · `.facts .f-t .steps` · `.goes .g-t .g-s` · `.allergy`. A style that draws its own hours can use `holidays()`, `where()` and `phones()` from `parts/hours.mjs`.
 Smallest text is 16px. Everything you tap is at least 48px high. Layouts switch at `min-width: 900px`.
 
 ## Marks the check looks for

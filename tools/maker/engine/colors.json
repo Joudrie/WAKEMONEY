@@ -1,0 +1,10 @@
+{
+ "navy":     { "name": "Navy and red",        "main": "#1b2f5c", "second": "#d8392b" },
+ "brick":    { "name": "Brick and gold",      "main": "#a8261c", "second": "#f4b92f" },
+ "forest":   { "name": "Forest and brass",    "main": "#1d5a3f", "second": "#e0b354" },
+ "teal":     { "name": "Teal and coral",      "main": "#0b6f78", "second": "#ff8b5e" },
+ "plum":     { "name": "Plum and peach",      "main": "#5f2a6e", "second": "#f5a25d" },
+ "rose":     { "name": "Rose and gold",       "main": "#c2215f", "second": "#ffc24b" },
+ "sun":      { "name": "Sunshine and deep blue", "main": "#ffcf1a", "second": "#12495a" },
+ "charcoal": { "name": "Charcoal and orange", "main": "#2b2f36", "second": "#ff7a2f" }
+}

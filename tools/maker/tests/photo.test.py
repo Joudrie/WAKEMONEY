@@ -1,6 +1,6 @@
 # Tests for engine/photo.py: makes bad pictures out of the demo ones in a temporary folder, runs the tool, checks what it says and saves. Run: python3 tests/photo.test.py
 import json, math, os, random, subprocess, sys, tempfile, time, unittest
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageStat
+from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageStat
 
 HERE = os.path.dirname(os.path.abspath(__file__)); TOOL = os.path.join(HERE, '..', 'engine', 'photo.py'); DEMO = os.path.join(HERE, '..', '..', '..', 'docs', 'demo', 'img')
 demo = lambda n: Image.open(f'{DEMO}/{n}.webp').convert('RGB')
@@ -40,6 +40,19 @@ def flash(name):  # a flash too close: burned out from the middle
     im = demo(name); g = Image.new('L', (64, 64)); g.putdata([int(255 * max(0, 1 - (math.hypot(i % 64 / 63 - .5, i // 64 / 63 - .5) / .75) ** 2)) for i in range(4096)])
     return Image.composite(im.point(lambda v: min(255, int(v * 3.2 + 30))), im.point(lambda v: int(v * .9)), g.resize(im.size, Image.BICUBIC))
 
+def grain(im, k):  # the speckles a phone makes in the dark, their own in every color
+    return Image.merge('RGB', [ImageChops.add(c, Image.effect_noise(im.size, k), 1, -128) for c in im.split()])
+def night(name, b, k, w=1500): im = demo(name); return grain(ImageEnhance.Brightness(im.resize((w, round(im.height * w / im.width)))).enhance(b), k)
+
+def wall():  # a stone wall in the sun: round light stones, dark gaps, rough all over
+    R = random.Random(5); im = Image.new('RGB', (1040, 600), '#3d352c'); d = ImageDraw.Draw(im); y = 0
+    while y < 600:
+        h = R.randint(60, 120); x = -R.randint(0, 60)
+        while x < 1040: w = R.randint(70, 240); t = R.randint(150, 225); d.rounded_rectangle((x + 4, y + 3, x + w - 3, y + h - 3), min(h, w) // 3, fill=(t, t - 12, t - 34)); x += w
+        y += h
+    for _ in range(800): x, y, r, t = R.randint(0, 1039), R.randint(0, 599), R.randint(1, 5), R.randint(-60, 30); d.ellipse((x - r * 2, y - r, x + r * 2, y + r), fill=tuple(max(0, min(255, v + t)) for v in im.getpixel((x, y))))
+    rough = Image.effect_noise(im.size, 12); return Image.merge('RGB', [ImageChops.add(c, rough, 1, -128) for c in im.filter(ImageFilter.GaussianBlur(.8)).split()])  # stone is rough, a camera’s speckles are in color
+
 def badge():
     im = Image.new('RGB', (1000, 600), 'white'); d = ImageDraw.Draw(im); d.ellipse((380, 40, 620, 280), fill='#c8102e'); d.text((430, 95), 'PP', fill='white', font=font(100)); d.text((110, 340), 'Pretend Pizza', fill='#1b2a49', font=font(120)); return im
 
@@ -50,6 +63,8 @@ class Photo(unittest.TestCase):
         dark = ImageEnhance.Brightness(demo('p4')).enhance(.4); dark.transpose(Image.ROTATE_90).save(i + 'IMG_1.JPG', exif=phone(), quality=90)
         demo('margherita').filter(ImageFilter.GaussianBlur(14)).save(i + 'blurry.jpg'); demo('hback').resize((200, 133)).save(i + 'tiny.jpg'); demo('meatballs').save(i + 'good.jpg', quality=92)
         demo('meatballs').resize((700, 1054)).save(i + 'good again.jpg', quality=70); menu().save(i + 'menu.jpg', quality=88); lamp().save(i + 'lamp.jpg', quality=88, exif=camera()); fender().save(i + 'fender.jpg', quality=92, exif=camera()); badge().save(i + 'our logo.png'); story('p4').save(i + 'story.jpg', quality=85); story('hcut', 1080, 2340, 0).save(i + 'tall.jpg', quality=85); flash('dental').save(i + 'flash.jpg', quality=90, exif=camera())
+        gray = ImageEnhance.Contrast(demo('hcut').convert('L').convert('RGB')); gray.enhance(.35).filter(ImageFilter.GaussianBlur(30)).save(i + 'gray fog.jpg', quality=88, exif=camera()); demo('hcut').convert('L').save(i + 'gray good.jpg', quality=90, exif=camera())
+        night('plate-spaghetti', .4, 13).save(i + 'night plate.jpg', quality=93, exif=camera()); night('meatballs', .3, 14).save(i + 'night balls.jpg', quality=93, exif=camera()); wall().save(i + 'wall.jpg', quality=92, exif=camera())
         with open(i + 'broken.jpg', 'w') as f: f.write('nope')
         t = time.time(); c.out = c.run_(); c.took = time.time() - t
 
@@ -82,7 +97,23 @@ class Photo(unittest.TestCase):
         self.assertIn('small only', self.row('flash')); self.assertNotIn('washed', self.row('good')); self.assertNotIn('look:', self.row('good'))
         self.assertIn(' big', self.row('good')); self.assertIn('broken: NOT DONE', self.out); self.assertTrue(os.path.exists(f'{self.dir}/shots/photos.jpg'))
 
-    def test_fast(self): self.assertLess(self.took, 15)
+    def test_gray_night_and_stone(self):
+        self.assertIn('don’t use', self.row('gray-fog')); self.assertIn('nothing sharp in it', self.row('gray-fog')); self.assertIn(' big', self.row('gray-good')); self.assertNotIn('blurry', self.row('gray-good'))
+        for name in ('night-plate', 'night-balls', 'wall'): self.assertNotIn('paper', self.row(name)); self.assertNotIn('on its side', self.row(name))
+        self.assertIn('dark and grainy', self.row('night-plate')); self.assertIn('bright 1.3 clean', self.row('night-plate')); self.assertNotIn('grainy', self.row('wall')); self.assertNotIn('grainy', self.row('good'))
+        rough = lambda im: ImageStat.Stat(ImageChops.difference(im.convert('L'), im.convert('L').filter(ImageFilter.GaussianBlur(2)))).mean[0]; mine = self.pic('night-balls'); self.run_('set', 'night balls', 'also', 'lit', 'bright', '1.3'); lit = self.pic('lit'); out = self.run_('set', 'lit', 'clean'); done = self.pic('lit')  # lighter, with and without clean
+        self.assertIn('bright 1.3, clean', out); self.assertLess(rough(done), rough(lit) * .75); self.assertLess(rough(mine), rough(lit) * .75); self.assertGreater(light(done), light(mine) * 1.1)
+
+    def test_big_enough_to_judge(self):
+        with Image.open(f'{self.dir}/shots/photos.jpg') as im: self.assertGreaterEqual(im.width, 1800)
+        self.assertTrue(os.path.exists(f'{self.dir}/shots/photos-2.jpg')); self.assertIn('photos-2.jpg', self.out)
+
+    def test_old_names(self):
+        self.run_('set', 'IMG_1', 'as', 'truck'); self.run_('set', 'truck', 'as', 'the plow'); out = self.run_('set', 'truck', 'warm', '2'); self.assertIn('photos/the-plow.webp', out)
+        for n in ('IMG_1.JPG', 'img-1', 'the plow', 'the-plow.webp'): self.assertIn('photos/the-plow.webp', self.run_('set', n, 'warm', '1'))
+        no = self.run_('set', 'tractor', 'bw', ok=False); self.assertIn('No picture called tractor. There is: ', no); self.assertIn('the-plow (from IMG_1.JPG)', no); self.assertIn('good', no); self.run_('set', 'the-plow', 'as', 'img-1', 'warm', 'off')
+
+    def test_fast(self): self.assertLess(self.took, 20)
 
     def test_set_is_remembered(self):
         self.run_('set', 'good', 'also', 'plate', 'crop', '10,20,50,40', 'blur', '0,0,40,40'); a = self.pic('plate'); w, h = demo('meatballs').size

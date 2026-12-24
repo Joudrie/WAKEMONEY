@@ -6,5 +6,14 @@
 .no-hours .h-note{margin-top:12px;font-size:1.15rem}
 .no-hours .row{display:block;margin-top:22px}
 [data-style=bold] .v-hours.no-hours{display:block}
+.v-hours>.holiday+.strip{margin-top:18px}
 @media (min-width:900px){[data-style=clean] .visit>.v-hours:is(.no-hours,:has(.week)){grid-column:1/7}[data-style=clean] .v-hours:is(.no-hours,:has(.week))+.v-find{grid-column:7/-1;padding-left:48px}}
 .v-mail a{display:inline-flex;align-items:center;min-height:48px;overflow-wrap:anywhere}
+.v-hours .dot{flex:none}
+/* warm's window: the holidays are lines on a white card like the days, and the frame is as wide below as on the sides */
+[data-style=warm] .v-hours{border-bottom-width:16px}
+[data-style=warm] .v-hours .now{align-items:center;margin-bottom:16px}
+[data-style=warm] .v-hours .holiday{margin:0 0 10px;padding:10px 11px;border-radius:5px;background:#fff;color:var(--dk,var(--ink))}
+[data-style=warm] .v-hours .holiday.today{background:var(--plate);color:var(--onplate)}
+/* two spans on one day ('4:30 to 5:15, 6 to 8:30') don't fit next to the day on a small phone */
+@media (max-width:899px){[data-style=warm] .v-hours td{white-space:normal;text-wrap:balance}}

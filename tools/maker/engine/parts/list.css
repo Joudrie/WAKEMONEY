@@ -10,3 +10,12 @@
 :where(.i-name,.i-note){overflow-wrap:break-word;min-width:0}
 .item{grid-template-columns:minmax(0,auto) 1fr auto}
 @media print{.jump,.p-list .more{display:none!important}.groups{display:block!important;columns:2;column-gap:36px}.item{break-inside:avoid}.group{margin-bottom:24px}.g-top{break-after:avoid}.i-pic{display:none}}
+/* one price for all sizes stands across the columns, not under the last one */
+.group:has(.g-cols i+i) .i-prices:has(.i-price:only-child){justify-content:center;min-width:calc(max(var(--cw,3.1rem),3.1rem)*2 + 12px)}
+.group:has(.g-cols i+i) .i-prices .i-price:only-child{width:auto;min-width:0}
+[data-style=photo] .group:has(.g-cols i+i) .i-prices:has(.i-price:only-child){min-width:7.2em}
+[data-style=bold] .group:has(.g-cols i+i) .i-prices:has(.i-price:only-child){min-width:126px}
+@media (min-width:900px){[data-style=bold] .group:has(.g-cols i+i) .i-prices:has(.i-price:only-child){min-width:178px}}
+/* the main button at the end of the jump links. A phone has it in the bar at the bottom */
+.jump .j-do.j-do{position:sticky;right:0;margin-left:auto;flex:none;min-height:48px;padding:0 20px;border:0;background:var(--main);color:var(--on);text-decoration:none}
+@media (max-width:899px){body:has(.dock) .j-do.j-do{display:none}}
