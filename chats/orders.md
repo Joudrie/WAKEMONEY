@@ -2,6 +2,10 @@
 Newest first. Sean decided these in the command chat.
 
 ## Dec 24, 2026
+**Chat 10 (new):** ten more towns: Winchester, Burlington, Andover, North Andover, Methuen, Dracut, Billerica, Waltham, Lexington, Tewksbury. Plan in `chats/10-new-towns.md`.
+
+**Online ordering:** a button to what they already use, or orders texted to their phone, is included with the website. Setting them up on Square so customers pay by card is $75, $100 for more than one location.
+
 **Chat 9 (new):** the binder Sean flips through with owners in person, and on FaceTime. Plan in `chats/9-binder.md`.
 - **Chat 4:** write the walk-in: hello, sit down, flip through, build yours on the wipe-off page, price, agreement, half up front. Sean's lines: "my name is literally on the business", "we're carpenters, not a cookie cutter". No made-up normal price and no made-up team.
 - **Chat 5:** help Chat 9 with pictures of the five styles in different colors.
