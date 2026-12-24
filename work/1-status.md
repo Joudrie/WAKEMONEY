@@ -4,6 +4,8 @@
 ## Orders from the command chat, Dec 24 (written down in chats/orders.md on the shared branch)
 The website is the sundae, the moving piece is the cherry: one yes or no question at the end, and the site is complete without it. Practical and premium first, 3D is one accent the owner says yes or no to. Sites may look related. Chat 5 makes the styles, so facts, working parts and look are kept apart (`tools/maker/SITE.md`). New: a rough outline on the phone right after the questions. The questions are mostly yes or no, anything custom is marked as extra, the last button copies one prompt with the kind, the style and the answers. Two look-overs, then done.
 
+Later the same day: one price for every website; the first two custom things are extra, small ones after that are free. No lowest price anywhere in this repo. Every site is judged with the moving piece off. **Ready to use by Tuesday, January 5, 2027.**
+
 ## Decided
 - Every customer is a folder of its own with a copy of the maker in it. Nothing about them comes in this repo. The format is `tools/maker/SITE.md`: one `site.json`, plain data.
 - If the place has a front page already and the owner liked it, `new.sh --front <slug>` brings its piece, colors and words along as the accent.

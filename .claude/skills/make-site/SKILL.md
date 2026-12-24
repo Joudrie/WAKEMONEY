@@ -61,7 +61,7 @@ Only when `wants.moving` is 1. Read [piece.md](piece.md). 20 minutes. With `--fr
 
 Fix it. Then `node engine/check.mjs`. It opens every page on a phone and a computer, taps everything, and holds every fact against the answers. Fix and run again until **0 bad**. A number it stops at that's right goes in `ok` with the reason. Never use `ok` to make it be quiet.
 
-**Second look-over: as the owner who's paying $700.** Look at `shots/check.jpg`, every page on phone and computer.
+**Second look-over: as the owner who's paying real money for it.** Look at `shots/check.jpg`, every page on phone and computer.
 - Would I be proud to send this to my mother and my best customer?
 - Is there anything here I never said? Anything I said that's missing?
 - If the name were swapped, would it still fit any other shop? Then put more of this owner in: their words, their prices, their street, their way of working.
