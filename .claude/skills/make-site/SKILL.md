@@ -83,5 +83,5 @@ Fix the worst things, run the check once more, and stop.
    - send `shots/check.jpg`, and the practice address if there is one (the skill `site-live` puts it there),
    - how long it took,
    - the look you picked and why, in one line,
-   - what's in `ASK.md`, ready to text to the owner: at most 6, the ones that hold up the site first, then every guess they have to OK, An old web person or email on their web address goes on top: “don't cancel anything and don't touch the email settings yet”.
+   - what's in `ASK.md`, ready to text to the owner: at most 6, the ones that hold up the site first, then the guesses they have to OK. Does an old web person hold their address, or does their email run on it? Then that's on top: “Don't cancel anything and don't touch the email settings yet.”
    - anything you left out, and why.
