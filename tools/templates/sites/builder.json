@@ -373,7 +373,7 @@
    "head": [
     "Tell us about the house"
    ],
-   "say": "A few lines and a photo or two. We’ll call to set up a visit.",
+   "say": "A few lines and a photo or two. We’ll write back to set up a visit.",
    "parts": [
     [
      "quote",
@@ -470,6 +470,18 @@
    "before": "kitchen3-worn",
    "after": "kitchen3",
    "say": "Drag the line. Your own before and after goes here."
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Christmas",
+   "on": "2026-12-25",
+   "hours": []
+  },
+  {
+   "name": "New Year’s Day",
+   "on": "2027-01-01",
+   "hours": []
   }
  ]
 }

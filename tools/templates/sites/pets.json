@@ -301,19 +301,23 @@
   "what": [
    [
     "Small dog, full groom",
-    "$80"
+    "$80",
+    180
    ],
    [
     "Medium dog, full groom",
-    "$100"
+    "$100",
+    180
    ],
    [
     "Large dog, full groom",
-    "$130"
+    "$130",
+    180
    ],
    [
     "Doodle, full groom",
-    "From $140"
+    "From $140",
+    180
    ],
    [
     "Just a bath",

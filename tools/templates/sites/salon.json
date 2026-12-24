@@ -67,7 +67,7 @@
      "head": [
       "What it costs"
      ],
-     "say": "Every price includes the wash and the talk.",
+     "say": "Every price includes the talk. Most include the wash.",
      "max": 9,
      "more": "All prices"
     }
@@ -460,6 +460,11 @@
   }
  ],
  "holidays": [
+  {
+   "name": "Christmas",
+   "on": "2026-12-25",
+   "hours": []
+  },
   {
    "name": "New Year’s Eve",
    "on": "2026-12-31",

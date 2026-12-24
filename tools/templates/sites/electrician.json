@@ -355,7 +355,7 @@
     [
      "note",
      {
-      "line": "Sparks or a burning smell?",
+      "line": "Rather just talk it through?",
       "act": "call"
      }
     ]
@@ -433,6 +433,18 @@
      }
     ]
    ]
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Christmas",
+   "on": "2026-12-25",
+   "hours": []
+  },
+  {
+   "name": "New Year’s Day",
+   "on": "2027-01-01",
+   "hours": []
   }
  ]
 }

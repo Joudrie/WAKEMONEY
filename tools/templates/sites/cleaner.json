@@ -355,7 +355,7 @@
    "head": [
     "Get a price"
    ],
-   "say": "Four quick answers. No visit needed for most homes.",
+   "say": "A few quick answers. No visit needed for most homes.",
    "parts": [
     [
      "quote",
@@ -462,6 +462,18 @@
    "before": "work1-worn",
    "after": "work1",
    "say": "Drag the line. Your own before and after goes here."
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Christmas",
+   "on": "2026-12-25",
+   "hours": []
+  },
+  {
+   "name": "New Year’s Day",
+   "on": "2027-01-01",
+   "hours": []
   }
  ]
 }

@@ -391,7 +391,7 @@
    "head": [
     "For sale and sold"
    ],
-   "say": "Want to see one? Text us the address.",
+   "say": "Want to see one? Call or text us the address.",
    "parts": [
     [
      "homes",
@@ -431,7 +431,7 @@
    "head": [
     "What’s my home worth?"
    ],
-   "say": "Three questions and a few photos.",
+   "say": "A few questions and photos, two minutes.",
    "parts": [
     [
      "quote",

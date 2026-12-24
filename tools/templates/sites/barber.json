@@ -203,8 +203,8 @@
    "say": "Clean neckline"
   },
   {
-   "file": "place",
-   "say": "The shop"
+   "file": "chair",
+   "say": "One of the three"
   },
   {
    "file": "detail",
@@ -365,7 +365,7 @@
     [
      "hours",
      {
-      "photo": "place"
+      "photo": "hero"
      }
     ],
     [
@@ -424,6 +424,11 @@
   {
    "name": "Day after Christmas",
    "on": "2026-12-26",
+   "hours": []
+  },
+  {
+   "name": "New Year’s Day",
+   "on": "2027-01-01",
    "hours": []
   }
  ]

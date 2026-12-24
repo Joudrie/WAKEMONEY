@@ -285,7 +285,8 @@
   }
  ],
  "order": {
-  "how": "text"
+  "how": "text",
+  "note": "The kitchen stops at 2. Donuts by the half dozen need a call the day before."
  },
  "about": {
   "text": [
@@ -442,6 +443,11 @@
   }
  ],
  "holidays": [
+  {
+   "name": "Christmas",
+   "on": "2026-12-25",
+   "hours": []
+  },
   {
    "name": "New Year’s Day",
    "on": "2027-01-01",

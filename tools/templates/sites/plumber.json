@@ -461,5 +461,17 @@
     ]
    ]
   }
+ ],
+ "holidays": [
+  {
+   "name": "Christmas",
+   "on": "2026-12-25",
+   "hours": []
+  },
+  {
+   "name": "New Year’s Day",
+   "on": "2027-01-01",
+   "hours": []
+  }
  ]
 }

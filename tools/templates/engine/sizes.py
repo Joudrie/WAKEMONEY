@@ -5,7 +5,7 @@ def one(n):
     f = next((f'{src}/{n}.{e}' for e in ('webp', 'jpg', 'jpeg', 'png') if os.path.exists(f'{src}/{n}.{e}')), None)
     if not f: return n
     im = None
-    for w in (600, 1000, 1600):
+    for w in map(int, os.environ.get('WIDTHS', '600,1000,1600').split(',')):
         o = f'{out}/{n}-{w}.webp'
         if os.path.exists(o) and os.path.getmtime(o) >= os.path.getmtime(f): continue
         if im is None: im = ImageOps.exif_transpose(Image.open(f)); im = im.convert('RGBA' if 'A' in im.getbands() else 'RGB')

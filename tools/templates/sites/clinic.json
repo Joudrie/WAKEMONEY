@@ -66,8 +66,8 @@
  },
  "home": {
   "head": [
-   "Same doctor,",
-   "every visit"
+   "Usually seen",
+   "the same day"
   ],
   "say": "Checkups, sick visits and shots for adults and teens in Stoneham. Call by ten, usually seen today.",
   "photo": "hero",
@@ -243,11 +243,19 @@
  "book": {
   "ask": "What kind of visit?",
   "what": [
-   "New patient",
-   "Physical",
    "Sick visit",
+   [
+    "Physical",
+    "",
+    45
+   ],
    "Follow-up",
-   "Shot"
+   "Shot",
+   [
+    "New patient",
+    "",
+    45
+   ]
   ],
   "lead": 0,
   "step": 30,
@@ -278,14 +286,14 @@
  "docs": [
   {
    "name": "New patient form",
-   "file": "new-patient.pdf",
+   "file": "new-patient-clinic.pdf",
    "say": "One page. Fill it in, print it and bring it along."
   }
  ],
  "faq": [
   [
    "Are you taking new patients?",
-   "Yes. The first visit is usually within three weeks. If you’re sick now, say so and we’ll try to fit you in."
+   "Yes. Ask for a time and we’ll text back the closest one we have. If you’re sick now, say so and we’ll try to fit you in."
   ],
   [
    "How do I get a refill?",

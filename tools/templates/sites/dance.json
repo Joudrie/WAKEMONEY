@@ -45,7 +45,7 @@
   ],
   "sun": []
  },
- "hoursNote": "The desk opens 15 minutes before the first class",
+ "hoursNote": "That’s when somebody’s at the desk. Class times are on the schedule",
  "holidays": [
   {
    "on": "2026-12-25",
@@ -402,7 +402,7 @@
   },
   {
    "file": "place",
-   "say": "A full Wednesday night"
+   "say": "A full class"
   },
   {
    "file": "work2",

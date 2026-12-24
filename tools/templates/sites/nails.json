@@ -292,6 +292,10 @@
   "ask": "Hands, feet or both?",
   "what": [
    [
+    "Manicure",
+    "$25"
+   ],
+   [
     "Gel manicure",
     "$42"
    ],
@@ -301,7 +305,8 @@
    ],
    [
     "Full set",
-    "From $60"
+    "From $60",
+    90
    ],
    [
     "Pedicure",
@@ -309,7 +314,8 @@
    ],
    [
     "Manicure and pedicure",
-    "$66"
+    "$66",
+    75
    ]
   ],
   "step": 45
@@ -476,11 +482,21 @@
  ],
  "holidays": [
   {
+   "name": "Christmas",
+   "on": "2026-12-25",
+   "hours": []
+  },
+  {
    "name": "New Year’s Eve",
    "on": "2026-12-31",
    "hours": [
     "9:30-16:00"
    ]
+  },
+  {
+   "name": "New Year’s Day",
+   "on": "2027-01-01",
+   "hours": []
   }
  ]
 }
