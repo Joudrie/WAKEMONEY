@@ -35,7 +35,7 @@ Plain facts, exactly as the owner gave them. Something they didn't say is left o
 {
   "kind": "garage",                     // one of the names in engine/kinds.mjs. Fills in the pages, sections and buttons that are left out here
   "type": "body",                       // the smaller kind inside it (types in engine/kinds.mjs). Left out = worked out from the name
-  "style": "standard",                  // a folder in engine/styles
+  "style": "classic",                   // a folder in engine/styles. Left out = the one that suits the kind
   "wants": { "book": 1, "quote": 1, "order": 0, "gallery": 1, "moving": 0 },   // the owner's yes and no taps. 0 takes a section off even if there's something to show
 
   "name": "Tony’s Garage", "full": "Tony’s Garage, Inc.",
@@ -51,7 +51,10 @@ Plain facts, exactly as the owner gave them. Something they didn't say is left o
   "notice": { "say": "Closed for vacation July 1 to 7", "from": "2027-06-20", "until": "2027-07-07", "to": "contact" },   // strip across the top. Comes and goes by itself
 
   "colors": { "main": "#b3261e", "second": "#ffc21a" },              // the owner's colors. The style works out the rest and keeps every word readable
-  "fonts": [],                          // [headline, text] to use other lettering than the style's own
+  "fonts": [],                          // [headline, text] to use other lettering than the style's own. The build sets it as wide as the style's, so it always fits
+  "motif": "",                          // another trade pattern than the kind's (names in engine/motifs.mjs), "plain" for none
+  "what": "Auto body shop",             // what goes in “… in Saugus”. Left out = from the kind
+  "styles": { "warm": { "home": { "photo": "door" } } },             // small changes that only count in one style
   "logo": { "file": "logo", "plate": 0 },                            // their own logo, never an invented one. plate = it's a rectangle, not a cut-out
   "piece": { "file": "piece.js", "what": "A tow truck that …", "hint": "Honk", "opt": {} },   // only when they want something that moves
 
@@ -82,6 +85,8 @@ Plain facts, exactly as the owner gave them. Something they didn't say is left o
   "ask": ["Do you do inspections?"],    // goes in ASK.md, never on the website
   "ok": { "24": "their phone line is 24 hours" },                    // a number or claim the check stopped at that is fine, and why
   "left": { "781-555-0199": "his own cell, he said not to post it" },   // something the owner gave us that is kept off the site, and why
+  "gift": "https://…", "jobs": "https://…",                          // links, only when they have them
+  "sample": 0,                          // 1 = a made-up business: says so at the bottom, and Google leaves it out
   "credit": 1                           // “Website by Sean Joudrie” in small print at the bottom
 }
 ```
@@ -96,21 +101,24 @@ Every section takes plain data and can have `head: ["Two", "lines"]`, `say: "one
 `list` on the home page can be short: `{ "only": ["Brakes"], "max": 6 }`, with a button to the whole list. `photos` too: `{ "max": 6 }`.
 
 ## A style
-A folder `engine/styles/<name>/`, nothing else has to change. Only `style.css` is needed.
+A folder `engine/styles/<name>/` with `style.mjs`, `style.css` and sometimes `client.js`. Chat 5 makes them (`tools/templates`, how: STYLE-BRIEF.md there). `bash tools/maker/styles.sh` copies the newest into `engine/`, together with the `base.css`, motifs, icons and lettering they stand on. Never change those copies here: what our engine adds is in `engine/box.css` and `engine/parts/*.css`.
 ```js
 // style.mjs
 export default {
-  says: 'Formal, lots of room, for a lawyer or a nice restaurant', // one line for the picker
-  fonts: ['Gloock', 'Hanken Grotesk'],                            // from docs/demo/fonts
-  colors: { main: '#17306b', second: '#c9a227' },                 // when the owner has none
-  use: { list: 'board', photos: 'wall' },                         // which form of a section it likes (engine/parts says which there are)
-  vars(site, c) { return { '--bg': '…' } },                       // optional: works out the colors below from the owner's two
-  header(site, h) {}, hero(site, h) {}, footer(site, h) {}, title(site, page, h) {},   // optional: its own HTML. Left out = the standard ones
-  js: 1,                                                          // 1 = also has client.js
+  says: 'Formal and quiet. Law offices, good restaurants, old-school barbers', // one line for the picker
+  fonts: ['Libre Caslon Condensed', 'Public Sans'], also: [],     // from engine/fonts
+  colors: { main: '#143c33', second: '#dcab4a' },                 // when the owner has none
+  use: { list: { form: 'board' }, hours: { tone: 'main' } },      // options it wants for a section. What site.json says for that section wins
+  vars(site, c, C) { return { '--bg': '…' } },                    // works out the colors from the owner's two. C = engine/color.mjs
+  header(site, h) {}, hero(site, h) {}, footer(site, h) {}, title(site, page, h) {}, // its own HTML. Left out = the standard ones in engine/frame.mjs
+  parts: { list(site, o, h) {} },                                 // its own HTML for a section
+  js: 1,                                                          // 1 = also has client.js: export default t => {…}, run after the sections
 }
 ```
-Colors a style sets, and every section uses: `--bg` `--ink` (page), `--tint` (a light band), `--main` `--on` (their color and the words on it), `--second` `--on2`, `--line` (thin lines and borders), and `--face` `--text` (lettering), `--w` (headline weight), `--ls` `--lh`, `--rad` (corners), `--pad` (page edges), `--gap` (between sections), `--h1` `--h2` (headline sizes). A section with `tone` gets its own `--bg` and `--ink`.
-Shared pieces a style can restyle: `.btn` `.btn.main` `.btn.quiet` `.box` `.row` `.chip` `.field` `.part` `.part>header` `.dock` (the bar at the bottom of a phone).
+What counts, first to last: `base.css`, `box.css`, the colors from `vars`, the sections' css, `style.css`, the owner's own lettering, `extra.css`. After `vars` the build checks the words on every background and moves the words, never the owner's color, and says so in one line. An owner's color never stops the build.
+Colors: `--bg` `--ink` (page), `--tint` (a light band), `--main` `--on` (their color and the words on it), `--second` `--on2`, `--line`, `--motif` (the trade pattern), and `--face` `--text` (lettering), `--w` (headline weight), `--ls` `--lh`, `--rad` (corners), `--pad` (page edges), `--gap` (between sections), `--max` (widest), `--h1` `--h2` (headline sizes).
+Shared pieces: `.btn` `.btn.main` `.row` `.field` `.pick` `.part` `.part>header` `.tone-main` `.tone-tint` `.tone-ink` `.top` `.nav` `.burger` `.hero` `.piece` `.now` `.week` `.notice` `.foot` `.dock` (the bar at the bottom of a phone).
+The moving piece goes where the style prints `h.piece()`. It shows a still picture first, takes at most a third of a phone's screen, and everything has to look finished without it.
 
 ## How a section is made
 `engine/parts/<name>.mjs`
@@ -118,9 +126,9 @@ Shared pieces a style can restyle: `.btn` `.btn.main` `.btn.quiet` `.box` `.row`
 export default { js: 1,                       // 1 = also has engine/client/<name>.js
   html(site, o, h) { return '…' } }           // what goes inside the section. '' = nothing to show, leave the section out
 ```
-The build wraps it: `<section class="part p-list" id="list" data-part="list">` + the headline and sentence + this. Its own style is `engine/parts/<name>.css` (only sent when used). Its script is `engine/client/<name>.js`: `export default (el, data, t) => {…}`, run once for every such section.
-Helpers in `h`: `esc(text)` · `head(lines, tag)` a headline · `pic(name, { alt, sizes, cls, eager })` a real `<img>` with sizes and width/height, throws when the picture is missing · `icon(name)` · `act(id, { cls, label, icon })` a finished `<a>` for a button, or '' · `href(id)` where it goes, or '' · `page(id)` link to a page · `tel(number)` `sms(number, words)` · `data(object)` hands it to the script · `uid()` · `time('17:00')` → `5` / `5:30` / `noon` · `hoursText(day)`.
-In the script `t` has: `$` `$$` `still` (motion turned off) `now()` the time in Massachusetts · `open(site hours)` → `{ on, until, next }` · `toast(words)` · `dialog(html)` · `send({ to, words, subject })` opens a text, or an email, or offers to copy it on a computer.
+The build wraps it: `<section class="part p-list tone-plain" id="list" data-part="list">` (+ `as-<form>`) + `<header>` with the headline and `.say` + this. Its own style is `engine/parts/<name>.css` (only sent when used). Its script is `engine/client/<name>.js`: `export default (el, data, t) => {…}`, run once for every such section, and for every `data-use="<name>"` box a style put the section in.
+Helpers in `h`: `esc(text)` · `head(lines, tag, cls)` a headline · `pic(name, { alt, sizes, cls, eager, focus })` a real `<img>`, throws when the picture is missing · `shape(name)` wide, tall or square · `tone(name)` its color · `icon(name)` · `act(id, { cls, label, icon, short })` a finished `<a>` for a button, or '' (icon 0 = none) · `href(id)` where it goes, or '' · `label(id)` `short(id)` · `page(id)` link to a page, or '' · `here()` this page · `on(section)` is it on this page · `has(section)` is it anywhere · `kind` (`kind.list` = menu, prices or services) · `tel(number)` `sms(number, words)` `mail(words, subject)` · `place()` · `file(name)` `bytes(name)` something in docs/ · `data(object)` hands it to the script · `uid()` · `time('17:00')` → `5` / `5:30` / `noon` · `span(hours)` `hoursText(day)` · `week()` days with the same hours together · `openNow()` · `and(list)` · `wants(id)` · `nav()` `name()` `piece()`.
+In the script `t` has: `$` `$$` `still` (motion turned off) `now()` the time in Massachusetts · `open(at)` → `{ on, until }` or `{ on: false, next }` · `hoursOn(date)` `mins` `clock` `iso` `plus` `DAYS` `LONG` `esc` · `toast(words)` · `dialog(html)` · `send({ to, words, subject })` opens a text, or an email, or offers to copy it on a computer. `engine/client/every.js` runs on every page and keeps `[data-open]`, today in the hours, the notice and the holidays right.
 Smallest text is 16px. Everything you tap is at least 48px high. Layouts switch at `min-width: 900px`.
 
 ## Marks the check looks for

@@ -8,6 +8,8 @@ Later the same day: one price for every website; the first two custom things are
 
 Also: the extras and plans in the orders table go in the question sheet as yes or no, the fix-it plan already picked. Seasonal looks (Christmas, spring, summer, Halloween, a sale) with one switch that puts itself back, quick enough for 100 sites in one sitting.
 
+Going live is Sean’s biggest worry: `site-live` does everything a computer can, the guide is for somebody who has never done it, and there’s a free practice run before January 5.
+
 Chat 5's styles are the look (classic, clean and warm so far, they're great). Our sections, sending, check and build go under their html, and our own style is dropped. `tools/maker/styles.sh` gets their newest.
 
 ## Decided

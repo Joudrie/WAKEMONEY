@@ -1,4 +1,7 @@
 /* the moving piece: a box the style puts somewhere, at most a third of a phone's first screen. The still picture sits exactly where the live one will */
 .piece{position:relative;min-height:200px}.piece:where(:not(.hero .piece)){height:min(60vh,560px)}.spin{position:absolute;inset:0;container-type:size;overflow:clip}.spin canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;touch-action:pan-y;cursor:grab;transition:opacity .35s}.live .spin canvas{opacity:1}.still{--px:min(calc(100cqw*var(--span)),calc(90cqh/var(--tall)));position:absolute;left:calc(50cqw + var(--x)*var(--px));top:calc(50cqh + var(--y)*var(--px));width:calc(var(--iw)*var(--px));max-width:none;height:auto;pointer-events:none;transition:opacity .3s .1s}.live .still{opacity:0}
 .hint{position:absolute;right:12px;bottom:12px;min-height:48px;padding:10px 18px;border:0;border-radius:var(--rad);background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer;display:none}.live .hint{display:block}
-@media(max-width:899px){.hero .piece{max-height:33svh}}@media print{.piece{display:none}}
+@media(max-width:899px){.hero .piece,.hero :has(>.piece:only-child){max-height:33svh}}@media print{.piece{display:none}}
+/* a logo that isn't see-through stands on a white plate */
+.logo{object-fit:contain}.on-plate{background:#fff;padding:4px 6px;border-radius:min(var(--rad),8px)}
+fieldset{min-width:0}

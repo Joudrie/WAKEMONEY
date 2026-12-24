@@ -1,68 +1,9 @@
-/* Photos. --r = how wide the photo is for its height, --px = its real width */
-.p-photos-all{list-style:none;margin:0;padding:0}
-.p-photos-in{margin-bottom:24px}
-.p-photos-one{position:relative;margin:0}
-.p-photos-open{display:block;width:100%;height:100%;padding:0;border:0;background:var(--tint);border-radius:var(--rad);overflow:hidden;cursor:zoom-in}
-.p-photos-open img{display:block;width:100%;height:100%;object-fit:cover}
-.p-photos-open:focus-visible{outline-offset:3px}
-.p-photos-say{margin:0;font-size:17px;line-height:1.4}
-
-/* wall: rows of the same height, photos keep their shape */
-.is-wall{--row:150px;display:flex;flex-wrap:wrap;gap:8px}
-.is-wall:is(.n-5,.n-6,.n-7,.n-8,.n-9){--row:112px}
-.is-wall::after{content:'';flex:1e4 1 0}
-.is-wall .p-photos-one{flex:calc(var(--r)*100) 1 calc(var(--r)*var(--row));max-width:min(100%,max(var(--px),calc(var(--row)*var(--r)*1.7)))}
-.is-wall .p-photos-open{aspect-ratio:var(--r);height:auto}
-.is-wall .p-photos-say{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 11px;color:#fff;background:linear-gradient(#0000,#000b);border-radius:0 0 var(--rad) var(--rad);pointer-events:none;font-size:16px;opacity:0;transition:opacity .2s}
-.is-wall .p-photos-one:hover .p-photos-say,.is-wall .p-photos-one:focus-within .p-photos-say{opacity:1}
-.is-wall.n-1::after,.is-wall.n-2::after{display:none}
-
-/* strip */
-.is-strip{display:flex;gap:12px;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scroll-padding-inline:var(--pad);overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;overscroll-behavior-x:contain}
-.is-strip::-webkit-scrollbar{display:none}
-.is-strip.is-held{scroll-snap-type:none;cursor:grabbing}
-.is-strip .p-photos-one{--h:clamp(280px,46vw,460px);flex:none;scroll-snap-align:start;width:min(calc(var(--h)*var(--r)),84vw)}
-.is-strip .p-photos-open{height:var(--h)}
-.is-strip .is-small img{object-fit:contain;max-width:var(--px);margin:auto}
-.is-strip .p-photos-say,.is-ring .p-photos-say{margin-top:12px}
-.p-photos-move{display:flex;gap:10px;margin-top:20px}
-.p-photos-move .btn{width:56px;height:56px;padding:0;flex:none}
-.p-photos-move .btn:disabled{opacity:.35;cursor:default}
-
-/* ring */
-.is-ring{--a:0deg;--n:8;--R:300px;--W:min(64vw,340px);position:relative;height:calc(var(--W)*1.25 + 70px);perspective:1200px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;margin-inline:calc(var(--pad)*-1);overflow:hidden}
-.is-ring:active{cursor:grabbing}
-.is-ring .p-photos-one{--i:0;position:absolute;top:20px;left:50%;width:var(--W);margin-left:calc(var(--W)/-2);transform:translateZ(calc(var(--R)*-1)) rotateY(calc(var(--a) + var(--i)*360deg/var(--n))) translateZ(var(--R));backface-visibility:hidden}
-.is-ring .p-photos-open{height:calc(var(--W)*1.25);cursor:inherit}
-.is-ring .is-front .p-photos-open{cursor:zoom-in}
-.is-ring .p-photos-say{text-align:center;opacity:0;transition:opacity .3s}
-.is-ring .is-front .p-photos-say{opacity:1}
-.is-ring:focus-visible{outline-offset:-4px}
-.is-ring+.p-photos-move{justify-content:center}
-
-/* one photo, full screen */
+/* Photos: small ones aren't blown up when you open them, and which one you're on */
+.shot img{background:var(--tint)}
 .viewing{overflow:hidden}
-.viewer{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0c0c0d;color:#fff;overflow:hidden}
-.viewer:not([open]){display:none}
-.viewer::backdrop{background:#0c0c0d}
-.viewer-track{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;touch-action:pan-x pinch-zoom}
-.viewer-track::-webkit-scrollbar{display:none}
-.viewer-one{flex:none;width:100%;height:100%;padding:64px 0 96px;scroll-snap-align:start;scroll-snap-stop:always;display:grid;place-items:center;overflow:hidden}
-.viewer-one img{display:block;width:auto;height:auto;max-width:min(100%,calc(var(--px)*1.6));max-height:calc(100dvh - 160px);object-fit:contain}
-.viewer-foot{position:absolute;left:0;right:0;bottom:0;padding:12px 20px max(20px,env(safe-area-inset-bottom));display:flex;justify-content:space-between;gap:20px;font-size:18px;line-height:1.4;pointer-events:none}
-.viewer-foot p{margin:0}
-.viewer-num{margin-left:auto!important;white-space:nowrap}
-.viewer-x,.viewer-go{position:absolute;width:56px;height:56px;padding:0;display:grid;place-items:center;border:0;border-radius:50%;background:#0c0c0dcc;color:#fff;cursor:pointer}
-.viewer-x{top:max(8px,env(safe-area-inset-top));right:8px}
-.viewer-go{top:50%;margin-top:-28px}
-.viewer-go.is-prev{left:16px}
-.viewer-go.is-next{right:16px}
-.viewer :focus-visible{outline:3px solid #fff;outline-offset:-4px}
-@media (max-width:899px){.viewer-go{top:auto;margin:0;bottom:max(48px,calc(env(safe-area-inset-bottom) + 44px))}.viewer-one{padding-bottom:128px}.viewer-one img{max-height:calc(100dvh - 200px)}}
-@media (min-width:900px){
-.is-wall,.is-wall:is(.n-5,.n-6,.n-7,.n-8,.n-9){--row:250px;gap:12px}
-.is-ring{--W:400px}
-.viewer-one{padding-inline:88px}
-}
-@media (prefers-reduced-motion:reduce){.is-wall .p-photos-say,.is-ring .p-photos-say{transition:none}}
-@media print{.p-photos-move,.p-photos-in{display:none!important}}
+.big .reel{touch-action:pan-x pinch-zoom}
+.big .reel figure{scroll-snap-stop:always;min-width:0}
+.big .reel img{background:none;border-radius:0;max-width:min(100%,calc(var(--px,1600px)*1.6));margin-inline:auto}
+.big .v-num{position:absolute;left:20px;top:18px;margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+.big :focus-visible{outline-color:#fff}
+@media print{.p-photos .picks,.p-photos .more{display:none!important}}

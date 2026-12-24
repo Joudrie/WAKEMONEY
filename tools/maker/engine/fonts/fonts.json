@@ -48,5 +48,12 @@
    "weight": "400",
    "style": "normal"
   }
+ ],
+ "Familjen Grotesk": [
+  {
+   "file": "FamiljenGrotesk.woff2",
+   "weight": "400 700",
+   "style": "normal"
+  }
  ]
 }

@@ -8,9 +8,9 @@ export const add = (iso, n) => { const d = utc(iso); d.setUTCDate(d.getUTCDate()
 export const apart = (a, b) => Math.round((utc(b) - utc(a)) / 864e5);
 // { iso: '2026-12-24', day: 4, min: 930 }, min = minutes since midnight
 export const now = (at = new Date()) => { const p = Object.fromEntries(ZONE.formatToParts(at).map(x => [x.type, x.value])), iso = `${p.year}-${p.month}-${p.day}`; return { iso, day: weekday(iso), min: +p.hour * 60 + +p.minute }; };
-// 'Friday, December 25'. short = 'Fri, Dec 25'
 // 'Friday, December 25', 'January 4 to 8' or 'December 28 to January 2'
 export const dates = (a, b) => !b || b <= a ? date(a) : `${date(a).split(', ')[1]} to ${a.slice(0, 7) == b.slice(0, 7) ? +b.slice(8) : date(b).split(', ')[1]}`;
+// 'Friday, December 25'. short = 'Fri, Dec 25'
 export const date = (iso, short) => { const [, m, d] = iso.split('-'), w = NAME[weekday(iso)], M = MONTH[m - 1]; return short ? `${w.slice(0, 3)}, ${M.slice(0, 3)} ${+d}` : `${w}, ${M} ${+d}`; };
 
 const mins = s => { const m = /^\s*(\d{1,2})(?::(\d\d))?\s*$/.exec(s); if (!m || m[1] > 30 || m[2] > 59) throw Error(`Hours: can’t read “${s}”. Write them like 9:00-17:00.`); return m[1] * 60 + +(m[2] || 0); };

@@ -1,9 +1,8 @@
-/* Ask for a price */
-.p-quote-photos{justify-self:start;padding-left:14px;gap:12px}
-.p-quote-photos::before{content:'';width:22px;height:22px;flex:none;border:2px solid currentColor;border-radius:5px;display:grid;place-items:center}
-.p-quote-photos:has(input:checked)::before{background:linear-gradient(currentColor,currentColor) center/10px 10px no-repeat}
-.p-quote-again{margin:0;font-size:17px}
-.p-quote-clear{min-height:48px;padding:0 6px;border:0;background:none;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
-.go-out{display:flex;flex-wrap:wrap;gap:12px}
-.go-out .btn{min-height:64px;padding-inline:28px}
-@media (max-width:899px){.go-out .btn{flex:1 1 100%}}
+.quote{display:grid;gap:20px;max-width:40rem}
+.quote legend{font-weight:700;margin-bottom:10px}
+.q-pics{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.q-pics input:checked+.btn{background:var(--main);border-color:var(--main);color:var(--on)}
+.tone-main .q-pics input:checked+.btn{background:var(--on);color:var(--main)}
+.q-pics input:focus-visible+.btn{outline:3px solid var(--focus,var(--ink));outline-offset:3px}
+.q-pics,.q-again{grid-column:1/-1}
+@media (scripting:none){.q-pics{display:none}}

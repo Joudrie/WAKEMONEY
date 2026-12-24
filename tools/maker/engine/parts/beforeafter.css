@@ -1,17 +1,15 @@
-/* Before and after. --x = where the line is */
-.p-beforeafter-all{display:grid;gap:40px}
-.p-beforeafter-one{margin:0;min-width:0}
-.p-beforeafter-pic{--x:50%;position:relative;aspect-ratio:var(--r);border-radius:var(--rad);overflow:hidden;background:var(--tint);cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
-.p-beforeafter-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
-.p-beforeafter-was{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
-.p-beforeafter-bar{position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:#fff;pointer-events:none}
-.p-beforeafter-bar i{position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px;border-radius:50%;background:#fff;color:#141414;display:grid;place-items:center}
-.p-beforeafter-bar svg{width:28px;height:28px}
-.p-beforeafter-tag{position:absolute;top:14px;padding:7px 12px;border-radius:min(var(--rad),8px);background:#fff;color:#141414;font-size:16px;line-height:1.2;font-weight:700;pointer-events:none;transition:opacity .2s}
-.is-was{left:14px}
-.is-now{right:14px}
-.no-was .is-was,.no-now .is-now{opacity:0}
-.p-beforeafter-pic input{position:absolute;left:0;bottom:0;width:100%;height:48px;margin:0;opacity:0;pointer-events:none}
-.p-beforeafter-pic:has(input:focus-visible){outline:3px solid var(--ink);outline-offset:3px}
-.p-beforeafter figcaption{margin-top:12px;font-size:18px}
-@media (min-width:900px){.p-beforeafter-pic{max-width:calc(min(600px,78vh)*var(--r))}.p-beforeafter-all{grid-template-columns:1fr 1fr;gap:48px 32px}.p-beforeafter-all.n-1{grid-template-columns:minmax(0,880px)}}
+/* Before and after: the line sits at --at, the shape comes from the photo */
+.bas{display:grid;gap:28px}
+.ba-box{--at:50%;position:relative;overflow:hidden;aspect-ratio:var(--r,4/3);max-height:86svh;border-radius:var(--rad);background:var(--tint);touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.ba-box img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ba-before{clip-path:inset(0 calc(100% - var(--at)) 0 0)}
+.ba-box input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--at);width:4px;margin-left:-2px;background:#fff;pointer-events:none}
+.ba-line::after{content:"";position:absolute;top:50%;left:50%;width:52px;height:52px;translate:-50% -50%;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m8 7-5 5 5 5M16 7l5 5-5 5'/%3E%3C/svg%3E") center/26px no-repeat}
+.ba-box input:focus-visible~.ba-line::after{outline:3px solid #111;box-shadow:0 0 0 6px #fff}
+.ba-tag{position:absolute;left:0;top:0;background:#fff;color:#111;padding:8px 14px;font-weight:600;z-index:1;pointer-events:none;transition:opacity .2s}
+.ba-tag.b{left:auto;right:0}
+.no-before .ba-tag:not(.b),.no-after .ba-tag.b{opacity:0}
+.ba figcaption{padding-top:10px}
+@media (min-width:900px){.bas:not(.n1){grid-template-columns:1fr 1fr}.bas.n1 .ba-box{aspect-ratio:16/9}}
+@media (scripting:none){.ba-box{aspect-ratio:auto;max-height:none;display:grid;gap:4px}.ba-box img{position:static;height:auto;clip-path:none}.ba-before{order:-1}.ba-line,.ba-tag,.ba-box input{display:none}}

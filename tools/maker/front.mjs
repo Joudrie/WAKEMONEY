@@ -9,7 +9,7 @@ const hours = {}, extra = []; for (const [days, name, h] of p.hours || []) { con
 
 const [town, rest = ''] = p.town.split(/,| and /), zip = p.town.match(/\d{5}/)?.[0], more = p.town.match(/ and (.*)$/)?.[1];
 const KM = await import('./engine/kinds.mjs'), about = [p.name, p.full, p.list, p.say].filter(Boolean).map(say), BODY = /body|dent|paintless|collision/i.test(p.name + (p.full || '')); let kind = '', type = '';
-for (const w of [about.slice(0, 2).join('. '), about.join('. '), p.kind]) if (!kind) { kind = KM.kindOf(w); type = kind ? KM.flavor(w, kind) : ''; } kind ||= 'shop'; if (kind == 'garage' && BODY) type = 'body'; const FIX = { 'taylor-moving': ['yard', 'mover'], 'camelot-tents': ['shop', ''] }[slug]; if (FIX) [kind, type] = FIX;
+for (const w of [about.slice(0, 2).join('. '), about.join('. '), p.kind]) if (!kind) { kind = KM.kindOf(w); type = kind ? KM.flavor(w, kind) : ''; } kind ||= 'shop'; if (kind == 'garage' && BODY) type = 'body'; const FIX = { 'taylor-moving': ['yard', 'mover'], 'camelot-tents': ['shop', ''], 'unified-mechanical': ['trade', 'heating'] }[slug]; if (FIX) [kind, type] = FIX;
 
 // what a button on the front page really does on a finished site
 const act = ([, t, n]) => ({ '=tel': 'call', '=sms': 'text', '=map': 'directions', '=book': 'book', '=#pics': 'photos', '=#menu': /menu/i.test(p.list || t) ? 'menu' : /price|rate/i.test(p.list || '') ? 'prices' : 'services' })[n] || [[/order|shop online|^menu/i, 'order'], [/quote|estimate|price$|send (a|your) (photo|plan|design)|fix this|project|tell us|reach it|show me/i, 'quote'], [/schedule|lesson|tuition|class/i, 'classes'], [/photo|our work|before & after|our cars|our food|haircuts|fences|gallery|see the work/i, 'photos'], [/book|date|time$|visit|fitting|meeting|spot|sign up|chair|groom/i, 'book'], [/team|stylist|barber|teacher|dentist|who you|meet/i, 'people'], [/question|hurt|before (you|i)|first|how to|which|what to|need a|how it/i, 'faq'], [/where (we|i)|find the/i, 'area'], [/open|hours/i, 'hours'], [/review/i, 'reviews'], [/form|papers|id card/i, 'docs']].find(([r]) => r.test(t))?.[1];
@@ -28,13 +28,14 @@ let js = fs.readFileSync(`${F}/src/${p.kind}.js`, 'utf8').replace(/from '\.\/(ki
 if (p.kind == 'bulb') js = js.replaceAll("document.querySelector('.back')", "document.createElement('i')").replaceAll("document.querySelector('.hero')", "document.createElement('i')").replace(/nb = document\.querySelector\('\.name'\)\.getBoundingClientRect\(\)\.bottom - y0; top = .*?; ray\.style\.left/, 'nb = 0; top = 5; ray.style.left');
 fs.writeFileSync(out + '/piece.js', js); const opt = { kind: p.kind, short: p.short || say(p.name).toUpperCase(), ...Object.fromEntries(['dial', 'paints', 'paintBg', 'lh'].filter(k => p[k]).map(k => [k, p[k]])), ...p.opt };
 
+const slim = s => say(s).toLowerCase().replace(/[^a-z0-9]/g, '');
 const site = {
   kind, ...(type && { type }), style: '', wants: { [first]: 1, gallery: pics.length ? 1 : 0, moving: 1 },
   name: say(p.name), ...(p.full && { full: say(p.full) }), ...(p.at && { at: p.at }), town: town.trim(), state: 'MA', ...(zip && { zip }), ...(p.spot && { spot: say(p.spot) }), ...(more && { area: [town.trim(), more] }), phone: p.phone, ...(p.text && { text: p.text }),
   ...(Object.keys(hours).length && { hours }), ...(extra.length && { hoursNote: extra.join('. ') + '.' }),
   colors: { main: color, second }, fonts: p.fonts, letters: { w: p.w, ...(p.st && { st: p.st }) }, ...(A.logo && { logo: { file: 'logo', plate: A.logo == 'plate' ? 1 : 0 } }),
   piece: { file: 'piece.js', what: '', hint: say(p.hint), back, ink: p.ink, bg: p.bg, opt },
-  home: { head: p.lines.map(say), say: say(p.say), ...(big && { photo: big }) }, words: p.beats.map(([h, t]) => ({ head: h.map(say), say: say(t) })),
+  home: { ...(slim(p.lines.join(' ')) != slim(p.name) && { head: p.lines.map(say) }), say: say(p.say), ...(big && { photo: big }) }, words: p.beats.map(([h, t]) => ({ head: h.map(say), say: say(t) })),
   first, second: first == 'call' ? 'services' : 'call', do: does, actions: { ...(label && first != 'call' && { [first]: { label, ...(Q.bar && { short: Q.bar }) } }) },
   ...(lst.length && { list: lst }), ...(A.asof && { listAsOf: say(A.asof) }), ...(pics.length && { photos: pics.map(([file, alt]) => ({ file, alt: say(alt) })) }), ...(p.book && { book: { with: '', url: p.book[1] } }),
   ask, credit: 1,

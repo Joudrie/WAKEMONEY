@@ -1,2 +1,2 @@
-// One big sentence and a button.   { say: 'one big sentence', act: 'call' }
-export default { say: 1, html(site, o, h) { const s = o.say; return s || o.act && o.head ? `${s ? h.head([].concat(s), 'p', 'big') : ''}${o.act ? `<div class="go">${h.act(o.act, { cls: 'btn main', icon: true })}</div>` : ''}` : ''; } };
+// One big sentence and one button, to end a page.   { line: 'one big sentence', act: 'call' }
+export default { say: 1, html(site, o, h) { const line = o.line || o.say, one = o.act || site.first, a = h.act(one, { cls: 'btn main' }), b = site.second && site.second != one && h.href(site.second) != h.href(one) ? h.act(site.second, { cls: 'btn' }) : ''; return line || a ? `${line ? `<p class="big">${h.esc(line)}</p>` : ''}${a || b ? `<div class="row">${a}${b}</div>` : ''}` : ''; } };

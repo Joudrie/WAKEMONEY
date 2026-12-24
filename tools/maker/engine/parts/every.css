@@ -2,26 +2,29 @@
 .chip{min-height:48px;min-width:52px;padding:8px 14px;border:1.5px solid var(--line);border-radius:var(--rad);background:none;color:inherit;font-weight:600;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--main);border-color:var(--main);color:var(--on)}
 .tone-main .chip[aria-pressed=true]{background:var(--on);color:var(--main)}
+.book fieldset,.quote fieldset,.order fieldset{min-width:0}
 .picks{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
-.notice{position:relative;padding-inline:56px}
-.n-say{color:inherit;text-decoration:none}
+.notice{position:relative;padding-left:14px;padding-right:50px}
+.n-say{display:block;color:inherit;text-decoration:none;text-wrap:balance}
+@media (min-width:900px){.notice{padding-left:50px}}
 a.n-say:hover{text-decoration:underline;text-underline-offset:.25em}
-.n-shut{position:absolute;right:4px;top:50%;width:48px;height:48px;margin-top:-24px;padding:0;border:0;background:none;color:inherit;display:grid;place-items:center;cursor:pointer}
+.n-shut{position:absolute;right:1px;top:50%;width:48px;height:48px;margin-top:-24px;padding:0;border:0;background:none;color:inherit;display:grid;place-items:center;cursor:pointer}
+.tone-main .pick input:checked+span{background:var(--on);border-color:var(--on);color:var(--main)}
 .b-told{font-weight:600}
 .b-told:empty{display:none}
 .b-opt{font-weight:400;opacity:.85}
 .b-miss{display:block;margin-top:10px;padding-left:12px;border-left:4px solid currentColor;font-weight:600}
 .is-miss .field{border-color:currentColor}
-.b-ways{display:flex;flex-wrap:wrap;gap:0 22px}
-.is-pc .b-ways{display:none}
+.b-how>p+.b-more{margin-top:4px}
+.b-ways{display:flex;margin-top:6px;flex-wrap:wrap;gap:0 22px}
 .b-ways a,.b-ways button,.b-clear,.v-copy{display:inline-flex;align-items:center;min-height:48px;padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
-.b-words summary,.b-more summary{display:flex;align-items:center;gap:10px;min-height:48px;font-weight:600;list-style:none;cursor:pointer}
-.b-words summary::-webkit-details-marker,.b-more summary::-webkit-details-marker{display:none}
-.b-words summary::before,.b-more summary::before{content:"+";width:.7em;font-size:1.3em;line-height:1;font-weight:400}
-.b-words[open] summary::before,.b-more[open] summary::before{content:"–"}
+.b-more summary{display:flex;align-items:center;gap:10px;min-height:48px;font-weight:600;list-style:none;cursor:pointer}
+.b-more summary::-webkit-details-marker{display:none}
+.b-more summary::before{content:"+";width:.7em;font-size:1.3em;line-height:1;font-weight:400}
+.b-more[open] summary::before{content:"–"}
 .b-say{padding:14px 16px;border:1.5px solid var(--line);border-radius:var(--rad);white-space:pre-line;overflow-wrap:anywhere}
-.sendit .row{margin-top:4px}
+.sendit p+.row{margin-top:18px}
 .sendit .b-told:not(:empty){margin-top:14px}
 @media (min-width:900px){.days,.times{flex-wrap:wrap}}
-@media (scripting:none){.b-day,.b-time,.book [type=submit],.quote [type=submit],.order [type=submit],.b-words,.b-ways button,.count{display:none!important}}
-@media print{.b-ways,.b-words,.book [type=submit],.v-copy{display:none!important}}
+@media (scripting:none){.b-day,.b-time,.book [type=submit],.quote [type=submit],.order [type=submit],.b-ways button,.count{display:none!important}}
+@media print{.b-ways,.book [type=submit],.v-copy{display:none!important}}

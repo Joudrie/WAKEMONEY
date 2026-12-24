@@ -1,22 +1,5 @@
-/* Hours */
-.p-hours-now{display:flex;align-items:baseline;gap:.45em;margin:0 0 24px;font:var(--w) clamp(26px,3.4vw,44px)/1.15 var(--face);letter-spacing:var(--ls);min-height:1.15em}
-.p-hours-now::before{content:'';width:.42em;height:.42em;flex:none;translate:0 -.12em;border-radius:50%;border:2px solid currentColor}
-.p-hours-now.is-open::before{border:0;background:var(--go,#1f9d55)}
-.p-hours-off{list-style:none;margin:0 0 28px;padding:4px 20px;border-radius:var(--rad);background:var(--tint)}
-.p-hours-off li{display:grid;grid-template-columns:1fr auto;gap:0 20px;padding:14px 0}
-.p-hours-off li:not([hidden])~li{border-top:1px solid var(--line)}
-.p-hours-off li>:nth-child(2){grid-row:2;font-size:17px}
-.p-hours-off li>:nth-child(3){grid-column:2;grid-row:1/3;align-self:center;font-weight:700;text-align:right}
-.p-hours-week{width:100%;border-collapse:collapse;font-size:18px;font-variant-numeric:tabular-nums}
-.p-hours-week th,.p-hours-week td{padding:13px 0;border-bottom:1px solid var(--line);font-weight:400;text-align:left;vertical-align:baseline}
-.p-hours-week td{text-align:right}
-.p-hours-week small{display:block;font-size:16px}
-.p-hours-week .is-today th,.p-hours-week .is-today td{font-weight:700;border-bottom:2px solid var(--main)}
-.p-hours-note{margin:20px 0 0;max-width:32em}
-.p-hours .in{max-width:640px}
-@media (min-width:900px){
-.p-hours .in:has(.p-hours-now){max-width:none;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto 1fr;column-gap:80px;align-items:start}
-.p-hours-now,.p-hours-off,.p-hours-note{grid-column:1}
-.p-hours-week{grid-column:2;grid-row:1/4;margin-top:-13px}
-.p-hours-note{margin-top:0}
-}
+/* Hours: the holiday line is easy to see */
+.week th{padding-right:16px;vertical-align:top}
+.holiday{margin:0 0 10px}
+.holiday.today{font-weight:700}
+.v-mail a{display:inline-flex;align-items:center;min-height:48px;overflow-wrap:anywhere}

@@ -4,7 +4,7 @@ export default t => {
   $$('form.book').forEach(f => {
     const b = $('button[type=submit]', f), ask = b.textContent.trim(), days = $('.days', f), times = $('.times', f), Q = [];
     const when = () => { const x = $('input:checked', days), y = $('input:checked', times)?.value || '', n = +x.parentNode.querySelector('b').textContent, w = x.parentNode.querySelector('i').textContent; let q = now; for (let i = 0; i < 29; i++) { q = t.plus(now, i); if (q.getDate() == n && (w == 'Today' ? !i : t.LONG[q.getDay()].startsWith(w))) break; }
-      const day = w == 'Today' ? 'today' : q - t.plus(now, 0) < 6.5 * 864e5 ? t.LONG[q.getDay()] : q.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); return /\d/.test(y) ? `${day} at ${/^(7|8|9|10|11)(:\d+)? pm/.test(y) ? y : y.replace(/ [ap]m/, '')}` : `${day}, ${y.toLowerCase()}`; };
+      const day = w == 'Today' ? 'today' : q - t.plus(now, 0) < 6.5 * 864e5 ? t.LONG[q.getDay()] : q.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); return /\d/.test(y) ? `${day} at ${/^(7|8|9|10|11)(:\d+)? pm/.test(y) ? y : y.replace(/ [ap]m/, '').replace(/^\d+$/, '$&:00')}` : `${day}, ${y.toLowerCase()}`; };
     const say = () => { const s = [$('.b-what input:checked', f)?.value, when()].filter(Boolean).join(', '); return s[0].toUpperCase() + s.slice(1); };
     b.innerHTML = '<span class="sum"></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>'; b.classList.add('bar'); const box = $('.sum', b); let last = '';
     const put = move => { const s = say(); if (s == last) return; last = s; b.setAttribute('aria-label', `${ask}: ${s}`); const n = document.createElement('span'), old = Q.splice(0); n.textContent = s; box.append(n); Q.push(n);

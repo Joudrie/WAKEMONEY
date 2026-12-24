@@ -1,13 +1,2 @@
-/* Where they are and how to reach them */
-.p-find-in{display:grid;gap:40px}
-.p-find address,.p-find-go{font:var(--w) clamp(28px,4vw,44px)/1.15 var(--face);letter-spacing:var(--ls);margin:0}
-.p-find-spot{margin:12px 0 0;font-size:18px;max-width:30em}
-.p-find .row{margin-top:24px}
-.p-find-ways{margin:0}
-.p-find-ways>div{display:grid;grid-template-columns:84px 1fr;align-items:center;border-top:1px solid var(--line)}
-.p-find-ways>div:last-child{border-bottom:1px solid var(--line)}
-.p-find dt{font-size:17px}
-.p-find dd{margin:0;font-size:20px;font-weight:700;min-width:0}
-.p-find dd a{display:flex;align-items:center;min-height:60px;color:inherit;text-decoration-thickness:1px;text-underline-offset:5px;overflow-wrap:anywhere}
-.p-find dd .open-line{font-weight:700}
-@media (min-width:900px){.p-find-in{grid-template-columns:1fr 1fr;gap:80px;align-items:start}}
+/* The same as in hours.css, for a page that only has this one */
+.v-mail a{display:inline-flex;align-items:center;min-height:48px;overflow-wrap:anywhere}

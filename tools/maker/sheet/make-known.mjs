@@ -1,5 +1,5 @@
-// Gets the question sheet ready to work with no signal. Run it after the lists, engine/kinds.mjs or engine/read.mjs change.
-//   node tools/maker/sheet/make-known.mjs     writes known.json (what our list knows) and puts the kinds and the reading code into index.html
+// Gets the question sheet ready to work with no signal. Run it after the lists, engine/kinds.mjs, engine/seasons.mjs or engine/read.mjs change.
+//   node tools/maker/sheet/make-known.mjs     writes known.json (what our list knows) and puts the kinds, the seasonal looks and the reading code into index.html
 // known.json has facts about the business only: no owner names, no private emails, no address that may be somebody's home.
 import { readFileSync as rd, writeFileSync as wr, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -10,11 +10,11 @@ const put = (name, body) => { const t = rd(page, 'utf8'), a = `/*${name}: put he
 // ---- the kinds and the reading code, into the page
 const kfile = join(here, '../engine/kinds.mjs'), KM = existsSync(kfile) ? await import(pathToFileURL(kfile).href) : null;
 const words = rd(join(here, '../engine/read.mjs'), 'utf8').match(/\/\/--- words.*\n([\s\S]*?)\/\/--- end of words/)[1].trim(); put('words', words);
-if (KM) { // only what the page needs of every kind, and the code that works out a kind from messy words
-  const parts = L => L && L.map(p => Array.isArray(p) ? [p[0], [].concat(p[1]?.head || []).join(' ')] : [p, '']), slim = k => Object.fromEntries(Object.entries({ says: k.says, listName: k.listName, top: k.top, first: k.first, second: k.second, do: k.do, actions: k.actions && Object.fromEntries(Object.entries(k.actions).map(([a, x]) => [a, { label: x.label }])), wants: k.wants, home: parts(k.home), pages: k.pages && k.pages.map(p => ({ id: p.id, nav: p.nav || p.id, head: [].concat(p.head || []).join(' '), say: p.say, parts: parts(p.parts) })), fill: k.fill?.quote && { quote: k.fill.quote }, guess: k.guess, on: k.on, add: k.add, like: k.like, must: k.must && k.must.filter(m => m.need == 'license' && m.show).map(m => ({ need: m.need, show: m.show, for: m.for, not: m.not })), types: k.types && Object.fromEntries(Object.entries(k.types).map(([t, x]) => [t, slim(x)])) }).filter(([, v]) => v !== undefined));
-  const src = rd(kfile, 'utf8'), a = src.indexOf('// ---------- messy words in, kind out'), yes = src.match(/^const YES = .*;$/m), row = src.match(/^const row = .*;$/m); if (a < 0 || !yes || !row) throw Error('engine/kinds.mjs changed its shape: make-known.mjs looks for “messy words in, kind out”, YES and row in it.');
-  put('kinds', `const KM = (() => {\nconst EVERYONE = [], K = {\n${Object.entries(KM.default).map(([id, k]) => `  ${id}: ${JSON.stringify({ ...slim(k), ask: [], never: [] })}`).join(',\n')}\n};\n${yes[0]}\n${row[0]}\n${src.slice(a).replace(/^export /gm, '')}\nreturn { K, WANTS: ${JSON.stringify(KM.WANTS)}, kindOf, flavor, guesses, plan };\n})();`);
+if (KM) { // its own code, with the law cut down to what the page asks for: the license lines
+  const src = rd(kfile, 'utf8'), at = t => { const i = src.indexOf(t); if (i < 0) throw Error(`engine/kinds.mjs changed its shape: make-known.mjs looks for “${t}” in it.`); return i; }, helps = src.match(/^const words = .*;$/m), low = JSON.stringify(Object.fromEntries(Object.entries(KM.LAW).map(([id, x]) => [id, x.need == 'license' && x.show ? { need: x.need, show: x.show } : {}]))); if (!helps) throw Error('engine/kinds.mjs changed its shape: make-known.mjs looks for “const words = ” in it.');
+  put('kinds', `const KM = (() => {\nconst LIST = ${JSON.stringify(KM.LIST)}, LAW = ${low};\n${helps[0]}\n${src.slice(src.indexOf('\n};\n', at('export const LAW = {')) + 4, at('// ---------- node engine/kinds.mjs')).replace(/^export default ALL;$/m, '').replace(/^export /gm, '').trim()}\nreturn { K: ALL, WANTS, kindOf, flavor, guesses, plan };\n})();`);
 }
+await import('../engine/seasons.mjs').then(({ LOOKS }) => put('looks', `const LOOKS = ${JSON.stringify(Object.entries(LOOKS).map(([id, x]) => [id, x.name]))};`), e => console.log('The seasonal looks stay as they were, engine/seasons.mjs doesn’t work: ' + e.message.split('\n')[0]));
 
 // ---- the list
 const A = J('all'), C = J('cols'), CARDS = new Map(J('calls').days.flatMap(d => d.l).map(b => [b.i, b])), PLACES = new Map((await import('../../fronts/places.mjs')).default.map(p => [p.slug, p])), { readHours, sayHours } = await import('data:text/javascript,' + encodeURIComponent(words + '\nexport { readHours, sayHours }'));

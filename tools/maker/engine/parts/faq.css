@@ -1,14 +1,5 @@
-/* Questions */
-.p-faq-all{max-width:860px;border-top:1px solid var(--line)}
-.p-faq-one{border-bottom:1px solid var(--line);interpolate-size:allow-keywords}
-.p-faq-one summary{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:72px;padding:18px 0;font-size:20px;line-height:1.3;font-weight:600;list-style:none;cursor:pointer}
-.p-faq-one summary::-webkit-details-marker{display:none}
-.p-faq-one summary::after{content:'';flex:none;width:18px;height:18px;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;transition:rotate .25s}
-.p-faq-one[open] summary::after{background-size:100% 2px,0 0;rotate:180deg}
-.p-faq-one::details-content{height:0;overflow:clip;transition:height .28s ease,content-visibility .28s allow-discrete}
-.p-faq-one[open]::details-content{height:auto}
-.p-faq-say{padding:0 42px 24px 0;max-width:40em}
-.p-faq-say p{margin:0}
-.p-faq-say p+p{margin-top:12px}
-@media (prefers-reduced-motion:reduce){.p-faq-one summary::after,.p-faq-one::details-content{transition:none}}
-@media print{.p-faq-one::details-content{height:auto;content-visibility:visible}}
+/* Opens smoothly where the browser can */
+.qs details{interpolate-size:allow-keywords}
+.qs details::details-content{height:0;overflow:clip;transition:height .28s ease,content-visibility .28s allow-discrete}
+.qs details[open]::details-content{height:auto}
+@media print{.qs details::details-content{height:auto;content-visibility:visible}}

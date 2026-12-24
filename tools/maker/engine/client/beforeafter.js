@@ -1,7 +1,7 @@
 // The before and after line: drag it, tap anywhere, or use the arrow keys.
-export default (el, data, t) => t.$$('.p-beforeafter-pic', el).forEach((box, n) => {
+export default (el, data, t) => t.$$('.ba-box', el).forEach((box, n) => {
   const range = t.$('input', box); let x = 50, held = false, touched = false, id = 0;
-  const set = v => { x = Math.max(0, Math.min(100, v)); box.style.setProperty('--x', x + '%'); range.value = Math.round(x); range.setAttribute('aria-valuetext', `${Math.round(x)}% before`); box.classList.toggle('no-was', x < 16); box.classList.toggle('no-now', x > 84); };
+  const set = v => { x = Math.max(0, Math.min(100, v)); box.style.setProperty('--at', x + '%'); range.value = Math.round(x); range.setAttribute('aria-valuetext', `${Math.round(x)}% before`); box.classList.toggle('no-before', x < 16); box.classList.toggle('no-after', x > 84); };
   const glide = to => { cancelAnimationFrame(id); if (t.still) return set(to); const from = x, t0 = performance.now(), f = now => { const k = Math.min(1, (now - t0) / 420), e = 1 - (1 - k) ** 3; set(from + (to - from) * e); if (k < 1) id = requestAnimationFrame(f); }; id = requestAnimationFrame(f); };
   const at = e => { const r = box.getBoundingClientRect(); return (e.clientX - r.left) / r.width * 100; }; let x0 = 0, y0 = 0, moved = false;
   box.addEventListener('pointerdown', e => { if (e.button) return; held = touched = true; moved = false; x0 = e.clientX; y0 = e.clientY; });
