@@ -1,0 +1,812 @@
+[
+ {
+  "id": "Slb-10",
+  "name": "Priority Chrysler Dodge Jeep Ram Of Salisbury",
+  "open": "probably",
+  "why": "Dealer site is live under its new McGovern name with inventory; no dated 2026 item seen",
+  "phone": "(978) 961-3300",
+  "phone_ok": "site",
+  "website": "https://www.mcgoverncjdrsalisbury.com/",
+  "website_state": "fine",
+  "note": "Priority is now McGovern Chrysler Dodge Jeep Ram; the old address forwards there. Part of a dealer group with a modern site.",
+  "skip": "chain",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.mcgoverncjdrsalisbury.com/",
+   "https://www.dodge.com/directory/massachusetts/salisbury.html"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-72",
+  "name": "Hatheway Automotive Services",
+  "open": "yes",
+  "why": "Google reviews shown on Birdeye dated late 2026 (page shows Dec 21, 2026)",
+  "phone": "(978) 465-9525",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Well-reviewed repair shop with no website found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (12)",
+  "page": "",
+  "source": [
+   "https://reviews.birdeye.com/hatheway-automotive-services-156041176695251",
+   "https://www.checkbook.org/ma/salisbury/auto-repair-shops/hatheway-automotive-service/vnm2y"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-83",
+  "name": "Animal Health Center of Salisbury",
+  "open": "probably",
+  "why": "Several listings agree; newest dated review seen is from 2022",
+  "phone": "(978) 462-7953",
+  "phone_ok": "listed",
+  "website": "http://ahcofsalisbury.com/",
+  "website_state": "ask",
+  "note": "The bare address shows a Wix 'domain not connected' error, but the www version shows a bot check, so the site may work. Check it in a normal browser.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.7 (170)",
+  "page": "",
+  "source": [
+   "https://ahcofsalisbury.com/",
+   "https://www.ahcofsalisbury.com/",
+   "https://reviews.birdeye.com/animal-health-center-of-salisbury-155741372550841",
+   "https://vets.greatpetcare.com/salisbury/animal-health-center-salisbury/24843"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-98",
+  "name": "Lkb Tires",
+  "open": "probably",
+  "why": "Superpages and Birdeye listings agree; the newest review shown is from 2022",
+  "phone": "(978) 462-2658",
+  "phone_ok": "listed",
+  "website": "http://www.lkbtires.com",
+  "website_state": "uc",
+  "note": "Busy-looking tire shop whose website is only an under construction page.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.7 (162)",
+  "page": "",
+  "source": [
+   "http://lkbtires.com/",
+   "https://www.superpages.com/salisbury-ma/tire-customizing",
+   "https://reviews.birdeye.com/lkb-tires-156070604216473"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-115",
+  "name": "Vynorius Companies",
+  "open": "yes",
+  "why": "Federal carrier record for Vynorius Piledriving updated Feb 2026",
+  "phone": "(978) 462-7765",
+  "phone_ok": "listed",
+  "website": "http://www.vynorius.com/",
+  "website_state": "ask",
+  "note": "Pile driving company with crane and trucking divisions. Its web address gave a security certificate error and a failed request, so we could not see the site.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://safety.datatruck.io/carrier/306122",
+   "https://www.zoominfo.com/c/vynorius-piledriving/353970030",
+   "http://www.vynorius.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-126",
+  "name": "Blue Ocean Event Center",
+  "open": "yes",
+  "why": "Songkick lists 2026-2027 shows at the music hall at this address",
+  "phone": "(978) 462-5992",
+  "phone_ok": "site",
+  "website": "https://www.blueoceaneventcenter.com/",
+  "website_state": "fine",
+  "note": "Has its own website that fits phones; the linktr.ee link is only a link page. Part of the local Atlantic Hospitality Group.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.8 (36)",
+  "page": "https://www.facebook.com/BlueOceanEventCenter",
+  "source": [
+   "https://www.blueoceaneventcenter.com/",
+   "https://www.blueoceaneventcenter.com/weddings/contact/",
+   "https://linktr.ee/blueoceaneventcenter",
+   "https://songkick.com/venues/955951-blue-ocean-music-hall"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-143",
+  "name": "Priority Collision Center",
+  "open": "probably",
+  "why": "Dealer's own body shop page is live; nothing on it is dated",
+  "phone": "(978) 961-3311",
+  "phone_ok": "site",
+  "website": "https://www.mcgoverncjdrsalisbury.com/bodyshop/index.htm",
+  "website_state": "fine",
+  "note": "This is the body shop of the car dealership at 158 Elm St, now McGovern CDJR of Salisbury.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.mcgoverncjdrsalisbury.com/bodyshop/index.htm"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-158",
+  "name": "Little Gavin C DO",
+  "open": "probably",
+  "why": "Disability directory and Doximity listings agree on phone and suite; nothing dated 2026",
+  "phone": "(978) 462-3433",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Primary care office in Suite C. Only directory profiles found; the record has a Healthgrades page.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://disabilityinfo.org/physicians/gavin-little-do-llc",
+   "https://www.doximity.com/pub/gavin-little-do"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-163",
+  "name": "William G Jackson M D Llc",
+  "open": "probably",
+  "why": "NPI and doctor directory listings agree; nothing dated 2026",
+  "phone": "(978) 462-3009",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Gastroenterology practice in Unit B. The practice record was last updated in 2013, so ask if it is still taking calls here.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://npifinder.com/1821141219/william-g-jackson-md-llc",
+   "https://www.medifind.com/doctors/william-g-jackson/11283944"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-179",
+  "name": "Ak Industrial Services, Llc",
+  "open": "unsure",
+  "why": "Only one undated business directory entry",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "No website or phone found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://naicslist.com/company-profile/ak-industrial-services-llc-salisbury-ma-01952"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-186",
+  "name": "Select Skills Hockey",
+  "open": "yes",
+  "why": "Own site posts 2026 summer camp registration, May 26, 2026",
+  "phone": "(978) 857-1513",
+  "phone_ok": "no",
+  "website": "http://www.selectskillshockey.com/",
+  "website_state": "old",
+  "note": "Site is not fitted to phones and still shows 2015 and 2022 news. The pages opened show an email and a form but no phone, so the number is unconfirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.selectskillshockey.com/",
+   "https://www.selectskillshockey.com/contact"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-204",
+  "name": "Kilkelly William Contracting Service",
+  "open": "probably",
+  "why": "BBB and Birdeye listings agree; newest reviews seen are about 5 years old",
+  "phone": "(978) 462-0124",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Also listed as William Kilkelly Contracting. No website found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.8 (8)",
+  "page": "",
+  "source": [
+   "https://reviews.birdeye.com/william-kilkelly-contracting-165927036738675",
+   "https://bbb.org/us/ma/salisbury/category/gutters"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-217",
+  "name": "Jump Start Leaning Center",
+  "open": "unsure",
+  "why": "Only an undated Care.com listing",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "This is a childcare center, not a builder, listed at 58a Main St. Phone not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.care.com/day-care/salisbury-ma"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-226",
+  "name": "Mahar Construction LLC",
+  "open": "unsure",
+  "why": "No listing found in Salisbury",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Found no trace of this company here. A Mahar Construction site online is an unrelated firm in Pakistan.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://bbb.org/us/ma/salisbury/category/new-construction",
+   "https://maharconstruction.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-234",
+  "name": "Play Ball",
+  "open": "unsure",
+  "why": "MapQuest marks Play Ball closed; The Sports Factory is listed at the same address; nothing dated",
+  "phone": "(978) 499-0063",
+  "phone_ok": "listed",
+  "website": "http://www.goplayball.com",
+  "website_state": "down",
+  "note": "Old domain has expired. The batting cage may now run as The Sports Factory; ask before pitching.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.goplayball.com",
+   "https://www.mapquest.com/us/massachusetts/play-ball-284307881",
+   "https://www.atly.com/location/TheSportsFactory1"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-235",
+  "name": "Law Office Of Todd A. Newman, P.c.",
+  "open": "probably",
+  "why": "Avvo and Birdeye listings agree on address; nothing dated 2026",
+  "phone": "(978) 358-7224",
+  "phone_ok": "listed",
+  "website": "http://toddnewmanlaw.com",
+  "website_state": "ask",
+  "note": "The website refused our request (error 406), so its condition is unknown. Check it in a normal browser.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://reviews.birdeye.com/law-office-of-todd-a-newman-pc-169728451795467",
+   "https://www.avvo.com/attorneys/01952-ma-todd-newman-4143551/reviews.html",
+   "http://toddnewmanlaw.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-240",
+  "name": "Atlantic Bridge and Engineering, Inc.",
+  "open": "moved",
+  "why": "Own 2026 website puts headquarters at 150 High St, Hampton, NH, with shops in Candia and Rochester, NH",
+  "phone": "(603) 601-7487",
+  "phone_ok": "site",
+  "website": "https://atlanticbr.com/",
+  "website_state": "fine",
+  "note": "Active steel fabricator, now presenting itself as a New Hampshire company. Old Salisbury listings still show (978) 465-4337. Has a modern website.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://atlanticbr.com/",
+   "https://atlanticbr.com/contact/",
+   "https://www.yellowpages.com/salisbury-ma/construction-engineers",
+   "https://ai.fmcsa.dot.gov/SMS/Carrier/1182022/CompleteProfile.aspx"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-246",
+  "name": "Westside Truck Equipment",
+  "open": "unsure",
+  "why": "No listing found; website domain now lands on a GoDaddy page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://www.westsidetruckequipment.com",
+  "website_state": "down",
+  "note": "Could not find any trace of the business or confirm (978) 462-1000. The domain shows a domain registrar page.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.westsidetruckequipment.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-256",
+  "name": "T Haynes Landscaping",
+  "open": "unsure",
+  "why": "No listing found",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Found no trace of this landscaper or the phone number.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://bbb.org/us/ma/salisbury/category/landscape-contractors"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-277",
+  "name": "Law Office Of William A. Simmons",
+  "open": "probably",
+  "why": "Several directory listings agree on address; newest review seen is about 8 years old",
+  "phone": "(978) 463-0188",
+  "phone_ok": "listed",
+  "website": "http://www.wasimmonslaw.com",
+  "website_state": "ask",
+  "note": "The website refused our request (error 406), so its condition is unknown. Check it in a normal browser before pitching.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (1)",
+  "page": "",
+  "source": [
+   "https://reviews.birdeye.com/simmons-law-offices-of-william-a-p-c-407300896",
+   "https://www.avvo.com/attorneys/01952-ma-william-simmons-1322106.html",
+   "https://www.wasimmonslaw.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-305",
+  "name": "M Spaulding Landscaping",
+  "open": "unsure",
+  "why": "Only undated BBB directory listings, with differing addresses",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Listed as M. Spaulding Landscaping LLC. Phone not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://wwwww.bbb.org/us/ma/salisbury/category/landscape-maintenance"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-327",
+  "name": "Bridge Road Canvas and Signs",
+  "open": "unsure",
+  "why": "No listing found for this name; nothing dated",
+  "phone": "(603) 205-2260",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Only the Facebook page on our record, which asks for a login and was not checked. A 'Bridge Road Sign' appears in BBB lists but could not be tied to this business.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://bbb.org/us/ma/newburyport/category/signs"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-333",
+  "name": "Bristle and Blush Salon",
+  "open": "probably",
+  "why": "Several listings agree on the address; none dated",
+  "phone": "(978) 420-7512",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "No website of its own found; the GlossGenius booking link now just goes to GlossGenius's home page. Listings also show (978) 499-9728 and (978) 463-4211.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://bristleandblushsalon.glossgenius.com/",
+   "https://www.fresha.com/lp/en/tt/women%27s-haircuts/in/us-boston/salisbury"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-337",
+  "name": "Bob's Signs",
+  "open": "unsure",
+  "why": "Only an undated BBB directory entry",
+  "phone": "(617) 416-1170",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "BBB lists Bob's Signs at 50 Elm St, apparently with this number. Its Facebook page on our record was not checked (login).",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://wwwwww.bbb.org/us/ma/salisbury/category/signs"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-348",
+  "name": "Santo Marble & Granite",
+  "open": "probably",
+  "why": "Birdeye, Yellow Pages and Checkbook listings agree; nothing dated 2026",
+  "phone": "(978) 462-2200",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Countertop company at 44 Bridge Rd with no website found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.9 (7)",
+  "page": "",
+  "source": [
+   "https://reviews.birdeye.com/santo-marble-granite-171166146908630",
+   "https://www.checkbook.org/ma/salisbury/countertop-suppliers/santo-marble-and-granite/9qiok"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-379",
+  "name": "Kathy's Pet Grooming & Boarding",
+  "open": "probably",
+  "why": "MapQuest page shows a Yelp review about 5 months old and weekday hours",
+  "phone": "(978) 465-0788",
+  "phone_ok": "listed",
+  "website": "http://www.kathyspetgrooming-boarding.com",
+  "website_state": "down",
+  "note": "Old domain no longer works. The number appears on a Superpages listing under an older Lafayette Rd address.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://startpage.mapquest.com/us/massachusetts/kathys-pet-grooming-boarding-135195",
+   "https://www.superpages.com/salisbury-ma/pet-grooming-boarding"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-381",
+  "name": "Finn’s Doggy Day Spaw",
+  "open": "unsure",
+  "why": "No listing under this name; 66 Elm St is now listed as Stand By Me Dog Daycare",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://www.finnsdoggydayspaw.com/",
+  "website_state": "uc",
+  "note": "The website only says coming soon. Another daycare, Stand By Me, uses this address on its own site, so Finn's may have closed or moved.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.finnsdoggydayspaw.com/",
+   "https://www.standbymedogdaycare.com/",
+   "https://www.superpages.com/salisbury-ma/pet-grooming-boarding"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-389",
+  "name": "Liz's Learning Center",
+  "open": "probably",
+  "why": "Care.com (state license marked verified) and CareLuLu listings agree; both undated",
+  "phone": "(978) 697-7756",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Home daycare. No website found and no listing seen with the number; Facebook page on our record not checked.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.care.com/b/l/liz-s-learning-center/salisbury-ma",
+   "https://www.carelulu.com/childcare-in-salisbury-ma-01952/lizs-learning-center-salisbury/67645"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-393",
+  "name": "Superior Roofing",
+  "open": "probably",
+  "why": "Superpages and a directory-built page agree; undated",
+  "phone": "(978) 465-3158",
+  "phone_ok": "listed",
+  "website": "http://superiorroofing21.placeweb.site/",
+  "website_state": "page",
+  "note": "The old website now sends visitors to an unrelated news site. There is a one-page directory-built site at superiorroofingma.localsearch.com whose text also uses the name J and M.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://superiorroofing21.placeweb.site/",
+   "https://superiorroofingma.localsearch.com/",
+   "https://www.superpages.com/amesbury-ma/roofing-contractors"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-396",
+  "name": "Harrison and Sons",
+  "open": "probably",
+  "why": "Yellow Pages and BBB listings agree with its website; nothing dated 2026",
+  "phone": "(978) 462-9624",
+  "phone_ok": "site",
+  "website": "http://www.wharrisonandsons.com/",
+  "website_state": "old",
+  "note": "Excavation and site work company. The website is tiny on a phone.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.wharrisonandsons.com/",
+   "https://www.yellowpages.com/salisbury-ma/excavating-contractors",
+   "https://bbb.org/us/ma/salisbury/category/excavating-contractors"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-397",
+  "name": "Laudani C M Plumbing & Heating",
+  "open": "probably",
+  "why": "Yellow Pages and directory listings agree; undated",
+  "phone": "(978) 465-2239",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Only a directory-built page on localsearch.com; it loads and fits a phone.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/salisbury-ma/plumbers",
+   "https://cmlaudaniplumbingheating.localsearch.com/",
+   "https://www.bestprosintown.com/ma/salisbury/hvac/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-406",
+  "name": "H and M Industries",
+  "open": "probably",
+  "why": "Yellow Pages listing and its own domain title agree; nothing dated 2026",
+  "phone": "(978) 463-8177",
+  "phone_ok": "listed",
+  "website": "http://www.handmindustries.com/",
+  "website_state": "ask",
+  "note": "Website refused our request. An earlier script check saw a 2007 copyright and a layout that doesn't fit a phone. The listing gives a different street from the one on record.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/salisbury-ma/home-builders",
+   "http://www.handmindustries.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-417",
+  "name": "Advantage Auto Sales",
+  "open": "probably",
+  "why": "Yellow Pages, Superpages and Cars.com listings agree; nothing dated 2026",
+  "phone": "(978) 499-0498",
+  "phone_ok": "listed",
+  "website": "http://www.advantageautosalesma.com",
+  "website_state": "down",
+  "note": "Used car dealer. The website address on record no longer exists.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/salisbury-ma/used-car-dealers",
+   "https://cars.com/dealers/210122/advantage-auto-sales",
+   "http://www.advantageautosalesma.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-420",
+  "name": "Architectural Fence Plus",
+  "open": "probably",
+  "why": "Superpages and a directory page agree on address and phone; undated",
+  "phone": "(978) 462-7223",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Listed as Architectural Fence; it is a fence company, not an architect. BBB also shows an Amesbury address, 82 Haverhill Rd, with (978) 388-1415.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/salisbury-ma/fence",
+   "https://architecturalfence.localsearch.com/",
+   "https://bbb.org/us/ma/amesbury/category/fence-contractors"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-425",
+  "name": "Port FenceCo",
+  "open": "probably",
+  "why": "Yellow Pages and Superpages listings agree; undated",
+  "phone": "(978) 462-0425",
+  "phone_ok": "listed",
+  "website": "https://www.portfenceco.com",
+  "website_state": "ask",
+  "note": "Yellow Pages links portfenceco.com as its website. It showed a bot check, so we could not see it.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/salisbury-ma/fence-sales-service-contractors",
+   "https://superpages.com/north-andover-ma/fence-sales-service-contractors",
+   "https://www.portfenceco.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-426",
+  "name": "Bills Auto Sales & Service",
+  "open": "unsure",
+  "why": "Birdeye listing only; the newest review shown is from 2024",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Used cars and repair at 32 Pike St. No listing found that confirms the phone on record.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.9 (18)",
+  "page": "",
+  "source": [
+   "https://reviews.birdeye.com/bills-auto-156042248037474",
+   "https://reviews.birdeye.com/d/auto-repair/salisbury-ma"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-429",
+  "name": "Studio 206",
+  "open": "moved",
+  "why": "Own Vagaro booking page now gives an Amesbury location; latest review seen Oct 2025",
+  "phone": "(978) 387-3714",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Kait Little's booking page with this number says Amesbury, not 15 Main St Salisbury. Only a Vagaro page found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (16)",
+  "page": "",
+  "source": [
+   "https://mysite.vagaro.com/kaitlittle"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-436",
+  "name": "Gelinas Structural Engineering",
+  "open": "probably",
+  "why": "Yellow Pages and BBB listings agree; nothing dated 2026",
+  "phone": "(978) 465-6436",
+  "phone_ok": "listed",
+  "website": "https://gelinasstructural.com/",
+  "website_state": "ask",
+  "note": "Has its own website, but it refused our request. An earlier script check saw it load and fit a phone, so check it before pitching.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/gloucester-ma/structural-engineers",
+   "https://prod.bbb.org/us/ma/salisbury/category/engineering",
+   "https://gelinasstructural.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-510",
+  "name": "Proactive Chiropractic",
+  "open": "unsure",
+  "why": "Only directory listings; newest reviews seen are about 5 years old",
+  "phone": "(978) 358-8184",
+  "phone_ok": "listed",
+  "website": "http://www.proactivechiropractic.biz",
+  "website_state": "down",
+  "note": "Old domain does not resolve. Listings disagree: 167 Elm St with (508) 847-1412 (NPI), 102 Bridge Rd with this number (Birdeye), and Amesbury (Checkbook). Confirm it still operates.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.9 (27)",
+  "page": "",
+  "source": [
+   "https://reviews.birdeye.com/proactive-chiropractic-llc-dr-meaghan-m-cavallaro-155726839929759",
+   "https://npifinder.com/1518266246/proactive-chiropractic-llc",
+   "https://www.checkbook.org/ma/amesbury/chiropractors/proactive-chiropractic/6v19z"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Slb-553",
+  "name": "Su Love dog",
+  "open": "unsure",
+  "why": "No listing found at all",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://www.jenitee.com/",
+  "website_state": "down",
+  "note": "The domain does not resolve and nothing was found for the name or (978) 499-4800. Facebook page on our record not checked.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.jenitee.com/"
+  ],
+  "date": "2026-12-24"
+ }
+]

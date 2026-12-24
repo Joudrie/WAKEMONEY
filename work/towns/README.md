@@ -22,11 +22,11 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Newburyport | 2,565 | 30 | 40 | 4 |
 | Amesbury | 1,464 | 18 | 40 | 13 |
 | Ipswich | 1,193 | 19 | 0 | 0 |
-| Salisbury | 865 | 23 | 0 | 0 |
+| Salisbury | 865 | 23 | 40 | 13 |
 | Rowley | 599 | 15 | 0 | 0 |
 | Georgetown | 537 | 14 | 0 | 0 |
 | Small towns | 3,846 | 55 | 0 | 0 |
-| **All** | **42,645** | **783** | **600** | **163** |
+| **All** | **42,645** | **783** | **640** | **176** |
 
 ## The five best in each town
 
@@ -64,7 +64,7 @@ Best first, only from the ones we looked up.
 
 **Ipswich:** not looked up yet
 
-**Salisbury:** not looked up yet
+**Salisbury:** Hatheway Automotive Services, (978) 465-9525; Laudani C M Plumbing & Heating, (978) 465-2239; William G Jackson M D Llc, (978) 462-3009; Superior Roofing, (978) 465-3158; Little Gavin C DO, (978) 462-3433
 
 **Rowley:** not looked up yet
 
