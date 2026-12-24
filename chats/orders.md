@@ -2,6 +2,13 @@
 Newest first. Sean decided these in the command chat.
 
 ## Dec 24, 2026
+**One way to say the price (chats 1, 4, 7 and 8).** Same numbers Sean approved, so nobody sees $800 and $700 for the same thing:
+1. **Website and photos, $800.** Say this one first.
+2. **Just the website, $700.** If $800 is too much, take the photos off. That's a real reason for the lower price.
+3. **The works, $950.** Website, photos, animation, the year-round plan and the post plan.
+More than one location starts at $1,000. Packages are for one location. No photos of ours when it's too far to drive: they send theirs.
+Never write "first month free" about a plan. Say "it starts 30 days after your site goes live".
+
 **A new person can start in 5 minutes (chats 8, 4 and 7).** Sean wants to grow past Massachusetts to all of New England, with friends of friends calling for commission. Somebody new opens the team site and within 5 minutes knows what we do, who to call, what to say and what happens next. They make real calls that same day without being confused.
 
 **Two jobs, and the site asks which one you're doing:**
