@@ -15,9 +15,14 @@ export const drawMap = (box, M, { start = 'sean', pick = () => {} } = {}) => {
   const view = (x, y, w, h) => {
     const W = svg.clientWidth || 390, H = svg.clientHeight || 480, s = Math.max(w / W, h / H); x += (w - W * s) / 2; y += (h - H * s) / 2; V = [x, y, W * s, H * s]; svg.setAttribute('viewBox', V.join(' ')); svg.style.setProperty('--u', s);
     const used = []; L.replaceChildren(...[...at.values()].filter(({ t }) => t.w || s < .5).sort((a, b) => (b.t.n == on) - (a.t.n == on) || !!b.t.c - !!a.t.c || !!b.t.w - !!a.t.w || b.t.r - a.t.r).flatMap(({ t }) => {
-      const f = 12.5 * s, n = t.n.replace(/ NH$/, ', NH').replace('Manchester-by-the-Sea', 'Manchester'), hw = n.length * f * .3, b = [t.x - hw, t.y - f * .6, t.x + hw, t.y + f * .6];
-      if (b[0] < V[0] || b[1] < V[1] || b[2] > V[0] + V[2] || b[3] > V[1] + V[3] || t.n != on && (t.r * (t.c ? 4 : 2.3) < hw || used.some(u => b[0] < u[2] && b[2] > u[0] && b[1] < u[3] && b[3] > u[1]))) return [];
-      used.push(b); const e = el('text', { x: t.x, y: t.y + f * .35, 'font-size': f, 'text-anchor': 'middle' }); e.textContent = n; return [e];
+      const f = 12.5 * s, n = t.n.replace(/ NH$/, ', NH').replace('Manchester-by-the-Sea', 'Manchester'), hw = n.length * f * .3;
+      if (t.n != on && t.r * (t.c ? 4 : 2.3) < hw) return [];
+      for (const dy of t.c ? [0, -1.3, 1.3] : [0]) {                       // a town with a list may slide a line up or down to fit
+        const y = t.y + dy * f, b = [t.x - hw, y - f * .6, t.x + hw, y + f * .6];
+        if (b[0] < V[0] || b[1] < V[1] || b[2] > V[0] + V[2] || b[3] > V[1] + V[3] || t.n != on && used.some(u => b[0] < u[2] && b[2] > u[0] && b[1] < u[3] && b[3] > u[1])) continue;
+        used.push(b); const e = el('text', { x: t.x, y: y + f * .35, 'font-size': f, 'text-anchor': 'middle' }); e.textContent = n; return [e];
+      }
+      return [];
     }));
   };
   const show = who => { const G = [...at.values()].filter(({ t }) => who == 'all' ? t.w : t.w == who); if (!G.length) return; let a = 1e9, b = 1e9, c = -1e9, d = -1e9; for (const { p } of G) { const q = p.getBBox(); a = Math.min(a, q.x); b = Math.min(b, q.y); c = Math.max(c, q.x + q.width); d = Math.max(d, q.y + q.height); } const m = (c - a) * .06; view(a - m, b - m, c - a + 2 * m, d - b + 2 * m); };
