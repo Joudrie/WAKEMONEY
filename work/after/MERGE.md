@@ -16,16 +16,15 @@ Other chats changed `app.js` or the same pages? Then compare first. The files he
 Tests: copy `work/after/tests/*.test.js` into `tools/shop/tests/`, run `tools/shop/setup.sh`, then each `node ~/shop/<name>.test.js`.
 
 ## Pages
-- **New:** `scripts/3b-emails-after-the-call`, `scripts/4a-write-back`, `scripts/6-reminders`, `documents/1a-throw-in`, `documents/2-agreement-holes`, `instructions/4-share-the-board`
+- **New:** `scripts/0-book-it`, `scripts/0a-close-it`, `scripts/2b-walk-in`, `scripts/3b-emails-after-the-call`, `scripts/4a-write-back`, `scripts/6-reminders`, `documents/1a-throw-in`, `documents/2-agreement-holes`, `instructions/4-share-the-board`
 - **Replace the old ones:** `scripts/1-calls`, `2-approaches`, `2a-meeting`, `3-emails`, `3a-first-emails`, `4-pushback`, `5-numbers`, `documents/1-plans`, `instructions/2-after-yes`
-- **Printed sheets:** new `Agreement`, `Agreement-sample`, `Receipt`, `Talk-sheet`, `Talk-sheet-sample` and a new `Price-card`
+- **Printed sheets:** new `Agreement`, `Agreement-sample`, `Receipt`, `Talk-sheet`, `Talk-sheet-sample` and new `Price-card` and `Helper-agreement`
 
 ## Prices and plans (your order from Dec 24)
 - $800 everywhere, $750 with both discounts, $700 for just the website, $950 for everything. The lowest number isn't on any page.
 - Every price and rule is on `documents/1-plans`. The scripts, the talk sheet, the agreement, the receipt, the reminders, the board and both prompts say the same thing.
-- **I picked two things your order didn't say.** Change them if Sean wants something else:
-  - $800 is the website **and** photos, because that's the package. So a yes at $800 gets the photos, and $100 for photos is only with the $700 website.
-  - The packages are for one location. Two or more adds it up from the list.
+- $800 is website and photos, $700 is just the website, and the packages are for one location, the way you wrote it. More than one place and they want photos? $150 on top.
+- **I picked one thing:** "a lower price comes with Year-round" means they pay for Year-round, $100 a year or $10 a month. They can stop it any time, so it's a strong ask, not a guarantee.
 - **New sheet:** `Price-card.pdf`, two sides. To make the sheets again: `node work/after/tools/pdfs.js "$PWD" /some/folder/` and `node work/after/tools/card.js "$PWD" /some/folder/Price-card.pdf`, after a build.
 - **The old prices are gone:** $10 a month, $99, $35, $60, flyers, ads, Instagram set-up, 3D piece, $50 off or $50 cash for sending a friend.
 - `one-price.mjs` takes the old prices off the leads, so owners can't find them in the site's files. **Chat 2 has to leave those five fields (x, m, s, l, j) out of any new list,** or run it again after.
@@ -42,6 +41,14 @@ It's all in, the way you wrote it: Fix-it covers broken things, Year-round adds 
    - A written reminder goes out 5 to 30 days before their last day to stop. The board says when
    - They can stop by text, email, a call or in person
    - $5.99 after the first year, with 30 days' notice in writing
+
+## New people calling for Sean
+- **Name:** one key, `wm-me`. Once it's set, every script, card and voicemail uses it. Anybody who isn't Sean says "I'm Dana, I work with Sean Joudrie," never "I live in Wakefield" or "I design websites." It's `helps()` in `app.js` and `via()` in `maker.js`. **Chat 8: keep those when you redo the screens.** `tests/caller.test.js` checks it on every script.
+- With no name yet, **Book it** shows [your name] so nobody reads Sean's name as their own.
+- Emails come from Sean, so a caller's card says to get the address and text it to Sean.
+- **Sean signs last.** It's on the agreement, in Close it, and on the helper agreement.
+- **Don't promise commission on any screen.** Only a cut isn't safe in either state. It's in `work/4-paying-callers.md`, and that one stays off the team site.
+- `Helper-agreement.pdf` comes from `tools/helper.html`. To print it again: `node work/after/tools/helper.js /some/folder/Helper-agreement.pdf`
 
 ## Waiting for Sean's yes
 **Five rules for the agreement.** `const RULE={reuse:0,sold:0,rounds:0,person:0,refund:0}` in `app.js`. Change a 0 to 1, then print new PDFs. All five on still fits on one sheet. They're explained in **Holes in the agreement**. **`reuse` matters most:** chat 5 is making templates, and today's agreement gives "all my rights" to the first customer who pays.
