@@ -23,10 +23,10 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Amesbury | 1,464 | 21 | 0 | 0 |
 | Ipswich | 1,193 | 20 | 0 | 0 |
 | Salisbury | not yet | | | |
-| Rowley | not yet | | | |
+| Rowley | 599 | 16 | 0 | 0 |
 | Georgetown | 537 | 14 | 0 | 0 |
 | Small towns | not yet | | | |
-| **All** | **37,335** | **733** | **320** | **89** |
+| **All** | **37,934** | **749** | **320** | **89** |
 
 ## The five best in each town
 
@@ -63,6 +63,8 @@ Best first, only from the ones we looked up.
 **Amesbury:** not looked up yet
 
 **Ipswich:** not looked up yet
+
+**Rowley:** not looked up yet
 
 **Georgetown:** not looked up yet
 

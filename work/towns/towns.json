@@ -108,6 +108,13 @@
   "code": "Ips"
  },
  {
+  "n": "Rowley",
+  "busy": "newburyport tpke|main st|newburyport turnpike|haverhill st|central st|dodge rd|glen st|wethersfield st|turcotte memorial dr",
+  "park": "forest ridge dr|kathleen dr",
+  "dir": "rowley",
+  "code": "Row"
+ },
+ {
   "n": "Georgetown",
   "busy": "main st|central st|andover st|north st|jewett st|library st|moulton st",
   "park": "carleton dr|tenney st|martel way|searle st|jackman st",
