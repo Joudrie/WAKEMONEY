@@ -108,3 +108,7 @@
 /* a phone number is never on two lines: its box gets smaller letters */
 bdi{white-space:nowrap}@media(min-width:900px) and (max-width:1199px){[data-style=bold] .v-tel .tel{font-size:clamp(1.2rem,2vw,2rem)}[data-style=classic] .acts.two .btn{font-size:.95rem;gap:6px}[data-style=classic] .v-tel .tel{font-size:1.7rem}}
 @media(max-width:899px) and (max-height:700px){[data-style=classic] .home .line .h-spot{display:none}[data-style=classic] .home .line{min-height:42px;padding-block:3px}[data-style=classic] .home .trade{margin-top:8px}[data-style=classic] .home .lines{margin:12px 0}}
+/* the name at the top breaks into two even lines, not one long and one word */
+[data-style] .top .name,[data-style] .top .name span{text-wrap:balance}
+/* classic: the words over a band of color have the same air under them as over them */
+[data-style=classic] .creed:has(+:is(.tone-tint,.tone-main,.tone-ink)){padding-bottom:72px}@media(min-width:900px){[data-style=classic] .creed:has(+:is(.tone-tint,.tone-main,.tone-ink)){padding-bottom:128px}}

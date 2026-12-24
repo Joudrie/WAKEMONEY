@@ -7,7 +7,7 @@ export default t => {
   const { $, $$, site } = t, first = new Map(); let last = '';
   const paint = () => {
     const n = now(), o = open(site, n), W = $$('[data-while]').map(e => [e, isNow(site, e.dataset.while, n)]), key = n.iso + o.long + W.map(w => +w[1]); if (key == last) return; last = key; const d = DAY[n.day], off = dayHours(site, n.iso).name; document.documentElement.dataset.now = o.known ? o.on ? 'yes' : 'no' : ''; document.documentElement.toggleAttribute('data-word', !!o.word);
-    $$('[data-open]').forEach(e => { if (!first.has(e)) first.set(e, e.textContent); e.textContent = o[e.dataset.open == 'long' ? 'long' : 'short'] || first.get(e); });
+    $$('[data-open]').forEach(e => { if (!first.has(e)) first.set(e, e.textContent); e.textContent = (o[e.dataset.open == 'long' ? 'long' : 'short'] || first.get(e)).replace(/(\d) (am|pm)\b/g, '$1\u00a0$2'); });
     // lines that are only true while somebody answers. The rest of the time: their other words, or nothing
     W.forEach(([e, on]) => { const x = e.dataset.else, s = $('.big', e) || $('span', e) || e, b = $('b', e); if (!first.has(e)) first.set(e, s.innerHTML); if (x) { if (on) s.innerHTML = first.get(e); else s.textContent = x; if (b && s != b && e.matches('.h-row')) b.hidden = !on; } e.hidden = !on && !x; e.classList.add('is-set'); });
     $$('[data-days]').forEach(e => { const on = e.dataset.days.split(' ').includes(d) && !(off && !e.matches('.c-day')); e.classList.toggle('today', on); });
