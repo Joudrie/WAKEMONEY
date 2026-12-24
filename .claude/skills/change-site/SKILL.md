@@ -21,12 +21,14 @@ Everything is in `site.json` (`engine/SITE.md` says what each field is). Add wha
 |---|---|
 | "closes at 5 on Fridays now" | `hours.fri`. Look for the old time in words too: `grep -n "Friday\|6" site.json` |
 | "closed Christmas", "open late the 23rd" | `holidays`. It shows two weeks before and goes away by itself |
-| "closed next week, tell people" | `notice` with `from` and `until`, and `holidays` for each day so "Open now" is right |
-| "brakes are 200 now" | the price in `list`, everywhere it's said, and `listAsOf` |
+| "closed the 14th to the 16th, back the 17th" | `holidays` for each day, so "Open now" is right, and `notice` with their words, `from` two weeks before, `until` the last day. No reason given: just the dates. They book online? Remind them to block those days there too |
+| "brakes are 200 now" | the price in `list` and everywhere else it's said: `grep -n "180" site.json`. If the site says “prices as of”, today's month in `listAsOf` |
 | "new menu" | read it line by line into `list`. Say how many items changed, came in and went out |
 | "new photo" | put it in `photos/in/`, `python3 engine/photo.py`, look at it, then use it |
+| "take that picture off" | out of `photos` and every `only`, a headline that counts them ("a couple of…"), and one line in `left` with the reason. Somebody in it doesn't want it? `git rm` the picture too, in `photos/` and `photos/in/` |
+| "could it say somewhere that…" | people need it before they come: `home.rows` (up to four words each) or the line above the buttons. Otherwise the page it belongs to, and `faq` |
 | "we use Square now" | the `url` of `book` or `order` |
-| "make it Christmas-y", "the spring look" | `season`: `[{ "look": "christmas", "from": "2026-12-01", "until": "2026-12-27" }]`. It goes away by itself. More in `engine/SITE.md`, Seasonal looks |
+| "make it Christmas-y", "the spring look" | `season`: `[{ "look": "christmas", "from": "2026-12-01", "until": "2026-12-27" }]`. It goes away by itself. Asked for in the middle of it: `from` is today. More in `engine/SITE.md`, Seasonal looks |
 | "a sale for Dani's this weekend" | `season` with `"look": "sale"`, both dates, and the owner's own words in `say`, the same words in `answers.txt`. What's on sale or how much is missing: ask Sean, never make it up |
 | "I don't like the look" | another word in `style`. The facts stay as they are. Send Sean both pictures |
 | "add a page about…" | `pages`. Only when there's enough to say for a page |
@@ -40,10 +42,10 @@ If the change makes something else untrue (new hours but the front page says "op
 ## 3. Check it and put it up
 ```
 node engine/build.mjs && node engine/check.mjs       # 0 bad
-node engine/look.mjs <the page that changed>         # look at it yourself
+node engine/look.mjs <the page that changed>         # look at shots/look.png yourself
 git add -A && git commit -m "Friday closes at 5" && git push
 ```
-Then the skill `site-live` puts it online if the site is live. A price, a phone number or an address: send Sean the picture and wait for a yes before it goes live.
+Then the skill `site-live` puts it online if the site is live. A price, a phone number or an address: send Sean `shots/look.png` (with the tool that sends files, if there is one) and wait for a yes before it goes live.
 
 ## 4. Tell Sean
 One or two lines: what changed, where, that it's checked, and whether it's online yet. Something you noticed on the way (a holiday that's over, a web address about to run out) in one more line.
