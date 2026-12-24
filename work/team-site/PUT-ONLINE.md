@@ -10,7 +10,7 @@ In this order, on the branch the site is served from: chat 2 (`claude/sleepy-dij
 From the repo's folder, top to bottom. It stops at the first thing that's wrong.
 ```
 set -e
-BEFORE=$(git log -1 --format=%h -- docs/index.html); echo "The old site is $BEFORE. Write it down."
+echo "The old site is $(git rev-parse --short HEAD). Write it down."
 node tools/site.mjs open
 # chat 4: pages, printed sheets, app, prices
 cp -r work/after/docs/* private/docs/
@@ -20,9 +20,8 @@ cp work/after/app/app.css work/after/app/app.js work/after/app/maker.js private/
 node work/after/lists/one-price.mjs private
 # chats 2 and 6: every town and lookup. Also takes out what's about pay
 node tools/team/gather.mjs
-# the spreadsheet. The first line lets it tell Lynn from Lynnfield
-python3 -c "p='tools/sheet.py'; s=open(p).read(); a=\"CODE = [t.replace(' ', '')[:3] for t in TOWN]\"; b=\"OWNC = {t['n']: t.get('code') for t in J('towns.json')}; CODE = [OWNC.get(t) or t.replace(' ', '')[:3] for t in TOWN]\"; open(p,'w').write(s if 'OWNC' in s else s.replace(a, b))"
-python3 tools/sheet.py
+# the spreadsheet, for Sean's seven towns. All 29 don't fit in one that opens on a phone. Takes 3 minutes
+node tools/team/sheet.mjs
 node tools/site.mjs build
 # chat 9: the binder. Papers links to it by itself
 mkdir -p docs/binder

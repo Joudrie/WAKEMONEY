@@ -31,11 +31,13 @@
   "leaveOut": ["Helper-agreement.pdf"],
   "files": {
     "Agreement.pdf": ["papers", "Blank agreement", "Print 2 for each meeting"],
+    "Agreement-large-print.pdf": ["papers", "Large print agreement", "Same words, bigger. For the binder"],
     "Talk-sheet.pdf": ["papers", "Talk sheet", "Write on it while you talk"],
     "Receipt.pdf": ["papers", "Blank receipt", "Two on a page"],
     "Price-card.pdf": ["papers", "Price card", "Everything they can add"],
     "Agreement-sample.pdf": ["papers", "Sample agreement", "Filled in with a made-up business"],
+    "Agreement-sample-large-print.pdf": ["papers", "Large print sample", "Filled in with a made-up business"],
     "Talk-sheet-sample.pdf": ["papers", "Sample talk sheet", "Filled in with a made-up business"],
-    "Wakefield-leads.xlsx": ["leads", "The spreadsheet", "Every town, every column"]
+    "Wakefield-leads.xlsx": ["leads", "The spreadsheet", "Sean’s towns, every column"]
   }
 }
