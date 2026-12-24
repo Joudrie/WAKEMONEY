@@ -46,7 +46,8 @@ Sharing is switched off, so nobody signs in to anything.
 ## Left
 - Sean's yes on sharing the board, about 5 minutes on a laptop: `docs/instructions/4-share-the-board.md`.
 - Sean's yes or no on the five agreement rules: `docs/documents/2-agreement-holes.md`.
-- Setting up ordering on Square for a place with nothing: chat 1's page says $200, and it isn't on the price list. The scripts say "let me check the price with Sean" until there's a number.
+- **The price for setting up ordering.** The command chat asked Sean about $200. When there's an answer, it goes in these at once: `2-after-yes` (number 3, ordering), `0a-close-it` (part 1), `2b-walk-in` (the Order button), `1-plans` (a new line), `lists/old-pages.mjs`, and Chat 8's `prices.json`. Until then the scripts say "let me check the price with Sean."
+- **Decided by the command chat until Sean says otherwise:** the name stays "Sites by Sean Joudrie," with the $60 town certificate on Sean's list. "Once it's finished, the whole price is owed" stays, said out loud before they sign.
 
 ## For the command chat
 `MERGE.md` in `work/after/` says how to put it in.
