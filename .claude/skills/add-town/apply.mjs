@@ -37,6 +37,7 @@ for (const x of X.filter(x => (x.looks || 1) >= twice.get(x.id))) {
 // 3. Email addresses that look like somebody's own come off (mail.py made the list). Phones stay.
 let off = 0; const NM = has(W('no-mail.json')) ? J(W('no-mail.json')) : {};
 for (const [k, name] of Object.entries(NM)) { const i = id.get(k); if (i === undefined) continue; if (A[i].n != name) throw new Error(`${k} is ${A[i].n} here but ${name} in no-mail.json. The list moved, so nothing was changed.`); for (const b of [A[i], card.get(i)]) if (b?.e) { b.e = ''; off++; } }
+for (const [k, name] of Object.entries(has(W('no-address.json')) ? J(W('no-address.json')) : {})) { const i = id.get(k); if (i !== undefined && A[i].n == name) for (const b of [A[i], card.get(i)]) if (b?.a) b.a = ''; } // street addresses we don't print
 if (off) console.log(off, 'email addresses that looked like somebody\'s own taken off.');
 for (const d of C.days) d.l = d.l.filter(b => !gone.has(b.i));
 put('all.json', A); put('calls.json', C); wr(P('facts.json'), JSON.stringify(F)); console.log(String(cols()).trim());

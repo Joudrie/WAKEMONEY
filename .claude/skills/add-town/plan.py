@@ -26,7 +26,7 @@ for i,a in enumerate(A):
     t=a.get('tn') or 0; n[t]+=1; ID=f"{code(T[t])}-{n[t]}"; x=X.get(ID); b=card.get(i) or {}
     if not x or ID in DONE or ID in S.get('hold',{}) or x['open'] not in('yes','probably') or x['site'] in('fine','ask') or x['skip'] or len(tel(x['phone'] or ''))<10 or x['phone_ok']=='no' or a['S'].get('no') and not b: continue
     ask=x['ask_for'] or b.get('ask','') or ''; ask='' if re.match(r'(the |an? |owner|office|manager|whoever)',ask,re.I) else ask; k=S.get('kind',{}).get(ID) or KIND[a['S']['v'][0]]   # "kind" in plan.json fixes a place the records call the wrong thing
-    P.append(dict(id=ID,name=a['n'].strip(),town=T[t]['n'],kind=k,g=gi(k),phone=fmt(x['phone']),ask=ask,open=x['open'],why=x['why'],site=x['site'],wrong=x['wrong'] or x['note'],offer=x['offer'],hours=x['hours'],stars=x['stars'],score=a['S']['t'],twice=bool(x['wrong']) and (x.get('looks',1)>1 or T[t]['n'] not in S['new']),fp=b.get('fp',''),
+    P.append(dict(id=ID,name=S.get('name',{}).get(ID) or a['n'].strip(),town=T[t]['n'],kind=k,g=gi(k),phone=fmt(x['phone']),ask=ask,open=x['open'],why=x['why'],site=x['site'],wrong=x['wrong'] or x['note'],offer=x['offer'],hours=x['hours'],stars=x['stars'],score=a['S']['t'],twice=bool(x['wrong']) and (x.get('looks',1)>1 or T[t]['n'] not in S['new']),fp=b.get('fp',''),
       rank=a['S']['t']+(12 if b.get('fp') else 0)+(4 if x['open']=='yes' else 0)+(3 if x['site'] in('down','uc') else 0)-(15 if gi(k)==8 else 0)))
 seen={}   # same phone twice = one call
 for p in sorted(P,key=lambda p:(not p['twice'],-p['rank'])): seen.setdefault(p['phone'],p)

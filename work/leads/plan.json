@@ -1,5 +1,5 @@
 {
- "top": "# Who to call\n**20 a day, Monday to Friday, starting Tuesday, January 5.** Same kind of business on the same day, so your words stay the same.\n\n- Go top to bottom. The times are already in order, and you're done by 2:30.\n- **✓** means we saw proof from the last 12 months that they're open. No ✓ means the listings agree but nothing recent turned up, so start with “Are you open today?”\n- A name after the phone is who to ask for. No name? Ask for the owner.\n- The words in quotes are what's wrong with their website. Check it on your phone while it rings.\n- *Offer* is the first thing a new website would do for them.\n- Everybody with a day was looked up twice: open, right phone, no good website.",
+ "top": "# Who to call\n**20 a day, Monday to Friday, starting Tuesday, January 5.** Same kind of business on the same day, so your words stay the same.\n\n- Go top to bottom. The times are already in order, and you're done by 2:30.\n- **✓** means we saw something dated from the last 12 months: a review, a post, a license. No ✓ means the listings agree but nothing recent turned up, so start with “Are you open today?”\n- A name after the phone is who to ask for. No name? Ask for the owner.\n- The words in quotes are what's wrong with their website. Check it on your phone while it rings.\n- *Offer* is the first thing a new website would do for them.\n- Everybody with a day was looked up twice: open, right phone, no good website.",
  "new": [
   "Peabody",
   "Medford",
@@ -37,7 +37,7 @@
    "max": 1000,
    "per_day": 20,
    "start": "2027-01-05",
-   "note": "Monday, January 18 is a holiday, so it's skipped."
+   "note": "Monday, January 18 is a holiday, so it's skipped. The very last day is places with only old signs of life, so some may be gone."
   }
  ],
  "next": "These were looked up once, so check their website on your phone before you dial.",
@@ -48,14 +48,34 @@
   "Wak-328": "Shop",
   "Wob-1467": "Shop",
   "Mal-1274": "Daycare, preschool",
-  "Med-978": "Shop"
+  "Med-978": "Shop",
+  "Bev-1873": "Shop",
+  "Med-1298": "Painter, yard, cleaning, home help",
+  "Bev-1100": "Garage, body shop",
+  "Med-385": "Shop"
  },
  "hold": {
   "Sau-571": "Two phone numbers, 233-9191 on the listings and 231-9191 on Justia. Neither is proven.",
-  "Mal-725": "Two phone numbers, 397-0801 on Birdeye and 322-4343 on our record. Neither is proven."
+  "Mal-725": "Two phone numbers, 397-0801 on Birdeye and 322-4343 on our record. Neither is proven.",
+  "Bev-1555": "Nobody but the first look saw this phone number.",
+  "Lnn-1118": "Two phone numbers, 346-7049 on Checkbook and 599-3868 on a directory page. Neither is proven."
  },
  "late": {
   "Med-2092": "Newest review is from 2012, the web address is gone.",
-  "Mal-1151": "Two other body shops are listed at the address."
+  "Sau-946": "Last Facebook post is from 2014, newest review about 6 years old.",
+  "Wob-2159": "Only dated review is from 2012.",
+  "Mel-266": "Their site was last changed in 2011.",
+  "Sto-628": "Newest sign is from 2017, and the showroom may be gone.",
+  "Pea-3093": "Newest review is from 2018.",
+  "Rea-613": "Newest review is from 2017.",
+  "Wob-888": "Newest review is from 2019.",
+  "Pea-1014": "Newest sign is from 2019.",
+  "Bev-1002": "They have a phone version that works, it only looks dated. A hard sell.",
+  "Dan-1483": "Newest review is about 6 years old.",
+  "Bev-1811": "Their site is short and from 2016, but it fits a phone. A hard sell."
+ },
+ "name": {
+  "Wak-21": "First Class Tattoo Removal (was New Beginnings)",
+  "Mal-696": "Maplewood Dental Associates"
  }
 }

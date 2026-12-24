@@ -176,7 +176,7 @@
   "id": "Bev-494",
   "name": "Sullivan Team",
   "open": "yes",
-  "why": "Team resume file on their site dated Mar 2026",
+  "why": "Blog post on their own site dated December 23, 2026",
   "site": "old",
   "phone": "(781) 771-9949",
   "phone_ok": "site",
@@ -184,18 +184,20 @@
   "ask_for": "Kathleen Sullivan",
   "stars": "",
   "page": "https://www.facebook.com/SullivanTeamRemax",
-  "note": "Kathy and Terry Sullivan's team at RE/MAX Beacon. Own site is not built for phones; sullivanteam.net shows the same site. The number is Kathy's direct line; Terry's is (781) 771-9929.",
+  "note": "Kathy and Terry Sullivan's team at RE/MAX Beacon. The site is kept up to date but isn't built for phones. A real estate web company, iMax, runs it, so ask if they're tied to it. This number is Kathy's, Terry's is (781) 771-9929.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Your site is tiny on a phone, I had to pinch to read your listings.",
+  "offer": "your listings, easy to read on a phone",
   "hours": "",
   "source": [
    "https://sullivanteam.com/",
+   "https://sullivanteam.com/blog/",
+   "https://sullivanteam.net/",
    "https://www.sullivanteam.net/",
    "https://media.imaxws.com/100/team-resumes-03172026.pdf"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bev-831",
@@ -248,7 +250,7 @@
   "id": "Bev-899",
   "name": "Medical Psychology Center",
   "open": "probably",
-  "why": "WebMD, Sharecare and other listings agree on address and phone; none dated 2026",
+  "why": "WebMD and Sharecare agree on the phone, WebMD also on Suite 456J; nothing dated 2026",
   "site": "page",
   "phone": "(978) 921-4000",
   "phone_ok": "listed",
@@ -256,17 +258,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Group practice in Suite 456J. Only directory pages found, including the hub.biz one on record; the medicalpsychologycenter.com email domain did not load. One listing shows 921-4700.",
+  "note": "Group practice in Suite 456J. The web address in their email, medicalpsychologycenter.com, does not open, so email may bounce. medpsychcenter.com has the same name but is a practice in Florida.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only directory pages like WebMD.",
+  "offer": "your providers and a new patient form",
   "hours": "",
   "source": [
+   "https://doctor.webmd.com/practice/medical-psychology-center-llc-58c3f8ad-6b01-46dd-9e08-c0642f0f594f",
    "https://providers.sharecare.com/find-a-doctor/group-profile/ma-massachusetts/beverly/medical-psychology-center-x8dnjf",
-   "https://doctor.webmd.com/practice/medical-psychology-center-llc-58c3f8ad-6b01-46dd-9e08-c0642f0f594f"
+   "https://medpsychcenter.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bev-934",
@@ -345,7 +348,7 @@
   "id": "Bev-1002",
   "name": "Waldbaum & Dunn - MA Drunk Driving Defense Only",
   "open": "yes",
-  "why": "Google review shown on Birdeye dated Nov 18, 2026",
+  "why": "Their own testimonials page has a client review dated Nov 17, 2026",
   "site": "old",
   "phone": "(978) 921-4100",
   "phone_ok": "site",
@@ -353,17 +356,19 @@
   "ask_for": "Joseph Waldbaum",
   "stars": "4.9 (135)",
   "page": "",
-  "note": "Site is dated: the phone version is tiny and oversized for the screen, and the desktop version has no mobile layout. It calls the firm Joseph Waldbaum Law Offices, not Waldbaum & Dunn.",
+  "note": "Drunk driving defense only, as Joseph Waldbaum Law Offices. The site is old-fashioned but works on a phone, has call and text buttons and is kept up to date, so this may be a hard sell. It lists five offices, all on this number.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
-  "hours": "",
+  "wrong": "On my phone, your office addresses are white letters on light gray, so they're hard to read.",
+  "offer": "your cases by court, easy to read",
+  "hours": "Calls and texts 24/7",
   "source": [
    "https://www.ma-oui.com/mobile/",
+   "https://www.ma-oui.com/mobile/dui-lawyer-office-locations.asp",
+   "https://www.ma-oui.com/mobile/landing-client-reviews.asp",
    "https://reviews.birdeye.com/joseph-waldbaum-esq-155667875971132"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bev-1072",
@@ -415,7 +420,7 @@
   "id": "Bev-1100",
   "name": "Michael's Auto Body",
   "open": "yes",
-  "why": "On Plymouth Rock's repair shop list dated September 2026",
+  "why": "First look: on Plymouth Rock's repair shop list dated September 2026. Nothing against it found today",
   "site": "none",
   "phone": "(978) 927-4964",
   "phone_ok": "listed",
@@ -423,43 +428,46 @@
   "ask_for": "",
   "stars": "4.8 (188)",
   "page": "",
-  "note": "Body shop on insurer repair lists, no website of its own found. michaelsautobody.com refused our request and may be another shop. Our record types it as towing; listings say auto body.",
+  "note": "Auto body shop, not towing. michaelsautobody.com refuses to open for us and may be another shop, so open it on a phone before calling.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you.",
+  "offer": "before and after photos of your repairs",
   "hours": "",
   "source": [
+   "https://michaelsautobody.com/",
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://www.plymouthrock.com/pdf/repair-shops/ma/Essex.pdf",
    "https://reviews.birdeye.com/michaels-auto-body-149409305822720",
    "https://www.mapfreinsurance.com/media/Essex_12-24.pdf"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bev-1150",
   "name": "Stephanie's Hair Design",
   "open": "probably",
-  "why": "Several salon directories agree on name and address; one updated about June 2025",
-  "site": "none",
+  "why": "Fresha and Atly agree on name, address and phone; nothing dated 2026",
+  "site": "page",
   "phone": "(978) 927-9772",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
-  "note": "Small salon with directory listings only.",
+  "page": "https://www.facebook.com/StephaniesHair/",
+  "note": "Small salon. Atly says it has a new owner, so don't ask for Stephanie. Fresha says closed Sunday, Monday and Wednesday. Facebook and Instagram asked for a login.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only listings like Fresha.",
+  "offer": "your hair color work and a booking button",
   "hours": "",
   "source": [
+   "https://www.fresha.com/lvp/stephanies-hair-design-cabot-street-beverly-zneN5e",
    "https://www.atly.com/location/Stephanies-Hair-Design",
    "https://www.fresha.com/lp/en/tt/hair-colouring/in/us-boston/beverly",
    "https://www.bestprosintown.com/ma/beverly/stephanies-/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bev-1173",
@@ -585,7 +593,7 @@
   "id": "Bev-1555",
   "name": "Dynamic Insulation Inc",
   "open": "probably",
-  "why": "Business directories agree on name and address; HomeYou page dated April 2026 lists it",
+  "why": "HomeYou still lists the name and Beverly address; its date changes by itself, so nothing proves 2026",
   "site": "none",
   "phone": "(978) 927-4480",
   "phone_ok": "listed",
@@ -593,18 +601,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Insulation contractor with directory listings only.",
+  "note": "Insulation contractor, only in directories. The phone comes from the first look only: both directories that might show it blocked the second look. Facebook asked for a login.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "a quote request form for insulation jobs",
   "hours": "",
   "source": [
-   "https://naicslist.com/company-profile/dynamic-insulation-inc-beverly-ma-01915",
    "https://www.homeyou.com/ma/attic-insulation-beverly-costs",
+   "https://naicslist.com/company-profile/dynamic-insulation-inc-beverly-ma-01915",
    "https://www.cybo.com/US/gloucester/insulation-contractor"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bev-1583",
@@ -706,27 +714,29 @@
   "id": "Bev-1660",
   "name": "Ben and Sons Construction",
   "open": "probably",
-  "why": "Thumbtack review Aug 2025; Birdeye listing matches address and phone",
-  "site": "none",
+  "why": "Own site is up with this name and phone; Thumbtack background check dated Aug 10, 2025, newest reviews about 2 years old",
+  "site": "fine",
   "phone": "(978) 201-8616",
-  "phone_ok": "listed",
-  "website": "",
+  "phone_ok": "site",
+  "website": "https://www.benandsonsco.com/",
   "ask_for": "",
   "stars": "5.0 (8)",
   "page": "",
-  "note": "Masonry work. Ben the Mason is listed at the same street address with its own good site (benthemason.com) and a different number, (978) 408-1392. Ask if it is the same outfit.",
+  "note": "Not a lead. They have their own website, benandsonsco.com, with a call button, a quote link and a gallery, and it works on a phone. Ben the Mason (benthemason.com) looks like the same family.",
   "skip": "",
   "wrong": "",
   "offer": "",
   "hours": "",
   "source": [
+   "https://www.benandsonsco.com/",
+   "https://reviews.birdeye.com/ben-and-sons-construction-170712874953341",
    "https://www.thumbtack.com/ma/beverly/masonry-contractors/ben-sons-construction/service/555720204863791115",
+   "https://benthemason.com/",
    "https://reviews.birdeye.com/d/contractors/beverly-ma/?page=2",
-   "https://startpage.mapquest.com/us/massachusetts/ben-the-mason-365060949",
-   "https://benthemason.com/"
+   "https://startpage.mapquest.com/us/massachusetts/ben-the-mason-365060949"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bev-1770",
@@ -804,7 +814,7 @@
   "id": "Bev-1811",
   "name": "A Corelli & Son",
   "open": "probably",
-  "why": "Own site, Superpages and BBB listings agree; newest date seen is older than 2026",
+  "why": "Own site is up with this phone and a Beverly address, and Birdeye agrees; newest review seen is about 4 years old, nothing dated 2026",
   "site": "old",
   "phone": "(978) 922-4410",
   "phone_ok": "site",
@@ -812,17 +822,19 @@
   "ask_for": "",
   "stars": "5.0 (4)",
   "page": "",
-  "note": "Very short site, copyright 2016, no https. It fits a phone. Says they have served the North Shore since 1947.",
+  "note": "Plumbing, heating and gas fitting, not roofing. The site fits a phone and has a photo gallery, it's just short and untouched since 2016, so this may be a harder sell. The https address has an expired certificate.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "The bottom of your website still says copyright 2016.",
+  "offer": "a button to book a boiler cleaning",
   "hours": "",
   "source": [
    "http://www.corelliplumbing.com/",
+   "http://www.corelliplumbing.com/plumbing-gas-heating.html",
+   "http://www.corelliplumbing.com/plumbing-beverly-ma.html",
    "https://reviews.birdeye.com/corelli-plumbing-166783365020448"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bev-1820",
@@ -899,24 +911,24 @@
   "id": "Bev-1873",
   "name": "Kristiad Tailoring",
   "open": "yes",
-  "why": "Yelp reviews May 2026, shown on MapQuest",
-  "site": "none",
+  "why": "Yelp reviews dated May 6 and May 29, 2026, shown on MapQuest",
+  "site": "page",
   "phone": "(978) 652-6432",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
-  "stars": "",
+  "stars": "4.5 (22)",
   "page": "",
-  "note": "A tailoring and alterations shop, not a builder.",
+  "note": "Tailoring and alterations shop, not a builder. Known for wedding dresses and formalwear. MapQuest lists Mon to Sat 9 to 6, Sun 9 to 2. Facebook asked for a login.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only listings like Yelp and MapQuest.",
+  "offer": "bridal alterations with photos and prices",
   "hours": "",
   "source": [
    "https://startpage.mapquest.com/us/massachusetts/kristiad-tailoring-345364955"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bev-2031",
@@ -1043,81 +1055,87 @@
   "id": "Dan-100",
   "name": "Super Nails",
   "open": "probably",
-  "why": "Fresha and Atly listings, undated, with nothing against it",
-  "site": "none",
+  "why": "Fresha and Atly agree on name, address and phone; nothing dated 2026",
+  "site": "page",
   "phone": "(978) 777-5352",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
-  "note": "No website found. The building also houses salon suites.",
+  "page": "https://www.facebook.com/supernailsdanvers/",
+  "note": "Nail salon in the same building as Sola Salons. Atly mentions same-day appointments and a punch card. supernailsspa.com is a salon in Minnesota, not them. Facebook asked for a login.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only listings like Fresha.",
+  "offer": "your prices, hours and punch card",
   "hours": "",
   "source": [
+   "https://www.fresha.com/lvp/super-nails-newbury-street-danvers-YKwZwb",
+   "https://www.atly.com/location/SuperNails19",
    "https://www.fresha.com/lp/en/tt/nail-extensions/in/us-boston/danvers",
-   "https://www.atly.com/location/SuperNails19"
+   "http://www.supernailsspa.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dan-104",
   "name": "Four Seasons Nails & Spa",
   "open": "probably",
-  "why": "Fresha and Birdeye listings agree; no dated 2026 review seen",
+  "why": "Fresha and Birdeye agree on name, address and phone; nothing dated 2026",
   "site": "down",
   "phone": "(978) 777-4346",
   "phone_ok": "listed",
   "website": "http://fourseasonsnails.com/",
   "ask_for": "",
   "stars": "4.5 (141)",
-  "page": "",
-  "note": "The website Birdeye lists, fourseasonsnails.com, no longer resolves. One other listing shows a second number, (978) 979-2761.",
+  "page": "https://www.facebook.com/142248602478049",
+  "note": "Birdeye lists fourseasonsnails.com for them. Its registration ran out on Oct 21 2026 and it may still be possible to get it back. Many salons share this name, so ask if it was theirs. Facebook asked for a login.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Birdeye lists fourseasonsnails.com as your website, and that address doesn't open.",
+  "offer": "your nail services, prices and booking",
   "hours": "",
   "source": [
-   "https://www.fresha.com/lvp/four-seasons-nails-spa-andover-street-danvers-eXV7Dn",
    "https://reviews.birdeye.com/four-seasons-nails-spa-157258349109307",
+   "https://www.fresha.com/lvp/four-seasons-nails-spa-andover-street-danvers-eXV7Dn",
+   "https://rdap.verisign.com/com/v1/domain/fourseasonsnails.com",
    "http://fourseasonsnails.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dan-213",
   "name": "My Dental Danvers, Pc",
-  "open": "probably",
-  "why": "NPI registry, Birdeye and Zocdoc listings agree on 139 Endicott St; no 2026-dated item",
-  "site": "page",
+  "open": "yes",
+  "why": "Their own website, copyright 2026, lists the Danvers office with this address and phone",
+  "site": "fine",
   "phone": "(978) 777-8111",
-  "phone_ok": "listed",
-  "website": "",
+  "phone_ok": "site",
+  "website": "https://mydentalcares.com/",
   "ask_for": "",
   "stars": "4.6 (176)",
   "page": "",
-  "note": "No own website found, only directory and Zocdoc booking pages. Listed as My Dental. Dr. Dental at the same street number is a different practice.",
-  "skip": "",
+  "note": "Not a lead. My Dental has nine offices in Massachusetts and a full website with a Danvers page.",
+  "skip": "chain",
   "wrong": "",
   "offer": "",
   "hours": "",
   "source": [
+   "http://www.mydentalcares.com/",
+   "https://reviews.birdeye.com/my-dental-danvers-pc-155341162075521",
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1821465022",
    "https://www.zocdoc.com/practice/my-dental-83723",
    "https://npifinder.com/1821465022/my-dental-danvers-pc",
    "https://reviews.birdeye.com/d/dental/danvers-ma/?page=2"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dan-255",
   "name": "M&H Engineering",
   "open": "probably",
-  "why": "M&H job posting that ran to June 2026 (shown in search); website still up",
+  "why": "First look saw a job posting that ran to June 2026; their site is still up with this phone and address. The posting now asks for a login",
   "site": "old",
   "phone": "(978) 777-1222",
   "phone_ok": "site",
@@ -1125,20 +1143,21 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Precision machine shop, not an architect. Phones are redirected to m.mheng.com, which shows 404 Not Found; site footer says 2018.",
+  "note": "Precision machine shop, not an architect. The home page sends phones to m.mheng.com, which is a 404 error. It works on a computer, but the inside pages are tiny on a phone and the footers say 2016 to 2019.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I opened mheng.com on my phone and got a 404 Not Found page.",
+  "offer": "your machining capabilities and a quote form",
   "hours": "",
   "source": [
    "https://www.mheng.com/",
    "https://www.mheng.com/contact-us.html",
+   "https://www.mheng.com/about.html",
    "http://m.mheng.com/",
    "https://tallo.com/talent/job/manufacturing/engine-and-machine-fabricator-or-assembler/ma/danvers/precision-mechanical-assembler-bf96a7de",
    "https://directory.designnews.com/m-h-engineering-comp227379.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dan-268",
@@ -1341,7 +1360,7 @@
   "id": "Dan-611",
   "name": "Ideal Electric Co Inc",
   "open": "probably",
-  "why": "Own website and listings agree; nothing dated 2026",
+  "why": "Own site is up with this phone and Danvers address, contact page last changed March 2025; nothing dated 2026",
   "site": "old",
   "phone": "(781) 231-5252",
   "phone_ok": "site",
@@ -1349,17 +1368,21 @@
   "ask_for": "",
   "stars": "3.0 (4)",
   "page": "",
-  "note": "Website is tiny on a phone and links a 2012 brochure.",
+  "note": "Electricians since 1982, homes and commercial. The contact form asks people to agree to texts from Helco Electric, a Peabody company, so ask if the two are connected.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
+  "offer": "a call button for 24-hour electrical emergencies",
   "hours": "",
   "source": [
-   "http://www.ideal-electric.com",
-   "https://reviews.birdeye.com/ideal-electric-co-inc-166891512094948"
+   "http://www.ideal-electric.com/",
+   "http://www.ideal-electric.com/about.html",
+   "http://www.ideal-electric.com/contact.html",
+   "https://www.helcoelectric.com/contact/",
+   "https://reviews.birdeye.com/ideal-electric-co-inc-166891512094948",
+   "http://www.ideal-electric.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dan-850",
@@ -1413,7 +1436,7 @@
   "id": "Dan-1047",
   "name": "Atlantic Hardwood Flooring",
   "open": "probably",
-  "why": "Yellow Pages and a listing page agree on address and phone; nothing dated 2026",
+  "why": "Yellow Pages and their localsearch.com page agree on phone and address; nothing dated, and the only review is from 2009",
   "site": "page",
   "phone": "(978) 777-4295",
   "phone_ok": "listed",
@@ -1421,18 +1444,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only a directory-hosted page at atlantichardwoodflooringma.localsearch.com. One BBB list shows 27 Vista Dr instead. atlantichardwoodflooring.com is a California company.",
+  "note": "Family-run floor installing and refinishing. Yellow Pages says 46 years in business, so ask if they're still taking jobs. The only review there is an angry one from 2009. atlantichardwoodflooring.com is a California company.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
-  "hours": "",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "before and after photos of refinished floors",
+  "hours": "Mon to Fri 8 AM-8 PM, Sat 8 AM-5 PM",
   "source": [
    "https://atlantichardwoodflooringma.localsearch.com/",
    "https://www.yellowpages.com/danvers-ma/mip/atlantic-hardwood-flooring-14662772",
+   "http://atlantichardwoodflooring.com/",
    "https://lib.www.bbb.org/us/ma/danvers/category/flooring-contractors"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dan-1085",
@@ -1488,27 +1512,28 @@
   "id": "Dan-1136",
   "name": "Children's Montessori Center",
   "open": "yes",
-  "why": "State child care license listed as active, checked Oct 2026",
-  "site": "uc",
+  "why": "State child care license active, last verified Oct 2, 2026 on ChildcareCenter",
+  "site": "ask",
   "phone": "(978) 224-9100",
   "phone_ok": "site",
   "website": "https://childrensmontessori.org/",
   "ask_for": "",
   "stars": "4.6 (9)",
   "page": "",
-  "note": "Their site says a new website is coming soon and that they are open and taking enrollment inquiries. Older listings show (978) 774-2144.",
+  "note": "The site showed the second look a robot check. The first look saw “new website coming soon”. Open it on a phone before calling.",
   "skip": "",
   "wrong": "",
   "offer": "",
   "hours": "",
   "source": [
-   "https://childrensmontessori.org",
    "https://childcarecenter.us/provider_detail/childrens_montessori_center_danvers_ma",
+   "https://www.care.com/b/l/children-s-montessori-center/danvers-ma",
    "https://thedaycarebook.pages.dev/daycare/childrens-montessori-center-danvers-ma",
-   "https://www.care.com/b/l/children-s-montessori-center/danvers-ma"
+   "https://childrensmontessori.org/",
+   "https://childrensmontessori.org"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dan-1149",
@@ -1565,7 +1590,7 @@
   "id": "Dan-1300",
   "name": "Stelman Law",
   "open": "yes",
-  "why": "Google review about 9 months old on Birdeye (early 2026)",
+  "why": "First look: Google review about 9 months old on Birdeye (early 2026). Nothing against it found today",
   "site": "none",
   "phone": "(978) 774-4600",
   "phone_ok": "listed",
@@ -1573,16 +1598,18 @@
   "ask_for": "",
   "stars": "3.8 (13)",
   "page": "",
-  "note": "Real estate law office. No website found; stelmanlaw.com did not load.",
+  "note": "Real estate law office. stelmanlaw.com has no website on it. A Stelman Law Office is also listed at 85 Eastern Ave, Gloucester with another phone; it may be the same firm.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, and stelmanlaw.com doesn't open.",
+  "offer": "what to expect at your home closing",
   "hours": "",
   "source": [
+   "http://stelmanlaw.com/",
+   "https://stelmanlawoffice.localsearch.com/",
    "https://reviews.birdeye.com/stelman-law-residential-and-commercial-real-estate-law-169705744499538"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dan-1342",
@@ -1636,26 +1663,27 @@
   "id": "Dan-1397",
   "name": "Built By Buccieri Private Fitness",
   "open": "yes",
-  "why": "Client review dated Dec 16, 2026 on their booking page",
+  "why": "Client review dated Dec 16, 2026 on their booking page, seen again",
   "site": "page",
   "phone": "(617) 947-6948",
   "phone_ok": "site",
   "website": "",
   "ask_for": "Anthony Buccieri",
   "stars": "5.0 (178)",
-  "page": "",
-  "note": "Busy private gym with only a Vagaro booking page.",
+  "page": "https://www.instagram.com/anthonybuccieri_cpt",
+  "note": "Private gym since 2014 with women's classes and one-on-one training for men and women. They have a good Vagaro booking page, so pitch a real website next to it, not instead of it.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
-  "hours": "",
+  "wrong": "I couldn't find a website for you, only your Vagaro booking page.",
+  "offer": "your women's class schedule and training photos",
+  "hours": "Thu 5:30 AM - 5 PM per Vagaro (Christmas Eve may differ)",
   "source": [
    "https://mysite.vagaro.com/builtbybuccieriprivatefitness",
    "https://mysite.vagaro.com/builtbybuccieriprivatefitness/reviews",
+   "https://mysite.vagaro.com/builtbybuccieriprivatefitness/about",
    "https://mysite.vagaro.com/builtbybuccieriprivatefitness/staff"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dan-1415",
@@ -1785,26 +1813,26 @@
   "id": "Dan-1483",
   "name": "Garrity Chiropractic",
   "open": "probably",
-  "why": "Listings agree on 20 Conant St and phone; newest reviews seen are years old, nothing dated 2026",
+  "why": "Birdeye agrees on phone and address (Suite 1H); newest review there is about 6 years old, nothing dated 2026",
   "site": "down",
   "phone": "(978) 774-5475",
   "phone_ok": "listed",
   "website": "http://www.garritychiropractic.com",
   "ask_for": "",
   "stars": "5.0 (32)",
-  "page": "",
-  "note": "Their domain no longer resolves and no newer site was found.",
+  "page": "https://www.facebook.com/GarrityChiropractic",
+  "note": "Birdeye still links to garritychiropractic.com, which does not open, with or without www. Reviews are old, so listen for whether they are still seeing patients.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I looked you up and garritychiropractic.com doesn't open.",
+  "offer": "a button to book an adjustment",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/garrity-chiropractic-155726602050569",
-   "https://www.checkbook.org/ma/danvers/chiropractors/garrity-chiropractic/6h20v",
-   "http://www.garritychiropractic.com"
+   "http://www.garritychiropractic.com",
+   "https://www.checkbook.org/ma/danvers/chiropractors/garrity-chiropractic/6h20v"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dan-1497",
@@ -1935,51 +1963,54 @@
   "id": "Dan-2674",
   "name": "MIK Roofing & Construction LLC.",
   "open": "probably",
-  "why": "Patch and other listings agree on 10 Elm St; newest dated item seen is a 2024 building permit",
-  "site": "down",
+  "why": "Own site at mikremodeling.com is up with this name, this phone and Danvers, and the footer says 2026",
+  "site": "fine",
   "phone": "(978) 972-9500",
-  "phone_ok": "listed",
-  "website": "http://www.MIKroofing.com/",
+  "phone_ok": "site",
+  "website": "https://mikremodeling.com/",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "mikroofing.com no longer resolves. Email domain mikremodeling.com would not open from here, so check it. Also listed as M.I.K. Construction & Remodeling, with another number, (617) 908-1646.",
+  "note": "Not a lead. They have a modern website at mikremodeling.com that works well on a phone. mikroofing.com without the www forwards to it.",
   "skip": "",
   "wrong": "",
   "offer": "",
   "hours": "",
   "source": [
+   "https://mikremodeling.com/",
+   "http://mikroofing.com/",
    "https://patch.com/massachusetts/danvers/business/listing/570761/mik-roofing",
    "https://www.buildzoom.com/contractor/m-i-k-construction-remodeling",
    "http://www.MIKroofing.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-30",
   "name": "New Angle Glass Co",
   "open": "probably",
-  "why": "Several listings agree; no dated 2026 sign seen",
+  "why": "Birdeye and Regional Directory agree on phone and address; nothing dated 2026",
   "site": "down",
   "phone": "(781) 595-5752",
   "phone_ok": "listed",
   "website": "http://www.newangleglass.com",
   "ask_for": "",
   "stars": "4.4 (126)",
-  "page": "",
-  "note": "Family glass company. Its listed address newangleglass.com shows a 'Site Not Configured' error; no newer site found.",
+  "page": "https://www.facebook.com/NewAngleGlass",
+  "note": "Glass company, not a body shop: windshields, shower doors and other glass. Their web address still exists but shows a hosting error, with and without www.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I looked you up and newangleglass.com shows an error page.",
+  "offer": "windshields, shower doors and a quote button",
   "hours": "",
   "source": [
+   "http://www.newangleglass.com",
    "http://newangleglass.com",
-   "https://www.regionaldirectory.us/ma/1287847.htm",
-   "https://reviews.birdeye.com/new-angle-glass-co-156037125938625"
+   "https://reviews.birdeye.com/new-angle-glass-co-156037125938625",
+   "https://www.regionaldirectory.us/ma/1287847.htm"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-35",
@@ -2033,7 +2064,7 @@
   "id": "Lnn-148",
   "name": "Protech autobody & performance",
   "open": "probably",
-  "why": "Yellow Pages plus registered body shop lists, none dated 2026",
+  "why": "First look had a Yellow Pages listing; also on a 2024 list of registered body shops at this address. Nothing dated 2026",
   "site": "page",
   "phone": "(781) 595-7800",
   "phone_ok": "listed",
@@ -2041,18 +2072,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Registered auto body shop at 1117 Western Ave. No website found.",
+  "note": "Registered body shop, listed as Pro-Tech Auto Body & Performance, Inc. The phone comes only from the first look's Yellow Pages listing. protechautobody.com refused to open and nothing ties it to them, so ask if they have a site.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "photos of your body work and estimate requests",
   "hours": "",
   "source": [
-   "https://www.yellowpages.com/search?search_terms=protech+auto+body+western+ave&geo_location_terms=Lynn%2C+MA",
+   "https://ndgroup.com/wp-content/uploads/2024/05/Repair-Shops-Essex.pdf",
    "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
-   "https://ndgroup.com/wp-content/uploads/2024/05/Repair-Shops-Essex.pdf"
+   "https://www.yellowpages.com/search?search_terms=protech+auto+body+western+ave&geo_location_terms=Lynn%2C+MA"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-152",
@@ -2081,26 +2112,27 @@
   "id": "Lnn-192",
   "name": "Melo's Tire And Auto Service",
   "open": "probably",
-  "why": "Several undated listings agree; Birdeye shows 520 reviews",
+  "why": "Yellow Pages, its own LocalSearch page and Birdeye agree on phone and address; nothing dated 2026",
   "site": "page",
   "phone": "(781) 842-2678",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "4.5 (520)",
-  "page": "",
-  "note": "Tire and repair shop at 407 Essex St. Only directory pages found.",
+  "page": "https://www.facebook.com/melotireandautoservice",
+  "note": "Tire and repair shop. Their LocalSearch page has only a name, address and phone. Yellow Pages has a second number, (781) 581-3531.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only a listing page with your address and phone.",
+  "offer": "tires, repairs, hours and a call button",
   "hours": "",
   "source": [
-   "https://reviews.birdeye.com/melos-tire-and-auto-service-156070657905967",
    "https://www.yellowpages.com/lynn-ma/mip/melos-tire-and-auto-service-532707828",
+   "https://melostireandautoservice.localsearch.com/",
+   "https://reviews.birdeye.com/melos-tire-and-auto-service-156070657905967",
    "http://melostireandautoservice.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-220",
@@ -2130,32 +2162,34 @@
   "id": "Lnn-413",
   "name": "Pudgy's Towing & Auto Repair, Inc.",
   "open": "yes",
-  "why": "On a MAPFRE preferred repair shop list dated Apr 20 2026 (seen in search)",
-  "site": "none",
+  "why": "On Safety Insurance's list of registered body shops, September 2026, as one of its referral shops",
+  "site": "page",
   "phone": "(781) 595-8999",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
-  "stars": "",
+  "stars": "4.5 (13)",
   "page": "",
-  "note": "Towing and auto body. The insurer list gives (781) 599-1383 instead; two other listings give 595-8999. No website found.",
+  "note": "Towing, repairs and body work. Three listings give 595-8999. MapQuest says Mon to Fri 8 to 5, another listing says open 24 hours, so ask which is right.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only listings like MapQuest.",
+  "offer": "a tap-to-call button for a tow",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
+   "https://startpage.mapquest.com/us/massachusetts/pudgys-towing-auto-repair-119650",
+   "https://pudgystowingautorepairinc.localsearch.com/",
    "https://www.mapfreinsurance.com/media/Final_Essex.pdf",
-   "https://www.checkbook.org/ma/lynn/auto-repair-shops/pudgy-s-towing-and-auto-repair/wp1lm",
-   "https://startpage.mapquest.com/us/massachusetts/pudgys-towing-auto-repair-119650"
+   "https://www.checkbook.org/ma/lynn/auto-repair-shops/pudgy-s-towing-and-auto-repair/wp1lm"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-456",
   "name": "VIP WORKS Auto Center",
-  "open": "probably",
-  "why": "Latest dated review seen Sep 2025; Superpages and body shop lists agree",
+  "open": "yes",
+  "why": "On Safety Insurance's list of registered auto body shops, September 2026",
   "site": "page",
   "phone": "(339) 440-4680",
   "phone_ok": "listed",
@@ -2163,42 +2197,47 @@
   "ask_for": "",
   "stars": "4.7 (23)",
   "page": "",
-  "note": "Auto shop at 22 Bennett St. No website of their own found.",
+  "note": "Repair and body shop at 22 Bennett St, since 2018. Newest review seen is about a year old. Listings say weekdays from 7:30 or 8. vipworks.com is not theirs.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "your repair and body work services",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://reviews.birdeye.com/vip-works-auto-center-167673519425979",
    "https://www.superpages.com/lynn-ma/bpp/vip-works-auto-center-547785514",
-   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf"
+   "https://vipworksautocenter.localsearch.com/",
+   "http://vipworks.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-495",
   "name": "Lynn Dental Health",
   "open": "probably",
-  "why": "Several listings agree; reviews seen are about 2 years old",
-  "site": "none",
+  "why": "The national provider registry (updated 2020) and Birdeye agree on 10 Kirtland St; newest review about 2 years old",
+  "site": "down",
   "phone": "(781) 595-2552",
   "phone_ok": "listed",
-  "website": "",
+  "website": "http://jeyagunadds.com",
   "ask_for": "",
   "stars": "4.7 (422)",
-  "page": "",
-  "note": "Dental office at 10 Kirtland St. No website found.",
+  "page": "https://www.facebook.com/pages/Lynn-Dental-Health/161389213885216",
+  "note": "Birdeye links to jeyagunadds.com as their website and it does not open. Birdeye also shows a toll-free number, (855) 211-4965; the registry has the local one. lynndental.com showed a bot check and nothing ties it to them, so ask.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "The website link on your Birdeye page, jeyagunadds.com, doesn't open.",
+  "offer": "a button to book a cleaning",
   "hours": "",
   "source": [
-   "https://npifinder.com/1255361424/lynn-dental-health-inc",
-   "https://reviews.birdeye.com/lynn-dental-health-155345372744356"
+   "https://reviews.birdeye.com/lynn-dental-health-155345372744356",
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1255361424",
+   "http://jeyagunadds.com",
+   "https://lynndental.com/",
+   "https://npifinder.com/1255361424/lynn-dental-health-inc"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-531",
@@ -2225,56 +2264,61 @@
   "id": "Lnn-533",
   "name": "Solutions Auto Repair",
   "open": "probably",
-  "why": "Superpages and Birdeye listings agree; no 2026-dated item seen",
-  "site": "page",
+  "why": "Birdeye, Superpages and a localsearch.com page agree on address and phone; nothing dated 2026",
+  "site": "down",
   "phone": "(781) 595-8500",
   "phone_ok": "listed",
-  "website": "",
+  "website": "http://solutionsautorepairma.com/",
   "ask_for": "",
   "stars": "3.6 (85)",
-  "page": "",
-  "note": "Long-running repair shop at 606 Boston St. Only directory pages found.",
+  "page": "https://www.facebook.com/solutionsautorepair",
+  "note": "Repair shop at 606 Boston St, listed since 1995. Birdeye links to solutionsautorepairma.com, which is dead and no longer registered to anybody. solutionsautorepair.com is a different shop. Facebook asked for a login.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Birdeye lists solutionsautorepairma.com as your website, and that address doesn't open.",
+  "offer": "your engine work and repair services",
   "hours": "",
   "source": [
+   "https://reviews.birdeye.com/solutions-auto-repair-156065438126122",
    "https://www.superpages.com/lynn-ma/bpp/solutions-auto-repair-6570404",
-   "https://reviews.birdeye.com/solutions-auto-repair-156065438126122"
+   "https://solutionsautorepairma.localsearch.com/",
+   "https://rdap.verisign.com/com/v1/domain/solutionsautorepairma.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-667",
   "name": "Zabota Adult Day Health",
   "open": "probably",
-  "why": "Directory and provider registry listings agree; nothing dated 2026 found",
-  "site": "none",
+  "why": "A second listing agrees on 80 Exchange St and the phone; nothing dated 2026 found",
+  "site": "page",
   "phone": "(781) 595-3200",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Adult day health center at 80 Exchange St. No website found. A related Zabota site is in Allston.",
+  "note": "Also listed as Zabota Community Center Inc, with another center listed at 20 Linden St, Allston, so ask who decides about the website. lynnzabota.com looks like their old address, but nothing on it proves that. A directory lists hours as every day 8 to 5.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, and lynnzabota.com says it isn't connected to a site.",
+  "offer": "photos of a day at the center",
   "hours": "",
   "source": [
+   "https://lynnzabotaadultdaycareinc.localsearch.com/",
+   "https://zabotacommunitycenterinc.localsearch.com/",
+   "https://lynnzabota.com/",
    "https://npifinder.com/1801095476/lynn-zabota-adult-day-care-inc",
    "https://carelistings.com/assisted-living-homes/lynn-ma/LYNN-ZABOTA-ADULT-DAY-CARE/5acd020da71d8c15cf68c03c",
    "https://itemlive.com/2017/04/24/zabota-adult-day-health-center-will-soon-be-expanding-services/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-826",
   "name": "Driscoll Freeman And Ass",
   "open": "probably",
-  "why": "Undated Yellow Pages and Avvo listings agree on 85 Exchange St",
+  "why": "Yellow Pages and a second directory page agree on 85 Exchange St and the phone, undated",
   "site": "page",
   "phone": "(781) 599-4014",
   "phone_ok": "listed",
@@ -2282,18 +2326,21 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Law firm (personal injury, probate, real estate), Suite 318. Only directory pages found.",
+  "note": "Law firm, 26 years in business according to Yellow Pages. driscollfreeman.com is only a parked page with ads. Directories list hours as Mon to Fri 9 to 5.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only directory pages, and driscollfreeman.com is just a parked page with ads.",
+  "offer": "what cases you take, with a call button",
   "hours": "",
   "source": [
+   "https://www.yellowpages.com/lynn-ma/mip/driscoll-freeman-associates-1785846",
+   "https://driscollfreemanassociates.localsearch.com/",
+   "https://driscollfreeman.com/",
    "https://www.yellowpages.com/search?search_terms=driscoll+freeman&geo_location_terms=Lynn%2C+MA",
    "http://driscollfreemanassociates.localsearch.com",
    "https://www.avvo.com/all-lawyers/massachusetts/lynn.html?page=2"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-883",
@@ -2322,7 +2369,7 @@
   "id": "Lnn-887",
   "name": "Beltre Law Firm, P.c",
   "open": "probably",
-  "why": "Undated Yellow Pages and Justia listings for Law Office of Periangilly Beltre PC",
+  "why": "A directory page agrees on 330 Lynnway and the phone, undated",
   "site": "page",
   "phone": "(781) 599-0360",
   "phone_ok": "listed",
@@ -2330,17 +2377,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed as Law Office of Periangilly Beltre PC, at 330 Lynnway on Yellow Pages and 152 Lynnway elsewhere. No website confirmed.",
+  "note": "Also listed as Law Office of Periangilly Beltre PC. beltrelawfirm.com has their name but nothing on it proves it's theirs. A directory lists hours as Mon to Thu 10 to 7, Fri 10 to 8, Sat 10 to 5.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, and beltrelawfirm.com says it isn't connected to a site.",
+  "offer": "what you handle, plus evening and Saturday hours",
   "hours": "",
   "source": [
+   "https://lawofficeofperiangillybeltrepc.localsearch.com/",
+   "https://www.beltrelawfirm.com/",
    "https://www.yellowpages.com/search?search_terms=beltre+law&geo_location_terms=Lynn%2C+MA",
    "https://lawyers.justia.com/lawyer/periangilly-beltre-1307897"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1014",
@@ -2394,7 +2443,7 @@
   "id": "Lnn-1118",
   "name": "Sublime Construction Corp.",
   "open": "yes",
-  "why": "BuildZoom reports the state home improvement license verified active April 2026",
+  "why": "The first look saw BuildZoom report the state license active in April 2026; BuildZoom showed the second look a bot check",
   "site": "page",
   "phone": "(781) 346-7049",
   "phone_ok": "listed",
@@ -2402,18 +2451,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listings show both 20 Central Ave and 43 Howard St. Yellow Pages has another number, (781) 599-3868, for Sublime Construction at Howard St.",
+  "note": "Checkbook has this number. A localsearch.com page for Sublime Construction in Lynn has another number, (781) 599-3868, and another street, so ask which is right. Facebook asked for a login.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, and listings for Sublime Construction in Lynn show two different phone numbers.",
+  "offer": "photos of your finished remodeling jobs",
   "hours": "",
   "source": [
-   "https://www.buildzoom.com/contractor/sublime-construction-corporation",
    "https://www.checkbook.org/ma/lynn/home-contractors/sublime-construction/31bdc",
-   "http://sublimeconstruction.localsearch.com"
+   "http://sublimeconstruction.localsearch.com",
+   "https://www.buildzoom.com/contractor/sublime-construction-corporation"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1136",
@@ -2468,25 +2517,25 @@
   "id": "Lnn-1270",
   "name": "U.S. Tile Company",
   "open": "yes",
-  "why": "Google reviews from 2026 shown on Birdeye, latest about Aug 2026",
-  "site": "none",
+  "why": "Google reviews on Birdeye, the newest about 4 months old (Aug 2026)",
+  "site": "page",
   "phone": "(781) 727-2002",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "5.0 (28)",
-  "page": "",
-  "note": "Tile contractor with good recent reviews and no website found. A strong lead.",
+  "page": "https://www.facebook.com/us-tile-company-956400901090645/",
+  "note": "Tile floors, bathrooms and showers, with great recent reviews. Birdeye's website link goes to their Facebook page, which asked for a login. ustile.com is a roof tile brand, not them.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only a review page with 28 reviews and 5 stars.",
+  "offer": "photos of your tile floors and showers",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/us-tile-166139101046252",
    "https://www.bestprosintown.com/ma/lynn/u-s-tile-/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1272",
@@ -2565,25 +2614,25 @@
   "id": "Lnn-1396",
   "name": "WL Pro Construction Inc",
   "open": "probably",
-  "why": "Own website (copyright 2025) with this number, and a MapQuest listing at 228 Chatham St",
+  "why": "Own site (copyright 2025) and MapQuest agree on phone and address; newest review seen is from July 2024",
   "site": "old",
   "phone": "(781) 469-8642",
   "phone_ok": "site",
   "website": "http://wlproconstruction.com",
   "ask_for": "",
-  "stars": "",
-  "page": "",
-  "note": "Their site is half-finished template text (a Portland company with 500 employees), is slightly wide on a phone and has an expired security certificate. A good lead.",
+  "stars": "5.0 (1)",
+  "page": "https://www.facebook.com/wlproconstructioninc",
+  "note": "Also listed as Wlpro Home Improvement. Most of the site is leftover sample text about another company, BuildMaster. It looks modern at first, so scroll down to \"Our History\". The https address has an expired certificate.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Your website says you started in Portland and have over 500 employees.",
+  "offer": "photos of your window and siding jobs",
   "hours": "",
   "source": [
    "http://wlproconstruction.com",
    "https://startpage.mapquest.com/us/massachusetts/wlpro-home-improvement-532256937"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1420",
@@ -2821,7 +2870,7 @@
   "id": "Lnn-1808",
   "name": "Roland L. Appleton Inc.",
   "open": "probably",
-  "why": "Own website and MapQuest listing agree; nothing clearly dated 2026",
+  "why": "Own website and a directory listing agree on the business; nothing clearly dated 2026",
   "site": "old",
   "phone": "(781) 592-5523",
   "phone_ok": "listed",
@@ -2829,17 +2878,20 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Event rental company. Its site isn't built for phones and says copyright 2012; it shows 1-800-752-0427. The site sometimes puts up a visitor check.",
+  "note": "Event rentals. The site sometimes shows a 'One moment, please' visitor check; behind it is a page not built for phones, copyright 2012. The site itself only gives 1-800-752-0427; a directory gives the Lynn number and hours of Mon to Fri 7 to 5.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "The news box on your website's front page still says your offices are closed on Governor Baker's order.",
+  "offer": "tent and table photos with a quote button",
   "hours": "",
   "source": [
+   "http://rlappleton.com/",
+   "http://www.rlappleton.com/",
+   "https://rolandlappletoninc.localsearch.com/",
    "http://rlappleton.com",
    "https://phoenix.aws.mapquest.com/us/massachusetts/roland-l-appleton-inc-350698855"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1845",
@@ -2959,7 +3011,7 @@
   "id": "Lyn-258",
   "name": "Kimball & Kimball",
   "open": "probably",
-  "why": "Lawyer directories list the firm at 618 Main St; nothing dated 2026 seen",
+  "why": "Lawyer directories list the firm in Lynnfield; nothing dated 2026 seen",
   "site": "none",
   "phone": "(781) 334-3200",
   "phone_ok": "listed",
@@ -2973,8 +3025,10 @@
   "offer": "what you handle and how to book",
   "hours": "",
   "source": [
+   "https://reviews.birdeye.com/kimball-kimball-169722252749527",
+   "https://www.yellowpages.com/lynnfield-ma/attorneys",
+   "https://www.lawinfo.com/lawfirm/massachusetts/lynnfield/law-office-of-john-h-kimball-iii/f028d973-d129-4998-a8fa-95901bd4ea78.html?pa=1469",
    "https://www.martindale.com/wills-and-probate-lawyers/lynnfield/massachusetts/",
-   "https://patch.com/massachusetts/lynnfield/kimball-law-practice-to-move-from-current-location",
    "https://www.lawyer.com/jay-kimball.html"
   ],
   "date": "2026-12-24",
@@ -3072,8 +3126,9 @@
   "offer": "your injury cases and a free-consult button",
   "hours": "",
   "source": [
-   "https://bakerlawoffice.com",
    "https://lawyers.justia.com/lawyer/paul-baker-1332338",
+   "https://lawyers.justia.com/lawyer/richard-mandel-1342565",
+   "https://bakerlawoffice.com",
    "https://lawyers.law.cornell.edu/lawyer/paul-baker-1332338"
   ],
   "date": "2026-12-24",
@@ -3105,8 +3160,8 @@
  {
   "id": "Lyn-569",
   "name": "Dental Care North",
-  "open": "probably",
-  "why": "NPI registry, Healthline and Birdeye agree on address and phone; nothing dated 2026 seen",
+  "open": "yes",
+  "why": "Google review dated July 13, 2026, shown on Birdeye, about recent dental work there",
   "site": "none",
   "phone": "(781) 334-2520",
   "phone_ok": "listed",
@@ -3201,8 +3256,8 @@
  {
   "id": "Lyn-758",
   "name": "Law Offices of William J. Griset, Jr.",
-  "open": "probably",
-  "why": "Their site shows 2026 in the footer and matches the directory listings",
+  "open": "yes",
+  "why": "Google review dated April 14, 2026, shown on their Birdeye page",
   "site": "old",
   "phone": "(781) 246-3232",
   "phone_ok": "site",
@@ -3212,11 +3267,13 @@
   "page": "https://www.facebook.com/1031730116921223",
   "note": "Site fits a phone but the logo at the top is broken and it looks dated. It sits on an azurewebsites.net address.",
   "skip": "",
-  "wrong": "Open your website on your phone: the logo at the top doesn't load, it's just a broken picture.",
+  "wrong": "Your website sits at grisetlaw.azurewebsites.net, which nobody can remember or type, and it looks dated.",
   "offer": "injury and family law, free consultation button",
   "hours": "",
   "source": [
+   "https://reviews.birdeye.com/griset-william-j-jr-law-offices-of-463923552",
    "https://grisetlaw.azurewebsites.net/",
+   "https://grisetlaw.azurewebsites.net/feed/",
    "https://www.avvo.com/attorneys/01940-ma-william-griset-4473238.html"
   ],
   "date": "2026-12-24",
@@ -3456,6 +3513,7 @@
   "offer": "",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "https://www.yellowpages.com/malden-ma/mip/impact-collision-center-inc-528312658",
    "https://impactcollisioninc.com",
    "https://impactcollisioninc.com/",
@@ -4259,8 +4317,8 @@
  {
   "id": "Mal-725",
   "name": "T&J Auto Service, Inc.",
-  "open": "probably",
-  "why": "First look: Birdeye and BBB listings agree on 36 Charles St. Newest dated review we saw is from Dec 2016",
+  "open": "yes",
+  "why": "On an insurer's September 2026 list of auto body shops registered with the state",
   "site": "down",
   "phone": "(781) 397-0801",
   "phone_ok": "listed",
@@ -4274,6 +4332,7 @@
   "offer": "your repairs, hours and a call button",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "https://reviews.birdeye.com/t-j-auto-services-inc-156036515651036",
    "https://tjautoservice.com",
    "https://bbb.org/us/ma/malden/category/auto-repair/accredited"
@@ -4359,8 +4418,8 @@
  {
   "id": "Mal-798",
   "name": "Masters Auto Collision",
-  "open": "probably",
-  "why": "Two directories, Yellow Pages and Hub.biz, agree on phone and address. Nothing dated.",
+  "open": "unsure",
+  "why": "Not on the September 2026 lists of registered body shops, which have every shop the state allows to do body work",
   "site": "page",
   "phone": "(781) 605-0499",
   "phone_ok": "listed",
@@ -4370,10 +4429,12 @@
   "page": "https://www.facebook.com/1554653471471944",
   "note": "Listing hours: Monday to Saturday 8 to 5. Several other garages list 165 Eastern Ave too, one of them also a collision shop, so ask for Masters by name.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "before and after photos of collision work",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
+   "https://www.plymouthrock.com/pdf/repair-shops/ma/Middlesex.pdf",
    "https://www.yellowpages.com/malden-ma/mip/masters-auto-collision-inc-505635449",
    "https://mastersautocollisioninc.localsearch.com/",
    "https://masters-auto-collision-inc.hub.biz/",
@@ -5111,8 +5172,8 @@
  {
   "id": "Mal-1151",
   "name": "Middlesex Collision Inc",
-  "open": "probably",
-  "why": "Listing and directory profile agree on phone and address, undated",
+  "open": "unsure",
+  "why": "Not on the September 2026 lists of registered body shops. Junior's Auto Body is registered at their address",
   "site": "page",
   "phone": "(781) 322-0700",
   "phone_ok": "listed",
@@ -5122,10 +5183,12 @@
   "page": "",
   "note": "Collision repair and towing, Mon-Fri 8 to 5 on Yellow Pages. Two other body shops, Malden Auto Body and American Mastercraft, are listed at 9 Whitman St too, so ask if you've reached Middlesex Collision.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "a button to request a tow",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
+   "https://www.plymouthrock.com/pdf/repair-shops/ma/Middlesex.pdf",
    "https://www.yellowpages.com/malden-ma/mip/middlesex-collision-inc-6253026",
    "https://middlesexcollisioninc.localsearch.com/",
    "https://www.yellowpages.com/malden-ma/mip/malden-auto-body-569925767",
@@ -5163,8 +5226,8 @@
  {
   "id": "Mal-1175",
   "name": "Eurasia Collision and Service Center",
-  "open": "probably",
-  "why": "Yellow Pages agrees on phone and address, 52 years in business. Nothing dated.",
+  "open": "yes",
+  "why": "On an insurer's September 2026 list of auto body shops registered with the state",
   "site": "down",
   "phone": "(781) 324-4466",
   "phone_ok": "listed",
@@ -5178,6 +5241,7 @@
   "offer": "your collision, repair and electrical work",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "https://www.yellowpages.com/malden-ma/mip/eurasia-lt-inc-10831094",
    "https://rdap.verisign.com/com/v1/domain/eurasiaautocollision.com",
    "http://eurasiaautocollision.com"
@@ -5841,8 +5905,8 @@
  {
   "id": "Mal-1413",
   "name": "Finishline Auto Body and Repair",
-  "open": "probably",
-  "why": "Yellow Pages listing and its directory page agree on phone and address. Nothing dated.",
+  "open": "yes",
+  "why": "On an insurer's September 2026 list of auto body shops registered with the state",
   "site": "page",
   "phone": "(781) 605-2281",
   "phone_ok": "listed",
@@ -5856,6 +5920,7 @@
   "offer": "photos of your body work and repairs",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "https://www.yellowpages.com/malden-ma/mip/finish-line-collision-562097705",
    "https://finishlinecollisionma.localsearch.com/",
    "https://rdap.verisign.com/com/v1/domain/finishlineautobodymalden.com",
@@ -5943,8 +6008,8 @@
  {
   "id": "Mal-1428",
   "name": "Bodyworks Unlimited Inc.",
-  "open": "probably",
-  "why": "Yellow Pages agrees on phone and address, 38 years in business. Nothing dated. Somebody renewed their web address in May 2026.",
+  "open": "unsure",
+  "why": "Not on the September 2026 lists of registered body shops. Route 99 Auto Collision is registered at their address",
   "site": "down",
   "phone": "(781) 322-1606",
   "phone_ok": "listed",
@@ -5954,10 +6019,12 @@
   "page": "",
   "note": "Listing hours: weekdays 7:30 to 4:30. bodyworksunlimitedinc.com is still paid for until May 2027 but leads nowhere, so they may be paying for nothing. Listing also shows (781) 480-7369.",
   "skip": "",
-  "wrong": "The website listed for you, bodyworksunlimitedinc.com, doesn't open.",
-  "offer": "your body work and diesel repairs",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
+   "https://www.plymouthrock.com/pdf/repair-shops/ma/Middlesex.pdf",
    "https://www.yellowpages.com/malden-ma/mip/bodyworks-unlimited-9443412",
    "https://rdap.verisign.com/com/v1/domain/bodyworksunlimitedinc.com",
    "http://bodyworksunlimitedinc.com"
@@ -6736,8 +6803,8 @@
  {
   "id": "Med-31",
   "name": "Pasquale Autobody",
-  "open": "probably",
-  "why": "Listing and our record agree on phone and address; nothing dated 2026",
+  "open": "yes",
+  "why": "On an insurer's September 2026 list of auto body shops registered with the state",
   "site": "down",
   "phone": "(781) 391-3663",
   "phone_ok": "listed",
@@ -6751,6 +6818,7 @@
   "offer": "photos of your body work, estimate button",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "https://www.yellowpages.com/medford-ma/mip/pasquale-brothers-auto-body-4885467",
    "http://pasqualeautobody.com",
    "https://bestmecanic.blogspot.com"
@@ -6839,8 +6907,8 @@
  {
   "id": "Med-172",
   "name": "Ob's Auto Service & Collision Llc",
-  "open": "probably",
-  "why": "Own website with this address and phone, copyright 2025; no 2026 date seen.",
+  "open": "yes",
+  "why": "On an insurer's September 2026 list of auto body shops registered with the state",
   "site": "fine",
   "phone": "(781) 488-3800",
   "phone_ok": "site",
@@ -6854,6 +6922,7 @@
   "offer": "",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "https://obsautoservice.com/"
   ],
   "date": "2026-12-24",
@@ -6887,8 +6956,8 @@
  {
   "id": "Med-266",
   "name": "Chicken and Shakes Automotive",
-  "open": "probably",
-  "why": "Yellow Pages and our record agree on phone and address; nothing dated 2026",
+  "open": "yes",
+  "why": "On an insurer's September 2026 list of auto body shops registered with the state",
   "site": "page",
   "phone": "(617) 628-6622",
   "phone_ok": "listed",
@@ -6902,6 +6971,7 @@
   "offer": "your repair services and a call button",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "https://www.yellowpages.com/medford-ma/mip/chicken-shakes-automotive-inc-559290005",
    "https://chickenshakesautomotiveinc.localsearch.com/",
    "http://chickenshakesautomotiveinc.localsearch.com"
@@ -7094,9 +7164,9 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Their site only shows a 'We'll Be Right Back' notice, so someone may be building it; ask. It looks like a tailor or alterations shop, not a remodeler. Reviews and closure were not searched.",
+  "note": "Clothing alterations, not a remodeler. The holding page looks professionally made and says they'll be back shortly, so someone may already be working on a site: ask. The page gives only Medford, not the street.",
   "skip": "",
-  "wrong": "I looked you up and legrandchic.net only says 'We'll Be Right Back.'",
+  "wrong": "I looked you up and legrandchic.net only says 'A Few Stitches in Progress' and your phone number.",
   "offer": "your alteration services and a call button",
   "hours": "",
   "source": [
@@ -7104,7 +7174,7 @@
    "https://rdap.verisign.com/net/v1/domain/legrandchic.net"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-403",
@@ -8230,26 +8300,27 @@
   "id": "Med-1182",
   "name": "Mystic Valley Travel",
   "open": "probably",
-  "why": "Own site shows the same phone and address; newest footer seen says 2022",
+  "why": "Own site shows the same phone and address; newest date on it is October 2022",
   "site": "old",
   "phone": "(781) 396-0710",
   "phone_ok": "site",
   "website": "https://mysticvalleytravel.com/",
-  "ask_for": "",
+  "ask_for": "Rita Cornelio",
   "stars": "",
   "page": "",
-  "note": "Site is tiny on a phone, and the contact page still carries a 2015 note about Saturdays.",
+  "note": "Escorted tours to Italy and the Caribbean, destination weddings. The site isn't made for phones. Their About page names the owner, but that page is from 2014. Nothing dated 2026 seen.",
   "skip": "",
   "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
   "offer": "your upcoming tours and a call button",
   "hours": "Mon-Fri 9am-6pm",
   "source": [
    "https://mysticvalleytravel.com/",
-   "https://mysticvalleytravel.com/contact.php",
-   "https://mysticvalleytravel.com/services.html"
+   "https://mysticvalleytravel.com/about.html",
+   "https://mysticvalleytravel.com/services.html",
+   "https://mysticvalleytravel.com/contact.php"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1184",
@@ -8508,25 +8579,25 @@
   "id": "Med-1301",
   "name": "Eyebrows Threading Houses",
   "open": "probably",
-  "why": "two listings agree on the address; nothing dated",
-  "site": "page",
+  "why": "two listings agree on the address and phone; nothing dated",
+  "site": "ask",
   "phone": "(617) 599-5006",
   "phone_ok": "listed",
-  "website": "",
+  "website": "https://eyebrowshouse.square.site/",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only directory listings and an Instagram account on record. Listed as open seven days.",
+  "note": "They do seem to have a website: Atly links to eyebrowshouse.square.site. It showed a bot check, so nobody has seen it yet. Open it on a phone before calling. Don't say they have no website.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "threading and makeup prices with your hours",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
    "https://www.fresha.com/lp/en/tt/eyebrow-shaping/in/us-boston/downtown-medford",
    "https://www.atly.com/location/EyebrowsThreadingHouse"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1315",
@@ -9455,7 +9526,7 @@
   "id": "Med-1602",
   "name": "Waterworks Mechanical Inc.",
   "open": "yes",
-  "why": "Own website says © 2026, page dated Oct 2026",
+  "why": "Own website published 3 October 2026 and updated 4 October 2026, says © 2026",
   "site": "uc",
   "phone": "(617) 943-9897",
   "phone_ok": "site",
@@ -9463,16 +9534,17 @@
   "ask_for": "Peter McIlroy",
   "stars": "5.0 (100+)",
   "page": "",
-  "note": "Site says 'New website coming soon'. Lists Medford and Winchester addresses and talks mostly about Winchester. Stars are what the site itself quotes from Google.",
+  "note": "The page says they are 'putting the finishing touches on our new website', so somebody is probably building it already: ask. Talks mostly about Winchester. Yellow Pages still gives (857) 257-8010. Stars are the site's own quote from Google.",
   "skip": "",
   "wrong": "I looked you up and your website still says 'New website coming soon'.",
   "offer": "a call button for plumbing and drain repairs",
   "hours": "Mon-Fri 7am-7pm",
   "source": [
-   "https://waterworksmechanicalinc.com/"
+   "https://waterworksmechanicalinc.com/",
+   "https://www.yellowpages.com/medford-ma/mip/waterworks-mechanical-inc-575750862"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1606",
@@ -10237,6 +10309,8 @@
   "hours": "",
   "source": [
    "http://bellandizzilaw.com",
+   "https://www.avvo.com/attorneys/02176-ma-louis-izzi-1366047.html",
+   "https://www.lawyers.com/melrose/massachusetts/cook-and-bell-683074-f/",
    "https://www.lawcrossing.com/lawfirmprofile/K7MFq/Bell-and-Izzi-LLC/"
   ],
   "date": "2026-12-24",
@@ -10270,8 +10344,8 @@
  {
   "id": "Mel-284",
   "name": "Carlo Cecchetti, M.d., P.c",
-  "open": "probably",
-  "why": "NPI registry, Vitals and Doximity agree; no sign of closing; nothing dated 2026",
+  "open": "yes",
+  "why": "Massachusetts medical license shown as 1977 to 2027 on Doximity, so it is current",
   "site": "none",
   "phone": "(781) 665-2058",
   "phone_ok": "listed",
@@ -10285,6 +10359,8 @@
   "offer": "procedure prep instructions and office directions",
   "hours": "",
   "source": [
+   "https://doximity.com/pub/carlo-cecchetti-md",
+   "https://www.npino.org/npi/cecchetti-carlo-1710995410.html",
    "https://npifinder.com/1396068102/carlo-cecchetti-md-pc",
    "https://www.vitals.com/doctors/carlo-cecchetti-9jddxh",
    "https://www.doximity.com/pub/carlo-cecchetti-md"
@@ -10310,9 +10386,11 @@
   "offer": "a new patient form and office hours",
   "hours": "",
   "source": [
-   "https://newbizbot.ai/npi/provider/1912406091",
+   "https://www.yellowpages.com/melrose-ma/dentists",
+   "https://reviews.birdeye.com/dr-robert-v-difranco-dmd-165546475384314",
    "https://practicefinder.newpatientsinc.com/dental/dr-robert-difranco-dmd-melrose-ma/",
-   "https://doctor.webmd.com/practice/gambacorta-zina-office-7664e581-5e95-4699-b9d6-e52b951059a1"
+   "https://doctor.webmd.com/practice/gambacorta-zina-office-7664e581-5e95-4699-b9d6-e52b951059a1",
+   "https://newbizbot.ai/npi/provider/1912406091"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -10382,6 +10460,7 @@
   "offer": "your practice areas and a call button",
   "hours": "",
   "source": [
+   "https://www.avvo.com/attorneys/02176-ma-patrick-mcavoy-1343517.html?rating=5",
    "https://www.superpages.com/melrose-ma/business-litigation-attorneys",
    "https://lawyers.justia.com/lawyer/patrick-michael-mcavoy-1342227",
    "https://www.avvo.com/attorneys/02176-ma-patrick-mcavoy-1343517.html"
@@ -10673,11 +10752,11 @@
   "offer": "a button to book a PT visit",
   "hours": "",
   "source": [
-   "https://movementmechanicpt.com",
    "https://reviews.birdeye.com/the-movement-mechanic-physical-therapy-168059520222543",
+   "https://movementmechanicpt.com",
    "https://calendly.com/jillian-movementmechanicpt",
-   "https://www.themovementmechanicpt.com/",
-   "https://www.cybo.com/US/melrose/physiotherapy"
+   "https://www.cybo.com/US/melrose/physiotherapy",
+   "https://www.themovementmechanicpt.com/"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -10709,8 +10788,8 @@
  {
   "id": "Mel-605",
   "name": "Mark Gianatassio D.M.D.",
-  "open": "probably",
-  "why": "WebMD and other directories agree on address and phone; none dated 2026",
+  "open": "yes",
+  "why": "Yelp review dated August 20, 2026, from a first-time patient, shown on the MapQuest listing",
   "site": "none",
   "phone": "(781) 979-0235",
   "phone_ok": "listed",
@@ -10724,6 +10803,9 @@
   "offer": "new patient info, insurance and hours",
   "hours": "",
   "source": [
+   "https://startpage.mapquest.com/us/massachusetts/mark-j-gianatassio-dmd-215892",
+   "https://reviews.birdeye.com/mark-gianatassio-dds-176561204116599",
+   "https://care.healthline.com/find-care/provider/dr-mark-gianatassio-1811012776",
    "https://doctor.webmd.com/practice/gianatassio-mark-j-office-a776c324-efd0-4994-9c2a-b64bae57a482",
    "https://practicefinder.newpatientsinc.com/dental/dr-mark-gianatassio-dmd-melrose-ma/",
    "http://www.molar.com"
@@ -10823,10 +10905,11 @@
   "offer": "photos of your excavation and driveway jobs",
   "hours": "",
   "source": [
-   "https://greenwoodandsonsinconline.vpweb.com",
-   "https://prod.bbb.org/us/ma/melrose/profile/general-contractor/greenwood-sons-inc-0021-14456",
-   "https://www.mapquest.com/us/massachusetts/greenwood-sons-216258",
    "https://phoenix.aws.mapquest.com/us/massachusetts/greenwood-sons-216258",
+   "https://prod.bbb.org/us/ma/melrose/profile/general-contractor/greenwood-sons-inc-0021-14456",
+   "https://prod.bbb.org/us/ma/melrose/category/general-contractor",
+   "https://greenwoodandsonsinconline.vpweb.com",
+   "https://www.mapquest.com/us/massachusetts/greenwood-sons-216258",
    "https://www.vistaprint.com/digital-marketing/webs-shutdown"
   ],
   "date": "2026-12-24",
@@ -11017,6 +11100,7 @@
   "offer": "photos of body work and estimate requests",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://www.yellowpages.com/peabody-ma/mip/mikes-custom-auto-body-465084783",
    "https://www.superpages.com/peabody-ma/bpp/mikes-custom-auto-body-465084783",
    "https://reviews.birdeye.com/mikes-custom-autobody-156053472044036",
@@ -11052,8 +11136,8 @@
  {
   "id": "Pea-130",
   "name": "D&R Auto Body",
-  "open": "probably",
-  "why": "Listings agree; own site has blog posts, newest year seen 2024",
+  "open": "yes",
+  "why": "On an insurer's September 2026 list of auto body shops registered with the state",
   "site": "fine",
   "phone": "(978) 587-2672",
   "phone_ok": "site",
@@ -11067,6 +11151,7 @@
   "offer": "",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://drautobodyshoppeabody.com",
    "https://reviews.birdeye.com/d-r-auto-body-repair-156052081364257",
    "https://startpage.mapquest.com/us/massachusetts/dr-auto-body-repair-136935"
@@ -11204,8 +11289,8 @@
  {
   "id": "Pea-253",
   "name": "Peterson's Automotive",
-  "open": "probably",
-  "why": "Yellow Pages, Birdeye and MapQuest agree; newest dated review seen is January 2025",
+  "open": "yes",
+  "why": "On an insurer's September 2026 list of auto body shops registered with the state",
   "site": "page",
   "phone": "(978) 535-0741",
   "phone_ok": "listed",
@@ -11219,6 +11304,7 @@
   "offer": "collision repair work and estimate requests",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://www.yellowpages.com/peabody-ma/mip/petersons-automotive-inc-825161",
    "https://reviews.birdeye.com/petersons-automotive-156052491092705",
    "https://startpage.mapquest.com/us/massachusetts/petersons-automotive-inc-369494211",
@@ -11245,9 +11331,10 @@
   "offer": "photos of driveways and lots you've paved",
   "hours": "",
   "source": [
-   "https://www.yellowpages.com/peabody-ma/boston-black-top",
    "https://www.yellowpages.com/peabody-ma/mip/boston-black-top-507440019",
    "https://bostonblacktop467777053.localsearch.com/",
+   "https://bbb.org/us/ma/peabody/category/driveway-installation",
+   "https://www.yellowpages.com/peabody-ma/boston-black-top",
    "https://dns.google/resolve?name=bostonblacktop.net&type=A"
   ],
   "date": "2026-12-24",
@@ -12164,8 +12251,8 @@
  {
   "id": "Pea-909",
   "name": "Luis Auto Body",
-  "open": "probably",
-  "why": "Superpages lists it with this phone and a 2022 insurer list has it at 15 Spring St; nothing dated 2026 seen",
+  "open": "yes",
+  "why": "On an insurer's September 2026 list of auto body shops registered with the state",
   "site": "down",
   "phone": "(978) 532-2382",
   "phone_ok": "listed",
@@ -12179,6 +12266,7 @@
   "offer": "collision repair services and an estimate request",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://www.superpages.com/peabody-ma/auto-repair-service",
    "https://eic.electricinsurance.com/sites/default/files/2022-09/Auto_Repair_Facilities_in_Essex_County_9-2022.pdf",
    "http://luisautobody.com",
@@ -12252,9 +12340,9 @@
   "offer": "photos of your chimney and tower jobs",
   "hours": "",
   "source": [
-   "http://www.bostonchimney.com/",
    "https://governmentbidders.com/government-bidders/contractor-5487398-BOSTON-CHIMNEY-TOWE.htm",
-   "https://www.thebluebook.com/iProView/417630/boston-chimney-tower-co-llc/subcontractors/"
+   "https://www.thebluebook.com/iProView/417630/boston-chimney-tower-co-llc/subcontractors/",
+   "http://www.bostonchimney.com/"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -12473,11 +12561,12 @@
   "offer": "photos of your roofing and siding jobs",
   "hours": "",
   "source": [
-   "https://www.yellowpages.com/peabody-ma/mip/melos-construction-10806492",
-   "https://www.superpages.com/peabody-ma/roofing-contractors",
    "https://roofvista.com/directory/ma/melos-construction",
-   "https://melosconstruction.com",
-   "https://angi.com/companylist/us/ma/peabody/melo%27s-construction-llc-reviews-3534759.htm"
+   "https://news.marketersmedia.com/boston-roofing-company-melos-construction-celebrates-three-decades-in-operation/88927681",
+   "https://www.yellowpages.com/peabody-ma/mip/melos-construction-10806492",
+   "https://angi.com/companylist/us/ma/peabody/melo%27s-construction-llc-reviews-3534759.htm",
+   "https://www.superpages.com/peabody-ma/roofing-contractors",
+   "https://melosconstruction.com"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -14364,6 +14453,7 @@
   "offer": "photos of body work and an estimate request",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://reviews.birdeye.com/lofa-auto-body-167678254015585",
    "https://www.superpages.com/peabody-ma/bpp/a-f-autobody-repair-467810893"
   ],
@@ -14397,8 +14487,8 @@
  {
   "id": "Pea-1810",
   "name": "A & F Autobody Repair",
-  "open": "probably",
-  "why": "Superpages, Birdeye and insurer shop lists agree; no 2026 date seen",
+  "open": "yes",
+  "why": "On an insurer's September 2026 list of auto body shops registered with the state",
   "site": "down",
   "phone": "(978) 531-0304",
   "phone_ok": "listed",
@@ -14406,12 +14496,13 @@
   "ask_for": "",
   "stars": "4.6 (20)",
   "page": "",
-  "note": "Superpages also calls it Lofa Autobody, and Lofa Auto Body (Pea-1804, 55R Walnut St) has its own number; they may be connected, so ask. Newest review seen here is about 12 years old.",
-  "skip": "maybe the old name of Pea-1804",
+  "note": "Registered at 2 Webster Street, and Lofa Auto Body (Pea-1804) is registered separately at 55 Rear Walnut Street, so they are two shops. Superpages also calls this one Lofa Autobody. Newest review seen is about 12 years old.",
+  "skip": "",
   "wrong": "I looked you up and anfautobody.com doesn't work: a security warning or 'Page cannot be displayed'.",
   "offer": "collision repair details and estimate requests",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "http://www.anfautobody.com/",
    "https://www.superpages.com/peabody-ma/bpp/a-f-autobody-repair-467810893",
    "https://reviews.birdeye.com/a-f-autobody-repair-156052638234999",
@@ -14472,8 +14563,8 @@
  {
   "id": "Pea-1827",
   "name": "Tanner City Auto Body Repair",
-  "open": "probably",
-  "why": "Own site and listings agree; site files date from 2019, no 2026 date seen",
+  "open": "yes",
+  "why": "On an insurer's September 2026 list of auto body shops registered with the state",
   "site": "old",
   "phone": "(978) 532-3212",
   "phone_ok": "site",
@@ -14487,6 +14578,7 @@
   "offer": "your collision services and night drop-off",
   "hours": "8 AM - 5 PM",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "http://tannercityautobody.com/",
    "https://reviews.birdeye.com/tanner-city-auto-body-156052494422269",
    "https://www.geico.com/public/pdf/statepages/ma/4%20Essex.pdf",
@@ -14564,6 +14656,7 @@
   "offer": "collision estimates and insurance claim help",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://reviews.birdeye.com/jendriel-auto-repair-156045323404436",
    "https://www.superpages.com/peabody-ma/bpp/jendriel-autobody-shop2-542171593",
    "https://startpage.mapquest.com/us/massachusetts/jendriel-auto-body-373738625",
@@ -14912,6 +15005,7 @@
   "offer": "photos of repairs and an estimate request",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://reviews.birdeye.com/in-line-auto-body-156049549557324",
    "https://inlineautobody.localsearch.com",
    "https://www.superpages.com/peabody-ma/auto-body-shops",
@@ -15619,6 +15713,7 @@
   "offer": "",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://reviews.birdeye.com/mikes-custom-autobody-156053472044036",
    "https://fivestarrims.com/contact",
    "https://www.geico.com/public/pdf/statepages/ma/4%20Essex.pdf"
@@ -15865,9 +15960,12 @@
   "offer": "photos of your masonry and concrete work",
   "hours": "",
   "source": [
+   "https://www.checkbook.org/ma/peabody/concrete-contractors/de-nisco-brothers-masonry/k1upx",
+   "https://www.superpages.com/peabody-ma/bpp/denisco-brothers-masonry-578764160",
+   "https://homeyou.com/paul-de-nisco-masonry-peabody-ma",
+   "http://www.deniscobro.com",
    "https://www.superpages.com/peabody-ma/masonry-contractors",
    "https://www.yellowpages.com/peabody-ma/masonry-contractors",
-   "https://www.checkbook.org/ma/peabody/concrete-contractors/de-nisco-brothers-masonry/k1upx",
    "http://www.concretepatiosinpeabodyma.com/"
   ],
   "date": "2026-12-24",
@@ -16506,10 +16604,12 @@
   "offer": "free insulation estimate button and job photos",
   "hours": "",
   "source": [
-   "https://mclaughlinweatherization.localsearch.com/",
-   "https://www.checkbook.org/ma/reading/energy-use-consultants/mclaughlin-weatherization/c22ba",
    "https://www.yellowpages.com/reading-ma/mip/mclaughlin-weatherization-457400207",
+   "https://mclaughlinweatherization.localsearch.com/",
+   "https://www.homeadvisor.com/rated.mclaughlinweatherization.159152477.html",
    "https://www.buildzoom.com/contractor/mclaughlin-weatherization",
+   "https://www.mapquest.com/us/massachusetts/mclaughlin-weatherization-270825562",
+   "https://www.checkbook.org/ma/reading/energy-use-consultants/mclaughlin-weatherization/c22ba",
    "http://www.mclaughlininsulation.com"
   ],
   "date": "2026-12-24",
@@ -16567,8 +16667,8 @@
  {
   "id": "Rea-274",
   "name": "128 Tire Inc",
-  "open": "probably",
-  "why": "Directory listings agree (Checkbook, Birdeye); no dated 2026 proof.",
+  "open": "unsure",
+  "why": "Take off. The town approved a new apartment and shop building at their address, 459 Main St (December 12, 2023 decision). Their web address looks to have lapsed around October 31, 2026, Birdeye now shows no reviews where we had 34, and their Checkbook page no longer opens. Yellow Pages still lists them. Nothing says outright that they closed. Birdeye links another website, 128-tire-inc.edan.io, behind a bot check, so not opened.",
   "site": "down",
   "phone": "(781) 944-2234",
   "phone_ok": "listed",
@@ -16578,12 +16678,15 @@
   "page": "",
   "note": "128tire.com shows 'Page cannot be displayed'; the www address has an expired certificate.",
   "skip": "",
-  "wrong": "I looked you up and 128tire.com just shows an error page.",
-  "offer": "tire services, hours and a call button",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
-   "https://128tire.com",
    "https://reviews.birdeye.com/128-tire-inc-156071119862570",
+   "https://www.readingma.gov/703/40R-Development-Projects",
+   "https://www.readingma.gov/DocumentCenter/View/12763/",
+   "https://128tire.com",
+   "https://www.yellowpages.com/reading-ma/mip/128-tire-inc-8297585",
    "https://www.checkbook.org/ma/reading/auto-repair-shops/128-tire/gd6lo"
   ],
   "date": "2026-12-24",
@@ -16728,9 +16831,11 @@
   "offer": "elder law services and a consultation button",
   "hours": "",
   "source": [
+   "https://reviews.birdeye.com/law-office-of-william-f-crowley-155667305369240",
+   "https://www.yellowpages.com/reading-ma/attorneys?page=2",
+   "https://www.avvo.com/attorneys/01867-ma-william-crowley-1432291.html",
    "https://www.superpages.com/reading-ma/bpp/crowley-william-504918780",
-   "https://www.yellowpages.com/reading-ma/family-law-attorneys",
-   "https://www.avvo.com/attorneys/01867-ma-william-crowley-1432291.html"
+   "https://www.yellowpages.com/reading-ma/family-law-attorneys"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -16788,8 +16893,8 @@
  {
   "id": "Rea-552",
   "name": "Latham Law Offices, Llc",
-  "open": "probably",
-  "why": "Own site up and directory listings agree on address and phone; no 2026-dated item seen",
+  "open": "yes",
+  "why": "Google review dated October 30, 2026, from a client's family, shown on their Birdeye page",
   "site": "old",
   "phone": "(781) 942-4400",
   "phone_ok": "site",
@@ -16803,6 +16908,10 @@
   "offer": "estate and real estate help, easy to read",
   "hours": "",
   "source": [
+   "https://reviews.birdeye.com/latham-law-offices-llc-164736309164841",
+   "https://trustanalytica.org/us/ma/reading/reviews/latham-law-offices-llc",
+   "https://startpage.mapquest.com/us/massachusetts/latham-law-offices-llc-113045",
+   "https://www.yellowpages.com/reading-ma/attorneys",
    "https://www.lathamlawoffices.com/",
    "https://www.yellowpages.com/reading-ma/latham-law-offices"
   ],
@@ -16960,10 +17069,10 @@
   "name": "Barbo Reupholstering Service",
   "open": "probably",
   "why": "Checkbook (17 ratings, newest seen 2017), BBB and Yellow Pages agree on address and phone; nothing against",
-  "site": "none",
+  "site": "page",
   "phone": "(781) 942-1818",
   "phone_ok": "listed",
-  "website": "",
+  "website": "http://barboreupholsteringservice.localsearch.com",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/162026073821154",
@@ -16973,8 +17082,10 @@
   "offer": "before and after photos of your upholstery",
   "hours": "",
   "source": [
+   "http://barboreupholsteringservice.localsearch.com",
    "https://www.checkbook.org/ma/reading/upholsterers/barbo-reupholstering-service/vq6cn",
-   "https://www.yellowpages.com/reading-ma/barbo-reupholstering"
+   "https://www.yellowpages.com/reading-ma/barbo-reupholstering",
+   "https://wwwww.bbb.org/us/ma/reading/category/upholstery-fabric"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -17171,9 +17282,11 @@
   "offer": "family law, mediation and a consultation button",
   "hours": "",
   "source": [
+   "https://reviews.birdeye.com/law-offices-of-susan-dematteo-169728908967253",
+   "https://www.avvo.com/attorneys/01867-ma-susan-dematteo-1325221.html",
+   "http://www.dematteofamilylaw.com",
    "https://www.superpages.com/reading-ma/bpp/susan-de-matteo-law-office-4328814",
    "https://www.yellowpages.com/reading-ma/attorneys",
-   "https://www.avvo.com/attorneys/01867-ma-susan-dematteo-1325221.html",
    "https://www.dematteofamilylaw.com"
   ],
   "date": "2026-12-24",
@@ -17254,58 +17367,62 @@
  {
   "id": "Sal-159",
   "name": "Ashley Preschool & Day Care",
-  "open": "probably",
-  "why": "Several directory listings agree; no dated 2026 proof",
+  "open": "yes",
+  "why": "State child care license active, last verified Oct 2, 2026 on ChildcareCenter",
   "site": "page",
   "phone": "(978) 744-2397",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
-  "stars": "",
-  "page": "",
-  "note": "Only directory pages found. Some show 'Closed', which looks like opening hours, so confirm it's operating.",
+  "stars": "3.7 (3)",
+  "page": "https://www.facebook.com/pages/Ashleys-Preschool-Daycare/74697896215",
+  "note": "Licensed for 51 children as Ashley's Preschool & Daycare, LLC. Three listings agree on the phone. The website link on their Yellow Pages entry is a Google form that is gone.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, and the link on your Yellow Pages listing goes to a missing page.",
+  "offer": "your programs, ages and a tour request",
   "hours": "",
   "source": [
+   "https://childcarecenter.us/provider_detail/ashleys-preschool-daycare-llc-salem-ma",
    "https://www.yellowpages.com/salem-ma/child-care",
+   "https://www.yellowpages.com/salem-ma/mip/ashley-preschool-day-care-22281472",
    "https://startpage.mapquest.com/us/massachusetts/ashley-preschool-day-care-262770987",
    "https://winnie.com/salem-ma/daycares"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-161",
   "name": "Highland Ave Auto Body",
   "open": "yes",
-  "why": "Yelp review dated 2026-04-14, shown on MapQuest",
+  "why": "Yelp review dated 2026-04-14, shown on MapQuest; also on Safety Insurance's list of registered body shops, September 2026",
   "site": "down",
   "phone": "(978) 745-8950",
   "phone_ok": "listed",
   "website": "https://highlandaveautobody.com/",
   "ask_for": "",
   "stars": "5.0 (19)",
-  "page": "https://www.facebook.com/1346115458853053",
-  "note": "Family-run collision repair with good reviews. The website listed for them no longer resolves.",
+  "page": "https://www.facebook.com/Highlandaveautobody",
+  "note": "Family-run collision repair, also listed as Highland Avenue Auto Body. MapQuest and Birdeye still link to the dead website, and the address is no longer registered to anybody. Facebook asked for a login.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "MapQuest sends people to highlandaveautobody.com for you, and that address doesn't open.",
+  "offer": "before and after photos of collision repairs",
   "hours": "",
   "source": [
    "https://startpage.mapquest.com/us/massachusetts/highland-ave-auto-body-138684",
    "https://reviews.birdeye.com/highland-avenue-auto-body-156049553377665",
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
+   "https://rdap.verisign.com/com/v1/domain/highlandaveautobody.com",
    "http://highlandaveautobody.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-163",
   "name": "CNC Autowerks",
   "open": "yes",
-  "why": "Yelp reviews dated Feb 2026, shown on MapQuest",
+  "why": "Yelp reviews dated 2026-02-03 and 2026-02-13, shown on MapQuest",
   "site": "page",
   "phone": "(978) 741-0511",
   "phone_ok": "listed",
@@ -17313,17 +17430,20 @@
   "ask_for": "",
   "stars": "5.0 (6)",
   "page": "",
-  "note": "Mercedes repair shop. Only directory pages, including the cnc-autowerks.hub.biz listing.",
+  "note": "Mercedes repair shop. MapQuest's website button opens a Hubbiz listing. Listings disagree about Saturday mornings. cncautowerks.com is only an ad page.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you. The website button on MapQuest just opens a Hubbiz listing.",
+  "offer": "a way to book Mercedes service",
   "hours": "",
   "source": [
    "https://startpage.mapquest.com/us/massachusetts/cnc-autowerks-26453717",
+   "https://cnc-autowerks.hub.biz/",
+   "https://www.superpages.com/salem-ma/bpp/cnc-autowerks-1955016",
+   "https://cncautowerks.com/",
    "https://www.superpages.com/01970/auto-repair-service"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-225",
@@ -17355,26 +17475,27 @@
   "name": "Creedon's Transmissions",
   "open": "yes",
   "why": "Yelp review dated 2026-07-20, shown on MapQuest",
-  "site": "page",
+  "site": "down",
   "phone": "(978) 744-0647",
   "phone_ok": "listed",
   "website": "https://www.creedonstransmissions.com/",
   "ask_for": "",
   "stars": "4.7 (61)",
   "page": "https://www.facebook.com/754037737973617",
-  "note": "Transmission shop. Their own domain no longer resolves; what is left is a one-page localsearch.com listing page.",
+  "note": "Family transmission shop since the 1920s. MapQuest and their claimed Birdeye profile still link to the dead website, and the address is no longer registered to anybody. A bare localsearch.com listing page is all that's left.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
-  "hours": "",
+  "wrong": "MapQuest sends people to creedonstransmissions.com for you, and that address doesn't open.",
+  "offer": "your rebuild warranty and free diagnostics",
+  "hours": "Mon to Fri 8 to 5",
   "source": [
    "https://startpage.mapquest.com/us/massachusetts/creedons-transmissions-139915",
+   "https://reviews.birdeye.com/creedons-transmissions-156072661081208",
    "https://creedonstransmissions.localsearch.com/",
    "https://www.yellowpages.com/salem-ma/mip/creedons-transmissions-10382438",
-   "https://reviews.birdeye.com/creedons-transmissions-156072661081208"
+   "https://rdap.verisign.com/com/v1/domain/creedonstransmissions.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-686",
@@ -17590,7 +17711,7 @@
   "id": "Sal-1198",
   "name": "781motorsports",
   "open": "yes",
-  "why": "Birdeye showed a Google review 2 weeks old when read 2026-12-24",
+  "why": "Birdeye showed a Google review 2 weeks old when opened 2026-12-24",
   "site": "page",
   "phone": "(781) 656-4097",
   "phone_ok": "listed",
@@ -17598,22 +17719,22 @@
   "ask_for": "",
   "stars": "5.0 (29)",
   "page": "https://www.facebook.com/278403455348478",
-  "note": "Auto repair with strong reviews and no website found. The Facebook page on record asked for a login, so it was not checked.",
+  "note": "Repairs and custom builds, with several fresh reviews. Birdeye says weekdays 9 to 1:30 only, so call in the morning. Phone seen on one listing. Facebook asked for a login.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only a Birdeye page with your reviews.",
+  "offer": "photos of your custom builds and repairs",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/781-motorsports-171586922793480"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-1213",
   "name": "Phantom Automotive",
-  "open": "probably",
-  "why": "Birdeye and a Diode Dynamics dealer listing agree; newest reviews seen are about 2 years old",
+  "open": "unsure",
+  "why": "Newest reviews are about 2 years old, and Knauto, another repair shop, is listed at the same Unit 1",
   "site": "page",
   "phone": "(781) 346-4305",
   "phone_ok": "listed",
@@ -17621,17 +17742,20 @@
   "ask_for": "",
   "stars": "4.6 (27)",
   "page": "https://www.facebook.com/322690564557895",
-  "note": "Auto repair and accessories shop at 4 Florence St Unit 1. Other shops are listed in the same building. The Facebook page on record asked for a login, so it was not checked.",
+  "note": "Repair and custom shop, if still there. Knauto, (978) 498-4694, is listed at the same unit with the same hours. No date shows who is there now. Facebook asked for a login.",
   "skip": "",
   "wrong": "",
   "offer": "",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/phantom-automotive-167007672681496",
+   "https://www.superpages.com/salem-ma/bpp/phantom-automotive-549576508",
+   "https://www.superpages.com/salem-ma/bpp/knauto-1624742",
+   "https://phantomautomotivema.localsearch.com/",
    "https://www.diodedynamics.com/find-a-dealer/phantom-automotive"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-1223",
@@ -17733,25 +17857,28 @@
   "id": "Sal-1338",
   "name": "Goddard Scuteri Delaney",
   "open": "probably",
-  "why": "Own website and directory listings; nothing dated 2026",
+  "why": "Own website is up with this address and phone; nothing dated 2026",
   "site": "old",
   "phone": "(978) 745-6200",
   "phone_ok": "site",
   "website": "https://www.gsd-law.com/",
-  "ask_for": "",
+  "ask_for": "Jeffrey Scuteri",
   "stars": "",
   "page": "",
-  "note": "Website is tiny on a phone (no mobile layout) and looks dated.",
+  "note": "Ask for Jeffrey Scuteri or Thomas Delaney. The whole desktop page shrinks to fit a phone, so the text is tiny. A directory lists hours as Mon to Fri 9 to 5.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "Your site is tiny on a phone, I had to zoom in to read it.",
+  "offer": "your case results and a call button",
   "hours": "",
   "source": [
    "https://www.gsd-law.com/",
+   "https://www.gsd-law.com/contact",
+   "https://www.gsd-law.com/attorney-profiles/jeffrey-t-scuteri",
+   "https://goddardscuteridelaney.localsearch.com/",
    "https://www.gsd-law.com/news-a-events"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-1420",
@@ -17827,7 +17954,7 @@
   "id": "Sal-1537",
   "name": "Perry & Perry",
   "open": "probably",
-  "why": "Several undated listings agree on 15 Front St",
+  "why": "Listings agree on 15 Front St and the phone, undated",
   "site": "page",
   "phone": "(978) 740-2880",
   "phone_ok": "listed",
@@ -17835,17 +17962,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "No website of its own, just directory pages such as perryperryattorneys.localsearch.com.",
+  "note": "Only a directory page, with two undated client reviews about divorce cases. It lists hours as Mon to Fri 9 to 5. perryandperrylaw.com is a firm in Utah, not them.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only a directory page on localsearch.com.",
+  "offer": "divorce help explained, with a call button",
   "hours": "",
   "source": [
+   "https://perryperryattorneys.localsearch.com/",
+   "https://www.perryandperrylaw.com/",
    "https://www.yellowpages.com/salem-ma/attorneys",
    "http://perryperryattorneys.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-1548",
@@ -17875,7 +18004,7 @@
   "id": "Sal-1551",
   "name": "Stephen Zolotas Attorney",
   "open": "probably",
-  "why": "Undated Avvo and Yellow Pages listings agree on 133 Washington St",
+  "why": "Two undated directory pages have this phone, but one says 133 Washington St, Salem and the other 215 Newbury St, Peabody",
   "site": "down",
   "phone": "(978) 744-5333",
   "phone_ok": "listed",
@@ -17883,18 +18012,22 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "zolotaslaw.com gives a security certificate error and the www address does not load.",
+  "note": "Same phone and website on both listings, so ask whether the office is in Salem or Peabody now. zolotaslaw.com has a certificate for another name, so phones warn people away; the www address doesn't exist.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I looked you up and zolotaslaw.com shows a security warning instead of your website.",
+  "offer": "a site that opens, with your practice areas",
   "hours": "",
   "source": [
+   "https://zolotaslaw.com/",
+   "https://zolotasstephen.localsearch.com/",
+   "https://stephenmzolotasattorneyatlaw.localsearch.com/",
+   "https://www.yellowpages.com/peabody-ma/mip/stephen-m-zolotas-attorney-at-law-577512748",
    "https://www.yellowpages.com/salem-ma/attorneys",
    "https://www.avvo.com/attorneys/01970-ma-stephen-zolotas-1933846.html",
    "https://zolotaslaw.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-1618",
@@ -18016,7 +18149,7 @@
   "id": "Sal-1739",
   "name": "It's Raining Pets",
   "open": "probably",
-  "why": "Listings agree; newest dated review seen is Oct 2024",
+  "why": "Listings agree on 3 Bridge St and the phone; newest dated review the first look saw is Oct 2024",
   "site": "page",
   "phone": "(978) 745-2358",
   "phone_ok": "listed",
@@ -18024,19 +18157,20 @@
   "ask_for": "",
   "stars": "4.9 (63)",
   "page": "",
-  "note": "No website of its own found, just directory pages such as itsrainingpets.localsearch.com.",
+  "note": "Pet boarding and kennel. Only a directory page, which lists hours as Mon to Thu 6:30 to 5, Fri 6:30 to 4.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I couldn't find a website for you, only a directory page on localsearch.com.",
+  "offer": "a button to book boarding",
   "hours": "",
   "source": [
+   "https://itsrainingpets.localsearch.com/",
    "https://www.checkbook.org/ma/salem/dog-groomers/it-s-raining-pets/5c9de",
    "https://www.yellowpages.com/salem-ma/kennels",
    "http://itsrainingpets.localsearch.com",
    "https://www.loc8nearme.com/massachusetts/salem/pet-facilities/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-1743",
@@ -18332,8 +18466,9 @@
   "offer": "a button to request an eye exam",
   "hours": "",
   "source": [
-   "https://reviews.birdeye.com/boston-vision-company-155768478155722",
+   "https://connect.medicalnewstoday.com/provider/david-mignault-1063576809",
    "https://providers.sharecare.com/find-a-doctor/group-profile/ma-massachusetts/saugus/boston-vision-x33xhg",
+   "https://reviews.birdeye.com/boston-vision-company-155768478155722",
    "https://www.bostonvision.com/our-locations/",
    "http://bostonvisionworks.com"
   ],
@@ -18369,8 +18504,8 @@
  {
   "id": "Sau-286",
   "name": "Saugus Dental Center",
-  "open": "probably",
-  "why": "Directories agree (one updated June 2025) and a review from October 2025; nothing dated 2026",
+  "open": "yes",
+  "why": "Birdeye shows a 5-star Google review dated November 17, 2026 and another review dated July 9, 2026",
   "site": "down",
   "phone": "(781) 233-1189",
   "phone_ok": "listed",
@@ -18594,8 +18729,8 @@
  {
   "id": "Sau-744",
   "name": "Ball Bros Adjustment Co.",
-  "open": "probably",
-  "why": "BBB listing and an older state adjuster license list agree; nothing dated 2026",
+  "open": "yes",
+  "why": "State list of licensed public insurance adjusters shows the license at this business as good through January 4, 2028. Seen in the search result; the state page itself refused to open.",
   "site": "none",
   "phone": "(781) 231-2380",
   "phone_ok": "listed",
@@ -18609,6 +18744,7 @@
   "offer": "how to get help with a claim",
   "hours": "",
   "source": [
+   "https://www.mass.gov/doc/licensed-public-insurance-adjusters-individualspdf/download",
    "https://www.bbb.org/us/ma/saugus/category/adjuster",
    "https://www.mass.gov/files/documents/2018/01/08/Licensed-Public-Insurance-Adjusters-Individuals.pdf"
   ],
@@ -18690,8 +18826,8 @@
  {
   "id": "Sau-857",
   "name": "Less Tax More Refund",
-  "open": "probably",
-  "why": "Listings agree; newest reviews seen are about 3 years old, nothing 2026",
+  "open": "unsure",
+  "why": "Their Birdeye page says temporarily closed. The newest review date there is March 2023 and their web page is dead, so nothing shows they are still working.",
   "site": "down",
   "phone": "(781) 417-0829",
   "phone_ok": "listed",
@@ -18701,8 +18837,8 @@
   "page": "https://www.facebook.com/110185191992950",
   "note": "Tax preparer. Their free Google web page now shows an error. No recent review found, so confirm they're still there.",
   "skip": "",
-  "wrong": "The free Google web page listed for you now just shows an error.",
-  "offer": "a button to book a tax appointment",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/less-tax-more-refund-170133207662839",
@@ -18788,8 +18924,8 @@
  {
   "id": "Sau-926",
   "name": "Casella Snow Plows",
-  "open": "probably",
-  "why": "Birdeye profile (4.1, 50) and a Fisher Plows dealer listing; no dated 2026 sign seen",
+  "open": "yes",
+  "why": "Customer review dated January 2026 on Loc8NearMe",
   "site": "page",
   "phone": "(781) 231-2224",
   "phone_ok": "listed",
@@ -18803,6 +18939,7 @@
   "offer": "plow sales and repair with a call button",
   "hours": "",
   "source": [
+   "https://www.loc8nearme.com/massachusetts/saugus/casella-snow-plows/4612152/",
    "https://reviews.birdeye.com/casella-snow-plows-156045694966075",
    "https://fisherplows.com/?p=1160539",
    "https://www.facebook.com/CasellaAutomotive"
@@ -18817,7 +18954,7 @@
   "why": "MapQuest and Superpages agree on the address; newest Yelp review seen is 2020",
   "site": "none",
   "phone": "(781) 953-7255",
-  "phone_ok": "listed",
+  "phone_ok": "site",
   "website": "",
   "ask_for": "",
   "stars": "4.0 (5)",
@@ -18828,6 +18965,7 @@
   "offer": "your own phone number and services",
   "hours": "",
   "source": [
+   "https://www.facebook.com/people/North-Shore-Plumbing-and-Heating/100061003823029/",
    "https://startpage.mapquest.com/us/massachusetts/north-shore-plumbing-heating-418174199",
    "https://northshoreplumbingandheating.com/",
    "https://superpages.com/saugus-ma/air-conditioning-contractors-systems"
@@ -18902,7 +19040,9 @@
   "offer": "a clear button for 24-hour emergency calls",
   "hours": "24-hour emergency service",
   "source": [
-   "http://www.aafireprotection.co/"
+   "http://www.aafireprotection.co/",
+   "https://prod.bbb.org/us/ma/saugus/category/fire-protection-contractor",
+   "https://www.zoominfo.com/c/aa-fire-protection/445695762"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -18925,6 +19065,7 @@
   "offer": "photos of your repairs and a call button",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://reviews.birdeye.com/northeast-autobody-146842150509416",
    "https://www.northeastautobodyllc.com/",
    "http://northeastautobodyllc.com/",
@@ -18951,7 +19092,9 @@
   "offer": "detail packages and a booking button",
   "hours": "",
   "source": [
+   "https://www.loc8nearme.com/massachusetts/saugus/super-kleen-auto-detailing/4382427/",
    "https://reviews.birdeye.com/super-kleen-auto-detailing-156057507217362",
+   "https://www.superpages.com/saugus-ma/automobile-detailing",
    "https://www.checkbook.org/ma/saugus/car-washes/ratings"
   ],
   "date": "2026-12-24",
@@ -19169,6 +19312,9 @@
   "offer": "what to do before surgery day",
   "hours": "",
   "source": [
+   "https://reviews.birdeye.com/north-shore-cataract-laser-169804761770136",
+   "https://startpage.mapquest.com/us/massachusetts/north-shore-cataract-laser-center-372696670",
+   "https://carelistings.com/surgical-centers/stoneham-ma/north-shore-cataract-and-laser-center/5ace885e93efd2372f982677",
    "https://doctor.webmd.com/practice/north-shore-cataractlaser-center-a7fe8ac7-4703-e211-a42b-001f29e3eb44",
    "https://startpage.mapquest.com/us/massachusetts/north-shore-cataract-and-laser-542780615",
    "https://www.shethhorsleyeyecenter.com/"
@@ -19194,6 +19340,8 @@
   "offer": "a new patient request form",
   "hours": "",
   "source": [
+   "https://www.yellowpages.com/stoneham-ma/dentists",
+   "https://practicefinder.newpatientsinc.com/dental/globo-dental-pllc-stoneham-ma/",
    "https://local.newpatientsinc.com/dental/globo-dental-pllc-stoneham-ma",
    "http://globo.dental",
    "https://globodental.com/"
@@ -19346,6 +19494,9 @@
   "source": [
    "https://www.superpages.com/stoneham-ma/bpp/ima-construction-corp-543118893",
    "https://reviews.birdeye.com/ima-construction-corp-164676255012000",
+   "https://www.buildzoom.com/contractor/ima-construction-corp-ma",
+   "https://angi.com/companylist/us/ma/stoneham/ima-construction-corp-reviews-8928084.htm",
+   "http://www.imaroofing.net",
    "https://www.imaroofing.net"
   ],
   "date": "2026-12-24",
@@ -19418,9 +19569,11 @@
   "offer": "surgeons, procedures and how to book",
   "hours": "",
   "source": [
+   "https://connect.medicalnewstoday.com/provider/dr-ronald-nath-1316916489",
+   "https://disabilityinfo.org/physicians/commonwealth-surgical-asc",
+   "https://startpage.mapquest.com/us/massachusetts/commonwealth-surgical-assoc-pc-271245364",
    "http://www.commonwealthsurgical.com/",
-   "https://doctor.webmd.com/practice/commonwealth-surgical-associates-280f860e-5996-41a1-b4b1-e854bf47cf60",
-   "https://startpage.mapquest.com/us/massachusetts/commonwealth-surgical-assoc-pc-271245364"
+   "https://doctor.webmd.com/practice/commonwealth-surgical-associates-280f860e-5996-41a1-b4b1-e854bf47cf60"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -19563,8 +19716,10 @@
   "offer": "photos of your kitchens and baths",
   "hours": "",
   "source": [
-   "https://doucetremodeling.com/",
    "https://www.houzz.com/pro/doucetdesigns/doucet-remodeling-design",
+   "https://bbb.org/us/ma/stoneham/category/kitchen-remodel",
+   "https://bbb.org/us/ma/stoneham/category/bathroom-remodel",
+   "https://doucetremodeling.com/",
    "https://www.pr.com/press-release/210399"
   ],
   "date": "2026-12-24",
@@ -19779,6 +19934,7 @@
   "hours": "",
   "source": [
    "https://www.careconnectservices.com/",
+   "https://portal.prod.caregivers.com/local/care-connect-services-inc-of-stoneham-ma-stoneham-in-home-care-ma",
    "https://npifinder.com/1497491286/careconnect-services",
    "https://www.agingcare.com/local/care-connect-services-inc-of-stoneham-ma-stoneham-in-home-care-ma"
   ],
@@ -20178,23 +20334,24 @@
  {
   "id": "Wak-21",
   "name": "New Beginnings Laser Tattoo Removal",
-  "open": "probably",
-  "why": "Yelp review shown on MapQuest as 2 months old; a MapQuest listing elsewhere says Closed",
+  "open": "yes",
+  "why": "Two Yelp reviews on the MapQuest listing, dated September 29, 2026 and February 24, 2026",
   "site": "down",
-  "phone": "(857) 445-3203",
+  "phone": "(339) 999-1200",
   "phone_ok": "listed",
   "website": "http://www.nblasertattooremoval1.com/",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/people/New-beginnings-laser-tattoo-removal/100057496597628/",
-  "note": "Web address does not exist. Also listed as First Class Tattoo Removal, (339) 999-1200. Ask if still open.",
+  "note": "Now goes by First Class Tattoo Removal Service, same address, 607 North Ave. Web address does not exist. Also listed as First Class Tattoo Removal, (339) 999-1200. Ask if still open.",
   "skip": "",
-  "wrong": "Your web address, nblasertattooremoval1.com, doesn't load.",
+  "wrong": "Neither web address listed for you opens, newbeginningslasertattooremoval.com or nblasertattooremoval1.com.",
   "offer": "before and after photos, call button",
   "hours": "",
   "source": [
    "https://startpage.mapquest.com/us/massachusetts/new-beginnings-laser-tattoo-removal-387530279",
    "https://www.fresha.com/lvp/first-class-tattoo-removal-north-avenue-wakefield-loD9qw",
+   "http://newbeginningslasertattooremoval.com/",
    "https://www.facebook.com/people/New-beginnings-laser-tattoo-removal/100057496597628/"
   ],
   "date": "2026-12-24",
@@ -20352,21 +20509,23 @@
   "name": "Stylish Ten",
   "open": "probably",
   "why": "Yellow Pages and Atly listings at 405 Lowell St; no 2026-dated item seen",
-  "site": "none",
+  "site": "page",
   "phone": "(781) 246-9901",
   "phone_ok": "listed",
-  "website": "",
+  "website": "https://stylishincma.localsearch.com/",
   "ask_for": "",
   "stars": "",
   "page": "",
   "note": "Ask first if they're open. stylishten.com is a New York salon, not this one.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only listing pages.",
+  "wrong": "I couldn't find a website of your own, only a small listing page on localsearch.com under the name Stylish Inc.",
   "offer": "nail service menu with prices",
   "hours": "",
   "source": [
-   "https://www.yellowpages.com/wakefield-ma/nail-salons",
+   "https://www.yellowpages.com/wakefield-ma/mip/stylish-inc-504553124",
+   "https://stylishincma.localsearch.com/",
    "https://www.atly.com/location/StylishTen",
+   "https://www.yellowpages.com/wakefield-ma/nail-salons",
    "https://www.stylishten.com/"
   ],
   "date": "2026-12-24",
@@ -20391,6 +20550,7 @@
   "hours": "10-5:30",
   "source": [
    "https://christinagange1.glossgenius.com/",
+   "https://www.beautynailhairsalons.com/US/Wakefield/247724471754112/Skin-Deep-Beauty-Bar",
    "https://www.instagram.com/christinagange/"
   ],
   "date": "2026-12-24",
@@ -20414,8 +20574,10 @@
   "offer": "a big tap-to-call button for a tow",
   "hours": "",
   "source": [
-   "https://www.howestowing.com",
+   "https://www.loc8nearme.com/massachusetts/wakefield/howes-towing/5671324/",
    "https://www.superpages.com/nationwide/bpp/phil-howes-towing-9837764",
+   "http://howestowing.com",
+   "https://www.howestowing.com",
    "https://howestowingservice.localsearch.com/"
   ],
   "date": "2026-12-24",
@@ -20428,7 +20590,7 @@
   "why": "Verified Vagaro review Aug 2025 and listings agree; nothing from 2026 seen",
   "site": "page",
   "phone": "(781) 224-2468",
-  "phone_ok": "listed",
+  "phone_ok": "site",
   "website": "",
   "ask_for": "",
   "stars": "5.0 (13)",
@@ -20439,10 +20601,11 @@
   "offer": "your services and a book button",
   "hours": "",
   "source": [
+   "https://www.vagaro.com/salon941",
    "https://www.vagaro.com/salon941/reviews",
+   "https://startpage.mapquest.com/us/massachusetts/salon-941-270463653",
    "https://salon941.localsearch.com/",
-   "https://www.superpages.com/wakefield-ma/beauty-salons",
-   "https://startpage.mapquest.com/us/massachusetts/salon-941-270463653"
+   "https://www.superpages.com/wakefield-ma/beauty-salons"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -20450,11 +20613,11 @@
  {
   "id": "Wak-40",
   "name": "All Things Beauty",
-  "open": "probably",
-  "why": "Live Vagaro booking page with current offers, and listings agree; review dates would not load",
+  "open": "yes",
+  "why": "Customer reviews on their own Vagaro page dated December 17 and December 7, 2026",
   "site": "page",
   "phone": "(781) 277-1329",
-  "phone_ok": "listed",
+  "phone_ok": "site",
   "website": "",
   "ask_for": "Brooke Johnson",
   "stars": "5.0 (83)",
@@ -20465,6 +20628,7 @@
   "offer": "your facial, lash and waxing menu",
   "hours": "12-7 (Christmas Eve, check)",
   "source": [
+   "https://www.vagaro.com/allthingsbeautybybrooke/reviews",
    "https://www.vagaro.com/allthingsbeautybybrooke",
    "https://www.fresha.com/lp/en/bt/spas/in/us-boston/wakefield"
   ],
@@ -20489,6 +20653,8 @@
   "offer": "hours, prices and phone number",
   "hours": "",
   "source": [
+   "https://www.fresha.com/lvp/daniels-barber-shop-water-street-wakefield-MVG9lJ",
+   "https://barbershopsusa.pages.dev/ma/wakefield/daniel-s-barber-shop/",
    "https://www.fresha.com/lp/en/tt/men%27s-haircuts/in/us-boston/wakefield"
   ],
   "date": "2026-12-24",
@@ -20540,7 +20706,8 @@
    "http://www.cssarchitects.com/",
    "http://www.cssarchitects.com/contact.html",
    "http://www.cssarchitects.com/Team.html",
-   "https://startpage.mapquest.com/us/massachusetts/css-architects-inc-304389351"
+   "https://startpage.mapquest.com/us/massachusetts/css-architects-inc-304389351",
+   "https://www.yellowpages.com/wakefield-ma/architects"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -20564,6 +20731,7 @@
   "hours": "",
   "source": [
    "https://www.singerandsinger.com/",
+   "https://reviews.birdeye.com/singer-singer-pc-166850525749188",
    "https://www.avvo.com/attorneys/01880-ma-steven-singer-1348829.html",
    "https://www.martindale.com/general-practice-lawyers/wakefield/massachusetts/"
   ],
@@ -20589,6 +20757,8 @@
   "hours": "",
   "source": [
    "https://www.yellowpages.com/wakefield-ma/insurance",
+   "http://josephpintoinsuranceagency.localsearch.com",
+   "https://bbb.org/us/ma/wakefield/category/insurance-agency",
    "https://bbb.org/us/ma/wakefield/category/insurance-agent"
   ],
   "date": "2026-12-24",
@@ -20693,8 +20863,8 @@
  {
   "id": "Wak-113",
   "name": "Golden Nails Design",
-  "open": "probably",
-  "why": "Listings agree and their website carries their number",
+  "open": "yes",
+  "why": "Their own website was last changed August 29, 2026, says its page list; its web address was registered May 23, 2026",
   "site": "old",
   "phone": "(781) 224-9611",
   "phone_ok": "site",
@@ -20708,11 +20878,14 @@
   "offer": "your real address, hours and services",
   "hours": "9:30-7 (Christmas Eve, check)",
   "source": [
+   "https://goldennailswakefield.wordpress.com/",
+   "https://goldennailswakefield.wordpress.com/sitemap.xml",
+   "https://goldennailswakefield.wordpress.com/contact/",
+   "https://www.fresha.com/lvp/golden-nails-design-inc-main-street-wakefield-1YzzjQ",
    "https://www.goldennailswakefield.com/",
    "https://www.goldennailswakefield.com/about/",
    "https://www.goldennailswakefield.com/gallery/",
-   "https://www.fresha.com/lp/en/bt/nail-salons/in/us-boston/wakefield",
-   "https://www.superpages.com/wakefield-ma/nail-salons"
+   "https://www.fresha.com/lp/en/bt/nail-salons/in/us-boston/wakefield"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -20735,6 +20908,9 @@
   "offer": "your new Princess St address and hours",
   "hours": "",
   "source": [
+   "https://www.fresha.com/lvp/main-street-barbers-princess-street-wakefield-k98J1z",
+   "https://www.yellowpages.com/wakefield-ma/mip/main-st-barbers-526567608",
+   "https://www.yellowpages.com/wakefield-ma/barbers",
    "http://www.mainstreetbarberswakefield.com",
    "https://www.fresha.com/lp/en/tt/men%27s-haircuts/in/us-boston/wakefield",
    "https://www.yellowpages.com/stoneham-ma/barbers"
@@ -20760,6 +20936,7 @@
   "offer": "before-and-after photos of your body work",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "https://startpage.mapquest.com/us/massachusetts/gigliotti-auto-115982",
    "https://reviews.birdeye.com/gigliotti-auto-body-masciari-inc-156049551348700",
    "https://www.superpages.com/wakefield-ma/auto-body-shops",
@@ -20837,7 +21014,11 @@
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/skin-glow-esthetics-169825232529993",
-   "https://www.fresha.com/lvp/skin-glow-esthetics-lowell-street-wakefield-58zRX8"
+   "https://reviews.birdeye.com/d/spas/wakefield-ma",
+   "https://reviews.birdeye.com/infinite-beauty-med-spa-169813241069818",
+   "https://www.fresha.com/lvp/skin-glow-esthetics-lowell-street-wakefield-58zRX8",
+   "https://www.fresha.com/lp/en/bt/spas/in/us-boston/wakefield",
+   "https://www.atly.com/location/SkinGlowEsthetics1"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -20941,8 +21122,8 @@
  {
   "id": "Wak-156",
   "name": "1st Class Auto Body",
-  "open": "probably",
-  "why": "Superpages and Birdeye agree; no 2026-dated proof seen",
+  "open": "yes",
+  "why": "On an insurer's September 2026 list of auto body shops registered with the state",
   "site": "uc",
   "phone": "(781) 245-0897",
   "phone_ok": "listed",
@@ -20952,12 +21133,15 @@
   "page": "https://www.facebook.com/424200464317085",
   "note": "1stclassautobody.com only says future home, under construction. Superpages also lists a 1st Class Auto Body at 200 Water St, (781) 245-5779; not checked.",
   "skip": "",
-  "wrong": "Your web address, 1stclassautobody.com, still says under construction.",
+  "wrong": "Your web address, 1stclassautobody.com, says under construction on a computer and \"Site not found\" on a phone.",
   "offer": "repair photos, rentals and an estimate button",
   "hours": "",
   "source": [
-   "http://1stclassautobody.com/",
+   "https://www.loc8nearme.com/massachusetts/wakefield/1st-class-auto-body/5146082/",
+   "https://www.plymouthrock.com/pdf/repair-shops/ma/Middlesex.pdf",
    "https://reviews.birdeye.com/1st-class-auto-body-156049549083607",
+   "http://1stclassautobody.com/",
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "https://www.superpages.com/wakefield-ma/auto-body-shops"
   ],
   "date": "2026-12-24",
@@ -20966,8 +21150,8 @@
  {
   "id": "Wak-159",
   "name": "Laura’s Hair Dreams",
-  "open": "probably",
-  "why": "Live Vagaro page with phone, address and hours; no 2026-dated item seen today",
+  "open": "yes",
+  "why": "Customer review on their Vagaro page dated April 9, 2026",
   "site": "page",
   "phone": "(253) 951-0231",
   "phone_ok": "site",
@@ -20981,6 +21165,8 @@
   "offer": "color and extension photos, text to book",
   "hours": "11-8",
   "source": [
+   "https://www.vagaro.com/laurashairdreams/reviews",
+   "https://www.vagaro.com/laurashairdreams/gallery",
    "https://mysite.vagaro.com/laurashairdreams"
   ],
   "date": "2026-12-24",
@@ -21085,8 +21271,8 @@
  {
   "id": "Wak-178",
   "name": "Depot Square Barber",
-  "open": "probably",
-  "why": "Listings agree (BarberUSA, Birdeye, Yellow Pages); newest review seen there is about a year old",
+  "open": "yes",
+  "why": "Yelp review dated March 28, 2026 on MapQuest",
   "site": "page",
   "phone": "(781) 246-0006",
   "phone_ok": "listed",
@@ -21100,7 +21286,9 @@
   "offer": "your barbers, prices and hours",
   "hours": "",
   "source": [
+   "https://startpage.mapquest.com/us/massachusetts/depot-square-barber-styling-115670",
    "https://reviews.birdeye.com/depot-square-barber-shop-170254067998344",
+   "https://www.yellowpages.com/wakefield-ma/barbers",
    "https://barbershopsusa.pages.dev/ma/wakefield/depot-square-barber-shop/",
    "https://www.yellowpages.com/stoneham-ma/barbers"
   ],
@@ -21110,8 +21298,8 @@
  {
   "id": "Wak-182",
   "name": "P & L Automotive Collision Repair Experts",
-  "open": "probably",
-  "why": "Listings agree; newest review seen is about a year old",
+  "open": "yes",
+  "why": "On an insurer's September 2026 list of auto body shops registered with the state",
   "site": "down",
   "phone": "(781) 224-4320",
   "phone_ok": "listed",
@@ -21126,6 +21314,10 @@
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/p-l-automotive-collision-repair-experts-156049554364423",
+   "https://www.loc8nearme.com/massachusetts/wakefield/p-and-l-automotive-collision-repair-experts/5358197/",
+   "https://www.plymouthrock.com/pdf/repair-shops/ma/Middlesex.pdf",
+   "https://startpage.mapquest.com/us/massachusetts/pl-automotive-116380",
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "https://www.superpages.com/wakefield-ma/auto-body-shops",
    "https://startpage.mapquest.com/us/massachusetts/pl-automotive-collision-experts-116380"
   ],
@@ -21135,8 +21327,8 @@
  {
   "id": "Wak-183",
   "name": "Stylin Line Auto Body",
-  "open": "probably",
-  "why": "Yellow Pages, Superpages and Birdeye agree; no 2026-dated proof",
+  "open": "yes",
+  "why": "Customer review dated January 2026 on Loc8NearMe",
   "site": "down",
   "phone": "(781) 245-2244",
   "phone_ok": "listed",
@@ -21150,9 +21342,12 @@
   "offer": "collision photos and an estimate button",
   "hours": "",
   "source": [
+   "https://www.loc8nearme.com/massachusetts/wakefield/stylin-line-auto-body/7753918/",
+   "https://reviews.birdeye.com/stylin-line-auto-body-156052132297494",
+   "https://www.plymouthrock.com/pdf/repair-shops/ma/Middlesex.pdf",
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "http://stylinline.com",
    "https://stylinlineautobody.localsearch.com/",
-   "https://reviews.birdeye.com/stylin-line-auto-body-156052132297494",
    "https://www.superpages.com/wakefield-ma/auto-body-shops"
   ],
   "date": "2026-12-24",
@@ -21201,9 +21396,10 @@
   "offer": "what you fix, with tap to call",
   "hours": "",
   "source": [
+   "https://www.loc8nearme.com/massachusetts/wakefield/newcombs-auto-repair/4618415/",
    "https://reviews.birdeye.com/newcombs-auto-repair-156045884828251",
-   "https://www.superpages.com/wakefield-ma/auto-repair-service",
-   "https://startpage.mapquest.com/us/massachusetts/newcombs-auto-repair-116208"
+   "https://startpage.mapquest.com/us/massachusetts/newcombs-auto-repair-116208",
+   "https://www.superpages.com/wakefield-ma/auto-repair-service"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -21346,6 +21542,7 @@
   "offer": "before-and-after photos of your cars",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "https://reviews.birdeye.com/am-detail-inc-166921069514848",
    "https://www.yellowpages.com/search?search_terms=am+detail&geo_location_terms=Wakefield%2C+MA"
   ],
@@ -21527,22 +21724,24 @@
  {
   "id": "Wak-344",
   "name": "J Daniel Silverman Law Office",
-  "open": "probably",
-  "why": "First look saw the license active on Avvo; a directory still lists the office and phone; nothing clearly dated 2026",
-  "site": "none",
+  "open": "yes",
+  "why": "Google reviews dated May 3 and July 2, 2026, shown on their Birdeye page",
+  "site": "ask",
   "phone": "(781) 245-9019",
   "phone_ok": "listed",
-  "website": "",
+  "website": "http://www.dansilvermanlaw.com",
   "ask_for": "",
   "stars": "",
   "page": "",
   "note": "Solo lawyer, listed as Jan Daniel (J. Daniel) Silverman. Ask if the office is still taking clients.",
   "skip": "",
-  "wrong": "I couldn't find a website for your office, only directory listings.",
-  "offer": "your practice areas and a call button",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
+   "https://reviews.birdeye.com/law-offices-of-j-daniel-silverman-365596256",
    "https://trustanalytica.org/us/ma/wakefield/reviews/j-daniel-silverman-law-office-silverman-j-daniel",
+   "http://www.dansilvermanlaw.com",
    "https://www.avvo.com/attorneys/01880-ma-jan-silverman-1336417.html",
    "https://beforeattorney.pages.dev/civil-litigation-lawyer/massachusetts/wakefield"
   ],
@@ -21893,8 +22092,8 @@
  {
   "id": "Wak-436",
   "name": "Eurosport Performance",
-  "open": "probably",
-  "why": "Yellow Pages lists it at this address and number; no dated proof seen",
+  "open": "yes",
+  "why": "Google review shown on Birdeye, dated Dec 11, 2026, and more from Dec 1 and Nov 9; Loc8NearMe shows one from October 2026",
   "site": "down",
   "phone": "(339) 219-6393",
   "phone_ok": "listed",
@@ -21908,6 +22107,9 @@
   "offer": "the makes you work on, call button",
   "hours": "",
   "source": [
+   "https://reviews.birdeye.com/eurosport-performance-167698573364439",
+   "https://www.loc8nearme.com/massachusetts/wakefield/eurosport-performance-inc/5146087/",
+   "http://www.eurosport-performance.com/",
    "http://eurosport-performance.com",
    "https://www.eurosportperformance.com/",
    "https://www.yellowpages.com/search?geo_location_terms=Wakefield%2C+MA&search_terms=eurosport+performance"
@@ -22352,6 +22554,7 @@
   "source": [
    "https://reviews.birdeye.com/classic-hair-design-170222310072596",
    "https://www.superpages.com/wakefield-ma/beauty-salons",
+   "http://theclassichairdesign.biz",
    "http://www.theclassichairdesign.biz/"
   ],
   "date": "2026-12-24",
@@ -22375,10 +22578,11 @@
   "offer": "your services, prices and hours",
   "hours": "",
   "source": [
-   "https://www.fresha.com/lp/en/bt/nail-salons/in/us-boston/wakefield",
    "https://www.checkbook.org/ma/wakefield/salons/lovely-nails/082f7",
-   "https://lovelynails472632490.localsearch.com/",
-   "https://www.superpages.com/wakefield-ma/nail-salons"
+   "https://www.fresha.com/lvp/lovely-nails-main-street-wakefield-gWwDay",
+   "https://www.superpages.com/wakefield-ma/nail-salons",
+   "https://www.fresha.com/lp/en/bt/nail-salons/in/us-boston/wakefield",
+   "https://lovelynails472632490.localsearch.com/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -22402,6 +22606,8 @@
   "hours": "",
   "source": [
    "https://www.fresha.com/lvp/leones-barber-shop-main-street-wakefield-W4jMDx",
+   "https://www.atly.com/location/Leones-Barber-Shop",
+   "https://www.yellowpages.com/wakefield-ma/barbers",
    "https://www.yellowpages.com/stoneham-ma/barbers",
    "https://www.leonesbarbershop.com/"
   ],
@@ -22708,8 +22914,8 @@
  {
   "id": "Wob-353",
   "name": "MyGlass Co. - Woburn Glass Company",
-  "open": "probably",
-  "why": "MapQuest (review about 6 months old) and Checkbook agree on address and phone",
+  "open": "yes",
+  "why": "Yelp review dated June 2, 2026 on MapQuest; Loc8NearMe shows reviews from April, May and June 2026",
   "site": "down",
   "phone": "(781) 935-0022",
   "phone_ok": "listed",
@@ -22723,8 +22929,10 @@
   "offer": "glass services and a photo quote button",
   "hours": "",
   "source": [
-   "http://woburnglass.com/",
    "https://startpage.mapquest.com/us/massachusetts/woburn-glass-company-90747",
+   "https://www.loc8nearme.com/massachusetts/woburn/woburn-glass-company/5491739/",
+   "http://woburnglass.com/",
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "https://www.checkbook.org/ma/woburn/auto-glass-repair/woburn-glass/3b331"
   ],
   "date": "2026-12-24",
@@ -22895,6 +23103,7 @@
   "offer": "",
   "hours": "",
   "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
    "https://www.hynescollision.com/",
    "https://www.hynescollision.com/about-woburn",
    "https://find.mapfreinsurance.com/repair-shops/ma/woburn/293-salem-st/"
@@ -23209,7 +23418,10 @@
   "offer": "your lawyers, practice areas and directions",
   "hours": "",
   "source": [
+   "https://reviews.birdeye.com/lawton-lawton-attys-145643252890044",
    "https://trustanalytica.org/us/ma/woburn/reviews/lawton-lawton",
+   "https://www.yellowpages.com/woburn-ma/attorneys?page=2",
+   "https://www.lawtonrealestateinc.com/",
    "https://www.avvo.com/attorneys/01801-ma-thomas-lawton-1356637.html",
    "https://www.lawtonandlawton.com"
   ],
@@ -23234,9 +23446,11 @@
   "offer": "a new patient form and appointment request",
   "hours": "",
   "source": [
-   "https://agapedentist.com",
+   "https://www.patientconnect365.com/Dentists/Massachusetts/Woburn/01801/Agape_Dentist",
    "https://local.demandforce.com/b/agapedentist",
-   "https://reviews.birdeye.com/agape-dentist-148228479561648"
+   "https://reviews.birdeye.com/agape-dentist-148228479561648",
+   "https://www.agapedentist.com/",
+   "https://agapedentist.com"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -23306,11 +23520,12 @@
   "offer": "photos of your millwork",
   "hours": "",
   "source": [
-   "https://www.yellowpages.com/woburn-ma/mip/windham-wood-9487248",
    "https://windhamwood.localsearch.com/",
-   "http://windhamwood.localsearch.com",
    "https://www.thebluebook.com/iProView/793748/windham-wood-interiors-corp/subcontractors/",
-   "https://levelset.com/subcontractors/massachusetts/woburn/wood-plastic-and-carpentry/windham-wood-interiors"
+   "https://levelset.com/subcontractors/massachusetts/woburn/wood-plastic-and-carpentry/windham-wood-interiors",
+   "https://www.yellowpages.com/burlington-ma/millwork",
+   "https://www.yellowpages.com/woburn-ma/mip/windham-wood-9487248",
+   "http://windhamwood.localsearch.com"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -23698,7 +23913,8 @@
   "hours": "",
   "source": [
    "https://www.checkbook.org/ma/woburn/plumbers/a-j-black/lb440",
-   "https://angi.com/companylist/us/ma/woburn/a-j-black-inc-reviews-103468.htm"
+   "https://angi.com/companylist/us/ma/woburn/a-j-black-inc-reviews-103468.htm",
+   "https://checkbook.org/ma/woburn/plumbers/richard-l-black-plumbing/ov1s0"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -23769,8 +23985,10 @@
   "offer": "massage prices and a button to book",
   "hours": "Thu 9:30am-8:30pm (MassageBook)",
   "source": [
-   "http://www.zen-therapy.com/",
    "https://www.massagebook.com/therapists/ZenMuscularTherapyWellnessCenter",
+   "https://www.massagebook.com/therapists/ZenMuscularTherapyWellnessCenter/reviews",
+   "https://themassagesource.com/practice/zen-muscular-therapy-wellness-woburn-ma-01801--1310",
+   "http://www.zen-therapy.com/",
    "https://www.checkbook.org/ma/woburn/massage-therapists/zen-muscular-therapy/t53hd"
   ],
   "date": "2026-12-24",
@@ -23819,7 +24037,8 @@
   "hours": "",
   "source": [
    "https://www.aplaceformom.com/community/tidd-home-inc-77661",
-   "https://seniors.fyi/assisted-living/massachusetts/woburn/tidd-home-inc-38839"
+   "https://seniors.fyi/assisted-living/massachusetts/woburn/tidd-home-inc-38839",
+   "https://astro-search.pages.dev/nursing-homes/tidd-home-inc-38839"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -23965,8 +24184,9 @@
   "offer": "practice areas and a call button",
   "hours": "",
   "source": [
-   "https://larosatolandlaw.com",
+   "https://reviews.birdeye.com/toland-peter-t-atty-167072384476815",
    "https://startpage.mapquest.com/us/massachusetts/larosa-toland-law-offices-276644439",
+   "https://larosatolandlaw.com",
    "https://lawyers.oyez.org/lawyer/lillian-j-larosa-1499577"
   ],
   "date": "2026-12-24",
@@ -24410,8 +24630,8 @@
  {
   "id": "Wob-1800",
   "name": "George's Auto Body",
-  "open": "probably",
-  "why": "Birdeye (99 reviews) and insurer list agree on 19C Jefferson Ave; no dated item seen",
+  "open": "yes",
+  "why": "Customer review dated July 2026 on Loc8NearMe, and one from February 2026",
   "site": "none",
   "phone": "(781) 933-8544",
   "phone_ok": "listed",
@@ -24425,8 +24645,11 @@
   "offer": "photos of your work and estimate requests",
   "hours": "",
   "source": [
-   "https://reviews.birdeye.com/d/body-shops/woburn-ma/",
+   "https://www.loc8nearme.com/massachusetts/woburn/georges-auto-body/5140502/",
+   "https://reviews.birdeye.com/georges-auto-body-156049553498876",
    "https://www.plymouthrock.com/pdf/repair-shops/ma/Middlesex.pdf",
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/middlesex.pdf",
+   "https://reviews.birdeye.com/d/body-shops/woburn-ma/",
    "https://naicslist.com/company-profile/georges-auto-body-of-woburn-inc-woburn-ma-01801"
   ],
   "date": "2026-12-24",
@@ -24474,8 +24697,9 @@
   "hours": "",
   "source": [
    "https://www.checkbook.org/ma/woburn/home-contractors/north-shore-residential-development/g7wbh",
-   "https://www.bbb.org/us/ma/woburn/profile/general-contractor/north-shore-residential-development-inc-0021-73850",
-   "https://naicslist.com/company-profile/north-shore-residential-development-inc-woburn-ma-01801"
+   "https://naicslist.com/company-profile/north-shore-residential-development-inc-woburn-ma-01801",
+   "https://bbb.org/us/ma/woburn/category/real-estate-development",
+   "https://www.bbb.org/us/ma/woburn/profile/general-contractor/north-shore-residential-development-inc-0021-73850"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -24835,10 +25059,10 @@
   "offer": "office hours and a new patient form",
   "hours": "",
   "source": [
+   "https://startpage.mapquest.com/us/massachusetts/joseph-ditullio-dmd-91547",
    "https://practicefinder.newpatientsinc.com/dental/dr-joseph-ditullio-dmd-woburn-ma/",
    "https://www.mapquest.com/us/massachusetts/joseph-ditullio-dmd-91547",
-   "http://drjoeditulliodmd.com",
-   "https://startpage.mapquest.com/us/massachusetts/joseph-ditullio-dmd-91547"
+   "http://drjoeditulliodmd.com"
   ],
   "date": "2026-12-24",
   "looks": 2
