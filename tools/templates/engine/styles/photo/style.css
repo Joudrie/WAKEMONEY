@@ -1,4 +1,4 @@
-/* Photo: pictures edge to edge, 4px mortar, flat fact tiles between them, names cut out of the photos. */
+/* Photo: pictures edge to edge, flat fact tiles between them, names cut out of the photos */
 :root{--g:4px;--pad:18px;--h1:clamp(3rem,14vw,6rem);--h2:clamp(2.5rem,10.5vw,5rem);--max:1360px;--sp:44px;--out:calc(var(--pad)*-1)}
 @media(min-width:900px){:root{--pad:32px;--sp:88px}}
 .m-big,.g-pics,.big .shut{background:var(--main)}
@@ -48,13 +48,14 @@ h3{font-size:clamp(1.9rem,7.5vw,3rem)}
 .l-top.pale{padding:4px 8px}
 .m-big{height:clamp(250px,calc(100svh - var(--rest) - var(--top,0px)),66svh);flex-direction:column;justify-content:end}
 .m-big>.m-motif,.m-big>.m-pic,.has-piece .piece{position:absolute;inset:0}
-.has-piece .piece{bottom:var(--nh);height:auto}
+.has-piece .piece{bottom:var(--nh);width:auto;height:auto}
 .m-pic{padding:0;cursor:zoom-in;width:100%;height:100%;overflow:hidden}
 div.m-pic{cursor:auto}
 .m-pic img,.g-pics img,.v-pic img,.with img{width:100%;height:100%}
 .m-pic:focus-visible,.shot button:focus-visible{outline-offset:-6px;outline-color:#fff}
 .m-big.has-piece{max-height:calc(250px + var(--nh))}
 .has-piece .cut{font-size:calc(var(--p)*.8)}
+.piece.small{right:0;top:60px;bottom:auto;width:112px;background:var(--light);box-shadow:0 0 0 var(--g) var(--bg)}
 .m-say{padding:8px var(--pad) 10px;line-height:1.32;max-width:36rem}
 .tile-f{flex-direction:column;gap:6px;min-height:106px;padding:12px 14px 11px var(--pad);text-decoration:none}
 .t-hours b{font-size:1.45rem;line-height:1;text-wrap:balance}
@@ -63,7 +64,6 @@ div.m-pic{cursor:auto}
 .t-row{gap:8px;font-weight:500}
 .t-all{align-items:center;gap:8px}
 .t-list .t-all,.t-hours>.ic,.t-days span,.nob .m-b,.now .dot,.towns li::after,.with>figure{display:none}
-.t-find b{line-height:1.1}
 .t-act{min-height:50px;flex-direction:row-reverse;align-items:center;padding:6px 14px}
 .m-b,.m-c{height:66vw;order:2;background:var(--second)}
 .nob .m-c{margin:0;height:80px}
@@ -82,6 +82,7 @@ div.m-pic{cursor:auto}
 .part:is(.p-list,.p-people,.p-photos,.p-homes,.p-beforeafter)>:is(header,.more,.asof){padding-inline:var(--pad)}
 main .small+.part{padding-top:0}
 .tiles:is(.n5,.n6){grid-auto-flow:row;grid-template-columns:repeat(3,1fr)}
+.n5 .tile:last-child{grid-column:span 2}
 .p-do{padding-block:var(--g)}
 .tile{justify-items:start;align-content:space-between;padding:14px var(--pad);min-height:104px;text-align:left}
 .p-list,.p-people{padding-bottom:0}
@@ -102,15 +103,14 @@ main .small+.part{padding-top:0}
 .g-pics figcaption{padding:8px 0 0 14px}
 .g-pics figure:first-child figcaption{padding-left:var(--pad)}
 .g-in{order:3;padding:10px var(--pad) 40px}
-.g-line{align-items:end;gap:16px;padding-bottom:4px}
-.g-cols{gap:0;margin-left:auto}
-.g-cols i,.i-price{min-width:3.6em;text-align:right}
-.i-prices{gap:0}
-.item{grid-template-columns:1fr auto;padding:11px 0}
-.g-cols i{font-size:1rem;min-width:4.5em}
+.g-line{align-items:end;gap:16px}
+.g-cols{margin-left:auto}
+.g-cols,.i-prices{gap:8px}
+.g-cols i,.i-price{min-width:78px;text-align:right}
+.item{grid-template-columns:1fr auto}
 .i-note{line-height:1.35;color:color-mix(in srgb,var(--ink) 78%,var(--bg))}
 .asof{margin:0;padding-bottom:36px}
-.p-list>.more{padding-bottom:44px}
+.p-list>.more{padding-bottom:var(--sp)}
 .jump{position:sticky;top:0;z-index:20;margin:0 0 var(--g);padding:0}
 .jump a{padding:0 var(--pad);min-height:54px;flex:1 0 auto;justify-content:center}
 .shot{grid-template-rows:minmax(0,1fr) auto;min-width:0;min-height:0}
@@ -125,11 +125,9 @@ main .small+.part{padding-top:0}
 .p-about .who img{height:128vw;max-height:86svh}
 .p-about .words{order:3;padding:18px var(--pad) 0;font-size:1.125rem}
 .p-about:has(.nopic)>header{margin-top:20px}
-.p-said{padding-block:56px 60px}
 .p-said .hd{font-size:1.5rem}
 .p-said>header{margin-bottom:18px}
 .says blockquote p{font-size:clamp(1.9rem,8vw,4.25rem);line-height:1.04}
-.says footer{margin-top:20px}
 .says{gap:40px}
 .says:not(.n1) blockquote:not(:first-child) p{font-size:1.5rem;line-height:1.15}
 .p-hours{padding:0}
@@ -149,16 +147,13 @@ main .small+.part{padding-top:0}
 .with{grid-template-columns:minmax(0,1fr)}
 .with>*,.with form>*{min-width:0}
 .pick span{min-height:58px}
-.book{gap:30px}
+.with form{gap:28px;max-width:none}
 .with legend{font-size:1.5rem}
-.day b{font-size:1.7rem}
 .book .btn.main,.o-end .btn{min-height:68px;font-size:1.3rem}
 .o-item{margin:0 var(--out) var(--g);padding:8px 8px 8px var(--pad);font-size:1.0625rem}
 .order legend{font-size:2rem;padding-bottom:12px}
 .o-end{padding:28px var(--pad) 32px;max-width:none}
-.o-sum{font-size:1.6rem;line-height:1.1}
-.quote{gap:26px;max-width:none}
-.q-pics .btn{flex:none}
+.o-sum{font-size:1.5rem}
 .towns{line-height:1.1}
 .towns li{flex:1 0 auto;padding:.75em var(--pad)}
 .chip{min-height:54px;padding:8px 18px}
@@ -166,27 +161,24 @@ main .small+.part{padding-top:0}
 .c-day h3{margin:26px 0 10px}
 .week-of .c-day ul{display:grid}
 .c-day li{padding:14px var(--pad)}
-.c-day b{font-size:1.2rem;line-height:1.15}
 .docs li:only-child{grid-column:1/-1}
-.docs a{padding:18px var(--pad);height:100%}
+.docs a{padding-inline:var(--pad)}
 .homes li{padding-bottom:26px}
 .homes li>*>:not(.h-pic){padding-inline:var(--pad)}
-.h-pic{margin-bottom:12px}
-.h-price{font-size:2.2rem}
 .crew li>div{padding:10px 14px 24px}
-.crew.n1{grid-template-columns:1fr}
 .crew li:first-child:nth-last-child(odd){grid-column:1/-1}
 .crew li:first-child:nth-last-child(odd) img{aspect-ratio:1}
 .foot{padding:44px var(--pad) 0;gap:30px}
 .f-name{font-size:2.6rem;margin-bottom:16px;text-wrap:balance}
 .foot .tel{font-size:1.6rem}
 .f-nav{gap:0 20px}
+.f-nav a{text-decoration:none}
+.ba figcaption{padding-left:var(--pad)}
 .foot .m-motif,.p0 .m-motif{height:24px}
 .foot .m-motif{width:auto}
 .dock{left:0;right:0;bottom:0;padding-top:var(--g)}
 .dock a{min-height:64px;padding-bottom:env(safe-area-inset-bottom)}
 .pop.big{background:var(--bg);color:var(--ink)}
-.big .reel figure{padding:64px 0 28px}
 .big .reel img{width:auto;height:auto;max-width:100%;max-height:100%;place-self:center}
 .big .shut{color:var(--on);right:0;top:0;width:56px;height:56px}
 .big .go{border-radius:0}
@@ -223,7 +215,7 @@ main .small+.part{padding-top:0}
 .top .name{font-size:1.75rem}
 .nav{gap:30px;margin-right:auto;font-size:1.125rem}
 .page .nav{margin:0 0 0 44px;flex:1}
-.page .top .name{margin:0}
+.page .name{margin:0}
 .t-tel{display:flex;align-items:center;min-height:48px;margin-right:28px;font-size:1.125rem}
 .top .btn.main{align-self:stretch;min-height:64px;min-width:170px}
 .l-tile .logo{width:calc(var(--lw)*1.35);height:calc(var(--lh)*1.35)}
@@ -234,6 +226,7 @@ main .small+.part{padding-top:0}
 .m-big{grid-area:1/1/9/8;height:auto}
 .has-piece .piece{inset:0 0 0 51%}
 .has-piece .cut{font-size:calc(var(--d)*.8)}
+.piece.small{top:0;width:clamp(160px,14vw,200px)}
 .pc .m-big{grid-column:1/10;max-height:none}
 .pc .m-b{display:none}
 .pc .m-c{grid-area:1/10/9/13!important}
@@ -257,15 +250,14 @@ main .small+.part{padding-top:0}
 .tile-f{padding:18px 20px}
 .t-hours{padding-left:var(--pad)}
 .t-hours b{font-size:clamp(2.1rem,3.4vw,3.6rem)}
-.t-days{font-size:1.25rem}
 .t-list{justify-content:start;gap:14px;font-size:1.4rem}
 .t-list .t-all{display:flex;font-size:1.0625rem;margin-top:auto}
 .t-find b{font-size:1.45rem}
 .t-act{padding:8px 20px;font-size:1.25rem}
-.t-act:first-child{font-size:1.6rem}
 .small .m-big{height:clamp(320px,48svh,460px)}
 .small .m-say{padding:4px var(--pad) 40px;font-size:1.4rem}
 .tiles:is(.n5,.n6){grid-template-columns:none;grid-auto-flow:column}
+.n5 .tile:last-child{grid-column:auto}
 .groups{grid-template-columns:1fr;gap:var(--g)}
 .group{grid-template-rows:auto 1fr;min-height:560px}
 .group>.g-pics{grid-area:1/1/3/6;order:0;height:auto;max-height:none;margin:0;display:block;overflow:visible}
@@ -277,6 +269,7 @@ main .small+.part{padding-top:0}
 .g-top h3{padding:0;background:none}
 .g-in{grid-area:2/6/3/12;padding:18px 0 56px 64px}
 .i-name,.i-prices{font-size:1.5rem}
+.g-cols i,.i-price{min-width:104px}
 .group:nth-child(even)>.g-pics{grid-column:8/13}
 .group:nth-child(even) .g-top,.group:nth-child(even) .g-in{grid-column:1/7;padding-left:var(--pad)}
 .group.p0>.g-top{grid-area:1/1/3/6;padding:44px var(--pad)}
@@ -303,11 +296,10 @@ main .small+.part{padding-top:0}
 .p-about:has(.tall,.square) figure{grid-area:1/1/6/8}
 .p-about:has(.nopic)>header,.p-about .nopic .words{grid-column:1/9;padding-left:var(--pad)}
 .p-about:has(.nopic){background:none;padding-top:60px}
-.p-said{padding-block:104px}
 .says[class]{grid-template-columns:repeat(3,1fr);gap:56px 48px}
 .says blockquote:first-child{grid-column:1/-1;max-width:72rem}
 .visit{grid-template-rows:1fr 1fr;min-height:600px}
-.visit>div{padding:36px 40px}
+.visit>div{padding:36px}
 .v-hours{grid-area:1/6/3/10}
 .v-find{grid-area:1/10/3/13;padding:36px 28px!important;align-content:end;display:grid}
 .visit>.v-pic{grid-area:1/1/3/6;height:auto;position:relative}
@@ -323,13 +315,13 @@ main .small+.part{padding-top:0}
 .qs summary::after{top:17px;right:32px}
 .qs details p{padding:0 80px 30px 32px;font-size:1.125rem}
 .p-note{padding-block:72px;display:flex;align-items:end;justify-content:space-between;gap:40px}
-.p-note .big{margin:0;max-width:11ch}
+.p-note .big{margin:0}
 .p-note .row{flex:none}
 .p-note .btn{min-height:76px;font-size:1.35rem;padding-inline:36px}
 .p-book,.p-quote{padding-right:0;padding-bottom:0}
 .with:has(figure){grid-template-columns:7fr 5fr;gap:72px}
 .with>figure{display:block;position:relative}
-.with form{max-width:none;padding-bottom:72px}
+.with form{padding-bottom:72px}
 .b-what{grid-template-columns:1fr 1fr}
 .book .days,.book .times{flex-wrap:wrap;margin:0;padding:0}
 .order{gap:48px 0}

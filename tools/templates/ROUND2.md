@@ -14,3 +14,7 @@ Sean said yes to redoing 80 real front pages in these five styles. So each style
 - **Six quick buttons**: the `do` section with `"do": ["services", "directions", "hours", "text", "photos", "about"]` and `"parts": ["do", …]` first on the home page. Two or three columns on a phone, one row on a computer, each at least 64px high, icon and word, clearly this style's.
 - **A small moving piece**, a third of the first phone screen at most, never pushing a button off.
 To try a logo: copy photos/<kind> to your scratch folder, add logo.webp to it, and build with --photos that folder.
+
+# Added: photo big, moving piece small
+Sean: with a good photo, the photo goes big and the moving piece sits small in its corner, together. In build.mjs `h.piece()` now returns something only when there's no photo (or `"piece": {"big": 1}`); with a photo it's `h.piece({ small: 1 })`. So in your hero: `${h.piece() || (photo ? `<…your photo box…>${pic}${h.piece({ small: 1 })}</…>` : '')}`, and the photo's box needs `position: relative`. `client/piece.css` has a plain default for `.piece.small` (a square in the main color, bottom right). Give it your style's own way: a round medallion, a small framed window, a tile in the mosaic, a truck badge… Never over a face, the name, a price tag or the OPEN sign. Try /root/tshots/mv-barber.json and mv-restaurant.json (photos/barber, photos/restaurant).
+Also seen on real sites: `do` with six buttons as the first section must fit a phone (warm slid sideways).
