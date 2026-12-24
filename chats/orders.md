@@ -2,6 +2,14 @@
 Newest first. Sean decided these in the command chat.
 
 ## Dec 24, 2026
+**Everybody: prices.** Every website is the same price now: ask $800, aim for $700. Custom things cost extra for the first couple, then throw in a bunch of small ones for free. The point is to make the sale. The lowest Sean will go is in the memories. Never write it in this repo or on any page, because owners can open both. The other prices (upkeep, photos, holiday looks) stay as they are.
+
+**Chat 2, call list:** first calls are Tuesday, January 5, 2027. Woburn is Sean's. Make one call plan, for Sean, 20 a day starting that day, and skip Saturdays. No list for Cam yet. Cam lives on the South Shore and hasn't started, so that's Cam's area later.
+
+**Chat 4, after the call:** put the one price in the scripts, the meeting sheet and the plans page, in place of the prices by type. Add a short "what to throw in" list: small extras that are quick for us and feel big to an owner, and when to offer them. Everything has to be ready for January 5.
+
+**Chat 1, website maker:** the question sheet uses the one price. The first two custom things get marked as extra, the small ones after that as free.
+
 **Everybody who makes a page (chats 1, 3 and 5): the website is the sundae, the moving piece is the cherry.**
 Sean's point: we got this backwards. We're giving owners a real website home page that happens to have a flashy piece, not a flashy piece with a few buttons under it. The piece gets their attention. What they care about is practical: can my customers see the menu, book a time, call me, find me? The buttons still don't have to work on a sample. Good, proper website design comes first, and most of the work goes there.
 
