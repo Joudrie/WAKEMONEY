@@ -21,12 +21,12 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Gloucester | 2,697 | 53 | 40 | 13 |
 | Newburyport | 2,565 | 30 | 40 | 4 |
 | Amesbury | 1,464 | 18 | 40 | 13 |
-| Ipswich | 1,193 | 19 | 0 | 0 |
+| Ipswich | 1,193 | 19 | 40 | 13 |
 | Salisbury | 865 | 23 | 40 | 13 |
 | Rowley | 599 | 15 | 0 | 0 |
 | Georgetown | 537 | 14 | 40 | 12 |
 | Small towns | 3,846 | 55 | 0 | 0 |
-| **All** | **42,645** | **783** | **680** | **187** |
+| **All** | **42,645** | **783** | **720** | **200** |
 
 ## The five best in each town
 
@@ -62,7 +62,7 @@ Best first, only from the ones we looked up.
 
 **Amesbury:** Rap'n Tap School of Dance, (978) 388-9779; Eddie's Barbershop, (978) 792-5891; Felco Car Wash, (978) 388-6262; Hillside Rest Home, (978) 388-1010; Brothers Auto Center, (978) 388-6514
 
-**Ipswich:** not looked up yet
+**Ipswich:** Bob's Auto Body, (978) 356-9393; Boston Express Collision, (978) 561-3379; Mccarthy & Son Landscaping, Inc., (978) 356-9409; JW Linehan Company, (978) 356-5659; Dip 'N Clip, (978) 356-5340
 
 **Salisbury:** Hatheway Automotive Services, (978) 465-9525; Laudani C M Plumbing & Heating, (978) 465-2239; William G Jackson M D Llc, (978) 462-3009; Superior Roofing, (978) 465-3158; Little Gavin C DO, (978) 462-3433
 

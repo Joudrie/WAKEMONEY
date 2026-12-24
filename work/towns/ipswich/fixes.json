@@ -1,0 +1,813 @@
+[
+ {
+  "id": "Ips-35",
+  "name": "Erema North America",
+  "open": "yes",
+  "why": "Trade news of an event at the Ipswich technical center, August 2026",
+  "phone": "(978) 356-3771",
+  "phone_ok": "site",
+  "website": "https://www.erema.com/us/",
+  "website_state": "fine",
+  "note": "North American arm of an Austrian maker of plastic recycling machines, not a remodeler. Only the old page address is broken.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.erema.com/us/",
+   "http://www.erema.at/us/overview/",
+   "https://www.plastech.pl/en/news/erema-shows-circular-economy-in-action-13007"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-88",
+  "name": "Bonnie's Pet Grooming",
+  "open": "unsure",
+  "why": "Only an undated Checkbook listing",
+  "phone": "(978) 360-3969",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "No website found and no recent sign of activity.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.checkbook.org/ma/ipswich/dog-groomers/ratings"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-91",
+  "name": "Arvo's Auto",
+  "open": "probably",
+  "why": "Checkbook, MapQuest and Superpages listings agree; latest dated review Feb 2023",
+  "phone": "(978) 356-5112",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "No website found. Gas station with repair, also listed as Arvo's Gulf or Arvo's Mobil.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.checkbook.org/ma/ipswich/car-washes/arvo-s-auto/imlwv",
+   "https://startpage.mapquest.com/us/massachusetts/arvos-ipswich-mobil-269891884"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-137",
+  "name": "Precision Pilates",
+  "open": "yes",
+  "why": "Own website says 2026 and lists an Ipswich studio",
+  "phone": "(978) 312-3123",
+  "phone_ok": "site",
+  "website": "https://precisionpilatesplus.com/",
+  "website_state": "fine",
+  "note": "Ipswich studio is now at 1 Topsfield Rd, not 55 Market St. Good current website. Also has studios in Newburyport and Danvers. The number on record is from an old listing.",
+  "skip": "",
+  "ask_for": "Liz Rogers",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://precisionpilatesplus.com/ipswich-studio/",
+   "https://precisionpilatesplus.com/about/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-138",
+  "name": "Boston Express Collision",
+  "open": "yes",
+  "why": "Customer review November 8, 2026; on insurer's September 2026 repair shop list",
+  "phone": "(978) 561-3379",
+  "phone_ok": "listed",
+  "website": "https://www.bostonautocollisioncenter.com",
+  "website_state": "down",
+  "note": "Busy, well-reviewed body shop. The website on record is gone, and the Google business.site page linked on Birdeye shows a 404.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.9 (69)",
+  "page": "",
+  "source": [
+   "https://reviews.birdeye.com/boston-express-collision-center-167687821404518",
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
+   "https://bostonexpresscollisioncenter.business.site/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-171",
+  "name": "Law Office Of Donna Mandriota",
+  "open": "probably",
+  "why": "Yellow Pages and Avvo list the office; nothing dated 2026 found",
+  "phone": "(978) 356-2934",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Attorney M. Donna Mandriota shares Suite 11 and the phone with Richard Kallman's office, so one call covers both. Only directory pages found.",
+  "skip": "same as Ips-410",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/ipswich-ma/attorneys",
+   "https://mdonnamandriotaattorney.localsearch.com/",
+   "https://www.avvo.com/attorneys/01938-ma-m-mandriota-1372264.html"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-176",
+  "name": "Mccarthy & Son Landscaping, Inc.",
+  "open": "probably",
+  "why": "Checkbook listing with a review dated Apr 2024; other listings agree",
+  "phone": "(978) 356-9409",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "No website found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.checkbook.org/ma/ipswich/landscapers/mccarthy-and-son-landscaping/9zqep",
+   "https://naicslist.com/company-profile/mccarthy-son-landscaping-inc-ipswich-ma-01938"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-223",
+  "name": "Dip 'N Clip",
+  "open": "probably",
+  "why": "Superpages, MapQuest and Checkbook agree; latest dated review Nov 2023",
+  "phone": "(978) 356-5340",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "No website found. Some listings say 36 Essex Rd.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/ipswich-ma/pet-grooming",
+   "https://www.checkbook.org/ma/ipswich/dog-groomers/dip-n-clip/as5o6",
+   "https://phoenix.aws.mapquest.com/us/massachusetts/dip-n-clip-276332712"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-240",
+  "name": "Ace Energy Services, Inc.",
+  "open": "probably",
+  "why": "Carrier dealer page and contractor listings; BuildZoom page updated Mar 2026",
+  "phone": "(617) 221-6281",
+  "phone_ok": "listed",
+  "website": "https://aceenergyma.com",
+  "website_state": "ask",
+  "note": "Their website refused our request, so look at it yourself before calling. Listings disagree on the phone: (978) 992-1439 (BuildZoom) and (857) 387-9133 (Carrier dealer page) also appear.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.neifund.org/ace-energy-services-inc/",
+   "https://www.buildzoom.com/contractor/ace-energy-services-inc",
+   "https://www.carrier.com/us/en/residential/dealers/ma/ipswich/89-turnpike-road-9115441-loc"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-259",
+  "name": "Uptown Dog Canine Salon",
+  "open": "probably",
+  "why": "Superpages and other listings agree; opening announced Sep 2017, nothing recent",
+  "phone": "(978) 312-6972",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "No website found. An opening post gives (978) 219-9213 for booking appointments.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/ipswich-ma/pet-grooming",
+   "https://patch.com/massachusetts/danvers/uptown-dog-full-service-doggie-salon-opens-78-turnpike-road-ipswich"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-273",
+  "name": "County Road Children's Center",
+  "open": "probably",
+  "why": "YMCA of the North Shore page and childcare listings agree; undated",
+  "phone": "(978) 380-7543",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Run by the YMCA of the North Shore for New England Biolabs employees. Not a lead.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.northshoreymca.org/county-road-childrens-center/",
+   "https://daycarescan.com/daycare/ma/ipswich/county-road-childrens-center"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-274",
+  "name": "JW Linehan Company",
+  "open": "probably",
+  "why": "Undated Birdeye and Superpages listings agree on name and phone",
+  "phone": "(978) 356-5659",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "No website found. Listed as a builder and roofer; no dated sign of activity.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (2)",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/ipswich-ma/home-builders",
+   "https://reviews.birdeye.com/d/contractors/ipswich-ma/?page=2"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-276",
+  "name": "Maney Landscaping and Tree Service",
+  "open": "unsure",
+  "why": "Only undated listings, and they put it in Haverhill, not Ipswich",
+  "phone": "(978) 884-0172",
+  "phone_ok": "listed",
+  "website": "http://www.maneylandscaping.com/",
+  "website_state": "down",
+  "note": "The web address is now a parked ad page. BBB lists this name and number in Haverhill; nothing found at 85 Essex Rd, so ask where they are based.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.maneylandscaping.com/",
+   "https://bbb.org/us/ma/ipswich/category/landscaping-clean-up"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-292",
+  "name": "Ipswich Bay Builders",
+  "open": "unsure",
+  "why": "Only an undated MapQuest listing and a broken website",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://www.ipswichbaybuilders.com/",
+  "website_state": "down",
+  "note": "Website shows the host's 'temporarily unavailable' page. (978) 356-5050 not confirmed by any listing seen.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.ipswichbaybuilders.com/",
+   "https://www.mapquest.com/us/massachusetts/ipswich-bay-builders-350779480"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-301",
+  "name": "Ipswich Photo",
+  "open": "probably",
+  "why": "Superpages and Yellow Pages list it at 38 Essex Rd; undated",
+  "phone": "(978) 356-7972",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "No website found. The same number is also listed for \"Ipswich One Hour Photo\" at 17 Hammatt St, which may be an older name or address.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/ipswich-ma/photo-finishing",
+   "https://www.yellowpages.com/ipswich-ma/photo-finishing"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-315",
+  "name": "Ipswich Bay Dental",
+  "open": "yes",
+  "why": "Own website says 2026",
+  "phone": "(978) 356-0602",
+  "phone_ok": "site",
+  "website": "https://ipswichbaydental.com/",
+  "website_state": "fine",
+  "note": "Has a good current website at ipswichbaydental.com. The old sorrentodental.com address is up for sale.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.9 (398)",
+  "page": "",
+  "source": [
+   "https://ipswichbaydental.com/",
+   "https://reviews.birdeye.com/d/dentists/ipswich-ma/",
+   "https://sorrentodental.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-344",
+  "name": "Stingray Complete Car and Boat Cleaning and Detailing",
+  "open": "probably",
+  "why": "Superpages and Birdeye listings agree; undated",
+  "phone": "(978) 356-0088",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "No confirmed website. stingraydetailing.com is a \"Launching Soon\" placeholder (2025) with nothing showing it is theirs.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.7 (15)",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/ipswich-ma/car-wash",
+   "https://reviews.birdeye.com/d/car-inspectors/ipswich-ma",
+   "https://stingraydetailing.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-356",
+  "name": "Goolsby Edmund F DDS",
+  "open": "no",
+  "why": "Looks closed",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Looks closed. Some directories still list it.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.wellness.com/find/dentist/ma/ipswich/2"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-410",
+  "name": "Willis Kallman Mandroiti",
+  "open": "probably",
+  "why": "Yellow Pages, Martindale and the firm's own site agree; nothing dated 2026 found",
+  "phone": "(978) 356-2934",
+  "phone_ok": "site",
+  "website": "http://www.kallmanlaw.com",
+  "website_state": "old",
+  "note": "Site is Richard M. Kallman's law office, Suite 11, and is tiny on a phone. Attorney M. Donna Mandriota is listed at the same office and number.",
+  "skip": "",
+  "ask_for": "Richard Kallman",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.kallmanlaw.com/",
+   "https://www.yellowpages.com/ipswich-ma/attorneys",
+   "https://www.martindale.com/residential-real-estate-lawyers/ipswich/massachusetts"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-424",
+  "name": "Campbell-Porter Funeral Home",
+  "open": "yes",
+  "why": "Obituaries and services posted December 2026",
+  "phone": "(978) 356-3442",
+  "phone_ok": "site",
+  "website": "https://www.campbellfuneral.com/",
+  "website_state": "fine",
+  "note": "Now Campbell Funeral Home, with Beverly, Ipswich and Gloucester locations and a good current site. The old whittier-porter.com still loads with 2024 content.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.campbellfuneral.com/",
+   "https://www.whittier-porter.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-437",
+  "name": "Joppa Glass",
+  "open": "unsure",
+  "why": "Only directory listings, undated",
+  "phone": "(978) 312-6475",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Yellow Pages and Localsearch show (978) 312-6475 for Joppa Glass at 55 Mitchell Rd, not the (978) 398-1433 on record. joppaglass.com is an unrelated New Hampshire firm.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/ipswich-ma/glass-auto-plate-window-etc",
+   "https://joppaglass.localsearch.com/",
+   "http://joppaglass.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-443",
+  "name": "Karpenko Kustomz",
+  "open": "unsure",
+  "why": "Only its own website, dated 2020; no 2026 sign found",
+  "phone": "(781) 838-0180",
+  "phone_ok": "site",
+  "website": "https://www.karpenko-kustomz.com/",
+  "website_state": "old",
+  "note": "Website is tiny on a phone and says copyright 2020. Custom paint and body work, weekends by appointment.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.karpenko-kustomz.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-452",
+  "name": "Azimuth Construction",
+  "open": "unsure",
+  "why": "Undated listings; its web address is up for sale",
+  "phone": "(978) 356-7501",
+  "phone_ok": "listed",
+  "website": "http://azimuthconstruction.com",
+  "website_state": "down",
+  "note": "Green-building contractor listed at 195 High St. Yellow Pages also shows 'Azimuth Home Energy Solutions' at 174 High St with the same number, possibly a newer name.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (1)",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/ipswich-ma/general-contractors",
+   "https://angi.com/companylist/us/ma/ipswich/azimuth-construction%2C-inc-reviews-2328885.htm",
+   "https://www.hugedomains.com/domain_profile.cfm?d=azimuthconstruction.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-453",
+  "name": "Paul's Auto And Truck Service",
+  "open": "probably",
+  "why": "Superpages and Yahoo listings agree; undated",
+  "phone": "(978) 356-0205",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "No website found. Auto and truck repair, towing.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/ipswich-ma/automotive",
+   "https://local.yahoo.com/towing/ma/ipswich"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-469",
+  "name": "Ultra Clean Cleaning Service",
+  "open": "unsure",
+  "why": "No current listing found for the business",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.ultracleanservice.com/About-Us.html",
+  "website_state": "down",
+  "note": "Their web address now forwards to a domain-for-sale page. The phone on record, (978) 412-0018, could not be confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.ultracleanservice.com/About-Us.html",
+   "http://www.ultracleanservice.com/lander"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-494",
+  "name": "Twins Chic Furniture & Upholstery",
+  "open": "probably",
+  "why": "Own website and Chamber of Commerce profile (Aug 2024) agree; nothing dated 2026",
+  "phone": "(978) 578-1583",
+  "phone_ok": "site",
+  "website": "https://twinschicfurniture.com/",
+  "website_state": "fine",
+  "note": "Already has a newer-looking website that fits phones, at twinschicfurniture.com. Owners go by Tanya and Greg on the site.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (34)",
+  "page": "",
+  "source": [
+   "https://twinschicfurniture.com/",
+   "https://capeannchamber.com/twins-chic-furniture-and-upholstery/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-502",
+  "name": "M A Talbot Heating",
+  "open": "probably",
+  "why": "Superpages, Birdeye and other listings agree; reviews about 4 years old",
+  "phone": "(978) 356-9121",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "No website found. Steam and hot water heating.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (3)",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/ipswich-ma/heating-contractors",
+   "https://reviews.birdeye.com/m-a-talbot-heating-165370831143393"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-514",
+  "name": "Husaria Farm",
+  "open": "probably",
+  "why": "Own website with phone; Myopia Polo magazine (2025) shows a Husaria team",
+  "phone": "(617) 283-6374",
+  "phone_ok": "site",
+  "website": "http://husariallc.com/",
+  "website_state": "old",
+  "note": "Website is just a few lines and tiny on a phone. Home of polo horses.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://husariallc.com/",
+   "https://issuu.com/mcleancommunications/docs/myopia_polo_2025"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-541",
+  "name": "Butch's Auto Service & Classic Sales",
+  "open": "unsure",
+  "why": "Only undated listings",
+  "phone": "(978) 356-2514",
+  "phone_ok": "listed",
+  "website": "http://www.butchsauto.com/",
+  "website_state": "down",
+  "note": "Website is gone. Directories still list the shop at 9 Safford St, but also list Cousins Automotive at the same address.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (1)",
+  "page": "",
+  "source": [
+   "https://reviews.birdeye.com/d/auto-repair/ipswich-ma/",
+   "https://www.superpages.com/ipswich-ma/auto-repair-shops",
+   "http://www.butchsauto.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-548",
+  "name": "Ipswich Plumbing & Heating",
+  "open": "probably",
+  "why": "Yellow Pages and Superpages list it at 3 Topsfield Rd; undated",
+  "phone": "(978) 312-3106",
+  "phone_ok": "listed",
+  "website": "https://ipswichplumbingandheatinginc.com/",
+  "website_state": "ask",
+  "note": "Website would not open for us, so check it before calling. A same-named listing at 78 Turnpike Rd has a different number, (978) 356-5644.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/ipswich-ma/plumbers",
+   "https://superpages.com/ipswich-ma/heating-equipment-systems-repairing",
+   "https://ipswichplumbingandheatinginc.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-584",
+  "name": "Abe Stark Older Adult Center",
+  "open": "yes",
+  "why": "December 2026 activity calendar on the operator's site",
+  "phone": "(718) 272-9515",
+  "phone_ok": "site",
+  "website": "https://www.milldev.org/active-adult-centers-landing",
+  "website_state": "fine",
+  "note": "This is a senior center at 103-15 Farragut Rd in Brooklyn, NY, not in Ipswich. Do not call.",
+  "skip": "not a business",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.milldev.org/active-adult-centers-landing",
+   "https://www.nyc.gov/assets/dfta/downloads/pdf/about/fmnp/FMNP_2025_Masterlist_Webpage_Brooklyn.pdf"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-610",
+  "name": "Nspac",
+  "open": "unsure",
+  "why": "No listing or news found",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.nspaconline.com",
+  "website_state": "down",
+  "note": "Website is gone and nothing found under this name at 79 County Rd. (978) 356-6060 not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.nspaconline.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-616",
+  "name": "Bob's Auto Body",
+  "open": "yes",
+  "why": "Safety Insurance list of registered repair shops dated September 2026",
+  "phone": "(978) 356-9393",
+  "phone_ok": "listed",
+  "website": "https://www.bobsautobodyma.com",
+  "website_state": "down",
+  "note": "Active body shop with a dead web address. bobsautobody.com is a different shop in Revere, not this one.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.9 (52)",
+  "page": "",
+  "source": [
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
+   "https://reviews.birdeye.com/bobs-auto-body-156051861411123",
+   "https://www.superpages.com/ipswich-ma/auto-repair-shops",
+   "https://www.bobsautobody.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-691",
+  "name": "Brian Castonguay - J Barrett & Company",
+  "open": "unsure",
+  "why": "Undated profiles only; his brokerage agent page is now gone",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "An agent at J. Barrett & Company, not his own business. The Ipswich office number listed is (978) 356-3444; (978) 395-1244 not confirmed.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.jbarrettrealty.com/agents/8737-Brian-Castonguay",
+   "https://www.homes.com/real-estate-agents/brian-castonguay/c2mcggd"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-707",
+  "name": "H L Graham Associates Inc",
+  "open": "unsure",
+  "why": "Only undated directory listings",
+  "phone": "(978) 356-2756",
+  "phone_ok": "listed",
+  "website": "http://www.hlgraham.com",
+  "website_state": "down",
+  "note": "Engineering firm still listed at 2 Central St, but its website is dead. Call may show whether it is still working.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/ipswich-ma/engineers",
+   "https://prod.bbb.org/us/ma/ipswich/category/professional-engineer",
+   "http://www.hlgraham.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-745",
+  "name": "Law Office of Jeffrey M. Poirier LLC",
+  "open": "unsure",
+  "why": "Website expired; one lawyer directory shows the attorney as not practicing, other listings still show the office",
+  "phone": "(978) 356-3051",
+  "phone_ok": "listed",
+  "website": "http://www.jpoirierlaw.com/",
+  "website_state": "down",
+  "note": "Check before pitching. The website shows \"Website Expired\". Yellow Pages gives (978) 356-3847, and some directories put the office at 80 Central St.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.jpoirierlaw.com/",
+   "https://www.yellowpages.com/ipswich-ma/attorneys",
+   "https://www.avvo.com/attorneys/jeffrey-poirier-4074802.html"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-777",
+  "name": "Family First Legal Services of the North Shore",
+  "open": "unsure",
+  "why": "Hardly any trace beyond the record's Facebook page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Only a Facebook page on record (login wall, not viewed). (978) 701-4235 not confirmed. familyfirstlegal.com is an unrelated San Francisco firm.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.facebook.com/299320806779989",
+   "https://familyfirstlegal.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-797",
+  "name": "Bresnahan & Horrigan",
+  "open": "probably",
+  "why": "Own website (copyright 2024) and listings agree; nothing dated 2026",
+  "phone": "(978) 356-0637",
+  "phone_ok": "site",
+  "website": "https://bresnahanhorrigan.com/",
+  "website_state": "fine",
+  "note": "Paving company. Has a working website at bresnahanhorrigan.com (no \"and\"), which fits phones.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://bresnahanhorrigan.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-835",
+  "name": "J.R. Smith Hardscape",
+  "open": "unsure",
+  "why": "No listing found",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://Jrsmithhardscape.com/",
+  "website_state": "down",
+  "note": "Website is gone and no directory shows the business. (978) 600-3109 not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://Jrsmithhardscape.com/",
+   "https://prod.bbb.org/us/ma/ipswich/category/hardscaping"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Ips-841",
+  "name": "Calzini Plumbing and Heating Inc.",
+  "open": "unsure",
+  "why": "Hardly any trace beyond the record's Facebook page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Only a Facebook page on record (login wall, not viewed). (781) 718-1950 not confirmed. calzinisplumbing.com has an 855 number and looks like a generic lead site, not theirs.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.facebook.com/220088821341849",
+   "https://calzinisplumbing.com/"
+  ],
+  "date": "2026-12-24"
+ }
+]
