@@ -226,5 +226,1797 @@
    "focus": "50% 35%",
    "tone": "#a06e4e"
   }
+ ],
+ "cafe": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 900,
+   "alt": "Cafe counter with hanging bulbs and an espresso machine",
+   "focus": "50% 55%",
+   "tone": "#756d68"
+  },
+  {
+   "file": "place",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Sunny cafe with wooden tables and old floors",
+   "focus": "50% 55%",
+   "tone": "#997d67"
+  },
+  {
+   "file": "window",
+   "w": 1600,
+   "h": 1080,
+   "alt": "Wooden stools at a cafe window",
+   "focus": "60% 50%",
+   "tone": "#8f877b"
+  },
+  {
+   "file": "work1",
+   "w": 1200,
+   "h": 1600,
+   "alt": "Latte in a red cup on a wooden table",
+   "focus": "50% 50%",
+   "tone": "#a07658"
+  },
+  {
+   "file": "work2",
+   "w": 1600,
+   "h": 1600,
+   "alt": "Latte and two muffins from above",
+   "focus": "45% 50%",
+   "tone": "#977a54"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Fresh croissants and pastries in a glass case",
+   "focus": "50% 60%",
+   "tone": "#83604a"
+  },
+  {
+   "file": "work4",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Box of frosted donuts",
+   "focus": "50% 55%",
+   "tone": "#925f44"
+  },
+  {
+   "file": "work5",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Crusty loaves of bread",
+   "focus": "50% 50%",
+   "tone": "#795033"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Hands pouring latte art",
+   "focus": "50% 45%",
+   "tone": "#776b5b"
+  },
+  {
+   "file": "bake",
+   "w": 1600,
+   "h": 902,
+   "alt": "Baker finishing fresh rolls on a floured table",
+   "focus": "55% 55%",
+   "tone": "#7f6c60"
+  },
+  {
+   "file": "person",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Smiling barista in an apron at the counter",
+   "focus": "50% 30%",
+   "tone": "#857869"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Ground coffee being pressed for espresso",
+   "focus": "65% 50%",
+   "tone": "#644d33"
+  }
+ ],
+ "salon": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Hairdresser laughing while she blow-dries a client's hair",
+   "focus": "60% 40%",
+   "tone": "#b0aaa1"
+  },
+  {
+   "file": "place",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Bright salon with round mirrors and soft chairs",
+   "focus": "55% 60%",
+   "tone": "#958f87"
+  },
+  {
+   "file": "place2",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Row of burgundy salon chairs at a white mirror",
+   "focus": "50% 60%",
+   "tone": "#a39d9e"
+  },
+  {
+   "file": "work1",
+   "w": 1060,
+   "h": 1600,
+   "alt": "Long copper waves seen from the side",
+   "focus": "55% 45%",
+   "tone": "#776c65"
+  },
+  {
+   "file": "work2",
+   "w": 1600,
+   "h": 1600,
+   "alt": "Brown hair with soft highlights and curls",
+   "focus": "55% 50%",
+   "tone": "#655952"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Hands pinning up a braided updo",
+   "focus": "45% 50%",
+   "tone": "#b8a291"
+  },
+  {
+   "file": "work4",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Hair wrapped in color foils",
+   "focus": "50% 45%",
+   "tone": "#9c8881"
+  },
+  {
+   "file": "work5",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Long violet and blue hair from behind",
+   "focus": "50% 45%",
+   "tone": "#d9c9de"
+  },
+  {
+   "file": "wash",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Hair being washed at the sink",
+   "focus": "50% 55%",
+   "tone": "#3e3530"
+  },
+  {
+   "file": "hands",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Hands trimming long straight hair",
+   "focus": "55% 40%",
+   "tone": "#847369"
+  },
+  {
+   "file": "person",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Salon owner standing in the middle of the shop",
+   "focus": "52% 35%",
+   "tone": "#716a60"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Cart with brushes and styling tools",
+   "focus": "50% 55%",
+   "tone": "#878581"
+  }
+ ],
+ "nails": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Nail artist working on a client's hand",
+   "focus": "45% 55%",
+   "tone": "#b59d8a"
+  },
+  {
+   "file": "place",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Nail salon with pink chairs and hanging lamps",
+   "focus": "45% 60%",
+   "tone": "#938493"
+  },
+  {
+   "file": "work1",
+   "w": 1599,
+   "h": 1600,
+   "alt": "Pastel nails with a silver accent on a white knit",
+   "focus": "50% 55%",
+   "tone": "#e4ccca"
+  },
+  {
+   "file": "work2",
+   "w": 1280,
+   "h": 1600,
+   "alt": "White almond nails on a dark red background",
+   "focus": "50% 55%",
+   "tone": "#5f322c"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1600,
+   "alt": "Pearl and gold nails",
+   "focus": "50% 55%",
+   "tone": "#ae8e85"
+  },
+  {
+   "file": "work4",
+   "w": 1600,
+   "h": 1062,
+   "alt": "Classic glossy red nails",
+   "focus": "50% 55%",
+   "tone": "#b3b2bd"
+  },
+  {
+   "file": "work5",
+   "w": 1105,
+   "h": 1600,
+   "alt": "Soft nails with a mustard sweater",
+   "focus": "50% 55%",
+   "tone": "#bfa18f"
+  },
+  {
+   "file": "art",
+   "w": 1600,
+   "h": 1244,
+   "alt": "Winter nail art with painted trees",
+   "focus": "50% 50%",
+   "tone": "#9b776b"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1065,
+   "alt": "Polish being brushed on by hand",
+   "focus": "50% 60%",
+   "tone": "#62534d"
+  },
+  {
+   "file": "feet",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Fresh pedicure with flowers",
+   "focus": "50% 60%",
+   "tone": "#bb8366"
+  },
+  {
+   "file": "person",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Smiling woman in a dark red sweater",
+   "focus": "50% 30%",
+   "tone": "#6e4348"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Bottles of nail polish in the sun",
+   "focus": "50% 60%",
+   "tone": "#cbc3bf"
+  }
+ ],
+ "garage": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Mechanic's hands working in an engine bay",
+   "focus": "60% 50%",
+   "tone": "#31221b"
+  },
+  {
+   "file": "place",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Busy repair shop with cars up on lifts",
+   "focus": "50% 55%",
+   "tone": "#747272"
+  },
+  {
+   "file": "work1",
+   "w": 1600,
+   "h": 900,
+   "alt": "Clean engine belts and pulleys",
+   "focus": "50% 50%",
+   "tone": "#3a363a"
+  },
+  {
+   "file": "work2",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Gloved hands fitting a new tire",
+   "focus": "60% 45%",
+   "tone": "#4d4a47"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Wrench on a car up on the lift",
+   "focus": "50% 45%",
+   "tone": "#4b4440"
+  },
+  {
+   "file": "work4",
+   "w": 1600,
+   "h": 900,
+   "alt": "Open hood with the engine showing",
+   "focus": "50% 50%",
+   "tone": "#42464d"
+  },
+  {
+   "file": "work5",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Stacks of new tires",
+   "focus": "45% 50%",
+   "tone": "#57585c"
+  },
+  {
+   "file": "under",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Underside of a car on a lift",
+   "focus": "50% 50%",
+   "tone": "#505a65"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Hands threading a bolt",
+   "focus": "55% 50%",
+   "tone": "#251916"
+  },
+  {
+   "file": "person",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Smiling mechanic reaching into a car",
+   "focus": "60% 40%",
+   "tone": "#5e544c"
+  },
+  {
+   "file": "mechanic",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Mechanic leaning over an engine",
+   "focus": "50% 35%",
+   "tone": "#323839"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Wrenches hanging on a wooden wall",
+   "focus": "60% 50%",
+   "tone": "#8c694f"
+  }
+ ],
+ "body": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1067,
+   "alt": "White classic coupe shining in a dark garage",
+   "focus": "60% 60%",
+   "tone": "#3b3836"
+  },
+  {
+   "file": "place",
+   "w": 1600,
+   "h": 932,
+   "alt": "Truck in a dim workshop with lights on",
+   "focus": "55% 50%",
+   "tone": "#242a2b"
+  },
+  {
+   "file": "work1",
+   "w": 1600,
+   "h": 975,
+   "alt": "Glossy orange paint on a car door",
+   "focus": "50% 45%",
+   "tone": "#a05f25"
+  },
+  {
+   "file": "work2",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Deep blue paint polished to a shine",
+   "focus": "50% 50%",
+   "tone": "#134896"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Red tail fin on a classic car",
+   "focus": "50% 45%",
+   "tone": "#863d39"
+  },
+  {
+   "file": "work4",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Restored red muscle car by the road",
+   "focus": "50% 55%",
+   "tone": "#7f6d6f"
+  },
+  {
+   "file": "work5",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Clean silver wheel on a white car",
+   "focus": "50% 50%",
+   "tone": "#606467"
+  },
+  {
+   "file": "wash",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Man washing a soapy car by hand",
+   "focus": "60% 55%",
+   "tone": "#695147"
+  },
+  {
+   "file": "inside",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Spotless classic car dashboard",
+   "focus": "50% 45%",
+   "tone": "#4a4a4a"
+  },
+  {
+   "file": "before",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Hood with faded, worn paint",
+   "focus": "50% 45%",
+   "tone": "#453530"
+  },
+  {
+   "file": "after",
+   "w": 1068,
+   "h": 1600,
+   "alt": "Bright red fender and polished headlight",
+   "focus": "50% 55%",
+   "tone": "#433239"
+  },
+  {
+   "file": "hands",
+   "w": 1280,
+   "h": 1600,
+   "alt": "Gloved hands grinding metal with sparks",
+   "focus": "50% 45%",
+   "tone": "#4c4942"
+  },
+  {
+   "file": "person",
+   "w": 1600,
+   "h": 1280,
+   "alt": "Smiling man in a black t-shirt with arms crossed",
+   "focus": "50% 35%",
+   "tone": "#a59d92"
+  }
+ ],
+ "builder": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Builder nailing up a wood frame under a blue sky",
+   "focus": "35% 45%",
+   "tone": "#95958b"
+  },
+  {
+   "file": "kitchen",
+   "w": 1600,
+   "h": 1067,
+   "alt": "White kitchen with a wood island and three stools",
+   "focus": "50% 55%",
+   "tone": "#b9afa8"
+  },
+  {
+   "file": "kitchen2",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Kitchen with dark cabinets and open wood shelves",
+   "focus": "50% 55%",
+   "tone": "#827260"
+  },
+  {
+   "file": "kitchen3",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Kitchen with blue cabinets and wood counters",
+   "focus": "50% 50%",
+   "tone": "#9c9d98"
+  },
+  {
+   "file": "bath",
+   "w": 1600,
+   "h": 1066,
+   "alt": "Bathroom with a wood double vanity and oval mirrors",
+   "focus": "55% 60%",
+   "tone": "#bbb7b3"
+  },
+  {
+   "file": "bath2",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Marble bathroom with gold mirrors",
+   "focus": "45% 55%",
+   "tone": "#a9afb4"
+  },
+  {
+   "file": "before",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Room in the middle of a remodel with a worker on a ladder",
+   "focus": "50% 50%",
+   "tone": "#4b4645"
+  },
+  {
+   "file": "after",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Finished living room with wood floors and a fireplace",
+   "focus": "55% 60%",
+   "tone": "#a09895"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Hands measuring a board with a tape",
+   "focus": "45% 50%",
+   "tone": "#b7a188"
+  },
+  {
+   "file": "work1",
+   "w": 1600,
+   "h": 1060,
+   "alt": "Carpenter cutting a board with a miter saw",
+   "focus": "55% 45%",
+   "tone": "#5f5d55"
+  },
+  {
+   "file": "plans",
+   "w": 1600,
+   "h": 900,
+   "alt": "Hands going over house plans",
+   "focus": "45% 60%",
+   "tone": "#615c5b"
+  },
+  {
+   "file": "person",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Carpenter with arms crossed in the workshop",
+   "focus": "50% 35%",
+   "tone": "#7e6b53"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Saws and hand tools on a workbench",
+   "focus": "50% 50%",
+   "tone": "#9b7359"
+  }
+ ],
+ "plumber": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Plumber fixing the drain under a sink",
+   "focus": "55% 50%",
+   "tone": "#657b85"
+  },
+  {
+   "file": "work1",
+   "w": 1221,
+   "h": 1600,
+   "alt": "New steel sink with a black faucet",
+   "focus": "50% 55%",
+   "tone": "#b2aba4"
+  },
+  {
+   "file": "work2",
+   "w": 1063,
+   "h": 1600,
+   "alt": "Chrome shower on white tile",
+   "focus": "55% 40%",
+   "tone": "#dedcdc"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1068,
+   "alt": "White bathroom with a freestanding tub",
+   "focus": "45% 60%",
+   "tone": "#b4aea9"
+  },
+  {
+   "file": "work4",
+   "w": 1600,
+   "h": 1067,
+   "alt": "White vessel sink with a black wall faucet",
+   "focus": "50% 55%",
+   "tone": "#a0a09e"
+  },
+  {
+   "file": "bath",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Finished bathroom with a tub, shower and heated towel rail",
+   "focus": "55% 60%",
+   "tone": "#86807a"
+  },
+  {
+   "file": "pipes",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Rows of heavy steel pipes on a wall",
+   "focus": "50% 50%",
+   "tone": "#73716d"
+  },
+  {
+   "file": "gauge",
+   "w": 1600,
+   "h": 1064,
+   "alt": "Pressure gauges on a line",
+   "focus": "60% 45%",
+   "tone": "#3c3c3c"
+  },
+  {
+   "file": "hands",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Hand under a running kitchen tap",
+   "focus": "55% 35%",
+   "tone": "#797071"
+  },
+  {
+   "file": "person",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Smiling bearded man with folded arms",
+   "focus": "50% 35%",
+   "tone": "#513f32"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Chrome tub faucet close up",
+   "focus": "60% 45%",
+   "tone": "#584f4d"
+  }
+ ],
+ "electrician": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Electrician in a hard hat wiring a box",
+   "focus": "50% 45%",
+   "tone": "#615d54"
+  },
+  {
+   "file": "work1",
+   "w": 1200,
+   "h": 1600,
+   "alt": "Electrician testing a breaker panel",
+   "focus": "60% 45%",
+   "tone": "#7d7369"
+  },
+  {
+   "file": "work2",
+   "w": 1600,
+   "h": 1600,
+   "alt": "Living room lit by woven pendant lamps",
+   "focus": "50% 35%",
+   "tone": "#908470"
+  },
+  {
+   "file": "work3",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Glowing bulbs hanging in a window",
+   "focus": "50% 40%",
+   "tone": "#5e5a58"
+  },
+  {
+   "file": "work4",
+   "w": 1280,
+   "h": 1600,
+   "alt": "Round mirror with a ring of light behind it",
+   "focus": "50% 45%",
+   "tone": "#8f7c63"
+  },
+  {
+   "file": "work5",
+   "w": 1600,
+   "h": 1067,
+   "alt": "New kitchen with pendant and ceiling lights",
+   "focus": "55% 45%",
+   "tone": "#acadaf"
+  },
+  {
+   "file": "night",
+   "w": 1600,
+   "h": 1067,
+   "alt": "House with every window lit at night",
+   "focus": "50% 55%",
+   "tone": "#2d3a47"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1000,
+   "alt": "Hands wiring a row of terminals",
+   "focus": "55% 60%",
+   "tone": "#5a4935"
+  },
+  {
+   "file": "person",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Electrician in a hard hat with arms folded",
+   "focus": "45% 40%",
+   "tone": "#71675e"
+  },
+  {
+   "file": "detail",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Pliers and cutters hanging on a pegboard",
+   "focus": "50% 50%",
+   "tone": "#595851"
+  }
+ ],
+ "roofer": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Roofer standing on a shingle roof",
+   "focus": "55% 45%",
+   "tone": "#5c6871"
+  },
+  {
+   "file": "work1",
+   "w": 1600,
+   "h": 1067,
+   "alt": "New shingles on a green gable",
+   "focus": "60% 50%",
+   "tone": "#b2b19e"
+  },
+  {
+   "file": "work2",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Dark roof tiles in neat rows",
+   "focus": "50% 50%",
+   "tone": "#585c64"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Roofer checking the edge of a house roof",
+   "focus": "60% 40%",
+   "tone": "#999490"
+  },
+  {
+   "file": "work4",
+   "w": 1600,
+   "h": 1067,
+   "alt": "House with a metal roof and dormers",
+   "focus": "55% 50%",
+   "tone": "#667575"
+  },
+  {
+   "file": "work5",
+   "w": 1600,
+   "h": 900,
+   "alt": "Clay roof tiles stacked in the sun",
+   "focus": "50% 55%",
+   "tone": "#606c52"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Gloved hands fitting a rail on roof shingles",
+   "focus": "50% 50%",
+   "tone": "#545960"
+  },
+  {
+   "file": "frame",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Worker on a new roof frame",
+   "focus": "50% 45%",
+   "tone": "#3e5559"
+  },
+  {
+   "file": "person",
+   "w": 1592,
+   "h": 1600,
+   "alt": "Bearded worker holding a level",
+   "focus": "50% 35%",
+   "tone": "#4f4439"
+  },
+  {
+   "file": "house",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Brick house with a steep shingle roof",
+   "focus": "45% 60%",
+   "tone": "#808987"
+  }
+ ],
+ "yard": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 900,
+   "alt": "Thick green lawn in evening sun",
+   "focus": "50% 70%",
+   "tone": "#616f26"
+  },
+  {
+   "file": "work1",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Cottage with full flower beds and a trimmed lawn",
+   "focus": "50% 55%",
+   "tone": "#5c6c50"
+  },
+  {
+   "file": "work2",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Curved stone path through garden beds at night",
+   "focus": "50% 60%",
+   "tone": "#373e25"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Backyard with chairs and string lights at dusk",
+   "focus": "50% 60%",
+   "tone": "#6f7057"
+  },
+  {
+   "file": "work4",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Small patio table against a planted wall",
+   "focus": "50% 65%",
+   "tone": "#9a745b"
+  },
+  {
+   "file": "work5",
+   "w": 1200,
+   "h": 1600,
+   "alt": "Layered shrubs and flowers by a pond",
+   "focus": "50% 60%",
+   "tone": "#645f55"
+  },
+  {
+   "file": "mow",
+   "w": 1600,
+   "h": 747,
+   "alt": "Crew mowing and trimming along a hedge",
+   "focus": "60% 50%",
+   "tone": "#526652"
+  },
+  {
+   "file": "trim",
+   "w": 1600,
+   "h": 1292,
+   "alt": "Worker trimming the edge of a front lawn",
+   "focus": "45% 40%",
+   "tone": "#9d977d"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Hands pruning a small tree",
+   "focus": "35% 50%",
+   "tone": "#7b7a55"
+  },
+  {
+   "file": "person",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Gardener in a sun hat working outside",
+   "focus": "60% 35%",
+   "tone": "#9fa975"
+  },
+  {
+   "file": "plant",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Gloved hands holding a plant with its roots",
+   "focus": "55% 45%",
+   "tone": "#4d4134"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Garden scoop full of dark soil",
+   "focus": "50% 45%",
+   "tone": "#4a4c4c"
+  }
+ ],
+ "cleaner": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Woman wiping window shutters with a yellow cloth",
+   "focus": "50% 40%",
+   "tone": "#636563"
+  },
+  {
+   "file": "place",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Tidy living room with a green sofa",
+   "focus": "45% 55%",
+   "tone": "#bbb6b0"
+  },
+  {
+   "file": "work1",
+   "w": 1600,
+   "h": 959,
+   "alt": "Spotless white kitchen with fresh fruit",
+   "focus": "50% 60%",
+   "tone": "#b7b3af"
+  },
+  {
+   "file": "work2",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Clean bathroom with a glass shower",
+   "focus": "55% 55%",
+   "tone": "#a5a19e"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Sofa being cleaned with a hand vacuum",
+   "focus": "60% 55%",
+   "tone": "#919294"
+  },
+  {
+   "file": "work4",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Folded laundry in a neat stack",
+   "focus": "55% 45%",
+   "tone": "#828e9c"
+  },
+  {
+   "file": "work5",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Bright open kitchen with clear counters",
+   "focus": "50% 55%",
+   "tone": "#b8ada2"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Gloved hand spraying a cleaner",
+   "focus": "65% 45%",
+   "tone": "#ccc4c7"
+  },
+  {
+   "file": "person",
+   "w": 1600,
+   "h": 900,
+   "alt": "Smiling woman in a denim shirt",
+   "focus": "50% 35%",
+   "tone": "#9a9f97"
+  },
+  {
+   "file": "detail",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Paper towels and a blue spray bottle",
+   "focus": "50% 55%",
+   "tone": "#8b979f"
+  }
+ ],
+ "lawyer": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Wall of old law books on wooden shelves",
+   "focus": "50% 50%",
+   "tone": "#4f3629"
+  },
+  {
+   "file": "place",
+   "w": 1600,
+   "h": 1201,
+   "alt": "Small meeting room with brick walls and a long table",
+   "focus": "50% 55%",
+   "tone": "#73665e"
+  },
+  {
+   "file": "work1",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Hand signing a paper on a wooden desk",
+   "focus": "60% 45%",
+   "tone": "#d0bdb0"
+  },
+  {
+   "file": "work2",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Two women talking over papers at a table",
+   "focus": "40% 45%",
+   "tone": "#96836f"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Two people shaking hands",
+   "focus": "50% 45%",
+   "tone": "#6a6866"
+  },
+  {
+   "file": "work4",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Leather-bound books behind glass",
+   "focus": "55% 45%",
+   "tone": "#3a2211"
+  },
+  {
+   "file": "work5",
+   "w": 1600,
+   "h": 900,
+   "alt": "Three people meeting around a table",
+   "focus": "50% 45%",
+   "tone": "#736e69"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Hand writing notes with a pen",
+   "focus": "45% 45%",
+   "tone": "#79858d"
+  },
+  {
+   "file": "person",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Smiling woman in a light blazer",
+   "focus": "50% 30%",
+   "tone": "#8d8e8a"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 900,
+   "alt": "Reading glasses resting on a notebook",
+   "focus": "45% 50%",
+   "tone": "#8b807c"
+  }
+ ],
+ "accountant": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Person writing notes at a desk with coffee",
+   "focus": "45% 55%",
+   "tone": "#b3afad"
+  },
+  {
+   "file": "place",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Desk by a big window with plants",
+   "focus": "60% 55%",
+   "tone": "#a3aaa9"
+  },
+  {
+   "file": "work1",
+   "w": 1600,
+   "h": 1066,
+   "alt": "Desk calculator with a paper roll",
+   "focus": "45% 50%",
+   "tone": "#e0cbac"
+  },
+  {
+   "file": "work2",
+   "w": 1600,
+   "h": 1166,
+   "alt": "Laptop and open planner on a desk",
+   "focus": "45% 55%",
+   "tone": "#9e9a96"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Two people high-fiving at a work table",
+   "focus": "50% 45%",
+   "tone": "#b9b0aa"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Hands going over papers beside a laptop",
+   "focus": "55% 55%",
+   "tone": "#949c9f"
+  },
+  {
+   "file": "person",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Older man with glasses in a green shirt",
+   "focus": "50% 35%",
+   "tone": "#9a9897"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 900,
+   "alt": "Glasses on a notebook in soft light",
+   "focus": "55% 50%",
+   "tone": "#7e7670"
+  }
+ ],
+ "dentist": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1069,
+   "alt": "Bright dental room with a blue chair",
+   "focus": "65% 55%",
+   "tone": "#bbbec4"
+  },
+  {
+   "file": "place",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Two dental chairs in a white office",
+   "focus": "50% 55%",
+   "tone": "#ded8cf"
+  },
+  {
+   "file": "place2",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Dental room with an orange chair",
+   "focus": "50% 55%",
+   "tone": "#a0948c"
+  },
+  {
+   "file": "work1",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Woman with a wide bright smile",
+   "focus": "60% 40%",
+   "tone": "#6b564a"
+  },
+  {
+   "file": "work2",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Dentist showing a patient an x-ray",
+   "focus": "60% 45%",
+   "tone": "#9b9693"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Clear aligner held up to a smile",
+   "focus": "50% 45%",
+   "tone": "#d58f64"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Dentist holding a mirror and probe",
+   "focus": "50% 45%",
+   "tone": "#9a9291"
+  },
+  {
+   "file": "person",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Smiling woman in teal scrubs",
+   "focus": "50% 25%",
+   "tone": "#93aaaf"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 1600,
+   "alt": "Bamboo toothbrushes in a glass",
+   "focus": "35% 45%",
+   "tone": "#dcdbdc"
+  }
+ ],
+ "clinic": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1043,
+   "alt": "Doctor smiling with a patient",
+   "focus": "45% 40%",
+   "tone": "#9f9083"
+  },
+  {
+   "file": "place",
+   "w": 1600,
+   "h": 1089,
+   "alt": "Clean clinic front desk",
+   "focus": "50% 50%",
+   "tone": "#abb0b0"
+  },
+  {
+   "file": "work1",
+   "w": 1063,
+   "h": 1600,
+   "alt": "Nurse checking a patient's eyes",
+   "focus": "50% 40%",
+   "tone": "#9a917d"
+  },
+  {
+   "file": "work2",
+   "w": 1063,
+   "h": 1600,
+   "alt": "Nurse taking blood pressure",
+   "focus": "50% 45%",
+   "tone": "#b17676"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1058,
+   "alt": "Nurse giving an older patient a shot",
+   "focus": "55% 40%",
+   "tone": "#a59ea2"
+  },
+  {
+   "file": "work4",
+   "w": 1063,
+   "h": 1600,
+   "alt": "Doctor looking in a patient's ear",
+   "focus": "50% 40%",
+   "tone": "#b7a292"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Two people holding hands",
+   "focus": "50% 50%",
+   "tone": "#756c64"
+  },
+  {
+   "file": "person",
+   "w": 1280,
+   "h": 1600,
+   "alt": "Smiling nurse in blue scrubs",
+   "focus": "50% 30%",
+   "tone": "#8e8aa5"
+  },
+  {
+   "file": "doctor",
+   "w": 1600,
+   "h": 900,
+   "alt": "Older doctor smiling in his office",
+   "focus": "60% 40%",
+   "tone": "#7f8787"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Stethoscope on a wooden table",
+   "focus": "60% 55%",
+   "tone": "#9e9e9e"
+  }
+ ],
+ "gym": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Woman pressing a barbell in front of a brick wall",
+   "focus": "50% 45%",
+   "tone": "#45494b"
+  },
+  {
+   "file": "place",
+   "w": 1600,
+   "h": 900,
+   "alt": "Open gym floor with weight machines",
+   "focus": "50% 55%",
+   "tone": "#797471"
+  },
+  {
+   "file": "work1",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Lifter setting up for a deadlift",
+   "focus": "40% 50%",
+   "tone": "#354a4d"
+  },
+  {
+   "file": "work2",
+   "w": 1600,
+   "h": 1188,
+   "alt": "Woman rowing a dumbbell on a bench",
+   "focus": "55% 45%",
+   "tone": "#403d3f"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Woman swinging battle ropes",
+   "focus": "30% 50%",
+   "tone": "#616165"
+  },
+  {
+   "file": "work4",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Mat class in a sunny brick studio",
+   "focus": "50% 45%",
+   "tone": "#a29999"
+  },
+  {
+   "file": "work5",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Long rack of dumbbells",
+   "focus": "40% 55%",
+   "tone": "#6a6762"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Hands gripping dumbbells",
+   "focus": "60% 50%",
+   "tone": "#4e494a"
+  },
+  {
+   "file": "person",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Man resting between sets",
+   "focus": "50% 40%",
+   "tone": "#4c5054"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Barbell plate on a rubber floor",
+   "focus": "55% 50%",
+   "tone": "#5a5a5a"
+  }
+ ],
+ "dance": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Three dancers in red dresses on a dark stage",
+   "focus": "50% 45%",
+   "tone": "#201111"
+  },
+  {
+   "file": "place",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Dance class in a sunny wood-floor studio",
+   "focus": "55% 50%",
+   "tone": "#aa8f6e"
+  },
+  {
+   "file": "work1",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Ballet dancers on pointe in a line",
+   "focus": "55% 60%",
+   "tone": "#424048"
+  },
+  {
+   "file": "work2",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Ballerina in white under blue lights",
+   "focus": "55% 50%",
+   "tone": "#203b7e"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1165,
+   "alt": "Dance team on stage at a recital",
+   "focus": "50% 55%",
+   "tone": "#141b21"
+  },
+  {
+   "file": "work4",
+   "w": 1066,
+   "h": 1600,
+   "alt": "Pair dancing in bright costumes",
+   "focus": "50% 50%",
+   "tone": "#5a454a"
+  },
+  {
+   "file": "work5",
+   "w": 1199,
+   "h": 1600,
+   "alt": "Dancer spinning in a flowing white dress",
+   "focus": "50% 45%",
+   "tone": "#2a2a2a"
+  },
+  {
+   "file": "shoes",
+   "w": 1280,
+   "h": 1600,
+   "alt": "Ballroom shoes on a wood floor",
+   "focus": "50% 70%",
+   "tone": "#906c4c"
+  },
+  {
+   "file": "person",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Dancer mid-move in yellow and blue",
+   "focus": "45% 40%",
+   "tone": "#494e4f"
+  },
+  {
+   "file": "detail",
+   "w": 1231,
+   "h": 1600,
+   "alt": "Dancers waiting in the wings",
+   "focus": "50% 55%",
+   "tone": "#3c2d25"
+  }
+ ],
+ "realtor": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Gray shingle house with a white porch in the trees",
+   "focus": "50% 50%",
+   "tone": "#696d5b"
+  },
+  {
+   "file": "house1",
+   "w": 1600,
+   "h": 1067,
+   "alt": "White house with a wraparound porch and green lawn",
+   "focus": "50% 50%",
+   "tone": "#999f86"
+  },
+  {
+   "file": "house2",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Red colonial house on a tree-lined street",
+   "focus": "55% 50%",
+   "tone": "#809693"
+  },
+  {
+   "file": "house3",
+   "w": 1600,
+   "h": 1067,
+   "alt": "White cottage with a porch in fall",
+   "focus": "50% 50%",
+   "tone": "#766f5e"
+  },
+  {
+   "file": "house4",
+   "w": 1600,
+   "h": 1201,
+   "alt": "White colonial with dormers behind tall shrubs",
+   "focus": "50% 50%",
+   "tone": "#767a6c"
+  },
+  {
+   "file": "house5",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Brick house with fall leaves on the lawn",
+   "focus": "55% 45%",
+   "tone": "#8e8c68"
+  },
+  {
+   "file": "kitchen",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Bright white kitchen with a wood island",
+   "focus": "50% 55%",
+   "tone": "#bfae9b"
+  },
+  {
+   "file": "living",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Living room with a stone fireplace by the window",
+   "focus": "50% 50%",
+   "tone": "#a09692"
+  },
+  {
+   "file": "porch",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Front porch with white wicker chairs",
+   "focus": "60% 50%",
+   "tone": "#818688"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1201,
+   "alt": "House keys next to a small model house",
+   "focus": "50% 55%",
+   "tone": "#957f6b"
+  },
+  {
+   "file": "person",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Smiling man in a light jacket",
+   "focus": "55% 35%",
+   "tone": "#937f71"
+  },
+  {
+   "file": "person2",
+   "w": 1272,
+   "h": 1600,
+   "alt": "Smiling woman in a white top",
+   "focus": "50% 35%",
+   "tone": "#d0c9c3"
+  },
+  {
+   "file": "detail",
+   "w": 1200,
+   "h": 1600,
+   "alt": "Yellow front door in a stone wall",
+   "focus": "50% 50%",
+   "tone": "#81776a"
+  }
+ ],
+ "daycare": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Play table with tubs of modeling clay and a red piano",
+   "focus": "50% 55%",
+   "tone": "#957f6d"
+  },
+  {
+   "file": "place",
+   "w": 1600,
+   "h": 1206,
+   "alt": "Playroom with a toy bin and soft color mats",
+   "focus": "60% 50%",
+   "tone": "#90736b"
+  },
+  {
+   "file": "outside",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Playground with a red train to climb on",
+   "focus": "45% 55%",
+   "tone": "#55524c"
+  },
+  {
+   "file": "work1",
+   "w": 1600,
+   "h": 1063,
+   "alt": "Bright finger-paint art in progress",
+   "focus": "50% 50%",
+   "tone": "#c0b0ae"
+  },
+  {
+   "file": "work2",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Small hands stacking picture blocks",
+   "focus": "50% 55%",
+   "tone": "#5c6569"
+  },
+  {
+   "file": "work3",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Wooden toys, blocks and a sock monkey in rows",
+   "focus": "50% 50%",
+   "tone": "#c0bcab"
+  },
+  {
+   "file": "work4",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Paintbrush leaving a red stroke",
+   "focus": "55% 45%",
+   "tone": "#ba8e6c"
+  },
+  {
+   "file": "work5",
+   "w": 1600,
+   "h": 1130,
+   "alt": "Apple on books beside letter blocks",
+   "focus": "50% 60%",
+   "tone": "#c2b6a5"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Small hands drawing with markers",
+   "focus": "50% 55%",
+   "tone": "#6a5146"
+  },
+  {
+   "file": "person",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Smiling teacher by a whiteboard",
+   "focus": "70% 35%",
+   "tone": "#afa39e"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 1200,
+   "alt": "Row of colored pencils",
+   "focus": "50% 80%",
+   "tone": "#e4ddd9"
+  }
+ ],
+ "pets": [
+  {
+   "file": "hero",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Golden retriever getting a bath",
+   "focus": "60% 40%",
+   "tone": "#9b968e"
+  },
+  {
+   "file": "work1",
+   "w": 1066,
+   "h": 1600,
+   "alt": "Fluffy groomed doodle on a pink background",
+   "focus": "50% 40%",
+   "tone": "#cd9f8e"
+  },
+  {
+   "file": "work2",
+   "w": 1068,
+   "h": 1600,
+   "alt": "Schnauzer with a fresh trim on yellow",
+   "focus": "50% 45%",
+   "tone": "#e3c151"
+  },
+  {
+   "file": "work3",
+   "w": 1280,
+   "h": 1600,
+   "alt": "Small white dog smiling outside",
+   "focus": "50% 45%",
+   "tone": "#c2ab97"
+  },
+  {
+   "file": "work4",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Yorkie resting in a doorway",
+   "focus": "55% 50%",
+   "tone": "#89705b"
+  },
+  {
+   "file": "work5",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Two dogs running down a path",
+   "focus": "50% 45%",
+   "tone": "#a5856f"
+  },
+  {
+   "file": "cat1",
+   "w": 1600,
+   "h": 1600,
+   "alt": "Orange cat on a yellow background",
+   "focus": "45% 50%",
+   "tone": "#bd8f46"
+  },
+  {
+   "file": "cat2",
+   "w": 1067,
+   "h": 1600,
+   "alt": "Long-haired calico cat",
+   "focus": "50% 45%",
+   "tone": "#766c68"
+  },
+  {
+   "file": "hands",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Dog in a pink towel getting a trim",
+   "focus": "55% 40%",
+   "tone": "#b08e8b"
+  },
+  {
+   "file": "person",
+   "w": 1600,
+   "h": 900,
+   "alt": "Smiling person hugging a dog outside",
+   "focus": "45% 45%",
+   "tone": "#8b8e86"
+  },
+  {
+   "file": "detail",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Sleepy golden puppy winking",
+   "focus": "50% 45%",
+   "tone": "#bfad9a"
+  }
  ]
 }

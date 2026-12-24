@@ -5,5 +5,12 @@
    "weight": "400 700",
    "style": "normal"
   }
+ ],
+ "Public Sans": [
+  {
+   "file": "PublicSans.woff2",
+   "weight": "400 700",
+   "style": "normal"
+  }
  ]
 }

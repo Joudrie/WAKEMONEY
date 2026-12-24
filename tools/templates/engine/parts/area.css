@@ -1,0 +1,1 @@
+.towns{display:flex;flex-wrap:wrap;gap:0 .55em;font:var(--w) clamp(1.5rem,5.500vw,2.6rem)/1.3 var(--face),serif;letter-spacing:var(--ls)}.towns li:not(:last-child)::after{content:","}.t-ask{margin:18px 0 14px}

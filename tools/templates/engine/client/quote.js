@@ -1,0 +1,5 @@
+// Puts the answers in one message. With photos, a phone's own share sheet sends them along.
+export default (el, _, t) => { const f = t.$('form.quote', el); if (!f) return; const p = t.$('input[type=file]', f), say = t.$('output', f); if (p) p.onchange = () => say.textContent = p.files.length ? `${p.files.length} ${p.files.length == 1 ? 'photo' : 'photos'} added` : '';
+  f.onsubmit = async e => { e.preventDefault(); const w = t.$('.b-what input:checked', f)?.value, A = t.$$('[data-q]', f).filter(x => x.value.trim()), n = f.elements.name.value.trim(); if (!A.length) { t.toast('Write a few words first'); return t.$('[data-q]', f).focus(); }
+    const words = `Hi, I’d like a price.${w ? `\n${w}` : ''}\n${A.map(x => `${x.dataset.q} ${x.value.trim()}`).join('\n')}${n ? `\nMy name is ${n}.` : ''}`, files = [...p?.files || []]; if (files.length && navigator.canShare?.({ files })) { try { await navigator.share({ files, text: words }); return; } catch (x) { if (x.name == 'AbortError') return; } }
+    t.send({ subject: 'Asking for a price', words: words + (files.length ? '\nI’ll send the photos next.' : '') }); }; };
