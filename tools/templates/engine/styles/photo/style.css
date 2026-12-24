@@ -193,7 +193,7 @@ main .small+.part{padding-top:0}
 .nav a:nth-child(4n+5){background:var(--main);color:var(--on)}
 .nav a:nth-child(even):last-child{grid-column:1/-1}
 .l-top.long{display:none}
-.page .t-tel{display:grid;place-items:center;flex:0 0 56px;height:56px;background:var(--light)}
+.page .t-tel{display:grid;gap:0;align-content:center;place-items:center;flex:0 0 56px;height:56px;background:var(--light)}
 .home .shots{grid-template-columns:none;grid-template-rows:250px 168px;grid-auto-flow:column;grid-auto-columns:38vw;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
 .home .shot{scroll-snap-align:start}
 .home .s1{grid-row:1/3}
