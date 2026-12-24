@@ -15,7 +15,7 @@ Read `chats/0-rules.md` and `chats/orders.md` first. They win over this file. Ne
 ```
 git fetch origin && git status          # your own branch, started from the one README.md names
 node tools/site.mjs open                # puts the working files in private/
-S=.claude/skills/add-town; mkdir -p ~/leads/in ~/leads/out ~/towns; cp $S/{lookup,first,check,direct,again,one}.md $S/open.{js,sh} ~/leads/
+S=.claude/skills/add-town; mkdir -p ~/leads/in ~/leads/out ~/towns; cp $S/{lookup,first,check,direct,again,one,proof}.md $S/open.{js,sh} ~/leads/
 ```
 Look in `work/leads/towns.json`, `work/towns/` and `private/towns.json`. If the town is already in, this is a refresh: skip to step 4.
 
@@ -57,7 +57,7 @@ One agent per pile, 10 to 15 at a time, on a smaller model if you can pick, with
 
 > Read /root/leads/first.md and do what it says. Your pile is dan01.
 
-Put today's date in the copies of `first.md`, `direct.md`, `again.md` and `one.md` in `~/leads` first.
+Put today's date in the copies of `first.md`, `direct.md`, `again.md`, `one.md` and `proof.md` in `~/leads` first.
 
 **Without searches:** keep only the names that have something to open, and use `direct.md` in that line instead of `first.md`.
 ```
@@ -74,18 +74,30 @@ python3 -I $S/greens.py --again Danvers ~/leads/in/danvers2.json      # the ones
 ```
 Run `listings.py` on that list too, then pile it the same way (prefix `danb`). New agents: "Read /root/leads/lookup.md, then /root/leads/check.md, and do what check.md says. Today is [date]. Input ..., output ..., scratch folder ...". Without searches: "Read /root/leads/again.md and do what it says. Your pile is danb01." They try to prove the first look wrong. About one in six fails here, so don't skip it. Merge with `merge.py --again`.
 
+**Proof they're open.** Only for the first ten calling days, and only names without a ✓. Pile them like before and send agents with "Read /root/leads/proof.md and do what it says. Your pile is top1." Merge with `python3 -I $S/proof.py ~/leads/out/top*.json`. It finds the ones that quietly closed, and it takes one search a name.
+
+**Another chat looked up the town first?** Its lookups are in `work/towns/<town>/fixes.json`. `python3 -I $S/from.py <town>` brings them in as a first look. Then do the second look only.
+
 ## 6. Check it yourself
 ```
 node tools/site.mjs open && node $S/apply.mjs && python3 -I $S/plan.py && node $S/verify.js && python3 -I $S/cross.py
 ```
-Run `python3 -I $S/probe.py --plan ~/leads/wide.json` too, in the background: it tries name + trade addresses for everybody without a working website, and a hit marked phone is nearly always theirs. `verify.js` opens every website on the plan again and says where "what's wrong" may not be true anymore. `cross.py` holds the plan against the Yellow Pages lists and shows every other phone number or website. Look at each one it prints. Then open ten random names by hand: website, phone, proof that they're open. If two or more are wrong, that pile gets done again.
+Run `python3 -I $S/probe.py --plan ~/leads/wide.json` too, in the background: it tries name + trade addresses for everybody without a working website, and a hit marked phone is nearly always theirs. `verify.js` opens every website on the plan again and says where "what's wrong" may not be true anymore. `cross.py` holds the plan against the Yellow Pages lists and shows every other phone number or website. Look at each one it prints. Never say a site is tiny on a phone if it loads its files from `assets.myregisteredsite.com`: those are blocked for us, and the site is fine on a real phone. Then open ten random names by hand: website, phone, proof that they're open. If two or more are wrong, that pile gets done again.
 
 ## 7. The call plan
-Settings are in `work/leads/plan.json`: who calls which towns, how many a day, the first day, days off, and `done`, the IDs already called. One person per town, so nobody gets called twice. Names from a new town fill the days that are still open. The rest wait under "Next", grouped by kind.
+Settings are in `work/leads/plan.json`: who calls which towns, how many a day, the first day, days off, and `done`, the IDs already called. One person per town, so nobody gets called twice. Names from a new town fill the days that are still open, then get days after the last one. The rest wait under "Next", grouped by kind.
+
+Days that are already set stay put. When a name drops out, `plan.py` puts the best one of the same kind in its place and says so. If nobody is waiting, it takes one from the last days, so only the end of the plan gets shorter. `--fresh` deals every day again, so never use it once Sean is calling. More settings, most of them a list of IDs with the reason:
+- `hold`: off the plan until the right phone is proven.
+- `late`: goes on the very last days, because the newest sign of life is old.
+- `locked`: a date. Up to that day nobody moves. A gap still gets filled, and new names go after it.
+- `kind` and `name`: when the records have the wrong kind of business or an old name.
+
+Two more lists live in `work/leads/`. `no-mail.json` holds businesses whose only email looked personal: `apply.mjs` empties it and keeps the phone. Make it with `mail.py`. `no-address.json` holds places whose street address we don't print.
 
 Read the first day out loud. If a line sounds like a computer wrote it, fix it in `fixes.json` and run `plan.py` again. Once a plan is in use, don't shuffle it under Sean: put the called IDs in `done` and set `start` to the next free day.
 
-Run `verify.js` again the day before the first call. Websites change.
+Run `verify.js` again the day before the first call. Websites change. It takes about 5 minutes. A site that shows it a robot check needs a look on a real phone.
 
 ## 8. Save it
 Commit `work/leads/` and any change to `tools/town.py`, and push after every step, not just at the end. `private/` and the raw records never get committed.

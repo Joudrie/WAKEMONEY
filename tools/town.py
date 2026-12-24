@@ -54,29 +54,33 @@ if not have('ov.json'):
     L=c.execute(f"""select id, names.primary as name, basic_category as cat, brand.names.primary as brand, confidence, websites, socials, emails, phones, addresses[1].freeform as addr, addresses[1].locality as town, addresses[1].postcode as zip, operating_status
 from read_parquet({F}) where bbox.xmin between {BOX[0]} and {BOX[1]} and bbox.ymin between {BOX[2]} and {BOX[3]} and (lower(addresses[1].locality) in ({','.join('?'*len(LOWS))}) or left(addresses[1].postcode,5) in ({','.join('?'*len(ZIPS))}))""",LOWS+ZIPS).df().to_dict('records')
     json.dump(L,open(R+'ov.json','w'),default=lambda v:v.tolist() if hasattr(v,'tolist') else str(v))
+# Andover and North Andover get mixed up in every source, so the zip code decides.
+NOT={'andover':'01845','north andover':'01810'}.get(low); mix=lambda z:bool(NOT and str(z or '').startswith(NOT))
 ok=lambda v:v if isinstance(v,(list,str)) or isinstance(v,float) and v==v else None
 
 # ---- 2. one row per place
 for x in sorted(J('ov.json'),key=lambda x:-(x['confidence'] or 0)):
-    if x['name']: add(x['name'],'map data',ok(x['cat']),ok(x['addr']),ok(x['phones']),ok(x['websites']),ok(x['socials']),ok(x['emails']),ok(x['brand']),x['confidence'],ok(x['operating_status']),ct=ok(x['town']))
+    if x['name'] and not mix(x['zip']): add(x['name'],'map data',ok(x['cat']),ok(x['addr']),ok(x['phones']),ok(x['websites']),ok(x['socials']),ok(x['emails']),ok(x['brand']),x['confidence'],ok(x['operating_status']),ct=ok(x['town']))
 n0=len(B)
 for r in J('npi2.json'):
     b=r['basic']; o=[x['organization_name'] for x in r.get('other_names',[]) if x.get('organization_name')]
-    a=[a for a in r['addresses'] if a['address_purpose']=='LOCATION'][0]; tx=(r.get('taxonomies') or [{}])[0].get('desc') or ''
+    a=[a for a in r['addresses'] if a['address_purpose']=='LOCATION'][0]
+    if mix(a.get('postal_code')): continue
+    tx=(r.get('taxonomies') or [{}])[0].get('desc') or ''
     add((o[0] if o else b['organization_name']).title(),'federal health registry','dental_clinic' if 'Dent' in tx else 'health_care',a['address_1'].title(),[a.get('telephone_number')],note=tx,ct=a['city'])
 SECT={'722':'restaurant','812':'personal_or_beauty_service','238':'home_service','236':'home_service','811':'automotive_service','561':'home_service','541':'professional_service','531':'real_estate_service','523':'financial_service','524':'financial_service','441':'auto_dealer','713':'gym','621':'health_care','624':'social_or_community_service','813':'civic_organization','445':'food_and_beverage_store'}
 HD='LoanNumber,DateApproved,SBAOfficeCode,ProcessingMethod,BorrowerName,BorrowerAddress,BorrowerCity,BorrowerState,BorrowerZip,LoanStatusDate,LoanStatus,Term,SBAGuarantyPercentage,InitialApprovalAmount,CurrentApprovalAmount,UndisbursedAmount,FranchiseName,ServicingLenderLocationID,ServicingLenderName,ServicingLenderAddress,ServicingLenderCity,ServicingLenderState,ServicingLenderZip,RuralUrbanIndicator,HubzoneIndicator,LMIIndicator,BusinessAgeDescription,ProjectCity,ProjectCountyName,ProjectState,ProjectZip,CD,JobsReported,NAICSCode,Race,Ethnicity,UTILITIES_PROCEED,PAYROLL_PROCEED,MORTGAGE_INTEREST_PROCEED,RENT_PROCEED,REFINANCE_EIDL_PROCEED,HEALTH_CARE_PROCEED,DEBT_INTEREST_PROCEED,BusinessType,OriginatingLenderLocationID,OriginatingLender,OriginatingLenderCity,OriginatingLenderState,Gender,Veteran,NonProfit,ForgivenessAmount,ForgivenessDate'.split(',')
 LN=collections.defaultdict(list); BT=set()
 for f in glob.glob(R+'ppp/*.txt'):
     for r in csv.reader(open(f,errors='ignore')):
-        if len(r)==53 and r[6].strip().lower() in LOWS and r[7]==ST: d=dict(zip(HD,r)); LN[re.sub(r'\W+',' ',d['BorrowerName'].upper()).strip()].append(d)
+        if len(r)==53 and r[6].strip().lower() in LOWS and r[7]==ST and not mix(r[8]): d=dict(zip(HD,r)); LN[re.sub(r'\W+',' ',d['BorrowerName'].upper()).strip()].append(d)
 person=0
 for L in LN.values():
     r=L[0]; t=r['BusinessType'].lower(); nm=r['BorrowerName']
     if ('self-employed' in t or 'sole prop' in t or 'independent' in t) and not re.search(r'llc|inc|corp|salon|hair|nail|clean|construct|land|paint|electric|plumb|design|studio|auto|servic|shop|cafe|pizza|barber|day ?care|photo|consult|&',nm,re.I): person+=1; continue
     add(nm.title(),'federal loan record',SECT.get(r['NAICSCode'][:3],'corporate_or_business_office'),r['BorrowerAddress'].title(),note=f"NAICS {r['NAICSCode']}, {r['JobsReported']} jobs (2020-21)",ct=r['BorrowerCity'])
 for r in csv.DictReader(open(R+f'eo_{ST.lower()}.csv')):
-    if r['CITY'].strip().lower() in LOWS: add(r['NAME'].title(),'IRS nonprofit list','civic_organization',r['STREET'].title(),ct=r['CITY'])
+    if r['CITY'].strip().lower() in LOWS and not mix(r['ZIP']): add(r['NAME'].title(),'IRS nonprofit list','civic_organization',r['STREET'].title(),ct=r['CITY'])
 for b in B: b['sources']=sorted(b['sources'])
 print('map',n0,'all',len(B),'loan rows that are only a person\'s name, left out',person,collections.Counter(s for b in B for s in b['sources']))
 
