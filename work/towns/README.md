@@ -15,7 +15,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Marblehead | 1,759 | 37 | 0 | 0 |
 | Swampscott with Nahant | 1,196 | 28 | 0 | 0 |
 | Pelham NH | 718 | 22 | 0 | 0 |
-| Salem NH | not yet | | | |
+| Salem NH | 3,564 | 60 | 0 | 0 |
 | Hudson NH | 1,581 | 38 | 0 | 0 |
 | Windham NH | 1,163 | 16 | 0 | 0 |
 | Gloucester | not yet | | | |
@@ -26,7 +26,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Rowley | not yet | | | |
 | Georgetown | not yet | | | |
 | Small towns | not yet | | | |
-| **All** | **25,315** | **526** | **40** | **14** |
+| **All** | **28,879** | **586** | **40** | **14** |
 
 ## The five best in each town
 
@@ -49,6 +49,8 @@ Best first, only from the ones we looked up.
 **Swampscott:** not looked up yet
 
 **Pelham NH:** not looked up yet
+
+**Salem NH:** not looked up yet
 
 **Hudson NH:** not looked up yet
 
