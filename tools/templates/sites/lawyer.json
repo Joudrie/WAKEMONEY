@@ -1,0 +1,387 @@
+{
+ "kind": "lawyer",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "book": 1,
+  "gallery": 0,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Law Office",
+ "what": "Law office",
+ "at": "31 Sample Street",
+ "town": "Reading",
+ "state": "MA",
+ "zip": "01867",
+ "spot": "Across from the common, second floor, with an elevator",
+ "phone": "(781) 555-0161",
+ "text": "(781) 555-0161",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "license": [
+  "Attorney Maria Sample is responsible for this website. It’s general information, not legal advice, and calling or writing doesn’t make you a client"
+ ],
+ "hours": {
+  "mon": [
+   "9:00-17:00"
+  ],
+  "tue": [
+   "9:00-17:00"
+  ],
+  "wed": [
+   "9:00-17:00"
+  ],
+  "thu": [
+   "9:00-17:00"
+  ],
+  "fri": [
+   "9:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "hoursNote": "Evenings and Saturdays if you set it up ahead",
+ "holidays": [
+  {
+   "on": "2026-12-25",
+   "name": "Christmas",
+   "hours": []
+  },
+  {
+   "on": "2027-01-01",
+   "name": "New Year’s Day",
+   "hours": []
+  }
+ ],
+ "notice": {
+  "say": "Taking new clients. The first call is free",
+  "to": "call"
+ },
+ "colors": {
+  "main": "#6a1b2b",
+  "second": "#c9a14a"
+ },
+ "home": {
+  "head": [
+   "Houses, wills,",
+   "plain answers"
+  ],
+  "say": "A law office in Reading for home closings, wills, probate and small landlords. The first call is free.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "What we can take off your desk"
+     ],
+     "max": 8,
+     "more": "Everything we do, with fees"
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "Who picks up the phone"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "You’ll know the fee before we start"
+     ],
+     "max": 2,
+     "more": "About the office"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Asked on almost every first call"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come up and sit down"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got a letter you don’t understand?"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "book",
+ "do": [
+  "services",
+  "people",
+  "directions"
+ ],
+ "actions": {
+  "book": {
+   "label": "Ask for a meeting",
+   "short": "Meet"
+  }
+ },
+ "list": [
+  {
+   "name": "Buying and selling a home",
+   "items": [
+    {
+     "name": "Offer and purchase and sale review",
+     "note": "Read and marked up before you sign",
+     "price": "$450"
+    },
+    {
+     "name": "Buyer’s closing",
+     "note": "Title, deed and the closing table",
+     "price": "From $1,100"
+    },
+    {
+     "name": "Seller’s closing",
+     "note": "Deed, payoff and final water bill",
+     "price": "From $950"
+    },
+    {
+     "name": "Homestead declaration",
+     "note": "Filed at the Registry of Deeds",
+     "price": "$125"
+    }
+   ]
+  },
+  {
+   "name": "Wills and probate",
+   "items": [
+    {
+     "name": "Will",
+     "note": "One person",
+     "price": "$500"
+    },
+    {
+     "name": "Will, health care proxy and power of attorney",
+     "note": "The three most people need",
+     "price": "$850"
+    },
+    {
+     "name": "Same set for a couple",
+     "note": "",
+     "price": "$1,400"
+    },
+    {
+     "name": "Trusts",
+     "note": "To keep a house out of probate, or for a child who needs help",
+     "price": "Call"
+    },
+    {
+     "name": "Probate",
+     "note": "When someone has died and you’re the one handling it",
+     "price": "Hourly"
+    }
+   ]
+  },
+  {
+   "name": "Landlords and small business",
+   "items": [
+    {
+     "name": "Lease and deposit papers",
+     "note": "Massachusetts deposit rules are strict",
+     "price": "$350"
+    },
+    {
+     "name": "Eviction, for owners of 1 to 6 units",
+     "note": "From the notice to quit through Housing Court",
+     "price": "Call"
+    },
+    {
+     "name": "Start an LLC",
+     "note": "Papers filed and an operating agreement",
+     "price": "$750"
+    },
+    {
+     "name": "Contract review",
+     "note": "Up to ten pages, back in three days",
+     "price": "$400"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Fees checked December 2026. Registry, court and state charges are extra.",
+ "book": {
+  "ask": "What is it about?",
+  "what": [
+   "Buying or selling a home",
+   "A will",
+   "Someone has died",
+   "Tenant or lease",
+   "My business"
+  ],
+  "lead": 1,
+  "step": 60,
+  "label": "Ask for this time",
+  "how": "This writes a text to the office. Please keep the details for when we talk."
+ },
+ "about": {
+  "text": [
+   "Sean and Maria do the kinds of law most families run into: a house, a will, a parent’s estate, a tenant who stopped paying.",
+   "You get the fee in writing before any work starts. If your case belongs with a different kind of lawyer, we’ll say so on the first call and give you names."
+  ],
+  "photo": "work2",
+  "sign": "Sean and Maria"
+ },
+ "people": [
+  {
+   "name": "Maria Sample",
+   "job": "Attorney",
+   "say": "Closings, wills and probate",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "What does the first call cost?",
+   "Nothing. It’s about 20 minutes. You tell us what’s going on, we tell you if we can help and what it would cost."
+  ],
+  [
+   "Do I really need a lawyer to buy a house?",
+   "The bank has one, but that lawyer works for the bank. Yours reads the purchase and sale agreement before you sign it."
+  ],
+  [
+   "What happens if I die without a will?",
+   "State law decides who gets what, and it isn’t always who you’d think. It can split things between a spouse and children."
+  ],
+  [
+   "What should I bring?",
+   "Whatever paper started this: the offer, the letter, the lease, the old will. And a photo ID."
+  ],
+  [
+   "Can you come to us?",
+   "Yes, for signing a will at home, in the hospital or at a nursing home nearby. Call and we’ll set it up."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "say": "Flat fees where we can, so nobody watches the clock.",
+   "photo": "work1",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Not sure which one you need?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Meet",
+   "head": [
+    "Ask for a meeting"
+   ],
+   "say": "In the office or by phone.",
+   "parts": [
+    [
+     "book",
+     {}
+    ],
+    [
+     "hours",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "The office"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Who you’ll talk to"
+      ]
+     }
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "Across from the common. There’s an elevator.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "place"
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before you call"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

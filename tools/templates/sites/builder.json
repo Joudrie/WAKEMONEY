@@ -1,0 +1,456 @@
+{
+ "kind": "builder",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "quote": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Building & Remodeling",
+ "town": "Lynnfield",
+ "state": "MA",
+ "zip": "01940",
+ "area": [
+  "Lynnfield",
+  "Wakefield",
+  "Reading",
+  "Melrose",
+  "Stoneham",
+  "Saugus"
+ ],
+ "phone": "(781) 555-0137",
+ "text": "(781) 555-0137",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "license": [
+  "HIC 000000",
+  "CSL CS-000000"
+ ],
+ "hours": {
+  "mon": [
+   "7:00-16:00"
+  ],
+  "tue": [
+   "7:00-16:00"
+  ],
+  "wed": [
+   "7:00-16:00"
+  ],
+  "thu": [
+   "7:00-16:00"
+  ],
+  "fri": [
+   "7:00-16:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "hoursNote": "Leave a message at night, we call back by noon",
+ "notice": {
+  "say": "Planning a spring kitchen? Cabinets need ordering in January",
+  "from": "2026-12-10",
+  "until": "2027-01-31",
+  "to": "quote"
+ },
+ "colors": {
+  "main": "#1f5a41",
+  "second": "#f0a030"
+ },
+ "home": {
+  "head": [
+   "Kitchens, baths, additions.",
+   "One crew, start to finish"
+  ],
+  "say": "We remodel older homes in Lynnfield and the towns around it, and we clean up every night.",
+  "photo": "hero",
+  "parts": [
+   [
+    "photos",
+    {
+     "head": [
+      "Rooms people cook and sleep in now"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we build"
+     ],
+     "max": 9,
+     "more": "Everything we do"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "A text every Friday"
+     ],
+     "max": 2,
+     "more": "About Sean"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "area",
+    {
+     "head": [
+      "Close enough to stop by"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Before you sign anything"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got a room in mind?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "services",
+  "photos",
+  "area"
+ ],
+ "list": [
+  {
+   "name": "Inside",
+   "items": [
+    {
+     "name": "Kitchens",
+     "note": "Cabinets, counters, moving a wall if it helps",
+     "price": "From $45,000"
+    },
+    {
+     "name": "Bathrooms",
+     "note": "Tub to shower, new tile, a fan that works",
+     "price": "From $22,000"
+    },
+    {
+     "name": "Finished basements",
+     "note": "We deal with the water first",
+     "price": "From $40,000"
+    },
+    {
+     "name": "Floors and trim",
+     "note": "New oak, or your old boards sanded",
+     "price": "From $9 a sq ft"
+    },
+    {
+     "name": "Taking out a wall",
+     "note": "With the engineer’s beam drawing",
+     "price": "Call"
+    }
+   ]
+  },
+  {
+   "name": "Outside",
+   "items": [
+    {
+     "name": "Additions",
+     "note": "From a mudroom to a second floor",
+     "price": "Call"
+    },
+    {
+     "name": "Decks",
+     "note": "Pressure-treated, cedar or composite",
+     "price": "From $18,000"
+    },
+    {
+     "name": "Porches and front steps",
+     "note": "",
+     "price": "From $8,000"
+    },
+    {
+     "name": "Windows and doors",
+     "note": "",
+     "price": "From $950 each"
+    },
+    {
+     "name": "Rot repair",
+     "note": "Sills, corner boards, window trim",
+     "price": "From $600"
+    }
+   ]
+  },
+  {
+   "name": "In-law apartments and more",
+   "items": [
+    {
+     "name": "Accessory apartment",
+     "note": "Over the garage, in the basement or out back",
+     "price": "Call"
+    },
+    {
+     "name": "Garage to living space",
+     "note": "",
+     "price": "Call"
+    },
+    {
+     "name": "Grab bars and ramps",
+     "note": "Usually done in a day",
+     "price": "From $300"
+    },
+    {
+     "name": "Punch list day",
+     "note": "Two carpenters, your whole list",
+     "price": "$1,100"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Starting prices from December 2026",
+ "photos": [
+  {
+   "file": "kitchen",
+   "say": "White kitchen, wood island, Lynnfield"
+  },
+  {
+   "file": "bath",
+   "say": "Wood vanity, oval mirrors, Melrose"
+  },
+  {
+   "file": "kitchen3",
+   "say": "Blue cabinets, wood counters, Wakefield"
+  },
+  {
+   "file": "after",
+   "say": "New floors and a fireplace wall, Reading"
+  },
+  {
+   "file": "deck",
+   "say": "A deck wide enough for everybody"
+  },
+  {
+   "file": "kitchen2",
+   "say": "Dark cabinets, open shelves, Stoneham"
+  },
+  {
+   "file": "bath2",
+   "say": "Marble walls, gold mirrors, Lynnfield"
+  },
+  {
+   "file": "before",
+   "say": "Week three, wires still showing"
+  },
+  {
+   "file": "hands",
+   "say": "Measure twice"
+  },
+  {
+   "file": "work1",
+   "say": "At the bench"
+  },
+  {
+   "file": "plans",
+   "say": "Changing it on paper is free"
+  },
+  {
+   "file": "detail",
+   "say": "Every tool has a spot"
+  }
+ ],
+ "quote": {
+  "whatAsk": "What are you thinking of?",
+  "what": [
+   "Kitchen",
+   "Bathroom",
+   "Addition",
+   "Deck or porch",
+   "Something else"
+  ],
+  "ask": [
+   "What town is the house in, and about how old is it?",
+   "When would you like to start?",
+   "What do you want to change?"
+  ],
+  "photos": 1
+ },
+ "about": {
+  "text": [
+   "Sean’s a carpenter who got tired of being one of nine names on a job, so now it’s one crew and one phone number.",
+   "You get a written price with every line on it, a start date, and a text on Friday that says what happens next week. We’re insured, and we’ll send you the certificate before we start."
+  ],
+  "photo": "person",
+  "sign": "Sean, builder"
+ },
+ "people": [
+  {
+   "name": "Sean",
+   "job": "Builder and carpenter",
+   "say": "On the job most days, not just at the signing",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "Do we need a permit?",
+   "For most of this, yes. We file it under our license and meet the inspector, so you don’t have to be home."
+  ],
+  [
+   "How much do you want up front?",
+   "No more than a third, which is the limit in Massachusetts unless something has to be special-ordered. The rest follows the work."
+  ],
+  [
+   "Can we live there while you work?",
+   "Usually. We hang plastic, set up a sink and a hot plate, and tell you which days the water is off."
+  ],
+  [
+   "How long does a kitchen take?",
+   "About eight weeks once the cabinets are here. Cabinets can take that long to arrive, so we order first and tear out later."
+  ],
+  [
+   "Our house is from before 1978. Is lead a problem?",
+   "We’re set up for it. We seal off the room, work wet and clean with special vacuums, as the lead rules ask."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we build"
+   ],
+   "say": "Starting prices for real jobs in this area. Yours depends on the house.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got a room in mind?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Quote",
+   "head": [
+    "Tell us about the house"
+   ],
+   "say": "A few lines and a photo or two. We’ll call to set up a visit.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Easier to talk?",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Rooms we’ve finished, and some we hadn’t yet"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "See your kitchen in there?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "One crew, one phone number"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Get in touch"
+   ],
+   "say": "The first visit is free and takes about an hour.",
+   "parts": [
+    [
+     "hours",
+     {}
+    ],
+    [
+     "area",
+     {
+      "head": [
+       "Where we build"
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before you sign anything"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

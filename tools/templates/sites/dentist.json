@@ -1,0 +1,484 @@
+{
+ "kind": "dentist",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "book": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Smiles",
+ "at": "77 Sample Street",
+ "town": "Melrose",
+ "state": "MA",
+ "zip": "02176",
+ "spot": "Ground floor, no stairs, free lot next door",
+ "phone": "(781) 555-0163",
+ "text": "(781) 555-0163",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "license": [
+  "Dental license DN 000000"
+ ],
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "10:00-19:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-14:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "hoursNote": "Toothache after hours? Call, the message tells you who’s on",
+ "holidays": [
+  {
+   "on": "2026-12-25",
+   "name": "Christmas",
+   "hours": []
+  },
+  {
+   "on": "2027-01-01",
+   "name": "New Year’s Day",
+   "hours": []
+  }
+ ],
+ "notice": {
+  "say": "Taking new patients, MassHealth too",
+  "to": "book"
+ },
+ "colors": {
+  "main": "#0b767c",
+  "second": "#ff8b5e"
+ },
+ "home": {
+  "head": [
+   "We fix teeth,",
+   "we don’t lecture"
+  ],
+  "say": "A dentist in Melrose for cleanings, fillings and the tooth you’ve been ignoring. New patients welcome.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "From cleanings to crowns"
+     ],
+     "max": 8,
+     "more": "All treatments and prices"
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "Who’s behind the mask"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "It’s been six years? Come in anyway"
+     ],
+     "max": 2,
+     "more": "About the office"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "A look around first"
+     ],
+     "max": 5
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Late on Wednesdays"
+     ]
+    }
+   ],
+   [
+    "docs",
+    {
+     "head": [
+      "Fill this out at home"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Before your first visit"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Tooth hurting right now?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "services",
+  "docs",
+  "directions"
+ ],
+ "list": [
+  {
+   "name": "Checkups",
+   "items": [
+    {
+     "name": "New patient visit",
+     "note": "Exam, X-rays and cleaning",
+     "price": "$210"
+    },
+    {
+     "name": "Cleaning",
+     "note": "Every six months for most people",
+     "price": "$125"
+    },
+    {
+     "name": "Kids’ checkup",
+     "note": "Cleaning and fluoride, ages 3 to 12",
+     "price": "$110"
+    },
+    {
+     "name": "Night guard",
+     "note": "For people who grind",
+     "price": "$425"
+    }
+   ]
+  },
+  {
+   "name": "Fixing a tooth",
+   "items": [
+    {
+     "name": "Toothache visit",
+     "note": "We hold time for these every day",
+     "price": "$95"
+    },
+    {
+     "name": "Filling",
+     "note": "Tooth-colored",
+     "price": "From $210"
+    },
+    {
+     "name": "Root canal",
+     "note": "Front and side teeth. Back ones may go to a root canal office",
+     "price": "From $950"
+    },
+    {
+     "name": "Crown",
+     "note": "Two visits",
+     "price": "From $1,350"
+    },
+    {
+     "name": "Pulling a tooth",
+     "note": "",
+     "price": "From $225"
+    }
+   ]
+  },
+  {
+   "name": "How they look",
+   "items": [
+    {
+     "name": "Whitening trays",
+     "note": "Made to fit, used at home",
+     "price": "$325"
+    },
+    {
+     "name": "Clear aligners",
+     "note": "After a scan, if they suit your bite",
+     "price": "From $3,900"
+    },
+    {
+     "name": "Implant crown",
+     "note": "A surgeon in town places the implant, we make the tooth",
+     "price": "Call"
+    }
+   ]
+  },
+  {
+   "name": "Paying",
+   "note": "You get the cost in writing before we start.",
+   "items": [
+    {
+     "name": "Insurance",
+     "note": "Delta Dental, Blue Cross, MetLife, MassHealth. We send in the claim",
+     "price": ""
+    },
+    {
+     "name": "Our plan, if you have no insurance",
+     "note": "Two cleanings, exams and X-rays, 15% off the rest",
+     "price": "$349 a year"
+    },
+    {
+     "name": "Bigger work",
+     "note": "Split over six months, no interest",
+     "price": ""
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices without insurance, checked December 2026",
+ "photos": [
+  {
+   "file": "hero",
+   "say": "The front room, blue chair"
+  },
+  {
+   "file": "place",
+   "say": "Two chairs by the windows"
+  },
+  {
+   "file": "work2",
+   "say": "Going over an X-ray together"
+  },
+  {
+   "file": "place2",
+   "say": "The orange chair"
+  },
+  {
+   "file": "work3",
+   "say": "Clear aligner"
+  },
+  {
+   "file": "hands",
+   "say": "Mirror and probe, that’s a checkup"
+  },
+  {
+   "file": "detail",
+   "say": "Your next toothbrush"
+  }
+ ],
+ "book": {
+  "ask": "What kind of visit?",
+  "what": [
+   [
+    "New patient visit",
+    "$210"
+   ],
+   [
+    "Cleaning",
+    "$125"
+   ],
+   [
+    "Toothache visit",
+    "$95"
+   ],
+   "Something else"
+  ],
+  "lead": 0,
+  "step": 60,
+  "how": "This writes a text to the front desk. They’ll text back to say yes. Please leave health details for the visit."
+ },
+ "about": {
+  "text": [
+   "Plenty of our patients stayed away for years because somebody made them feel bad about their gums. Nobody does that here.",
+   "Elena shows you the X-ray, says what has to be done now and what can wait, and tells you the cost. If you need a break in the middle, raise your hand and we stop."
+  ],
+  "photo": "work2",
+  "sign": "Sean, Elena and the front desk"
+ },
+ "people": [
+  {
+   "name": "Dr. Elena Sample",
+   "job": "Dentist",
+   "say": "Fillings, crowns and nervous patients",
+   "photo": "person"
+  }
+ ],
+ "docs": [
+  {
+   "name": "New patient form",
+   "file": "new-patient.pdf",
+   "say": "One page. Fill it in, print it and bring it along."
+  }
+ ],
+ "faq": [
+  [
+   "Do you take MassHealth?",
+   "Yes, for adults and kids. Bring your card and we’ll check what it covers before we start."
+  ],
+  [
+   "I have a toothache. How soon can I come?",
+   "Call when we open. We keep time every day for people in pain."
+  ],
+  [
+   "What happens at the first visit?",
+   "X-rays, a look around, and a cleaning if your gums are ready for one. Plan on about an hour."
+  ],
+  [
+   "I’m scared of the dentist. What can you do?",
+   "Tell us when you book. We’ll go slower, explain first, and give the numbing time to work."
+  ],
+  [
+   "At what age should kids start?",
+   "By their first birthday, or when the first tooth comes in. Under 3 it’s a quick look in your lap."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "Treatments and prices"
+   ],
+   "say": "What it costs if you have no insurance.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Want a price for your tooth?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": [
+    "Pick a time"
+   ],
+   "say": "We’ll text you back to say yes.",
+   "parts": [
+    [
+     "book",
+     {}
+    ],
+    [
+     "hours",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Inside the office"
+   ],
+   "say": "See the chair before you’re in it.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Ready when you are"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "The office"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Who you’ll see"
+      ]
+     }
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "Ground floor, free lot next door.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "place"
+     }
+    ],
+    [
+     "docs",
+     {
+      "head": [
+       "Fill this out at home"
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before your first visit"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

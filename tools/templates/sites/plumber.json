@@ -1,0 +1,465 @@
+{
+ "kind": "plumber",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "quote": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Plumbing, Heating & Drains",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "area": [
+  "Wakefield",
+  "Melrose",
+  "Stoneham",
+  "Reading",
+  "Lynnfield",
+  "Saugus"
+ ],
+ "phone": "(781) 555-0151",
+ "text": "(781) 555-0151",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "license": [
+  "Master Plumber 00000"
+ ],
+ "hours": {
+  "mon": [
+   "7:00-17:00"
+  ],
+  "tue": [
+   "7:00-17:00"
+  ],
+  "wed": [
+   "7:00-17:00"
+  ],
+  "thu": [
+   "7:00-17:00"
+  ],
+  "fri": [
+   "7:00-17:00"
+  ],
+  "sat": [
+   "8:00-13:00"
+  ],
+  "sun": []
+ },
+ "hoursNote": "No heat or a burst pipe: call any hour",
+ "notice": {
+  "say": "Freezing tonight? Let the far faucet drip and open the cabinet under it",
+  "from": "2026-12-15",
+  "until": "2027-03-10",
+  "to": "contact"
+ },
+ "colors": {
+  "main": "#0b63a8",
+  "second": "#e0803a"
+ },
+ "home": {
+  "head": [
+   "No heat? No water?",
+   "Call, we’ll pick up"
+  ],
+  "say": "Plumbing, boilers and drains in Wakefield and the next towns over. Nights and weekends too.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "What’s gone wrong?"
+     ],
+     "max": 10,
+     "more": "Everything we fix"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Hooked up and running"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "It’s Sean’s own phone"
+     ],
+     "max": 2,
+     "more": "About Sean"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "area",
+    {
+     "head": [
+      "Where the van goes"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "While you wait for us"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Water on the floor? Don’t type, call."
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "services",
+  "area",
+  "text"
+ ],
+ "list": [
+  {
+   "name": "Right now",
+   "note": "The first half hour is in the price",
+   "items": [
+    {
+     "name": "No heat",
+     "note": "Gas or oil, we start with the cheap causes",
+     "price": "$165 to come out"
+    },
+    {
+     "name": "Burst or frozen pipe",
+     "note": "Shut the main valve, then call",
+     "price": "$165 to come out"
+    },
+    {
+     "name": "Clogged drain",
+     "note": "Sink, tub or toilet",
+     "price": "From $195"
+    },
+    {
+     "name": "Main line backed up",
+     "note": "With a camera look afterward",
+     "price": "From $375"
+    },
+    {
+     "name": "Nights, Sundays and holidays",
+     "note": "",
+     "price": "$265 to come out"
+    }
+   ]
+  },
+  {
+   "name": "Heating and hot water",
+   "items": [
+    {
+     "name": "Boiler tune-up",
+     "note": "Cleaned, tested, ready for winter",
+     "price": "$225"
+    },
+    {
+     "name": "New boiler or furnace",
+     "note": "Gas, or oil to gas",
+     "price": "Free estimate"
+    },
+    {
+     "name": "Water heater, 40 or 50 gallon",
+     "note": "Old one hauled away, permit included",
+     "price": "From $2,100"
+    },
+    {
+     "name": "Tankless water heater",
+     "note": "",
+     "price": "From $4,200"
+    },
+    {
+     "name": "Heat pumps",
+     "note": "With the Mass Save paperwork",
+     "price": "Free estimate"
+    }
+   ]
+  },
+  {
+   "name": "Kitchens, baths and the rest",
+   "items": [
+    {
+     "name": "Faucet or shower valve",
+     "note": "",
+     "price": "From $240"
+    },
+    {
+     "name": "Toilet, new",
+     "note": "Installed, the old one gone",
+     "price": "From $425"
+    },
+    {
+     "name": "Garbage disposal",
+     "note": "",
+     "price": "From $350"
+    },
+    {
+     "name": "Sump pump",
+     "note": "Before March, if you can",
+     "price": "From $650"
+    },
+    {
+     "name": "Gas line for a stove or dryer",
+     "note": "Pressure tested and inspected",
+     "price": "From $400"
+    },
+    {
+     "name": "Leak you can’t find",
+     "note": "",
+     "price": "Call"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026",
+ "photos": [
+  {
+   "file": "work2",
+   "say": "Shower on new white tile"
+  },
+  {
+   "file": "heat",
+   "say": "New radiator under the window"
+  },
+  {
+   "file": "work1",
+   "say": "Steel sink, black faucet"
+  },
+  {
+   "file": "bath",
+   "say": "Tub, shower and a warm towel rail"
+  },
+  {
+   "file": "work4",
+   "say": "Faucet out of the wall"
+  },
+  {
+   "file": "work3",
+   "say": "A tub with room around it"
+  },
+  {
+   "file": "hands",
+   "say": "Water’s back on"
+  },
+  {
+   "file": "thermostat",
+   "say": "New thermostat, set at 63"
+  },
+  {
+   "file": "gauge",
+   "say": "Checking the pressure"
+  },
+  {
+   "file": "pipes",
+   "say": "The big stuff"
+  },
+  {
+   "file": "detail",
+   "say": "An old-style tub faucet"
+  }
+ ],
+ "quote": {
+  "whatAsk": "What’s it about?",
+  "what": [
+   "Water heater",
+   "Boiler or heat",
+   "Bath or kitchen",
+   "Drain",
+   "Something else"
+  ],
+  "ask": [
+   "What town are you in?",
+   "Gas, oil or electric heat?",
+   "What’s it doing, or what do you want put in?"
+  ],
+  "photos": 1
+ },
+ "about": {
+  "text": [
+   "Sean’s a licensed plumber who lives ten minutes from most of his customers. When you call at night, it’s his phone that rings.",
+   "You hear the price before the toolbox opens. If a $20 part fixes it, that’s what you get. We’re insured, and our work is covered for a year."
+  ],
+  "photo": "person",
+  "sign": "Sean, master plumber"
+ },
+ "people": [
+  {
+   "name": "Sean",
+   "job": "Master plumber",
+   "say": "Boilers, old pipes and odd noises",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "What should I do until you get here?",
+   "Leak: turn the main valve clockwise, usually by the meter in the basement. No heat: check the red emergency switch at the top of the stairs. It gets bumped a lot."
+  ],
+  [
+   "I smell gas. Do I call you?",
+   "Not first. Leave the house, then call 911 or the gas company from outside. We fix the line after they make it safe."
+  ],
+  [
+   "Do I need a permit for a water heater?",
+   "Yes, in Massachusetts every one needs a permit and an inspection. We take care of both."
+  ],
+  [
+   "Do you fix oil heat?",
+   "Yes, burners and boilers. We don’t deliver oil, so check the tank gauge before you call."
+  ],
+  [
+   "Can I pay by card?",
+   "Card, check or cash when the job’s done. For a new boiler we ask for a third up front."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we fix"
+   ],
+   "say": "If it holds water or makes heat, we work on it.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Water on the floor? Don’t type, call."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Quote",
+   "head": [
+    "Get a price"
+   ],
+   "say": "For jobs that can wait a day. A photo helps a lot.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Can’t wait?",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Hooked up and running"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "New bath coming?",
+      "act": "quote"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Whose phone rings at night"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Get in touch"
+   ],
+   "say": "For anything urgent, call. Texts can wait until morning.",
+   "parts": [
+    [
+     "hours",
+     {}
+    ],
+    [
+     "area",
+     {
+      "head": [
+       "Where the van goes"
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "While you wait for us"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

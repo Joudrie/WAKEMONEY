@@ -1,0 +1,447 @@
+{
+ "kind": "roofer",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "quote": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Roofing & Siding",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "area": [
+  "Woburn",
+  "Stoneham",
+  "Reading",
+  "Wakefield",
+  "Melrose",
+  "Lynnfield"
+ ],
+ "phone": "(781) 555-0157",
+ "text": "(781) 555-0157",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "license": [
+  "HIC 000000",
+  "CSL CS-000000"
+ ],
+ "hours": {
+  "mon": [
+   "7:00-17:00"
+  ],
+  "tue": [
+   "7:00-17:00"
+  ],
+  "wed": [
+   "7:00-17:00"
+  ],
+  "thu": [
+   "7:00-17:00"
+  ],
+  "fri": [
+   "7:00-17:00"
+  ],
+  "sat": [
+   "8:00-12:00"
+  ],
+  "sun": []
+ },
+ "hoursNote": "Dripping at night? Leave a message, we check until ten",
+ "notice": {
+  "say": "Icicles as long as your arm? That’s an ice dam. Call us",
+  "from": "2026-12-15",
+  "until": "2027-03-15",
+  "to": "call"
+ },
+ "colors": {
+  "main": "#24466e",
+  "second": "#e0542f"
+ },
+ "home": {
+  "head": [
+   "Something dripping?",
+   "We’ll go up and look"
+  ],
+  "say": "Roofs, siding and gutters in Woburn and the towns next door. We check it and send you photos.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "What’s going on up there?"
+     ],
+     "max": 10,
+     "more": "Everything we do"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "From the top of the ladder"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "You’ll see the photos"
+     ],
+     "max": 2,
+     "more": "About Sean"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "area",
+    {
+     "head": [
+      "Roofs we can get to"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Under a bucket, or just wondering"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Spot on the ceiling?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "services",
+  "photos",
+  "area"
+ ],
+ "list": [
+  {
+   "name": "Roofs",
+   "items": [
+    {
+     "name": "New shingle roof",
+     "note": "Old layers off, wood checked, permit included",
+     "price": "From $12,000"
+    },
+    {
+     "name": "Leak repair",
+     "note": "Chimney, vent pipe or valley",
+     "price": "From $450"
+    },
+    {
+     "name": "Flat roof",
+     "note": "Rubber, for porches and dormers",
+     "price": "From $3,500"
+    },
+    {
+     "name": "Missing shingles",
+     "note": "",
+     "price": "From $350"
+    },
+    {
+     "name": "Skylights",
+     "note": "Easiest done along with the roof",
+     "price": "From $1,400"
+    },
+    {
+     "name": "Roof check",
+     "note": "With photos of what we found",
+     "price": "Free"
+    }
+   ]
+  },
+  {
+   "name": "Winter",
+   "items": [
+    {
+     "name": "Ice dams",
+     "note": "Steamed off, no hammers or salt",
+     "price": "$450 an hour"
+    },
+    {
+     "name": "Roof snow pulled off",
+     "note": "After a foot, or if doors start to stick",
+     "price": "From $350"
+    },
+    {
+     "name": "Ice and water shield",
+     "note": "Under the new shingles, along the edges",
+     "price": "With a new roof"
+    },
+    {
+     "name": "Attic air sealing",
+     "note": "The real cure for ice dams",
+     "price": "Call"
+    }
+   ]
+  },
+  {
+   "name": "Siding and gutters",
+   "items": [
+    {
+     "name": "Vinyl siding",
+     "note": "",
+     "price": "Free estimate"
+    },
+    {
+     "name": "Fiber cement or cedar",
+     "note": "Clapboards or shingles",
+     "price": "Free estimate"
+    },
+    {
+     "name": "One-piece gutters",
+     "note": "Aluminum, made to length in your driveway",
+     "price": "From $14 a foot"
+    },
+    {
+     "name": "Gutters cleaned",
+     "note": "",
+     "price": "From $175"
+    },
+    {
+     "name": "Trim and fascia",
+     "note": "Rotten boards out, painted or wrapped",
+     "price": "From $25 a foot"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026",
+ "photos": [
+  {
+   "file": "work1",
+   "say": "New shingles on a green gable, Melrose"
+  },
+  {
+   "file": "work4",
+   "say": "New roof, all one color, Lynnfield"
+  },
+  {
+   "file": "house",
+   "say": "Steep roof, lots of corners, Reading"
+  },
+  {
+   "file": "hands",
+   "say": "Working on the shingles"
+  },
+  {
+   "file": "work3",
+   "say": "Up to have a look"
+  },
+  {
+   "file": "hero",
+   "say": "Tied in, every time"
+  },
+  {
+   "file": "work2",
+   "say": "Dark tiles, straight rows"
+  },
+  {
+   "file": "frame",
+   "say": "Framing, before the roof goes on"
+  }
+ ],
+ "quote": {
+  "whatAsk": "What do you need?",
+  "what": [
+   "New roof",
+   "A leak fixed",
+   "Ice dam",
+   "Siding",
+   "Gutters"
+  ],
+  "ask": [
+   "What’s the address?",
+   "How old is the roof, if you know?",
+   "What are you seeing, and where in the house?"
+  ],
+  "photos": 1
+ },
+ "about": {
+  "text": [
+   "Sean goes up the ladder first and takes pictures, because you shouldn’t have to take a roofer’s word for something you can’t see.",
+   "If it has five good years left, he’ll say that. Then we fix the one bad spot and see you in five years. We’re insured, and new roofs come with ten years on our work."
+  ],
+  "photo": "person",
+  "sign": "Sean, owner"
+ },
+ "people": [
+  {
+   "name": "Sean",
+   "job": "Owner",
+   "say": "First one up, last one to sweep for nails",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "Water’s coming in now. What do I do?",
+   "Put a bucket under it and poke a small hole in any bulge in the ceiling so it drains in one place. Then call. We can put a tarp on until it’s dry enough to fix."
+  ],
+  [
+   "Can you go over my old shingles?",
+   "If there’s one layer, the code may allow it. With two, it has to come off. We like to take it off either way, so we can see the wood."
+  ],
+  [
+   "How long does a new roof take?",
+   "Most houses here are one or two days, plus any rotten wood we find. We tell you the price per sheet before we start."
+  ],
+  [
+   "Will my insurance pay?",
+   "For storm damage, maybe. For old age, no. We’ll give you photos and a written estimate to send them."
+  ],
+  [
+   "What about nails in the driveway?",
+   "We lay tarps, then roll a magnet over the driveway and lawn twice, and again the next morning."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do up there"
+   ],
+   "say": "Prices are for a normal pitch. Steep roofs take longer.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Spot on the ceiling?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Quote",
+   "head": [
+    "Get a price"
+   ],
+   "say": "Your address does half the work. We can see the roof from above.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Dripping right now?",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "From the top of the ladder"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Wonder what yours looks like?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "First one up the ladder"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Get in touch"
+   ],
+   "say": "If it’s dripping, call. If it’s just old, a text is fine.",
+   "parts": [
+    [
+     "hours",
+     {}
+    ],
+    [
+     "area",
+     {
+      "head": [
+       "Roofs we can get to"
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Under a bucket, or just wondering"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

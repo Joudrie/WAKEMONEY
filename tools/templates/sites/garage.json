@@ -1,0 +1,480 @@
+{
+ "kind": "garage",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "book": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Garage",
+ "at": "640 Sample Street",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "spot": "Just off Route 1, look for the tire sign",
+ "phone": "(781) 555-0131",
+ "text": "(781) 555-0131",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "license": [
+  "Repair Shop RS 0000",
+  "Inspection Station 0000"
+ ],
+ "hours": {
+  "mon": [
+   "7:30-17:30"
+  ],
+  "tue": [
+   "7:30-17:30"
+  ],
+  "wed": [
+   "7:30-17:30"
+  ],
+  "thu": [
+   "7:30-17:30"
+  ],
+  "fri": [
+   "7:30-17:30"
+  ],
+  "sat": [
+   "8:00-12:00"
+  ],
+  "sun": []
+ },
+ "hoursNote": "Key slot in the office door, any time",
+ "notice": {
+  "say": "Sticker says 12? It’s good through December 31. Drive in",
+  "from": "2026-12-10",
+  "until": "2026-12-31",
+  "to": "hours"
+ },
+ "colors": {
+  "main": "#a81c1c",
+  "second": "#ffc21a"
+ },
+ "home": {
+  "head": [
+   "We show you the part",
+   "before we replace it"
+  ],
+  "say": "Repairs, tires and state inspections for all makes, on Sample Street in Saugus.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "What most cars come in for"
+     ],
+     "only": [
+      "Quick stops",
+      "Brakes and front end"
+     ],
+     "max": 9,
+     "more": "Everything we fix"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Rust is the first thing we look for"
+     ],
+     "max": 2,
+     "more": "About the garage"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "In the bays"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Pull right in"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Before you drop it off"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Hear a noise? Call and describe it."
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "book",
+ "do": [
+  "services",
+  "directions",
+  "hours"
+ ],
+ "list": [
+  {
+   "name": "Quick stops",
+   "items": [
+    {
+     "name": "State inspection",
+     "note": "No appointment, bring the registration",
+     "price": "$35"
+    },
+    {
+     "name": "Oil change, conventional",
+     "note": "Up to 5 quarts, filter included",
+     "price": "$55"
+    },
+    {
+     "name": "Oil change, full synthetic",
+     "note": "Up to 5 quarts, filter included",
+     "price": "$89"
+    },
+    {
+     "name": "Tire rotation",
+     "note": "Free with an oil change",
+     "price": "$30"
+    },
+    {
+     "name": "Battery",
+     "note": "Tested free, swapped while you wait",
+     "price": "From $180"
+    }
+   ]
+  },
+  {
+   "name": "Brakes and front end",
+   "items": [
+    {
+     "name": "Brake pads and rotors",
+     "note": "Per axle, most cars",
+     "price": "From $340"
+    },
+    {
+     "name": "Brake lines",
+     "note": "Salt eats them. We bend new ones here",
+     "price": "From $250"
+    },
+    {
+     "name": "Struts and shocks",
+     "note": "",
+     "price": "From $450 a pair"
+    },
+    {
+     "name": "Ball joints and tie rods",
+     "note": "The usual reason a car fails inspection",
+     "price": "Call"
+    },
+    {
+     "name": "Alignment",
+     "note": "",
+     "price": "$120"
+    }
+   ]
+  },
+  {
+   "name": "Engine and electrical",
+   "items": [
+    {
+     "name": "Check engine light",
+     "note": "We find the cause, not just the code",
+     "price": "$120"
+    },
+    {
+     "name": "Timing belt and water pump",
+     "note": "Done together, so you pay the labor once",
+     "price": "Call"
+    },
+    {
+     "name": "Alternator or starter",
+     "note": "",
+     "price": "From $380"
+    },
+    {
+     "name": "Air conditioning",
+     "note": "Leak check and recharge",
+     "price": "From $180"
+    },
+    {
+     "name": "Exhaust",
+     "note": "Welded when it can be, replaced when it can’t",
+     "price": "Call"
+    }
+   ]
+  },
+  {
+   "name": "Tires",
+   "items": [
+    {
+     "name": "Four new tires",
+     "note": "Mounted, balanced, old ones gone",
+     "price": "From $480"
+    },
+    {
+     "name": "Snow tires, on their own rims",
+     "note": "Bolted on and torqued",
+     "price": "$60"
+    },
+    {
+     "name": "Snow tires, on your rims",
+     "note": "Mounted and balanced",
+     "price": "$110"
+    },
+    {
+     "name": "Flat repair",
+     "note": "If the hole is in the tread",
+     "price": "$30"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026",
+ "photos": [
+  {
+   "file": "hands",
+   "say": "New clamp on the exhaust"
+  },
+  {
+   "file": "wheel",
+   "say": "Lug nuts, tightened to spec"
+  },
+  {
+   "file": "work2",
+   "say": "New tire going on"
+  },
+  {
+   "file": "work1",
+   "say": "Belts and pulleys, cleaned up"
+  },
+  {
+   "file": "work3",
+   "say": "Checking the front end"
+  },
+  {
+   "file": "work4",
+   "say": "Looking for a leak"
+  },
+  {
+   "file": "under",
+   "say": "All the way underneath"
+  },
+  {
+   "file": "work5",
+   "say": "Tires in stock"
+  },
+  {
+   "file": "place",
+   "say": "The bays"
+  },
+  {
+   "file": "mechanic",
+   "say": "Head first"
+  },
+  {
+   "file": "detail",
+   "say": "Every wrench has a hook"
+  }
+ ],
+ "book": {
+  "ask": "What does it need?",
+  "what": [
+   [
+    "Oil change",
+    "From $55"
+   ],
+   [
+    "Brakes",
+    "From $340"
+   ],
+   [
+    "Check engine light",
+    "$120"
+   ],
+   [
+    "Snow tires on",
+    "From $60"
+   ],
+   "Something else"
+  ],
+  "step": 60
+ },
+ "about": {
+  "text": [
+   "Sean’s been fixing cars that live outside in the salt all winter, so rust is the first thing we look for and the first thing we tell you about.",
+   "You get a price before we start. If we find something else, we call, and we’ll tell you if it can wait until spring. Parts and labor are covered for 12 months or 12,000 miles."
+  ],
+  "photo": "person",
+  "sign": "Sean, owner"
+ },
+ "people": [
+  {
+   "name": "Sean",
+   "job": "Owner",
+   "say": "Answers the phone and does the electrical work",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "Do I need an appointment for a sticker?",
+   "No. Drive in until an hour before we close. The last few days of the month get busy, so come early."
+  ],
+  [
+   "What if I fail inspection?",
+   "You have 60 days to fix it, and one free retest if you bring it back here in that time. You don’t have to have the work done by us."
+  ],
+  [
+   "Can I drop it off the night before?",
+   "Yes. Park it out front and put the key through the slot in the office door with your name and number."
+  ],
+  [
+   "Can I bring my own parts?",
+   "For most jobs, yes. We guarantee our work, but not a part we didn’t buy."
+  ],
+  [
+   "How long will I be without the car?",
+   "Brakes and tires are usually same day. For anything bigger we’ll give you a day, and call if it moves."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we fix"
+   ],
+   "say": "Prices are for most cars. Trucks and European cars can run higher.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Hear a noise? Call and describe it."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": [
+    "Pick a drop-off time"
+   ],
+   "say": "State inspections don’t need one. Just drive in.",
+   "parts": [
+    [
+     "book",
+     {}
+    ],
+    [
+     "hours",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "In the bays"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got one for us?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Who’s under your car"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "Just off Route 1. Most of our cars come from Saugus, Melrose, Lynnfield and Wakefield.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "place"
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before you drop it off"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

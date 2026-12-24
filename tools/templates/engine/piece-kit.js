@@ -35,7 +35,7 @@ export const play = async (box, make, d) => {
   // slow phone: fewer dots first, then every second or third frame
   const go = now => { id = requestAnimationFrame(go); const real = now - last; last = now; slow += Math.min(real, 200); if (++n == 45) { const pr = S.r.getPixelRatio(); if (slow / n > 24) { if (pr > 1) { S.r.setPixelRatio(Math.max(1, pr - .4)); S.fit(); } else every = Math.min(3, every + 1); } slow = n = 0; } f += real; if (n % every) return; draw(clamp(f / 1000, 0, .05)); f = 0; };
   for (let i = 0; i < (still ? 90 : 1); i++) { age += .033; S.turn(.033, age); step(.033, age, 0); } if (!still) age = 0;
-  await S.r.compileAsync(S.scene, S.cam).catch(() => { }); c.addEventListener('webglcontextlost', () => { cancelAnimationFrame(id); io.disconnect(); box.classList.remove('live'); box.classList.add('flat'); });
+  if (S.r.extensions.has('KHR_parallel_shader_compile')) await S.r.compileAsync(S.scene, S.cam).catch(() => { }); c.addEventListener('webglcontextlost', () => { cancelAnimationFrame(id); io.disconnect(); box.classList.remove('live'); box.classList.add('flat'); });
   const io = new IntersectionObserver(([e]) => { if (e.isIntersecting == on || still) return; on = !on; cancelAnimationFrame(id); if (on) { last = performance.now(); slow = n = f = 0; id = requestAnimationFrame(go); } });
-  S.fresh = () => S.r.render(S.scene, S.cam); box.append(c); new ResizeObserver(S.fit).observe(box); S.fit(); io.observe(box); return S;
+  S.fresh = () => S.r.render(S.scene, S.cam); box.append(c); new ResizeObserver(S.fit).observe(box); S.fit(); io.observe(box); S.draw = draw; return S;
 };

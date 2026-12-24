@@ -1,0 +1,462 @@
+{
+ "kind": "salon",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "book": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Hair",
+ "at": "75 Sample Street, Floor 2",
+ "town": "Reading",
+ "state": "MA",
+ "zip": "01867",
+ "spot": "One flight up, there’s an elevator",
+ "phone": "(781) 555-0123",
+ "text": "(781) 555-0123",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "hours": {
+  "mon": [],
+  "tue": [
+   "9:00-18:00"
+  ],
+  "wed": [
+   "9:00-18:00"
+  ],
+  "thu": [
+   "10:00-20:00"
+  ],
+  "fri": [
+   "9:00-18:00"
+  ],
+  "sat": [
+   "8:00-16:00"
+  ],
+  "sun": []
+ },
+ "hoursNote": "Thursday nights fill up first",
+ "notice": {
+  "say": "Closed December 31 and New Year’s Day",
+  "from": "2026-12-20",
+  "until": "2027-01-01",
+  "to": "hours"
+ },
+ "colors": {
+  "main": "#6a2c70",
+  "second": "#f08a5d"
+ },
+ "home": {
+  "head": [
+   "Color that grows out",
+   "as nicely as it started"
+  ],
+  "say": "Cuts, color and wedding hair in Reading, five minutes from the train.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "What it costs"
+     ],
+     "say": "Every price includes the wash and the talk.",
+     "max": 9,
+     "more": "All prices"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Out of our chairs"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "Meet Denise"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "First we talk, then we mix"
+     ],
+     "max": 2,
+     "more": "About the salon"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the stairs"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Before your appointment"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "When did you last sit still for an hour?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "prices",
+  "photos",
+  "directions"
+ ],
+ "list": [
+  {
+   "name": "Cuts and styling",
+   "items": [
+    {
+     "name": "Cut and blow-dry",
+     "note": "Wash included, about an hour",
+     "price": "$75"
+    },
+    {
+     "name": "Short cut",
+     "note": "Above the ears, 30 minutes",
+     "price": "$48"
+    },
+    {
+     "name": "Kids 10 and under",
+     "note": "Dry cut",
+     "price": "$32"
+    },
+    {
+     "name": "Bangs trim",
+     "note": "Between cuts, no wash",
+     "price": "$15"
+    },
+    {
+     "name": "Blow-dry",
+     "note": "Straight, smooth or waves",
+     "price": "$50"
+    }
+   ]
+  },
+  {
+   "name": "Color",
+   "note": "Long or thick hair can cost more. We tell you before we mix.",
+   "items": [
+    {
+     "name": "Roots",
+     "note": "One color, up to an inch and a half",
+     "price": "$90"
+    },
+    {
+     "name": "All-over color",
+     "note": "",
+     "price": "From $115"
+    },
+    {
+     "name": "Partial highlights",
+     "note": "Around the face and the top",
+     "price": "From $145"
+    },
+    {
+     "name": "Full highlights",
+     "note": "Toner included",
+     "price": "From $195"
+    },
+    {
+     "name": "Balayage",
+     "note": "Painted by hand, plan on three hours",
+     "price": "From $240"
+    },
+    {
+     "name": "Bright colors",
+     "note": "Violet, blue, pink. Talk to us first",
+     "price": "Ask"
+    }
+   ]
+  },
+  {
+   "name": "Wedding and treatments",
+   "items": [
+    {
+     "name": "Updo",
+     "note": "Bring a picture",
+     "price": "$95"
+    },
+    {
+     "name": "Bridal hair",
+     "note": "With a trial run a few weeks before",
+     "price": "From $225"
+    },
+    {
+     "name": "Bond repair treatment",
+     "note": "For hair that’s been lightened a lot",
+     "price": "$45"
+    },
+    {
+     "name": "Smoothing treatment",
+     "note": "Lasts about three months",
+     "price": "From $250"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026. Need to cancel? A day’s notice and there’s no charge.",
+ "photos": [
+  {
+   "file": "work1",
+   "say": "Soft waves, lighter at the ends"
+  },
+  {
+   "file": "work2",
+   "say": "Highlights through brown hair"
+  },
+  {
+   "file": "work3",
+   "say": "Braided updo going in"
+  },
+  {
+   "file": "work5",
+   "say": "Violet into blue"
+  },
+  {
+   "file": "work4",
+   "say": "Foils, halfway there"
+  },
+  {
+   "file": "hands",
+   "say": "An inch off the ends"
+  },
+  {
+   "file": "wash",
+   "say": "The nice part"
+  },
+  {
+   "file": "place",
+   "say": "The mirrors"
+  },
+  {
+   "file": "place2",
+   "say": "The burgundy chairs"
+  },
+  {
+   "file": "detail",
+   "say": "Everything within reach"
+  }
+ ],
+ "book": {
+  "ask": "What are we doing?",
+  "what": [
+   [
+    "Cut and blow-dry",
+    "$75"
+   ],
+   [
+    "Roots",
+    "$90"
+   ],
+   [
+    "Highlights",
+    "From $145"
+   ],
+   [
+    "Blow-dry",
+    "$50"
+   ],
+   [
+    "Just a talk about color",
+    "Free"
+   ]
+  ],
+  "step": 60
+ },
+ "about": {
+  "text": [
+   "Before we touch your hair we talk about it: how much time you spend on it, when you last colored it, and how often you want to come back.",
+   "If the picture you brought needs two visits, we say so and tell you what both will cost."
+  ],
+  "photo": "hands",
+  "sign": "Everyone at Sean’s"
+ },
+ "people": [
+  {
+   "name": "Denise",
+   "job": "Color and cuts",
+   "say": "Curls, coils and going gray on purpose. Tuesday to Saturday",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "How much will my color cost?",
+   "It depends on length and thickness. Text us a photo in daylight and we’ll give you a price range before you book."
+  ],
+  [
+   "What if I have to cancel?",
+   "Call or text a day ahead and there’s no charge. After that we ask for half."
+  ],
+  [
+   "Do I need a patch test?",
+   "For permanent color, yes, if it’s your first time with us. Stop by two days before. It takes five minutes."
+  ],
+  [
+   "What if I don’t like it?",
+   "Tell us within a week and we’ll fix it, no charge."
+  ],
+  [
+   "Do you sell gift cards?",
+   "Yes, for any amount, at the front desk or over the phone."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "Prices"
+   ],
+   "say": "You’ll know the number before we start.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Found what you want?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": [
+    "Pick a time"
+   ],
+   "say": "New here? Pick the closest thing and tell us the rest by text.",
+   "parts": [
+    [
+     "book",
+     {}
+    ],
+    [
+     "hours",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Out of our chairs"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Seen one you like? Bring it."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Who does your hair"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Meet Denise"
+      ]
+     }
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "One flight up, there’s an elevator.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "place2"
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before your appointment"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

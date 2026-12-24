@@ -1,0 +1,436 @@
+{
+ "kind": "body",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "quote": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Auto Body & Detailing",
+ "at": "18 Sample Street, Rear",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "spot": "Last building on the left, big gray doors",
+ "phone": "(781) 555-0134",
+ "text": "(781) 555-0134",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "license": [
+  "Repair Shop RS 0000"
+ ],
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [
+   "9:00-12:00"
+  ],
+  "sun": []
+ },
+ "hoursNote": "Saturday is for estimates and pick-ups",
+ "colors": {
+  "main": "#d63c0b",
+  "second": "#1b3fae"
+ },
+ "home": {
+  "head": [
+   "Dents out, paint matched,",
+   "bugs off the bumper"
+  ],
+  "say": "Collision repair, paint and hand detailing in Woburn. Send photos, get a price.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "From crumpled to clean"
+     ],
+     "max": 10,
+     "more": "Everything we do"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Paint you can see yourself in"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "We’ll argue with the insurance"
+     ],
+     "max": 2,
+     "more": "About the shop"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Bring it by"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "After an accident"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "How bad is it? Send a photo."
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "services",
+  "photos",
+  "directions"
+ ],
+ "list": [
+  {
+   "name": "After an accident",
+   "items": [
+    {
+     "name": "Collision repair",
+     "note": "Any insurance company, any make",
+     "price": "Free estimate"
+    },
+    {
+     "name": "Bumper repair or replacement",
+     "note": "",
+     "price": "From $450"
+    },
+    {
+     "name": "Paintless dent repair",
+     "note": "Door dings and hail, no paint needed",
+     "price": "From $125"
+    },
+    {
+     "name": "Frame straightening",
+     "note": "Measured before and after",
+     "price": "Call"
+    },
+    {
+     "name": "Glass and mirrors",
+     "note": "",
+     "price": "Call"
+    }
+   ]
+  },
+  {
+   "name": "Paint and rust",
+   "items": [
+    {
+     "name": "One panel",
+     "note": "Matched to your car as it is today, not to the code",
+     "price": "From $550"
+    },
+    {
+     "name": "Full respray",
+     "note": "",
+     "price": "From $4,500"
+    },
+    {
+     "name": "Rocker panels",
+     "note": "Rust cut out, new steel welded in",
+     "price": "From $700 a side"
+    },
+    {
+     "name": "Scratches and curb rash",
+     "note": "",
+     "price": "From $150"
+    },
+    {
+     "name": "Headlights cleared",
+     "note": "Both, about an hour",
+     "price": "$95"
+    }
+   ]
+  },
+  {
+   "name": "Detailing",
+   "note": "Trucks and SUVs cost a little more",
+   "items": [
+    {
+     "name": "Hand wash and vacuum",
+     "note": "",
+     "price": "$60"
+    },
+    {
+     "name": "Inside, top to bottom",
+     "note": "Seats, mats, vents, the works",
+     "price": "From $180"
+    },
+    {
+     "name": "Inside and out",
+     "note": "With clay and wax, plan on a day",
+     "price": "From $300"
+    },
+    {
+     "name": "Ceramic coating",
+     "note": "Polished first",
+     "price": "From $900"
+    },
+    {
+     "name": "Dog hair or a spilled latte",
+     "note": "It happens",
+     "price": "Add $50"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026",
+ "photos": [
+  {
+   "file": "work2",
+   "say": "Deep blue, polished"
+  },
+  {
+   "file": "work1",
+   "say": "Orange door, no swirls"
+  },
+  {
+   "file": "work3",
+   "say": "Red paint, clean chrome"
+  },
+  {
+   "file": "work4",
+   "say": "Red muscle car, back on the road"
+  },
+  {
+   "file": "after",
+   "say": "Dark red with a mirror finish"
+  },
+  {
+   "file": "work5",
+   "say": "Wheel, down to the lug nuts"
+  },
+  {
+   "file": "inside",
+   "say": "Old dashboard, not a speck"
+  },
+  {
+   "file": "wash",
+   "say": "By hand, two buckets"
+  },
+  {
+   "file": "hands",
+   "say": "Cutting and grinding"
+  },
+  {
+   "file": "place",
+   "say": "Down to the metal on the stands"
+  }
+ ],
+ "quote": {
+  "whatAsk": "What is it?",
+  "what": [
+   "Accident",
+   "Dent or scratch",
+   "Rust",
+   "Detailing"
+  ],
+  "ask": [
+   "What year, make and model?",
+   "Is it going through insurance?",
+   "What happened, and where on the car?"
+  ],
+  "photos": 1
+ },
+ "about": {
+  "text": [
+   "Sean does the estimates himself. You get a list of what’s bent, what’s painted and what’s replaced, in words you can read. Paint and bodywork are guaranteed as long as you own the car.",
+   "Then we call the insurance company, so the back-and-forth about money is between us and them."
+  ],
+  "photo": "person",
+  "sign": "Sean, owner"
+ },
+ "people": [
+  {
+   "name": "Sean",
+   "job": "Owner and estimator",
+   "say": "The one who walks around your car with you",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "Do I have to use the shop my insurance picks?",
+   "No. In Massachusetts you choose the shop. Tell them the car is coming here and we’ll take it from there."
+  ],
+  [
+   "What do I pay?",
+   "Usually just your deductible. If the other driver was at fault, you may get that back."
+  ],
+  [
+   "Can you give me a price from photos?",
+   "A range, yes. Send one from far back, one up close and one of the plate side. We’ll set the final price when we see it."
+  ],
+  [
+   "Will I get a rental?",
+   "If your policy has rental coverage, the insurance pays up to its limit. We’ll help you set it up."
+  ],
+  [
+   "How long will it take?",
+   "A bumper is two or three days. Bigger jobs wait on parts, and we text you when they land."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "say": "The estimate is free, with or without insurance.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "How bad is it? Send a photo."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Quote",
+   "head": [
+    "Show us the damage"
+   ],
+   "say": "Two or three photos in daylight are enough.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Not safe to drive? Call.",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Paint you can see yourself in"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Want yours to look like that?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Who does the estimate"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "Last building on the left, big gray doors. Fifteen minutes from Stoneham, Reading or Wakefield.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "place"
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "After an accident"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

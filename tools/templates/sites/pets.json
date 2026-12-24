@@ -1,0 +1,489 @@
+{
+ "kind": "pets",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "book": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Wet Dogs",
+ "what": "Dog and cat groomer",
+ "at": "66 Sample Street",
+ "town": "Melrose",
+ "state": "MA",
+ "zip": "02176",
+ "spot": "Next to the park, there’s a hook for the leash",
+ "phone": "(781) 555-0169",
+ "text": "(781) 555-0169",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "hours": {
+  "mon": [],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-19:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [
+   "8:00-15:00"
+  ],
+  "sun": []
+ },
+ "hoursNote": "Last full groom goes in three hours before we close",
+ "holidays": [
+  {
+   "on": "2026-12-25",
+   "name": "Christmas",
+   "hours": []
+  },
+  {
+   "on": "2027-01-01",
+   "name": "New Year’s Day",
+   "hours": []
+  }
+ ],
+ "notice": {
+  "say": "Taking new dogs and cats. Next openings are next week",
+  "to": "book"
+ },
+ "colors": {
+  "main": "#5a3a9c",
+  "second": "#ffce2e"
+ },
+ "home": {
+  "head": [
+   "In muddy,",
+   "out fluffy"
+  ],
+  "say": "Baths, haircuts and nails for dogs and cats in Melrose. One pet at a time, no rows of cages.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "By the size of the dog"
+     ],
+     "max": 8,
+     "more": "All the prices"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Good dogs, good cats"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "No kennel, no rush"
+     ],
+     "max": 2,
+     "more": "About the shop"
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "Who’s holding the scissors"
+     ]
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Drop off, go get a coffee"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Before you drop off"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Can you smell the dog from there?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "prices",
+  "photos",
+  "directions"
+ ],
+ "list": [
+  {
+   "name": "Dogs",
+   "note": "A bath comes with brushing, ears and nails. A full groom adds the haircut.",
+   "cols": [
+    "Bath",
+    "Full groom"
+   ],
+   "items": [
+    {
+     "name": "Small",
+     "note": "Up to 25 pounds",
+     "price": [
+      "$50",
+      "$80"
+     ]
+    },
+    {
+     "name": "Medium",
+     "note": "25 to 50 pounds",
+     "price": [
+      "$65",
+      "$100"
+     ]
+    },
+    {
+     "name": "Large",
+     "note": "50 to 80 pounds",
+     "price": [
+      "$80",
+      "$130"
+     ]
+    },
+    {
+     "name": "Doodles and curly coats",
+     "note": "They take longer",
+     "price": [
+      "From $85",
+      "From $140"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cats",
+   "items": [
+    {
+     "name": "Short hair",
+     "note": "Brush-out and nails",
+     "price": "$55"
+    },
+    {
+     "name": "Long hair",
+     "note": "Brush-out and nails",
+     "price": "$75"
+    },
+    {
+     "name": "Lion cut",
+     "note": "For coats past brushing",
+     "price": "$110"
+    }
+   ]
+  },
+  {
+   "name": "Walk in",
+   "items": [
+    {
+     "name": "Nails",
+     "note": "Dogs and cats, about ten minutes",
+     "price": "$20"
+    },
+    {
+     "name": "Nails, filed smooth",
+     "note": "",
+     "price": "$28"
+    },
+    {
+     "name": "Face, feet and tail end",
+     "note": "Between haircuts",
+     "price": "$40"
+    }
+   ]
+  },
+  {
+   "name": "Extra",
+   "items": [
+    {
+     "name": "Puppy’s first visit",
+     "note": "Under 5 months. Bath, nails and a lot of treats",
+     "price": "$45"
+    },
+    {
+     "name": "Shedding bath",
+     "note": "Less of it on your couch",
+     "price": "$25"
+    },
+    {
+     "name": "Mats",
+     "note": "Per 15 minutes, only if we have to",
+     "price": "$15"
+    },
+    {
+     "name": "Skunk",
+     "note": "Call first. Please call first",
+     "price": "From $40"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026",
+ "photos": [
+  {
+   "file": "work2",
+   "say": "Schnauzer, fresh trim"
+  },
+  {
+   "file": "work1",
+   "say": "Doodle, face and feet"
+  },
+  {
+   "file": "hands",
+   "say": "Towel first, then the trim"
+  },
+  {
+   "file": "work3",
+   "say": "Little white dog, just brushed"
+  },
+  {
+   "file": "cat1",
+   "say": "Came in for nails"
+  },
+  {
+   "file": "work5",
+   "say": "Straight back outside"
+  },
+  {
+   "file": "cat2",
+   "say": "Long hair, no knots"
+  },
+  {
+   "file": "work4",
+   "say": "Waiting for a ride home"
+  },
+  {
+   "file": "detail",
+   "say": "Tired after a bath"
+  }
+ ],
+ "book": {
+  "ask": "Who’s coming in?",
+  "what": [
+   [
+    "Small dog, full groom",
+    "$80"
+   ],
+   [
+    "Medium dog, full groom",
+    "$100"
+   ],
+   [
+    "Large dog, full groom",
+    "$130"
+   ],
+   [
+    "Doodle, full groom",
+    "From $140"
+   ],
+   [
+    "Just a bath",
+    "From $50"
+   ],
+   [
+    "Cat",
+    "From $55"
+   ]
+  ],
+  "lead": 1,
+  "step": 90,
+  "how": "This writes a text to the shop. Add your pet’s name and breed before you send it."
+ },
+ "about": {
+  "text": [
+   "Sean started out washing dogs in a garage with a garden hose. There’s warm water now, and a tub that big dogs can walk into.",
+   "Nia works with one animal at a time, start to finish, so nobody sits in a cage listening to dryers. If a dog has had enough, we stop and finish another day."
+  ],
+  "photo": "hands",
+  "sign": "Sean and Nia"
+ },
+ "people": [
+  {
+   "name": "Nia",
+   "job": "Groomer, trained in pet first aid",
+   "say": "Doodles, old dogs and cats who’d rather not",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "Do you need shot records?",
+   "Yes, proof of rabies, which Massachusetts requires for dogs and cats. A photo of the certificate is fine."
+  ],
+  [
+   "How long does it take?",
+   "A bath is about an hour and a half, a full groom two to three hours. We text you when your dog is ready."
+  ],
+  [
+   "My dog is badly matted. Will you shave it all off?",
+   "Only if brushing would hurt. We’ll show you and ask before we do it."
+  ],
+  [
+   "My dog is old, or bites at the dryer. Is that okay?",
+   "Usually, yes. Tell us when you book so we leave extra time."
+  ],
+  [
+   "What if I’m running late?",
+   "Text us. After 20 minutes we may have to move you to another day. At closing we wait with your dog, nobody gets left."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "Prices"
+   ],
+   "say": "By size. We tell you before we start if it’ll be more.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Not sure about the size?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": [
+    "Pick a time"
+   ],
+   "say": "Nails? Just walk in.",
+   "parts": [
+    [
+     "book",
+     {}
+    ],
+    [
+     "hours",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Good dogs, good cats"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Yours next?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "The shop"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Who’s holding the scissors"
+      ]
+     }
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "Next to the park.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "work5"
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before you drop off"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

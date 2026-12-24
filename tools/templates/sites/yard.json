@@ -1,0 +1,482 @@
+{
+ "kind": "yard",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "quote": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Landscaping & Tree Work",
+ "town": "Reading",
+ "state": "MA",
+ "zip": "01867",
+ "area": [
+  "Reading",
+  "Wakefield",
+  "Lynnfield",
+  "Stoneham",
+  "Woburn"
+ ],
+ "phone": "(781) 555-0162",
+ "text": "(781) 555-0162",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "license": [
+  "HIC 000000",
+  "Pesticide License 00000"
+ ],
+ "hours": {
+  "mon": [
+   "7:00-17:00"
+  ],
+  "tue": [
+   "7:00-17:00"
+  ],
+  "wed": [
+   "7:00-17:00"
+  ],
+  "thu": [
+   "7:00-17:00"
+  ],
+  "fri": [
+   "7:00-17:00"
+  ],
+  "sat": [
+   "8:00-13:00"
+  ],
+  "sun": []
+ },
+ "hoursNote": "When it snows, we’re up before you are",
+ "notice": {
+  "say": "Still a few driveways open on the plow list",
+  "from": "2026-12-01",
+  "until": "2027-02-15",
+  "to": "quote"
+ },
+ "colors": {
+  "main": "#3d7a17",
+  "second": "#e8483f"
+ },
+ "home": {
+  "head": [
+   "You keep the weekend.",
+   "We’ll take the yard"
+  ],
+  "say": "Mowing, cleanups, patios, trees and plowing in Reading and nearby. Same crew all year.",
+  "photo": "hero",
+  "parts": [
+   [
+    "photos",
+    {
+     "head": [
+      "Yards you’d want to sit in"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do, by season"
+     ],
+     "max": 10,
+     "more": "All of it, with prices"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "One mower, then a crew"
+     ],
+     "max": 2,
+     "more": "About Sean"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "area",
+    {
+     "head": [
+      "Where the trucks go"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Over the fence"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "What’s bugging you out there?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "services",
+  "photos",
+  "area"
+ ],
+ "list": [
+  {
+   "name": "Every week or two",
+   "items": [
+    {
+     "name": "Mowing",
+     "note": "Edged and blown off, up to a quarter acre",
+     "price": "From $55 a visit"
+    },
+    {
+     "name": "Weeding the beds",
+     "note": "",
+     "price": "$65 an hour"
+    },
+    {
+     "name": "Hedges and shrubs",
+     "note": "Lilacs after they bloom, not before",
+     "price": "From $150"
+    },
+    {
+     "name": "Feeding and weed control",
+     "note": "Five visits, April to October",
+     "price": "From $75 a visit"
+    }
+   ]
+  },
+  {
+   "name": "Spring and fall",
+   "items": [
+    {
+     "name": "Spring cleanup",
+     "note": "Winter mess out, beds cut fresh",
+     "price": "From $375"
+    },
+    {
+     "name": "Mulch",
+     "note": "Delivered and spread",
+     "price": "$95 a yard"
+    },
+    {
+     "name": "Aerate and seed",
+     "note": "Late August to early October",
+     "price": "From $300"
+    },
+    {
+     "name": "Fall cleanup",
+     "note": "Two visits, because the oaks drop late",
+     "price": "From $425"
+    },
+    {
+     "name": "Gutters while we’re there",
+     "note": "",
+     "price": "From $125"
+    }
+   ]
+  },
+  {
+   "name": "Built and planted",
+   "items": [
+    {
+     "name": "Patios and walks",
+     "note": "Pavers or bluestone on a deep stone base",
+     "price": "From $28 a sq ft"
+    },
+    {
+     "name": "Stone walls",
+     "note": "",
+     "price": "Free estimate"
+    },
+    {
+     "name": "New beds and shrubs",
+     "note": "Things the deer leave alone",
+     "price": "From $600"
+    },
+    {
+     "name": "New lawn",
+     "note": "Sod or seed, with fresh loam",
+     "price": "Free estimate"
+    }
+   ]
+  },
+  {
+   "name": "Trees and snow",
+   "items": [
+    {
+     "name": "Tree pruning",
+     "note": "",
+     "price": "From $400"
+    },
+    {
+     "name": "Tree taken down",
+     "note": "Chipped and hauled, stump extra",
+     "price": "From $900"
+    },
+    {
+     "name": "Stump ground out",
+     "note": "",
+     "price": "From $175"
+    },
+    {
+     "name": "Driveway plowed",
+     "note": "Two cars, up to six inches",
+     "price": "From $60"
+    },
+    {
+     "name": "Walks and steps",
+     "note": "Shoveled and salted",
+     "price": "From $35"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Starting prices from December 2026",
+ "photos": [
+  {
+   "file": "work1",
+   "say": "Beds in full bloom, lawn trimmed"
+  },
+  {
+   "file": "work3",
+   "say": "Backyard, just before dark"
+  },
+  {
+   "file": "person",
+   "say": "Edges, every visit"
+  },
+  {
+   "file": "work2",
+   "say": "Stone path that curves with the beds"
+  },
+  {
+   "file": "mow",
+   "say": "Two on the crew, one lawn"
+  },
+  {
+   "file": "work5",
+   "say": "Shrubs in layers by the water"
+  },
+  {
+   "file": "work4",
+   "say": "Small patio, planted wall"
+  },
+  {
+   "file": "path",
+   "say": "Stone slabs across the lawn"
+  },
+  {
+   "file": "gardener",
+   "say": "Working on the raised beds"
+  },
+  {
+   "file": "hands",
+   "say": "Pruned by hand"
+  },
+  {
+   "file": "plant",
+   "say": "Going in the ground"
+  },
+  {
+   "file": "detail",
+   "say": "Good dirt"
+  }
+ ],
+ "quote": {
+  "whatAsk": "What do you need?",
+  "what": [
+   "Mowing",
+   "Cleanup",
+   "Patio or planting",
+   "Tree work",
+   "Plowing"
+  ],
+  "ask": [
+   "What’s the address?",
+   "About how big is the yard or driveway?",
+   "What would you like done?"
+  ],
+  "photos": 1
+ },
+ "about": {
+  "text": [
+   "Sean started with one mower and the neighbors’ lawns. Now there’s a crew, a chipper and two plows, but he still walks every new yard himself.",
+   "We shut the gate behind us, pick up what the wind left, and tell you when a tree needs watching. We’re insured for the ground and the trees."
+  ],
+  "photo": "person",
+  "sign": "Sean, owner"
+ },
+ "people": [
+  {
+   "name": "Sean",
+   "job": "Owner",
+   "say": "Walks the yard with you before anyone starts a machine",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "Do I have to sign up for the year?",
+   "No. Mowing goes week by week and you can stop with a text. Plowing is for the season, so we know how many driveways we have."
+  ],
+  [
+   "When do you plow?",
+   "We start at three inches and come back as it falls. You’ll be out by seven unless it’s a real one."
+  ],
+  [
+   "Can you cut down a tree by the street?",
+   "If it’s the town’s tree, the tree warden has to say yes first. We’ll help you find out whose it is."
+  ],
+  [
+   "Will you hit my gas line or sprinklers?",
+   "We call Dig Safe before we dig, and they mark the utility lines for free. Sprinklers aren’t on their map, so show us where yours run."
+  ],
+  [
+   "Is the lawn safe for the dog after you treat it?",
+   "Keep pets and kids off until it’s dry, or as long as the flag in the grass says. We can also skip treatments and just feed the soil."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do, by season"
+   ],
+   "say": "Every yard is different, so these are starting prices.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "What’s bugging you out there?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Quote",
+   "head": [
+    "Get a price"
+   ],
+   "say": "A photo from the back door is a good start.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Tree on something?",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Yards you’d want to sit in"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Picture yours like that?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "One mower, then a crew"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Get in touch"
+   ],
+   "say": "We’re outside all day. Leave a message and we’ll call at lunch.",
+   "parts": [
+    [
+     "hours",
+     {}
+    ],
+    [
+     "area",
+     {
+      "head": [
+       "Where the trucks go"
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Over the fence"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

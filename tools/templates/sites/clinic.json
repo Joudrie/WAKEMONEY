@@ -1,0 +1,415 @@
+{
+ "kind": "clinic",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "book": 1,
+  "gallery": 0,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Family Medicine of Stoneham",
+ "what": "Family doctor",
+ "at": "140 Sample Street",
+ "town": "Stoneham",
+ "state": "MA",
+ "zip": "02180",
+ "spot": "First floor, ramp at the side door",
+ "phone": "(781) 555-0164",
+ "text": "(781) 555-0164",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-19:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "hoursNote": "Call after hours and a nurse calls you back. For an emergency, call 911",
+ "holidays": [
+  {
+   "on": "2026-12-25",
+   "name": "Christmas",
+   "hours": []
+  },
+  {
+   "on": "2027-01-01",
+   "name": "New Year’s Day",
+   "hours": []
+  }
+ ],
+ "notice": {
+  "say": "Taking new patients, first visit within three weeks",
+  "to": "book"
+ },
+ "colors": {
+  "main": "#3a4cb1",
+  "second": "#f29a9f"
+ },
+ "home": {
+  "head": [
+   "Same doctor,",
+   "every visit"
+  ],
+  "say": "Checkups, sick visits and shots for adults and teens in Stoneham. Call by ten, usually seen today.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "What you can come in for"
+     ],
+     "max": 8,
+     "more": "Everything we do"
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "The two people you’ll see"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Twenty-five minutes, not seven"
+     ],
+     "max": 2,
+     "more": "About the practice"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Open late Thursdays"
+     ]
+    }
+   ],
+   [
+    "docs",
+    {
+     "head": [
+      "Save time at the desk"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "What people ask the front desk"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Need a doctor who’s taking patients?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "services",
+  "docs",
+  "directions"
+ ],
+ "list": [
+  {
+   "name": "When you’re well",
+   "items": [
+    {
+     "name": "New patient visit",
+     "note": "Bring your medicines, or a photo of the bottles",
+     "price": "45 minutes"
+    },
+    {
+     "name": "Yearly physical",
+     "note": "Most plans cover it in full",
+     "price": "40 minutes"
+    },
+    {
+     "name": "Shots",
+     "note": "Flu, COVID, tetanus, shingles",
+     "price": "10 minutes"
+    },
+    {
+     "name": "School, sports and camp forms",
+     "note": "Ages 12 and up",
+     "price": "20 minutes"
+    }
+   ]
+  },
+  {
+   "name": "When you’re sick",
+   "items": [
+    {
+     "name": "Same-day sick visit",
+     "note": "Cough, fever, sore throat, ear, rash",
+     "price": "Call by 10"
+    },
+    {
+     "name": "Video visit",
+     "note": "For things we don’t have to touch",
+     "price": "15 minutes"
+    },
+    {
+     "name": "Cuts and stitches",
+     "note": "Small ones. We’ll tell you if it needs the ER",
+     "price": "Call first"
+    }
+   ]
+  },
+  {
+   "name": "Things to keep an eye on",
+   "items": [
+    {
+     "name": "Blood pressure",
+     "note": "Checks with Marcus, no doctor visit needed",
+     "price": "15 minutes"
+    },
+    {
+     "name": "Diabetes",
+     "note": "Every three months, with the finger stick done here",
+     "price": "25 minutes"
+    },
+    {
+     "name": "Blood drawn here",
+     "note": "Results by phone or online, usually in two days",
+     "price": "10 minutes"
+    },
+    {
+     "name": "Mood, sleep and worry",
+     "note": "You can just say it’s personal when you book",
+     "price": "25 minutes"
+    }
+   ]
+  },
+  {
+   "name": "Paying",
+   "items": [
+    {
+     "name": "Insurance",
+     "note": "Blue Cross, Harvard Pilgrim, Tufts, Medicare, MassHealth",
+     "price": ""
+    },
+    {
+     "name": "No insurance",
+     "note": "Regular visit, paid that day",
+     "price": "$140"
+    },
+    {
+     "name": "Help signing up",
+     "note": "For MassHealth or a plan through the Health Connector",
+     "price": "Free"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Checked December 2026. Your plan sets your copay.",
+ "book": {
+  "ask": "What kind of visit?",
+  "what": [
+   "New patient",
+   "Physical",
+   "Sick visit",
+   "Follow-up",
+   "Shot"
+  ],
+  "lead": 0,
+  "step": 30,
+  "how": "This writes a text to the front desk. Please leave health details out, we’ll ask when we call. For an emergency, call 911."
+ },
+ "about": {
+  "text": [
+   "Dr. Sean left a big practice where every visit was seven minutes. Here a regular visit is twenty-five, and you see the same face each time.",
+   "Marcus takes your blood pressure, answers most of the calls and remembers how your knee is doing. If you need another doctor, we make that call for you."
+  ],
+  "photo": "hands",
+  "sign": "Dr. Sean and Marcus"
+ },
+ "people": [
+  {
+   "name": "Dr. Sean Sample",
+   "job": "Family doctor",
+   "say": "Adults, and teens from 12 up",
+   "photo": "doctor"
+  },
+  {
+   "name": "Marcus",
+   "job": "Nurse",
+   "say": "Shots, blood pressure and call-backs",
+   "photo": "person"
+  }
+ ],
+ "docs": [
+  {
+   "name": "New patient form",
+   "file": "new-patient.pdf",
+   "say": "One page. Fill it in, print it and bring it along."
+  }
+ ],
+ "faq": [
+  [
+   "Are you taking new patients?",
+   "Yes. The first visit is usually within three weeks. If you’re sick now, say so and we’ll try to fit you in."
+  ],
+  [
+   "How do I get a refill?",
+   "Call your drugstore first, they’ll ask us. Allow two working days."
+  ],
+  [
+   "Do I need a referral to see somebody else?",
+   "With most HMO plans, yes. Call us before you go and we’ll send it over."
+  ],
+  [
+   "How do I get my old records?",
+   "Tell us who your last doctor was. You sign one page and we ask for them."
+  ],
+  [
+   "What if it can’t wait and you’re closed?",
+   "Call our number and a nurse will call you back. For chest pain, trouble breathing or anything that scares you, call 911."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What you can come in for"
+   ],
+   "say": "And how long to plan for.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Not sure if it needs a visit?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": [
+    "Ask for a visit"
+   ],
+   "say": "Sick today? Calling is faster.",
+   "parts": [
+    [
+     "book",
+     {}
+    ],
+    [
+     "hours",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "The practice"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Who you’ll see"
+      ]
+     }
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "First floor, ramp at the side door.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "work3"
+     }
+    ],
+    [
+     "docs",
+     {
+      "head": [
+       "Save time at the desk"
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "What people ask the front desk"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

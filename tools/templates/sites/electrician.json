@@ -1,0 +1,438 @@
+{
+ "kind": "electrician",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "quote": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Electric",
+ "town": "Stoneham",
+ "state": "MA",
+ "zip": "02180",
+ "area": [
+  "Stoneham",
+  "Melrose",
+  "Wakefield",
+  "Woburn",
+  "Reading"
+ ],
+ "phone": "(781) 555-0154",
+ "text": "(781) 555-0154",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "license": [
+  "Master Electrician 00000 A"
+ ],
+ "hours": {
+  "mon": [
+   "7:00-16:30"
+  ],
+  "tue": [
+   "7:00-16:30"
+  ],
+  "wed": [
+   "7:00-16:30"
+  ],
+  "thu": [
+   "7:00-16:30"
+  ],
+  "fri": [
+   "7:00-16:30"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "hoursNote": "No power in the house: call after hours too",
+ "colors": {
+  "main": "#1b2a5e",
+  "second": "#ffc400"
+ },
+ "home": {
+  "head": [
+   "Old house, new wiring,",
+   "nobody in the dark"
+  ],
+  "say": "Panels, car chargers, lights and repairs in Stoneham and nearby. Every job gets its permit.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "What needs power?"
+     ],
+     "max": 10,
+     "more": "Everything we wire"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Lit up"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Wired before the microwave"
+     ],
+     "max": 2,
+     "more": "About Sean"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "area",
+    {
+     "head": [
+      "Towns we wire"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Things people ask on the phone"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Not sure what it’s called? Just describe it."
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "services",
+  "area",
+  "text"
+ ],
+ "list": [
+  {
+   "name": "Fixes",
+   "items": [
+    {
+     "name": "Dead outlet or switch",
+     "note": "",
+     "price": "From $165"
+    },
+    {
+     "name": "Breaker that keeps tripping",
+     "note": "We find out why before we swap it",
+     "price": "From $165"
+    },
+    {
+     "name": "Lights that flicker",
+     "note": "",
+     "price": "From $165"
+    },
+    {
+     "name": "Aluminum or two-prong outlets",
+     "note": "Made safe, room by room",
+     "price": "Call"
+    },
+    {
+     "name": "Half the house is out",
+     "note": "Call the power company too",
+     "price": "Call first"
+    }
+   ]
+  },
+  {
+   "name": "Power",
+   "items": [
+    {
+     "name": "100 to 200 amp panel",
+     "note": "One day, power off about six hours",
+     "price": "From $3,200"
+    },
+    {
+     "name": "Car charger",
+     "note": "On its own 240 volt line",
+     "price": "From $850"
+    },
+    {
+     "name": "Generator hookup",
+     "note": "Inlet and interlock for a portable",
+     "price": "From $950"
+    },
+    {
+     "name": "Whole-house generator",
+     "note": "Starts by itself",
+     "price": "Free estimate"
+    },
+    {
+     "name": "Knob and tube replaced",
+     "note": "Often what the insurance company wants",
+     "price": "Free estimate"
+    }
+   ]
+  },
+  {
+   "name": "Lights and safety",
+   "items": [
+    {
+     "name": "Recessed lights",
+     "note": "LED, on a dimmer",
+     "price": "From $175 each"
+    },
+    {
+     "name": "Pendant or chandelier",
+     "note": "You buy it, we hang it straight",
+     "price": "From $185"
+    },
+    {
+     "name": "Ceiling fan",
+     "note": "With a box that holds the weight",
+     "price": "From $275"
+    },
+    {
+     "name": "Outdoor and post lights",
+     "note": "",
+     "price": "From $225"
+    },
+    {
+     "name": "Smoke and CO detectors",
+     "note": "Hardwired, ready for the fire department’s check",
+     "price": "From $120 each"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026",
+ "photos": [
+  {
+   "file": "work5",
+   "say": "Pendants over the island"
+  },
+  {
+   "file": "work2",
+   "say": "Two woven lamps, one dimmer"
+  },
+  {
+   "file": "night",
+   "say": "Every light on, inside and out"
+  },
+  {
+   "file": "work4",
+   "say": "Mirror with its own light"
+  },
+  {
+   "file": "work3",
+   "say": "Bare bulbs in a front window"
+  },
+  {
+   "file": "work1",
+   "say": "Testing a panel"
+  },
+  {
+   "file": "hands",
+   "say": "Opening up an outside box"
+  },
+  {
+   "file": "detail",
+   "say": "Pliers for everything"
+  }
+ ],
+ "quote": {
+  "whatAsk": "What do you need?",
+  "what": [
+   "Car charger",
+   "New panel",
+   "Lights",
+   "Generator",
+   "Something else"
+  ],
+  "ask": [
+   "What town, and about how old is the house?",
+   "How many amps is your panel, if you know?",
+   "What do you want done?"
+  ],
+  "photos": 1
+ },
+ "about": {
+  "text": [
+   "Half the houses around here were wired before anyone owned a microwave. Sean likes those houses.",
+   "We put down drop cloths, label every breaker in plain words, and meet the town inspector ourselves. We’re insured, and our work is covered for two years."
+  ],
+  "photo": "person",
+  "sign": "Sean, master electrician"
+ },
+ "people": [
+  {
+   "name": "Sean",
+   "job": "Master electrician",
+   "say": "Old houses, full panels, strange switches",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "Do I need a permit for that?",
+   "For almost all wiring in Massachusetts, yes. We pull it and the town’s wiring inspector comes to look. It’s in the price."
+  ],
+  [
+   "Is my panel big enough for a car charger?",
+   "Often it is, even at 100 amps. Text us a photo of the panel with the door open and we’ll tell you."
+  ],
+  [
+   "The power’s out. Is it you or the electric company?",
+   "Look at the neighbors’ windows. If they’re dark too, call the electric company. If it’s only you, call us."
+  ],
+  [
+   "We’re selling. What does the fire department check?",
+   "Smoke and carbon monoxide detectors: the right kind, in the right places, not too old. We’ll look and fix it before they come."
+  ],
+  [
+   "Something smells like burning plastic. What now?",
+   "Turn off the main breaker if you can reach it safely, get everyone out and call 911. Call us after."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we wire"
+   ],
+   "say": "The visit is $165 and covers the first half hour.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Not sure what it’s called? Just describe it."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Quote",
+   "head": [
+    "Get a price"
+   ],
+   "say": "A photo of your panel with the door open answers most of our questions.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Sparks or a burning smell?",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Lit up"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got a dark corner?",
+      "act": "quote"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "He labels the breakers"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Get in touch"
+   ],
+   "say": "Call for repairs. Text a photo for everything else.",
+   "parts": [
+    [
+     "hours",
+     {}
+    ],
+    [
+     "area",
+     {
+      "head": [
+       "Towns we wire"
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Things people ask on the phone"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

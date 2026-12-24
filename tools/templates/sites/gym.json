@@ -1,0 +1,605 @@
+{
+ "kind": "gym",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "book": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Gym",
+ "at": "18 Sample Road",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "spot": "Behind the tire place, big orange door",
+ "phone": "(781) 555-0185",
+ "text": "(781) 555-0185",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "hours": {
+  "mon": [
+   "5:30-21:00"
+  ],
+  "tue": [
+   "5:30-21:00"
+  ],
+  "wed": [
+   "5:30-21:00"
+  ],
+  "thu": [
+   "5:30-21:00"
+  ],
+  "fri": [
+   "5:30-21:00"
+  ],
+  "sat": [
+   "7:00-17:00"
+  ],
+  "sun": [
+   "8:00-14:00"
+  ]
+ },
+ "hoursNote": "Members with a key tag get in from 4:30 every day",
+ "holidays": [
+  {
+   "on": "2026-12-25",
+   "name": "Christmas",
+   "hours": []
+  },
+  {
+   "on": "2027-01-01",
+   "name": "New Year’s Day",
+   "hours": [
+    "9:00-13:00"
+   ]
+  }
+ ],
+ "notice": {
+  "say": "Barbell basics has four open spots. First class is free",
+  "to": "classes"
+ },
+ "colors": {
+  "main": "#d94a08",
+  "second": "#12495a"
+ },
+ "home": {
+  "head": [
+   "Pick it up,",
+   "put it down"
+  ],
+  "say": "Barbells, machines and small classes in Saugus. Your first class is free, sneakers are all you need.",
+  "photo": "hero",
+  "parts": [
+   [
+    "classes",
+    {
+     "head": [
+      "This week on the floor"
+     ]
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "No joining fee, no yearly contract"
+     ],
+     "max": 8,
+     "more": "All the prices"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "What’s in the room"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "Who’s on the floor"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "More racks than TVs"
+     ],
+     "max": 2,
+     "more": "About the gym"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Open before work, open after"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "If you’ve never been in a gym"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Your first class is free"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "classes",
+ "do": [
+  "classes",
+  "prices",
+  "directions"
+ ],
+ "actions": {
+  "book": {
+   "label": "Try a class",
+   "short": "Try it"
+  }
+ },
+ "list": [
+  {
+   "name": "First time",
+   "items": [
+    {
+     "name": "First class",
+     "note": "Any class on the schedule",
+     "price": "Free"
+    },
+    {
+     "name": "Look around",
+     "note": "Ten minutes, nobody sells you anything",
+     "price": "Free"
+    },
+    {
+     "name": "Two weeks of everything",
+     "note": "For new people, once",
+     "price": "$29"
+    }
+   ]
+  },
+  {
+   "name": "Every month",
+   "note": "Month to month. Cancel at the desk, by text or by email.",
+   "items": [
+    {
+     "name": "Gym only",
+     "note": "Weights, machines, showers",
+     "price": "$49"
+    },
+    {
+     "name": "Gym and classes",
+     "note": "As many as you want",
+     "price": "$89"
+    },
+    {
+     "name": "Two at one address",
+     "note": "Both get classes",
+     "price": "$149"
+    },
+    {
+     "name": "Students, 65 and up, first responders",
+     "note": "Gym and classes",
+     "price": "$69"
+    }
+   ]
+  },
+  {
+   "name": "By the visit",
+   "items": [
+    {
+     "name": "Day pass",
+     "note": "",
+     "price": "$15"
+    },
+    {
+     "name": "10 classes",
+     "note": "Good for six months",
+     "price": "$150"
+    },
+    {
+     "name": "An hour with a coach",
+     "note": "One on one",
+     "price": "$75"
+    },
+    {
+     "name": "Four hours with a coach",
+     "note": "",
+     "price": "$270"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026",
+ "classes": [
+  {
+   "name": "Ropes and rower",
+   "day": "mon",
+   "from": "6:00",
+   "to": "6:45",
+   "who": "All levels",
+   "with": "Andre",
+   "group": "Sweat"
+  },
+  {
+   "name": "Barbell basics",
+   "day": "mon",
+   "from": "18:00",
+   "to": "19:00",
+   "who": "New to lifting",
+   "with": "Sean",
+   "group": "Strength"
+  },
+  {
+   "name": "Squat and press",
+   "day": "tue",
+   "from": "6:00",
+   "to": "7:00",
+   "who": "All levels",
+   "with": "Kim",
+   "group": "Strength"
+  },
+  {
+   "name": "Core and hips",
+   "day": "tue",
+   "from": "18:30",
+   "to": "19:15",
+   "who": "All levels",
+   "with": "Kim",
+   "group": "Mat"
+  },
+  {
+   "name": "Lunch 30",
+   "day": "wed",
+   "from": "12:00",
+   "to": "12:30",
+   "who": "In and out",
+   "with": "Andre",
+   "group": "Sweat"
+  },
+  {
+   "name": "Barbell basics",
+   "day": "wed",
+   "from": "18:00",
+   "to": "19:00",
+   "who": "New to lifting",
+   "with": "Sean",
+   "group": "Strength"
+  },
+  {
+   "name": "Deadlift day",
+   "day": "thu",
+   "from": "6:00",
+   "to": "7:00",
+   "who": "All levels",
+   "with": "Kim",
+   "group": "Strength"
+  },
+  {
+   "name": "Stretch it out",
+   "day": "thu",
+   "from": "12:00",
+   "to": "12:45",
+   "who": "Stiff people welcome",
+   "with": "Kim",
+   "group": "Mat"
+  },
+  {
+   "name": "Ropes and rower",
+   "day": "thu",
+   "from": "18:30",
+   "to": "19:15",
+   "who": "All levels",
+   "with": "Andre",
+   "group": "Sweat"
+  },
+  {
+   "name": "Mat Pilates",
+   "day": "fri",
+   "from": "6:15",
+   "to": "7:00",
+   "who": "All levels",
+   "with": "Kim",
+   "group": "Mat"
+  },
+  {
+   "name": "Strong over 55",
+   "day": "fri",
+   "from": "10:00",
+   "to": "10:45",
+   "who": "55 and up",
+   "with": "Sean",
+   "group": "Strength"
+  },
+  {
+   "name": "Saturday sweat",
+   "day": "sat",
+   "from": "8:00",
+   "to": "8:45",
+   "who": "All levels",
+   "with": "Andre",
+   "group": "Sweat"
+  },
+  {
+   "name": "Open barbell",
+   "day": "sat",
+   "from": "9:00",
+   "to": "10:30",
+   "who": "Coach on the floor",
+   "with": "Sean",
+   "group": "Strength"
+  },
+  {
+   "name": "Sunday stretch",
+   "day": "sun",
+   "from": "9:00",
+   "to": "9:45",
+   "who": "Stiff people welcome",
+   "with": "Kim",
+   "group": "Mat"
+  }
+ ],
+ "photos": [
+  {
+   "file": "work1",
+   "say": "Setting up a deadlift"
+  },
+  {
+   "file": "place",
+   "say": "The machine side"
+  },
+  {
+   "file": "work3",
+   "say": "Ropes"
+  },
+  {
+   "file": "work5",
+   "say": "Dumbbells, light to heavy"
+  },
+  {
+   "file": "work2",
+   "say": "Dumbbell rows"
+  },
+  {
+   "file": "work4",
+   "say": "Mat class by the windows"
+  },
+  {
+   "file": "hands",
+   "say": "Grab two"
+  },
+  {
+   "file": "detail",
+   "say": "Plates on rubber floor"
+  }
+ ],
+ "book": {
+  "ask": "What do you want to try?",
+  "what": [
+   [
+    "Strength class",
+    "Free"
+   ],
+   [
+    "Sweat class",
+    "Free"
+   ],
+   [
+    "Mat class",
+    "Free"
+   ],
+   "Just a look around"
+  ],
+  "lead": 0,
+  "step": 60,
+  "how": "This writes a text to the desk. We’ll text back to say yes, or with the closest class to that time."
+ },
+ "about": {
+  "text": [
+   "Sean started this gym because the big one out on Route 1 had forty TVs and two squat racks. Here it’s the other way around.",
+   "Classes stop at ten people, so a coach sees your back before you hurt it. Half the room had never touched a barbell when they walked in."
+  ],
+  "photo": "work5",
+  "sign": "Sean, owner"
+ },
+ "people": [
+  {
+   "name": "Sean",
+   "job": "Owner and coach",
+   "say": "Barbell basics, and anyone nervous",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "I’m out of shape. Will I hold people up?",
+   "No. Everybody picks their own weight, and the coach has an easier version of every move."
+  ],
+  [
+   "What do I bring?",
+   "Sneakers, water and a small towel. There are showers and lockers. Bring your own lock."
+  ],
+  [
+   "How do I cancel?",
+   "Tell the desk, text or email. You finish the month you paid for and that’s it."
+  ],
+  [
+   "How young can kids start?",
+   "From 14 with a parent signing, and they do barbell basics first."
+  ],
+  [
+   "When is it quiet?",
+   "Weekdays from 9 to 3, and after 7:30 at night."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "classes",
+   "nav": "Classes",
+   "head": [
+    "The week"
+   ],
+   "say": "Ten people at most. First one’s free.",
+   "parts": [
+    [
+     "classes",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "See one you like?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "Prices"
+   ],
+   "say": "All of them, no form to fill out.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Try it before you pay"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Try it",
+   "head": [
+    "Try a class free"
+   ],
+   "say": "Pick a day. We’ll be looking for you.",
+   "parts": [
+    [
+     "book",
+     {}
+    ],
+    [
+     "hours",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "The room"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Come see it"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "The gym"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Who’s on the floor"
+      ]
+     }
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "Behind the tire place. Big orange door.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "place"
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "If you’ve never been in a gym"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

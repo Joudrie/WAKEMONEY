@@ -1,0 +1,480 @@
+{
+ "kind": "daycare",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "book": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Little Red Train",
+ "at": "24 Sample Lane",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Look for the red train in the yard",
+ "phone": "(781) 555-0168",
+ "text": "(781) 555-0168",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "license": [
+  "Licensed by the Massachusetts Department of Early Education and Care, program 000000"
+ ],
+ "hours": {
+  "mon": [
+   "7:00-17:45"
+  ],
+  "tue": [
+   "7:00-17:45"
+  ],
+  "wed": [
+   "7:00-17:45"
+  ],
+  "thu": [
+   "7:00-17:45"
+  ],
+  "fri": [
+   "7:00-17:45"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "hoursNote": "Drop off any time until 9:30",
+ "holidays": [
+  {
+   "on": "2026-12-25",
+   "name": "Christmas",
+   "hours": []
+  },
+  {
+   "on": "2027-01-01",
+   "name": "New Year’s Day",
+   "hours": []
+  }
+ ],
+ "notice": {
+  "say": "Two openings in the toddler room",
+  "to": "book"
+ },
+ "colors": {
+  "main": "#cf3527",
+  "second": "#2f9fc4"
+ },
+ "home": {
+  "head": [
+   "Paint on sleeves,",
+   "mud on boots"
+  ],
+  "say": "Daycare and preschool in Wakefield for babies to age five. Monday to Friday, 7 to 5:45.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "Three rooms, by age"
+     ],
+     "max": 7,
+     "more": "Tuition and what’s included"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "What they get into all day"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Outside twice a day, nearly every day"
+     ],
+     "max": 2,
+     "more": "About us"
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "Who meets you at the door"
+     ]
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What parents say"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Drop-off and pick-up"
+     ]
+    }
+   ],
+   [
+    "docs",
+    {
+     "head": [
+      "Get on the list"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "What parents ask on the tour"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Want to see it on a normal morning?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "services",
+  "photos",
+  "directions"
+ ],
+ "actions": {
+  "book": {
+   "label": "Book a tour",
+   "short": "Tour"
+  }
+ },
+ "list": [
+  {
+   "name": "The rooms, full time",
+   "items": [
+    {
+     "name": "Babies",
+     "note": "Up to 15 months. Seven babies, two teachers or more",
+     "price": "$545 a week"
+    },
+    {
+     "name": "Toddlers",
+     "note": "15 months to 2 years 9 months. Nine kids, two teachers or more",
+     "price": "$495 a week"
+    },
+    {
+     "name": "Preschool",
+     "note": "2 years 9 months to 5. Twenty kids at most, two teachers",
+     "price": "$420 a week"
+    }
+   ]
+  },
+  {
+   "name": "Fewer days",
+   "items": [
+    {
+     "name": "Toddlers, three days",
+     "note": "",
+     "price": "$325 a week"
+    },
+    {
+     "name": "Preschool, three days",
+     "note": "",
+     "price": "$275 a week"
+    },
+    {
+     "name": "Preschool mornings",
+     "note": "9 to 12:30, five days",
+     "price": "$250 a week"
+    },
+    {
+     "name": "Second child",
+     "note": "Off the lower tuition",
+     "price": "10% off"
+    }
+   ]
+  },
+  {
+   "name": "In the price",
+   "items": [
+    {
+     "name": "Hot lunch and two snacks",
+     "note": "No nuts in the building",
+     "price": ""
+    },
+    {
+     "name": "Diapers and wipes",
+     "note": "You bring the rash cream",
+     "price": ""
+    },
+    {
+     "name": "Cots, sheets and the washing",
+     "note": "",
+     "price": ""
+    },
+    {
+     "name": "A note and photos every day",
+     "note": "On your phone, for your eyes only",
+     "price": ""
+    }
+   ]
+  },
+  {
+   "name": "Help paying",
+   "items": [
+    {
+     "name": "State vouchers",
+     "note": "We take them, and help with the papers",
+     "price": "Call"
+    },
+    {
+     "name": "Your January tax statement",
+     "note": "One page for your return",
+     "price": "Free"
+    },
+    {
+     "name": "Friend of a friend",
+     "note": "Send us a family that stays, get a week",
+     "price": "1 week free"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Tuition checked December 2026",
+ "photos": [
+  {
+   "file": "work1",
+   "say": "Finger paint, the messy table"
+  },
+  {
+   "file": "outside",
+   "say": "The red train in the yard"
+  },
+  {
+   "file": "work3",
+   "say": "What comes out of the toy bin"
+  },
+  {
+   "file": "place",
+   "say": "The playroom before seven"
+  },
+  {
+   "file": "hands",
+   "say": "Rocks, markers, a plan"
+  },
+  {
+   "file": "work2",
+   "say": "Four blocks and counting"
+  },
+  {
+   "file": "work5",
+   "say": "Story corner"
+  },
+  {
+   "file": "detail",
+   "say": "Sharpened on Fridays"
+  }
+ ],
+ "book": {
+  "ask": "Which room?",
+  "what": [
+   "Babies",
+   "Toddlers",
+   "Preschool",
+   "Not sure yet"
+  ],
+  "lead": 1,
+  "step": 30,
+  "label": "Ask for this time",
+  "how": "This writes a text to the office. Between 9 and 11 you’ll see the most. Bring your child or come alone."
+ },
+ "about": {
+  "text": [
+   "Sean fixed up the old train for his own kids, then the neighbors’ kids wouldn’t get off it. That’s more or less how this place started.",
+   "Mornings are paint, blocks and the yard. After lunch it’s cots and quiet. Every teacher has a background check and first aid training, and the front door stays locked."
+  ],
+  "photo": "outside",
+  "sign": "Sean and Hannah"
+ },
+ "people": [
+  {
+   "name": "Hannah",
+   "job": "Director and preschool teacher",
+   "say": "Twelve years with three-year-olds, and at the door most mornings by seven",
+   "photo": "person"
+  }
+ ],
+ "docs": [
+  {
+   "name": "Waiting list form",
+   "file": "waiting-list.pdf",
+   "say": "One page. Nothing to pay to be on the list."
+  }
+ ],
+ "faq": [
+  [
+   "Do you have a spot?",
+   "Right now two in the toddler room. Babies rarely. For the rest, call and we’ll tell you honestly how long the list is."
+  ],
+  [
+   "When does my child have to stay home?",
+   "With a fever, throwing up, or a rash nobody has looked at. They can come back after 24 hours without a fever and without medicine for it."
+  ],
+  [
+   "What happens on snow days?",
+   "We decide by 6 and text everybody. We often open late when the schools close."
+  ],
+  [
+   "Does my child have to be potty trained?",
+   "No, not even for preschool. We work on it together."
+  ],
+  [
+   "What if I’m late picking up?",
+   "Call us. We stay with your child. After 5:45 it’s $1 a minute, and it goes to the teacher who stayed."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Rooms and tuition",
+   "head": [
+    "Rooms and tuition"
+   ],
+   "say": "What it costs, and what’s in the price.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Want to know if there’s a spot?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "A day in here"
+   ],
+   "say": "We never show the children’s faces online.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "See it for yourself"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Tour",
+   "head": [
+    "Book a tour"
+   ],
+   "say": "About half an hour. Kids welcome.",
+   "parts": [
+    [
+     "book",
+     {}
+    ],
+    [
+     "hours",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Who we are"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Who meets you at the door"
+      ]
+     }
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What parents say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "Look for the red train in the yard.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "outside"
+     }
+    ],
+    [
+     "docs",
+     {
+      "head": [
+       "Get on the list"
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "What parents ask on the tour"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

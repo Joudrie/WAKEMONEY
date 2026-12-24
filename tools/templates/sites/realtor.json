@@ -1,0 +1,525 @@
+{
+ "kind": "realtor",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "quote": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Open House",
+ "what": "Real estate agents",
+ "at": "9 Sample Street",
+ "town": "Lynnfield",
+ "state": "MA",
+ "zip": "01940",
+ "spot": "Yellow door, over the bakery",
+ "area": [
+  "Lynnfield",
+  "Wakefield",
+  "Reading",
+  "North Reading",
+  "Melrose",
+  "Stoneham",
+  "Saugus",
+  "Peabody"
+ ],
+ "phone": "(781) 555-0167",
+ "text": "(781) 555-0167",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "license": [
+  "MA broker license 000000",
+  "Equal Housing Opportunity"
+ ],
+ "hours": {
+  "mon": [
+   "9:00-18:00"
+  ],
+  "tue": [
+   "9:00-18:00"
+  ],
+  "wed": [
+   "9:00-18:00"
+  ],
+  "thu": [
+   "9:00-18:00"
+  ],
+  "fri": [
+   "9:00-18:00"
+  ],
+  "sat": [
+   "9:00-16:00"
+  ],
+  "sun": [
+   "11:00-15:00"
+  ]
+ },
+ "hoursNote": "Sundays we’re at open houses. Text and we’ll answer between them",
+ "holidays": [
+  {
+   "on": "2026-12-25",
+   "name": "Christmas",
+   "hours": []
+  },
+  {
+   "on": "2027-01-01",
+   "name": "New Year’s Day",
+   "hours": []
+  }
+ ],
+ "notice": {
+  "say": "Open house Sunday, 12 to 2, at 14 Sample Road",
+  "to": "homes"
+ },
+ "colors": {
+  "main": "#174766",
+  "second": "#f4b41f"
+ },
+ "home": {
+  "head": [
+   "Know the street,",
+   "know the price"
+  ],
+  "say": "Sean and Kate help people buy and sell houses in Lynnfield, Wakefield and the towns next door.",
+  "photo": "hero",
+  "parts": [
+   [
+    "homes",
+    {
+     "head": [
+      "On the market, and just sold"
+     ],
+     "max": 4
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "212 houses since 2009"
+     ],
+     "max": 2,
+     "more": "About us"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "Selling, buying, or just wondering"
+     ],
+     "max": 8,
+     "more": "How it works"
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "You get us, not a call center"
+     ]
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "area",
+    {
+     "head": [
+      "Towns we know door by door"
+     ],
+     "ask": "Somewhere else? Call, we’ll tell you if we’re right for it."
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Before you put up a sign"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Thinking of selling this spring?"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "homes",
+ "do": [
+  "homes",
+  "quote",
+  "text"
+ ],
+ "actions": {
+  "quote": {
+   "label": "What’s my home worth?",
+   "short": "Home value"
+  }
+ },
+ "homes": [
+  {
+   "at": "14 Sample Road",
+   "town": "Lynnfield",
+   "price": "$1,389,000",
+   "facts": "4 bed, 3 bath, 2,900 sq ft, long front porch",
+   "status": "Open house Sunday",
+   "photo": "house1",
+   "url": ""
+  },
+  {
+   "at": "6 Sample Lane",
+   "town": "Wakefield",
+   "price": "$849,000",
+   "facts": "3 bed, 2 bath, 1,850 sq ft, walk to the train",
+   "status": "For sale",
+   "photo": "house2",
+   "url": ""
+  },
+  {
+   "at": "41 Sample Avenue",
+   "town": "Reading",
+   "price": "$729,000",
+   "facts": "3 bed, 1.5 bath, 1,500 sq ft, new furnace",
+   "status": "Under agreement",
+   "photo": "house3",
+   "url": ""
+  },
+  {
+   "at": "28 Sample Street",
+   "town": "Lynnfield",
+   "price": "$1,515,000",
+   "facts": "5 bed, 3.5 bath, 3,400 sq ft",
+   "status": "Sold in November",
+   "photo": "house4",
+   "url": ""
+  },
+  {
+   "at": "3 Sample Circle",
+   "town": "Melrose",
+   "price": "$1,240,000",
+   "facts": "4 bed, 2.5 bath, 2,700 sq ft, slate roof",
+   "status": "Sold in October",
+   "photo": "house5",
+   "url": ""
+  },
+  {
+   "at": "60 Sample Hill Road",
+   "town": "Wakefield",
+   "price": "$1,175,000",
+   "facts": "4 bed, 3 bath, 2,600 sq ft, up in the trees",
+   "status": "Sold in September",
+   "photo": "hero",
+   "url": ""
+  }
+ ],
+ "list": [
+  {
+   "name": "Selling",
+   "items": [
+    {
+     "name": "What it would sell for",
+     "note": "We walk through, then show you what sold nearby",
+     "price": "Free"
+    },
+    {
+     "name": "A to-do list before photos",
+     "note": "What to fix, and what to leave alone",
+     "price": "Included"
+    },
+    {
+     "name": "Photos, floor plan and sign",
+     "note": "Paid by us, not by you",
+     "price": "Included"
+    },
+    {
+     "name": "Open houses",
+     "note": "One of us is there the whole time",
+     "price": "Included"
+    }
+   ]
+  },
+  {
+   "name": "Buying",
+   "items": [
+    {
+     "name": "First talk",
+     "note": "What you want, what the bank says, what’s out there",
+     "price": "Free"
+    },
+    {
+     "name": "New listings by text",
+     "note": "Only the ones that fit",
+     "price": "Free"
+    },
+    {
+     "name": "Showings",
+     "note": "Evenings and weekends too",
+     "price": "Call"
+    },
+    {
+     "name": "Writing the offer",
+     "note": "And talking it through before you sign",
+     "price": "Included"
+    }
+   ]
+  },
+  {
+   "name": "Renting it out",
+   "items": [
+    {
+     "name": "What it would rent for",
+     "note": "Two-families and in-law apartments too",
+     "price": "Free"
+    },
+    {
+     "name": "Finding a tenant",
+     "note": "Listing, showings and references",
+     "price": "Call"
+    },
+    {
+     "name": "Lease signing",
+     "note": "And the move-in checklist, with photos",
+     "price": "Included"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "porch",
+   "say": "Front porch, blue floor and all"
+  },
+  {
+   "file": "kitchen",
+   "say": "White kitchen, wood island"
+  },
+  {
+   "file": "living",
+   "say": "Stone fireplace, lit for the showing"
+  },
+  {
+   "file": "detail",
+   "say": "Somebody will want this door"
+  }
+ ],
+ "quote": {
+  "whatAsk": "When are you thinking of selling?",
+  "what": [
+   "This spring",
+   "Later this year",
+   "Just curious"
+  ],
+  "ask": [
+   "What’s the address?",
+   "How many bedrooms and baths?",
+   "Anything new, or anything that needs work?"
+  ],
+  "photos": 1,
+  "how": "This writes a text to Sean. You’ll get a range back, usually the next day, and no daily calls after that."
+ },
+ "about": {
+  "text": [
+   "Sean grew up here and has been inside a good part of the houses for sale since. Kate does the numbers and tells you when a price is wishful.",
+   "You’ll hear it straight: which repairs pay off, which weekend to list, and when to wait. Our fee is in writing before anything is signed, and it’s open to talk."
+  ],
+  "photo": "hands",
+  "sign": "Sean and Kate"
+ },
+ "people": [
+  {
+   "name": "Sean",
+   "job": "Broker and owner",
+   "say": "Sellers, and streets he had a paper route on",
+   "photo": "person"
+  },
+  {
+   "name": "Kate",
+   "job": "Agent",
+   "say": "First-time buyers and offers",
+   "photo": "person2"
+  }
+ ],
+ "faq": [
+  [
+   "How long does it take to sell?",
+   "Around here, most of the time goes into getting ready. Plan two or three weeks before listing, then about six to eight from accepted offer to closing."
+  ],
+  [
+   "What do I have to do before closing?",
+   "The fire department checks smoke and carbon monoxide alarms and gives you a certificate. If you have a septic system, you’ll need a Title 5 inspection too."
+  ],
+  [
+   "Do I have to give up the inspection to get the house?",
+   "No. In Massachusetts a seller can’t make that a condition of taking your offer."
+  ],
+  [
+   "What do you charge?",
+   "It depends on the house and what you want us to do. We put it in writing first, and it’s always open to talk."
+  ],
+  [
+   "Should I buy or sell first?",
+   "Talk to us before you do either. Often you can make the sale depend on finding your next place."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "homes",
+   "nav": "Homes",
+   "head": [
+    "For sale and sold"
+   ],
+   "say": "Want to see one? Text us the address.",
+   "parts": [
+    [
+     "homes",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "See one you like?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "services",
+   "nav": "How it works",
+   "head": [
+    "How it works"
+   ],
+   "say": "What we do, and what it costs you up front.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Not sure where to start?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Home value",
+   "head": [
+    "What’s my home worth?"
+   ],
+   "say": "Three questions and a few photos.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Doors we’ve opened"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Looking for one like these?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Sean and Kate"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Who you’ll talk to"
+      ]
+     }
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find us"
+   ],
+   "say": "Yellow door, over the bakery.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "detail"
+     }
+    ],
+    [
+     "area",
+     {
+      "head": [
+       "Where we work"
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before you put up a sign"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

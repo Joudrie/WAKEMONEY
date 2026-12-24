@@ -1,0 +1,448 @@
+{
+ "kind": "cleaner",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "quote": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Cleaning",
+ "town": "Melrose",
+ "state": "MA",
+ "zip": "02176",
+ "area": [
+  "Melrose",
+  "Wakefield",
+  "Stoneham",
+  "Saugus",
+  "Reading"
+ ],
+ "phone": "(781) 555-0165",
+ "text": "(781) 555-0165",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [
+   "9:00-14:00"
+  ],
+  "sun": []
+ },
+ "hoursNote": "Office cleaning runs later, by arrangement",
+ "notice": {
+  "say": "First week of January is open for deep cleans",
+  "from": "2026-12-20",
+  "until": "2027-01-08",
+  "to": "quote"
+ },
+ "colors": {
+  "main": "#00838f",
+  "second": "#ffd23f"
+ },
+ "home": {
+  "head": [
+   "Come home to",
+   "a done kitchen"
+  ],
+  "say": "House and small office cleaning in Melrose and nearby. We bring the supplies.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "How often, and what else"
+     ],
+     "max": 9,
+     "more": "Everything, with prices"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "When we lock up"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "The same two people"
+     ],
+     "max": 2,
+     "more": "How we work"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "area",
+    {
+     "head": [
+      "Where we clean"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Before the first visit"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "How many rooms is it?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "services",
+  "area",
+  "text"
+ ],
+ "list": [
+  {
+   "name": "Regular cleaning",
+   "note": "Same people each time",
+   "items": [
+    {
+     "name": "Every week",
+     "note": "Two bedrooms, one bath",
+     "price": "From $120"
+    },
+    {
+     "name": "Every two weeks",
+     "note": "What most people pick",
+     "price": "From $140"
+    },
+    {
+     "name": "Once a month",
+     "note": "",
+     "price": "From $170"
+    },
+    {
+     "name": "Small offices",
+     "note": "Evenings, after you lock up",
+     "price": "From $95 a visit"
+    }
+   ]
+  },
+  {
+   "name": "Once in a while",
+   "items": [
+    {
+     "name": "Deep clean",
+     "note": "Baseboards, inside the microwave, behind the toilet",
+     "price": "From $320"
+    },
+    {
+     "name": "Moving out",
+     "note": "Cleaned the way landlords check",
+     "price": "From $350"
+    },
+    {
+     "name": "After a remodel",
+     "note": "Dust in places you didn’t know you had",
+     "price": "From $400"
+    },
+    {
+     "name": "Before a party, or after",
+     "note": "",
+     "price": "From $180"
+    }
+   ]
+  },
+  {
+   "name": "Add to any visit",
+   "items": [
+    {
+     "name": "Inside the oven",
+     "note": "",
+     "price": "$35"
+    },
+    {
+     "name": "Inside the fridge",
+     "note": "Please eat the leftovers first",
+     "price": "$35"
+    },
+    {
+     "name": "Inside windows",
+     "note": "",
+     "price": "$8 each"
+    },
+    {
+     "name": "Laundry, washed and folded",
+     "note": "",
+     "price": "$25 a load"
+    },
+    {
+     "name": "Sofa or armchair",
+     "note": "Vacuumed and spot cleaned",
+     "price": "From $60"
+    },
+    {
+     "name": "Beds changed",
+     "note": "Leave the sheets out",
+     "price": "$10 each"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026",
+ "photos": [
+  {
+   "file": "work1",
+   "say": "Counters you can cook on"
+  },
+  {
+   "file": "work2",
+   "say": "Glass with no spots"
+  },
+  {
+   "file": "work5",
+   "say": "Kitchen, all clear"
+  },
+  {
+   "file": "work3",
+   "say": "Sofa, one cushion at a time"
+  },
+  {
+   "file": "place",
+   "say": "Living room, ready for people"
+  },
+  {
+   "file": "work4",
+   "say": "Folded and stacked"
+  },
+  {
+   "file": "hero",
+   "say": "Shutters, slat by slat"
+  },
+  {
+   "file": "detail",
+   "say": "What’s in the bucket"
+  }
+ ],
+ "quote": {
+  "whatAsk": "What kind of cleaning?",
+  "what": [
+   "Every week or two",
+   "Deep clean",
+   "Moving out",
+   "Office"
+  ],
+  "ask": [
+   "What town?",
+   "How many bedrooms and bathrooms?",
+   "Any pets?",
+   "Anything that needs extra work?"
+  ],
+  "photos": 1
+ },
+ "about": {
+  "text": [
+   "We start at the top of the house and end at the front door, with the same list every time. If you want something off the list or on it, tell us once.",
+   "Two people come, and it’s the same two. We’re insured, and your key goes on a hook with a number, not your address."
+  ],
+  "photo": "person",
+  "sign": "Kate, who sets the schedule"
+ },
+ "people": [
+  {
+   "name": "Kate",
+   "job": "Schedule and first visits",
+   "say": "The one who texts you back",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "Do I have to be home?",
+   "No. Most people give us a key or a door code. We text when we get there and when we lock up."
+  ],
+  [
+   "Do I need to buy anything?",
+   "No, we bring the supplies and a vacuum. If you’d like us to use yours, leave them on the counter."
+  ],
+  [
+   "What if you miss something?",
+   "Text us a photo within a day and we’ll come back for it, no charge."
+  ],
+  [
+   "We have a dog. Is that okay?",
+   "Sure. Tell us the name, and where to put the vacuum if it’s scary."
+  ],
+  [
+   "My lease ends September 1. Can you do it?",
+   "So does everybody’s. Book by the middle of July and you’ll get a spot."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we clean"
+   ],
+   "say": "Prices are for a normal two-bedroom. Bigger takes longer.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "How many rooms is it?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Quote",
+   "head": [
+    "Get a price"
+   ],
+   "say": "Four quick answers. No visit needed for most homes.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Need it this week?",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "When we lock up"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Want to walk into that?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "The same two people"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {
+      "photo": "work3"
+     }
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Who texts you back"
+      ]
+     }
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Get in touch"
+   ],
+   "say": "A text is fine. We’re usually holding a mop.",
+   "parts": [
+    [
+     "hours",
+     {}
+    ],
+    [
+     "area",
+     {
+      "head": [
+       "Where we clean"
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before the first visit"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

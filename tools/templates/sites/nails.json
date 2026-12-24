@@ -1,0 +1,477 @@
+{
+ "kind": "nails",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "book": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Nails & Toes",
+ "at": "33 Sample Street",
+ "town": "Stoneham",
+ "state": "MA",
+ "zip": "02180",
+ "spot": "Next to the dry cleaner, parking in back",
+ "phone": "(781) 555-0126",
+ "text": "(781) 555-0126",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "hours": {
+  "mon": [
+   "9:30-19:00"
+  ],
+  "tue": [
+   "9:30-19:00"
+  ],
+  "wed": [
+   "9:30-19:00"
+  ],
+  "thu": [
+   "9:30-19:00"
+  ],
+  "fri": [
+   "9:30-19:00"
+  ],
+  "sat": [
+   "9:00-18:00"
+  ],
+  "sun": [
+   "11:00-17:00"
+  ]
+ },
+ "hoursNote": "Last full set starts 90 minutes before we close",
+ "notice": {
+  "say": "New Year’s Eve: open until 4, and nearly full",
+  "from": "2026-12-20",
+  "until": "2026-12-31",
+  "to": "book"
+ },
+ "colors": {
+  "main": "#c81e6a",
+  "second": "#ffc24b"
+ },
+ "home": {
+  "head": [
+   "Nails that make it",
+   "past two weeks"
+  ],
+  "say": "Gel, dip, acrylics and pedicures in Stoneham. Walk in, or save a chair.",
+  "photo": "hero",
+  "parts": [
+   [
+    "photos",
+    {
+     "head": [
+      "Hands we’ve done"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What it costs"
+     ],
+     "only": [
+      "Hands",
+      "Acrylics",
+      "Feet"
+     ],
+     "max": 9,
+     "more": "All prices, and art"
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "Ask for Mia"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "A sealed pouch, every time"
+     ],
+     "max": 2,
+     "more": "About us"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Six chairs, one is yours"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Quick answers"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Picked a color yet?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "prices",
+  "photos",
+  "directions"
+ ],
+ "list": [
+  {
+   "name": "Hands",
+   "items": [
+    {
+     "name": "Manicure",
+     "note": "Regular polish",
+     "price": "$25"
+    },
+    {
+     "name": "Gel manicure",
+     "note": "Dry when you stand up",
+     "price": "$42"
+    },
+    {
+     "name": "Dip powder",
+     "note": "Your own nails, stronger",
+     "price": "$52"
+    },
+    {
+     "name": "Polish change",
+     "note": "Shape and color only",
+     "price": "$15"
+    },
+    {
+     "name": "Kids 10 and under",
+     "note": "Two colors if they ask nicely",
+     "price": "$15"
+    }
+   ]
+  },
+  {
+   "name": "Acrylics",
+   "items": [
+    {
+     "name": "Full set",
+     "note": "Square, almond or coffin",
+     "price": "From $60"
+    },
+    {
+     "name": "Fill",
+     "note": "Every two to three weeks",
+     "price": "From $45"
+    },
+    {
+     "name": "One broken nail",
+     "note": "Bring it in, we’ll fix it",
+     "price": "$6"
+    },
+    {
+     "name": "Take-off",
+     "note": "Soaked off, never pried",
+     "price": "$15"
+    }
+   ]
+  },
+  {
+   "name": "Feet",
+   "items": [
+    {
+     "name": "Pedicure",
+     "note": "Soak, scrub, massage, polish",
+     "price": "$45"
+    },
+    {
+     "name": "Gel pedicure",
+     "note": "You can put your boots right back on",
+     "price": "$60"
+    },
+    {
+     "name": "Manicure and pedicure",
+     "note": "Regular polish on both",
+     "price": "$66"
+    }
+   ]
+  },
+  {
+   "name": "Art",
+   "note": "On top of any manicure",
+   "items": [
+    {
+     "name": "French tips",
+     "note": "",
+     "price": "$10"
+    },
+    {
+     "name": "One or two accent nails",
+     "note": "Chrome, glitter or a simple drawing",
+     "price": "From $5 each"
+    },
+    {
+     "name": "Painted set",
+     "note": "Show us a picture when you book",
+     "price": "From $35"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026",
+ "photos": [
+  {
+   "file": "art",
+   "say": "Snow on bare trees, painted by hand"
+  },
+  {
+   "file": "work1",
+   "say": "White and gray with a little silver"
+  },
+  {
+   "file": "work2",
+   "say": "Long almond, plain white"
+  },
+  {
+   "file": "work4",
+   "say": "The red that never goes out"
+  },
+  {
+   "file": "work3",
+   "say": "Pearl with a bit of gold"
+  },
+  {
+   "file": "work5",
+   "say": "Quiet color for sweater weather"
+  },
+  {
+   "file": "feet",
+   "say": "Ready for sandals"
+  },
+  {
+   "file": "hands",
+   "say": "Second coat"
+  },
+  {
+   "file": "place",
+   "say": "The pink chairs"
+  },
+  {
+   "file": "detail",
+   "say": "This week’s favorites"
+  }
+ ],
+ "book": {
+  "ask": "Hands, feet or both?",
+  "what": [
+   [
+    "Gel manicure",
+    "$42"
+   ],
+   [
+    "Dip powder",
+    "$52"
+   ],
+   [
+    "Full set",
+    "From $60"
+   ],
+   [
+    "Pedicure",
+    "$45"
+   ],
+   [
+    "Manicure and pedicure",
+    "$66"
+   ]
+  ],
+  "step": 45
+ },
+ "about": {
+  "text": [
+   "Metal tools come out of a sealed pouch in front of you. Files and buffers are used once, then they’re yours or they’re trash.",
+   "We’d sooner run ten minutes late than rush your last coat, and we’ll text you if that happens."
+  ],
+  "photo": "place",
+  "sign": "Mia, front desk and tiny trees"
+ },
+ "people": [
+  {
+   "name": "Mia",
+   "job": "Nail art",
+   "say": "Small drawings, seasons, and names in tiny letters",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "Can I walk in?",
+   "Yes. Weekday mornings are easiest. For Friday after 3 or any Saturday, book ahead."
+  ],
+  [
+   "How long does it take?",
+   "A gel manicure is about 45 minutes, a full set about an hour and a half. Art adds time, so tell us when you book."
+  ],
+  [
+   "A nail broke after two days. Now what?",
+   "Come back within a week and we’ll fix it for nothing."
+  ],
+  [
+   "Can you take off gel from another salon?",
+   "Yes. It’s $15, or free if you’re getting a new set."
+  ],
+  [
+   "Can five of us come together?",
+   "We have six chairs. Call a week ahead and we’ll hold them for you."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "Prices"
+   ],
+   "say": "Shaping is always included. Art is extra.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Picked a color yet?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": [
+    "Save a chair"
+   ],
+   "say": "Pick the main thing. Add art or a take-off by text.",
+   "parts": [
+    [
+     "book",
+     {}
+    ],
+    [
+     "hours",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Hands we’ve done"
+   ],
+   "say": "Tap one to see it big, then show it to us.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Want that one?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Clean tools, slow last coat"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {
+      "photo": "hands"
+     }
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Ask for Mia"
+      ]
+     }
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "Next to the dry cleaner, parking in back.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "place"
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Quick answers"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

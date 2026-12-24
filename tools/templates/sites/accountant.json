@@ -1,0 +1,402 @@
+{
+ "kind": "accountant",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "book": 1,
+  "gallery": 0,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Tax & Bookkeeping",
+ "what": "Taxes and bookkeeping",
+ "at": "205 Sample Street",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "spot": "Next to the post office, parking in back",
+ "phone": "(781) 555-0182",
+ "text": "(781) 555-0182",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "license": [
+  "CPA license 000000"
+ ],
+ "hours": {
+  "mon": [
+   "9:00-17:00"
+  ],
+  "tue": [
+   "9:00-17:00"
+  ],
+  "wed": [
+   "9:00-17:00"
+  ],
+  "thu": [
+   "9:00-17:00"
+  ],
+  "fri": [
+   "9:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "hoursNote": "From late January to April 15 we’re also here Saturdays, 9 to 2",
+ "holidays": [
+  {
+   "on": "2026-12-25",
+   "name": "Christmas",
+   "hours": []
+  },
+  {
+   "on": "2027-01-01",
+   "name": "New Year’s Day",
+   "hours": []
+  }
+ ],
+ "notice": {
+  "say": "Taking new clients for this tax season",
+  "to": "book"
+ },
+ "colors": {
+  "main": "#1d6142",
+  "second": "#f2c14e"
+ },
+ "home": {
+  "head": [
+   "Bring the shoebox,",
+   "we’ll sort it"
+  ],
+  "say": "Taxes, bookkeeping and payroll in Woburn, for families, contractors and shops with a drawer full of receipts.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "What it costs to hand it over"
+     ],
+     "max": 8,
+     "more": "All the prices"
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "Your return, one person"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "We answer in July too"
+     ],
+     "max": 2,
+     "more": "About the office"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "docs",
+    {
+     "head": [
+      "What to bring"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Asked every February"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Drop off your papers"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Did the IRS write to you?"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "book",
+ "do": [
+  "services",
+  "docs",
+  "directions"
+ ],
+ "list": [
+  {
+   "name": "Your own taxes",
+   "items": [
+    {
+     "name": "W-2s and the usual",
+     "note": "Federal and Massachusetts",
+     "price": "From $225"
+    },
+    {
+     "name": "With a house, stocks or a retirement plan",
+     "note": "",
+     "price": "From $325"
+    },
+    {
+     "name": "Self-employed",
+     "note": "Schedule C, mileage, home office",
+     "price": "From $425"
+    },
+    {
+     "name": "Rental property",
+     "note": "Added to your return, per building",
+     "price": "From $150"
+    },
+    {
+     "name": "Years you didn’t file",
+     "note": "We start with the oldest and work up",
+     "price": "Call"
+    }
+   ]
+  },
+  {
+   "name": "Your business",
+   "items": [
+    {
+     "name": "Monthly bookkeeping",
+     "note": "Bank and cards matched every month",
+     "price": "From $275 a month"
+    },
+    {
+     "name": "Payroll",
+     "note": "Up to 5 people, with Massachusetts paid leave",
+     "price": "From $90 a month"
+    },
+    {
+     "name": "Sales and meals tax",
+     "note": "Filed with the state for you",
+     "price": "$45 a month"
+    },
+    {
+     "name": "LLC, S corp or partnership return",
+     "note": "",
+     "price": "From $850"
+    },
+    {
+     "name": "QuickBooks cleanup",
+     "note": "However far behind you are",
+     "price": "$95 an hour"
+    }
+   ]
+  },
+  {
+   "name": "When a letter comes",
+   "items": [
+    {
+     "name": "IRS or DOR letter",
+     "note": "We read it and tell you what it means",
+     "price": "$75"
+    },
+    {
+     "name": "Audit help",
+     "note": "We talk to them, you go to work",
+     "price": "Call"
+    },
+    {
+     "name": "Payment plan",
+     "note": "Set up with the IRS or the state",
+     "price": "From $250"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026. You get the exact price before we start.",
+ "book": {
+  "ask": "What do you need?",
+  "what": [
+   "My own taxes",
+   "Business taxes",
+   "Bookkeeping or payroll",
+   "I got a letter"
+  ],
+  "lead": 1,
+  "step": 60,
+  "how": "This writes a text to the office. Please don’t text Social Security numbers."
+ },
+ "about": {
+  "text": [
+   "Sean did the books for a plumbing supply house for fourteen years, then opened this office. A box of loose receipts doesn’t scare anybody here.",
+   "The person who asks you the questions is the person who does the return. Call in July with a question and you get Sean, not a recording."
+  ],
+  "photo": "hands",
+  "sign": "Sean, owner"
+ },
+ "people": [
+  {
+   "name": "Sean",
+   "job": "Owner, CPA",
+   "say": "Tax returns and letters from the IRS",
+   "photo": "person"
+  }
+ ],
+ "docs": [
+  {
+   "name": "Tax papers checklist",
+   "file": "tax-checklist.pdf",
+   "say": "One page. Tick it off as the mail comes in."
+  }
+ ],
+ "faq": [
+  [
+   "When do you need my papers?",
+   "By March 20 to be done by April 15. After that we’ll most likely ask for more time to file, which is routine."
+  ],
+  [
+   "Does more time to file mean more time to pay?",
+   "No. What you owe is still due April 15. We’ll work out a number so you can pay close to it."
+  ],
+  [
+   "Can I send everything from home?",
+   "Yes. We’ll give you a private link for your papers, and you sign on your phone. Please don’t email Social Security numbers."
+  ],
+  [
+   "How long until I get my refund?",
+   "The IRS says about three weeks for most returns filed online. We can’t speed it up, but we can show you where to check."
+  ],
+  [
+   "I’m a year or two behind. Is that a problem?",
+   "You’re not the first this week. Bring what you have. We can ask the IRS for copies of most of the rest."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "Taxes, books, letters"
+   ],
+   "say": "A price for each, before you sit down.",
+   "photo": "work1",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Not sure which one is you?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": [
+    "Pick a time"
+   ],
+   "say": "Bring what you have.",
+   "parts": [
+    [
+     "book",
+     {}
+    ],
+    [
+     "hours",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "The office"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Who does your return"
+      ]
+     }
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "Next to the post office. Park in back.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "place"
+     }
+    ],
+    [
+     "docs",
+     {
+      "head": [
+       "What to bring"
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Asked every February"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

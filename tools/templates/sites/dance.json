@@ -1,0 +1,630 @@
+{
+ "kind": "dance",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "book": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s School of Dance",
+ "what": "Dance school",
+ "at": "52 Sample Street",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Upstairs from the hardware store",
+ "phone": "(781) 555-0166",
+ "text": "(781) 555-0166",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "hours": {
+  "mon": [
+   "15:30-20:30"
+  ],
+  "tue": [
+   "15:30-20:30"
+  ],
+  "wed": [
+   "15:30-20:30"
+  ],
+  "thu": [
+   "15:30-20:30"
+  ],
+  "fri": [
+   "15:30-20:30"
+  ],
+  "sat": [
+   "8:45-13:00"
+  ],
+  "sun": []
+ },
+ "hoursNote": "The desk opens 15 minutes before the first class",
+ "holidays": [
+  {
+   "on": "2026-12-25",
+   "name": "Christmas",
+   "hours": []
+  },
+  {
+   "on": "2027-01-01",
+   "name": "New Year’s Day",
+   "hours": []
+  }
+ ],
+ "notice": {
+  "say": "Three spots left in Tiptoes, five in teen hip-hop",
+  "to": "classes"
+ },
+ "colors": {
+  "main": "#8c1b72",
+  "second": "#ff6a55"
+ },
+ "home": {
+  "head": [
+   "First position",
+   "to final bow"
+  ],
+  "say": "Ballet, tap, hip-hop and ballroom in Wakefield, from age 3 to seventy-something. First class is $10.",
+  "photo": "hero",
+  "parts": [
+   [
+    "classes",
+    {
+     "head": [
+      "The week upstairs"
+     ]
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "From class to curtain"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What a term costs"
+     ],
+     "max": 8,
+     "more": "All the prices"
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "Who’s teaching"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "One big room, one good floor"
+     ],
+     "max": 2,
+     "more": "About the school"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come up the stairs"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Parents ask, and so do beginners"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Not sure which class fits?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "classes",
+ "do": [
+  "classes",
+  "prices",
+  "directions"
+ ],
+ "actions": {
+  "book": {
+   "label": "Try a class",
+   "short": "Try it"
+  }
+ },
+ "list": [
+  {
+   "name": "Try it",
+   "items": [
+    {
+     "name": "First class",
+     "note": "Any class except Pointe",
+     "price": "$10"
+    },
+    {
+     "name": "Watch a class",
+     "note": "Parents too, first week of the month",
+     "price": "Free"
+    }
+   ]
+  },
+  {
+   "name": "By the term, 15 weeks",
+   "note": "Join late and you pay for the weeks left.",
+   "items": [
+    {
+     "name": "30 minutes a week",
+     "note": "Tiptoes",
+     "price": "$240"
+    },
+    {
+     "name": "45 minutes a week",
+     "note": "",
+     "price": "$285"
+    },
+    {
+     "name": "60 minutes a week",
+     "note": "",
+     "price": "$330"
+    },
+    {
+     "name": "75 minutes a week",
+     "note": "Ballet 2",
+     "price": "$375"
+    },
+    {
+     "name": "Second class, or a brother or sister",
+     "note": "Off the lower price",
+     "price": "15% off"
+    }
+   ]
+  },
+  {
+   "name": "Grown-ups, by the class",
+   "items": [
+    {
+     "name": "One class",
+     "note": "",
+     "price": "$20"
+    },
+    {
+     "name": "10 classes",
+     "note": "Good for six months",
+     "price": "$170"
+    },
+    {
+     "name": "Private lesson",
+     "note": "One or two people, an hour",
+     "price": "$85"
+    },
+    {
+     "name": "Wedding first dance",
+     "note": "Three private lessons",
+     "price": "$235"
+    }
+   ]
+  },
+  {
+   "name": "Recital in May",
+   "items": [
+    {
+     "name": "Costume",
+     "note": "One per class",
+     "price": "From $70"
+    },
+    {
+     "name": "Tickets",
+     "note": "At the high school",
+     "price": "$15"
+    },
+    {
+     "name": "Skip it",
+     "note": "Being on stage is up to you",
+     "price": "$0"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026",
+ "classes": [
+  {
+   "name": "Ballet 1",
+   "day": "mon",
+   "from": "16:00",
+   "to": "17:00",
+   "who": "Ages 8 to 11",
+   "with": "Lena",
+   "group": "Ages 8 to 17"
+  },
+  {
+   "name": "Ballet from zero",
+   "day": "mon",
+   "from": "19:00",
+   "to": "20:00",
+   "who": "Never danced? Start here",
+   "with": "Lena",
+   "group": "Grown-ups"
+  },
+  {
+   "name": "Tiptoes",
+   "day": "tue",
+   "from": "15:45",
+   "to": "16:15",
+   "who": "Ages 3 and 4",
+   "with": "Lena",
+   "group": "Ages 3 to 7"
+  },
+  {
+   "name": "Hip-hop",
+   "day": "tue",
+   "from": "16:30",
+   "to": "17:30",
+   "who": "Ages 8 to 12",
+   "with": "Dee",
+   "group": "Ages 8 to 17"
+  },
+  {
+   "name": "Ballroom and swing",
+   "day": "tue",
+   "from": "19:00",
+   "to": "20:00",
+   "who": "Bring a partner or don’t",
+   "with": "Sean",
+   "group": "Grown-ups"
+  },
+  {
+   "name": "First ballet",
+   "day": "wed",
+   "from": "16:00",
+   "to": "16:45",
+   "who": "Ages 5 to 7",
+   "with": "Lena",
+   "group": "Ages 3 to 7"
+  },
+  {
+   "name": "Ballet 2",
+   "day": "wed",
+   "from": "17:00",
+   "to": "18:15",
+   "who": "Ages 11 and up, by placement",
+   "with": "Lena",
+   "group": "Ages 8 to 17"
+  },
+  {
+   "name": "Dance to sweat",
+   "day": "wed",
+   "from": "19:00",
+   "to": "19:45",
+   "who": "Sneakers, no steps to learn",
+   "with": "Dee",
+   "group": "Grown-ups"
+  },
+  {
+   "name": "Teen hip-hop",
+   "day": "thu",
+   "from": "17:15",
+   "to": "18:15",
+   "who": "Ages 13 to 17",
+   "with": "Dee",
+   "group": "Ages 8 to 17"
+  },
+  {
+   "name": "Tap",
+   "day": "thu",
+   "from": "19:00",
+   "to": "20:00",
+   "who": "We lend you shoes",
+   "with": "Rosa",
+   "group": "Grown-ups"
+  },
+  {
+   "name": "Pointe",
+   "day": "fri",
+   "from": "16:30",
+   "to": "17:30",
+   "who": "When your teacher says you’re ready",
+   "with": "Lena",
+   "group": "Ages 8 to 17"
+  },
+  {
+   "name": "Salsa Friday",
+   "day": "fri",
+   "from": "19:00",
+   "to": "20:15",
+   "who": "Beginners first half hour",
+   "with": "Sean",
+   "group": "Grown-ups"
+  },
+  {
+   "name": "Tiptoes",
+   "day": "sat",
+   "from": "9:00",
+   "to": "9:30",
+   "who": "Ages 3 and 4",
+   "with": "Rosa",
+   "group": "Ages 3 to 7"
+  },
+  {
+   "name": "Tap and jump",
+   "day": "sat",
+   "from": "9:45",
+   "to": "10:30",
+   "who": "Ages 5 to 7",
+   "with": "Rosa",
+   "group": "Ages 3 to 7"
+  },
+  {
+   "name": "Dance to sweat",
+   "day": "sat",
+   "from": "11:00",
+   "to": "11:45",
+   "who": "Sneakers, no steps to learn",
+   "with": "Dee",
+   "group": "Grown-ups"
+  }
+ ],
+ "photos": [
+  {
+   "file": "work1",
+   "say": "On stage, tutus and all"
+  },
+  {
+   "file": "place",
+   "say": "A full Wednesday night"
+  },
+  {
+   "file": "work2",
+   "say": "Under the blue lights"
+  },
+  {
+   "file": "shoes",
+   "say": "Ballroom shoes"
+  },
+  {
+   "file": "work3",
+   "say": "Hip-hop at the recital"
+  },
+  {
+   "file": "work5",
+   "say": "One long spin"
+  },
+  {
+   "file": "detail",
+   "say": "Waiting in the wings"
+  }
+ ],
+ "book": {
+  "ask": "Who’s dancing?",
+  "what": [
+   [
+    "Ages 3 to 7",
+    "$10"
+   ],
+   [
+    "Ages 8 to 17",
+    "$10"
+   ],
+   [
+    "A grown-up",
+    "$10"
+   ],
+   [
+    "Wedding first dance",
+    "$235"
+   ]
+  ],
+  "lead": 0,
+  "step": 30,
+  "how": "This writes a text to the desk. We’ll text back with the class closest to that time."
+ },
+ "about": {
+  "text": [
+   "The room over the hardware store has a floor with some give in it, mirrors down one wall and a barre that Sean put up. Your knees will notice the floor.",
+   "Lena danced for a living and now teaches the four-year-olds and the forty-year-olds with the same patience. Nobody has to be on stage, but most people end up wanting to."
+  ],
+  "photo": "place",
+  "sign": "Sean, Lena, Rosa and Dee"
+ },
+ "people": [
+  {
+   "name": "Lena",
+   "job": "Ballet teacher",
+   "say": "Tiptoes, all the ballet, and grown-ups who start late",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "What do we wear to the first class?",
+   "Anything you can move in, hair tied back, bare feet or socks with grips. Buy shoes after you know you like it."
+  ],
+  [
+   "Can I stay and watch?",
+   "There’s a bench and a window in the hall. The first week of each month parents can sit in the room."
+  ],
+  [
+   "We missed a class. Can we make it up?",
+   "Yes, in any class for the same age, within the term. Just text us first."
+  ],
+  [
+   "When can my child start pointe?",
+   "Not before 11 or so, and only when the feet and ankles are strong enough. Lena decides, one dancer at a time."
+  ],
+  [
+   "What if it snows?",
+   "If Wakefield schools close, afternoon classes are off. We text everybody by two o’clock about the evening."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "classes",
+   "nav": "Classes",
+   "head": [
+    "The week"
+   ],
+   "say": "Tap an age to see only those.",
+   "parts": [
+    [
+     "classes",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "See one that fits?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "Prices"
+   ],
+   "say": "By the term for kids, by the class for grown-ups.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Try one first"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Try it",
+   "head": [
+    "Try a class for $10"
+   ],
+   "say": "Pick a day and we’ll save a spot.",
+   "parts": [
+    [
+     "book",
+     {}
+    ],
+    [
+     "hours",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Class to curtain"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Want to be in the next one?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "The school"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Who’s teaching"
+      ]
+     }
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "Upstairs from the hardware store.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "shoes"
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Parents ask, and so do beginners"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

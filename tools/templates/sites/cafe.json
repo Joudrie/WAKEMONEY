@@ -1,0 +1,444 @@
+{
+ "kind": "cafe",
+ "style": "classic",
+ "sample": 1,
+ "credit": 1,
+ "wants": {
+  "order": 1,
+  "gallery": 1,
+  "reviews": 1,
+  "moving": 0
+ },
+ "name": "Sean’s Corner Cafe & Bakery",
+ "at": "210 Sample Street",
+ "town": "Melrose",
+ "state": "MA",
+ "zip": "02176",
+ "spot": "On the corner, with the blue door",
+ "phone": "(781) 555-0121",
+ "text": "(781) 555-0121",
+ "email": "hello@example.com",
+ "web": "",
+ "social": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/"
+ },
+ "hours": {
+  "mon": [],
+  "tue": [
+   "6:30-16:00"
+  ],
+  "wed": [
+   "6:30-16:00"
+  ],
+  "thu": [
+   "6:30-16:00"
+  ],
+  "fri": [
+   "6:30-16:00"
+  ],
+  "sat": [
+   "7:00-16:00"
+  ],
+  "sun": [
+   "7:00-14:00"
+  ]
+ },
+ "hoursNote": "Kitchen closes at 2, coffee keeps going",
+ "notice": {
+  "say": "Closed New Year’s Day. Bread again on the 2nd",
+  "from": "2026-12-20",
+  "until": "2027-01-01",
+  "to": "hours"
+ },
+ "colors": {
+  "main": "#2747b0",
+  "second": "#f59e6b"
+ },
+ "home": {
+  "head": [
+   "Bread out at seven,",
+   "coffee before that"
+  ],
+  "say": "Coffee, breakfast and a bake case on Sample Street in Melrose. Stay a while or take it with you.",
+  "photo": "hero",
+  "parts": [
+   [
+    "list",
+    {
+     "head": [
+      "What goes first"
+     ],
+     "only": [
+      "Coffee and tea",
+      "From the case"
+     ],
+     "max": 9,
+     "more": "See the whole menu"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "This morning"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "The mixer goes on at four"
+     ],
+     "max": 2,
+     "more": "About us"
+    }
+   ],
+   [
+    "said",
+    {
+     "head": [
+      "What people say"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come sit down"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "People ask"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Want it ready when you walk in?"
+    }
+   ]
+  ]
+ },
+ "first": "order",
+ "second": "menu",
+ "do": [
+  "menu",
+  "directions",
+  "hours"
+ ],
+ "list": [
+  {
+   "name": "Coffee and tea",
+   "items": [
+    {
+     "name": "Drip coffee",
+     "note": "Free refill if you’re staying",
+     "price": "$3.25"
+    },
+    {
+     "name": "Latte",
+     "note": "Whole, oat or almond milk",
+     "price": "$5.25",
+     "photo": "work1"
+    },
+    {
+     "name": "Cappuccino",
+     "note": "",
+     "price": "$4.75",
+     "photo": "hands"
+    },
+    {
+     "name": "Iced coffee",
+     "note": "All year, this is Massachusetts",
+     "price": "$4.25"
+    },
+    {
+     "name": "Hot chocolate",
+     "note": "Real chocolate, steamed milk",
+     "price": "$4.50"
+    },
+    {
+     "name": "Pot of tea",
+     "note": "Black, green or mint",
+     "price": "$4.00"
+    }
+   ]
+  },
+  {
+   "name": "From the case",
+   "note": "Baked here, so it runs out",
+   "items": [
+    {
+     "name": "Butter croissant",
+     "note": "Made over two days",
+     "price": "$4.25",
+     "photo": "work3"
+    },
+    {
+     "name": "Crumb muffin",
+     "note": "Blueberry, or whatever’s in season",
+     "price": "$3.95",
+     "photo": "work2"
+    },
+    {
+     "name": "Donut",
+     "note": "Glazed, chocolate or pink",
+     "price": "$3.25",
+     "photo": "work4"
+    },
+    {
+     "name": "Half dozen donuts",
+     "note": "Call before noon for the next morning",
+     "price": "$18"
+    },
+    {
+     "name": "Country loaf",
+     "note": "Out at seven, often gone by one",
+     "price": "$9",
+     "photo": "work5"
+    }
+   ]
+  },
+  {
+   "name": "Breakfast and lunch",
+   "note": "Until 2",
+   "items": [
+    {
+     "name": "Egg and cheese",
+     "note": "On a roll, add bacon for $2",
+     "price": "$6.95"
+    },
+    {
+     "name": "Avocado toast",
+     "note": "On our country bread, with lemon",
+     "price": "$10.50"
+    },
+    {
+     "name": "Turkey and cheddar",
+     "note": "Apple, mustard, greens",
+     "price": "$12.50"
+    },
+    {
+     "name": "Tomato soup",
+     "note": "With the heel of a loaf",
+     "price": "$8.50"
+    },
+    {
+     "name": "Grilled cheese",
+     "note": "Two cheeses, buttered outside",
+     "price": "$9.50"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices checked December 2026. Before you order, please tell us if anyone in your party has a food allergy.",
+ "photos": [
+  {
+   "file": "work1",
+   "say": "Latte in the red cup"
+  },
+  {
+   "file": "work3",
+   "say": "The case at eight in the morning"
+  },
+  {
+   "file": "hands",
+   "say": "A heart, if you’re lucky"
+  },
+  {
+   "file": "work4",
+   "say": "Half a dozen, mixed"
+  },
+  {
+   "file": "work5",
+   "say": "Country loaves and baguettes"
+  },
+  {
+   "file": "bake",
+   "say": "Rolls, just out"
+  },
+  {
+   "file": "work2",
+   "say": "A latte and two muffins"
+  },
+  {
+   "file": "place",
+   "say": "Plenty of tables"
+  },
+  {
+   "file": "window",
+   "say": "The window seats"
+  },
+  {
+   "file": "detail",
+   "say": "Fresh grounds for every shot"
+  }
+ ],
+ "order": {
+  "how": "text"
+ },
+ "about": {
+  "text": [
+   "Sean started by baking for the neighbors, and the neighbors started leaving orders on the porch. The corner shop came after that.",
+   "The mixer goes on at four. By seven there’s bread, the first pot is ready, and somebody is already waiting at the door."
+  ],
+  "photo": "bake",
+  "sign": "Sean and the morning crew"
+ },
+ "people": [
+  {
+   "name": "Leo",
+   "job": "Behind the counter",
+   "say": "Knows your order by the third visit",
+   "photo": "person"
+  }
+ ],
+ "faq": [
+  [
+   "Do you make cakes to order?",
+   "Yes, with three days’ notice. Call us and tell us how many people and what they like."
+  ],
+  [
+   "What if someone has an allergy?",
+   "Tell us before you order. We use wheat, eggs, milk and nuts in one kitchen, so we can’t promise anything is free of them."
+  ],
+  [
+   "Can I work here on my laptop?",
+   "Sure. Wi-Fi is free. On weekend mornings we ask you to leave the big tables for groups."
+  ],
+  [
+   "Where do I park?",
+   "There are two-hour spots out front, and the town lot behind us is free on Sundays."
+  ],
+  [
+   "Can you do coffee for an office?",
+   "A box of coffee pours about ten cups and costs $28. Order it the day before and we’ll add cups, milk and sugar."
+  ]
+ ],
+ "said": [
+  {
+   "say": "A real review from Google goes here, word for word, so people hear it from a customer and not from you.",
+   "who": "First name, town"
+  }
+ ],
+ "pages": [
+  {
+   "id": "menu",
+   "nav": "Menu",
+   "head": [
+    "Menu"
+   ],
+   "say": "When the case is empty, it’s empty until tomorrow.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Want it ready when you walk in?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "order",
+   "nav": "Order",
+   "head": [
+    "Order ahead"
+   ],
+   "say": "Tap what you want. You pay when you pick it up.",
+   "parts": [
+    [
+     "order",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "From the oven and the counter"
+   ],
+   "say": "Tap one to see it big.",
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Getting hungry?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Who’s up at four"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Say hi to"
+      ]
+     }
+    ],
+    [
+     "said",
+     {
+      "head": [
+       "What people say"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "On the corner, with the blue door.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "place"
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "People ask"
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}
