@@ -6,6 +6,13 @@
   "code": "Wnc"
  },
  {
+  "n": "Burlington",
+  "busy": "cambridge st|middlesex tpke|bedford st|middlesex turnpike|burlington mall rd|winn st|burlington mall road|wayside rd|3rd ave|st",
+  "park": "district ave|burlington woods dr|burlington woods drive|corporate dr|corporate drive|blanchard rd|summit dr|wall st|new england executive park|new england exec park|new england executive pk|van de graaff dr|network dr|executive park|mall rd|mall road|wheeler rd|ray ave|2nd ave|4th ave",
+  "dir": "burlington",
+  "code": "Bur"
+ },
+ {
   "n": "Andover",
   "busy": "main st|park st|bartlet st|dundee park dr|andover st|haverhill st|chestnut st|lowell st|essex st|elm sq|central st",
   "park": "minuteman rd|minuteman road|river rd|old river rd|tech dr|technology dr|federal st|brickstone sq|brickstone square|frontage rd|lowell junction rd|york st|campanelli dr|shattuck rd|bulfinch dr|dascomb rd|connector rd|burtt rd|new england business center dr|new england business center",
