@@ -1,5 +1,5 @@
-// Gets the question sheet ready to work with no signal. Run it after the lists, engine/kinds.mjs, engine/seasons.mjs or engine/read.mjs change.
-//   node tools/maker/sheet/make-known.mjs     writes known.json (what our list knows) and puts the kinds, the seasonal looks and the reading code into index.html
+// Gets the question sheet ready to work with no signal. Run it after the lists, engine/kinds.mjs, engine/seasons.mjs, engine/colors.json or engine/read.mjs change.
+//   node tools/maker/sheet/make-known.mjs     writes known.json (what our list knows) and puts the kinds, the seasonal looks, the color sets and the reading code into index.html
 // known.json has facts about the business only: no owner names, no private emails, no address that may be somebody's home.
 import { readFileSync as rd, writeFileSync as wr, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -15,6 +15,8 @@ if (KM) { // its own code, with the law cut down to what the page asks for: the 
   put('kinds', `const KM = (() => {\nconst LIST = ${JSON.stringify(KM.LIST)}, LAW = ${low};\n${helps[0]}\n${src.slice(src.indexOf('\n};\n', at('export const LAW = {')) + 4, at('// ---------- node engine/kinds.mjs')).replace(/^export default ALL;$/m, '').replace(/^export /gm, '').trim()}\nreturn { K: ALL, WANTS, kindOf, flavor, guesses, plan };\n})();`);
 }
 await import('../engine/seasons.mjs').then(({ LOOKS }) => put('looks', `const LOOKS = ${JSON.stringify(Object.entries(LOOKS).map(([id, x]) => [id, x.name]))};`), e => console.log('The seasonal looks stay as they were, engine/seasons.mjs doesn’t work: ' + e.message.split('\n')[0]));
+
+put('sets', `const SETS = ${JSON.stringify(Object.entries(JSON.parse(rd(join(here, '../engine/colors.json'), 'utf8'))).map(([id, x]) => [id, x.name, x.main, x.second]))};`); // the color sets, in the binder's order
 
 // ---- the list
 const A = J('all'), C = J('cols'), CARDS = new Map(J('calls').days.flatMap(d => d.l).map(b => [b.i, b])), PLACES = new Map((await import('../../fronts/places.mjs')).default.map(p => [p.slug, p])), { readHours, sayHours } = await import('data:text/javascript,' + encodeURIComponent(words + '\nexport { readHours, sayHours }'));
