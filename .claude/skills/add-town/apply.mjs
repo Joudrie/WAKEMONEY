@@ -5,20 +5,20 @@ import { readFileSync as rd, writeFileSync as wr, existsSync as has } from 'node
 import { join } from 'node:path';
 import { execFileSync as run } from 'node:child_process';
 const R = join(import.meta.dirname, '..', '..', '..'), P = f => join(R, 'private', f), W = f => join(R, 'work', 'leads', f), J = f => JSON.parse(rd(f, 'utf8')), put = (f, x) => wr(P(f), JSON.stringify(x, null, 1)), cols = (...a) => run('node', [join(R, 'tools', 'columns.mjs'), ...a], { stdio: ['ignore', 'pipe', 'inherit'] });
-const code = t => t.replace(/ /g, '').slice(0, 3);
+const code = t => t.code || t.n.replace(/ /g, '').slice(0, 3); // a town whose first three letters are taken gets its own "code" in towns.json
 
 // 1. New towns go on the end, so nobody's ID changes.
 for (const t of has(W('towns.json')) ? J(W('towns.json')) : []) {
   const f = W(t.dir + '/town.json'); if (!has(f)) { console.log(t.n, 'has no town.json yet, skipped'); continue; }
-  const T = J(P('towns.json')), i = T.findIndex(x => x.n == t.n), row = { n: t.n, busy: t.busy, ...(t.park ? { park: t.park } : {}) };
+  const T = J(P('towns.json')), i = T.findIndex(x => x.n == t.n), row = { n: t.n, busy: t.busy, ...(t.park ? { park: t.park } : {}), ...(t.code ? { code: t.code } : {}) };
   if (i < 0) T.push(row); else T[i] = row; wr(P('towns.json'), JSON.stringify(T, null, 1));
-  if (new Set(T.map(x => code(x.n))).size < T.length) throw new Error(t.n + ' starts with the same three letters as another town, so their IDs would clash. Fix CODE in tools/sheet.py first.');
+  if (new Set(T.map(code)).size < T.length) throw new Error(t.n + ' starts with the same three letters as another town, so their IDs would clash. Give it its own "code" in towns.json, three letters nobody uses. CODE in tools/sheet.py has to read it too.');
   if (i < 0) cols('add', f); // a town that's already in keeps its rows
 }
 
 // 2. The lookups.
 const A = J(P('all.json')), F = J(P('facts.json')), T = J(P('towns.json')), C = J(P('calls.json')), X = has(W('fixes.json')) ? J(W('fixes.json')) : [];
-const id = new Map(), n = T.map(() => 0); A.forEach((a, i) => { const t = a.tn || 0; id.set(`${code(T[t].n)}-${++n[t]}`, i); });
+const id = new Map(), n = T.map(() => 0); A.forEach((a, i) => { const t = a.tn || 0; id.set(`${code(T[t])}-${++n[t]}`, i); });
 const card = new Map(C.days.flatMap(d => d.l.map(b => [b.i, b]))), look = [], gone = new Set(); let done = 0;
 const day = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 for (const x of X) {

@@ -22,7 +22,7 @@ Look in `work/leads/towns.json`, `work/towns/` and `private/towns.json`. If the 
 You need three things about the town. Look them up, don't ask:
 - **Zip**, the main one. If it has two or more, see how `town.sh` takes several.
 - **Box**: west,east,south,north in degrees, a little bigger than the town. Too big is fine, it only keeps rows in that town.
-- **First three letters.** They make the IDs (`Dan-12`) and must differ from every other town's. If they clash, stop and fix `CODE` in `tools/sheet.py` and `code` in `apply.mjs`, `greens.py` and `plan.py` first.
+- **First three letters.** They make the IDs (`Dan-12`) and must differ from every other town's. If they clash, give the town its own `code` in `towns.json`: three letters nobody uses (Lynn is `Lnn`). `CODE` in `tools/sheet.py` has to read it too.
 
 ## 2. Gather it (30 to 60 minutes, in the background)
 ```

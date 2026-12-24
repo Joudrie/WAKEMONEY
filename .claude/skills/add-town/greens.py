@@ -6,7 +6,7 @@ import json,re,sys
 again='--again' in sys.argv; town,out=[a for a in sys.argv[1:] if a!='--again']; J=lambda f:json.load(open(f))
 A,T,F,CO=J('private/all.json'),J('private/towns.json'),J('private/facts.json'),J('private/cols.json')['cols']; X={x['id']:x for x in J('work/leads/fixes.json')}; n=[0]*len(T); L=[]
 for i,a in enumerate(A):
-    t=a.get('tn') or 0; n[t]+=1; ID=T[t]['n'].replace(' ','')[:3]+f'-{n[t]}'; x=X.get(ID); s=a['S']
+    t=a.get('tn') or 0; n[t]+=1; ID=(T[t].get('code') or T[t]['n'].replace(' ','')[:3])+f'-{n[t]}'; x=X.get(ID); s=a['S']
     if town!='all' and T[t]['n'].lower()!=town.lower() or s['t']<65 or s.get('no'): continue
     if again:
         if not x or x.get('looks',1)>1 or x['open'] not in('yes','probably') or x['site'] in('fine','ask') or x['skip'] or not x['phone'] or x['phone_ok']=='no': continue

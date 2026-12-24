@@ -5,7 +5,7 @@ Settings are in work/leads/plan.json: who calls which towns, how many, the first
 Only names that were looked up and passed go in: open yes or probably, a confirmed phone, no good website, not a chain. The dated days only take names that were looked at twice. The rest wait under "Next"."""
 import json,re,datetime as dt,collections
 J=lambda f:json.load(open(f)); A,T,CO,CARDS,X,S=J('private/all.json'),J('private/towns.json'),J('private/cols.json'),J('private/calls.json'),{x['id']:x for x in J('work/leads/fixes.json')},J('work/leads/plan.json')
-KIND=CO['cols'][0]['o']; code=lambda t:t.replace(' ','')[:3]; n=[0]*len(T); card={b['i']:b for d in CARDS['days'] for b in d['l']}; DONE=set(S.get('done',[]))
+KIND=CO['cols'][0]['o']; code=lambda t:t.get('code') or t['n'].replace(' ','')[:3]; n=[0]*len(T); card={b['i']:b for d in CARDS['days'] for b in d['l']}; DONE=set(S.get('done',[]))
 # group: heading, when to call (order in the day, words, short), the words that stay the same all day, kinds in it
 G=[('Heating, plumbing, electric, roofs',1,'8 to 10 AM, before the day gets busy',"When something breaks at home, people call the first company that looks real.",['Plumber']),
 ('Garages, body shops, car places',4,'9 to 11 AM',"When a car breaks down, people call the first place they can find.",['Garage','Car or']),
@@ -22,7 +22,7 @@ gi=lambda k:next((i for i,g in enumerate(G) if g[4] and any(k.startswith(p) for 
 tel=lambda p:re.sub(r'\D','',p)[-10:]; fmt=lambda p:'-'.join((tel(p)[:3],tel(p)[3:6],tel(p)[6:]))
 P=[]
 for i,a in enumerate(A):
-    t=a.get('tn') or 0; n[t]+=1; ID=f"{code(T[t]['n'])}-{n[t]}"; x=X.get(ID); b=card.get(i) or {}
+    t=a.get('tn') or 0; n[t]+=1; ID=f"{code(T[t])}-{n[t]}"; x=X.get(ID); b=card.get(i) or {}
     if not x or ID in DONE or x['open'] not in('yes','probably') or x['site'] in('fine','ask') or x['skip'] or len(tel(x['phone'] or ''))<10 or x['phone_ok']=='no' or a['S'].get('no') and not b: continue
     ask=x['ask_for'] or b.get('ask','') or ''; ask='' if re.match(r'(the |an? |owner|office|manager|whoever)',ask,re.I) else ask; k=S.get('kind',{}).get(ID) or KIND[a['S']['v'][0]]   # "kind" in plan.json fixes a place the records call the wrong thing
     P.append(dict(id=ID,name=a['n'].strip(),town=T[t]['n'],kind=k,g=gi(k),phone=fmt(x['phone']),ask=ask,open=x['open'],why=x['why'],site=x['site'],wrong=x['wrong'] or x['note'],offer=x['offer'],hours=x['hours'],stars=x['stars'],score=a['S']['t'],twice=bool(x['wrong']) and (x.get('looks',1)>1 or T[t]['n'] not in S['new']),fp=b.get('fp',''),
