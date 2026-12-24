@@ -21,7 +21,7 @@ const cols = js(join(T, 'cols.json')); rmSync(join(T, 'cols.json'));
 const M = js(join(T, 'map.json')), stat = cols.towns.map(n => { const t = M.towns.find(t => t.n === n) || M.towns.find(t => t.f === slug(n)); return { n, f: t.f, c: t.c, g: t.g, l: t.l, r: t.r, w: t.w, ...(t.by ? { by: t.by } : {}) }; });
 const core = { binder: existsSync(join(O, 'binder/index.html')) ? existsSync(join(O, 'binder/Binder.pdf')) ? 2 : 1 : 0, stat, camStarted: M.cam, docs, guides, where, files, photos, cols, prices: js(join(P, 'prices.json')), script: js(join(P, 'script.json')), batch: js(join(P, 'batch.json')).map(({ x, m, s, l, j, ...b }) => ({ ...b, ...(typeof j == 'number' ? { j } : {}) })), money: js(join(here, 'prices.json')) };
 // Nothing private goes out. These are checked in every file that's written.
-const all = JSON.stringify(core), never = [/\bcommissions?\b/i, /\byour pay\b/i, /what to pay\b/i, /paying cam/i];
+delete core.where.how; delete core.money.how; const all = JSON.stringify(core), never = [/\bcommissions?\b/i, /\byour pay\b/i, /what to pay\b/i, /paying cam/i];
 for (const r of never) for (const [n, t] of [...docs.map(d => [d.f, d.md]), ...guides.map(g => [g.id, JSON.stringify(g)]), ['shell.js', txt(site('shell.js'))]]) if (r.test(t)) throw new Error(`${n} talks about what callers get paid (${r}). Take it out, or add it to cut in tools/team/where.json.`);
 for (const g of guides) if (/first month free/i.test(JSON.stringify(g))) throw new Error(g.id + ' says first month free');
 const hide = existsSync(join(P, 'keep-out.txt')) ? txt(join(P, 'keep-out.txt')).split('\n').map(x => x.trim()).filter(Boolean) : [];

@@ -35,4 +35,4 @@ all.forEach((b, i) => {
 wr(join(P, 'all.json'), JSON.stringify(all)); wr(join(P, 'facts.json'), JSON.stringify(facts)); console.log(`Taken out: ${n.a.toLocaleString('en-US')} addresses and ${n.e.toLocaleString('en-US')} emails that could be somebody's own.`);
 // The parts where.json cuts come out of the working pages too, and so do the files it leaves out.
 const where = js(join(here, 'where.json')); for (const g of ['documents', 'scripts', 'instructions']) for (const [f, X] of Object.entries(where.cut)) { const p = join(P, 'docs', g, f); if (!has(p)) continue; let md = rd(p, 'utf8'); for (const x of X) md = x.startsWith('## ') ? md.split(/^(?=## )/m).filter(q => !q.startsWith(x)).join('') : md.split('\n').filter(l => !l.startsWith(x)).join('\n'); wr(p, md); }
-for (const f of where.leaveOut) rmSync(join(P, 'files', f), { force: true });
+for (const f of where.leaveOut) { rmSync(join(P, 'files', f), { force: true }); const a = join(P, 'app/app.js'); if (has(a)) wr(a, rd(a, 'utf8').replace(new RegExp(`'${f.replace(/\./g, '\\.')}':\\[[^\\]]*\\],?`), '')); }
