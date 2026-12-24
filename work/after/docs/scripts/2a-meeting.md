@@ -55,7 +55,7 @@ The $1,000 to $5,000 is for a simple restaurant website from a freelancer, [from
 
 If it's the price, go in this order:
 1. **Throw something in.** Pick two or three that fit them from **What to throw in**.
-> Tell you what. I'll also [make you a sign with a scan code for the counter] and [write your About page], no charge.
+> Tell you what. I'll also [make you a sign with a scan code for the counter] and [write a few words about you for the front page], no charge.
 2. **Just the website.**
 > If you've got good photos already, just the website is $700.
 3. **Split it up.**
@@ -69,8 +69,8 @@ At $700, it's $300 today and $200 a month for two months.
 
 On a smaller price, the two discounts are smaller too. **Make an agreement** tells you how much.
 
-**Lower than the regular price? The Year-round plan comes with it.**
-> I can do that. At that price the Year-round plan comes with it, so I'm the one looking after it. It's $100 a year or $10 a month, starting 30 days after it's live.
+**Going under $700? The Year-round plan comes with the deal, and they pay for it.** Say it before you agree on the number.
+> I can do that if you take the Year-round plan with it, so I'm the one looking after it. That's $100 a year or $10 a month, it starts 30 days after it's live, and you can stop any time.
 
 Say it in your normal voice. Skip "between me and you." Owners here talk to each other, and you want the same story every time.
 

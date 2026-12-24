@@ -14,16 +14,20 @@ A fresh reader played it all through as Sean and found 34 spots to fix. All fixe
 
 **Plans, extras and referrals, done** in every page and all the printed sheets.
 
-**A new person can start in 5 minutes, in progress:**
-- `docs/scripts/0-book-it.md`: the short call. Done, needs a fresh reader.
-- `docs/scripts/0a-close-it.md`: the whole sale. Done, needs a fresh reader.
+**A new person can start in 5 minutes**
+- `docs/scripts/0-book-it.md`: the short call. A pretend new caller tried it, and what they got stuck on is fixed.
+- `docs/scripts/0a-close-it.md`: the whole sale, the same way.
 - `files/Helper-agreement.pdf`: one page, pay left blank. `tools/helper.html` is where the words are.
-- `docs/documents/3-paying-helpers.md`: what the law says about paying callers. Being read at the source.
+- `work/4-paying-callers.md`: what the law says about paying callers. **Only a cut isn't safe in either state.** Not on the team site on purpose.
+- Every script goes by who's calling. Only Sean says "I live in Wakefield." Everybody else says "I work with Sean Joudrie." Test: `tests/caller.test.js`.
+
+**The walk-in with the binder:** `docs/scripts/2b-walk-in.md`.
+
+**The plan reminders on the board,** done and tested.
 
 ## Left
 **Don't merge the app files yet.** `work/after/app/` is still the old round.
-- The plan reminders on the board. Being built.
-- The board for more than two people, each with their own town.
+- The board for more than two people, each with their own town. Being built.
 - Then every test, one last time.
 
 ## For the command chat

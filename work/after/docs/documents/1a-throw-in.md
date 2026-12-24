@@ -7,7 +7,7 @@ Small extras that are quick for us and feel big to them. The point is to make th
 1. **They want custom things.** The first two cost extra, at the prices in **Plans and extras**. After that, start throwing the small ones in.
 > Those two I'd have to charge for. The small stuff, I'll just throw in.
 2. **They're stuck on the price.** Do this before you take any money off. Pick two or three that fit them.
-> Tell you what. I'll also [make you a sign with a scan code for the counter] and [write your About page], no charge.
+> Tell you what. I'll also [make you a sign with a scan code for the counter] and [write a few words about you for the front page], no charge.
 3. **The day it goes live.** Save one and don't mention it before. It's a nice surprise. Don't mention a review when you give it.
 > I also made you [the extra]. No charge, I thought you'd like it.
 
@@ -16,7 +16,7 @@ Small extras that are quick for us and feel big to them. The point is to make th
 ## The big one, to close the deal
 Pick **one** of these when they're almost there. They have a real price, so say it.
 - **Fix up their Google listing.** It's $50 on its own. Hours, photos, the website button, a few words about them. Do it together on their phone, because it's their login. [Google says](https://support.google.com/business/answer/10515606) people are 70% more likely to visit a place with a complete one
-- **One seasonal look.** It's $25 on its own
+- **One seasonal look.** It's $25 on its own, or $35 for more than one place
 > I'll fix up your Google listing too. That's $50 on its own.
 
 ## Good for anybody
@@ -33,7 +33,7 @@ Pick **one** of these when they're almost there. They have a real price, so say 
 - **Sit-down restaurant:** table cards with a scan code for the menu
 - **Pizza and takeout:** a card for the bag with a scan code to order straight from them
 - **Garage:** a counter sign with a scan code for reviews. Ask everybody, and never give anything for one
-- **Hair and nails:** a card for the mirror with a scan code to book
+- **Hair and nails:** a card for the mirror with a scan code to book, if they already book online
 - **Dance, kids classes, gym:** a sign-up button for the next session, right at the top
 - **Contractors:** a card with a scan code to ask for a quote, to leave after a job
 - **Shop:** a button for gift cards, if they already sell them online

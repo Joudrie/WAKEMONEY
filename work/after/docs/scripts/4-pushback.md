@@ -29,8 +29,8 @@ Still too much? Make it smaller. **Don't keep cutting the price on the same webs
 Last step. A small yes beats no yes.
 > What would you feel good paying? Tell me, and I'll tell you what I can do for it.
 
-**Lower than the regular price? The Year-round plan comes with it.**
-> I can do that. At that price the Year-round plan comes with it, so I'm the one looking after it. It's $100 a year or $10 a month, starting 30 days after it's live.
+**Going under $700? The Year-round plan comes with the deal, and they pay for it.** Say it before you agree on the number.
+> I can do that if you take the Year-round plan with it, so I'm the one looking after it. That's $100 a year or $10 a month, it starts 30 days after it's live, and you can stop any time.
 
 ## "Can you do it for [low number]?"
 > Let's see. What does it have to have on it? [Listen.] For that, I'd do the front page and [the one thing they need most]. The whole website is $800. Which one do you want?

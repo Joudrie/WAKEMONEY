@@ -2,59 +2,86 @@
 You have one job: **get a yes to a short call with Sean.** You don't sell anything, and you don't need to know anything else.
 
 ## Before your first call
-1. Pick your town. **Only call places in your town,** so nobody gets called twice.
-2. Put in your name. It goes in every script for you.
-3. Open the first place on your list. The card says what we noticed about them, like no website, or the website is down.
-4. **Search their name and town first.** Did a good website come up? Skip them and mark it.
-5. Say it out loud once, then dial.
+You do all of this right here on the team site.
+1. Put in your name. It goes in every script for you.
+2. Pick your town. **Only call places in your town,** so nobody gets called twice.
+3. Open the first place on your list. The card says what we noticed: **no website,** or **the website is down.** It says something else? Skip it and ask Sean.
+4. **Search their name and town first.** Did a good website come up? Mark it **Closed or wrong** and go to the next one.
+5. Say the call out loud once, then dial.
 
-Restaurants are best right at 2:00. Builders and plumbers, early in the morning. Offices, 10 to noon. Everybody else, any time before 5.
+Ask Sean what you get paid before you start. It gets written down and you both sign it.
+
+**When to call:** restaurants right at 2:00. Builders and plumbers early in the morning. Everybody else 10 to noon. Not there? Try a different time of day.
 
 ## The call
 **Somebody picks up**
 > Hey, is the owner around?
 
-**They have no website**
+**The owner's not in**
+> No problem. When's a good time to catch them, and who should I ask for?
+
+If they ask what it's about:
+> I'm [your name], I work with Sean Joudrie. It's about a website for the business. I'll try back then. Thanks!
+
+Mark it **Call back,** and write the name and time on the card. Don't pitch anybody but the owner.
+
+**It's the owner, and they have no website**
 > Hey, I'm [your name], I work with Sean Joudrie. I saw you guys don't have a website. We design websites. We'd love to work with you, and we can work with your budget. Can I send you a link to our work?
 
-**Their website is down**
+**It's the owner, and their website is down**
 > Hey, I'm [your name], I work with Sean Joudrie. I went to look you guys up and your website isn't loading. We design websites. We'd love to work with you, and we can work with your budget. Can I send you a link to our work?
 
 Then stop talking. Let them go first.
 
-**Only say the one on the card.** If they say "we have a website," say this:
-> Oh good, sorry about that! What's the address? I'll fix it on my end.
+## They say yes to the link
+**Get the number**
+> Great! What's your name, and what's a good cell for you? I'll text it over.
 
-## They say yes
-**Set up the call while you've got them.** That's the whole job.
-> Great! Would you do a quick call with Sean? It's about ten minutes. You say what you'd want and what you'd like to spend. What's a good day, sometime before 2:30?
+**Now ask for the call.** This is the whole job.
+> Would you do a quick call with Sean too? It's about ten minutes. You say what you'd want and what you'd like to spend. What's a good day, sometime before 2:30?
 
-> Perfect. What's your name, and what's the best number for you?
+Any weekday before 2:30 works. You don't have to check with Sean. Say the day, the time and their number back to them.
 
-Say it back to them, the day, the time and the number. Then text them:
-> Hey [owner's name], it's [your name]. You're all set with Sean on [day] at [time]. Here's our work: joudrie.github.io. If the time changes, just text me back.
+> Perfect, Sean will call you [day] at [time]. Have a good one!
 
-## Tell Sean right away
-Tap **Interested.** It writes the text, and you hit send. Check that it has all of this:
-> New one! [Business] in [town]. Call [owner's name] at [phone], [day] at [time]. No website now. They want [what they said].
+## Right after you hang up
+**1. Tell Sean.** Tap **Interested.** It writes the text and you hit send. Check that it has all of this:
+> New one! [Business] in [town]. Call [owner's name] at [phone], [day] at [time]. [No website, or it's down]. They said: [anything they told you].
 
-Then you're done with that one. Go to the next.
+**2. Text the owner**
+> Hey [owner's name], it's [your name]. Sean's going to call you [day] at [time]. Here's our work: joudrie.github.io. If the time changes, just text me back.
+
+It's marked **Call booked** for you. Go to the next one.
 
 ## They only want the link
-That's fine. Get a name and a number, and text it.
-> Hey [owner's name], it's [your name], I work with Sean Joudrie. Here's our work: joudrie.github.io. Tell me what you think, and if you like it I'll set you up with Sean for ten minutes.
+That's fine. Text it, and mark it **Sent a message.**
+> Hey [owner's name], it's [your name], I work with Sean Joudrie. Here's our work: joudrie.github.io. If you like it, I'll set you up with Sean for ten minutes.
 
-Call them back in two days. If you don't hear anything after that, leave it.
+**Two days later, call once**
+> Hey [owner's name], it's [your name]. I texted you our work the other day. Did you get a chance to look? Want me to set up ten minutes with Sean?
+
+Nobody picks up? Leave it there.
 
 ## What they'll ask
 ### "How much is it?"
 > Sean will give you a straight number on the call, and we can work with your budget. It doesn't cost anything to talk.
 
 **They ask again**
-> Most websites are $800, one time. If that's not in the budget, still talk to Sean. We'll work with you.
+> It's $800 for one place, one time. If that's not in the budget, still talk to Sean.
+
+### "Can you do it for less?"
+> That's up to Sean. Tell Sean what you'd like to spend and you'll get a straight answer.
+
+### "We do have a website"
+> Oh, sorry about that! I'll fix that on my list. Have a good one!
+
+Mark it **Closed or wrong.** Nobody calls them again.
 
 ### "Who are you with?"
-> I'm [your name], I work with Sean Joudrie. Sean lives in Wakefield and builds every website. It's not a big company.
+> I'm [your name], I work with Sean Joudrie. Sean lives in Wakefield, Massachusetts and builds every website. It's not a big company.
+
+### "Are you local?"
+> Sean's in Wakefield, Massachusetts. I'm in [the town you really live in].
 
 ### "Is this a scam?"
 > I get it, I'd ask too. Look at our work first, and you can call Sean yourself at (781) 281-9615. Nobody asks you for money on this call.
@@ -69,7 +96,7 @@ Call them back in two days. If you don't hear anything after that, leave it.
 > No problem. When's better, tomorrow morning or later this week?
 
 ### "Will it get me more customers?"
-> I can't promise that. What I can say is when somebody looks you up, they'll find your hours and your number.
+> I can't promise that. What I can say is your hours and your number will be right there when somebody opens it.
 
 ### "Not interested"
 > Totally OK. Have a great day!
@@ -85,16 +112,18 @@ Mark it **Not interested** right then.
 > Good question. I'll have Sean answer that one.
 
 ## Nobody picks up
-Leave one message, 20 seconds.
+Leave one message, 20 seconds, and mark it **Left a voicemail.**
 > Hey, it's [your name], I work with Sean Joudrie. We design websites, and I noticed you guys don't have one. We'd love to work with you, and we can work with your budget. I'm at [your number]. Again, that's [your number]. Have a good one.
 
-Website down? Say "I noticed yours isn't loading." Try again in two days at a different time, and one last time after a week. Then leave them alone.
+Website down? Say "I noticed yours isn't loading."
+
+Try again in two days, and one last time after a week. Then leave them alone.
 
 ## Never
 - Say something about them that isn't on the card or that you didn't see yourself
 - Say you're Sean, or that you're from a town you're not from
 - Promise more customers, a spot on Google, or a lower price
 - Take money or a card number
-- Record a call
-- Text a bunch of people at once, or text somebody who didn't say you could
+- Record a call, or use an AI voice
+- Text a bunch of people at once, or text somebody who didn't give you their number
 - Call a place in somebody else's town

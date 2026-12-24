@@ -4,7 +4,7 @@ The website is one price. **The big goal is a plan on every website,** because t
 ## The whole price list
 | What | One location | More than one |
 |---|---|---|
-| Website | $800, or $700 for just the website | $1,000 |
+| Website | $800 with photos, $700 for just the website | Starts at $1,000. Photos are extra |
 | **Fix-it plan** | $50 a year or $5 a month | $70 a year |
 | **Year-round plan** | $100 a year or $10 a month | $140 a year |
 | One seasonal look | $25 | $35 |
@@ -54,7 +54,7 @@ These are for one location. More than one? Add it up from the list.
 - We send a written reminder before a year renews. **The board** tells you when
 - After the first year, the $5 a month can go to $5.99. Tell them in writing at least 30 days before
 - A plan bill doesn't get paid? The plan ends after 30 days. **The website never comes down over a plan**
-- **They paid less than the regular price for the website? The Year-round plan comes with it.** That's how a small sale is still worth it
+- **Going under $700 for one place, or under $1,000 for more? The Year-round plan comes with the deal, and they pay for it.** That's how a small sale is still worth it. Say it before you agree on the number, and tell them they can stop any time
 - **Something breaks before the plan starts?** Just fix it. Don't promise that ahead of time
 
 Offer the year first. It's one payment and one reminder, not twelve.
