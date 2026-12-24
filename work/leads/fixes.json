@@ -149,7 +149,7 @@
   "id": "Bev-374",
   "name": "Five Star Auto Repair",
   "open": "probably",
-  "why": "Listings agree on the name and address; 134 reviews on Birdeye. No dated 2026 proof seen",
+  "why": "Listings agree on name, address and phone; 134 reviews on Birdeye. No dated 2026 proof seen",
   "site": "page",
   "phone": "(978) 922-9700",
   "phone_ok": "listed",
@@ -157,18 +157,21 @@
   "ask_for": "",
   "stars": "4.1 (134)",
   "page": "https://www.facebook.com/309830092535760",
-  "note": "Gas station and repair shop, also listed as Montserrat Service Station. Only listing pages found, and their hours disagree.",
+  "note": "Gas station and repair shop, also listed as Montserrat Service Station. Only auto-made listing pages found, and their hours disagree.",
   "skip": "",
   "wrong": "I couldn't find a website of your own, only listing pages, and they don't agree on your hours.",
-  "offer": "your repair services and correct hours",
+  "offer": "correct hours and a repair booking button",
   "hours": "",
   "source": [
+   "https://www.yellowpages.com/beverly-ma/mip/five-star-auto-repair-480055293",
+   "https://fivestarautorepairma.localsearch.com/",
+   "https://reviews.birdeye.com/five-star-auto-repair-156042242051687",
+   "https://montserratservicestation.localsearch.com/",
    "http://fivestarautorepairma.localsearch.com",
-   "http://montserratservicestation.localsearch.com",
-   "https://reviews.birdeye.com/five-star-auto-repair-156042242051687"
+   "http://montserratservicestation.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bev-382",
@@ -256,19 +259,20 @@
   "ask_for": "",
   "stars": "4.8 (95)",
   "page": "",
-  "note": "Their website runs off the side of a phone screen. The contact page is only a picture of a business card, with the number cut off.",
+  "note": "The site runs off the side of a phone. The contact page is only a business card picture, cut off before the number. The About page spells the town \"Berverly\".",
   "skip": "",
-  "wrong": "I opened your contact page on my phone and your phone number is cut off the side of the screen.",
-  "offer": "tap-to-call for inspections, repairs and gas",
-  "hours": "",
+  "wrong": "Your site runs off the side of my phone, and on the Contact page your phone number is cut off.",
+  "offer": "a tap-to-call button that fits a phone",
+  "hours": "Service Mon-Fri 8-5, Sat 8-1. Gas Mon-Sat 6:30am-8pm, Sun 8am-8pm",
   "source": [
    "https://beverlyautocenter.com/",
    "https://beverlyautocenter.com/contact.html",
+   "https://beverlyautocenter.com/about.html",
    "https://beverlyautocenter.com/images/BeverlyLOGO-2.JPG",
    "https://reviews.birdeye.com/beverly-auto-center-166142342403574"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bev-471",
@@ -964,17 +968,17 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/121890727869039",
-  "note": "Dog groomer. The only web address listed is its Facebook page.",
+  "note": "Dog groomer. The only web address listed is a Facebook page. Yellow Pages shows short hours: Wednesday, Friday and Saturday mornings.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only a Facebook page and directory listings.",
-  "offer": "your grooming services and a call button",
+  "wrong": "I looked you up and couldn't find a website for you, only listings and a Facebook link.",
+  "offer": "a button to ask for a grooming time",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/beverly-ma/mip/susies-grooming-hut-pet-services-2807587",
    "https://bbb.org/us/ma/beverly/category/pet-grooming"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bev-1238",
@@ -988,18 +992,19 @@
   "ask_for": "",
   "stars": "4.6 (68)",
   "page": "https://www.facebook.com/159092227458192",
-  "note": "Yellow Pages links to ryalsideauto.com, which does not exist (no DNS record on Dec 24, 2026). BBB also shows an 83 Bridge St address.",
+  "note": "Listings give ryalsideauto.com, but that name does not exist. Yellow Pages and Birdeye both show Park St and this number.",
   "skip": "",
-  "wrong": "The website on your Yellow Pages listing, ryalsideauto.com, doesn't open at all.",
-  "offer": "your repair services and a call button",
+  "wrong": "The web address listed for your shop, ryalsideauto.com, doesn't load.",
+  "offer": "a tap-to-call button and repair list",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/beverly-ma/mip/ryal-side-auto-center-3008349",
    "https://reviews.birdeye.com/ryal-side-auto-center-149409305802811",
+   "https://www.ryalsideauto.com",
    "https://dns.google/resolve?name=ryalsideauto.com&type=A"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bev-1243",
@@ -2346,7 +2351,7 @@
   "id": "Dan-898",
   "name": "Al's Auto Repair",
   "open": "probably",
-  "why": "Directory listings agree; newest review seen is about two years old",
+  "why": "Listings agree; newest review seen is about two years old",
   "site": "page",
   "phone": "(978) 777-4083",
   "phone_ok": "listed",
@@ -2354,18 +2359,19 @@
   "ask_for": "",
   "stars": "3.9 (7)",
   "page": "",
-  "note": "Only directory pages found. Webb's Auto Electric is listed at the same address.",
+  "note": "Only listing pages found. Webb's Auto Electric is listed at the same address, so ask for Al's by name.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "your repair services and a call button",
+  "wrong": "I couldn't find a website for your shop, only listing pages.",
+  "offer": "a repair list and tap-to-call button",
   "hours": "",
   "source": [
-   "https://alsautorepairs.localsearch.com/",
    "https://www.yellowpages.com/danvers-ma/mip/als-auto-repairs-11817796",
+   "https://alsautorepairs.localsearch.com/",
+   "https://bbb.org/us/ma/danvers/category/auto-repair",
    "https://reviews.birdeye.com/als-auto-repairs-156045320187197"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dan-998",
@@ -2796,7 +2802,7 @@
   "id": "Dan-1448",
   "name": "Angeli Hair Studio",
   "open": "yes",
-  "why": "Customer reviews about two months old on Birdeye, seen December 2026",
+  "why": "Google reviews about 2 months old, shown on Birdeye (seen Dec 24, 2026)",
   "site": "down",
   "phone": "(978) 777-1462",
   "phone_ok": "listed",
@@ -2804,18 +2810,19 @@
   "ask_for": "",
   "stars": "4.4 (50)",
   "page": "",
-  "note": "Hair salon. The web address one listing gives does not open. No other site found.",
+  "note": "Hair salon. The web address on Birdeye does not exist. No other site found.",
   "skip": "",
-  "wrong": "I looked you up and angelihairstudio.net doesn't open.",
-  "offer": "a button to book a cut or color",
+  "wrong": "The web address listed for your salon, angelihairstudio.net, doesn't load.",
+  "offer": "a button to book a hair appointment",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/angeli-hair-studio-170102221822970",
+   "https://www.yellowpages.com/danvers-ma/mip/angeli-hair-studio-inc-468215908",
    "https://angelihairstudioinc.localsearch.com/",
    "http://angelihairstudio.net"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dan-1450",
@@ -2967,7 +2974,7 @@
   "id": "Dan-1533",
   "name": "John's Pet Grooming",
   "open": "probably",
-  "why": "Several directory listings agree on name, address and phone",
+  "why": "Yellow Pages and Checkbook agree on name, address and phone. No dated 2026 proof seen",
   "site": "page",
   "phone": "(978) 777-7404",
   "phone_ok": "listed",
@@ -2975,10 +2982,10 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Dog groomer. Only directory pages found.",
+  "note": "Dog groomer. Only directory pages found. Yellow Pages shows hours Tuesday to Saturday.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "a button to call for a grooming",
+  "wrong": "I looked you up and couldn't find a website for you, only directory listings.",
+  "offer": "hours and how to get a grooming time",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/danvers-ma/mip/johns-pet-grooming-1181968",
@@ -2986,7 +2993,7 @@
    "https://www.loc8nearme.com/massachusetts/danvers/pet-facilities/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dan-1538",
@@ -3043,7 +3050,7 @@
   "id": "Dan-1562",
   "name": "Kitty Kamp",
   "open": "unsure",
-  "why": "Only undated listings; newest review seen is from 2021 and its web address is dead",
+  "why": "Only undated listings; newest review seen at first look is from 2021 and the web address is dead",
   "site": "down",
   "phone": "(978) 766-6122",
   "phone_ok": "listed",
@@ -3051,7 +3058,7 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Cat boarding. kittykamp.com does not open. Call to see if still operating.",
+  "note": "Cat boarding. kittykamp.com does not resolve. No 2026 sign of life found.",
   "skip": "",
   "wrong": "",
   "offer": "",
@@ -3222,25 +3229,25 @@
   "id": "Lnn-145",
   "name": "Town Line Service",
   "open": "probably",
-  "why": "Birdeye and Checkbook listings agree; no dated 2026 sign seen",
+  "why": "Birdeye and Checkbook listings agree; no dated 2026 sign found, newest reviews seen are about 6 years old",
   "site": "page",
   "phone": "(781) 595-9365",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "4.7 (135)",
-  "page": "https://www.facebook.com/162423583787010",
-  "note": "Long-standing repair shop. The newest reviews seen were years old. No website found.",
+  "page": "https://www.facebook.com/Town-Line-Service-162423583787010",
+  "note": "No website found. townlineservice.com doesn't load for us and nothing shows whose it is. Ask whether it's theirs.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only review pages like Birdeye.",
-  "offer": "list of makes you service and hours",
+  "wrong": "I couldn't find a website for you, only listings like Birdeye and Checkbook.",
+  "offer": "the car makes you service and a call button",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/town-line-service-156041235761847",
    "https://www.checkbook.org/ma/lynn/auto-repair-shops/town-line-service/qwt8y"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-148",
@@ -3403,18 +3410,20 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/809143009242235",
-  "note": "Use 599-2260, not the 851-9657 on record. Listed web address did not resolve. Also runs a Somerville office. northshoredentalassociates.com is a Michigan practice.",
+  "note": "Listings give (781) 599-2260. Their listed web address is dead. Also runs a Somerville office. northshoredentalassociates.com is a different practice in Michigan.",
   "skip": "",
-  "wrong": "The web address listed for you, northshoredentalassoc.com, didn't open for me.",
+  "wrong": "Your Yellow Pages listing links to northshoredentalassoc.com, and that address doesn't open for me.",
   "offer": "services, hours and a new patient request",
   "hours": "",
   "source": [
+   "https://www.yellowpages.com/lynn-ma/mip/north-shore-dental-assoc-inc-9381373",
    "https://www.superpages.com/lynn-ma/bpp/north-shore-dental-assoc-inc-9381373",
    "https://doctor.webmd.com/practice/north-shore-dental-associates-8cf10306-0f28-453b-9eda-e671aa674751",
+   "https://npino.org/npi/simon-faynzilberg-paul-shteynberg-dmd-pc-1710193578.html",
    "https://reviews.birdeye.com/d/dental/lynn-ma/?page=4"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-413",
@@ -3576,7 +3585,7 @@
   "id": "Lnn-645",
   "name": "Morgan's Garage",
   "open": "unsure",
-  "why": "Only undated listings from one directory family",
+  "why": "Only undated listings; nothing from 2026 found",
   "site": "page",
   "phone": "(781) 593-0001",
   "phone_ok": "listed",
@@ -3584,7 +3593,7 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/315097337658",
-  "note": "Listing and our record agree on the number, but nothing dated was found. A quick call would settle it.",
+  "note": "Listings and our record agree on the number, but nothing dated was found. A quick call would settle it.",
   "skip": "",
   "wrong": "",
   "offer": "",
@@ -3729,25 +3738,26 @@
   "name": "Alexeyenko Medical Associates Lynn Pc",
   "open": "yes",
   "why": "On Medicare's Dec 17, 2026 clinician list at this address and phone",
-  "site": "none",
+  "site": "fine",
   "phone": "(781) 581-6181",
-  "phone_ok": "listed",
-  "website": "",
+  "phone_ok": "site",
+  "website": "https://www.amacliniclynn.com/",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Internal medicine practice. Only directory profiles found, no website of its own.",
+  "note": "Do not pitch: they already have a good website as AMA Clinic, amacliniclynn.com, same address and phone. It fits a phone and is dated 2026.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "office details and new patient information",
-  "hours": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "9 am - 5 pm (Thursday)",
   "source": [
+   "https://www.amacliniclynn.com/",
    "https://data.cms.gov/provider-data/dataset/mj5m-pzi6",
    "https://www.yellowpages.com/lynn-ma/mip/alexeyenko-medical-associates-pc-451807872",
    "https://providers.sharecare.com/find-a-doctor/group-profile/ma-massachusetts/lynn/alexeyenko-medical-associates-u3vfcvm"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-883",
@@ -3929,11 +3939,10 @@
   "offer": "your current number and open spots",
   "hours": "",
   "source": [
-   "https://childcarecenter.us/provider_detail/resse-brenda-lynn-ma",
-   "https://childcarecenter.us/provider_detail/resse_brenda_m_lynn_ma"
+   "https://childcarecenter.us/massachusetts_homecare/lynn_ma_city"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-997",
@@ -4205,7 +4214,7 @@
   "ask_for": "",
   "stars": "5.0 (13)",
   "page": "",
-  "note": "Thumbtack profile only, no website found. Could not confirm (978) 876-3393 anywhere.",
+  "note": "Number on record still not confirmed; two searches showed no listing with it. HM PRO Landscaping is a different name.",
   "skip": "",
   "wrong": "",
   "offer": "",
@@ -4395,23 +4404,25 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/518593168281712",
-  "note": "Body shop at 9 Green St. Only directory pages found; their Facebook page needs a login, so it wasn't checked.",
+  "note": "Listed as Legere Auto Body Shop. Only listing pages found, including an automatic one on localsearch.com.",
   "skip": "",
-  "wrong": "I couldn't find a website for your body shop, only directory listings like Superpages.",
-  "offer": "photos of repairs and insurance claim help",
+  "wrong": "I couldn't find a website of your own, just an automatic listing page and directory entries.",
+  "offer": "body work photos and an estimate request button",
   "hours": "",
   "source": [
    "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
+   "https://www.superpages.com/lynn-ma/bpp/legere-auto-body-shop-1154560",
+   "http://legereautobodyshop.localsearch.com",
    "https://www.superpages.com/lynn-ma/auto-body-shops"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1239",
   "name": "Fleming's Towing",
   "open": "yes",
-  "why": "Federal carrier record shows activity in May 2026 and a Nov 2026 data snapshot",
+  "why": "Federal carrier record shows a crash report dated May 2026, data as of Nov 2026",
   "site": "page",
   "phone": "(781) 593-2630",
   "phone_ok": "listed",
@@ -4419,18 +4430,20 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/362646860590086",
-  "note": "Listed as Fleming's Towing, also Fleming's 24 Hour Towing. No website found.",
+  "note": "Also listed as Fleming's 24 Hour Towing. Superpages shows a second number, (781) 593-2622.",
   "skip": "",
-  "wrong": "I couldn't find a website for your towing business, only directory listings.",
-  "offer": "a big tap-to-call button for towing",
+  "wrong": "I couldn't find a website of your own, only an automatic listing page and directory entries.",
+  "offer": "a tap-to-call button for towing",
   "hours": "",
   "source": [
    "https://ai.fmcsa.dot.gov/SMS/Carrier/460987/CompleteProfile.aspx",
+   "https://www.superpages.com/nationwide/bpp/flemings-24-hour-towing-398442",
+   "http://flemings24hourtowing.localsearch.com",
    "https://www.yellowpages.com/town-of-lynnfield-ma/towing?page=4",
    "https://prod.bbb.org/us/ma/lynn/category/towing-company"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1240",
@@ -4444,18 +4457,20 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/556173701213610",
-  "note": "Superpages and Yellow Pages show (978) 535-3258; the number on record, (781) 596-2002, wasn't found anywhere.",
+  "note": "Yellow Pages and Superpages give (978) 535-3258 as the main number. If it fails, try (781) 596-2002, listed there as extra phone and fax.",
   "skip": "",
-  "wrong": "I couldn't find a website for your body shop, only directory listings like Superpages.",
-  "offer": "photos of repairs and how to get estimates",
+  "wrong": "I couldn't find a website for you, only Yellow Pages and Superpages entries.",
+  "offer": "repair photos and an estimate request button",
   "hours": "",
   "source": [
    "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
+   "https://www.yellowpages.com/lynn-ma/mip/auto-body-rebuilders-16050459",
+   "https://www.superpages.com/lynn-ma/bpp/auto-body-rebuilders-16050459",
    "https://www.superpages.com/lynn-ma/auto-body-shops",
    "https://www.yellowpages.com/lynn-ma/auto-body-shops?page=2"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1248",
@@ -4475,11 +4490,11 @@
   "offer": "openings and a way to ask about spots",
   "hours": "",
   "source": [
-   "https://childcarecenter.us/provider_detail/martinez-debora-topacio-lynn-ma",
+   "https://childcarecenter.us/massachusetts_homecare/lynn_ma_city",
    "https://daycarepath.com/daycare/171ac26a5537"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1252",
@@ -4641,10 +4656,10 @@
   "offer": "your daycare's name and a spot request form",
   "hours": "",
   "source": [
-   "https://childcarecenter.us/provider_detail/ruiz-guerra-anlli-lynn-ma"
+   "https://childcarecenter.us/massachusetts_homecare/lynn_ma_city"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1310",
@@ -4681,7 +4696,7 @@
   "ask_for": "",
   "stars": "5.0 (24)",
   "page": "https://www.facebook.com/284950151372812",
-  "note": "The website linked on Yellow Pages shows Not Found.",
+  "note": "The website linked on Yellow Pages shows 404 Not Found.",
   "skip": "",
   "wrong": "The website link on your Yellow Pages listing just says Not Found.",
   "offer": "photos of your patios, stairs and driveways",
@@ -4692,7 +4707,7 @@
    "https://mendezconcrete10.contractorplus.app/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1321",
@@ -4745,26 +4760,28 @@
   "id": "Lnn-1348",
   "name": "Joseph Puzzo & Sons Movers",
   "open": "probably",
-  "why": "Yellow Pages and BBB search agree on name and phone; newest dated review seen is 2021.",
+  "why": "Three Yellow Pages entries and their Localsearch page agree on name and phone; nothing dated 2026.",
   "site": "none",
   "phone": "(781) 595-3488",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
-  "note": "Long-running family mover. No 2026 proof, so check they're still taking jobs.",
+  "page": "https://www.facebook.com/542089275942887",
+  "note": "Long-running family mover with a Facebook page we did not open. No 2026 proof, so ask if they're still taking jobs.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only Yellow Pages and BBB listings.",
+  "wrong": "I couldn't find a website of your own, only listings like Yellow Pages.",
   "offer": "a free moving estimate request form",
   "hours": "",
   "source": [
+   "https://www.yellowpages.com/lynn-ma/mip/joseph-puzzo-sons-movers-2401093",
    "https://www.yellowpages.com/lynn-ma/mip/joseph-puzzo-and-sons-movers-551127932",
+   "https://josephpuzzosonsmovers.localsearch.com/",
    "https://www.yellowpages.com/lynn-ma/mip/joseph-puzzo-and-sons-movers-550656768",
    "https://www.bbb.org/search?find_country=USA&find_text=Puzzo&find_loc=Lynn%2C%20MA"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1350",
@@ -4904,10 +4921,11 @@
   "offer": "show openings, ages and how to ask",
   "hours": "",
   "source": [
+   "https://childcarecenter.us/massachusetts_homecare/lynn_ma_city",
    "https://childcarecenter.us/massachusetts_homecare/lynn_ma_city?page=7"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1396",
@@ -5045,10 +5063,11 @@
   "offer": "show openings, ages and how to ask",
   "hours": "",
   "source": [
+   "https://childcarecenter.us/massachusetts_homecare/lynn_ma_city",
    "https://childcarecenter.us/massachusetts_homecare/lynn_ma_city?page=7"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1420",
@@ -5125,7 +5144,7 @@
   "id": "Lnn-1430",
   "name": "All Seasons Cleaning and Painting",
   "open": "probably",
-  "why": "Own website, Yellowpages and Localsearch agree on the phone; no dated proof",
+  "why": "Own website, Yellow Pages and Localsearch agree on the phone; nothing dated 2026.",
   "site": "old",
   "phone": "(800) 750-9132",
   "phone_ok": "site",
@@ -5133,19 +5152,20 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/allseasonscnp",
-  "note": "Website shows as Clean & Paint Pro. Its security certificate expired June 2026, its map shows New York, and its WhatsApp button uses (781) 215-1887.",
+  "note": "Site calls itself Clean & Paint Pro. Its security certificate expired June 2026, its photos are huge (about 49 MB) and its WhatsApp button uses (781) 215-1887. No 2026 proof.",
   "skip": "",
-  "wrong": "Your site allseasonscnp.com has an expired security certificate, so the https address gives a safety warning.",
+  "wrong": "The map at the bottom of your website shows New York, not Lynn.",
   "offer": "a button to ask for a free quote",
   "hours": "Thu 8 AM-6 PM",
   "source": [
    "http://allseasonscnp.com/",
    "https://allseasonscnp.com/",
-   "http://allseasonscleaningpainting.localsearch.com",
-   "https://www.yellowpages.com/lynn-ma/mip/all-seasons-cleaning-painting-464578771"
+   "https://allseasonscleaningpainting.localsearch.com/",
+   "https://www.yellowpages.com/lynn-ma/mip/all-seasons-cleaning-painting-464578771",
+   "http://allseasonscleaningpainting.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1440",
@@ -5159,7 +5179,7 @@
   "ask_for": "",
   "stars": "4.7 (31)",
   "page": "",
-  "note": "Thumbtack profile, no working website found. Phone on record not confirmed. claudiostlcorp.com is a parked page.",
+  "note": "Number on record still not confirmed; no page seen shows it. claudiostlcorp.com was a parked page at first look.",
   "skip": "",
   "wrong": "",
   "offer": "",
@@ -5183,7 +5203,7 @@
   "ask_for": "",
   "stars": "3.6 (25)",
   "page": "",
-  "note": "Thumbtack profile only. Phone on record not confirmed. Several other Nolasco companies in Lynn.",
+  "note": "Number on record still not confirmed. Other Nolasco companies in Lynn have their own numbers; don't use those.",
   "skip": "",
   "wrong": "",
   "offer": "",
@@ -5267,7 +5287,7 @@
   "id": "Lnn-1475",
   "name": "First Steps Christian Daycare",
   "open": "yes",
-  "why": "State license active, issued Mar 28, 2026.",
+  "why": "State license active, issued Mar 28, 2026",
   "site": "down",
   "phone": "(781) 922-1626",
   "phone_ok": "listed",
@@ -5275,17 +5295,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Home daycare licensed for 10, listed under a person's name. Its listed web address does not load.",
+  "note": "Home daycare licensed for 10, listed under a person's name. Its listed web address does not exist.",
   "skip": "",
   "wrong": "The web address listed for your daycare, firststepscdclynn.com, doesn't load.",
   "offer": "hours, programs and a spot request form",
   "hours": "",
   "source": [
-   "https://childcarecenter.us/provider_detail/morales_norma_lynn_ma",
+   "https://childcarecenter.us/massachusetts_homecare/lynn_ma_city",
+   "https://www.yellowpages.com/lynn-ma/mip/first-steps-christian-day-care-475317843",
    "http://www.firststepscdclynn.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1525",
@@ -5381,15 +5402,15 @@
   "id": "Lnn-1596",
   "name": "Gallo Law Office",
   "open": "probably",
-  "why": "Martindale, Birdeye and Manta list the office; newest dated news found is from 2017.",
+  "why": "Birdeye lists the office at 15 Johnson St; newest dated item seen is a 2017 news piece.",
   "site": "down",
-  "phone": "(781) 691-3433",
+  "phone": "(781) 599-3706",
   "phone_ok": "listed",
   "website": "http://www.charliegallolaw.com",
   "ask_for": "",
-  "stars": "",
+  "stars": "5.0 (4)",
   "page": "",
-  "note": "Older listings give (781) 599-3706; try it if the first number fails. The email on record uses the same blank domain, so it may not work.",
+  "note": "Call (781) 599-3706. No page we could open shows 691-3433, the number on record. The email on record uses the blank domain, so it may not work. Nothing from 2026.",
   "skip": "",
   "wrong": "I looked you up and charliegallolaw.com comes up as a blank page.",
   "offer": "estate planning help and a consultation request",
@@ -5397,11 +5418,12 @@
   "source": [
    "http://charliegallolaw.com/",
    "https://reviews.birdeye.com/gallo-law-office-148842212992684",
+   "https://itemlive.com/2017/05/15/charlie-gallo-estate-planning-elder-law-probate",
    "https://www.martindale.com/organization/charles-c-gallo-attorney-at-law-30605322/",
    "https://www.manta.com/mb_53_A3_947/legal/lynn_ma"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1609",
@@ -5457,7 +5479,7 @@
   "id": "Lnn-1620",
   "name": "VMV Fitness",
   "open": "yes",
-  "why": "Google review about 3 months old, shown on Birdeye (seen Dec 2026).",
+  "why": "Google review about 3 months old, shown on Birdeye (seen Dec 24, 2026)",
   "site": "none",
   "phone": "(781) 513-8080",
   "phone_ok": "listed",
@@ -5465,24 +5487,25 @@
   "ask_for": "",
   "stars": "5.0 (66)",
   "page": "",
-  "note": "Personal training gym. Superpages shows a different number, (781) 842-2695; the claimed Birdeye profile matches ours.",
+  "note": "Personal training gym. Yellow Pages family listings show (781) 842-2695 instead; the claimed Birdeye profile and Atly match ours.",
   "skip": "",
-  "wrong": "I looked you up and couldn't find a website for you, only directory listings.",
+  "wrong": "I looked you up and couldn't find a website for you, only listing pages.",
   "offer": "a button to book a training session",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/vmv-fitness-168007471781381",
-   "https://cars.superpages.com/lynn-ma/health-clubs",
-   "https://www.atly.com/location/VMVFitness"
+   "https://www.atly.com/location/VMVFitness",
+   "https://www.yellowpages.com/lynn-ma/mip/vmv-fitness-550946811",
+   "https://cars.superpages.com/lynn-ma/health-clubs"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1628",
   "name": "Caruso's Auto Repairs",
   "open": "probably",
-  "why": "Yellow Pages, a localsearch page and Birdeye agree; newest dated review seen is 2023.",
+  "why": "Yellow Pages, localsearch page and Birdeye agree; no dated 2026 sign found",
   "site": "page",
   "phone": "(781) 581-2202",
   "phone_ok": "listed",
@@ -5490,18 +5513,19 @@
   "ask_for": "",
   "stars": "4.5 (28)",
   "page": "",
-  "note": "Only directory pages found. Birdeye stars are not from 2026.",
+  "note": "Only listing pages found. The reviews seen are old. carusosauto.com is a coming soon page with nothing tying it to this shop.",
   "skip": "",
-  "wrong": "I couldn't find a website of your own, only directory pages.",
-  "offer": "your repairs, hours and a call button",
+  "wrong": "I couldn't find a website of your own, only an automatic listing page and directory entries.",
+  "offer": "your hours and a call button",
   "hours": "",
   "source": [
-   "https://carusosautorepair.localsearch.com/",
+   "http://carusosautorepair.localsearch.com",
    "https://www.yellowpages.com/lynn-ma/mip/caruso-s-auto-repair-6646844",
-   "https://reviews.birdeye.com/carusos-auto-repairs-166133677771030"
+   "https://reviews.birdeye.com/carusos-auto-repairs-166133677771030",
+   "https://carusosautorepair.localsearch.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1647",
@@ -5576,13 +5600,13 @@
    "https://www.yellowpages.com/lynn-ma/mip/barrera-n-sons-autobody-5309982"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1671",
   "name": "George's Expert Auto & Marine",
   "open": "probably",
-  "why": "Superpages and a Thryv listing page agree on name, address and phone; neither is dated",
+  "why": "Yellow Pages, Superpages listing and localsearch page agree; nothing dated 2026",
   "site": "page",
   "phone": "(781) 595-9638",
   "phone_ok": "listed",
@@ -5590,17 +5614,18 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/135450573173882",
-  "note": "Only listing pages found, including an automatic one on localsearch.com. Nothing dated 2026.",
+  "note": "Only listing pages found. No dated sign of life, so confirm they are still open.",
   "skip": "",
-  "wrong": "I couldn't find your own website, only automatic directory pages like the one on localsearch.com.",
-  "offer": "auto and marine services with a call button",
+  "wrong": "I couldn't find a website of your own, only an automatic listing page and Yellow Pages.",
+  "offer": "your auto and marine repair services listed",
   "hours": "",
   "source": [
-   "https://www.superpages.com/lynnway-lynn-ma/auto-repair-service?page=2",
-   "http://georgesexpertautomarine.localsearch.com"
+   "http://georgesexpertautomarine.localsearch.com",
+   "https://www.yellowpages.com/lynn-ma/mip/georges-expert-auto-marine-13464554",
+   "https://www.superpages.com/lynnway-lynn-ma/auto-repair-service?page=2"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1673",
@@ -5781,10 +5806,10 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/487286731385782",
-  "note": "Registered as VEO Auto Body Solutions. Only an automatic listing page on localsearch.com found.",
+  "note": "Registered as VEO Auto Body Solutions. Only listing pages found.",
   "skip": "",
-  "wrong": "I couldn't find your own website, only an automatic directory page on localsearch.com.",
-  "offer": "before and after photos of body work",
+  "wrong": "I couldn't find a website of your own, just an automatic listing page and Yellow Pages.",
+  "offer": "before and after body work photos",
   "hours": "",
   "source": [
    "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
@@ -5792,7 +5817,7 @@
    "https://www.yellowpages.com/lynn-ma/mip/veo-autobody-solution-repair-470669515"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1709",
@@ -5863,7 +5888,7 @@
    "https://carelistings.com/assisted-living-homes/lynn-ma/north-shore-adult-day-health-care-center/5acd020da71d8c15cf68c00a"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1732",
@@ -5950,7 +5975,7 @@
   "ask_for": "",
   "stars": "5.0 (17)",
   "page": "",
-  "note": "Thumbtack and Angi profiles only. Phone on record not confirmed.",
+  "note": "Number on record still not confirmed; Thumbtack and Angi profiles showed none.",
   "skip": "",
   "wrong": "",
   "offer": "",
@@ -6197,7 +6222,7 @@
   "id": "Lnn-1868",
   "name": "Abdiel's Auto Repair",
   "open": "yes",
-  "why": "Google reviews about 2 months old on Birdeye, seen Dec 2026",
+  "why": "Birdeye shows a Google review 2 months old, seen Dec 2026",
   "site": "page",
   "phone": "(617) 895-6858",
   "phone_ok": "listed",
@@ -6205,17 +6230,18 @@
   "ask_for": "",
   "stars": "4.8 (64)",
   "page": "https://www.facebook.com/1618086111785037",
-  "note": "Well reviewed repair shop. Only Birdeye and an automatic localsearch.com page found.",
+  "note": "Good recent reviews. Only listing pages found, including an automatic one on localsearch.com.",
   "skip": "",
-  "wrong": "You have a 4.8 rating from 64 reviews, but I couldn't find a website of your own.",
-  "offer": "show your reviews and a call button",
+  "wrong": "I couldn't find a website of your own, only directory pages like Yellow Pages and Birdeye.",
+  "offer": "a button to call or request a repair",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/abdiels-auto-repair-167585267001324",
-   "http://abdielsautorepair.localsearch.com"
+   "http://abdielsautorepair.localsearch.com",
+   "https://www.yellowpages.com/lynn-ma/mip/abdiels-auto-repair-570736656"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1872",
@@ -6297,7 +6323,7 @@
   "ask_for": "",
   "stars": "5.0 (7)",
   "page": "",
-  "note": "Thumbtack profile, spelled Express Landscaping & Construccion. No website found, phone on record not confirmed.",
+  "note": "Number on record still not confirmed. Thumbtack spells it Express Landscaping & Construccion.",
   "skip": "",
   "wrong": "",
   "offer": "",
@@ -6337,7 +6363,7 @@
   "id": "Lnn-1922",
   "name": "Tony Gideika Plumbing and Heating",
   "open": "yes",
-  "why": "Yelp review dated March 2026, shown on Yahoo Local.",
+  "why": "Yelp review dated Mar 4, 2026, shown on Yahoo Local.",
   "site": "down",
   "phone": "(781) 405-4446",
   "phone_ok": "listed",
@@ -6345,7 +6371,7 @@
   "ask_for": "",
   "stars": "2.0 (28)",
   "page": "",
-  "note": "The website named on its listings does not resolve. Another listing shows (877) 645-2434.",
+  "note": "Yellow Pages shows a different number, (877) 645-2434. Reviews are poor: 2.0 stars.",
   "skip": "",
   "wrong": "The website on your Yellow Pages listing, tonygideikaplumbingandheating.com, doesn't load.",
   "offer": "a call button for plumbing and heating repairs",
@@ -6355,55 +6381,56 @@
    "https://www.yellowpages.com/lynn-ma/mip/tony-gideika-plumbing-474944763"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1933",
   "name": "Alvarados Landscaping",
   "open": "probably",
-  "why": "Yellowpages, Angi and HomeGuide listings agree; no dated proof",
+  "why": "Yellow Pages and Checkbook agree on address and phone; newest review seen is from 2023 or earlier. Nothing dated 2026.",
   "site": "down",
   "phone": "(781) 913-7381",
   "phone_ok": "listed",
   "website": "https://www.alvaradoslandscaping1.com",
   "ask_for": "",
   "stars": "",
-  "page": "",
-  "note": "Listed website alvaradoslandscaping1.com shows a Wix error. Listings are undated.",
+  "page": "https://www.facebook.com/124777515023172",
+  "note": "No 2026 proof. alvaradoslandscaping.com (no 1) is a different company in Florida.",
   "skip": "",
-  "wrong": "The website listed for you, alvaradoslandscaping1.com, just shows a Wix error page.",
+  "wrong": "The website on your Yellow Pages listing, alvaradoslandscaping1.com, just shows a Wix error page.",
   "offer": "photos of your walkways and patios",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/lynn-ma/mip/alvarados-landscaping-561123454",
    "https://www.alvaradoslandscaping1.com/",
+   "https://www.checkbook.org/ma/lynn/lawn-mowing/ratings",
    "https://match.angi.com/rated.AlvaradosLandscaping.74239606.html",
    "https://homeguide.com/ma/lynn/yard-work-services/alvarado-s-landscaping-mzjq_PQUN"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1936",
   "name": "Trahant Roofing",
   "open": "probably",
-  "why": "RoofVista shows it operational with 41 Google reviews; no date on them.",
-  "site": "none",
-  "phone": "",
-  "phone_ok": "no",
+  "why": "RoofVista: operational per Google, 4.0 from 41 reviews, data updated June 2026; reviews not dated",
+  "site": "page",
+  "phone": "(781) 844-1069",
+  "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "4.0 (41)",
   "page": "",
-  "note": "Couldn't confirm the number on record. A William Trahant Roofing is listed elsewhere in Lynn with other numbers; may or may not be the same firm.",
+  "note": "Number matches a RoofVista profile for Trahant Roofing in Lynn (one listing only). William Trahant Roofing is listed with other numbers; may or may not be related.",
   "skip": "",
-  "wrong": "",
-  "offer": "",
+  "wrong": "I looked you up and couldn't find a website for you, only directory listings.",
+  "offer": "a button to ask for a roof estimate",
   "hours": "",
   "source": [
    "https://roofvista.com/directory/ma/trahant-roofing",
-   "https://trahantwilliamroofing.localsearch.com/",
-   "https://www.buildzoom.com/contractor/william-trahant-roofing"
+   "https://www.buildzoom.com/contractor/william-trahant-roofing",
+   "https://trahantwilliamroofing.localsearch.com/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -6412,7 +6439,7 @@
   "id": "Lnn-1946",
   "name": "T & T Mechanical Inc",
   "open": "probably",
-  "why": "Yellow Pages and BBB listings agree on 90 Centre St, BBB shows it accredited; nothing dated 2026.",
+  "why": "Yellow Pages lists the company at 90 Centre St with this phone; nothing dated 2026.",
   "site": "down",
   "phone": "(781) 586-0364",
   "phone_ok": "listed",
@@ -6420,17 +6447,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "www.t-tmechanical.com does not exist; the address without www timed out from here. Yellow Pages shows 586-0366 first and 586-0364 as a second number.",
+  "note": "Call 586-0364. Yellow Pages shows 586-0366 at the top but lists it as the fax. Without www the address only timed out for us. No 2026 proof.",
   "skip": "",
   "wrong": "The web address on your Yellow Pages listing, www.t-tmechanical.com, doesn't load.",
   "offer": "a form to request heating and AC service",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/lynn-ma/mip/t-t-mechanical-inc-3768580",
+   "http://t-tmechanical.com/",
    "https://bbb.org/us/ma/lynn/category/heating-contractors"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lnn-1960",
@@ -6480,7 +6508,7 @@
   "id": "Lnn-2997",
   "name": "Michael Cerulli Attorney At Law",
   "open": "yes",
-  "why": "Client reviews dated Jan and Feb 2026 on TrustAnalytica.",
+  "why": "TrustAnalytica client reviews 9 and 11 months old, seen Dec 2026",
   "site": "down",
   "phone": "(781) 596-2268",
   "phone_ok": "listed",
@@ -6488,10 +6516,10 @@
   "ask_for": "",
   "stars": "4.4 (21)",
   "page": "",
-  "note": "Newer listings put the office at 319 Lynnway, Suite 303D, not 101 N Common St.",
+  "note": "TrustAnalytica puts the office at 319 Lynnway, Suite 303D; Yellow Pages still shows 101 N Common St. Ask which is current.",
   "skip": "",
-  "wrong": "I looked you up and attorney-michael-cerulli.com doesn't load at all.",
-  "offer": "your practice areas and a consultation request",
+  "wrong": "The web address listed for you, attorney-michael-cerulli.com, doesn't open.",
+  "offer": "your practice areas and a consultation button",
   "hours": "",
   "source": [
    "https://trustanalytica.org/us/ma/lynn/reviews/attorney-michael-cerulli",
@@ -6499,7 +6527,7 @@
    "https://www.avvo.com/attorneys/01901-ma-michael-cerulli-1325745/reviews.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lyn-18",
@@ -21053,51 +21081,55 @@
   "name": "Expert Collision Center",
   "open": "yes",
   "why": "On Safety Insurance's list of state-registered body shops (September 2026)",
-  "site": "old",
+  "site": "uc",
   "phone": "(978) 741-8966",
   "phone_ok": "site",
   "website": "http://www.expertcollisioncenter.net/",
   "ask_for": "",
-  "stars": "3.9 (17)",
+  "stars": "4.1 (21)",
   "page": "",
-  "note": "Website says it is still under construction and does not fit a phone.",
+  "note": "Website says it is still under construction and is tiny on a phone.",
   "skip": "",
-  "wrong": "Your website still says it's under construction, and on a phone the text is tiny.",
-  "offer": "photos of your collision and paint work",
+  "wrong": "Your website still says it's under construction, and the text is tiny on a phone.",
+  "offer": "before and after photos of your paint work",
   "hours": "",
   "source": [
-   "http://www.expertcollisioncenter.net/",
    "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
-   "https://startpage.mapquest.com/us/massachusetts/expert-collision-center-140002",
-   "https://reviews.birdeye.com/d/body-shops/salem-ma"
+   "http://www.expertcollisioncenter.net/",
+   "https://reviews.birdeye.com/d/body-shops/salem-ma",
+   "https://www.yellowpages.com/salem-ma/mip/expert-collision-center-654839",
+   "https://startpage.mapquest.com/us/massachusetts/expert-collision-center-140002"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-218",
   "name": "Bouchard & Son's Garage",
-  "open": "probably",
-  "why": "Listings agree; reviews from 2025; nothing dated 2026",
+  "open": "yes",
+  "why": "Yelp review dated October 28, 2026, shown on MapQuest",
   "site": "page",
   "phone": "(978) 744-9535",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
-  "stars": "",
+  "stars": "4.5 (33)",
   "page": "",
-  "note": "Independent service center. Only directory pages found.",
+  "note": "Independent service center. Only directory pages found, including a LocalSearch one.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "your services, the makes you fix, hours",
+  "wrong": "I couldn't find a website of your own, only a LocalSearch listing page.",
+  "offer": "the car makes you service and hours",
   "hours": "",
   "source": [
    "https://startpage.mapquest.com/us/massachusetts/bouchard-son-inc-auto-service-139341",
+   "https://www.checkbook.org/ma/salem/auto-repair-shops/bouchard-and-son/yu5i5",
+   "https://www.yellowpages.com/salem-ma/mip/bouchard-son-inc-auto-service-466925480",
+   "http://bouchardsonincautoservice.localsearch.com",
    "https://bouchardsonincautoservice.localsearch.com/",
    "https://www.superpages.com/01970/auto-repair-service"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-225",
@@ -21155,7 +21187,7 @@
   "id": "Sal-375",
   "name": "Pegasus Auto Repair Llc",
   "open": "probably",
-  "why": "Birdeye reviews about a year old; listings agree on the address; nothing dated 2026",
+  "why": "Birdeye reviews about a year old; listings agree on the business; nothing dated 2026",
   "site": "page",
   "phone": "(508) 405-5385",
   "phone_ok": "listed",
@@ -21163,50 +21195,52 @@
   "ask_for": "",
   "stars": "5.0 (19)",
   "page": "",
-  "note": "Two numbers are listed: (508) 405-5385 on Birdeye, which matches our record, and (978) 744-1010 on Yellow Pages. Try the second if the first fails.",
+  "note": "Birdeye shows (508) 405-5385; Yellow Pages shows (978) 744-1010, so try that if the first fails. Some directories say 309 Bridge St, not 313.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only listing pages, and they show two different phone numbers.",
-  "offer": "one correct phone number and your services",
+  "wrong": "I couldn't find a website of your own, and your listings show two different phone numbers.",
+  "offer": "one clear phone number and your hours",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/pegasus-auto-repair-llc-166193509060219",
    "https://www.yellowpages.com/salem-ma/mip/pegasus-auto-repair-475055999",
+   "http://pegasusautorepair.localsearch.com",
+   "https://superpages.com/salem-ma/radiator-repair",
    "https://pegasusautorepair.localsearch.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-425",
   "name": "Auto Haus Import Auto Care",
   "open": "yes",
-  "why": "Birdeye shows a Google review from about a month ago",
+  "why": "Google review dated Nov 9, 2026, shown on Birdeye.",
   "site": "down",
   "phone": "(978) 745-1118",
   "phone_ok": "listed",
   "website": "http://autohausboston.com",
   "ask_for": "",
   "stars": "4.7 (49)",
-  "page": "",
-  "note": "VW and Audi shop. The web address on their Yellow Pages listing does not load.",
+  "page": "https://www.facebook.com/647449082054682",
+  "note": "VW and Audi shop. The web address on their Yellow Pages listing does not load. Yellow Pages says 13 Franklin St, others 17.",
   "skip": "",
   "wrong": "I looked you up and autohausboston.com, the address Yellow Pages has for you, doesn't load.",
   "offer": "your VW and Audi work, and how to book",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/auto-haus-auto-repair-restoration-156045321486910",
-   "https://startpage.mapquest.com/us/massachusetts/auto-haus-import-auto-care-139229",
    "https://www.yellowpages.com/salem-ma/mip/auto-haus-import-auto-6663532",
-   "http://autohausboston.com"
+   "http://autohausboston.com",
+   "https://startpage.mapquest.com/us/massachusetts/auto-haus-import-auto-care-139229"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-434",
   "name": "B and J Auto Collision",
   "open": "yes",
-  "why": "Google reviews from the past few months on Birdeye; on the September 2026 insurer list of registered body shops",
+  "why": "On the September 2026 insurer list of registered body shops; Google reviews on Birdeye as recent as 3 months ago, seen Dec 2026",
   "site": "page",
   "phone": "(978) 594-1794",
   "phone_ok": "listed",
@@ -21214,18 +21248,19 @@
   "ask_for": "",
   "stars": "5.0 (65)",
   "page": "",
-  "note": "Only directory pages found, one under the name Bej Auto Collision.",
+  "note": "Only directory pages found. Yellow Pages and LocalSearch call it Bej Auto Collision at 34 Bridge St; the insurer list says B & J at 36.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, and one listing has your name as Bej Auto Collision.",
-  "offer": "before and after repair photos",
+  "wrong": "I couldn't find a website of your own, only a LocalSearch listing that calls you Bej Auto Collision.",
+  "offer": "send photos for a collision estimate",
   "hours": "",
   "source": [
-   "https://reviews.birdeye.com/b-and-j-auto-collision-167678248739933",
    "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
-   "https://www.yellowpages.com/salem-ma/mip/bej-auto-collision-566633326"
+   "https://reviews.birdeye.com/b-and-j-auto-collision-167678248739933",
+   "https://www.yellowpages.com/salem-ma/mip/bej-auto-collision-566633326",
+   "http://bejautocollision.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-576",
@@ -21514,7 +21549,7 @@
   "id": "Sal-868",
   "name": "Law Offices Of Martin B Schneider, P.c",
   "open": "probably",
-  "why": "Avvo, Martindale and Best Lawyers list the firm or attorney in Salem; no firm news dated 2026 seen",
+  "why": "Best Lawyers, Avvo and other directories list the attorney and firm at 27 Congress St; nothing dated 2026 seen",
   "site": "none",
   "phone": "(978) 745-1028",
   "phone_ok": "listed",
@@ -21522,17 +21557,17 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "No firm website found. Phone is from the Best Lawyers profile of Martin B. Schneider. Office is Suite 302.",
+  "note": "No firm website found. Phone is from the Best Lawyers profile of Martin B. Schneider only. Office is Suite 302.",
   "skip": "",
-  "wrong": "I couldn't find a website for your office, only directory listings like Best Lawyers.",
-  "offer": "what you handle for employers, and contact",
+  "wrong": "I couldn't find a website for your office, only lawyer directory profiles.",
+  "offer": "a page on workers' comp for employers",
   "hours": "",
   "source": [
    "https://www.bestlawyers.com/lawyers/martin-b-buzz-schneider/100699",
    "https://www.avvo.com/attorneys/01970-ma-martin-schneider-1369757.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-1034",
@@ -21569,10 +21604,10 @@
   "ask_for": "",
   "stars": "4.4 (14)",
   "page": "",
-  "note": "Website shows \"Site Unavailable\". BuildZoom has an older listing with (978) 542-1988.",
+  "note": "Website shows \"Site Unavailable\". The first look saw an older BuildZoom listing with (978) 542-1988.",
   "skip": "",
-  "wrong": "I tried your website and it just says Site Unavailable.",
-  "offer": "photos of your fences and gates",
+  "wrong": "When I open malonefencecompany.com it says \"Site Unavailable\".",
+  "offer": "photos of the fences you have built",
   "hours": "",
   "source": [
    "http://www.malonefencecompany.com/",
@@ -21580,7 +21615,7 @@
    "https://www.buildzoom.com/contractor/malone-fence-company-inc"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-1131",
@@ -21636,44 +21671,45 @@
   "ask_for": "",
   "stars": "4.3 (6)",
   "page": "",
-  "note": "The web address on their Yellow Pages listing does not load. Other body shops share 50 Broadway, so ask for Prestige.",
+  "note": "The web address on their Yellow Pages listing does not exist. Other body shops share 50 Broadway, so ask for Prestige.",
   "skip": "",
-  "wrong": "I looked you up and prestigeautobody.org, the address Yellow Pages has for you, doesn't load.",
-  "offer": "repair photos and how to get an estimate",
+  "wrong": "The web address on your Yellow Pages listing, prestigeautobody.org, doesn't load.",
+  "offer": "a button to request a collision estimate",
   "hours": "",
   "source": [
    "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://www.yellowpages.com/salem-ma/mip/prestige-auto-body-collision-center-8141422",
+   "https://reviews.birdeye.com/d/body-shops/salem-ma",
    "https://www.superpages.com/01970/automobile-body-repairing-painting",
-   "http://prestigeautobody.org",
-   "https://reviews.birdeye.com/d/body-shops/salem-ma"
+   "http://prestigeautobody.org"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-1144",
   "name": "Bergeron's Automotive",
   "open": "probably",
-  "why": "Undated listings agree on address and phone; nothing dated 2026",
+  "why": "Listings agree on address and phone; newest review seen is on MapQuest, November 2025; nothing dated 2026",
   "site": "none",
   "phone": "(978) 740-6655",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
-  "stars": "",
+  "stars": "5.0 (1)",
   "page": "",
-  "note": "Small repair shop. No 2026 sign found, so it may be worth confirming they are still open. One directory says 6 Tulip St.",
+  "note": "No 2026 sign found, so confirm they are still open. A dog daycare's site also gives 4 Tulip St (back door). Yellow Pages adds (978) 818-3618.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, and the Google link on your Yellow Pages listing is dead.",
-  "offer": "your services, hours and a call button",
+  "wrong": "I couldn't find a website for your shop, only directory listings.",
+  "offer": "a button to call about a repair",
   "hours": "",
   "source": [
    "https://phoenix.aws.mapquest.com/us/massachusetts/bergerons-automotive-140463",
-   "https://www.yellowpages.com/salem-ma/mip/bergerons-automotive-17059262"
+   "https://www.yellowpages.com/salem-ma/mip/bergerons-automotive-17059262",
+   "https://www.yappypupsplayhouse.org/contact-us"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-1181",
@@ -22000,7 +22036,7 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "No website found, but the number on record could not be confirmed. dionnewhite.com only forwards to a placeholder page and may not be theirs.",
+  "note": "Number on record still not confirmed. A lawyer directory search result shows (978) 594-5917 for attorney Dena Dionne; not confirmed as the firm's number.",
   "skip": "",
   "wrong": "",
   "offer": "",
@@ -22334,7 +22370,7 @@
   "id": "Sal-1692",
   "name": "Salem Dental Associates",
   "open": "probably",
-  "why": "Listings agree, one says accepting new patients; nothing dated 2026",
+  "why": "Yellow Pages, Localsearch and Practice Finder agree on address and phone; nothing dated 2026.",
   "site": "page",
   "phone": "(978) 745-6161",
   "phone_ok": "listed",
@@ -22342,17 +22378,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only directory pages found. No dated sign from 2026, so check they are still practicing.",
+  "note": "Only directory pages found. No dated sign from 2026, so check they are still practicing. Highland Dental Group in Suite 103 is a different office.",
   "skip": "",
   "wrong": "I couldn't find a website for your practice, only directory listings.",
-  "offer": "services and a new patient request",
+  "offer": "your services and a new patient request",
   "hours": "",
   "source": [
+   "https://www.yellowpages.com/salem-ma/mip/salem-dental-associates-inc-9175811",
    "https://salemdentalassociatesinc.localsearch.com/",
    "https://practicefinder.newpatientsinc.com/dental/dr-patrick-curtin-dds-salem-ma/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sal-1711",
@@ -22501,7 +22538,7 @@
   "id": "Sal-2009",
   "name": "Wetmore Electric Inc",
   "open": "unsure",
-  "why": "Only undated listings, and the company web address is now a parked page",
+  "why": "Only undated listings; web address is a parked page; nothing from 2026 found",
   "site": "down",
   "phone": "(978) 744-7400",
   "phone_ok": "listed",
@@ -22509,7 +22546,7 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Their old web address now shows somebody else's call ad with an 833 number. No 2026 sign of life found; confirm they are still working.",
+  "note": "Old web address shows a parked call ad with an 833 number. No 2026 sign of life after two more searches.",
   "skip": "",
   "wrong": "",
   "offer": "",
