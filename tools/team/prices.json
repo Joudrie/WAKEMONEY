@@ -1,0 +1,20 @@
+{
+  "how": "The price page, the pictures and the Start here screens all read this. Same numbers as Plans and extras and chats/orders.md. The lowest price never goes here.",
+  "packs": [
+    ["Website and photos", 800, "Say this first"],
+    ["Just the website", 700, "They send their own photos"],
+    ["The works", 950, "Photos that move, a month of post ideas, a year of care"],
+    ["More than one place", 1000, "Starts here. Photos are $150 more"]
+  ],
+  "rows": [
+    ["Fix-it plan, a year", "$50", "$70", "Or $5 a month. It breaks, we fix it"],
+    ["Year-round plan, a year", "$100", "$140", "Or $10 a month. Fixes, one small change a month, 4 seasonal looks"],
+    ["Photo shoot", "$100", "$150", "With a website. Up to 10 photos, about an hour"],
+    ["Photos that move", "$100", "$100", "Their photos turned into an animation"],
+    ["New section or page", "$75", "$100", ""],
+    ["One seasonal look", "$25", "$35", "Colors, a banner, a sale"],
+    ["Google listing", "$50", "$50", "Set up or fixed. $50 for each place"],
+    ["Month of post ideas", "$40", "$40", "What to post and when. They post it"],
+    ["Small fix, no plan", "$25", "$25", ""]
+  ]
+}
