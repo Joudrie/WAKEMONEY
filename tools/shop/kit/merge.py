@@ -2,10 +2,22 @@
 import subprocess as sp, sys, re, os, shutil, tempfile
 w=sys.argv[1]; BASE=open(f'@W@/w/{w}/base').read().strip(); R='@R@/tools/fronts/'; W=f'@W@/w/{w}/tools/fronts/'; T=tempfile.mkdtemp(dir='@W@')
 base=lambda f: sp.run(['git','-C','@R@','show',BASE+':tools/fronts/'+f],capture_output=True).stdout
+# places, needs and art have one line for each business: take the lines this workshop changed or added
+key=lambda l: (re.match(r"  (?:\{ slug: )?'([\w-]+)'", l) or [0,None])[1]
 for f in ['places.mjs','needs.mjs','art.mjs']:
-    b=T+'/b'; open(b,'wb').write(base(f)); r=sp.run(['git','merge-file','--union','-p',R+f,b,W+f],capture_output=True); 
-    if r.returncode<0 or r.returncode>127: raise SystemExit(f+' '+r.stderr.decode())
-    open(R+f,'wb').write(r.stdout)
+    L=lambda t: {key(l):l for l in t.split('\n') if key(l)}
+    old,new=L(base(f).decode()),L(open(W+f).read()); now=open(R+f).read().split('\n'); at={key(l):i for i,l in enumerate(now) if key(l)}; n=0
+    for k,l in new.items():
+        if old.get(k)==l: continue
+        l=l if l.rstrip().endswith(',') else l+','; n+=1
+        if k in at:
+            if k in old and now[at[k]].rstrip(',')!=old[k].rstrip(',') and now[at[k]].rstrip(',')!=l.rstrip(','): print('!! also changed in the repo since:',f,k)
+            now[at[k]]=l
+        else:
+            i=max(at.values()); now[i]=now[i] if now[i].rstrip().endswith(',') else now[i]+','; now.insert(i+1,l); at[k]=i+1
+    open(R+f,'w').write('\n'.join(now)); print(f,n,'lines')
+    o=[l for l in open(W+f).read().split('\n') if not key(l)]; b=[l for l in base(f).decode().split('\n') if not key(l)]
+    if o!=b: print('!!',f,'changed outside the entries:',[l[:160] for l in o if l not in b])
 m=open(R+'src/main.js').read(); o=open(W+'src/main.js').read(); add=[x for x in re.findall(r"(\w+): \(\) => import\('\./\1\.js'\)",o) if f"import('./{x}.js')" not in m]
 if add: m=re.sub(r"(const KIND = \{.*?)( \}, \$ = )",lambda q:q[1]+''.join(f", {x}: () => import('./{x}.js')" for x in add)+q[2],m,count=1); open(R+'src/main.js','w').write(m)
 strip=lambda s: re.sub(r"const KIND = \{.*?\}, \$ = ",'',s)
@@ -21,7 +33,8 @@ for x in os.listdir(W+'src'):
         if base('src/'+x): print('!! changed shared src',x)
         else: shutil.copy(W+'src/'+x,R+'src/'+x); print('src again',x)
 for x in os.listdir(W+'art'):
-    if not sp.run(['git','-C','@R@','ls-tree',BASE+':tools/fronts/art/',x],capture_output=True).stdout: shutil.rmtree(R+'art/'+x,ignore_errors=True); shutil.copytree(W+'art/'+x,R+'art/'+x); print('art',x,len(os.listdir(R+'art/'+x)))
+    same=lambda a,b: os.path.isdir(b) and sorted(os.listdir(a))==sorted(os.listdir(b)) and all(open(a+'/'+q,'rb').read()==open(b+'/'+q,'rb').read() for q in os.listdir(a))
+    if not same(W+'art/'+x,R+'art/'+x) and (not sp.run(['git','-C','@R@','ls-tree',BASE+':tools/fronts/art/',x],capture_output=True).stdout or any(base('art/'+x+'/'+q)!=open(W+'art/'+x+'/'+q,'rb').read() for q in os.listdir(W+'art/'+x))): shutil.rmtree(R+'art/'+x,ignore_errors=True); shutil.copytree(W+'art/'+x,R+'art/'+x); print('art',x,len(os.listdir(R+'art/'+x)))
 for f in ['front.css','build.mjs']:
     if open(W+f,'rb').read()!=base(f): print('!! changed',f); sp.run(['bash','-c',f"diff <(git -C @R@ show {BASE}:tools/fronts/{f}) {W}{f}"])
 shutil.rmtree(T); print('kinds',add,'icons',new)

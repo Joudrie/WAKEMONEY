@@ -12,10 +12,12 @@ const fit = () => {
   if (wide()) { h.classList.add('one'); const one = Math.min(W / long(h) * 99.4, 176, innerHeight * .225); if (one >= 72 || L.length < 2) return put(one); h.classList.remove('one'); }
   const big = Math.max(...L.map(long)); put(Math.min(W / big * 99.4, (wide() ? innerHeight * .34 : Math.max(120, innerHeight * .225)) / (L.length * lh), wide() ? 150 : W * .3));
 };
+// a name in the bar shrinks, and then goes onto two lines, before it touches the buttons
+const word = () => { const w = $('.word'); if (!w) return; w.classList.remove('two'); w.style.fontSize = ''; const next = wide() ? $('.links') : $('.tools'), room = next.getBoundingClientRect().left - w.getBoundingClientRect().left - 12, z = parseFloat(getComputedStyle(w).fontSize), k = room / long(w); if (k < 1) { const two = k * z < 16; w.classList.toggle('two', two); w.style.fontSize = (two ? Math.min(z, 17.5, z * k * 1.75) : z * k) + 'px'; } };
 const heads = () => { const t = document.createElement('span'); t.className = 'head'; t.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap;font-size:100px'; t.textContent = 'Hours and photos'; body.append(t); body.style.setProperty('--hs', clamp(790 / t.getBoundingClientRect().width, .8, 1.42).toFixed(3)); t.remove(); };
 
 const run = async () => {
-  const piece = KIND[D.kind]().catch(() => null); await Promise.all([...document.fonts].filter(f => D.fonts.includes(f.family.replace(/"/g, ''))).map(f => f.load().catch(() => { }))); heads(); fit(); body.classList.add('ready'); addEventListener('resize', fit);
+  const piece = KIND[D.kind]().catch(() => null); await Promise.all([...document.fonts].filter(f => D.fonts.includes(f.family.replace(/"/g, ''))).map(f => f.load().catch(() => { }))); heads(); fit(); word(); body.classList.add('ready'); addEventListener('resize', () => { fit(); word(); }); new MutationObserver(word).observe(body, { attributeFilter: ['class'] });
   let S, step; try { const P = await piece; S = stage(box, $('.piece')); step = P.default(S, { ...D, ...D.opt, face: `"${D.fonts[0]}"`, text: `"${D.fonts[1] || D.fonts[0]}"` }); } catch (e) { console.warn(e); body.classList.add('flat'); return; }
   S.fit(); let last = 0, id = 0, on = false, slow = 0, n = 0, age = 0, was = '', tint = null; const F = window.FRONT = { S, k: 0 }; if (!still && D.kind != 'dial') S.v = S.sway ? 4 : 8;
   // a few pieces color the first screen behind them
@@ -29,7 +31,7 @@ const run = async () => {
 };
 
 // today's hours, from the list further down
-{ const day = new Date().toLocaleDateString('en-US', { weekday: 'short', timeZone: 'America/New_York' }), full = new Date().toLocaleDateString('en-US', { weekday: 'long', timeZone: 'America/New_York' }), row = $$('.hours [data-d]').find(e => e.dataset.d.split(' ').includes(day)), a = $('.today span'); if (row) { row.classList.add('now'); const h = $('dd', row).textContent.trim(); if (a) a.textContent = /^closed$/i.test(h) ? `Closed ${full}s` : `${full}s ${h}`; } else if (a) a.textContent = 'See our hours'; }
+{ const day = new Date().toLocaleDateString('en-US', { weekday: 'short', timeZone: 'America/New_York' }), full = new Date().toLocaleDateString('en-US', { weekday: 'long', timeZone: 'America/New_York' }), row = $$('.hours [data-d]').find(e => e.dataset.d.split(' ').includes(day)), a = $('.today span'); if (row) { row.classList.add('now'); const h = $('dd', row).textContent.trim(); if (a) a.textContent = /^closed$/i.test(h) ? `Closed ${full}s` : /^\d+ hours/.test(h) ? 'Open ' + h : /^\d/.test(h) ? `${full}s ${h}` : /^from /i.test(h) ? `${full}s ${h.toLowerCase()}` : /^open until/i.test(h) ? `${h} on ${full}s` : h; } else if (a) a.textContent = 'See our hours'; }
 // the bar: menu on a phone, and the main button once the big ones have scrolled away
 { const b = $('.more'), s = $('#sheet'), set = on => { s.hidden = !on; b.setAttribute('aria-expanded', on); body.classList.toggle('open', on); }; b.onclick = () => set(s.hidden); s.onclick = e => { if (e.target.closest('a')) set(false); }; addEventListener('keydown', e => { if (e.key == 'Escape' && !s.hidden) { set(false); b.focus(); } }); addEventListener('click', e => { if (!s.hidden && !e.target.closest('.bar')) set(false); }); matchMedia('(min-width:900px)').addEventListener('change', () => set(false));
   new IntersectionObserver(([e]) => body.classList.toggle('past', !e.isIntersecting && e.boundingClientRect.top < 200), { rootMargin: '-70px 0px 0px' }).observe($('.go')); }

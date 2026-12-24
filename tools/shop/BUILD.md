@@ -1,61 +1,79 @@
 # Build guide: a sample front page for a local shop
 
-You build one-page sample websites for small businesses in Massachusetts. Sean Joudrie shows them to the owner on a phone: "I already made your front page". The first second has to land: huge name, one moving 3D thing that could only belong to THIS business, bold flat color. Then scrolling makes the 3D thing do something real about their work, three times. Eighty exist already. The owner is told theirs is one of a kind, so it must be.
+You build the home page of a real website for a small business in Massachusetts. Sean Joudrie shows it to the owner on a phone: "I already made your front page". **The website is the sundae. The moving piece is the cherry.** An owner cares about customers seeing the menu or prices, booking, calling, finding the hours. So the page has to work like the best website in that trade: clear, quick, good looking, true. Then the small moving piece makes them smile.
 
-LOOK FIRST at `bar.jpg` in the work folder (four finished pages, four scroll steps each). That is the bar: chunky, detailed, readable at a glance, funny or satisfying, full bright color. Plain boxes and balls, thin wiry things, gray scenes and half-empty screens are below it.
+Most of your effort goes, in this order, into: what the page says, the photos, the buttons, how it's laid out on a phone, how it looks on a computer, and only then the piece.
+
+LOOK FIRST at `work/fronts/new-layout.jpg` in the repo (the "After" side). That is the bar.
 
 ## Your workshop
-Once per computer: `bash tools/shop/setup.sh` makes the work folder `~/shop`. Have the `joudrie.github.io` repo next to this one first. Then `bash ~/shop/new.sh <name>` makes `~/shop/w/<name>`, one for each builder. Work only in yours, never in the repo itself. When it's finished, `python3 ~/shop/merge.py <name>` brings it into the repo.
-- `tools/fronts/places.mjs`, `needs.mjs`, `art.mjs`, `icons.mjs`, `src/main.js` (the KIND list), `src/kit.js` (helpers), `front.css`, `art/<slug>/*.webp`
-- `bash v.sh phone 0,1,2,3 <slug> [<slug>]` builds and puts a picture of every scroll step in `shots/v.png` (rows = pages, columns = steps). `bash v.sh desk 0,1,2,3 <slug>` is a computer. In-between steps such as 0.5,1.5,2.5 show the changes. `T=900 bash v.sh phone 0,1,2 <slug>` taps the piece and takes the picture 0.9 s later.
-- `bash own.sh <slug>` takes pictures of the lower half on phone and computer: the buttons, their own photos and list, the hours (`shots/own.png`).
-- `bash check.sh <slug> [<slug>]` runs the real tests. It must end with 0 bad for your slugs.
+Once per computer: `bash tools/shop/setup.sh` makes the work folder `~/shop`. Then `bash ~/shop/new.sh <name>` makes `~/shop/w/<name>`, one for each builder. `cd` into it and work only there, never in the repo itself. When it's finished, `python3 ~/shop/merge.py <name>` brings it into the repo.
+- `bash look.sh <slug> [<slug>]` builds, then takes the whole page: `shots/P_<slug>.png` (phone, read it left to right in columns) and `shots/D_<slug>.png` (computer). About 25 seconds. `SIZE=tiny bash look.sh <slug>` takes only the first screen on a small phone (also `se`, `side`, `tab`, `big`).
+- `bash check.sh <slug> [<slug>]` makes the pictures again and runs the real test. It must end with `bad 0`. Up to a minute a page, so give it a long timeout, two or three pages at a time.
 - `node icon.mjs <name>` copies an icon from the Lucide set (names are the files in `~/shop/node_modules/lucide-static/icons/`) into your icons.mjs.
-The computer is shared with other builders and slow at 3D. Build and look at one or two pages at a time, never more. Each look takes 10 to 25 seconds. Always look at the pictures yourself with the Read tool. Keep any one command under a minute.
+- `node ~/shop/used.mjs` lists the pieces, letterings and top colors that are taken.
+The computer is shared and slow at 3D. One or two pages at a time. Always look at the pictures yourself with the Read tool.
 
-## The page
+## What's on the page, top to bottom
+The builder lays all of this out by itself from your entries. You choose what goes in.
+1. **Bar**, always there: logo or name, menu, main button, Call.
+2. **First screen**: the name big, one plain line that says what they do and which town, today's hours, the two buttons customers need most, their own photo if there's a good one, and the moving piece. The piece is never more than about a third of the screen and never pushes a button off.
+3. **Six more buttons** that kind of owner asks about.
+4. **Menu, services or prices.** Prices only if the business published them.
+5. **Three things they're known for** (`beats`), each on its own color with a still of the piece. Shows by itself when there are fewer than three photos. `known: 1` or `known: 0` on the place forces it.
+6. **Photos**, a gallery that opens big.
+7. **About**, two or three true sentences, with their logo big.
+8. **Hours, address, phone.** Then social links.
+
+## The entries
 One entry in each file. Copy the style of the entries that are there (one line each).
-- **places.mjs**: `slug`, `id` (given to you), `name`, `full` (exact full name if different), `kind` (name of your piece, one new word), `lines` (the name in huge letters, 1 to 4 short lines, each line is stretched to the full width, so break it into lines of similar length; a very short line gets enormous), `fonts` [headline, text], `w` weight, `st` stretch (Archivo only), `ls` letter spacing, `lh`, `ink` (text color), `on` (color of text on an ink-colored button), `inks` (optional [ink,on] per scene), `bg` (4 colors: top, then one per beat), `say` (one plain sentence under the piece), `phone`, `at` (street address; leave out if they have none public), `town` is filled in by itself, `spot` (short hint such as "Next to the CVS"), `hint` (1 to 3 words telling them to tap: "Honk", "Squash it"), `beats` (three of `[[headline lines], 'one or two short sentences']`), `list` (what their list is called: Services, Menu, Prices, Classes), `hours` (`[['Mon Tue Wed', 'Monday to Wednesday', '9 to 5'], …]`, leave out if nobody agrees on them), `book: [button words, address, bar word]` only if they really have a booking page.
-  Headline fonts you may use: pick one that fits the trade and isn't used by a page in the same line of work. Text fonts: Barlow, Karla, Archivo, Jost, Hanken Grotesk, Bricolage Grotesque, Rubik, Onest.
-- **needs.mjs**: the buttons this owner asks about first. `h` headline over them, `main` the big one, `bar` its one short word, `do` exactly SIX more, `on` social icons. Tapping one shows a short note that says what it will do, so write the note for the owner: "They snap a picture of it and send it to you." Read the list B at the top and a few entries of similar shops. Think about what makes THIS owner's phone ring and put that first. Never two buttons that do the same thing.
-- **art.mjs**: their own logo, sign, photos and list. `logo: 1` (a cut-out with see-through background) or `'plate'` (a rectangle), file `art/<slug>/logo.webp`. `sign: 'spin'` turns it all the way around as a thick slab, `'swing'` rocks it. `art`/`says` if the sign is another picture. `ring` = 4 to 8 photos on a turning ring (`ar` is their shared width/height, crop them all to it; `max` is width in px), or `stills` = 1 or 2 big photos with `head`. `front` = photo of the place by the address. `mhead` + `menu` = `[[name, small note, price, ring index], …]` 4 to 8 rows. `mine: 1` when the list is our guess. `src` = one sentence that says where the logo and photos came from, if the automatic sentence would be wrong (read build.mjs, near `<small>`).
-- **src/<kind>.js**: your piece. Add it to KIND in main.js.
+- **places.mjs**
+  - `slug`, `id` (given to you), `name`, `full` (exact full name if different), `short2` (a shorter name for the bar and headings, if the name is long), `phone`, `at` (street address; **leave it out if it's a home, or if you're not sure**), `spot` (such as "Next to the CVS"), `town` (such as `'Saugus, MA 01906'`; leave out for Wakefield).
+  - `say`: the one plain line. What they do and the town, under 95 letters. "Breakfast all day and lunch on North Avenue in Wakefield."
+  - `about`: `['…', '…']`, one or two short paragraphs, two or three sentences in all. Only things you know are true. `ahead` changes the heading ("About …").
+  - `lines`: the name in 1 to 3 short lines for the phone. All lines get the same size, so the longest one decides how big it can be. On a computer it runs on one line.
+  - `fonts` [headline, text], `w` weight, `st` stretch (Archivo only), `ls` letter spacing, `lh`, `rad` (how round the corners are, 10 if you leave it out; 0 to 4 for a formal place, 16 or more for a soft one).
+  - `bg`: four colors. The first is the page's own color (bar, first screen, About). The other three go behind the three things. `ink` is the lettering on them, `on` the lettering on an ink-colored button, `inks` an own [ink, on] for a color where the usual ink can't be read.
+  - `kind` the piece, `hint` (1 to 3 words telling them to tap it: "Honk", "Squash it"), `opt` (settings for the piece), `beats` (three of `[[headline words], 'one or two short sentences']`: real services or facts a customer cares about, not steps of an animation).
+  - `list`: what their list is called (Menu, Services, Prices, Classes). `hours`: `[['Mon Tue Wed', 'Monday to Wednesday', '9 to 5'], …]`, left out if nobody agrees on them. For places open early or late write AM and PM. `book: [button words, address, bar word]` only if they really have a booking page.
+- **needs.mjs**: the buttons this owner asks about first. `h` headline over them, `main` the big one, `bar` its one short word for the bar, `do` exactly SIX more, `on` social icons. Buttons that aren't built show a short note, so write it for the owner: "They snap a picture of it and send it to you." Read the list B at the top and a few entries of similar shops. What makes THIS owner's phone ring? That goes first. Never two that do the same thing.
+- **art.mjs**: their own things.
+  - `logo: 1` (see-through background) or `'plate'` (a rectangle), file `art/<slug>/logo.webp`. It has to be readable at 40 px high in the bar. `art` + `says` shows another picture, such as their sign, in About.
+  - `hero: ['file', 'what it shows', '50% 40%']`: their best wide photo on the first screen, with the piece in front of it. The last part says which spot must stay in view. Only a really good, sharp photo. No photo is better than a poor one.
+  - `ring` and `stills`: the gallery photos, `[['file', 'what it shows'], …]`. Best first. Nothing gets cropped.
+  - `menu` = `[[name, small note, price, photo number in ring], …]`, 4 to 10 rows. With three or more photos the rows become picture cards. `sections` for a whole menu in parts. `mhead` = its headline. `mine: 1` when the list is our sensible guess.
+  - `front` = a photo of the place, next to the hours. `src` = one sentence that says where the logo and photos came from, if the automatic one would be wrong.
 
-## The piece
-`export default (S, D) => { …build… return (dt, t, k) => { …every frame… } }`. `k` is the scroll: 0 at the top, 1, 2, 3 at the beats. `t` seconds. `D.ink`, `D.pop`, `D.face` (headline font, for lettering painted on things with `paint`), `D.opt`.
-- Read these before you start, they show how far to go: `src/beef.js`, `src/mascot.js`, `src/boot.js`, `src/tree.js`, and all of `src/kit.js`. Copy no idea from the 80 that exist (first line of each src file says what it is).
-- Put things in `S.R` (turns when dragged) or `S.T` (doesn't). `S.size` = radius that must fit on the screen, so bigger number = smaller piece. `S.tall` = height over width if it is taller than wide or flat. `S.sway` = gentle rocking instead of full turns (good when it has a front), `S.idle` = turning speed. `S.tilt`. `S.tap = hit => {…}` answers a tap and must do something obvious and fun.
-- `lit(S, …)` turns off tone mapping so colors stay bright. Use it for painted, colorful things.
-- Three beats = three different things to see, driven by k with `ss` (smooth step), `hump` (in and out), `pop` (bounce), `mix`. Something should always be moving a little, also when nobody scrolls. Big, clear moves. Avoid many things at once.
-- On a phone the top scene has the piece between the name and the sentence, about 40% of the height. In the beats it sits lower, under the headline and text. It must never cover words or buttons, never be cut off by the edge by accident, and must fill its space. On a computer it sits on the right.
-- Real materials: `shiny`, `chrome`, `M`, painted textures with `paint` for wood, brick, dough, fabric, labels. Round the edges (RoundedBoxGeometry). Give it a soft shadow with `blob`. Add the small true details of the trade.
-- `still` is true for people who turned motion off: everything must look finished then.
-- Under about 150 draw calls and 250k triangles. Use InstancedMesh for many copies. Phones run this.
-
-## Colors
-Four flat, bright, happy backgrounds that belong to the business (from its sign or its trade), different from each other but a family. No beige, cream, gray or black pages unless your job says so. Words need contrast 4.5 to 1 on every one of the four colors (check.sh tells you). The piece must stand out from the color behind it. Buttons on the board take colors from `bg`, so at least two must be clearly different from the last one.
+## Photos
+Good photos do more for the page than anything else. Look at every one before you use it. Straighten, crop, and gently fix light and color; nothing more. Only pictures the business itself put out, listed as fine in the fact file. No recognizable faces, no kids, no readable plates, no reviewers' photos. Save as webp with PIL at quality 84, longest side at most 1400 for `hero`, 1100 for the rest, no metadata.
+If only a tiny or blurry logo exists, redraw it cleanly with the same words, colors, shapes and lettering (SVG or canvas at 2x in the browser, then webp) and say "redrawn" in `src`. Don't invent a logo for a place that has none: the bar shows the name.
 
 ## Words
-Plain, short, like a person talking. No "elevate", "seamless", "crafted", "passion", "experience", "your trusted". No exclamation marks unless it is their own slogan. Headlines 1 to 4 words. Use ’ for apostrophes. No long dashes.
+Plain, short, like a person talking. No "elevate", "seamless", "crafted", "passion", "experience", "your trusted". No exclamation marks unless it is their own slogan. Use ’ for apostrophes. No long dashes.
 **True only.** Everything about the business must be in its fact file. No made-up prices, years, reviews, awards, staff, hours, results or claims such as "licensed", "best", "free". If the list of services is a sensible guess for that trade, set `mine: 1`. Obey the "must not say" part of the fact file. No star ratings.
 
-## Pictures
-Only pictures the business itself put out, listed as fine in the fact file. No faces of recognizable people, no kids, no readable plates, no reviewers' photos. If only a tiny or blurry logo exists, redraw it cleanly with the same words, colors, shapes and lettering (SVG or canvas drawn at 2x in the browser, then webp) and say "redrawn" in `src`. Don't invent a logo for a place that has none; skip it. Don't edit photos beyond crop, straighten, light and color. Save as webp with PIL at quality 84, longest side at most 1100, no metadata. Look at each one. If a place has no usable pictures, that is fine: the list and the piece carry it.
+## Colors and lettering
+Colors come from their sign, logo or trade. Flat and clean, no gradients. Words need contrast 4.5 to 1 on every color (check.sh tells you). A lawyer or a dentist can be calm and formal; a pizza place can shout. Pick a headline lettering that fits the trade and isn't used by a page in the same line of work in the same town. Text fonts: Barlow, Karla, Archivo, Jost, Hanken Grotesk, Bricolage Grotesque, Rubik, Onest.
+
+## The piece
+**First look for one that exists** and fits (`used.mjs`), and recolor or reletter it with `opt`. Two places of the same kind in the same town never share one. Only build a new one when nothing fits, or when the business has something so much its own that everyone would remember it.
+- `src/<kind>.js`: `export default (S, D) => { …build… return (dt, t, k) => { …every frame… } }`. Live, `k` is always 0: the piece sits there, moves a little by itself, and does ONE clear, fun thing when it's tapped. `k` = 1, 2, 3 are only for the three stills: three things worth seeing, one for each of `beats`. Add a new piece to KIND in main.js.
+- Read `src/beef.js`, `src/mascot.js` and `src/kit.js` first. Chunky, detailed, readable at a glance at 200 px high.
+- Put things in `S.R` (turns when dragged) or `S.T` (doesn't). `S.size` = how much must fit across, so a bigger number = a smaller piece. `S.tall` = height over width. `S.sway` = gentle rocking instead of full turns (good when it has a front), `S.idle` = turning speed, `S.tilt`. `S.tap = hit => {…}` answers the tap.
+- `lit(S, …)` turns off tone mapping so colors stay bright. Real materials: `shiny`, `chrome`, `M`, painted textures with `paint`. Round the edges. A soft shadow with `blob`.
+- `still` is true for people who turned motion off: everything must look finished then. Under about 150 draw calls and 250k triangles.
 
 ## Work order
-1. Read the fact file, the bar picture, the example pieces.
-2. Write down in one line what the piece is and what happens in each beat. If it could belong to another shop, make it more theirs.
-3. Build the shape and look at it early. Then fix proportions and light, then motion, then details. Look at least six times. Ask yourself: would the owner laugh or say "wow"? Is it obvious what it is in half a second? What looks cheap? Fix that.
-4. Look at every step on phone AND computer, the in-between steps, a tap, and the lower half.
-5. `bash check.sh <slugs>` until 0 bad.
-6. Final message: for each page one line each: what the piece does, what it does when tapped, which pictures are used, anything you were unsure of (facts, pictures) that Sean should know. Plus any change you made to shared files (kit.js, front.css, build.mjs: avoid it; if you must, only add).
-Your work gets picked up from the workshop: src/<kind>.js, art/<slug>/, and your lines in places, needs, art, icons, main.
+1. Read the fact file and look at every picture in it.
+2. Decide what a customer of this place wants in the first five seconds. Write `say`, the two main buttons, the six, the list and `about`.
+3. Prepare the photos and the logo.
+4. Pick the piece.
+5. `bash look.sh <slug>`. Read the phone picture top to bottom as the owner would, then the computer one. Fix. Look again until you'd be proud to hand it over. What looks cheap? What's missing? Is anything untrue?
+6. `bash check.sh <slug>` until `bad 0`.
+7. Final message, for each page: what the main buttons are, which photos, which piece and what a tap does, and anything Sean should know or check. Plus any change to shared files (avoid it; if you must, only add).
 
-## Publishing finished pages
+## Getting finished pages in
 1. `python3 ~/shop/merge.py <name>` for each workshop, one at a time. Read the lines that start with `!!`.
-2. Give each new place its `town` in places.mjs if it isn't Wakefield.
-3. `. ~/shop/env.sh; node tools/fronts/build.mjs $W/front` builds everything into the work folder. `cd ~/shop && node preview.js 8123 <slug> <slug>` makes `preview.jpg` and `look.webp` for each (two or three at a time).
-4. Test all pages: `cd ~/shop; for t in front own do; do node $t.test.js local $((9000 + RANDOM % 900)) 0/40; done`, for parts 0/40 to 39/40, three at a time, with nothing else running. 0 bad. If the computer is overloaded a picture can be late: run that part again before changing anything.
-5. Clips: `cd ~/shop; node srv.js & node clip.js 0/1 <slug>` films 10 seconds into `out/<slug>.mp4`, about two minutes each, two at a time.
-6. Sean's site is the repo `joudrie.github.io` next to this one. Copy `preview.jpg`, `look.webp` and `clip.mp4` into its `<slug>/` folders, run `node tools/fronts/build.mjs $S`, commit, push `main`.
-7. Cards: `private/calls.json` needs `fp` (page address), `cl: 1` (has a clip) and a picture in `private/photos/`. Copy the shape of a card that has them.
+2. `bash ~/shop/finish.sh <slug> [<slug> <slug>]` builds, makes the pictures, runs the test, films the clip, and puts it all in `work/fronts/<slug>/`. `bad 0`.
+3. Add the place to `work/fronts/cards.json`.
+4. **Nothing goes online until Sean says yes.** The command chat publishes: it copies the pictures and the clip into Sean's site repo `joudrie.github.io` (`<slug>/`), runs `node tools/fronts/build.mjs $S`, and pushes `main`.
