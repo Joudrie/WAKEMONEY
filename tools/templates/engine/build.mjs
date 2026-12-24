@@ -10,6 +10,8 @@ const FONTS = (() => { const m = {}, j = E + '/fonts/fonts.json'; if (has(j)) fo
 
 export const build = async (site, out, { style, shared = '', photos, files: docs } = {}) => {
   site = structuredClone(site); if (style) site.style = style; const st = site.style || 'clean', SD = `${E}/styles/${st}`; if (!has(SD)) throw Error(`No style called ${st}`); const S = has(SD + '/style.mjs') ? (await import(pathToFileURL(SD + '/style.mjs'))).default : {};
+  const named = x => { if (typeof x != 'string') return x; const c = JSON.parse(rd(E + '/colors.json'))[x]; if (!c) throw Error(`No colors called ${x}. There is: ${Object.keys(JSON.parse(rd(E + '/colors.json'))).join(', ')}`); return { main: c.main, second: c.second }; };
+  if (typeof site.colors == 'string' && site.styles?.[st]) delete site.styles[st].colors; site.colors = named(site.colors);   // a name from colors.json wins over a style's own colors
   if (site.styles?.[st]) for (const [k, v] of Object.entries(site.styles[st])) site[k] = v && typeof v == 'object' && !Array.isArray(v) ? { ...site[k], ...v } : v;   // small changes for one style only
   const kind = kindOf(site), wants = site.wants || {}; for (const k of ['first', 'second', 'do']) site[k] ??= kind[k]; site.home ??= {}; site.home.head ??= [site.name];
   const asset = shared ? shared + '/' : '', A = path.join(out, shared), used = new Set(), icons = {}, js = new Set(), css = new Set(); let uid = 0, moving, pv = ''; fs.mkdirSync(out, { recursive: true });

@@ -1,0 +1,4 @@
+# bash colors.sh [kind] [out folder]   the same shop in every style and every color set: <out>/<set>/<style>/
+D=$(cd "$(dirname "$0")" && pwd); K=${1:-barber}; O=${2:-$HOME/tout/colors-$K}; mkdir -p "$O/j"; cd "$D"
+node -e 'const fs=require("fs"),[k,o]=process.argv.slice(1),s=JSON.parse(fs.readFileSync(`sites/${k}.json`));delete s.notice;for(const c of Object.keys(JSON.parse(fs.readFileSync("engine/colors.json"))))fs.writeFileSync(`${o}/j/${c}.json`,JSON.stringify({...s,colors:c}))' "$K" "$O"
+for c in $(ls "$O/j" | sed 's/.json//'); do for s in classic clean bold warm photo; do echo $c $s; done; done | xargs -P4 -L1 bash -c 'node engine/build.mjs "$0/j/$2.json" "$0/s/$2/$3" --style $3 --shared ../../_ --photos photos/$1 >/dev/null || echo "$2 $3 did not build"' "$O" "$K"; echo "In $O/s. A picture: bash slot.sh node grid.js out.jpg $O/s navy,brick,forest,teal,plum,rose,sun,charcoal classic,clean,bold,warm,photo"

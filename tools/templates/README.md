@@ -25,6 +25,7 @@ On top of chat 1's format:
 | Field | |
 |---|---|
 | `"colors": { "main", "second" }` | the owner's two colors. Everything else is worked out from them and stays readable |
+| `"colors": "navy"` | or one of the eight ready-made sets in `engine/colors.json`: navy, brick, forest, teal, plum, rose, sun, charcoal |
 | `"styles": { "bold": { "colors": … } }` | a change for one style only |
 | `"motif"` | another pattern than the trade's own, a name from `engine/motifs.mjs` |
 | `"gift"`, `"jobs"` | links to gift cards and jobs, shown at the bottom |

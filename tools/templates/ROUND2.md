@@ -7,3 +7,10 @@ You still own ONE folder: engine/styles/<yours>/. Work in your own scratch folde
    Ask of each: does this look worth $700 or more to this owner? Hours, prices and phone in five seconds? Empty holes, cropped heads, a headline breaking badly, two loud things side by side, a color pair that looks like Christmas?
 4. Fix the worst first. Keep the style's idea; make it more itself, not more average.
 Limits: style.css under 20 kB. No git. Final message, 8 lines at most: what you fixed, the last line of each check part, what's still weak, base or words fixes wanted (exact).
+
+# Added: real businesses use your style now
+Sean said yes to redoing 80 real front pages in these five styles. So each style also has to look great with:
+- **The business's own logo**: `"logo": { "file": "logo", "plate": 0 }`. plate 0 = a cut-out with a see-through background, plate 1 = a rectangle with its own background. Logos come wide, square, round, dark or light, busy or plain. Real examples: tools/fronts/art/*/logo.webp (look at 8 different ones on your colors). A dark cut-out on a dark field needs a light plate behind it. The name in words stays, big; the logo is there too and never distorted, never tiny (44px high at least). `h.name()` gives the logo as `<img class="logo">` when there is one.
+- **Six quick buttons**: the `do` section with `"do": ["services", "directions", "hours", "text", "photos", "about"]` and `"parts": ["do", …]` first on the home page. Two or three columns on a phone, one row on a computer, each at least 64px high, icon and word, clearly this style's.
+- **A small moving piece**, a third of the first phone screen at most, never pushing a button off.
+To try a logo: copy photos/<kind> to your scratch folder, add logo.webp to it, and build with --photos that folder.
