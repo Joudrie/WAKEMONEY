@@ -176,6 +176,13 @@ for b in B:
     b.update(tier=t,tier_why=wy); b['site_score'],b['site_state'],b['site_note']=site(b)
 # ---- 5. a second look: some have a working site at another address, and some only looked broken to a robot
 FM=re.compile(r'gmail|yahoo|hotmail|aol|comcast|verizon|outlook|icloud|msn|live\.com|att\.net|gmal|me\.com|rcn|sbcglobal|ymail|mac\.com|earthlink')
+def mail(b):
+    """The first address that is plainly the business's. A Gmail or Yahoo one with nothing of the business's name in it is somebody's own, and the list is public."""
+    n=re.sub(r"['’`]",'',b['name'].lower()); w=[x[:5] for x in re.findall(r'[a-z]{3,}',n) if x not in('the','and','inc','llc')]; ini=''.join(x[0] for x in re.findall(r'[a-z0-9]+',n))[:3]
+    for e in b['emails']:
+        l,_,d=e.partition('@'); l=re.sub(r'[^a-z]','',l.lower())
+        if d and (not FM.search(d.lower()) or any(x in l for x in w) or len(ini)>2 and ini in l): return e
+    return ''
 def cands(b):
     w=re.sub(r"['’`]",'',b['name'].lower()).replace('&',' and '); w=re.sub(r'\b(inc|llc|llp|pc|corp|co|ltd|dmd|dds|md)\b\.?',' ',w); w=re.sub(r'[^a-z0-9 ]',' ',w).split()
     nw=[x for x in w if x not in('of','at','in',*LOWS,ST.lower(),'the')]; s=[]
@@ -276,7 +283,7 @@ O=[];FA=[]
 for i,b in enumerate(B):
     s,k,t=b['site_score'],b['site_state'],b['tier']
     col='RED' if t=='D' else 'CHECK' if k=='check' else ('YELLOW' if (s or 0)<60 else 'RED') if t=='C' else 'GREEN' if s<=45 else 'YELLOW' if s<75 else 'RED'
-    O.append(dict(n=b['name'],c=col,r=t,t=nice(b['cat']),w='; '.join(x for x in [b['site_note'],b['tier_why'] if t in 'CD' else ''] if x),a=b['addr'],k='Not yet',p=fp(f1(b['phones'])),e=f1(b['emails']),u=f1(b['sites'])))
+    O.append(dict(n=b['name'],c=col,r=t,t=nice(b['cat']),w='; '.join(x for x in [b['site_note'],b['tier_why'] if t in 'CD' else ''] if x),a=b['addr'],k='Not yet',p=fp(f1(b['phones'])),e=mail(b),u=f1(b['sites'])))
     if len(LOWS)>1 and b.get('ct'): O[-1]['ct']=b['ct']
     O[-1]['i'],O[-1]['q']=kind(O[-1]),prob(O[-1]['w'])
     o={}; rows=[r for n in {re.sub(r'\W+',' ',b['name'].upper()).strip()} for r in LN.get(n,[])] or [r for L in LN.values() for r in L if nk(r['BorrowerName'])==b['key'] and any(r['NAICSCode'] in x for x in b['notes'])]
