@@ -15,17 +15,23 @@ export default (el, _, t) => {
   const start = R.filter(r => r.defaultChecked);
   const old = mem.get(); if (old) { let any = 0; F.forEach(x => { if (old[key(x)]) { x.value = old[key(x)]; any = 1; } }); if (any) R.forEach(r => { if (old[key(r)] == r.value) r.checked = true; }); if (box) box.checked = !!old.photos; again.hidden = !any; }
   carry(kinds);
+  // never behind the bar at the bottom of a phone
+  const reveal = e => { const bar = $$('.dock.on,.tbar.on').find(x => x.getClientRects().length), b = e.getBoundingClientRect(), end = bar ? bar.getBoundingClientRect().top : innerHeight; if (b.height && (b.bottom > end - 8 || b.top < 0)) scrollBy({ top: b.top < 0 ? b.top - 90 : Math.min(b.bottom - end + 20, b.top - 90), behavior: t.still ? 'instant' : 'smooth' }); };
+  // an answer that needs something else first: the words for it, right under it
+  const H = $$('.q-then [data-if]', f), then = show => H.forEach(e => { const on = e.closest('fieldset').querySelector('input:checked')?.value == e.dataset.if; if (e.hidden == !on) return; e.hidden = !on; if (on && show) reveal(e); }); if (H.length) { f.addEventListener('change', () => then(1)); then(); }
   // something they don't take: say so and stop, there's nothing left to fill in or send
-  const stop = () => { const r = what(), off = !!r?.hasAttribute('data-no'), was = off ? r.value : ''; if (no.dataset.was === was) return; no.dataset.was = was; no.textContent = ''; if (off) { const b = document.createElement('b'); b.textContent = no.dataset.sorry; no.append(b, r.dataset.no || no.dataset.say); } for (const c of f.children) if (c != kinds && c != again) c.hidden = off; };
+  const stop = () => { const r = what(), off = !!r?.hasAttribute('data-no'), was = off ? r.value : ''; if (no.dataset.was === was) return; no.dataset.was = was; no.textContent = ''; if (off) { const b = document.createElement('b'); b.textContent = no.dataset.sorry; no.append(b, r.dataset.no || no.dataset.say); } for (const c of f.children) if (c != kinds && c != again) c.hidden = off; if (off) reveal(no); };
   if (no) { f.addEventListener('change', stop); stop(); }
   const save = () => mem.set({ ...Object.fromEntries(F.map(x => [key(x), x.value.trim()])), ...Object.fromEntries(R.filter(r => r.checked).map(r => [key(r), r.value])), photos: box?.checked });
   // said right away, before anything is sent
   const D = $$('[data-notice]', f), late = x => soon(t.site, x.value, +x.dataset.notice), soonAt = x => $('.q-soon', x.closest('p')); D.forEach(x => { x.min = add(now().iso, +x.dataset.notice); x.addEventListener('change', () => { soonAt(x).textContent = late(x); }); });
+  // a town they don't usually go to: said kindly, and it can still be sent
+  const flat = s => s.toLowerCase().replace(/[^a-z ]/g, ' ').replace(/\b(ma|mass|massachusetts)\b/g, '').replace(/ +/g, ' ').trim(); $$('[data-towns]', f).forEach(x => { const say = $('.q-far', x.closest('p')), see = () => { const v = flat(x.value); say.textContent = v && !x.dataset.towns.split('|').some(t => flat(t) && v.includes(flat(t))) ? x.dataset.far : ''; }; x.addEventListener('change', see); x.addEventListener('input', () => { if (say.textContent) see(); }); });
   const missing = () => {
     const l = D.find(x => x.value && late(x)); if (l) { soonAt(l).textContent = ''; return [l.closest('p'), late(l)]; }
     const x = Q.find(x => x.matches('.field')) || Q[0], n = one('name'), r = one('reach'), m = one('note');
     if (kinds && !what()) return [kinds, 'Pick one first.']; if (x && !val(x)) return [x.matches('fieldset') ? x : x.closest('p'), 'Fill this in first.'];
-    if (n.getClientRects().length && !n.value.trim()) return [n.closest('p'), 'What’s your name?']; if (r && !real(r.value)) return [r.closest('p'), 'Put in your phone number with the area code, or your email.']; const ph = one('phone'); if (ph?.value.trim() && !realPhone(ph.value)) return [ph.closest('p'), 'Put in the whole phone number, with the area code.'];
+    const w = Q.find(x => x.dataset.town != null && !val(x)); if (w) return [w.closest('p'), 'Put in your town.']; if (n.getClientRects().length && !n.value.trim()) return [n.closest('p'), 'What’s your name?']; const want = f.dataset.need; if (r && !(want == 'phone' ? realPhone : want == 'email' ? realMail : real)(r.value)) return [r.closest('p'), want == 'phone' ? 'Put in your phone number, with the area code.' : want == 'email' ? 'Put in your email address.' : 'Put in your phone number with the area code, or your email.']; const ph = one('phone'); if (ph?.value.trim() && !realPhone(ph.value)) return [ph.closest('p'), 'Put in the whole phone number, with the area code.'];
     return first && !kinds && m && !m.value.trim() ? [m.closest('p'), 'Say what it’s about.'] : null;
   };
   const { draw } = finish(f, t, { words: () => words(v()), subject: () => first ? [v().what || 'A question', v().name].filter(Boolean).join(', ') : `Asking for a price${v().name ? ', ' + v().name : ''}`, photos: () => box?.checked, sent: () => { if (again) again.hidden = true; }, missing });

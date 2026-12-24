@@ -1,6 +1,7 @@
-/* Before and after: the line sits at --at, the shape comes from the photo */
+/* Before and after: the line sits at --at. The shape is the photo's own, never cut: as wide as there's room for, never higher than the screen, in the middle */
 .bas{display:grid;gap:28px}
-.ba-box{--at:50%;position:relative;overflow:hidden;aspect-ratio:var(--r,4/3);max-height:86svh;border-radius:var(--rad);background:var(--tint);touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.ba.ba{box-sizing:border-box;width:min(100%,86svh*var(--r,1.33));margin-inline:auto}
+.ba-box{--at:50%;position:relative;overflow:hidden;aspect-ratio:var(--r,4/3);border-radius:var(--rad);background:var(--tint);touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
 .ba-box img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .ba-before{clip-path:inset(0 calc(100% - var(--at)) 0 0)}
 .ba-box input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
@@ -11,5 +12,5 @@
 .ba-tag.b{left:auto;right:0}
 .no-before .ba-tag:not(.b),.no-after .ba-tag.b{opacity:0}
 .ba figcaption{padding-top:10px}
-@media (min-width:900px){.bas:not(.n1){grid-template-columns:1fr 1fr}.bas.n1 .ba-box{aspect-ratio:16/9}}
+@media (min-width:900px){.bas:not(.n1){grid-template-columns:1fr 1fr;align-items:start}}
 @media (scripting:none){.ba-box{aspect-ratio:auto;max-height:none;display:grid;gap:4px}.ba-box img{position:static;height:auto;clip-path:none}.ba-before{order:-1}.ba-line,.ba-tag,.ba-box input{display:none}}

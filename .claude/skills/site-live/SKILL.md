@@ -12,6 +12,8 @@ Sean has never done this and it's Sean's biggest worry. So:
 - **Sean says "done": run `next`.** It checks, then prints the next step. "Not yet" means tell Sean what's wrong and that one step again.
 - **"Not there yet" is normal.** Tell Sean there's nothing to do, and look again yourself in 20 minutes (`send_later`). www is up and only the plain address is missing? Then it's live. The closing lines go out, and the program keeps an eye on the other one for two days.
 - **"I couldn't look" is not a yes.** Never turn it into "it's fine" or "it's gone". Try again in a few minutes, or ask Sean to open it on the phone.
+- **"This chat can't open websites":** the internet is closed in this environment. Pass on what the program prints. Sean looks on the phone, and only Sean's own "I see it" goes back: `next "I see it"`. It gets written down as seen by Sean. Is it about their email? Then nothing goes on here. Sean starts a new chat with the environment Museum. Don't look for a way around.
+- **A picture of the new row comes before you go on.** The public lists show the old answer for an hour, so a typo comes out when Sean is gone. Type what the picture says, letter by letter, not what it should say: `next "www saugus-garage-4821.pages.dev"`. Hold it against the row you gave. Can't read a letter? Ask for a closer picture. Never copy the row out of the step.
 - **After it's live, look twice more:** an hour later and the next day (`send_later`, then `next`). The internet can remember an email row that's already gone, so right away proves little. From here Claude can't ask the company itself: only public lists answer. The program says which of the two it was.
 - **A picture from Sean:** find the button on it and say where it is. If the screen really is different, fix the words in `engine/live-where.mjs` too.
 
@@ -48,6 +50,7 @@ No folder yet, only a web address? From WAKEMONEY: `node tools/maker/engine/live
 | "they don't have an address" | | `buy`. Bought? Put it in site.json, build, check, and `up` first. Then `up live` |
 | "they lost the login" | | `lost` |
 | "where are we with Tony's?" | | `status`, then `next --again` |
+| "can this chat open websites?" | | `status`. It says so if it can't |
 | "put it on a practice link" | it's built and checked | `up` |
 | "they said good to go" | you have the owner's words and the day | `up live --ok "<their words>, by text, Dec 24"`. They have email on that address? Add `--opens "<what they type or tap to open it>"`, in their words. Nothing starts without it |
 | "somebody else does it" | who | the same, plus `--by "their old web person"` |

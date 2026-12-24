@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # Turns the owner's pictures (photos/in) into website pictures (photos/*.webp) and tells the truth about each one.
 HELP = """Run it inside the customer's folder.
-  photo.py                      every picture in photos/in -> photos/*.webp, a table, and shots/photos.jpg (three across, how each one comes out)
+  photo.py                      every picture in photos/in -> photos/*.webp, a table, shots/photos.jpg (how each one comes out, and turned left and right
+                                where the file doesn't say which way is up) and photos/look.txt, a line per photo for you to fill in after looking
   photo.py look <name> [...]    one picture big with a percent grid -> shots/photo.jpg. With choices behind it: only tries them
                                 (to read a menu: look menu crop 0,0,100,50)
   photo.py set <name> [...]     do it again from the original with these choices. Kept in photos/edits.json
@@ -28,8 +29,9 @@ except ImportError:
     sys.exit('This needs Pillow: pip install Pillow')
 Image.MAX_IMAGE_PIXELS = 400_000_000
 BIG, Q = 1600, 82  # build.mjs makes the smaller sizes itself
+SOFT, HEAVY = 900, 300_000  # a soft or hazy photo is saved this small, so it can't fill a screen. And no picture is heavier than this many bytes
 PIC, HEIC = {'.jpg', '.jpeg', '.jfif', '.png', '.webp', '.gif', '.bmp', '.tif', '.tiff', '.avif', '.mpo'}, {'.heic', '.heif', '.hif'}
-IN, OUT, EDITS = 'photos/in', 'photos', 'photos/edits.json'
+IN, OUT, EDITS, LOOK = 'photos/in', 'photos', 'photos/edits.json', 'photos/look.txt'
 HEIF = os.path.expanduser('~/.cache/photo-heic')
 KEYS = ['turn', 'straighten', 'corners', 'wide', 'crop', 'blur', 'bright', 'clean', 'warm', 'bw', 'asis', 'cut', 'whole']
 SQ = [i * i for i in range(256)]
@@ -161,6 +163,26 @@ def writing(im):  # how clean the page around the text is, how much text, how fa
             elif r >= 5 or c >= 100: mess += 1
         N = nx * ny; best = max(best, (text / (text + mess + .01 * N) if text / N > .06 else 0, text / N, len(rows) / ny, across / (down + 1)))
     return best
+def written(im):  # how many lines of writing stand under each other, all about as high. A menu has 20 and up, bricks and a woven chair 6 at most
+    g = fit(im.convert('L'), 900); best = 0
+    if grain(g) > 2: g = g.filter(ImageFilter.MedianFilter(3)).filter(ImageFilter.GaussianBlur(.9))
+    for q in (g, ImageChops.invert(g)):
+        x = q
+        for op in (ImageChops.lighter, ImageChops.darker):
+            for o in ((1, 0), (2, 0), (4, 0), (0, 1), (0, 2), (0, 4)): x = op(x, ImageChops.offset(x, *o))
+        ink = ImageChops.subtract(ImageChops.offset(x, -7, -7), q).point(lambda v: 255 if v > 28 else 0)
+        for a in (-6, -4, -2, 0, 2, 4, 6, 88, 90, 92):
+            t = ink.rotate(a, Image.NEAREST, expand=a > 80); h = t.height; n = max(4, t.width // 120); S = t.resize((n, h), Image.BOX).tobytes(); out = []
+            for i in range(n):
+                P = S[i::n]; runs = []; y = 0
+                while y < h:
+                    z = y
+                    while z < h and (P[z] > 10) == (P[y] > 10): z += 1
+                    runs.append((P[y] > 10, y, z)); y = z
+                L = [(b, c) for (_, a0, a1), (k, b, c), (_, c0, c1) in zip(runs, runs[1:], runs[2:]) if k and 4 <= c - b <= 26 and a1 - a0 >= 3 and c1 - c0 >= 3]
+                m = sorted(c - b for b, c in L)[len(L) // 2] if len(L) > 5 else 0; L = [l for l in L if m * .6 <= l[1] - l[0] <= m * 1.5]; out.append(sum(b[0] - a[0] < m * 4.5 for a, b in zip(L, L[1:])))
+            best = max(best, sum(sorted(out)[-max(2, n // 2):]) / max(2, n // 2))
+    return best
 def shift_blur(g): return ImageChops.difference(g, g.filter(ImageFilter.GaussianBlur(5)))
 
 def lines(im):  # how strongly things line up level and upright, and at what angle
@@ -222,6 +244,16 @@ def inside(im):  # the photo inside a screenshot, as a crop in percent
         return best[1], best[1] + best[0] + 1
     y0, y1 = band(h, lambda y: sum(v > 100 for v in full[y * w:(y + 1) * w]) > w * .45)
     if (y1 - y0) < h * .14: return
+    H = [0] * 256
+    for y in range(h):
+        if not y0 <= y < y1:
+            for v in b[y * w:(y + 1) * w]: H[v] += 1
+    pal = g.getpalette(); of = lambda k: pal[k * 3:k * 3 + 3]; k0 = max(range(256), key=lambda k: H[k]); same_ = {k for k in range(len(pal) // 3) if sum(abs(p - q) for p, q in zip(of(k), of(k0))) < 8}
+    page = lambda y: sum(v in same_ for v in b[y * w:(y + 1) * w]) > w * .5  # the edges are where the page's own color starts: a line of likes under the photo isn't part of it, a flat sky is
+    if H[k0]:
+        while y0 > 0 and not page(y0 - 1) and y0 > h * .05: y0 -= 1
+        while y1 < h and not page(y1): y1 += 1
+        for _ in range(10): y0 += page(y0); y1 -= page(y1 - 1)
     x0, x1 = band(w, lambda x: sum(full[y * w + x] > 100 for y in range(y0, y1)) > (y1 - y0) * .35)
     if (x1 - x0) < w * .4 or (y1 - y0) * (x1 - x0) > .97 * w * h: return
     r = [(x0 + .6) / w if x0 > 1 else 0, (y0 + .8) / h, (x1 - .6) / w if x1 < w - 1 else 1, (y1 - .8) / h]
@@ -248,6 +280,10 @@ def washed(im):  # how much of it is burned out to white, in the whole picture a
     s = fit(im.convert('RGB'), 400); hi = ImageChops.lighter(ImageChops.lighter(*s.split()[:2]), s.getchannel(2)).point(lambda v: 255 if v > 251 else 0); m = ImageChops.darker(hi, s.convert('L').point(lambda v: 255 if v > 224 else 0)); w, h = s.size
     return ImageStat.Stat(m).mean[0] / 255, ImageStat.Stat(m.crop((w // 4, h // 4, w - w // 4, h - h // 4))).mean[0] / 255
 
+def hazy(im):  # a veil over everything (into the sun, a dirty lens, behind glass, fog): nowhere really dark, in any color. A gray wall is like that by itself
+    s = fit(im.convert('RGB'), 400); a, b, c = s.split(); d = ImageChops.darker(ImageChops.darker(a, b), c).filter(ImageFilter.MinFilter(15))
+    return median(s.convert('L'), .01) >= .13 and median(d, .25) >= .145 and median(s.convert('HSV').getchannel('S'), .9) > .25
+
 def one_color(im):  # how much of it is the same color as the background
     s = im.convert('RGB').resize((80, 80), Image.NEAREST); q = s.quantize(24, dither=0); h = q.histogram(); k = max(range(24), key=lambda i: h[i]) * 3
     d = ImageChops.difference(s, Image.new('RGB', s.size, tuple(q.getpalette()[k:k + 3]))).split(); return sum(ImageChops.lighter(ImageChops.lighter(d[0], d[1]), d[2]).histogram()[:13]) / 6400
@@ -263,7 +299,7 @@ def kind(im, info, crop):  # photo, shot (screenshot), paper, or art (a logo, a 
     if not info['camera'] and not crop:
         if info['shot'] or (H / W > 1.9 or H / W > 1.7 and W in (640, 720, 750, 828, 1080, 1125, 1170, 1179, 1206, 1242, 1260, 1284, 1290, 1320, 1440)) and (f > .65 or f > .3 and (png or bar(im))) or H / W > 1.7 and over(im): return 'shot'
     plain = 0 if info['camera'] else one_color(im); art = plain > .5 or not info['camera'] and f > .65 and sum(shift(im.convert('L'), 1, 0).histogram()[40:]) > .025 * w * h
-    if (share > .38 and (text > .2 or rows > .74 or not art) or not art and share > .3 and text > .165) and pale(im) > .5 or info['grain'] > 2 and share > .25 and rows > .74 and pale(im) > .95: return 'paper'
+    if (share > .38 and (text > .2 or rows > .74 or not art) or not art and share > .3 and text > .165) and pale(im) > .6 and written(im) > 8 or info['grain'] > 2 and share > .25 and rows > .74 and pale(im) > .95 and written(im) > 8: return 'paper'
     if art: return 'art'
     return 'shot' if png and not info['camera'] and not crop and W > H and W >= 1000 and f > .5 and text > .05 else 'photo'
 
@@ -462,6 +498,7 @@ def make(path, e, logo=0, key=''):
     W, H = info['size']; r['tall'] = what == 'photo' and not info['camera'] and not c and not e.get('corners') and (2 if H / W > 1.95 else H * 9 == W * 16 and W in (720, 1080))
     r['finger'] = what == 'photo' and not c and finger(rgb)
     r['inside'] = inside(full) if what == 'shot' and (bar(rgb) or not over(rgb)) else None
+    r['hazy'] = what == 'photo' and hazy(rgb); r['doubt'] = 'turn' not in e and what == 'photo' and (not info['marked'] or bool(r['side']))
     r['sig'] = list(rgb.convert('L').resize((24, 24), Image.BOX).tobytes())
     rough, color = specks(rgb) if what == 'photo' else (0, 0); r['grainy'] = color > 3; r['held'] = 0
     if r['grainy'] or rough > 1: r['held'] = not any(k in e for k in ('asis', 'bright', 'clean')) and light(fit(rgb, 200), e)[1]['push'] > 1.35
@@ -478,23 +515,32 @@ def make(path, e, logo=0, key=''):
     r['note'] = note
     return im, before, r
 
-def save(im, path, q=Q):
+def save(im, path, q=Q, r=None):
+    if r and r.get('small'): im = fit(im, SOFT)
     out = Image.new(im.mode, im.size); out.paste(im); tmp = path + '.tmp'  # a new picture: no location, camera or date can come along
-    out.save(tmp, 'WEBP', quality=q, method=4); os.replace(tmp, path)
+    while 1:  # grass and fur are heavy: a little less quality first, then a little smaller
+        out.save(tmp, 'WEBP', quality=q, method=4)
+        if os.path.getsize(tmp) <= HEAVY or max(out.size) < 500: break
+        if q > 66: q -= 8
+        else: out = fit(out, round(max(out.size) * .9))
+    os.replace(tmp, path); return out
 
 def judge(r):
     w, h = r['size']; info = r['info']; W = r['warn']; n = max(w, h); px = math.sqrt(w * h) * min(1, r['use'] / n); s = r['sharp']; k = r['kind']
     r['good'] = 'big' if px >= 740 else 'small only' if px >= 330 else 'don’t use'
+    soft = s is not None and s < .095 and k == 'photo'; r['small'] = (soft or r['hazy']) and not r.get('yes')
+    if r['small'] and r['good'] == 'big': r['good'] = 'small only'
     if k == 'shot':
         r['good'] = 'don’t use'; c = r['inside']
-        W.append('looks like a screenshot' + (': the photo in it is  crop ' + ','.join(f'{v:g}' for v in c) + '  (better: ask for the photo itself)' if c else ': ask for the photo itself'))
+        W.append('looks like a screenshot' + (': the photo in it is  crop ' + ','.join(f'{v:g}' for v in c) + '  (look at its edges, a sign cut in half has to go too. Better: ask for the photo itself)' if c else ': ask for the photo itself'))
     if k == 'paper' and info['pdf']: r['good'] = 'don’t use'; W.append('a page to read: type it in, don’t show it')
     elif k == 'paper': W.append('look: could be paper. If it’s a menu or a list, type it in')
     if k == 'art': W.append('looks like a logo or a drawing, not a photo: try  logo')
     if math.sqrt(w * h) < 330: W.append('tiny: ask for the original')
     elif math.sqrt(w * h) < 740 and k == 'photo': W.append('small file: ask for the original')
     if s is None and k in ('photo', 'paper') and not info['pdf']: r['good'] = 'don’t use'; W.append('nothing sharp in it, blurry or blank: ask for another one')
-    if s is not None and s < .095 and k in ('photo', 'paper'): W.append('focus is on the background' if r['back'] else 'blurry' if r['good'] == 'don’t use' or s < .075 and r['good'] != 'big' else 'a little soft')
+    if s is not None and s < .095 and k in ('photo', 'paper'): W.append('focus is on the background' if r['back'] else 'blurry' if r['good'] == 'don’t use' or s < .075 else 'a little soft')
+    if r['hazy']: W.append('looks hazy, like through a dirty window')
     if r['dark']:
         W.append('very dark' + (', grainy when made lighter' if r['light'] < 9 else ''))
         if r['light'] < 9 and r['good'] == 'big': r['good'] = 'small only'
@@ -511,10 +557,10 @@ def judge(r):
     return r
 
 def job(a):
-    root, src, page, name, e = a; os.chdir(root)
+    root, src, page, name, e, yes = a; os.chdir(root)
     try:
-        im, before, r = make(src, e, 0, page); judge(r); os.makedirs(OUT, exist_ok=True); save(im, f'{OUT}/{name}.webp', 90 if r['kind'] in ('art', 'shot') else Q)
-        r.update(name=name, out=im.size, thumbs=[fit(before, 200), fit(im, 640)]); return r
+        im, before, r = make(src, e, 0, page); r['yes'] = yes; judge(r); os.makedirs(OUT, exist_ok=True); im = save(im, f'{OUT}/{name}.webp', 90 if r['kind'] in ('art', 'shot') else Q, r)
+        r.update(name=name, out=im.size, thumbs=[fit(before, 200), fit(im, 800)]); return r
     except Exception as x: return dict(name=name, bad=str(x) or type(x).__name__)
 
 # ---------- all of them
@@ -584,38 +630,90 @@ def onto(im, tile=10, dark='#cfcfcf'):  # see-through shows as a checkerboard
         for x in range(y // tile % 2 * tile, im.width, 2 * tile): d.rectangle((x, y, x + tile - 1, y + tile - 1), fill=dark)
     b.paste(im, (0, 0), im); return b
 
-def sheet(R):  # how each one comes out, 600 wide, three across, with a small one of how it came in under it. Nine on one picture
-    os.makedirs('shots', exist_ok=True); files = []
+def wrap(d, text, f, width, most=9):  # words -> lines that fit
+    out, line = [], ''
+    for w in text.split():
+        if line and d.textlength(f'{line} {w}', font=f) > width: out.append(line); line = w
+        else: line = f'{line} {w}'.strip()
+    out += [line] if line else []; return out if len(out) <= most else out[:most - 1] + [out[most - 1] + ' …']
+
+def sheet(R, said=()):  # four on one picture: big, with its name. Next to it the same one turned left and right wherever nothing says which way is up
+    os.makedirs('shots', exist_ok=True); files = []; pw, ph, tw, cw = 560, 680, 200, 800; f1, f2, f3 = font(30), font(19), font(17)
     for f in os.listdir('shots'):
         if re.fullmatch(r'photos(-\d+)?\.jpg', f): os.remove('shots/' + f)
-    for n in range(0, len(R), 9):
-        A = R[n:n + 9]; cols = min(3, len(A)); pw, cw, bw, bh = 600, 616, 150, 112; rows = [A[i:i + cols] for i in range(0, len(A), cols)]; T = {}
-        for r in A: t = r['thumbs'][1].copy(); t = t.resize((round(t.width * min(pw / t.width, 600 / t.height)), round(t.height * min(pw / t.width, 600 / t.height))), Image.LANCZOS); T[id(r)] = onto(t)
-        H = [max(T[id(r)].height for r in L) for L in rows]; S = Image.new('RGB', (cols * cw, sum(H) + len(rows) * (bh + 22)), '#f3f3f3'); d = ImageDraw.Draw(S); f1, f2 = font(24), font(19); y = 0
+    for n in range(0, len(R), 4):
+        A = R[n:n + 4]; cells_ = []
+        for r in A:
+            t = r['thumbs'][1]; k = min(pw / t.width, ph / t.height); t = onto(t.resize((round(t.width * k), round(t.height * k)), Image.LANCZOS)); S = Image.new('RGB', (cw - 10, 1100), 'white'); d = ImageDraw.Draw(S)
+            d.text((12, 8), r['name'], fill='#111', font=f1); S.paste(t, (12, 50)); x, y = pw + 24, 50
+            if r['doubt']:
+                d.rectangle((x - 4, y - 2, x + tw + 4, y + 50), fill='#c01818'); d.text((x + 4, y + 2), 'WHICH WAY IS UP?', fill='white', font=f2); d.text((x + 4, y + 25), 'the file doesn’t say', fill='white', font=f3); y += 58
+                for word, how, turn in (('turned left', '-90', Image.ROTATE_90), ('turned right', '90', Image.ROTATE_270)): q = t.transpose(turn); q.thumbnail((tw, tw)); S.paste(q, (x, y)); d.text((x, y + q.height + 3), f'{word}: turn {how}', fill='#333', font=f3); y += q.height + 34
+            q = r['thumbs'][0].copy(); q.thumbnail((120, 90)); S.paste(onto(q), (x, y)); d.text((x, y + q.height + 2), 'how it came in', fill='#777', font=f3); y = max(y + q.height + 26, 50 + t.height + 8)
+            d.text((12, y), {'big': 'good for: full width', 'small only': 'good for: small only'}.get(r['good'], r['good']), fill={'big': '#0a7a33', 'small only': '#a65f00'}.get(r['good'], '#c01818'), font=f2); y += 26
+            for line in wrap(d, '. '.join(r['warn']), f3, cw - 40, 3): d.text((12, y), line, fill='#444', font=f3); y += 22
+            cells_.append(S.crop((0, 0, cw - 10, y + 10)))
+        rows = [cells_[i:i + 2] for i in range(0, len(cells_), 2)]; H = [max(c.height for c in L) for L in rows]; W = cw * max(map(len, rows)) + 10; note = []
+        if said and n + 4 >= len(R): d = ImageDraw.Draw(Image.new('RGB', (9, 9))); note = [l for x in said for l in wrap(d, '“' + x + '”', f2, W - 40)]
+        S = Image.new('RGB', (W, sum(H) + 10 * len(H) + 10 + (len(note) * 25 + 44 if note else 0)), '#d9d9d9'); d = ImageDraw.Draw(S); y = 10
         for L, h in zip(rows, H):
-            for i, r in enumerate(L):
-                x = i * cw + 8; t = T[id(r)]; S.paste(t, (x, y + 6)); ty = y + t.height + 10; b = r['thumbs'][0].copy(); b.thumbnail((bw, bh)); S.paste(onto(b), (x, ty)); tx = x + bw + 12
-                d.text((tx, ty), r['name'], fill='#111', font=f1); d.text((tx, ty + 30), r['good'] + '   (small: how it came in)', fill={'big': '#0a7a33', 'small only': '#a65f00'}.get(r['good'], '#c01818'), font=f2); words_, line, k = '. '.join(r['warn']).split(), '', 0
-                for w in words_ + ['']:
-                    if w and d.textlength(f'{line} {w}', font=f2) < pw - bw - 14: line = f'{line} {w}'.strip(); continue
-                    if k < 2 and line: d.text((tx, ty + 56 + 24 * k), line if k < 1 or not w else line[:-1] + '…', fill='#555', font=f2)
-                    line = w; k += 1
-            y += h + bh + 22
-        p = 'shots/photos.jpg' if not n else f'shots/photos-{n // 9 + 1}.jpg'; S.save(p, quality=86); files.append(p)
+            for i, c in enumerate(L): S.paste(c, (10 + i * cw, y))
+            y += h + 10
+        if note: d.text((14, y), 'The answers about the photos. Which one is it?', fill='#c01818', font=f2)
+        for i, l in enumerate(note): d.text((14, y + 28 + i * 25), l, fill='#111', font=f2)
+        p = 'shots/photos.jpg' if not n else f'shots/photos-{n // 4 + 1}.jpg'; S.save(p, quality=86); files.append(p)
     return files
+
+# ---------- photos/look.txt: what only somebody who looks can say. engine/look.mjs reads it, and the build warns while a line that's used is empty
+def said(path='answers.txt'):  # what the answers say about the photos: "the gray one is Rex", "dont use the silver one", and the list under "pics:"
+    if not os.path.exists(path): return []
+    out = []; under = 0; PIC_ = r'\b(?:photos?|pics?|pictures?|headshots?|before (?:and|&|\+|n) after)\b'
+    for l in open(path, encoding='utf-8', errors='replace').read().splitlines():
+        t = l.strip(); item = re.match(r'[-•*]\s+', t); m = re.match(r'([^:]{2,40}):\s*(.*)$', t)
+        if not t: under = 0; continue
+        if re.match(r'(?:photo gallery|before and after|quote form|work photos)\s*:', t, re.I) or re.match(r'(?:from|to|subject|date)\s*:', t, re.I): continue
+        if item and under: out.append(t[item.end():]); continue
+        under = bool(re.search(PIC_, t, re.I) and t.endswith(':'))
+        if under: continue
+        for x in re.split(r'(?<=[.!?])\s+', t):
+            if len(x.split()) < 4 or re.match(r'don.?t want\s*:', t, re.I) or re.search(r'\d{3}\W{0,2}\d{4}', x): continue
+            if re.search(PIC_ + r'|\b(?:is|are|was|use|not|she\'?s|he\'?s|its|it\'?s) (?:in )?the (?:[\w-]+ ){0,3}ones?\b', x.replace('’', "'"), re.I) and not re.search(r'\bshow (?:prices|photos)\b|\bphotos? of (?:it|them) is (?:ok|fine)\b', x, re.I): out.append(x.strip())
+    return list(dict.fromkeys(out))[:14]
+
+def looks():  # photos/look.txt as it is now: name -> its four spots
+    if not os.path.exists(LOOK): return {}
+    L = {}
+    for l in open(LOOK, encoding='utf-8').read().splitlines():
+        if l.startswith('#') or ':' not in l: continue
+        n, x = l.split(':', 1); x = [v.strip() for v in x.split('|')]; L[n.strip()] = (x + [''] * 4)[:4]
+    return L
+
+def listing(R, was={}, all_=0):  # the lines it has stay as they are, new photos come under them, and what can be measured is filled in
+    old = looks(); L = {was.get(n, n): v for n, v in old.items()}; words_ = said()
+    for r in R:
+        v = L.get(r['name'], [''] * 4); why = [w for w, on in (('blurry', r['small'] and not r['hazy'] and (r['sharp'] or 0) < .075), ('soft', r['small'] and not r['hazy'] and (r['sharp'] or 0) >= .075), ('hazy', r['hazy']), ('washed out', r['wash']), ('a screenshot', r['kind'] == 'shot'), ('very dark', r['dark'] and r['good'] != 'big')) if on]
+        if not v[2] or v[2].startswith('no: '): v[2] = '' if r['good'] == 'big' else 'no: ' + (', '.join(why) or 'too small')
+        num = re.findall(r'\d{3,}', r.get('src', '')); v[3] = v[3] or ' / '.join(x for x in words_ if any(re.search(rf'(?<!\d){k}(?!\d)', x) for k in num)); L[r['name']] = v
+    if all_: L = {n: v for n, v in L.items() if n in {r['name'] for r in R}}
+    top = ['# Look at each photo big (shots/photos.jpg), then fill in what’s empty. The build warns while a photo on the site has an empty spot.',
+           '# name: what it shows | which way is up (what hangs, hangs down; water falls; letters read) | sharp enough for full width: yes, no (no = saved small. Change it to yes and run photo.py again if it’s wrong) | who or what it is, if the answers say (- = they don’t)']
+    if words_: top += ['# The answers about the photos. Put each one behind the photo it’s about:'] + ['# > ' + x for x in words_]
+    os.makedirs(OUT, exist_ok=True)
+    with open(LOOK, 'w', encoding='utf-8') as f: f.write('\n'.join(top + [f'{n}: ' + ' | '.join(v) for n, v in L.items()]) + '\n')
+    return [n for n, v in L.items() if not all(v[:3]) or words_ and not v[3]]
 
 def everything():
     t = time.time(); E = edits()
     with tempfile.TemporaryDirectory() as tmp:
         S, left = sources(tmp); P = plan(S, E)
         if not P and not left: print('Nothing in photos/in. Put the owner’s pictures there.'); return
-        jobs = [(os.getcwd(), p, k, n, e) for k, p, n, e in P if not e.get('logo')]
+        yes = {n for n, v in looks().items() if v[2].lower().startswith('yes')}; jobs = [(os.getcwd(), p, k, n, e, n in yes) for k, p, n, e in P if not e.get('logo')]
         with ProcessPoolExecutor(min(6, os.cpu_count() or 1, len(jobs) or 1)) as pool: R = list(pool.map(job, jobs))
         for r, j in zip(R, jobs): r['src'] = j[2]
         ok = [r for r in R if 'bad' not in r]; dupes(ok); table(ok)
         for k, p, n, e in P:
             if e.get('logo'): print(); logo(p, n, e)
-    files = sheet(ok) if ok else []
+    ask = said(); files = sheet(ok, ask) if ok else []; empty = listing(ok, all_=1) if ok else []
     for r in R:
         if 'bad' in r: print(f'{r["name"]}: NOT DONE, {r["bad"]}')
     for x in left: print(x)
@@ -623,9 +721,10 @@ def everything():
     for g in sorted(gone): print(f'{g}: has choices in {EDITS} but isn’t in {IN} any more')
     n = sum(r['info']['place'] for r in ok)
     print(f'\n{len(ok)} pictures in {time.time() - t:.0f} seconds.' + (f' {n} had a location in them: taken out of photos/, still in photos/in.' if n else ''))
-    loose = [r['name'] for r in ok if not r['info']['marked'] and r['kind'] == 'photo']
-    if loose: print('No mark for which way is up in ' + (', '.join(loose) if len(loose) < 13 else f'{len(loose)} of them') + '.')
+    loose = [r['name'] for r in ok if r['doubt']]
+    if loose: print('WHICH WAY IS UP? The file doesn’t say for ' + (', '.join(loose) if len(loose) < 13 else f'{len(loose)} of them') + '. What hangs has to hang down, water falls, letters read. If not: photo.py set <name> turn 90')
     if files: print(f'Now LOOK at {" and ".join(files)}. Sideways, faces of customers and kids, number plates and phone numbers are for you to spot. Then: photo.py set <name> …')
+    if empty: print(f'\nThen fill in {LOOK}, {len(empty)} lines have an empty spot:\n' + open(LOOK, encoding='utf-8').read().rstrip())
 
 # ---------- one by one
 def words(a, E0):  # the words behind set / look / logo, on top of what was already chosen
@@ -690,11 +789,11 @@ def one(cmd, name, a):
         e['from'] = key
         if 'also' in extra: e['also'] = 1; e.pop('was', None)
         elif new != name: e['was'] = [n for n in old.get('was', []) if n != new] + [name]
-        im, _, r = make(path, e, 0, key); judge(r); os.makedirs(OUT, exist_ok=True); save(im, f'{OUT}/{new}.webp', 90 if r['kind'] in ('art', 'shot') else Q)
+        im, _, r = make(path, e, 0, key); r['yes'] = looks().get(name, [''] * 3)[2].lower().startswith('yes'); judge(r); os.makedirs(OUT, exist_ok=True); im = save(im, f'{OUT}/{new}.webp', 90 if r['kind'] in ('art', 'shot') else Q, r)
         if 'also' not in extra and new != name:
             E.pop(name, None)
             if os.path.exists(f'{OUT}/{name}.webp'): os.remove(f'{OUT}/{name}.webp')
-        E[new] = e; keep(E); beside(grid(whole(path, e)[0], e), im, 'shots/photo.jpg'); r['name'] = new; table([r])
+        E[new] = e; keep(E); r.update(name=new, src=key); listing([r], {} if 'also' in extra else {name: new}); beside(grid(whole(path, e)[0], e), im, 'shots/photo.jpg'); r['name'] = new; table([r])
         num = lambda v: ','.join(f'{x:g}' for x in v) if isinstance(v, list) else str(v); say = lambda k: k if e[k] == 1 and k in ('bw', 'asis', 'clean', 'cut', 'whole') else f'{k} ' + (' + '.join(map(num, e[k])) if k in ('blur', 'corners') else num(e[k]))
         print(f'{OUT}/{new}.webp is {im.width}x{im.height}. Kept for next time: ' + (', '.join(say(k) for k in KEYS if k in e) or 'nothing') + '. LOOK at shots/photo.jpg')
 

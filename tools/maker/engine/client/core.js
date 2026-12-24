@@ -16,7 +16,8 @@ export const open = (at = now()) => {
   if (!site.hours || appt(ofDay(at)) || unsure(site, iso(at))) return null; const m = at.getHours() * 60 + at.getMinutes(), span = d => (hoursOn(d) || []).map(s => s.split('-').map(mins)).map(([a, b]) => [a, b <= a ? b + 1440 : b]);
   for (const [a, b] of span(plus(at, -1))) if (b > 1440 && m < b - 1440) return { on: true, until: clock(b, 1) };
   for (const [a, b] of span(at)) if (m >= a && m < b) return { on: true, until: clock(b, 1), soon: b - m <= 45 };
-  for (let i = 0; i < 8; i++) { if (unsure(site, iso(plus(at, i)))) break; for (const [a] of span(plus(at, i))) if (i || a > m) return { on: false, next: clock(a, 1), day: i == 0 ? 'today' : i == 1 ? 'tomorrow' : LONG[plus(at, i).getDay()], today: !i }; }
+  if (!ofDay(at)) return null;   // they never said what they do that day: nobody claims it's closed
+  for (let i = 0; i < 8; i++) { if (unsure(site, iso(plus(at, i))) || !ofDay(plus(at, i))) break; for (const [a] of span(plus(at, i))) if (i || a > m) return { on: false, next: clock(a, 1), day: i == 0 ? 'today' : i == 1 ? 'tomorrow' : LONG[plus(at, i).getDay()], today: !i }; }
   return { on: false };
 };
 // closed now, and a day that's by appointment comes before it opens again: { today: true } or { day: 'Saturday' }. null = no such day
@@ -26,11 +27,13 @@ export const dialog = (html, cls = '') => { const d = document.createElement('di
 import { send as post } from './send.js'; import { unsure } from './when.js';
 export const send = o => post(o, t);
 export const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-export const t = { $, $$, still, now, open, byAppt, toast, dialog, send, site, clock, mins, iso, hoursOn, plus, DAYS, LONG, esc };
+// a day nobody told us about
+export const askDay = (at = now()) => !!site.hours && !ofDay(at) && !open(at);
+export const t = { $, $$, still, now, open, byAppt, askDay, toast, dialog, send, site, clock, mins, iso, hoursOn, plus, DAYS, LONG, esc };
 
 { const b = $('.burger'), m = $('#pages'); if (b && m) { const set = v => { b.setAttribute('aria-expanded', v); if (v) m.style.setProperty('--by', Math.round(b.getBoundingClientRect().top) + 'px'); m.classList.toggle('open', v); document.documentElement.classList.toggle('menu-open', v); }; b.onclick = () => set(b.getAttribute('aria-expanded') != 'true'); addEventListener('keydown', e => { if (e.key == 'Escape' && m.classList.contains('open')) { set(false); b.focus(); } }); m.addEventListener('click', e => e.target.closest('a') && set(false)); matchMedia('(min-width: 900px)').addEventListener('change', () => set(false)); } }
 // the bar at the bottom of a phone shows whenever none of the first screen's own buttons is on the screen, whole
 { const b = $('.tbar'), h = $('.top'); if (b && h) new IntersectionObserver(([e]) => { const on = !e.isIntersecting; b.classList.toggle('on', on); b.inert = !on; }).observe(h); }
 { const k = $('.dock'), own = $$('.hero :is(.btn,.slab,.t-act)'), whole = new Map(), h = $('.top'), show = on => { k.classList.toggle('on', on); k.inert = !on; }; if (k && !own.length && document.body.classList.contains('page')) show(true); else if (k && (own.length || h)) { const io = new IntersectionObserver(L => { L.forEach(e => whole.set(e.target, e.intersectionRatio > .97)); show(![...whole.values()].some(Boolean)); }, { threshold: [0, .5, .98] }); (own.length ? own : [h]).forEach(e => io.observe(e)); } }
 // how tall the strip at the top is right now, so the first screen can leave room for it
-{ const n = $('.notice'), set = () => document.documentElement.style.setProperty('--strip', (n.offsetHeight || 0) + 'px'); if (n) { set(); new ResizeObserver(set).observe(n); } }
+{ const n = $('.notice'), set = () => document.documentElement.style.setProperty('--strip-h', (n.offsetHeight || 0) + 'px'); if (n) { set(); new ResizeObserver(set).observe(n); } }

@@ -6,7 +6,7 @@ Ask the owner: “Do you have a web address, like theirname.com, and can you sig
 - **You’ve never done this:** do the [practice run](#practice-run) first
 
 **You never have to know what’s next.** Claude gives you one step. You do it and write “done”. Claude looks if it worked, then gives you the next one. These pages are the same steps, to read ahead.
-**Where you tell Claude:** open Claude Code, start a chat, and pick **WAKEMONEY**. One chat for each owner. Lost it? Start a new one and ask “where are we with Tony’s?”
+**Where you tell Claude:** open Claude Code, start a chat, pick **WAKEMONEY**, and as the cloud environment the one that can open every website (yours is called **Museum**). One chat for each owner. Lost it? Start a new one and ask “where are we with Tony’s?”
 **Not sure about a button?** Send Claude a picture of the screen. A picture is always right, and guessing isn’t.
 
 The buttons are from each company’s own help pages, read December 24, 2026. Nobody has tapped them for real yet.
@@ -47,7 +47,7 @@ This is two-step login. From now on nobody gets in with only your password.
 5. Tap **Drag and drop your files**.
 6. Type the name Claude gave you.
 7. Drop in the file that ends in **break.zip**.
-8. Tap **Deploy site**. That’s their word for putting it online. You’ll see: a link that ends in .pages.dev.
+8. Tap **Deploy site**. You’ll see: a link that ends in .pages.dev.
 9. Tell Claude “done”. Is the name in the link different from Claude’s? Then send Claude the link. You’ll see: a second file that ends in **website-1.zip**.
 10. Open it in **Workers & Pages**, then tap **Create a new deployment**. A deployment is one upload.
 11. Tap **Production**. That’s the one everybody sees.
@@ -92,8 +92,6 @@ Your account holds 100 websites, so practice ones don’t stay.
 2. Tap **Settings**, then **General**.
 3. Tap **Delete project**, and confirm.
 4. Tell Claude “done”.
-
-For a real owner, the one new part in Cloudflare is adding their web address.
 
 **The best rehearsal:** buy the web address for your own website with Path 1 and Path 2. Nobody’s email is on it.
 
@@ -177,9 +175,9 @@ Their web address is like a sign. Today you turn it to the new website. One or t
 6. Tell Claude the line you see, letter by letter.
 
 ### At their company
-On your computer, open a private window: the three dots at the top right, then **New Incognito window**. The owner signs in there. Close it when you’re done, that signs them out. Say: “You type the password, I don’t need to see it. I’m only changing where your website goes. Your email stays how it is.”
+On your computer, open a private window: the three dots at the top right, then **New Incognito window**. The owner signs in there. Say: “You type the password, I don’t need to see it. I’m only changing where your website goes. Your email stays how it is.”
 
-**They only get in on their phone?** Use the phone’s browser, not the app. It wants a password they don’t know? They tap “forgot password” and make a new one. They tap, you read. Text them the .pages.dev address.
+**They only get in on their phone?** Use the phone’s browser, not the app. It wants a password they don’t know? First look for **Continue with Google**, and tap that if it’s how they get in. No? They tap “forgot password” and make a new one. They tap, you read. Text them the .pages.dev address.
 
 You’ll see a list of rows. Each one has a type, a name and a value.
 - **Take a picture of the whole list first.**
@@ -204,13 +202,13 @@ You’ll see a list of rows. Each one has a type, a name and a value.
 6. In **Value**, type the .pages.dev address Claude gave you, without https://.
 7. In **TTL**, pick the shortest.
 8. Tap **Save**. It may send the owner a code. They type it in.
-9. Tell Claude “done”. You’ll see: if it’s right.
+9. Tell Claude “done”, and send a picture of the new row. You’ll see: if it’s spelled right.
 10. **Claude didn’t send the forwarding? Go to 16.** Still under DNS, tap **Forwarding**.
 11. Tap **Add Forwarding**, the one for the domain.
 12. Pick **https://**, and type www.theirname.com.
 13. Pick **Permanent (301)**. No masking.
 14. Tap **Save**. You’ll see: the row with A and @ changes by itself and gets a lock. That’s right.
-15. Tell Claude “done”.
+15. Tell Claude “done”, and send a picture of it.
 16. Go back to the address. Switch on **Auto-renew**, then tap **Continue**. Say: “If this bill isn’t paid, your website and your email go off.”
 17. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
@@ -227,13 +225,13 @@ You’ll see a list of rows. Each one has a type, a name and a value.
 8. In **Value**, type the .pages.dev address Claude gave you, without https://.
 9. In **TTL**, pick the shortest.
 10. Tap **Save All Changes**.
-11. Tell Claude “done”. You’ll see: if it’s right. Namecheap says to give it 30 minutes.
+11. Tell Claude “done”, and send a picture of the new row. You’ll see: if it’s spelled right. Namecheap says to give it 30 minutes.
 12. **Claude didn’t send the forwarding? Go to 18.** Find the rows where the host is **@**. Take out the ones marked **A** or **URL Redirect**. Not MX, not TXT.
 13. Tap **Add New Record**, and pick **URL Redirect Record**.
 14. In **Host**, type @.
 15. In **Value**, type https://www.theirname.com.
 16. Pick **Permanent (301)**.
-17. Tap **Save All Changes**, and tell Claude “done”.
+17. Tap **Save All Changes**. Tell Claude “done”, and send a picture of it.
 18. In Domain List, see that auto-renew is on. Say: “If this bill isn’t paid, your website and your email go off.”
 19. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
@@ -242,8 +240,7 @@ Print it **with** the www. At Namecheap, https://theirname.com without www doesn
 *From: [www](https://www.namecheap.com/support/knowledgebase/article.aspx/9646/2237/how-to-create-a-cname-record-for-your-domain/), [forwarding](https://www.namecheap.com/support/knowledgebase/article.aspx/385/2237/how-to-set-up-a-url-redirect-for-a-domain/). We didn’t find their page on auto-renew.*
 
 ### Squarespace
-Google Domains moved here.
-1. In the private window, they sign in at account.squarespace.com.
+1. In the private window, they open squarespace.com/login. It came from Google Domains? They tap **Continue with Google**, and pick the Google account they had there.
 2. Open **Domains**, and tap their address.
 3. Tap **DNS**, then **DNS settings**. Take the picture.
 4. Is there a part called **Squarespace Defaults**? Tap its red trash can. There isn’t one? Skip this. **Never the trash can on the Google part: that’s their email.**
@@ -252,18 +249,18 @@ Google Domains moved here.
 7. In **Name**, type www.
 8. In **Data**, type the .pages.dev address Claude gave you, without https://.
 9. Tap **Save**.
-10. Tell Claude “done”. You’ll see: if it’s right.
+10. Tell Claude “done”, and send a picture of the new row. You’ll see: if it’s spelled right.
 11. **Claude didn’t send the forwarding? Go to 18.** Claude names old rows with @? Tap the red trash can next to those, and only those. Tell Claude “done”.
 12. Tap **Website**, and scroll down to **Domain Forwarding Rules**.
-13. Tap **Add rule**. The owner types their password again.
+13. Tap **Add rule**. Squarespace checks again that it’s them. The owner does that part.
 14. In **Subdomain**, type @.
 15. In **Website URL**, type www.theirname.com, without https://.
 16. Pick **Permanent Redirect (301)** and **Maintain paths**.
-17. Tap **Save**. It says “Unable to save this domain forwarding rule”? In DNS settings, take out the rows with @ that are type A or AAAA. Never MX or TXT. Then add the rule again. Tell Claude “done”.
+17. Tap **Save**. It says “Unable to save this domain forwarding rule”? In DNS settings, take out the rows with @ that are type A or AAAA. Never MX or TXT. Then add the rule again. Tell Claude “done”, and send a picture of it.
 18. On the address’s page, see that **Auto-renew** is on. Say: “If this bill isn’t paid, your website and your email go off.”
 19. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
-*From: [www](https://support.squarespace.com/hc/en-us/articles/215744668-Point-a-Squarespace-domain-to-another-site), [forwarding](https://support.squarespace.com/hc/en-us/articles/214767107-Forward-a-domain-to-another-URL), [the red trash cans](https://support.squarespace.com/hc/en-us/articles/360002101888), [the email part](https://support.squarespace.com/hc/en-us/articles/205812348).*
+*From: [signing in with Google](https://support.squarespace.com/hc/en-us/articles/17131164996365), [www](https://support.squarespace.com/hc/en-us/articles/215744668-Point-a-Squarespace-domain-to-another-site), [forwarding](https://support.squarespace.com/hc/en-us/articles/214767107-Forward-a-domain-to-another-URL), [the red trash cans](https://support.squarespace.com/hc/en-us/articles/360002101888), [the email part](https://support.squarespace.com/hc/en-us/articles/205812348).*
 
 ### Porkbun
 1. In the private window, they sign in at porkbun.com.
@@ -274,7 +271,7 @@ Google Domains moved here.
 6. In **Host**, type www.
 7. In **Answer**, type the .pages.dev address Claude gave you, without https://.
 8. Tap **Add**.
-9. Tell Claude “done”. You’ll see: if it’s right.
+9. Tell Claude “done”, and send a picture of the new row. You’ll see: if it’s spelled right.
 10. **Claude didn’t send the forwarding? Go to 18.** Go back to the list of addresses, and tap **Details**.
 11. Tap the pencil next to **URL Forwarding**.
 12. Leave **Hostname** empty.
@@ -282,7 +279,7 @@ Google Domains moved here.
 14. Tap **Toggle advanced settings**.
 15. Pick **301 Permanent**, and tick **Include the requested URI path**.
 16. Tap **Submit**. You’ll see: it’s under Current Forwards. A red message means an old row is in the way. Take that row out first.
-17. Tell Claude “done”.
+17. Tell Claude “done”, and send a picture of it.
 18. In the list of addresses, tap the round arrow under **Renew**. It says **Enable Auto Renew**? Tap it. Say: “If this bill isn’t paid, your website and your email go off.”
 19. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
@@ -297,7 +294,7 @@ Google Domains moved here.
 6. Tap **Edit** next to it. A message comes up. Tap **Got it**.
 7. In **Value**, type the .pages.dev address Claude gave you, without https://.
 8. Tap **Save**, then **Save Changes**. It says “Hostname already in use”? Stop, and send Claude a picture.
-9. Tell Claude “done”. You’ll see: if it’s right.
+9. Tell Claude “done”, and send a picture of the new row. You’ll see: if it’s spelled right.
 10. Open **Premium Subscriptions** and find the address. It has to show a date for the next payment. Say: “If this bill isn’t paid, your website and your email go off.”
 11. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
@@ -317,7 +314,7 @@ Google Domains moved here.
 6. In **Alias to**, type the .pages.dev address Claude gave you, without https://.
 7. In **TTL**, pick the smallest number.
 8. Tap **Add** or **Edit** to save it.
-9. Tell Claude “done”. You’ll see: if it’s right. They say up to two hours.
+9. Tell Claude “done”, and send a picture of the new row. You’ll see: if it’s spelled right. They say up to two hours.
 10. On the address’s page, see that auto-renew is on. Say: “If this bill isn’t paid, your website and your email go off.”
 11. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
@@ -330,7 +327,7 @@ Google Domains moved here.
 1. Tell Claude “somebody else does it”. You’ll see: a message with their real address in it.
 2. The owner sends it. Say: “Can you text this to whoever set up your old website? It’s only for the website. Your email stays how it is.”
 3. **They ask how?** Call them, and read them the steps for that company from this page. Only what’s in the message.
-4. They say it’s done? Tell Claude “done”. You’ll see: if it’s right.
+4. They say it’s done? They text you a picture of the row. Send it to Claude. You’ll see: if it’s spelled right.
 5. The owner asks the same person: “Does the address renew by itself, and whose card is it on?” It should be the owner’s own card, and in the owner’s name. If not, they ask to change that once it’s live.
 6. Tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
@@ -344,7 +341,7 @@ Google Domains moved here.
 5. They have email on that address? Test that first. Send them one, and ask: “Did you get my email?”
 6. Text the owner the link, with the www: “You’re live at www.theirname.com! Turn your wifi off and tap it.” You left already? Add: “The other half is due today.”
 7. You’re still there? **Only after they’ve seen it,** ask for the second half. It’s due today.
-8. Claude says their email is part of the old plan? Say: “Keep paying your old web company. Your email is with them.”
+8. Claude says their email is part of the old plan? Say: “Keep paying your old web company. Your email is with them. Use the address with the www. Without it you still get the old website, and I leave that alone because your email runs on it.” Then they change the link on Google and Facebook to the one with www.
 
 ## Path 3: they lost the login
 It can take days, so start the day they say yes. The new website waits on the practice link, and the old one stays up.
@@ -389,8 +386,8 @@ Say: “Your new website’s done. We’re only waiting on your login. Nothing b
 ### Back into Squarespace
 **They need:** only the web address. Squarespace may check who they are.
 **It takes:** minutes if the email turns up. If not, Squarespace doesn’t say.
-1. Open the sign in page at squarespace.com.
-2. Tap **Can’t log in?**
+1. Open squarespace.com/login. It came from Google Domains? Tap **Continue with Google** first.
+2. Still not in? Tap **Can’t log in?**
 3. Tap **Forgot the email address?**
 4. Type the web address, and tap **Send email**.
 5. Look in every inbox they have, and in spam. The one it lands in is the login.
@@ -427,10 +424,11 @@ Say: “Your new website’s done. We’re only waiting on your login. Nothing b
 **It takes:** minutes with the old email or phone. For the form, they don’t say.
 1. Open the sign in page at networksolutions.com.
 2. Tap **Forgot User ID?**
-3. Tap **Forgot Email? Search by domain**, and type the web address.
-4. Go back and tap **Forgot Password?** You’ll see: a text or an email.
-5. It goes to somebody else, like the nephew? Call them. They open it and set a new password for the owner. Nobody gets it? Open the [recovery form](https://www.networksolutions.com/my-account/account-recovery-new) and pick **Domain Owner**.
-6. They’re in. Change the email on the account to one they use.
+3. Tap **Forgot Email? Search by domain**, and type the web address. You’ll see: an email about the user ID.
+4. Nothing came? It went to whoever set it up, like the nephew. Call them and ask for the user ID.
+5. On the sign in page, type the user ID, tap **Next**, then **Forgot Password?** It asks for the user ID again. You’ll see: a text or an email.
+6. It goes to somebody else, like the nephew? Call them. They open it and set a new password for the owner. Nobody gets it? Open the [recovery form](https://www.networksolutions.com/my-account/account-recovery-new) and pick **Domain Owner**.
+7. They’re in. Change the email on the account to one they use.
 
 *From: [user ID and password](https://www.networksolutions.com/help/article/forgot-user-id-and-password), [what the form needs](https://www.networksolutions.com/help/article/ns-request-a-domain-registrant-email-update).*
 
@@ -445,10 +443,10 @@ Fix this before anything else.
 5. Send them a test email. It can take an hour. It comes? Stop there. The website can stay.
 6. It doesn’t come? Tell Claude “still no email”. You’ll see: the rest to put back. Then the old website is back too.
 
-Claude checks their email rows every time you say “done”, an hour later and the next day. A row that was just taken out can look fine for a while, because the internet remembers.
+Claude checks their email rows every time you say “done”, an hour later and the next day.
 
 ### Claude says “I couldn’t look”
-That’s not a yes and not a no. Nothing is broken. Wait a few minutes and say “done” again.
+That’s not a yes and not a no. Nothing is broken. Wait a few minutes and say “done” again. Still the same after three times? Ask Claude if this chat can open websites. It can’t? Then you look on your phone, and say “I see it”.
 
 ### An error, or the old website
 Normal in the first hour. Type it with the www, on another phone, with the wifi off. Still there the next day? Tell Claude what it says.
@@ -514,7 +512,7 @@ Never touch their web address, their email or their old website.
 9. In your account: **Custom domains**, the three dots, **Remove domain**. Now it’s down.
 10. In their account: **Custom domains**, **Set up a custom domain**, and type www.theirname.com. The settings stay at their company, like [last time](#in-your-cloudflare). Tell Claude the line you see.
 11. At their company, change the www row to the new .pages.dev address, without https://.
-12. Tell Claude “done”.
+12. Tell Claude “done”, and send a picture of the new row.
 13. Open it together. Say: “It’s all yours. The website, the files, the web address and the account.”
 14. Email them the file that ends in **handover.zip**. That’s the only one the owner ever gets.
 15. A month later, tell Claude “clean up Tony’s old copy”.
@@ -568,6 +566,6 @@ Your free account holds [100 websites](https://developers.cloudflare.com/pages/p
 - **Never charge for “hosting”.** You sell the website, and looking after it. Cloudflare doesn’t allow selling their service.
 
 ## What’s been practiced
-**Works, tried here:** the practice run, also from a new chat, with every mistake we could think of. All six companies, all three paths, email rows that go missing, email that hangs on the address itself, day 30, handing over, moving to Porkbun. By hand and with a key. All of it against a pretend Cloudflare and pretend web addresses that we made from their guides.
+**Works, tried here:** the practice run, all six companies, all three paths, email rows that go missing, day 30, handing over, moving to Porkbun, a chat that can’t open websites. All of it against a pretend Cloudflare that we made from their guides.
 
 **Never done:** a real Cloudflare account, a real sign in at any of the six companies, the real key. The practice run on your computer is the first real one.

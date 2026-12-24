@@ -4,18 +4,44 @@
 :where(.tone-main .jump){background:var(--main)}
 :where(.tone-ink .jump){background:var(--ink)}
 :where(.jump a[aria-current]){box-shadow:inset 0 -4px}
-:where(.g-cols i,.i-prices:has(.i-price+.i-price) .i-price){min-width:var(--cw,3.1rem);text-align:right}
 :where(.group){scroll-margin-top:calc(var(--top,0px) + 80px);min-width:0}
 :where(.group h3:focus){outline:0}
 :where(.i-name,.i-note){overflow-wrap:break-word;min-width:0}
 .item{grid-template-columns:minmax(0,auto) 1fr auto}
 @media print{.jump,.p-list .more{display:none!important}.groups{display:block!important;columns:2;column-gap:36px}.item{break-inside:avoid}.group{margin-bottom:24px}.g-top{break-after:avoid}.i-pic{display:none}}
+/* a group without a name or anything else on top has no bare line there */
+.g-top:empty,.g-top:has(>h3:empty:only-child){display:none}
+/* more than one price: every size has a column of its own, the words over it and the prices under each other end on the same line. list.mjs writes what stands in each column into --w1, --w2…, and the words over it into --h1, --h2… */
+[data-cols]{--pf:inherit;--ps:1.15rem;--pg:12px}
+[data-cols] :is(.g-cols,.i-prices){display:grid;grid-template-columns:var(--gt);justify-content:end;gap:4px var(--pg);font-family:var(--pf);font-size:var(--ps);font-weight:var(--pw,600);font-stretch:var(--pt,100%)}
+[data-cols] .g-cols i{min-width:0;width:auto;font-family:var(--text);font-size:1rem;font-stretch:100%;text-align:right;align-self:end}
+[data-cols] .i-prices .i-price.i-price.i-price{min-width:0;width:auto;text-align:right;white-space:nowrap;font-size:var(--ps)}
 /* one price for all sizes stands across the columns, not under the last one */
-.group:has(.g-cols i+i) .i-prices:has(.i-price:only-child){justify-content:center;min-width:calc(max(var(--cw,3.1rem),3.1rem)*2 + 12px)}
-.group:has(.g-cols i+i) .i-prices .i-price:only-child{width:auto;min-width:0}
-[data-style=photo] .group:has(.g-cols i+i) .i-prices:has(.i-price:only-child){min-width:7.2em}
-[data-style=bold] .group:has(.g-cols i+i) .i-prices:has(.i-price:only-child){min-width:126px}
-@media (min-width:900px){[data-style=bold] .group:has(.g-cols i+i) .i-prices:has(.i-price:only-child){min-width:178px}}
+[data-cols] .i-prices .i-price.i-price.i-price:only-child{grid-column:1/-1;text-align:center}
+/* the unseen copies that make a column as wide as its widest price or the words over it */
+[data-cols] :is(.g-cols i,.i-price:not(:only-child))::before,[data-cols] :is(.g-cols i,.i-price:not(:only-child))::after{display:block;height:0;overflow:hidden;visibility:hidden;white-space:pre;content:var(--w," ");contain:layout;font-variant-numeric:tabular-nums;letter-spacing:0;word-spacing:0;font-family:var(--pf);font-size:var(--ps);font-weight:var(--pw,600);font-stretch:var(--pt,100%)}
+[data-cols] :is(.g-cols i,.i-price:not(:only-child))::after{content:var(--h," ");font-family:var(--text);font-size:1rem;font-stretch:100%}
+[data-cols] :is(.g-cols i,.i-price:not(:only-child)):nth-child(1){--w:var(--w1);--h:var(--h1)}[data-cols] :is(.g-cols i,.i-price:not(:only-child)):nth-child(2){--w:var(--w2);--h:var(--h2)}[data-cols] :is(.g-cols i,.i-price:not(:only-child)):nth-child(3){--w:var(--w3);--h:var(--h3)}[data-cols] :is(.g-cols i,.i-price:not(:only-child)):nth-child(4){--w:var(--w4);--h:var(--h4)}[data-cols] :is(.g-cols i,.i-price:not(:only-child)):nth-child(5){--w:var(--w5);--h:var(--h5)}[data-cols] :is(.g-cols i,.i-price:not(:only-child)):nth-child(6){--w:var(--w6);--h:var(--h6)}
+[data-style=warm] [data-cols]{--pf:var(--face);--ps:1.3rem;--pw:800;--pg:10px}
+[data-style=bold] [data-cols]{--pf:var(--face);--ps:2.1rem;--pw:800;--pt:62%;--pg:14px}[data-style=bold] [data-cols] .i-prices .i-price.i-price{font-stretch:62%;word-spacing:0;line-height:1}
+[data-style=bold] [data-cols~=mid]{--ps:1.8rem}[data-style=bold] [data-cols~=long]{--ps:1.5rem}
+@media(min-width:900px){[data-style=classic] [data-cols]{--ps:1.25rem}[data-style=bold] [data-cols]{--ps:3rem;--pg:24px}[data-style=bold] [data-cols~=mid]{--ps:2.5rem}[data-style=bold] [data-cols~=long]{--ps:2.1rem}[data-style=bold] .p-list .item{padding-right:20px}[data-style=bold] .p-list .item:not(.has-pic){padding-left:20px}}
+/* a phone has no room for these next to the names: they go under them */
+@media(max-width:1199px){[data-cols~=low] .i-dots{display:none}[data-cols~=low] .item .i-prices.i-prices{grid-area:3/1/4/-1;justify-self:end;margin-top:4px}[data-cols~=low] .g-cols{grid-column:1/-1;justify-self:end}[data-style=bold] [data-cols~=low]{--ps:1.6rem;--pg:14px}[data-style] [data-cols^="4"],[data-style] [data-cols^="5"]{--ps:1.05rem;--pg:8px}[data-style=bold] [data-cols^="4"]{--ps:1.45rem}}
+/* photo draws its own list: there the columns are as wide as what's in them */
+[data-style=photo] .g-in:has(.i-price:nth-child(2)){display:grid;grid-template-columns:minmax(0,1fr) repeat(2,auto);align-content:start}
+[data-style=photo] .g-in:has(.i-price:nth-child(3)){grid-template-columns:minmax(0,1fr) repeat(3,auto)}
+[data-style=photo] .g-in:has(.i-price:nth-child(4)){grid-template-columns:minmax(0,1fr) repeat(4,auto)}
+[data-style=photo] .g-in:has(.i-price:nth-child(2)) :is(.g-line,.items,.item){display:grid;grid-column:1/-1;grid-template-columns:subgrid;column-gap:14px}
+[data-style=photo] .g-in:has(.i-price:nth-child(2)) :is(.g-cols,.i-prices){display:grid;grid-column:2/-1;grid-template-columns:subgrid;column-gap:14px;margin:0}
+[data-style=photo] .g-in:has(.i-price:nth-child(2)) :is(.g-cols i,.i-price){min-width:2.6rem;white-space:nowrap}
+[data-style=photo] .g-in .i-price:only-child{grid-column:1/-1}[data-style=photo] .g-in:has(.i-price:nth-child(2)) .i-price:only-child{text-align:center}
+/* clean writes the size next to the price. On a phone those stand under each other too */
+@media(max-width:899px){[data-style=clean] .lists .sizes .i-prices.i-prices{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0 12px;padding-right:0;white-space:normal;text-align:right}[data-style=clean] .lists .sizes .i-prices:has(>:nth-child(3))>span>i{display:block}}[data-style=clean] .lists .i-price{white-space:nowrap}
+/* “Call us” in place of a price, on a phone */
+.i-call{display:inline-grid;align-content:center;min-height:48px;margin-block:-14px;color:inherit;text-underline-offset:.18em}
 /* the main button at the end of the jump links. A phone has it in the bar at the bottom */
 .jump .j-do.j-do{position:sticky;right:0;margin-left:auto;flex:none;min-height:48px;padding:0 20px;border:0;background:var(--main);color:var(--on);text-decoration:none}
 @media (max-width:899px){body:has(.dock) .j-do.j-do{display:none}}
+/* the narrowest phones */
+@media(max-width:359px){[data-style=warm] [data-cols]{--ps:1.05rem;--pg:8px}[data-style] [data-cols^="4"],[data-style] [data-cols^="5"]{--ps:1rem;--pg:5px}[data-style=photo] .g-in:has(.i-price:nth-child(4)) .i-name{grid-column:1/-1}}

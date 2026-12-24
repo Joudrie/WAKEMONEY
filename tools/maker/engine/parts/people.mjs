@@ -1,9 +1,9 @@
 // The people who work there. Someone without a photo gets their first letters.
-import { guess, size } from './lib.mjs';
+import { guess, size, once } from './lib.mjs';
 const start = n => { const w = n.replace(/^(dr|mr|mrs|ms|mx|rev|atty|attorney|coach|chef|miss)\.? /i, '').replace(/[^\p{L}\s]/gu, '').trim().split(/\s+/); return [w[0], w.length > 1 ? w.at(-1) : ''].map(x => x?.[0] || '').join('').toUpperCase(); }, round = (h, n) => `<span class="c-in" aria-hidden="true">${h.esc(start(n))}</span>`;
 // Drawn as a picture, so a style that sizes the photos sizes this one too
 const blank = (h, n) => `<img class="c-start" alt="" width="80" height="100" src="data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 100"><text x="40" y="60" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="28" fill="#757575">${h.esc(start(n))}</text></svg>`)}">`;
-export default { html(site, o, h) {
+export default { prep: once, html(site, o, h) {
   const P = (site.people || []).filter(p => p?.name).slice(0, o.max || 99), pics = P.some(p => p.photo); if (!P.length) return '';
   // nobody has a photo: the ones with something to say stand next to each other, a bare name and job is one line under them
   const bare = pics ? [] : P.filter(p => !p.say), L = P.filter(p => !bare.includes(p)), mark = p => guess(p, [p.name, p.job].filter(Boolean).join(', '), h);

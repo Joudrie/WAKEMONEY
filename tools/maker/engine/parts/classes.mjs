@@ -1,8 +1,8 @@
 // The week of classes: one day at a time on a phone, the whole week on a computer, sorted by kind or age, and a way to sign up for each one. group: 'Ballet' shows only those. Script: client/classes.js.
 import { DAY, NAME, time, span } from '../client/when.js';
-import { guess, sr } from './lib.mjs';
+import { guess, sr, once } from './lib.mjs';
 import { askLink } from './send.mjs';
-export default { js: 1, html(site, o, h) {
+export default { prep: once, js: 1, html(site, o, h) {
   const L = (site.classes || []).filter(c => c?.name && c.day && (!o.group || c.group == o.group)).map(c => { const d = DAY.indexOf(String(c.day).slice(0, 3).toLowerCase()); if (d < 0) throw Object.assign(Error(`classes: “${c.day}” isn’t a day. Write mon, tue, wed, thu, fri, sat or sun.`), { known: 1 }); return { ...c, d, a: c.from ? span(`${c.from}-${c.to || c.from}`)[0] : 0 }; }).sort((a, b) => a.a - b.a); if (!L.length) return '';
   const url = /^https?:/.test(site.classesUrl || '') ? site.classesUrl : '', D = [1, 2, 3, 4, 5, 6, 0].filter(d => L.some(c => c.d == d)), kinds = [...new Set(L.map(c => c.group).filter(Boolean))], ages = [...new Set(L.map(c => c.who).filter(Boolean))], e = h.esc;
   const chips = (k, label, A) => A.length > 1 ? `<div class="c-groups" role="group" aria-label="${label}"><button type="button" class="chip" aria-pressed="true" data-${k}="">All</button>${A.map(g => `<button type="button" class="chip" aria-pressed="false" data-${k}="${e(g)}">${e(g)}</button>`).join('')}</div>` : '';

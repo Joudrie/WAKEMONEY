@@ -1,17 +1,26 @@
 // Shared by the parts while the site is built: prices, the list cleaned up, and what the scripts need to know.
-import { DAY, NAME, dayHours, WHEN } from '../client/when.js';
+import { DAY, NAME, dayHours, WHEN, come, text } from '../client/when.js';
 // A price as the owner wrote it → a list of prices. A bare number gets a dollar sign
 export const prices = p => (Array.isArray(p) ? p : p == null || p === '' ? [] : [p]).map(x => typeof x == 'number' ? '$' + (x % 1 ? x.toFixed(2) : x) : String(x));
 // '$1,250.50' → 1250.5, anything that isn’t one plain number → null
 export const plain = p => { const m = /^\s*\$?\s*(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?\s*$/.exec(p); return m ? +(m[1].replace(/,/g, '') + (m[2] || '')) : null; };
-// The list with every shortcut filled in. An item can be just a name. only = names of groups, or { Pizza: 6, Subs: ['Italian', 'Meatball'] }. max = how many of each group. Without only it stops after the groups that make about two times max
+// The list with every shortcut filled in. An item can be just a name. only = names of groups, or { Pizza: 6, Subs: ['Italian', 'Meatball'] }. max = how many of each group, but one more is never left out. Without only it stops after the groups that make about two times max
 export const groups = (site, { only, max } = {}) => {
   const by = only && !Array.isArray(only) ? only : null, names = by ? Object.keys(by) : only, L = (site.list || []).map(g => ({ ...g, name: g.name || '', cols: g.cols?.length ? g.cols : null, items: (g.items || []).map(x => typeof x == 'string' ? { name: x } : x).filter(x => x?.name).map(x => ({ ...withOnly(x), p: prices(x.price) })) }));
   if (names) for (const n of names) if (!L.some(g => g.name == n)) throw Error(`list: there is no group called “${n}”. There is: ${L.map(g => g.name).join(', ')}.`);
-  const some = g => { const w = by?.[g.name]; return !Array.isArray(w) ? g.items.slice(0, +w || max || 1e9) : w.map(n => { const x = g.items.find(x => x.name == n); if (!x) throw Error(`list: there is no “${n}” in ${g.name}. There is: ${g.items.map(x => x.name).join(', ')}.`); return x; }); };
+  const some = g => { const w = by?.[g.name], n = +w || max || 1e9; return !Array.isArray(w) ? g.items.length < n + 2 ? g.items : g.items.slice(0, n) : w.map(n => { const x = g.items.find(x => x.name == n); if (!x) throw Error(`list: there is no “${n}” in ${g.name}. There is: ${g.items.map(x => x.name).join(', ')}.`); return x; }); };
   const R = L.filter(g => (!names || names.includes(g.name)) && (g.items.length || g.note)).map(g => { const items = some(g); return { ...g, items, cut: g.items.length - items.length }; }).filter(g => g.items.length || (!max && g.note)); if (names || !max) return R;
   let n = 0; return R.filter((g, i) => { const fits = !i || n + g.items.length <= max * 2; n = fits ? n + g.items.length : 1e9; return fits; });
 };
+// One headline: a section that would say the page's title again has none. prep: once, or once(site, o, h) inside a prep
+const said = s => [].concat(s || []).join(' ').replace(/\s+/g, ' ').trim().toLowerCase();
+export const title = h => { const id = h.here?.() ?? 'home', p = id != 'home' && h.pages?.find(p => p.id == id); return p ? said(p.head || p.nav || p.id) : ''; };
+export const once = (site, o, h) => { if (said(o.head) && said(o.head) == title(h)) o.head = ''; return site; };
+export const sameHead = (o, h, name) => !!said(name) && said(name) == (said(o.head) || title(h));
+// Languages they speak, site.speaks: [{ say, lang }]. The owner's own sentence, with its language on it, so a phone reads it out right. The build puts it under the first screen, on contact and at the bottom of every page
+export const speaks = (site, h) => [].concat(site.speaks || []).filter(x => x?.say).map(x => `<p class="speaks" lang="${h.esc(x.lang || 'en')}"${guess(x, x.say, h)}>${h.esc(x.say)}</p>`).join('');
+// Something to tell whoever builds the site, once
+const told = new Set(); export const tell = s => { if (!told.has(s)) { told.add(s); console.log('Look at: ' + s); } };
 export const slug = s => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'x';
 export const guess = (x, words, h) => x?.guess ? ` data-guess="${h.esc(words)}"` : '';
 export const sr = s => `<span class="sr">${s}</span>`;
@@ -32,7 +41,9 @@ export const lines = (site, h, L) => {
   return `<ul class="goes">${L.map(x => { const u = x.to && find(x), T = u ? 'a' : 'div'; return `<li><${T}${u ? ` href="${h.esc(u)}"` : ''}><span class="g-t">${h.esc(x.name)}</span>${x.say ? `<span class="g-s">${h.esc(x.say)}</span>` : ''}${u ? h.icon('arrow-right') : ''}</${T}></li>`; }).join('')}</ul>`;
 };
 // The week, days with the same hours together, days nobody told us about too: [{ days, name, spans, appt }]. spans: null = we don't know, appt = by appointment
-export const week = site => { const R = []; for (const i of [1, 2, 3, 4, 5, 6, 0]) { const { spans, appt } = dayHours({ hours: site.hours }, `2026-02-0${i + 1}`), k = JSON.stringify([spans, appt]), l = R.at(-1); if (l && l.k == k) l.D.push(i); else R.push({ k, spans, appt, D: [i] }); } return R.map(r => ({ days: r.D.map(i => DAY[i]), name: r.D.length == 7 ? 'Every day' : r.D.length == 1 ? NAME[r.D[0]] : `${NAME[r.D[0]]} ${r.D.length == 2 ? 'and' : 'to'} ${NAME[r.D.at(-1)]}`, spans: r.spans, appt: r.appt })); };
+export const week = site => { const R = []; for (const i of [1, 2, 3, 4, 5, 6, 0]) { const { spans, appt } = dayHours({ hours: site.hours }, `2026-02-0${i + 1}`), c = comes(site, DAY[i]), k = JSON.stringify([spans, appt, c]), l = R.at(-1); if (l && l.k == k) l.D.push(i); else R.push({ k, spans, appt, come: c, D: [i] }); } return R.map(r => ({ days: r.D.map(i => DAY[i]), name: r.D.length == 7 ? 'Every day' : r.D.length == 1 ? NAME[r.D[0]] : `${NAME[r.D[0]]} ${r.D.length == 2 ? 'and' : 'to'} ${NAME[r.D.at(-1)]}`, spans: r.spans, appt: r.appt, come: r.come })); };
+// When people can come that day, in words: 'drop off 8 to 9:30', '' when there's nothing special
+export const comes = (site, day) => { const C = come({ hours: site.hours, come: site.come }, `2026-02-0${DAY.indexOf(day) + 1}`), L = site.come?.label; return C?.length ? `${L[0].toLowerCase() + L.slice(1)} ${text(C).replace(/^Noon/, 'noon')}` : ''; };
 // What to say where the hours would be, for a place that only gave a note: 'By appointment', or the note when it’s short. '' when there are hours, or nothing to say
 export const noHours = site => { const n = String(site.hoursNote || '').trim(); return !n || DAY.some(d => site.hours?.[d]) ? '' : /appointment/i.test(n) ? 'By appointment' : n.length < 27 ? n.replace(/\.$/, '') : ''; };
 // Our own sentences for an owner who works alone (site.voice: 'I'): we → I, us → me, our → my

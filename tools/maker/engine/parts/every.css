@@ -81,3 +81,12 @@ main:has(>.p-hours:last-child)~.foot .week{display:none}
 .plain-rows b{font-weight:600}
 .plain-rows span{flex:0 1 auto;max-width:60%;text-align:right}
 @media (min-width:900px){.plain-rows{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}.plain-rows li{padding:18px 0;font-size:1.25rem}.plain-rows li:only-child{grid-column:1/-1}}
+/* languages they speak: one quiet line */
+.speaks{margin:0;padding:14px var(--pad);font-size:1.0625rem;font-weight:600;line-height:1.4;text-wrap:balance}
+main>.speaks{border-bottom:1px solid var(--line)}
+.foot .speaks{padding-inline:0;grid-column:1/-1}
+/* the towns they go to, under the question for the town */
+.q-area,.q-far{display:block;margin-top:6px;font-size:1rem;line-height:1.35}.q-far{font-weight:600}.q-far:empty{display:none}
+/* what an answer means for them, under the choices */
+.q-then>div:not([hidden]){display:grid;justify-items:start;gap:10px;margin-top:12px;font-weight:600}.q-then p{margin:0}
+.q-before{margin:0 0 18px;font-weight:600}.s-num{margin:0 0 12px}.s-num label{display:block;margin-bottom:6px;font-weight:600}.sendit .s-warn{margin:0 0 10px;font-weight:600}.sendit p:has(>.s-form){margin:16px 0 20px}.s-to b,.v-mail a{font-variant-numeric:normal}

@@ -1,17 +1,115 @@
-/* The slip: what you picked stands out, and a bar follows you to the end of a long list */
-:where(.o-item>span:first-child,.o-group){min-width:0}
-.o-note{display:block;font-size:1rem;font-weight:400}
+/* The order. One line for a dish: its name, its prices, a +. What's picked is at the end, and a bar keeps the count and the total in sight. The choices for one dish come up from the bottom on a phone */
+:where(.o-group){min-width:0;border:0;margin:0;padding:0}
+.order.o-new.o-new{display:grid;grid-template-columns:minmax(0,1fr);columns:auto;gap:28px}
+.order.o-new .o-list{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;min-width:0}
+.order.o-new .o-group.o-group{grid-column:auto;margin-bottom:0;scroll-margin-top:calc(var(--top,0px) + 72px)}
+.o-new .o-group legend{padding:0;margin-bottom:8px}
+.o-new :is(legend,.o-h,.o-sum,.o-ask h2):focus{outline:0}
+.order .o-item.o-item{grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center}
+.order .o-item.o-item>span:first-child{grid-column:1;min-width:0;overflow-wrap:break-word}
+.order .o-item.o-item>.count{grid-column:2;gap:4px}
+.o-n{display:block;font-weight:600}
+.o-note{display:block;font-size:1rem;font-weight:400;line-height:1.35}
 :where(.o-note){opacity:.85}
-:where(.o-item.in>span:first-child){font-weight:700}
+.o-pr{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:3px;font-size:1rem;font-weight:400}
+.o-new .o-item .o-pr :is(i,b){display:inline;font-size:1.0625rem}
 .o-item.in .count output{color:inherit}
-:where(.count) button:disabled{opacity:.35;cursor:default}
-.o-sum:focus{outline:0}
+.o-item .count output[hidden]{display:none}
+.count button:disabled{opacity:.35;cursor:default}
+.o-new [data-d="1"]{color:inherit}
 .o-shut{font-weight:600}
-.order .o-end>*{grid-column:1/-1}
-.order .o-end>.b-how{grid-column:1/-1;padding-left:0}
-.o-end .b-say{max-height:14em;overflow:auto}
+:where(.o-jump){position:sticky;top:var(--top,0px);z-index:5;background:var(--bg)}
+:where(.tone-tint .o-jump){background:var(--tint)}
+:where(.tone-main .o-jump){background:var(--main)}
+:where(.tone-ink .o-jump){background:var(--ink)}
+.o-new .o-jump a[aria-current]{box-shadow:inset 0 -4px}
+/* what goes by under it never shows through */
+.o-new .o-jump.o-jump{-webkit-mask-image:none;mask-image:none}
+[data-style=warm] .o-new .o-jump.o-jump{margin:-6px -18px 0;padding:8px 18px 12px;background:#fff}
+/* what's in it */
+.o-h{font:var(--w) 1.8rem/1.1 var(--face),serif;letter-spacing:var(--ls);scroll-margin-top:90px}
+.order.o-new .o-end.o-end{grid-column:1;grid-row:auto;scroll-margin-top:12px;align-content:start;grid-template-columns:minmax(0,1fr)}
+.order.o-new .o-end>*{grid-column:1/-1;margin-block:0;min-width:0}
+.o-cart{list-style:none;margin:0;padding:0}
+.o-cart:empty{display:none}
+.o-cart li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;padding:12px 0 2px;border-bottom:1px solid var(--line)}
+.o-end .o-cart li p{margin:0}
+.o-w{font-weight:600;overflow-wrap:break-word;line-height:1.35}
+.o-w small{display:block;font-size:1rem;font-weight:400}
+.o-c{font-variant-numeric:tabular-nums}
+.o-do{grid-column:1/-1;display:flex;gap:26px}
+.o-end :is(.o-do button,.o-undo){min-height:48px;min-width:48px;padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
+.o-back{font-weight:600}
+.o-back a{display:inline-flex;align-items:center;min-height:48px}
+.o-new .o-sum{text-align:left;font-variant-numeric:tabular-nums}
+.o-new:not(.has) .o-sum{font:inherit;font-weight:400}
+.o-fill{display:grid;gap:18px}
+.o-fill[hidden]{display:none}
+.o-fill>*{margin:0;min-width:0}
+.o-fill label:not(.sr){font-weight:700}
+.o-fill .field{margin-top:6px;width:100%}
+.o-fill .btn.o-more{justify-self:start;width:auto}
+.o-fill .btn.main{width:100%}
+.order .o-when{border:0;padding:0;margin:0}
+.order .o-end .o-when legend{font:inherit;font-weight:700;color:inherit;text-align:left;border:0;padding:0;margin:0}
+.o-two{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.o-two .field{margin:0}
+.o-two select.field{min-height:52px;font:inherit;font-weight:500;font-size:1.0625rem}
+.o-only{margin-top:10px;font-weight:600}
+.o-end .b-how{padding-left:0;opacity:1}
+.o-end .b-say{max-height:16em;overflow:auto}
+.o-end .b-clear{justify-self:start}
 .o-help{margin-top:20px}
 .o-help .order{padding-top:16px}
-.o-bar{position:fixed;z-index:29;left:10px;right:10px;bottom:calc(80px + env(safe-area-inset-bottom));justify-content:space-between;box-shadow:0 6px 24px rgb(0 0 0/.25)}
-@media (min-width:900px){.o-bar{left:auto;right:24px;bottom:24px;min-width:320px}}
-@media print{.count,.o-end,.o-bar{display:none!important}}
+/* the bar: right on top of the one at the bottom of the site */
+.o-bar.o-bar{position:fixed;z-index:29;left:var(--ol,10px);right:var(--ol,10px);bottom:calc(var(--od,0px) + 8px);width:auto;min-height:54px;margin:0;justify-content:space-between;text-align:left;font-size:1.125rem;box-shadow:0 6px 24px rgb(0 0 0/.28)}
+.o-bar.o-bar.o-flush{left:0;right:0;bottom:var(--od,0px);border-radius:0;box-shadow:0 -4px 18px rgb(0 0 0/.2)}
+.o-bar.o-bar[hidden]{display:none}
+.o-has .toast{bottom:160px}
+/* the choices for one dish */
+.o-pop{width:min(560px,calc(100vw - 32px));max-width:none;max-height:min(760px,calc(100dvh - 32px));padding:0;overflow:hidden}
+.o-pop[open]{display:grid}
+.o-ask{display:grid;grid-template-rows:minmax(0,1fr) auto;max-height:inherit;min-height:0}
+.o-in{overflow:auto;overscroll-behavior:contain;padding:22px 20px 18px;display:grid;gap:18px;align-content:start}
+.o-in>*{margin:0;min-width:0}
+.o-pop .o-in h2{margin:0;padding-right:44px;font-size:1.7rem;line-height:1.1}
+.o-in fieldset{border:0;padding:0}
+.o-in :is(legend,.o-nt label){display:block;font-weight:700;font-size:1.125rem;padding:0;margin-bottom:8px}
+.o-in .b-opt{font-weight:400}
+.o-ps{display:grid;gap:8px}
+.o-ps.o-3{grid-template-columns:1fr 1fr}
+.o-pop .pick span{min-height:52px;line-height:1.2;font-size:1.0625rem;overflow-wrap:break-word;min-width:0}
+.o-pop .pick b{font:inherit;font-weight:700;white-space:nowrap}
+.o-pop .pick.off{opacity:.55}
+.o-pop .pick.off input{cursor:default}
+.o-tp{margin:-4px 0 8px}
+.o-pop .o-in .field{margin:0;width:100%}
+.o-in .b-miss{margin:0 0 10px}
+.o-go{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 14px;align-items:center;padding:12px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--bg)}
+.o-go .btn.main{min-height:54px;width:100%;font-size:1.125rem;padding-inline:10px}
+.o-un{grid-column:1/-1;margin:0;font-weight:600}
+.o-un[hidden]{display:none}
+.o-pop .shut{z-index:1}
+.o-slip .b-say{max-height:34dvh;overflow:auto;margin:14px 0;user-select:text}
+.o-slip .row{margin-top:14px}
+.o-slip .o-pr2{margin-top:14px}
+@media (max-width:899px){
+.o-open{overflow:hidden}
+.o-has .credit.credit{padding-bottom:calc(168px + env(safe-area-inset-bottom))}
+.o-pop{width:100%;max-width:100%;max-height:92dvh;margin:auto 0 0;border-radius:var(--rad) var(--rad) 0 0}
+.order.o-new .o-jump{margin-bottom:0}
+}
+@media (min-width:900px){
+.order.o-new.o-new:not(.o-few,.o-help *){grid-template-columns:minmax(0,1fr) minmax(320px,400px);gap:36px 56px;align-items:start}
+.o-new:not(.o-few,.o-help *)>.o-jump{grid-column:1/-1}
+.order.o-new.o-new:not(.o-few,.o-help *)>.o-end.o-end{grid-column:2;grid-row:auto;position:sticky;top:calc(var(--top,0px) + 84px);margin:0;max-width:none;max-height:calc(100vh - var(--top,0px) - 100px);overflow:auto;overscroll-behavior:contain}
+.order.o-new.o-few:not(.o-help *){grid-template-columns:minmax(0,1fr) minmax(320px,400px);gap:36px 56px;align-items:start}
+.order.o-new.o-few:not(.o-help *)>.o-end.o-end{grid-column:2;grid-row:auto;position:sticky;top:24px;margin:0;max-width:none;max-height:calc(100vh - 48px);overflow:auto}
+[data-style=warm] .o-new .o-jump.o-jump{margin:-16px -40px 0;padding:16px 40px 12px}
+.o-bar.o-bar{left:auto;right:24px;bottom:24px;min-width:340px}
+}
+@media (min-width:1200px){
+.o-new:not(.o-help *) .o-group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:44px;align-content:start}
+.o-new:not(.o-help *) .o-group>:is(legend,.g-note){grid-column:1/-1}
+}
+@media print{.count,.o-end,.o-bar,.o-jump{display:none!important}}

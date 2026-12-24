@@ -12,8 +12,7 @@
   "phone": "(781) 555-0131",
   "text": "(781) 555-0131",
   "license": [ "Repair shop RS 4471" ],
-  "hours": { "mon": [ "8:00-17:00" ], "tue": [ "8:00-17:00" ], "wed": [ "8:00-17:00" ], "thu": [ "8:00-17:00" ], "fri": [ "8:00-17:00" ], "sun": [] },
-  "hoursNote": "Saturday by appointment",
+  "hours": { "mon": [ "8:00-17:00" ], "tue": [ "8:00-17:00" ], "wed": [ "8:00-17:00" ], "thu": [ "8:00-17:00" ], "fri": [ "8:00-17:00" ], "sat": "appt", "sun": [] },
   "colors": { "main": "#2f3a44", "second": "#d9482b" },
   "home": {
     "head": [ "Dents, bumpers and paint", "in Saugus" ],
