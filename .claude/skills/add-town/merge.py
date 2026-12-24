@@ -5,7 +5,7 @@ The list is what the agents were given (ID, Business, Phone...), so every entry 
 import json,re,sys,os,collections
 OUT='work/leads/fixes.json'; N={}
 for f in sys.argv[1].split(','):
-    for d in json.load(open(f)): N[d['ID']]=d
+    for d in json.load(open(os.path.expanduser(f))): N[d['ID']]=d
 X={x['id']:x for x in json.load(open(OUT))} if os.path.exists(OUT) else {}
 OK=dict(open={'yes','probably','unsure','no','moved'},site={'none','page','down','old','fine','uc','ask'},phone_ok={'site','listed','no'}); bad=[]
 KEEP=['id','name','open','why','site','phone','phone_ok','website','ask_for','stars','page','note','skip','wrong','offer','hours','source','date','looks']
