@@ -23,10 +23,10 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Amesbury | 1,464 | 18 | 40 | 13 |
 | Ipswich | 1,193 | 19 | 40 | 13 |
 | Salisbury | 865 | 23 | 40 | 13 |
-| Rowley | 599 | 15 | 0 | 0 |
+| Rowley | 599 | 15 | 40 | 8 |
 | Georgetown | 537 | 14 | 40 | 12 |
 | Small towns | 3,846 | 55 | 0 | 0 |
-| **All** | **42,645** | **783** | **720** | **200** |
+| **All** | **42,645** | **783** | **760** | **208** |
 
 ## The five best in each town
 
@@ -66,7 +66,7 @@ Best first, only from the ones we looked up.
 
 **Salisbury:** Hatheway Automotive Services, (978) 465-9525; Laudani C M Plumbing & Heating, (978) 465-2239; William G Jackson M D Llc, (978) 462-3009; Superior Roofing, (978) 465-3158; Little Gavin C DO, (978) 462-3433
 
-**Rowley:** not looked up yet
+**Rowley:** Small Hands Big Feats Child Care, (978) 948-7300; Miss Brenda's Preschool, (978) 948-3987; Begins Woodworking, (978) 948-8488; Ipswich Animal Hospital, (978) 948-8189; Rowley Ready mix, (978) 948-2544
 
 **Georgetown:** Repairs Unlimited, (978) 352-6808; Rose Paganelli Me Time Wellness, (978) 729-5955; B and B Auto Clinic, (978) 352-6001; Family Care Associates, (978) 352-7780; Mansfield Plumbing & Heating, (978) 352-5493
 
