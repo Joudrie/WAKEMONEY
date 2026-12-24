@@ -11,7 +11,7 @@ export const newNames = ({ settings = {}, fixes = [], all, towns }) => {
   for (const [k, n] of Object.entries(settings.name || {})) { const i = id.get(k); if (i == null || (seen.get(k) || '').trim() !== all[i].n.trim()) throw new Error(`plan.json calls ${k} "${n}", but the list has ${all[i]?.n || 'nobody'} there and the lookup was for ${seen.get(k) || 'nobody'}. The list moved.`); out.set(i, n); }
   return out;
 };
-const ids = (all, towns) => { const id = new Map(), n = towns.map(() => 0); all.forEach((a, i) => { const t = a.tn || 0; id.set(`${towns[t].code || towns[t].n.replace(/ /g, '').slice(0, 3)}-${++n[t]}`, i); }); return id; };
+export const ids = (all, towns) => { const id = new Map(), n = towns.map(() => 0); all.forEach((a, i) => { const t = a.tn || 0; id.set(`${towns[t].code || towns[t].n.replace(/ /g, '').slice(0, 3)}-${++n[t]}`, i); }); return id; };
 const was = n => { const m = n.match(/^(.+?) \(was (.+)\)$/); return m ? [m[1], m[2]] : [n, '']; };
 export const planDays = ({ plan, names = new Map(), all, full, towns, kinds, calls, keys }) => {
   const id = ids(all, towns);

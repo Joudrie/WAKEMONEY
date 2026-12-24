@@ -1,7 +1,7 @@
 # Put a new version of the team site online
 For the command chat. The new site went live December 24, 2026 (`324107a`). This is every update after that: a new call plan, new pages or an app from chat 4, new towns, a new price. About 8 minutes.
 
-**Copy from chats 2 and 6, don't merge them.** Step 1 does it right. Step 2 cleans the lists before they go on the site.
+**Copy from chats 2, 6 and 10, don't merge them.** Step 1 does it right. Step 2 cleans the lists before they go on the site.
 
 ## 1. Bring the work in
 On the branch the site is served from.
@@ -22,15 +22,17 @@ set -e
 echo "The version online now is $(git rev-parse --short HEAD). Write it down."
 rm -rf /tmp/live && mkdir /tmp/live && git archive HEAD docs | tar x -C /tmp/live      # today's site, to test against
 rm -rf private && node tools/site.mjs open
-# chat 4: pages, printed sheets, app, prices. Not one-price.mjs or old-pages.mjs, those are in already
+# chat 4: pages, printed sheets, app, prices
 cp -r work/after/docs/* private/docs/
 cp work/after/files/*.pdf private/files/
 cp work/after/lists/prices.json private/prices.json
 cp work/after/app/app.css work/after/app/app.js work/after/app/maker.js private/app/
-# chats 2 and 6: new towns, every lookup. Cleaned on the way in. Everybody online now keeps the name their marks are saved under
+node work/after/lists/old-pages.mjs private
+# chats 2, 6 and 10: new towns, every lookup. Cleaned on the way in. Everybody online now keeps the name their marks are saved under
 SRC=$(mktemp -d)
 git archive origin/claude/sleepy-dijkstra-w91v8v work/leads .claude/skills/add-town | tar x -C "$SRC"
 git archive origin/claude/chat-6-north-shore work/towns | tar x -C "$SRC"
+git cat-file -e origin/claude/chat-10-new-towns:work/towns2/towns.json 2>/dev/null && git archive origin/claude/chat-10-new-towns work/towns2 | tar x -C "$SRC" || echo "Chat 10 has no lists yet"
 node tools/team/gather.mjs "$SRC"
 rm -rf "$SRC"
 # the spreadsheet, for Sean's seven towns. Takes 3 minutes
