@@ -2,6 +2,13 @@
 Newest first. Sean decided these in the command chat.
 
 ## Dec 24, 2026
+**Chat 9 (new):** the binder Sean flips through with owners in person, and on FaceTime. Plan in `chats/9-binder.md`.
+- **Chat 4:** write the walk-in: hello, sit down, flip through, build yours on the wipe-off page, price, agreement, half up front. Sean's lines: "my name is literally on the business", "we're carpenters, not a cookie cutter". No made-up normal price and no made-up team.
+- **Chat 5:** help Chat 9 with pictures of the five styles in different colors.
+- **Chat 8:** the binder gets its own spot under Papers.
+
+**Looks, picked by the command chat so nobody waits. Sean can switch them.** Chat 8: look 2, Folders. Chat 7: look 1, The wall, plus typing the name of their place from look 2.
+
 **One way to say the price (chats 1, 4, 7 and 8).** Same numbers Sean approved, so nobody sees $800 and $700 for the same thing:
 1. **Website and photos, $800.** Say this one first.
 2. **Just the website, $700.** If $800 is too much, take the photos off. That's a real reason for the lower price.
