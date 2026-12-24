@@ -6,6 +6,10 @@ The website is the sundae, the moving piece is the cherry: one yes or no questio
 
 Later the same day: one price for every website; the first two custom things are extra, small ones after that are free. No lowest price anywhere in this repo. Every site is judged with the moving piece off. **Ready to use by Tuesday, January 5, 2027.**
 
+Also: the extras and plans in the orders table go in the question sheet as yes or no, the fix-it plan already picked. Seasonal looks (Christmas, spring, summer, Halloween, a sale) with one switch that puts itself back, quick enough for 100 sites in one sitting.
+
+Chat 5's styles are the look (classic, clean and warm so far, they're great). Our sections, sending, check and build go under their html, and our own style is dropped. `tools/maker/styles.sh` gets their newest.
+
 ## Decided
 - Every customer is a folder of its own with a copy of the maker in it. Nothing about them comes in this repo. The format is `tools/maker/SITE.md`: one `site.json`, plain data.
 - If the place has a front page already and the owner liked it, `new.sh --front <slug>` brings its piece, colors and words along as the accent.

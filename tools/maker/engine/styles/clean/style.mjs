@@ -1,0 +1,73 @@
+// Clean: the first screen is the tool itself. Booking, ordering or calling, with the shop's photo and prices.
+import book from '../../parts/book.mjs';
+const quote = await import('../../parts/quote.mjs').then(m => m.default, () => null);
+const D = [['mon', 'Monday'], ['tue', 'Tuesday'], ['wed', 'Wednesday'], ['thu', 'Thursday'], ['fri', 'Friday'], ['sat', 'Saturday'], ['sun', 'Sunday']];
+const many = p => (Array.isArray(p) ? p : [p]).filter(x => x != null && x !== '');
+const live = (h, site, id) => h.href(id) && !site[id]?.url;
+// where a line of the list really leads: [word, link, is it the order page, ask which size first]
+const goes = (site, h, i) => {
+  if (live(h, site, 'order') && site.order.how == 'text' && many(i.price).length && (!site.order.only || site.list.some(g => site.order.only.includes(g.name) && g.items.some(x => x.name == i.name)))) return ['Add', h.href('order'), 'add'];
+  if (live(h, site, 'book') && site.book?.what?.some(w => [].concat(w)[0] == i.name)) return ['Book', h.href('book'), 'pick'];
+  return null;
+};
+const tap = (site, h, i, plus) => { const g = goes(site, h, i); return g ? `<a class="tap${g[2] == 'add' ? ' add' : ''}" href="${h.esc(g[1].split('#')[0])}#${g[2]}=${encodeURIComponent(i.name)}" data-${g[2]}="${h.esc(i.name)}" aria-label="${g[0]} ${h.esc(i.name)}">${g[2] == 'add' ? h.icon('plus') : ''}${g[2] == 'add' && plus ? '' : `<span>${g[0]}</span>`}</a>` : ''; };
+const price = (h, i, cols) => { const P = many(i.price); return P.length ? `<span class="i-prices${P.length > 1 ? ' two' : ''}">${P.map((p, k) => `<span>${P.length > 1 && cols?.[k] ? `<i>${h.esc(cols[k])}</i> ` : ''}<b class="i-price" data-fact="price">${h.esc(p)}</b></span>`).join('')}</span>` : ''; };
+const row = (site, h, i, cols, plus) => `<li class="item${i.photo ? ' has-pic' : ''}${many(i.price).length > 1 ? ' sizes' : ''}"${i.guess ? ' data-guess' : ''}>${i.photo ? h.pic(i.photo, { cls: 'i-pic', sizes: '(min-width: 900px) 200px, 120px' }) : ''}<span class="i-say"><span class="i-name">${h.esc(i.name)}</span>${i.note ? `<span class="i-note">${h.esc(i.note)}</span>` : ''}</span>${price(h, i, cols)}${tap(site, h, i, plus)}</li>`;
+// a few lines for the first screen: the ones with a photo first, not all from one group
+const few = (site, n) => { const only = site.home.parts?.find(p => p[0] == 'list')?.[1]?.only, L = (site.list || []).filter(g => !only || only.includes(g.name)), A = []; for (let k = 0; k < 9; k++) for (const g of L) { const i = [...g.items].sort((a, b) => !!b.photo - !!a.photo)[k]; if (i) A.push([i, g.cols]); } return A.sort((a, b) => !!b[0].photo - !!a[0].photo).slice(0, n); };
+const today = (site, h) => site.hours ? `<span class="hrs" data-live>${h.week().filter(d => d.say != 'Closed').map(d => `<span data-days="${d.days.join(' ')}">${d.say} today</span>`).join('')}</span>` : '';
+const rows = (site, h, n) => { const F = few(site, n); return F.length ? `<ul class="items quick">${F.map(([i, c]) => row(site, h, i, c, 1)).join('')}</ul>` : ''; };
+// which tool goes on the first screen
+const tool = (site, h) => {
+  const can = { book: h.href('book'), order: h.href('order'), quote: h.href('quote') && quote }, k = [site.first, 'book', 'order', 'quote'].find(a => can[a]);
+  if (k == 'book' && !site.book.url) return ['book', `<div class="t-in" data-use="book">${book.html(site, {}, h)}</div>`];
+  if (k == 'order' || k == 'book') { const u = site[k]?.url, on = site[k]?.with, call = k == 'order' && !u && site.order?.how != 'text', word = call ? 'Call in your order' : k == 'book' ? `Book${on ? ` on ${on}` : ' a time'}` : `Order pickup${on ? ` on ${on}` : ''}`; return ['order', `${rows(site, h, 4)}${h.act(call ? 'call' : k, { cls: 'btn main bar', label: word, icon: call ? 'phone' : k == 'book' ? 'calendar-days' : 'shopping-bag' })}`]; }
+  const call = `<div class="reach">${h.act('call', { cls: 'btn main bar', label: `Call ${site.phone}` })}${h.act('text', { cls: 'btn' })}${site.text ? '' : h.act('email', { cls: 'btn' })}${h.act('directions', { cls: 'btn' })}</div>`;
+  if (k == 'quote' && !site.quote.url) return ['quote', `${site.first == 'quote' ? '' : call}<div class="t-in" data-use="quote">${quote.html(site, {}, h)}</div>`];
+  return ['call', `${call}${k ? h.act(k, { cls: 'btn' }) : ''}${rows(site, h, 4)}`];
+};
+const strip = (site, h) => `<ul class="strip" data-fact="hours" aria-label="Opening hours">${D.map(([d, n]) => { const H = site.hours[d] || [], all = H[0] == '0:00-24:00' || H[0] == '00:00-24:00'; return `<li data-days="${d}"${H.length ? '' : ' class="shutd"'}><b><span class="sr">${n}</span><span aria-hidden="true">${n.slice(0, 3)}</span></b>${!H.length || all ? `<em>${all ? 'All day' : 'Closed'}</em>` : H.map(s => { const [a, b] = s.split('-').map(t => h.time(t).replace('midnight', '12')); return `<span class="hr"><span>${a}</span><i><span class="sr">to</span></i><span>${b}</span></span>`; }).join('')}</li>`; }).join('')}</ul>`;
+const fit = s => { const w = s.split(/\s+/), long = Math.max(...w.map(x => x.length)); return `--len:${s.length};--word:${long}`; };
+export default {
+  js: 1,
+  says: 'Modern and exact. People book, order or call right from the first screen',
+  fonts: ['Schibsted Grotesk'],
+  colors: { main: '#0b6b50', second: '#f0b93a' },
+  use: { said: { tone: 'tint' }, area: { tone: 'tint' }, order: { form: 'desk' }, book: { form: 'desk' } },
+  vars(site, c, C) {
+    const deep = C.read(C.mix(c.main, '#0c0f14', .72), '#ffffff', 13), tint = C.mix('#ffffff', c.main, C.lum(c.main) > .4 ? .13 : .06);
+    return { '--ink': deep, '--soft': C.read(C.mix(deep, '#ffffff', .28), tint, 5), '--tint': tint, '--line': C.read(C.mix(tint, c.main, .3), '#ffffff', 1.9), '--tap': C.read(c.main, tint, 4.6), '--edge': C.contrast(c.main, '#ffffff') < 3 ? C.read(c.main, '#ffffff', 3) : c.main, '--press': C.mix(c.main, '#000000', .16), '--focus': deep, '--rad': '12px', '--w': 650, '--ls': '-.032em', '--go': '#16803f', '--stop': '#c2331f' };
+  },
+  header(site, h) {
+    const home = h.here() == 'home';
+    return `<header class="top"><a class="name" style="${fit(site.name)}" href="./"${home ? ' aria-current="page"' : ''}>${h.name()}</a><nav class="nav" id="pages" aria-label="Pages">${h.nav()}</nav>${h.act('call', { cls: 'btn ring', label: site.phone })}${home ? '' : h.act(site.first, { cls: 'btn main', icon: 0, short: 1 })}<button class="burger" type="button" aria-expanded="false" aria-controls="pages" aria-label="All pages"><i></i><i></i></button></header>`;
+  },
+  hero(site, h) {
+    const [k, html] = tool(site, h), pic = site.home.photo || site.photos?.[0]?.file, P = h.piece();
+    return `<section class="hero k-${k}" data-part="hero"><div class="h-words">${h.head(site.home.head, 'h1', 'hd')}<p class="say">${h.esc(site.home.say)}</p></div><div class="h-now"><div class="h-open">${h.openNow()}${today(site, h)}</div>${h.act('directions', { cls: 'where', label: h.place().replace(/&amp;/g, '&') })}${k == 'call' || k == 'quote' ? '' : h.act('call', { cls: 'btn ring', short: 1 })}</div><figure class="h-pic${P ? ' has-piece' : pic ? '' : ' none'}">${P || (pic ? h.pic(pic, { eager: 1, sizes: '(min-width: 900px) 40vw, 100vw' }) : '')}</figure><div class="tool acts">${html}</div></section>`;
+  },
+  title(site, p, h) {
+    const shows = p.parts.some(([n, o]) => ['photos', 'about', 'people', 'homes', 'beforeafter'].includes(n) || o.photo || (n == 'list' && site.list?.some(g => g.items.some(i => i.photo)))), pic = p.photo || (shows ? '' : site.home.photo);
+    return `<section class="hero small${pic ? ' has-pic' : ''}" data-part="title"><div class="h-words">${h.head(p.head || [p.nav || p.id], 'h1')}${p.say ? `<p class="say">${h.esc(p.say)}</p>` : ''}</div><div class="h-open">${h.openNow()}${today(site, h)}</div>${pic ? `<figure class="h-pic${p.photo ? '' : ' extra'}">${h.pic(pic, { sizes: '40vw' })}</figure>` : ''}</section>`;
+  },
+  footer(site, h) {
+    return `<div class="edge" aria-hidden="true"></div><footer class="foot"><div class="f-name">${h.esc(site.full || site.name)}</div><div class="f-find">${site.at ? `<p data-fact="address">${h.esc(site.at)}<br>${h.esc(site.town)}, ${site.state || 'MA'} ${site.zip || ''}</p>` : site.area ? `<p>${h.esc(h.and(site.area))}</p>` : ''}${h.act('call', { cls: 'tel', label: site.phone, icon: 0 })}${h.act('email', { cls: 'tel', label: site.email, icon: 0 })}</div>${site.hours ? `<table class="week" data-fact="hours"><caption class="sr">Opening hours</caption>${h.week().map(d => `<tr data-days="${d.days.join(' ')}"><th scope="row">${d.name}</th><td>${d.say}</td></tr>`).join('')}</table>` : ''}<nav class="f-nav" aria-label="All pages"><a href="./">Home</a>${h.nav()}${h.act('facebook', { cls: '', icon: 0 })}${h.act('instagram', { cls: '', icon: 0 })}</nav>${site.license ? `<p class="lic">${h.esc(site.license.join(', '))}</p>` : ''}</footer>`;
+  },
+  parts: {
+    list(site, o, h) {
+      let L = site.list || [], cut = 0, left = o.max || 1e9; if (o.only) { L = L.filter(g => o.only.includes(g.name)); cut = L.length < site.list.length; }
+      const G = L.map(g => { const items = g.items.slice(0, left); left -= items.length; if (items.length < g.items.length) cut = 1; return { ...g, items }; }).filter(g => g.items.length); if (!G.length) return '';
+      const full = !o.max && !o.only, slug = s => 'l-' + s.toLowerCase().replace(/\W+/g, '-');
+      return `${full && G.length > 3 ? `<nav class="jump" aria-label="Jump to">${G.map(g => `<a href="#${slug(g.name)}">${h.esc(g.name)}</a>`).join('')}</nav>` : ''}<div class="lists">${G.map(g => `<div class="group${g.items.some(i => i.photo) ? ' pics' : ''}" id="${full ? slug(g.name) : h.uid()}"><div class="g-top"><h3>${h.esc(g.name)}</h3>${g.note ? `<p class="g-note">${h.esc(g.note)}</p>` : ''}</div><ul class="items n${Math.min(g.items.length, 9)}">${g.items.map(i => row(site, h, g.guess ? { ...i, guess: 1 } : i, g.cols)).join('')}</ul></div>`).join('')}</div>${site.listAsOf && full ? `<p class="asof">${h.esc(site.listAsOf)}</p>` : ''}${cut ? `<p class="more">${h.act(h.kind.list, { cls: 'btn', label: o.more || 'See the whole list' })}</p>` : ''}`;
+    },
+    hours(site, o, h) {
+      if (!site.hours && !site.at && !site.area) return '';
+      return `<div class="visit${o.photo ? ' has-pic' : ''}">${site.hours ? `<div class="v-hours"><p class="v-now" data-live><span data-open="long">Hours</span></p>${strip(site, h)}${site.hoursNote ? `<p class="h-note">${h.esc(site.hoursNote)}</p>` : ''}${(site.holidays || []).map(x => `<p class="holiday" data-until="${x.on}" hidden><b>${h.esc(x.name)}:</b> ${x.hours.length ? h.span(x.hours) : 'closed'}</p>`).join('')}</div>` : ''}<div class="v-find">${site.at ? `<address data-fact="address"><b>${h.esc(site.at)}</b><br>${h.esc(site.town)}, ${site.state || 'MA'} ${site.zip || ''}</address>` : site.area ? `<p class="v-area"><b>We come to you</b><br>${h.esc(h.and(site.area))}</p>` : ''}${site.spot ? `<p class="spot">${h.esc(site.spot)}</p>` : ''}</div><div class="v-do">${h.act('call', { cls: 'btn', label: site.phone })}${h.act('directions', { cls: 'btn' })}${h.act('text', { cls: 'btn' })}</div>${o.photo ? `<div class="v-pic">${h.pic(o.photo, { sizes: '(min-width: 900px) 50vw, 100vw' })}</div>` : ''}</div>`;
+    },
+    // the whole block is the button
+    note(site, o, h) {
+      const id = o.act || site.first, u = h.href(id), two = site.second != id ? h.act(site.second, { cls: 'btn' }) : ''; if (!u) return '';
+      return `<a class="end" href="${h.esc(u)}" data-act="${id}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${o.line ? `<span class="big">${h.esc(o.line)}</span>` : ''}<span class="e-do"><span>${h.esc(h.label(id))}</span>${h.icon('arrow-right')}</span></a>${two && id != 'call' && site.phone ? `<p class="e-or">${h.act('call', { cls: 'btn', label: `Or call ${site.phone}` })}</p>` : ''}`;
+    },
+  },
+};

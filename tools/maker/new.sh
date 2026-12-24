@@ -9,5 +9,5 @@ cat > "$D/package.json" <<J
 { "name": "$(basename "$D" | tr -cs 'a-zA-Z0-9\n' '-' | tr A-Z a-z)", "private": true, "type": "module", "scripts": { "build": "node engine/build.mjs" }, "dependencies": { "axe-core": "4.11.0", "esbuild": "0.28.2", "lucide-static": "1.96.0", "three": "0.188.0" } }
 J
 [ -d "$D/.git" ] || git -C "$D" init -q -b main; (cd "$D" && bash engine/ready.sh)
-if [ -n "$FRONT" ]; then node "$H/front.mjs" "$FRONT" "$D"; elif [ ! -f "$D/site.json" ]; then printf '{\n  "kind": "",\n  "style": "standard",\n  "wants": {},\n\n  "name": "",\n  "town": "",\n  "state": "MA",\n  "phone": ""\n}\n' > "$D/site.json"; fi
+if [ -n "$FRONT" ]; then node "$H/front.mjs" "$FRONT" "$D"; elif [ ! -f "$D/site.json" ]; then printf '{\n  "kind": "",\n  "style": "",\n  "wants": {},\n\n  "name": "",\n  "town": "",\n  "state": "MA",\n  "phone": ""\n}\n' > "$D/site.json"; fi
 echo "Ready: $D"

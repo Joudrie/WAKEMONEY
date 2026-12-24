@@ -1,39 +1,37 @@
-// Getting the finished words to the shop: a real text or email link on a phone, words to copy on a computer. Used by book, quote, order, classes and homes.
+// Getting the finished words to the shop: a real text or email on a phone, a box with the words to copy on a computer. Used by book, quote, order, classes and homes.
 export const onPhone = () => /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
-const digits = n => { const d = String(n).replace(/\D/g, ''); return '+' + (d.length == 10 ? '1' + d : d); };
+const digits = n => { const d = String(n).replace(/\D/g, ''); return '+' + (d.length == 10 ? '1' + d : d); }, esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 export const telTo = n => 'tel:' + digits(n);
 // “?&body=” is the one spelling that iPhone and Android both fill in
 export const smsTo = (n, words) => `sms:${digits(n)}?&body=${encodeURIComponent(words)}`;
 export const mailTo = (to, subject, words) => `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(words.replace(/\n/g, '\r\n'))}`;
-export const copy = async s => { try { await navigator.clipboard.writeText(s); return true; } catch { const a = document.createElement('textarea'), f = document.activeElement; a.value = s; a.className = 'vh'; (document.querySelector('dialog[open]') || document.body).append(a); a.select(); let ok = false; try { ok = document.execCommand('copy'); } catch {} a.remove(); f?.focus?.(); return ok; } };
+export const copy = async s => { try { await navigator.clipboard.writeText(s); return true; } catch { const a = document.createElement('textarea'), f = document.activeElement; a.value = s; a.className = 'sr'; (document.querySelector('dialog[open]') || document.body).append(a); a.select(); let ok = false; try { ok = document.execCommand('copy'); } catch {} a.remove(); f?.focus?.(); return ok; } };
 // Remembers what somebody typed, for two weeks unless told otherwise
 export const keep = (id, days = 14) => { const k = 'keep-' + id; return { get: () => { try { const o = JSON.parse(localStorage.getItem(k)); return Date.now() - o.at < days * 864e5 ? o.v : null; } catch { return null; } }, set: v => { try { localStorage.setItem(k, JSON.stringify({ at: Date.now(), v })); } catch {} }, clear: () => { try { localStorage.removeItem(k); } catch {} } }; };
-const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const go = href => { const a = document.createElement('a'); a.href = href; a.hidden = true; document.body.append(a); a.click(); a.remove(); };
 
-// send({ to: { text, email, call }, words, subject }): opens the text or the email. On a computer, a small box with the words, a copy button, the number and the email
-export const send = ({ to, words, subject = 'From your website' }) => {
-  if (typeof to == 'string') to = /@/.test(to) ? { email: to } : { text: to };
-  if (onPhone()) { location.href = to.text ? smsTo(to.text, words) : to.email ? mailTo(to.email, subject, words) : telTo(to.call); return; }
-  const d = el('dialog', 'send-pop'), x = el('button', 'send-x', '×'), say = el('p', 'send-say'), go = el('div', 'send-go'), c = el('button', 'btn main', 'Copy the words'), from = document.activeElement; d.setAttribute('aria-label', 'Your message'); d.dataset.live = ''; x.type = c.type = 'button'; x.setAttribute('aria-label', 'Close'); say.setAttribute('role', 'status');
-  c.onclick = async () => { say.textContent = await copy(words) ? 'Copied.' : 'Select the words above and copy them.'; }; go.append(c); const link = (href, t) => { const a = el('a', 'btn', t); a.href = href; go.append(a); }; if (to.email) link(mailTo(to.email, subject, words), 'Email it'); if (to.call && to.call != to.text) link(telTo(to.call), 'Call ' + to.call);
-  d.append(x, el('p', 'send-head', 'Your message'), el('p', 'send-words', words)); if (to.text) { const p = el('p', '', 'Text it to '); p.append(el('b', '', to.text), ' from your phone.'); d.append(p); } d.append(go, say); document.body.append(d);
-  const shut = () => { d.close(); }; x.onclick = shut; d.onclick = e => { if (e.target == d) shut(); }; d.onclose = () => { d.remove(); from?.focus?.(); }; d.showModal();
+// send({ words, subject, to, photos }, t): opens the text or the email, says what it did ('text', 'email' or 'box'). to = { text, email, call }, or left out for the shop itself
+export const send = ({ to, words, subject = 'From your website', photos }, t) => {
+  const s = t.site || {}; to = !to ? { text: s.text, email: s.email, call: s.phone } : typeof to == 'string' ? /@/.test(to) ? { email: to } : { text: to, call: s.phone } : to;
+  const by = to.text ? 'text' : to.email ? 'email' : '', href = by == 'text' ? smsTo(to.text, words) : by ? mailTo(to.email, subject, words) : '', phone = onPhone() && by, name = d => { d.setAttribute('aria-label', 'Your message'); return d; };
+  if (phone && !photos) { go(href); return by; }
+  if (phone) { // a website can't put pictures in a text, so say so before the text opens
+    const d = name(t.dialog(`<h2>Now add your photos</h2><p>Your ${by} opens filled in, but a website can’t put photos in it. Before you hit send, tap the <b>${by == 'text' ? '+' : 'paper clip'}</b> or the camera next to the words and pick them.</p><div class="row"><a class="btn main" href="${esc(href)}">OK, open my ${by}</a></div>`, 'sendit')); t.$('.btn.main', d).addEventListener('click', () => setTimeout(() => d.close(), 600)); return 'box';
+  }
+  const d = name(t.dialog(`<h2>${by ? 'Ready to send' : 'What to tell us'}</h2><p>${to.text ? `Text this to <b>${esc(to.text)}</b>${to.email ? ', or email it' : ''}.` : to.email ? 'Email it, or copy it.' : `Call <b>${esc(to.call)}</b> and tell us this.`}${photos ? ' Add your photos before you hit send.' : ''}</p><textarea class="field" rows="6" readonly aria-label="Your message"></textarea><div class="row">${by ? '<button class="btn main" type="button">Copy it</button>' : `<a class="btn main" href="${telTo(to.call)}">Call ${esc(to.call)}</a>`}${to.email ? `<a class="btn" href="${esc(mailTo(to.email, subject, words))}">Email it</a>` : ''}${by && to.call && to.call != to.text ? `<a class="btn" href="${telTo(to.call)}">Call ${esc(to.call)}</a>` : ''}</div><p class="b-told" role="status"></p>`, 'sendit')), box = t.$('textarea', d);
+  box.value = words; t.$('button.main', d)?.addEventListener('click', async () => { const ok = await copy(words); if (!ok) box.select(); t.$('.b-told', d).textContent = ok ? to.text ? `Copied. Paste it in a text to ${to.text}.` : 'Copied.' : 'Copy the words above.'; }); return 'box';
 };
 // Every askLink in a section
-export const asks = (box, to) => box.addEventListener('click', e => { const a = e.target.closest('[data-ask]'); if (!a || onPhone()) return; e.preventDefault(); send({ to, words: a.dataset.ask, subject: a.dataset.subject }); });
+export const asks = (box, to, t) => box.addEventListener('click', e => { const a = e.target.closest('[data-ask]'); if (!a || onPhone()) return; e.preventDefault(); send({ to, words: a.dataset.ask, subject: a.dataset.subject }, t); });
 
-// Runs a send box (sendBox in parts/send.mjs). set(words, missing): missing = [element, what to say], or nothing when it’s ready to go
-export const sender = (box, to, { subject, photos, after } = {}) => {
-  const q = s => box.querySelector(s), shown = q('.send-words'), say = q('.send-say'), more = q('.send-photos'); let words = '', miss = null; box.classList.add(onPhone() ? 'is-phone' : 'is-pc');
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches, tell = s => { say.textContent = s; }, all = s => [...box.querySelectorAll(s)];
-  const flip = on => { if (!more) return; more.hidden = !on; all('.send-go').forEach(g => { if (!more.contains(g)) g.hidden = on; }); if (on) { more.focus({ preventScroll: true }); more.scrollIntoView({ block: 'nearest' }); } };
-  box.addEventListener('click', async e => {
-    if (e.target.closest('[data-back]')) { flip(false); q('[data-by=text],[data-by=email]')?.focus(); return; }
-    const a = e.target.closest('[data-by]'); if (!a) return; const by = a.dataset.by; if (by == 'call') return;
-    if (miss) { e.preventDefault(); const [f, s] = miss, field = f.matches('input,select,textarea') ? f : f.querySelector('input:checked,input,select,textarea,button') || f; tell(s); f.classList.add('is-missing'); const ok = () => f.classList.remove('is-missing'); f.addEventListener('input', ok, { once: true }); f.addEventListener('change', ok, { once: true }); field.focus({ preventScroll: true }); f.scrollIntoView({ block: 'center', behavior: still ? 'instant' : 'smooth' }); return; }
-    if (by == 'copy') { tell(await copy(words) ? to.text ? `Copied. Paste it in a text to ${to.text}.` : 'Copied.' : 'Select the words above and copy them.'); after?.(by); return; }
-    if (more && !a.dataset.ok && photos?.()) { e.preventDefault(); const g = q('[data-ok]'); g.href = a.href; g.dataset.by = by; flip(true); return; }
-    tell(by == 'text' ? 'Your text is filled in. Hit send in your messages.' : 'Your email is filled in. Hit send in your mail.'); if (a.dataset.ok) setTimeout(() => flip(false), 600); after?.(by);
-  });
-  return { tell, words: () => words, set: (w, m) => { words = w; miss = m || null; box.classList.toggle('is-ready', !miss); shown.textContent = w; tell(''); all('[data-by=text]').forEach(a => { a.href = smsTo(to.text, w); }); all('[data-by=email]').forEach(a => { a.href = mailTo(to.email, subject?.() || 'From your website', w); }); } };
+// Runs the end of a form (ends in parts/send.mjs). words() and subject() give the message as it is now, missing() gives [the part of the form, what to say] when something has to be filled in first
+export const finish = (f, to, t, { words, subject, missing, photos, sent }) => {
+  const { $, $$ } = t, say = $('.b-say', f), told = $('.b-told', f); let m = null; f.noValidate = true; f.classList.toggle('is-pc', !onPhone());
+  const clear = () => { if (!m) return; m[0].classList.remove('is-miss'); m[1].remove(); m[2].removeAttribute('aria-describedby'); m[2].removeAttribute('aria-invalid'); m = null; };
+  const stop = () => { clear(); const x = missing?.(); if (!x) return false; const [box, s] = x, e = document.createElement('span'), field = $('input:checked', box) || $('input,textarea,button', box) || box; e.className = 'b-miss'; e.id = 'miss' + Math.random().toString(36).slice(2, 7); e.setAttribute('role', 'alert'); e.textContent = s; box.append(e); box.classList.add('is-miss'); field.setAttribute('aria-describedby', e.id); if (field.matches('.field')) field.setAttribute('aria-invalid', 'true'); m = [box, e, field]; field.focus({ preventScroll: true }); box.scrollIntoView({ block: 'center', behavior: t.still ? 'instant' : 'smooth' }); return true; };
+  const draw = () => { const w = words(); say.textContent = w; $$('[data-by=email]', f).forEach(a => { a.href = mailTo(to.email, subject(), w); }); };
+  const SAY = { text: 'Your text is filled in. Hit send in your messages.', email: 'Your email is filled in. Hit send in your mail.', box: '' };
+  f.addEventListener('submit', e => { e.preventDefault(); if (stop()) return; draw(); told.textContent = SAY[send({ to, words: words(), subject: subject(), photos: photos?.() }, t)]; sent?.(); });
+  f.addEventListener('click', async e => { const a = e.target.closest('[data-by]'); if (!a || a.dataset.by == 'call') return; if (stop()) return e.preventDefault(); draw(); if (a.dataset.by == 'copy') told.textContent = await copy(words()) ? to.text ? `Copied. Paste it in a text to ${to.text}.` : 'Copied.' : 'Open “What it will say” and copy the words.'; else told.textContent = SAY.email; sent?.(); });
+  const change = () => { if (m && missing()?.[0] != m[0]) clear(); told.textContent = ''; draw(); }; f.addEventListener('input', change); f.addEventListener('change', change); draw(); return { draw, clear };
 };

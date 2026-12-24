@@ -27,5 +27,26 @@
    "style": "normal",
    "stretch": "50% 150%"
   }
+ ],
+ "Sansita": [
+  {
+   "file": "Sansita.woff2",
+   "weight": "800",
+   "style": "normal"
+  }
+ ],
+ "Figtree": [
+  {
+   "file": "Figtree.woff2",
+   "weight": "400 800",
+   "style": "normal"
+  }
+ ],
+ "Caveat Brush": [
+  {
+   "file": "CaveatBrush.woff2",
+   "weight": "400",
+   "style": "normal"
+  }
  ]
 }

@@ -1,5 +1,5 @@
 // Brings a place's front page over into a customer's folder: facts, words, colors, lettering, logo, photos and the moving piece.   node front.mjs <slug> <folder>   (new.sh --front runs it)
-import fs from 'fs'; import P from '../fronts/places.mjs'; import ART from '../fronts/art.mjs'; import NEED from '../fronts/needs.mjs';
+import fs from 'fs'; import P from '../fronts/places.mjs'; import ART from '../fronts/art.mjs'; import NEED from '../fronts/needs.mjs'; import { size } from './engine/help.mjs';
 const [slug, out] = process.argv.slice(2), F = import.meta.dirname + '/../fronts', p = P.find(x => x.slug == slug); if (!p) { console.error(`There’s no front page called “${slug}”. The names are the slugs in tools/fronts/places.mjs.`); process.exit(1); }
 const A = ART[slug] || {}, Q = NEED[slug] || { do: [], on: [] }, say = s => String(s).replace(/<br>/g, ' ').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&'), ask = [], hex = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)), far = (a, b) => Math.hypot(...hex(a).map((v, i) => v - hex(b)[i])), sat = c => { const h = hex(c); return Math.max(...h) - Math.min(...h); }, light = c => { const h = hex(c); return (h[0] * .3 + h[1] * .59 + h[2] * .11) / 255; };
 
@@ -8,8 +8,8 @@ const clock = s => { if (/^closed$/i.test(s)) return []; if (/^24 hours$/i.test(
 const hours = {}, extra = []; for (const [days, name, h] of p.hours || []) { const c = clock(h); if (!c || !days) { extra.push(`${name}: ${h[0].toLowerCase() + h.slice(1)}`); continue; } for (const d of days.split(' ')) hours[d.toLowerCase()] = c; }
 
 const [town, rest = ''] = p.town.split(/,| and /), zip = p.town.match(/\d{5}/)?.[0], more = p.town.match(/ and (.*)$/)?.[1];
-const W = `${p.name} ${p.full || ''} ${p.list || ''}`.toLowerCase(), KIND = [[/body|dent|paintless/, 'body'], [/garage|auto|car\b|motor|tow|detail|stereo|inspection|foreign/, 'garage'], [/barber/, 'barber'], [/nail/, 'nails'], [/hair|salon|lash|beauty|esthetic|skin|glow|tattoo|deep/, 'hair'], [/singer|curley|law|attorney/, 'lawyer'], [/plumb|heating|mechanical/, 'plumber'], [/electric|light it up/, 'electrician'], [/roof/, 'roofer'], [/tree|landscap|fence|yard/, 'landscaper'], [/mason|contract|concrete|architect|paint/, 'builder'], [/fitness|gym/, 'gym'], [/dance|music/, 'classes'], [/dental|dentist/, 'dentist'], [/daycare|child/, 'daycare'], [/animal|cat|pet|paw|dog|lefty/, 'pets'], [/diner|pizza|frank|caffe|roast|cater|menu/, 'restaurant'], [/insur/, 'insurance']], want = (KIND.find(([r]) => r.test(W)) || [0, 'garage'])[1];
-let kind = want; try { const K = Object.keys((await import('./engine/kinds.mjs')).default); const NEAR = { body: ['garage'], barber: ['hair'], nails: ['hair', 'beauty'], electrician: ['trades', 'plumber'], roofer: ['trades', 'plumber', 'builder'], plumber: ['trades'], landscaper: ['yard', 'outside', 'cleaner'], classes: ['gym'], dentist: ['doctor', 'health'], daycare: ['kids'], pets: ['pet'], restaurant: ['food'], insurance: ['lawyer', 'office'], lawyer: ['law', 'office'], builder: ['build', 'contractor'], hair: ['salon', 'beauty'] }; kind = [want, ...NEAR[want] || []].find(k => K.includes(k)) || K.find(k => k.startsWith(want.slice(0, 4))) || K[0]; } catch { }
+const KM = await import('./engine/kinds.mjs'), about = [p.name, p.full, p.list, p.say].filter(Boolean).map(say), BODY = /body|dent|paintless|collision/i.test(p.name + (p.full || '')); let kind = '', type = '';
+for (const w of [about.slice(0, 2).join('. '), about.join('. '), p.kind]) if (!kind) { kind = KM.kindOf(w); type = kind ? KM.flavor(w, kind) : ''; } kind ||= 'shop'; if (kind == 'garage' && BODY) type = 'body'; const FIX = { 'taylor-moving': ['yard', 'mover'], 'camelot-tents': ['shop', ''] }[slug]; if (FIX) [kind, type] = FIX;
 
 // what a button on the front page really does on a finished site
 const act = ([, t, n]) => ({ '=tel': 'call', '=sms': 'text', '=map': 'directions', '=book': 'book', '=#pics': 'photos', '=#menu': /menu/i.test(p.list || t) ? 'menu' : /price|rate/i.test(p.list || '') ? 'prices' : 'services' })[n] || [[/order|shop online|^menu/i, 'order'], [/quote|estimate|price$|send (a|your) (photo|plan|design)|fix this|project|tell us|reach it|show me/i, 'quote'], [/schedule|lesson|tuition|class/i, 'classes'], [/photo|our work|before & after|our cars|our food|haircuts|fences|gallery|see the work/i, 'photos'], [/book|date|time$|visit|fitting|meeting|spot|sign up|chair|groom/i, 'book'], [/team|stylist|barber|teacher|dentist|who you|meet/i, 'people'], [/question|hurt|before (you|i)|first|how to|which|what to|need a|how it/i, 'faq'], [/where (we|i)|find the/i, 'area'], [/open|hours/i, 'hours'], [/review/i, 'reviews'], [/form|papers|id card/i, 'docs']].find(([r]) => r.test(t))?.[1];
@@ -20,6 +20,7 @@ const lst = A.sections ? A.sections.map(([name, note, items, cols]) => ({ name: 
 
 // pictures
 const pics = [...A.ring || [], ...A.stills || [], ...(A.front ? [A.front] : [])].filter(([f], i, L) => L.findIndex(x => x[0] == f) == i), copy = f => fs.copyFileSync(`${F}/art/${slug}/${f}.webp`, `${out}/photos/${f}.webp`); pics.forEach(([f]) => copy(f)); if (A.logo) copy('logo');
+const big = pics.map(([f]) => [f, size(`${F}/art/${slug}/${f}.webp`)]).filter(([, [w, h]]) => w >= 900 && w > h).sort((a, b) => b[1][0] - a[1][0])[0]?.[0] || '';   // wide enough to be the big picture
 const color = p.bg.find(c => light(c) < .93) || p.ink, second = [p.ink, p.on, ...p.bg].filter(c => sat(c) > 60 && far(c, color) > 90)[0] || p.bg.find(c => far(c, color) > 60) || p.ink, back = p.bg.find(c => far(c, color) > 60 && light(c) > .25) || p.bg[1];
 
 // the piece, with its imports pointed at this folder and the few that reach into the old page mended
@@ -28,12 +29,12 @@ if (p.kind == 'bulb') js = js.replaceAll("document.querySelector('.back')", "doc
 fs.writeFileSync(out + '/piece.js', js); const opt = { kind: p.kind, short: p.short || say(p.name).toUpperCase(), ...Object.fromEntries(['dial', 'paints', 'paintBg', 'lh'].filter(k => p[k]).map(k => [k, p[k]])), ...p.opt };
 
 const site = {
-  kind, style: 'standard', wants: { [first]: 1, gallery: pics.length ? 1 : 0, moving: 1 },
+  kind, ...(type && { type }), style: '', wants: { [first]: 1, gallery: pics.length ? 1 : 0, moving: 1 },
   name: say(p.name), ...(p.full && { full: say(p.full) }), ...(p.at && { at: p.at }), town: town.trim(), state: 'MA', ...(zip && { zip }), ...(p.spot && { spot: say(p.spot) }), ...(more && { area: [town.trim(), more] }), phone: p.phone, ...(p.text && { text: p.text }),
   ...(Object.keys(hours).length && { hours }), ...(extra.length && { hoursNote: extra.join('. ') + '.' }),
-  colors: { main: color, second }, fonts: p.fonts, letters: { w: p.w, ls: p.ls, lh: Math.max(p.lh || .92, .92), ...(p.st && { st: p.st }) }, ...(A.logo && { logo: { file: 'logo', plate: A.logo == 'plate' ? 1 : 0 } }),
+  colors: { main: color, second }, fonts: p.fonts, letters: { w: p.w, ...(p.st && { st: p.st }) }, ...(A.logo && { logo: { file: 'logo', plate: A.logo == 'plate' ? 1 : 0 } }),
   piece: { file: 'piece.js', what: '', hint: say(p.hint), back, ink: p.ink, bg: p.bg, opt },
-  home: { head: p.lines.map(say), say: say(p.say), ...(pics.length && { photo: '' }) }, words: p.beats.map(([h, t]) => ({ head: h.map(say), say: say(t) })),
+  home: { head: p.lines.map(say), say: say(p.say), ...(big && { photo: big }) }, words: p.beats.map(([h, t]) => ({ head: h.map(say), say: say(t) })),
   first, second: first == 'call' ? 'services' : 'call', do: does, actions: { ...(label && first != 'call' && { [first]: { label, ...(Q.bar && { short: Q.bar }) } }) },
   ...(lst.length && { list: lst }), ...(A.asof && { listAsOf: say(A.asof) }), ...(pics.length && { photos: pics.map(([file, alt]) => ({ file, alt: say(alt) })) }), ...(p.book && { book: { with: '', url: p.book[1] } }),
   ask, credit: 1,

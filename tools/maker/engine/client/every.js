@@ -1,8 +1,15 @@
-// Runs once on every page: keeps “Open now, until 5” right, and lets people close the strip across the top.
-import { open } from './when.js';
-export default () => {
-  const L = [...document.querySelectorAll('.open-line')].map(e => [e, JSON.parse(e.dataset.clock)]);
-  const tick = () => L.forEach(([e, site]) => { const o = open(site); if (!o.say) return; e.lastElementChild.textContent = o.say; e.classList.toggle('is-open', o.on); e.classList.toggle('is-closed', !o.on); });
-  tick(); if (L.length) { setInterval(tick, 20000); document.addEventListener('visibilitychange', tick); }
-  const s = document.querySelector('.strip'); s?.querySelector('.strip-x').addEventListener('click', () => { let k = ''; s.querySelectorAll('p:not([hidden])').forEach(p => { k += p.textContent; }); try { localStorage.setItem('strip', k); } catch {} s.hidden = true; const m = document.querySelector('header a, main a, main'); m?.focus?.({ preventScroll: true }); });
+// Runs once on every page: open or closed right now, today in every list of hours, the holidays coming up, the notice, and the buttons that copy something.
+import { now, add, open, DAY } from './when.js';
+import { copy } from './send.js';
+export default t => {
+  const { $, $$, site } = t, first = new Map(); let last = '';
+  const paint = () => {
+    const n = now(), o = open(site, n), key = n.iso + o.long; if (key == last) return; last = key; const d = DAY[n.day]; document.documentElement.dataset.now = o.known ? o.on ? 'yes' : 'no' : '';
+    $$('[data-open]').forEach(e => { if (!first.has(e)) first.set(e, e.textContent); e.textContent = o[e.dataset.open == 'long' ? 'long' : 'short'] || first.get(e); });
+    $$('[data-days]').forEach(e => { const on = e.dataset.days.split(' ').includes(d); e.classList.toggle('today', on); if (e.matches('tr,li')) e.toggleAttribute('data-now', on); });
+    $$('.holiday').forEach(e => { e.hidden = e.dataset.until < n.iso || (e.dataset.on || e.dataset.until) > add(n.iso, 14); });
+  };
+  paint(); setInterval(paint, 20000); document.addEventListener('visibilitychange', paint);
+  const b = $('.notice'); if (b) $('.n-shut', b)?.addEventListener('click', () => { try { localStorage.setItem('notice', $('.n-say:not([hidden])', b)?.textContent || ''); } catch {} b.hidden = true; $('header a, main a')?.focus({ preventScroll: true }); });
+  document.addEventListener('click', async e => { const b = e.target.closest('[data-copy]'); if (!b) return; b.dataset.was ??= b.textContent; b.textContent = await copy(b.dataset.copy) ? 'Copied' : b.dataset.copy; clearTimeout(b.wait); b.wait = setTimeout(() => { b.textContent = b.dataset.was; }, 2500); });
 };

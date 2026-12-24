@@ -1,5 +1,5 @@
 // Shared by the parts while the site is built: prices, the list cleaned up, and what the scripts need to know.
-export { wide, word } from './widths.mjs';
+import { DAY, NAME, dayHours } from '../client/when.js';
 // A price as the owner wrote it → a list of prices. A bare number gets a dollar sign
 export const prices = p => (Array.isArray(p) ? p : p == null || p === '' ? [] : [p]).map(x => typeof x == 'number' ? '$' + (x % 1 ? x.toFixed(2) : x) : String(x));
 // '$1,250.50' → 1250.5, anything that isn’t one plain number → null
@@ -12,12 +12,16 @@ export const groups = (site, { only, max } = {}) => {
 };
 export const slug = s => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'x';
 export const guess = (x, words, h) => x?.guess ? ` data-guess="${h.esc(words)}"` : '';
-export const vh = s => `<span class="vh">${s}</span>`;
+export const sr = s => `<span class="sr">${s}</span>`;
 export const and = (L, w = 'and') => L.length < 2 ? L.join('') : `${L.slice(0, -1).join(', ')} ${w} ${L.at(-1)}`;
 // The size a picture really is, read from the finished <img>
 export const size = img => { const g = k => +(new RegExp(`\\s${k}="(\\d+)"`).exec(img) || [])[1] || 0; return [g('width') || 4, g('height') || 3]; };
 // What the scripts need to reach the shop, and to know when it’s open
 export const reach = site => ({ name: site.name, call: site.phone || '', text: site.text || '', email: site.email || '' });
 export const clock = site => ({ hours: site.hours || {}, holidays: site.holidays || [] });
-// A link to the page that has all of it, for a short version on another page. '' when there isn’t one
-export const whole = (h, ids, label) => { for (const id of ids) { const u = h.href(id); if (u && u[0] != '#' && !/^(https?|tel|sms|mailto):/.test(u)) return `<p class="see-all">${h.act(id, { cls: 'btn', label: label[id] || label })}</p>`; } return ''; };
+// A link to the page that has all of it, for a short version on another page. '' when there isn't one
+export const whole = (h, id, label) => { const u = h.href(id); return u && u[0] != '#' && !/^(https?|tel|sms|mailto):/.test(u) ? `<p class="more">${h.act(id, { cls: 'btn', label })}</p>` : ''; };
+// The week, days with the same hours together, days nobody told us about too: [{ days, name, spans }]. spans: null = we don't know
+export const week = site => { const R = []; for (const i of [1, 2, 3, 4, 5, 6, 0]) { const spans = dayHours({ hours: site.hours }, `2026-02-0${i + 1}`).spans, k = JSON.stringify(spans), l = R.at(-1); if (l && l.k == k) l.D.push(i); else R.push({ k, spans, D: [i] }); } return R.map(r => ({ days: r.D.map(i => DAY[i]), name: r.D.length == 7 ? 'Every day' : r.D.length == 1 ? NAME[r.D[0]] : `${NAME[r.D[0]]} ${r.D.length == 2 ? 'and' : 'to'} ${NAME[r.D.at(-1)]}`, spans: r.spans })); };
+// The parts on the page that's being made
+export const onPage = (h, site, part) => { if (h.on) return h.on(part); const id = h.here?.() ?? h.pageId, p = id == 'home' ? site.home : h.pages?.find(p => p.id == id) || site.pages?.find(p => p.id == id); return (p?.parts || []).some(x => (Array.isArray(x) ? x[0] : x) == part); };
