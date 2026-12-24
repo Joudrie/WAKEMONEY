@@ -3,10 +3,10 @@
 //   node tools/team/split.mjs [out] [private]   writes the files, private/team unless you say another folder
 // Out: map.json (every border and who has it), leads.json (the day-by-day calls and what each card needs),
 //      names.json (for the search box, loads on the first tap), towns/<town>.json (one list each)
-import { readFileSync as rd, writeFileSync as wr, mkdirSync, rmSync } from 'node:fs';
+import { existsSync as has, readFileSync as rd, writeFileSync as wr, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
-import { pack, slug, keysFor, checked } from './pack.mjs';
+import { planDays } from './calls.mjs'; import { pack, slug, keysFor, checked } from './pack.mjs';
 const here = import.meta.dirname, P = process.argv[3] || join(here, '../../private'), O = process.argv[2] || join(P, 'team'), js = f => JSON.parse(rd(f, 'utf8'));
 const all = js(join(P, 'all.json')), batch = js(join(P, 'batch.json')), calls = js(join(P, 'calls.json')), cols = js(join(P, 'cols.json')), who = js(join(here, 'who.json')), B = js(join(here, 'borders.json'));
 const OLD = ['x', 'm', 's', 'l', 'j'];                                    // the old prices by type
@@ -25,7 +25,8 @@ cols.towns.forEach((n, t) => {
   names.push({ n: ix.map(i => full[i].n), g: ix, i: ix.map(i => full[i].i), c: ix.map(i => 'GYCR'.indexOf(full[i].c[0])).join(''), k: Object.fromEntries(ix.flatMap((i, j) => keys[i] === slug(full[i].n) + '-' + t ? [] : [[j, keys[i]]])) }); count.push({ n: ix.length, g: ix.filter(i => all[i].S.t >= 65).length, l: ix.filter(i => all[i].S.t >= 65 && checked(full[i])).length, r: ix.filter(i => checked(full[i]) == 2).length });
 });
 put('names.json', names);
-const days = calls.days.map(d => ({ ...d, l: d.l.map(b => { const c = { ...b }; if ('x' in c && 'm' in c) for (const k of ['x', 'm', 's']) delete c[k]; return { ...c, z: { ...full[b.i], key: keys[b.i], gi: b.i } }; }) }));
+const PLAN = process.env.PLAN || join(here, '../../work/leads/call-plan.json'), base = has(PLAN) ? planDays({ plan: js(PLAN), all, full, towns: js(join(P, 'towns.json')), kinds: cols.cols[0].o, calls, keys }) : calls.days;
+const days = base.map(d => ({ ...d, l: d.l.map(b => { const c = { ...b }; if ('x' in c && 'm' in c) for (const k of ['x', 'm', 's']) delete c[k]; return { ...c, z: { ...full[b.i], key: keys[b.i], gi: b.i } }; }) }));
 put('leads.json', { days });
 
 // One list can cover a few small towns. who.json says which, under lists.

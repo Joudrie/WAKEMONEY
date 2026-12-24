@@ -13,7 +13,7 @@ const WX=(()=>{const all=[],stub=[],names=[],got=new Map();let C=null,NM=null,KY
   map:()=>once('m',()=>grab('map.json')),
   keys:()=>{if(KY)return KY;const K=[],I=new Map();for(const L of[all,stub])L.forEach((b,i)=>{if(!K[i])K[i]=b.key;if(!I.has(b.key))I.set(b.key,i)});return KY={K,I}},
   find:(w,max=8)=>{if(!w)return[];const R=[],H={GREEN:0,YELLOW:1,CHECK:2,RED:3};names.forEach((n,i)=>{const p=n.indexOf(w);if(p>=0)R.push([(p?n.includes(' '+w)?1:2:0)*10+H[WX.at(i).c],i])});return R.sort((a,b)=>a[0]-b[0]||a[1]-b[1]).slice(0,max).map(r=>r[1])},
-  area:n=>/ NH$/.test(n)?n:n+' MA'}})();
+  turn:()=>0,area:n=>/ NH$/.test(n)?n:n+' MA'}})();
 const msg=x=>{const m=byId('msg');m.textContent=x||'';m.hidden=!x};
 // Came straight to a town? Its list starts loading right away, together with everything else.
 const early=location.hash.match(/^#town\/([a-z0-9-]+)$/),ahead=early&&window.WMV['towns/'+early[1]+'.json']?[early[1],grab('towns/'+early[1]+'.json').catch(()=>null)]:null;
