@@ -2216,8 +2216,8 @@
  {
   "id": "Lnn-495",
   "name": "Lynn Dental Health",
-  "open": "probably",
-  "why": "The national provider registry (updated 2020) and Birdeye agree on 10 Kirtland St; newest review about 2 years old",
+  "open": "yes",
+  "why": "Google reviews copied on Birdeye, dated Dec 17, 2026 and Apr 7, 2026, both by patients who had been in",
   "site": "down",
   "phone": "(781) 595-2552",
   "phone_ok": "listed",
@@ -2231,11 +2231,14 @@
   "offer": "a button to book a cleaning",
   "hours": "",
   "source": [
+   "https://reviews.birdeye.com/lynn-dental-health-155345372744356?rsource=2",
+   "https://www.yellowpages.com/lynn-ma/mip/lynn-dental-health-479749582",
+   "https://doctor.webmd.com/practice/lynn-dental-health-inc-32ed3827-de2f-4c41-a8b9-df65ac6ce269",
+   "http://lynndentalhealth.localsearch.com",
    "https://reviews.birdeye.com/lynn-dental-health-155345372744356",
    "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1255361424",
    "http://jeyagunadds.com",
-   "https://lynndental.com/",
-   "https://npifinder.com/1255361424/lynn-dental-health-inc"
+   "https://lynndental.com/"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -2975,10 +2978,11 @@
   "offer": "this year's class schedule and registration",
   "hours": "",
   "source": [
+   "https://www.mapquest.com/us/massachusetts/chiampa-dance-center-inc-357948850",
    "http://www.chiampadance.com/",
    "http://www.chiampadance.com/classes.php",
    "http://www.chiampadance.com/registration.php",
-   "https://www.mapquest.com/us/massachusetts/chiampa-dance-center-inc-357948850",
+   "https://production.beakid.com/ma/lynnfield/chiampa-dance-center-address",
    "https://startpage.mapquest.com/us/massachusetts/chiampa-dance-center-357948850"
   ],
   "date": "2026-12-24",
@@ -2988,7 +2992,7 @@
   "id": "Lyn-239",
   "name": "Real Estate with Emma",
   "open": "probably",
-  "why": "Google review dated 2/19/2026 shown on ProvenExpert",
+  "why": "A ProvenExpert profile created February 19, 2026, and a sale from November 2025 on RateMyAgent",
   "site": "page",
   "phone": "(617) 240-0273",
   "phone_ok": "listed",
@@ -3003,6 +3007,7 @@
   "hours": "",
   "source": [
    "https://www.provenexpert.com/en-us/real-estate-with-emma-at-berkshire-hathaway-homeservices-commonwealth/",
+   "https://www.ratemyagent.com/real-estate-agent/emma-dangelo-b15fz4/sales",
    "https://loopnet.ca/commercial-real-estate-brokers/profile/emma-dangelo/0cmqve1b"
   ],
   "date": "2026-12-24",
@@ -4093,7 +4098,7 @@
  {
   "id": "Mal-547",
   "name": "Greater Boston Early Learning Academy",
-  "open": "probably",
+  "open": "yes",
   "why": "ChildcareCenter.us shows an active state license, issued Mar 3, 2025, last checked Oct 2, 2026",
   "site": "down",
   "phone": "(781) 853-7509",
@@ -4306,8 +4311,9 @@
   "offer": "a new patient appointment request button",
   "hours": "",
   "source": [
-   "https://practicefinder.newpatientsinc.com/dental/dr-philip-conti-dmd-malden-ma/",
    "https://www.yellowpages.com/malden-ma/mip/maplewood-dental-associates-5613593",
+   "https://practicefinder.newpatientsinc.com/dental/dr-philip-conti-dmd-malden-ma/",
+   "https://birdeye.com/maplewood-dental-associates-151942033572826",
    "https://www.yellowpages.com/malden-ma/mip/conti-philip-b-dmd-527603382",
    "https://www.yellowpages.com/malden-ma/mip/mccormack-jr-christopher-dmd-552378522",
    "https://www.maplewooddent.com"
@@ -5137,9 +5143,10 @@
   "offer": "photos of your building projects",
   "hours": "",
   "source": [
-   "https://eacolangeli.com",
    "https://www.yellowpages.com/malden-ma/mip/colangeli-e-a-26141740",
-   "https://colangeliea.localsearch.com/"
+   "https://colangeliea.localsearch.com/",
+   "https://thebluebook.com/iProView/266369/colangeli-e-a-const-co-inc/general-contractors//construction-projects/colonial-nissan-471250",
+   "https://eacolangeli.com"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -5454,9 +5461,9 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Electricians, mostly commercial, who also rent out a bucket truck. The site is a shrunken desktop page on a phone and says 2013. The site says they answer 24 hours a day.",
+  "note": "Electricians, mostly commercial, who also rent out a bucket truck. The site says they answer 24 hours a day. It looked tiny on a phone to us, but only because some of its files were blocked, so don't say that.",
   "skip": "",
-  "wrong": "Your site is tiny on a phone and the bottom still says 2013.",
+  "wrong": "The bottom of your website still says 2013.",
   "offer": "a page for your bucket truck rentals",
   "hours": "Mon-Fri 6 a.m.-5 p.m.",
   "source": [
@@ -5762,8 +5769,8 @@
  {
   "id": "Mal-1378",
   "name": "John Cacciatore Plumbing & Heating Inc",
-  "open": "probably",
-  "why": "Yellow Pages matches our phone and address; only undated",
+  "open": "yes",
+  "why": "Cambridge plumbing and gas permits issued November 5, 2026 under the name",
   "site": "down",
   "phone": "(781) 480-3267",
   "phone_ok": "listed",
@@ -5777,6 +5784,7 @@
   "offer": "a button to call for plumbing or heating",
   "hours": "",
   "source": [
+   "https://data.cambridgema.gov/resource/8793-tet2",
    "https://www.yellowpages.com/malden-ma/mip/jc-plumbing-heating-542035985",
    "https://jcplumbingheatingma.localsearch.com/",
    "http://jcplg.com/"
@@ -6308,8 +6316,8 @@
  {
   "id": "Mal-1571",
   "name": "Law Offices of Lisa A. Cheney",
-  "open": "probably",
-  "why": "Yellow Pages and Superpages entries agree with our phone and address; undated",
+  "open": "unsure",
+  "why": "Was probably. Signs point both ways: undated directories still list the Malden office, but the search results show an Avvo page for a lawyer of this name, in another town, marked as no longer practicing. Avvo and Justia stopped us at a bot check, so we only saw them in the results and can't be sure Avvo means the same lawyer.",
   "site": "down",
   "phone": "(617) 512-0115",
   "phone_ok": "listed",
@@ -6319,13 +6327,15 @@
   "page": "",
   "note": "Bankruptcy and estate planning lawyer. lisacheneylaw.com no longer exists. Yellow Pages now links to a plain directory-made page instead.",
   "skip": "",
-  "wrong": "I looked you up and lisacheneylaw.com doesn't open. All I found is a directory page.",
-  "offer": "bankruptcy and estate planning explained simply",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
+   "https://www.avvo.com/attorneys/02186-ma-lisa-cheney-1932260.html",
+   "https://lawyers.justia.com/lawyer/lisa-a-cheney-esq-1488038",
+   "https://lawofficesoflisaacheney.localsearch.com/",
    "https://www.yellowpages.com/malden-ma/mip/law-offices-of-lisa-a-cheney-460078688",
    "https://www.superpages.com/malden-ma/bpp/law-offices-of-lisa-a-cheney-460078688",
-   "https://lawofficesoflisaacheney.localsearch.com/",
    "http://www.lisacheneylaw.com/"
   ],
   "date": "2026-12-24",
@@ -8145,8 +8155,8 @@
  {
   "id": "Med-1125",
   "name": "Murano J R DPM",
-  "open": "probably",
-  "why": "Yellow Pages, Checkbook and the federal provider list agree on address and phone; newest dated sign is a 2021 review",
+  "open": "yes",
+  "why": "Medicare's public list of doctors, dated December 17, 2026, has the doctor with this phone. It only lists people with Medicare claims in the past 12 months.",
   "site": "page",
   "phone": "(781) 396-0120",
   "phone_ok": "listed",
@@ -8154,12 +8164,13 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Podiatry office. Yellow Pages lists the same phone and suite under Dr. Raymond S. Murano, also known as J R Murano. medfordpodiatry.com wouldn't open for us and we can't tell whose it is.",
+  "note": "Podiatry office. Medicare gives 91 Montvale Ave, Stoneham, with the same phone, and the older listings say Medford. They may have moved, so ask. medfordpodiatry.com wouldn't open for us and we can't tell whose it is.",
   "skip": "",
   "wrong": "I couldn't find a website for your podiatry office, only directory listings.",
   "offer": "new patient information and how to book",
   "hours": "",
   "source": [
+   "https://data.cms.gov/provider-data/dataset/mj5m-pzi6",
    "https://www.yellowpages.com/medford-ma/mip/dr-raymond-s-murano-podiatrist-26221175",
    "https://drjosephrobertmuranodpm.localsearch.com/",
    "https://www.checkbook.org/ma/medford/podiatrists/murano-j-r/n769c",
@@ -8567,7 +8578,10 @@
   "offer": "a free estimate button for gutter work",
   "hours": "",
   "source": [
+   "https://www.ibegin.com/directory/visit/16000753",
+   "https://www.checkbook.org/ma/medford/gutter-cleaners/the-gutter-giants/bgxkx",
    "https://www.yellowpages.com/medford-ma/mip/the-gutter-giants-531727909",
+   "https://www.theguttergiants.com",
    "https://www.yellowpages.com/saugus-ma/mip/the-gutter-giants-555126384",
    "http://www.theguttergiants.com/",
    "http://theguttergiants.com",
@@ -10165,8 +10179,10 @@
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/greg-hale-plumbing-heating-579985834",
-   "http://gregtheplumber.com",
-   "https://gregtheplumber.com"
+   "https://data.somervillema.gov/api/v3/views/nneb-s3f7/export.csv?accessType=DOWNLOAD",
+   "https://data.cambridgema.gov/api/v3/views/8793-tet2/export.csv?accessType=DOWNLOAD",
+   "https://gregtheplumber.com",
+   "http://gregtheplumber.com"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -10415,6 +10431,9 @@
   "hours": "",
   "source": [
    "https://www.hincheybrothers.net/contact_us.html",
+   "https://checkbook.org/ma/melrose/plumbers/hinchey-brothers-plumbing-and-heating/nbvf4",
+   "https://www.buildzoom.com/contractor/hinchey-brothers-plumbing-inc",
+   "https://data.somervillema.gov/api/v3/views/nneb-s3f7/export.csv?accessType=DOWNLOAD",
    "https://www.checkbook.org/ma/melrose/plumbers/hinchey-brothers-plumbing-and-heating/nbvf4"
   ],
   "date": "2026-12-24",
@@ -10497,8 +10516,8 @@
  {
   "id": "Mel-385",
   "name": "Melrose Family Chiropractic and Sports Injury Centre",
-  "open": "probably",
-  "why": "Own site up; directories agree; a patient review July 2024; nothing dated 2026",
+  "open": "yes",
+  "why": "Medicare's public list of doctors, dated December 17, 2026, has both of its chiropractors at this address and phone. It only lists clinicians with Medicare claims in the past 12 months. No 2026 review seen.",
   "site": "old",
   "phone": "(781) 665-1497",
   "phone_ok": "site",
@@ -10512,7 +10531,10 @@
   "offer": "a button to request an appointment",
   "hours": "",
   "source": [
-   "https://www.melrosefamilychiropractic.com/"
+   "https://data.cms.gov/provider-data/sites/default/files/resources/52c3f098d7e56028a298fd297cb0b38d_1796422519/DAC_NationalDownloadableFile.csv",
+   "https://www.melrosefamilychiropractic.com/",
+   "https://bluehive.com/provider/melrose-family-chiropractic-and-sports-injury-centre/",
+   "https://trustanalytica.org/us/ma/melrose/reviews/melrose-family-chiropractic-sports-injury-centre"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -10658,7 +10680,9 @@
   "offer": "photos of cars you've detailed",
   "hours": "",
   "source": [
-   "https://www.checkbook.org/ma/melrose/car-washes/auto-image-detailing/qyz1q"
+   "https://www.loc8nearme.com/massachusetts/melrose/auto-image-detailing/5699110/",
+   "https://www.checkbook.org/ma/melrose/car-washes/auto-image-detailing/qyz1q",
+   "https://www.yellowpages.com/melrose-ma/mip/auto-image-detailing-auto-492248956"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -10666,8 +10690,8 @@
  {
   "id": "Mel-464",
   "name": "A Better Companion",
-  "open": "probably",
-  "why": "Listings agree; newest review seen Feb 2025. Nothing from 2026, nothing against.",
+  "open": "yes",
+  "why": "Yelp reviews dated November 9, 2026 and June 1, 2026, shown on MapQuest",
   "site": "down",
   "phone": "(781) 662-4597",
   "phone_ok": "listed",
@@ -10681,9 +10705,10 @@
   "offer": "daycare, grooming and training sign-up",
   "hours": "",
   "source": [
+   "https://startpage.mapquest.com/us/massachusetts/a-better-companion-216550",
+   "https://www.loc8nearme.com/massachusetts/melrose/a-better-companion/5531402/",
    "https://reviews.birdeye.com/a-better-companion-146728991123446",
-   "https://www.checkbook.org/ma/melrose/dog-groomers/a-better-companion/l161h",
-   "https://startpage.mapquest.com/us/massachusetts/a-better-companion-216550"
+   "https://www.checkbook.org/ma/melrose/dog-groomers/a-better-companion/l161h"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -10730,6 +10755,7 @@
   "hours": "",
   "source": [
    "https://pbelmonteesq.com/",
+   "https://pbelmonteesq.com/feed/",
    "https://lawyers.justia.com/lawyer/peter-andrew-belmonte-516703"
   ],
   "date": "2026-12-24",
@@ -10865,8 +10891,8 @@
  {
   "id": "Mel-650",
   "name": "Fischer Neurology Associates",
-  "open": "probably",
-  "why": "Several doctor directories agree on address and phone; nothing dated 2026",
+  "open": "yes",
+  "why": "Medicare's public list of doctors, dated December 17, 2026, has the doctor at this address and phone. It only lists clinicians with Medicare claims in the past 12 months. No 2026 review seen.",
   "site": "uc",
   "phone": "(781) 979-9009",
   "phone_ok": "listed",
@@ -10880,8 +10906,10 @@
   "offer": "office hours, referrals and patient forms",
   "hours": "",
   "source": [
-   "http://fischerneurology.com",
+   "https://data.cms.gov/provider-data/sites/default/files/resources/52c3f098d7e56028a298fd297cb0b38d_1796422519/DAC_NationalDownloadableFile.csv",
+   "https://www.findseniormed.com/provider/1790744886/fischer-edward",
    "https://care.healthline.com/find-care/provider/dr-edward-fischer-1790744886",
+   "http://fischerneurology.com",
    "https://disabilityinfo.org/physicians/fischer-neurology-assc",
    "https://reviews.birdeye.com/dr-edward-fischer-md-155736233666678"
   ],
@@ -11359,8 +11387,10 @@
   "offer": "grooming for nervous or difficult dogs",
   "hours": "",
   "source": [
-   "https://www.superpages.com/peabody-ma/bpp/doggone-purr-fect-10805638",
    "https://www.loc8nearme.com/massachusetts/peabody/doggone-purr-fect/5531752/",
+   "https://www.yellowpages.com/peabody-ma/mip/doggone-purr-fect-10805638",
+   "https://checkbook.org/ma/peabody/dog-groomers/doggone-purr-fect/t6le8",
+   "https://www.superpages.com/peabody-ma/bpp/doggone-purr-fect-10805638",
    "https://www.checkbook.org/ma/peabody/dog-groomers/doggone-purr-fect/t6le8",
    "http://doggonepurrfect1.com",
    "https://www.yellowpages.com/peabody-ma/mip/cowper-bonnie-536984104"
@@ -11518,22 +11548,24 @@
   "name": "PK Motor Cars",
   "open": "probably",
   "why": "Yellow Pages, LocalSearch and Birdeye (68 reviews) agree on address; no 2026 dated proof; nothing says closed",
-  "site": "page",
+  "site": "down",
   "phone": "(978) 826-7403",
   "phone_ok": "listed",
-  "website": "",
+  "website": "http://pkmotorcars.com",
   "ask_for": "",
   "stars": "4.2 (68)",
   "page": "",
   "note": "Used cars and repair. Only directory pages, including an automatic one-page profile. Yellow Pages shows Saturday hours, Birdeye says closed Saturday.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory pages, and they disagree on whether you're open Saturdays.",
+  "wrong": "The website Birdeye lists for you, pkmotorcars.com, doesn't load.",
   "offer": "your cars for sale and correct hours",
   "hours": "",
   "source": [
-   "https://pkmotorcars.localsearch.com/",
-   "https://www.yellowpages.com/peabody-ma/mip/pk-motor-cars-472338453",
    "https://reviews.birdeye.com/pk-motor-cars-150300700",
+   "https://www.yellowpages.com/peabody-ma/mip/pk-motor-cars-472338453",
+   "https://pkmotorcars.localsearch.com/",
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
+   "http://pkmotorcars.com",
    "https://www.yellowpages.com/peabody-ma/used-car-dealers?re=yp",
    "https://www.superpages.com/peabody-ma/used-car-dealers"
   ],
@@ -11786,8 +11818,8 @@
  {
   "id": "Pea-745",
   "name": "St. Ann's Preschool",
-  "open": "probably",
-  "why": "Parish website, current in Dec 2026, lists a Pre-School Director on its staff page; childcare listings agree on address and phone",
+  "open": "yes",
+  "why": "State child care license issued May 18, 2026, shown on ChildcareCenter.us, which last checked it October 2, 2026",
   "site": "page",
   "phone": "(978) 532-3329",
   "phone_ok": "listed",
@@ -11801,6 +11833,7 @@
   "offer": "your programs, hours and how to enroll",
   "hours": "",
   "source": [
+   "https://childcarecenter.us/provider_detail/st_anns_preschool_peabody_ma",
    "https://www.saintannpeabody.org/",
    "https://www.saintannpeabody.org/our-staff",
    "https://childcarecenter.us/provider_detail/st_anns_preschool_peabody_ma",
@@ -12069,8 +12102,9 @@
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/arvanites-law-group-155665484981994",
-   "https://lawyers.justia.com/lawyer/peter-j-arvanites-1809262",
    "https://lawyers.findlaw.com/profile/view/1188393_1",
+   "http://scalawyers.com/",
+   "https://lawyers.justia.com/lawyer/peter-j-arvanites-1809262",
    "https://www.yellowpages.com/peabody-ma/mip/arvanites-law-group-559235448",
    "http://scalawyers.com"
   ],
@@ -12130,8 +12164,8 @@
  {
   "id": "Pea-873",
   "name": "Arthritis Associates, Inc.",
-  "open": "probably",
-  "why": "Medical directory listings and Yellow Pages agree on address and phone (undated); nothing says closed",
+  "open": "unsure",
+  "why": "Nothing dated 2026. Medicare's December 2026 list has no arthritis doctor at their address, so they may have stopped.",
   "site": "none",
   "phone": "(978) 532-4077",
   "phone_ok": "listed",
@@ -12145,6 +12179,7 @@
   "offer": "new patient and referral information",
   "hours": "",
   "source": [
+   "https://data.cms.gov/provider-data/dataset/mj5m-pzi6",
    "https://www.npino.org/npi/arthritis-associates-inc-1316499080.html",
    "https://cortico.health/clinics/peabody-ma/arthritis-associates-65177/",
    "https://www.yellowpages.com/peabody-ma/mip/arthritis-associates-6354988",
@@ -12624,8 +12659,8 @@
  {
   "id": "Pea-1020",
   "name": "Creative Kids Inc",
-  "open": "probably",
-  "why": "Several child care directories agree on address and phone; nothing dated 2026",
+  "open": "unsure",
+  "why": "ChildcareCenter.us says their license isn't in the current state data anymore. Newest review is from April 2022.",
   "site": "page",
   "phone": "(978) 535-3383",
   "phone_ok": "listed",
@@ -12639,6 +12674,7 @@
   "offer": "programs, hours and an enrollment inquiry form",
   "hours": "",
   "source": [
+   "https://childcarecenter.us/provider_detail/creative_kids_child_care_inc_peabody_ma",
    "https://childcarecenter.us/provider_detail/creative_kids_child_care_inc_peabody_ma",
    "https://winnie.com/place/creative-kids-inc-peabody"
   ],
@@ -12663,11 +12699,12 @@
   "offer": "grooming services and how to book",
   "hours": "",
   "source": [
-   "https://www.superpages.com/peabody-ma/bpp/the-elegant-paw-spa-16573756",
    "https://www.loc8nearme.com/massachusetts/peabody/elegant-paws/5531946/",
-   "https://www.checkbook.org/ma/peabody/dog-groomers/elegant-paws/0n3g4",
+   "https://phoenix.aws.mapquest.com/us/massachusetts/the-elegant-paw-spa-26576758",
+   "https://www.yellowpages.com/peabody-ma/mip/the-elegant-paw-spa-16573756",
    "http://valleylane.com",
-   "https://www.yellowpages.com/peabody-ma/mip/the-elegant-paw-spa-16573756"
+   "https://www.superpages.com/peabody-ma/bpp/the-elegant-paw-spa-16573756",
+   "https://www.checkbook.org/ma/peabody/dog-groomers/elegant-paws/0n3g4"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -13070,10 +13107,11 @@
   "offer": "your salon and spa services with prices",
   "hours": "",
   "source": [
+   "https://www.loc8nearme.com/massachusetts/peabody/maurizio-salon-and-day-spa/4070457/",
    "https://www.checkbook.org/ma/peabody/salons/maurizio-salon-and-day-spa/yo0nf",
+   "https://www.yellowpages.com/peabody-ma/mip/maurizio-salon-day-spa-924707",
    "https://www.fresha.com/lp/en/bt/spas/in/us-boston/peabody",
    "http://www.diamondsmagic.com",
-   "https://www.yellowpages.com/peabody-ma/mip/maurizio-salon-day-spa-924707",
    "https://diamonds-magic.myshopify.com"
   ],
   "date": "2026-12-24",
@@ -13414,7 +13452,9 @@
   "source": [
    "https://www.care.com/b/l/allied-care-llc/peabody-ma",
    "https://npifinder.com/1154011609/allied-care-llc",
-   "https://reviews.birdeye.com/d/home-health-care/peabody-ma"
+   "https://npifinder.com/1952966582/allied-care-llc",
+   "https://reviews.birdeye.com/d/home-health-care/peabody-ma",
+   "https://www.agingcare.com/local/allied-care-danvers-in-home-care-ma"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -13616,8 +13656,8 @@
  {
   "id": "Pea-1503",
   "name": "Doroci Electrical Services",
-  "open": "probably",
-  "why": "Superpages and MapQuest listings agree; nothing dated 2026",
+  "open": "yes",
+  "why": "Yelp review dated Feb 19, 2026, shown on MapQuest, for work they did. Two more from Dec 2025.",
   "site": "down",
   "phone": "(978) 531-0000",
   "phone_ok": "listed",
@@ -13631,6 +13671,9 @@
   "offer": "a tap-to-call button for electrical work",
   "hours": "",
   "source": [
+   "https://startpage.mapquest.com/us/massachusetts/doroci-electrical-services-365545276",
+   "https://www.expertise.com/home-improvement/electricians/massachusetts/peabody",
+   "https://www.dorocielectric.com",
    "https://www.superpages.com/peabody-ma/bpp/doroci-electrical-service-469421469",
    "https://phoenix.aws.mapquest.com/us/massachusetts/doroci-electrical-services-353276924",
    "https://www.dorocielectric.com/",
@@ -14016,8 +14059,11 @@
   "offer": "services list and a button to book repairs",
   "hours": "",
   "source": [
-   "https://turnkeyauto.repair",
    "https://turnkeyautorepairma.localsearch.com",
+   "https://www.surecritic.com/auto-repair/in/boston-ma?page=8",
+   "https://repairpal.com/auto-repair-near-me/auto-repair-in-peabody-massachusetts",
+   "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
+   "https://turnkeyauto.repair",
    "https://www.superpages.com/peabody-ma/auto-repair-service?page=2"
   ],
   "date": "2026-12-24",
@@ -14184,11 +14230,11 @@
   "offer": "your electrical services and a call button",
   "hours": "",
   "source": [
+   "https://www.yellowpages.com/peabody-ma/mip/steven-c-papuchis-licensed-electrician-6172301",
    "https://www.facebook.com/p/Steven-C-Papuchis-Licensed-Electrician-100064050099618/",
    "https://scpelectrician.com/",
    "https://angi.com/companylist/us/ma/peabody/electrical.htm",
-   "https://www.homeadvisor.com/c.Electrical.Peabody.MA.-12026.html",
-   "https://www.yellowpages.com/peabody-ma/mip/steven-c-papuchis-licensed-electrician-6172301"
+   "https://www.homeadvisor.com/c.Electrical.Peabody.MA.-12026.html"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -15895,8 +15941,8 @@
  {
   "id": "Pea-3035",
   "name": "North Shore Childcare",
-  "open": "probably",
-  "why": "Yellow Pages, CareLuLu and TheDaycareBook listings agree; no 2026 proof seen",
+  "open": "unsure",
+  "why": "We had it as probably open on listings alone. The license record is missing from current state data, and that page gives 12 Washington St where the others say 17.",
   "site": "down",
   "phone": "(978) 717-5178",
   "phone_ok": "listed",
@@ -15906,14 +15952,15 @@
   "page": "",
   "note": "Licensed daycare center. nschildcare.com does not resolve. Nothing from 2026 was found, so confirm they are still open.",
   "skip": "",
-  "wrong": "The website on your Yellow Pages listing, nschildcare.com, doesn't load.",
-  "offer": "your classrooms, hours and a tour request",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
-   "https://www.yellowpages.com/peabody-ma/mip/north-shore-childcare-469151682",
-   "https://nschildcare.com",
+   "https://childcarecenter.us/provider_detail/north_shore_childcare_llc_peabody_ma",
    "https://thedaycarebook.pages.dev/daycare/north-shore-childcare-llc",
    "https://www.carelulu.com/childcare-in-peabody-ma-01960/north-shore-childcare-peabody/68189",
+   "https://nschildcare.com",
+   "https://www.yellowpages.com/peabody-ma/mip/north-shore-childcare-469151682",
    "https://daycarescan.com/daycare/ma/peabody/north-shore-childcare-llc"
   ],
   "date": "2026-12-24",
@@ -16947,8 +16994,8 @@
  {
   "id": "Rea-568",
   "name": "Ideal EyeCare",
-  "open": "probably",
-  "why": "Own website and listings agree; site copyright 2025, nothing dated 2026.",
+  "open": "yes",
+  "why": "Medicare's public list of doctors, dated December 17, 2026, has its optometrist at this address and phone. It only lists clinicians with Medicare claims in the past 12 months. No 2026 review seen.",
   "site": "old",
   "phone": "(781) 942-9400",
   "phone_ok": "site",
@@ -16962,8 +17009,10 @@
   "offer": "a button to call for an eye exam",
   "hours": "Thu 11am-7pm",
   "source": [
-   "http://ideal-eyecare.com/",
-   "https://reviews.birdeye.com/ideal-eyecare-155743158909756"
+   "https://data.cms.gov/provider-data/sites/default/files/resources/52c3f098d7e56028a298fd297cb0b38d_1796422519/DAC_NationalDownloadableFile.csv",
+   "https://startpage.mapquest.com/us/massachusetts/ideal-eyecare-366412295",
+   "https://reviews.birdeye.com/ideal-eyecare-155743158909756",
+   "http://ideal-eyecare.com/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -17136,6 +17185,7 @@
   "hours": "",
   "source": [
    "https://www.leadingedgeagents.com/team-1/patricia-dewolfe",
+   "https://www.leadingedgeagents.com/sitemap.xml",
    "https://www.ratemyagent.com/real-estate-agent/patricia-dewolfe-b06vz1/sales",
    "http://PatDeWolfe.com/"
   ],
@@ -18004,8 +18054,8 @@
  {
   "id": "Sal-1551",
   "name": "Stephen Zolotas Attorney",
-  "open": "probably",
-  "why": "Two undated directory pages have this phone, but one says 133 Washington St, Salem and the other 215 Newbury St, Peabody",
+  "open": "unsure",
+  "why": "Was probably. Hardly any trace: the search found nothing under this name, and all we have is undated directory pages from one publisher that disagree on the town (Salem or Peabody). The phone is the same on all of them.",
   "site": "down",
   "phone": "(978) 744-5333",
   "phone_ok": "listed",
@@ -18015,14 +18065,14 @@
   "page": "",
   "note": "Same phone and website on both listings, so ask whether the office is in Salem or Peabody now. zolotaslaw.com has a certificate for another name, so phones warn people away; the www address doesn't exist.",
   "skip": "",
-  "wrong": "I looked you up and zolotaslaw.com shows a security warning instead of your website.",
-  "offer": "a site that opens, with your practice areas",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
-   "https://zolotaslaw.com/",
    "https://zolotasstephen.localsearch.com/",
    "https://stephenmzolotasattorneyatlaw.localsearch.com/",
    "https://www.yellowpages.com/peabody-ma/mip/stephen-m-zolotas-attorney-at-law-577512748",
+   "https://zolotaslaw.com/",
    "https://www.yellowpages.com/salem-ma/attorneys",
    "https://www.avvo.com/attorneys/01970-ma-stephen-zolotas-1933846.html",
    "https://zolotaslaw.com"
@@ -18379,20 +18429,22 @@
   "site": "down",
   "phone": "(520) 305-0242",
   "phone_ok": "listed",
-  "website": "https://www.planetxminiglowgolf.com/",
+  "website": "https://sites.google.com/view/planetxminiglowgolf",
   "ask_for": "",
   "stars": "4.1 (46)",
   "page": "https://www.facebook.com/people/Planet-X-Mini-Golf/100081437529964/",
-  "note": "Glow mini golf in Square One Mall. One other listing shows (978) 406-9063; try it if the first number fails.",
+  "note": "Glow mini golf in Square One Mall. Their Facebook page shows this phone. Two directories list a Google page for them that asks visitors to sign in. Another number listed is (978) 406-9063.",
   "skip": "",
-  "wrong": "I went to planetxminiglowgolf.com and it says page not found.",
+  "wrong": "The website listed for you, planetxminiglowgolf.com, doesn't open.",
   "offer": "hours, prices and birthday party booking",
   "hours": "",
   "source": [
-   "https://www.planetxminiglowgolf.com/",
-   "https://golfsimmap.com/venue/us/massachusetts/saugus/planet-x-mini-glow-golf",
+   "https://www.facebook.com/people/Planet-X-Mini-Golf/100081437529964/",
    "https://birthday-party-venues.pages.dev/miniature-golf-course/saugus/planet-x-mini-glow-golf-saugus",
-   "https://minigolfplaces.pages.dev/saugus-ma/planet-x-mini-glow-golf"
+   "https://minigolfplaces.pages.dev/saugus-ma/planet-x-mini-glow-golf",
+   "https://mommypoppins.com/boston-kids/indoor-activities/best-indoor-mini-golf",
+   "https://www.planetxminiglowgolf.com/",
+   "https://golfsimmap.com/venue/us/massachusetts/saugus/planet-x-mini-glow-golf"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -18441,6 +18493,7 @@
   "offer": "lesson list and a sign-up button",
   "hours": "",
   "source": [
+   "https://playguitar.com/teachers/profile/elohim-music-school/",
    "https://elohimmusic.online/",
    "https://elohimmusic.com/",
    "https://prod.bbb.org/us/ma/rowley/category/music-schools",
@@ -18452,8 +18505,8 @@
  {
   "id": "Sau-174",
   "name": "Boston Vision Company",
-  "open": "probably",
-  "why": "Several listings agree; no dated 2026 sign seen",
+  "open": "yes",
+  "why": "Medicare's public list of doctors, dated December 17, 2026, has the office at 335 Main St with this phone. It only lists people with Medicare claims in the past 12 months.",
   "site": "down",
   "phone": "(781) 233-9570",
   "phone_ok": "listed",
@@ -18467,6 +18520,7 @@
   "offer": "a button to request an eye exam",
   "hours": "",
   "source": [
+   "https://data.cms.gov/provider-data/dataset/mj5m-pzi6",
    "https://connect.medicalnewstoday.com/provider/david-mignault-1063576809",
    "https://providers.sharecare.com/find-a-doctor/group-profile/ma-massachusetts/saugus/boston-vision-x33xhg",
    "https://reviews.birdeye.com/boston-vision-company-155768478155722",
@@ -18479,8 +18533,8 @@
  {
   "id": "Sau-229",
   "name": "Indian Rock Stables",
-  "open": "probably",
-  "why": "Own site lists 2025 summer program dates; listings agree; no 2026 date seen",
+  "open": "yes",
+  "why": "Yelp review shown on MapQuest dated August 27, 2026",
   "site": "old",
   "phone": "(781) 502-8800",
   "phone_ok": "site",
@@ -18494,10 +18548,11 @@
   "offer": "boarding, lessons and a waitlist form",
   "hours": "8am-9pm daily",
   "source": [
+   "https://www.mapquest.com/us/massachusetts/indian-rock-stables-304389213",
+   "https://reviews.birdeye.com/indian-rock-stables-166694455388397",
    "http://www.indianrockstables.com/",
    "http://www.indianrockstables.com/childrensactivities.html",
-   "http://www.indianrockstables.com/aboutus.html",
-   "https://reviews.birdeye.com/indian-rock-stables-166694455388397"
+   "http://www.indianrockstables.com/aboutus.html"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -18556,8 +18611,8 @@
  {
   "id": "Sau-383",
   "name": "EXIT Realty Beatrice Assoc.",
-  "open": "probably",
-  "why": "Agent sale dated October 2025 on RateMyAgent; no 2026 proof",
+  "open": "unsure",
+  "why": "We had them as probably open. EXIT no longer lists this office, and our phone number comes from press releases from 2013 and 2017.",
   "site": "down",
   "phone": "(617) 764-5601",
   "phone_ok": "listed",
@@ -18567,14 +18622,17 @@
   "page": "https://www.facebook.com/1223864260995712",
   "note": "Independently owned EXIT office. A 2017 release names Derek Beatrice as broker-owner.",
   "skip": "",
-  "wrong": "Your old web address, exitba.com, now opens a Thai site selling social media accounts.",
-  "offer": "your agents and current listings",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
-   "https://reverejournal.com/?p=15000",
+   "https://exitrealty.com/sitemaps/offices",
+   "https://exitrealty.com/sitemaps/agents/0",
+   "https://exitba.com",
+   "https://rdap.verisign.com/com/v1/domain/exitba.com",
    "https://exitrealtypress.blogspot.com/search/label/Derek%20Beatrice",
    "https://www.ratemyagent.com/real-estate-agent/michelle-kelley-b0pi9g/sales",
-   "https://exitba.com"
+   "https://reverejournal.com/?p=15000"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -18597,6 +18655,8 @@
   "offer": "tap-to-call button for booking a ride",
   "hours": "",
   "source": [
+   "https://www.yellowpages.com/saugus-ma/mip/saugus-center-taxi-546272635",
+   "https://www.yellowpages.com/saugus-ma/taxis",
    "https://taxis-fare.com/mydriver-saugus-center-taxi",
    "https://www.bbb.org/us/ma/saugus/category/taxi",
    "https://www.superpages.com/lynn-ma/taxis"
@@ -18771,7 +18831,9 @@
   "hours": "",
   "source": [
    "https://twiceasnicephotography.com/",
-   "https://twiceasnicephotography.com/blu_front/ANJA/blu_source/contact.php"
+   "https://twiceasnicephotography.com/blu_front/ANJA/blu_source/contact.php",
+   "https://reverejournal.com/2022/09/28/twiceasnice-photography-continues-to-bring-natural-beauty-to-life/",
+   "https://www.mapquest.com/us/massachusetts/twiceasnice-photography-270489939"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -18812,14 +18874,15 @@
   "ask_for": "",
   "stars": "4.9 (94)",
   "page": "",
-  "note": "Site is from 2013 and shrinks to tiny on a phone.",
+  "note": "On a phone it only looked tiny to us because one of its files was blocked. It fits a phone and has a menu button. The truck in their photo shows a second number, (781) 233-7131.",
   "skip": "",
-  "wrong": "Your website is tiny on a phone, I had to pinch to read it.",
+  "wrong": "Your website still says 2013 at the bottom.",
   "offer": "big tap-to-call button for emergencies",
   "hours": "7:30am-5pm, 24-hour emergency",
   "source": [
    "http://platinumplumbing-ma.com/",
-   "https://angi.com/companylist/us/ma/saugus/platinum-plumbing-heating-and-drain-cleaning-reviews-2064143.htm"
+   "https://angi.com/companylist/us/ma/saugus/platinum-plumbing-heating-and-drain-cleaning-reviews-2064143.htm",
+   "https://data.somervillema.gov/api/v3/views/nneb-s3f7/export.csv?accessType=DOWNLOAD"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -18876,8 +18939,8 @@
  {
   "id": "Sau-867",
   "name": "SmartHomes Realty",
-  "open": "probably",
-  "why": "New website marked 2026 with their address and phone",
+  "open": "yes",
+  "why": "Their own website is new: the address smarthomesrealty.net was registered October 6, 2026, and the site shows their Saugus address and phone.",
   "site": "old",
   "phone": "(781) 710-4236",
   "phone_ok": "site",
@@ -18892,8 +18955,9 @@
   "hours": "",
   "source": [
    "https://smarthomesrealty.net/",
+   "https://smarthomesrealty.net/contact",
    "https://smarthomesrealty.net/agents",
-   "https://smarthomesrealty.net/contact"
+   "https://rdap.verisign.com/net/v1/domain/smarthomesrealty.net"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -19001,8 +19065,8 @@
  {
   "id": "Sau-983",
   "name": "Love Joy Nails",
-  "open": "probably",
-  "why": "Fresha and Atly listings agree; no 2026-dated proof seen",
+  "open": "yes",
+  "why": "Customer review dated June 2026 on Loc8NearMe",
   "site": "page",
   "phone": "(781) 666-3959",
   "phone_ok": "listed",
@@ -19016,8 +19080,9 @@
   "offer": "nail prices and a button to book",
   "hours": "",
   "source": [
-   "https://www.fresha.com/lp/en/bt/nail-salons/in/us-boston/saugus",
+   "https://www.loc8nearme.com/massachusetts/saugus/love-joy-nails/3937420/",
    "https://www.atly.com/location/Love-Joy-Nails",
+   "https://www.fresha.com/lp/en/bt/nail-salons/in/us-boston/saugus",
    "https://lovejoynails.com/"
   ],
   "date": "2026-12-24",
@@ -19454,8 +19519,8 @@
  {
   "id": "Sto-210",
   "name": "Robert F. Commito Md, Pc",
-  "open": "probably",
-  "why": "Several listings agree; nothing dated 2026",
+  "open": "yes",
+  "why": "Medicare's public list of doctors, dated December 17, 2026, has the doctor at this address and phone. It only lists clinicians with Medicare claims in the past 12 months. No 2026 review seen.",
   "site": "none",
   "phone": "(781) 662-8100",
   "phone_ok": "listed",
@@ -19469,6 +19534,8 @@
   "offer": "office hours and how to reach you",
   "hours": "",
   "source": [
+   "https://data.cms.gov/provider-data/sites/default/files/resources/52c3f098d7e56028a298fd297cb0b38d_1796422519/DAC_NationalDownloadableFile.csv",
+   "https://care.healthline.com/find-care/provider/dr-robert-commito-1730273822",
    "https://npifinder.com/1265567846/robert-f-commito-md-pc",
    "https://doximity.com/pub/robert-commito-md-0b5fa862"
   ],
@@ -19478,8 +19545,8 @@
  {
   "id": "Sto-232",
   "name": "IMA Construction Corp",
-  "open": "probably",
-  "why": "Several listings agree (Superpages, Birdeye); no dated 2026 proof seen.",
+  "open": "yes",
+  "why": "Cambridge roof permit issued to them on September 28, 2026",
   "site": "down",
   "phone": "(857) 540-6399",
   "phone_ok": "listed",
@@ -19493,6 +19560,7 @@
   "offer": "roofing job photos and a free estimate button",
   "hours": "",
   "source": [
+   "https://data.cambridgema.gov/resource/79ih-g44d",
    "https://www.superpages.com/stoneham-ma/bpp/ima-construction-corp-543118893",
    "https://reviews.birdeye.com/ima-construction-corp-164676255012000",
    "https://www.buildzoom.com/contractor/ima-construction-corp-ma",
@@ -19555,8 +19623,8 @@
  {
   "id": "Sto-488",
   "name": "Commonwealth Surgical Associates",
-  "open": "probably",
-  "why": "Several listings agree; nothing dated 2026",
+  "open": "unsure",
+  "why": "Nothing dated 2026. Medicare's December 2026 list has a different group in their suite and none of theirs.",
   "site": "down",
   "phone": "(781) 279-1123",
   "phone_ok": "listed",
@@ -19570,6 +19638,7 @@
   "offer": "surgeons, procedures and how to book",
   "hours": "",
   "source": [
+   "https://data.cms.gov/provider-data/dataset/mj5m-pzi6",
    "https://connect.medicalnewstoday.com/provider/dr-ronald-nath-1316916489",
    "https://disabilityinfo.org/physicians/commonwealth-surgical-asc",
    "https://startpage.mapquest.com/us/massachusetts/commonwealth-surgical-assoc-pc-271245364",
@@ -19646,7 +19715,9 @@
   "source": [
    "https://wudentistry.com/",
    "https://wudentistry.com/ContactUs.html",
-   "https://reviews.birdeye.com/wu-rong-jang-dmd-168791499195618"
+   "https://reviews.birdeye.com/wu-rong-jang-dmd-168791499195618",
+   "https://npifinder.com/1780723726/rongjang-wu-dmd",
+   "https://local.newpatientsinc.com/dental/rongjang-wu-dmd-stoneham-ma"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -20131,6 +20202,8 @@
   "source": [
    "https://caffeitaliarestaurant.com/wakefield/",
    "https://caffeitaliarestaurant.com/wakefield/hours.html",
+   "https://reviews.birdeye.com/caffe-italia-146758774550405",
+   "https://www.restaurantji.com/ma/wakefield/caffe-italia-/",
    "https://caffeitaliarestaurant.com/wakefield/menu.html"
   ],
   "date": "2026-12-24",
@@ -20212,8 +20285,8 @@
  {
   "id": "Wak-13",
   "name": "Paul W Taylor Co",
-  "open": "probably",
-  "why": "Own website is up and lists the number; moving-site listings; no dated 2026 proof found",
+  "open": "yes",
+  "why": "Federal mover registration updated April 16, 2026, with 6 trucks, and shown as authorized when last checked November 16, 2026",
   "site": "old",
   "phone": "(781) 245-7080",
   "phone_ok": "site",
@@ -20227,8 +20300,10 @@
   "offer": "a form for a free moving estimate",
   "hours": "",
   "source": [
-   "https://www.taylormoving.com/",
-   "https://www.movebuddha.com/movers/ma/paul-w-taylor-co-363030/"
+   "https://www.greatguysmove.com/companies/massachusetts/wakefield/paul-w-taylor-co/",
+   "https://www.movebuddha.com/movers/ma/paul-w-taylor-co-363030/",
+   "https://www.loc8nearme.com/massachusetts/wakefield/paul-w-taylor-co/4192874/",
+   "https://www.taylormoving.com/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -20326,8 +20401,9 @@
   "hours": "",
   "source": [
    "https://www.automatedstereos.com/",
-   "https://www.automatedstereos.com/Contact.html",
-   "https://startpage.mapquest.com/us/massachusetts/automated-stereos-115662"
+   "https://startpage.mapquest.com/us/massachusetts/automated-stereos-115662",
+   "https://www.yellowpages.com/wakefield-ma/mip/automated-stereos-2543927",
+   "https://www.automatedstereos.com/Contact.html"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -20436,8 +20512,8 @@
  {
   "id": "Wak-29",
   "name": "Wakefield Bowladrome",
-  "open": "probably",
-  "why": "Google reviews 8 to 11 months old on Family Action; no dated 2026 post seen",
+  "open": "yes",
+  "why": "Yelp reviews shown on MapQuest dated September 6, 2026 (two), February 28, 2026 and January 16, 2026",
   "site": "page",
   "phone": "(781) 245-7062",
   "phone_ok": "listed",
@@ -20451,6 +20527,7 @@
   "offer": "open hours, lane prices and parties",
   "hours": "",
   "source": [
+   "https://startpage.mapquest.com/us/massachusetts/wakefield-bowladrome-115849",
    "https://www.familyaction.com/activity/wakefield-bowladrome",
    "https://www.mapquest.com/us/massachusetts/wakefield-bowladrome-115849"
   ],
@@ -20989,9 +21066,11 @@
   "offer": "CNA class dates and how to enroll",
   "hours": "",
   "source": [
+   "https://credentialguide.com/providers/health-and-home-care-training-center",
+   "https://dreambound.com/school/health-home-care-training-center-wakefield-ma/home-health-aide",
+   "https://dreambound.com/school/health-home-care-training-center-wakefield-ma/certified-nursing-assistant",
    "https://www.homecaretrainingcenter.com/",
-   "https://www.yellowpages.com/search?geo_location_terms=Wakefield%2C+MA&search_terms=health+home+care+training+center",
-   "https://dreambound.com/school/health-home-care-training-center-wakefield-ma/certified-nursing-assistant"
+   "https://www.yellowpages.com/search?geo_location_terms=Wakefield%2C+MA&search_terms=health+home+care+training+center"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -21027,8 +21106,8 @@
  {
   "id": "Wak-136",
   "name": "Animal Kingdom",
-  "open": "probably",
-  "why": "Directory listings agree; newest dated review seen by me is October 2024",
+  "open": "yes",
+  "why": "Customer review dated May 2026 on Loc8NearMe",
   "site": "page",
   "phone": "(781) 246-3313",
   "phone_ok": "listed",
@@ -21042,6 +21121,7 @@
   "offer": "a button to book a dog groom",
   "hours": "",
   "source": [
+   "https://www.loc8nearme.com/massachusetts/wakefield/animal-kingdom/5531690/",
    "https://www.checkbook.org/ma/wakefield/dog-groomers/animal-kingdom/dhgdh",
    "https://www.loc8nearme.com/massachusetts/wakefield/pet-facilities/"
   ],
@@ -21099,11 +21179,11 @@
  {
   "id": "Wak-154",
   "name": "Animal Attraction",
-  "open": "probably",
-  "why": "Checkbook and another directory list it at 403 Main St; newest review seen by me is 2022",
+  "open": "yes",
+  "why": "Their own Facebook page has a post from December 24, 2026, thanking clients for 29 years in business",
   "site": "page",
   "phone": "(781) 246-2212",
-  "phone_ok": "listed",
+  "phone_ok": "site",
   "website": "",
   "ask_for": "",
   "stars": "",
@@ -21114,6 +21194,7 @@
   "offer": "a button to book a grooming visit",
   "hours": "",
   "source": [
+   "https://www.facebook.com/pages/Animal-Attraction-Pet-Grooming/149193538429627",
    "https://www.checkbook.org/ma/wakefield/dog-groomers/animal-attraction/aopgh",
    "https://www.loc8nearme.com/massachusetts/wakefield/pet-facilities/"
   ],
@@ -21372,8 +21453,9 @@
   "offer": "electrical services you do and a call button",
   "hours": "",
   "source": [
-   "https://www.houzz.com/professionals/electricians/r-collins-electric-inc-pfvwus-pf~815187199",
+   "https://www.yellowpages.com/wakefield-ma/mip/collins-electric-inc-462278171",
    "https://pro.porch.com/wakefield-ma/electricians/r-collins-electric-inc-162521604/pp",
+   "https://www.houzz.com/professionals/electricians/r-collins-electric-inc-pfvwus-pf~815187199",
    "https://www.houzz.co.uk/pro/rcollinselectric725/r-collins-electric-inc"
   ],
   "date": "2026-12-24",
@@ -21666,8 +21748,9 @@
   "offer": "what you ship and a quote request",
   "hours": "",
   "source": [
-   "https://www.pioneerbos.com/",
    "https://prod.bbb.org/us/ma/wakefield/category/freight-forwarding",
+   "https://panjiva.com/Pioneer-International/2107900",
+   "https://www.pioneerbos.com/",
    "https://cn.panjiva.com/Pioneer-International/2107900"
   ],
   "date": "2026-12-24",
@@ -21873,8 +21956,8 @@
  {
   "id": "Wak-353",
   "name": "The Cat's Pajamas Inn",
-  "open": "probably",
-  "why": "Own rates page last updated December 30, 2025; no 2026 review found",
+  "open": "yes",
+  "why": "Customer reviews dated September, August and May 2026 on Loc8NearMe",
   "site": "old",
   "phone": "(781) 587-1298",
   "phone_ok": "site",
@@ -21888,9 +21971,10 @@
   "offer": "rates and a cat boarding reservation request",
   "hours": "",
   "source": [
+   "https://www.loc8nearme.com/massachusetts/wakefield/the-cats-pajamas-inn/5531722/",
+   "https://www.thecatspajamasinn.com/RatesReservationsHours.htm",
    "https://www.thecatspajamasinn.com/",
    "https://www.thecatspajamasinn.com/WhoWeAre.htm",
-   "https://www.thecatspajamasinn.com/RatesReservationsHours.htm",
    "https://checkbook.org/ma/wakefield/pet-sitters/the-cat-s-pajamas-inn/48b6e"
   ],
   "date": "2026-12-24",
@@ -21914,9 +21998,11 @@
   "offer": "a secure site with services and phone",
   "hours": "",
   "source": [
+   "https://www.yellowpages.com/wakefield-ma/nail-salons",
+   "https://classpass.com/studios/mirrored-image-hair-design-wakefield",
+   "https://patch.com/massachusetts/wakefield/spring-at-mirrored-image-hair-design_0644fd3c",
    "https://www.mirroredimagehairdesign.com/",
-   "https://www.yellowpages.com/stoneham-ma/barbers",
-   "https://classpass.com/studios/mirrored-image-hair-design-wakefield"
+   "https://www.yellowpages.com/stoneham-ma/barbers"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -22020,8 +22106,8 @@
  {
   "id": "Wak-380",
   "name": "Tina's Nails and Spa",
-  "open": "probably",
-  "why": "Own site, Yellow Pages and Fresha agree; newest reviews seen on Birdeye are about a year old",
+  "open": "yes",
+  "why": "Customer reviews dated July 2026 and June 2026 on Loc8NearMe",
   "site": "old",
   "phone": "(781) 245-0070",
   "phone_ok": "site",
@@ -22035,9 +22121,10 @@
   "offer": "nail menu with prices and photos",
   "hours": "9-7",
   "source": [
-   "http://www.tinasnailsandspa.com/",
+   "https://www.loc8nearme.com/massachusetts/wakefield/tinas-nail-spa/4068873/",
    "https://reviews.birdeye.com/tina-s-nails-and-spa-170079951639126",
-   "https://www.yellowpages.com/wakefield-ma/nail-salons"
+   "https://www.yellowpages.com/wakefield-ma/nail-salons",
+   "http://www.tinasnailsandspa.com/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -22330,6 +22417,8 @@
   "hours": "",
   "source": [
    "https://acmebuildingservices.com/",
+   "https://acmebuildingservices.com/about.html",
+   "https://www.yellowpages.com/wakefield-ma/mip/acme-building-services-inc-26174676",
    "https://acmebuildingservices.com/contact.html",
    "https://start.cortera.com/company/research/l7o5lvo4q/acme-building-services/"
   ],
@@ -22379,8 +22468,8 @@
   "hours": "",
   "source": [
    "http://www.gregsprinting.com/ginternet.html",
-   "http://www.gregsprinting.com/specials.php",
-   "https://gregorysgraphics.myshopify.com/"
+   "https://gregorysgraphics.myshopify.com/",
+   "http://www.gregsprinting.com/specials.php"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -22634,8 +22723,9 @@
   "hours": "",
   "source": [
    "https://production.beakid.com/ma/wakefield/beyond-self-defense-address",
-   "https://www.checkbook.org/ma/wakefield/martial-arts-instructors/beyond-self-defense/52f02",
-   "https://beyondselfdefense.org"
+   "https://checkbook.org/ma/wakefield/martial-arts-instructors/beyond-self-defense/52f02",
+   "https://beyondselfdefense.org",
+   "https://www.checkbook.org/ma/wakefield/martial-arts-instructors/beyond-self-defense/52f02"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -22957,7 +23047,10 @@
   "offer": "nail services, prices and booking",
   "hours": "",
   "source": [
+   "https://www.loc8nearme.com/massachusetts/woburn/elite-nails-and-spa/4068896/",
+   "https://www.loc8nearme.com/massachusetts/woburn/studio-f-nails/4068874/",
    "https://www.fresha.com/lvp/elite-nails-spa-main-street-woburn-0qGYP1",
+   "https://www.fresha.com/lp/en/bt/nail-salons/in/us-boston/woburn",
    "https://bbb.org/us/ma/woburn/category/nail-salon"
   ],
   "date": "2026-12-24",
@@ -22991,8 +23084,8 @@
  {
   "id": "Wob-470",
   "name": "Callahan Auto Service",
-  "open": "probably",
-  "why": "Birdeye review about 10 months old; MapQuest agrees",
+  "open": "yes",
+  "why": "Yelp review dated August 23, 2026 on MapQuest, and a Google review dated January 30, 2026 on Birdeye",
   "site": "none",
   "phone": "(781) 933-3303",
   "phone_ok": "listed",
@@ -23006,7 +23099,9 @@
   "offer": "what you fix and a call button",
   "hours": "",
   "source": [
+   "https://phoenix.aws.mapquest.com/us/massachusetts/callahan-auto-service-91154",
    "https://reviews.birdeye.com/callahan-auto-service-156041236076100",
+   "https://www.loc8nearme.com/massachusetts/woburn/callahan-auto-service/4612401/",
    "https://phoenix.aws.mapquest.com/us/massachusetts/callahans-auto-service-91154"
   ],
   "date": "2026-12-24",
@@ -23343,12 +23438,15 @@
   "page": "",
   "note": "Now goes by Kutchin Law Group.",
   "skip": "",
-  "wrong": "I opened kutchinlawgroup.com and all it says is 'Hello world! Welcome to WordPress.'",
+  "wrong": "The web address listed for you, kutchinlawgroup.com, only shows a blank starter page that says 'Hello world!'",
   "offer": "who you are, what cases you take and a call button",
   "hours": "",
   "source": [
-   "https://www.avvo.com/attorneys/01801-ma-peri-kutchin-4256956.html",
-   "https://kutchinlawgroup.com/"
+   "https://kutchinlawgroup.com/",
+   "https://rdap.verisign.com/com/v1/domain/kutchinlawgroup.com",
+   "https://reviews.birdeye.com/kutchin-law-group-155665933166082",
+   "https://lawyers.justia.com/lawyer/peri-s-kutchin-1511951",
+   "https://www.avvo.com/attorneys/01801-ma-peri-kutchin-4256956.html"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -23694,6 +23792,7 @@
   "hours": "",
   "source": [
    "https://crdlegal.com",
+   "https://www.avvo.com/attorneys/01801-ma-christopher-deagazio-1335455.html",
    "https://lawyers.justia.com/lawyer/christopher-deagazio-1334609"
   ],
   "date": "2026-12-24",
@@ -23847,8 +23946,8 @@
  {
   "id": "Wob-1324",
   "name": "Adams Animal Clinic",
-  "open": "probably",
-  "why": "Great Pet Care, Birdeye and Checkbook agree on address and phone; no dated 2026 activity seen",
+  "open": "yes",
+  "why": "Customer review dated June 2026 on Loc8NearMe",
   "site": "down",
   "phone": "(781) 933-3369",
   "phone_ok": "listed",
@@ -23862,6 +23961,8 @@
   "offer": "hours, services and how to book",
   "hours": "",
   "source": [
+   "https://www.loc8nearme.com/massachusetts/woburn/adams-animal-clinic/4817567/",
+   "https://startpage.mapquest.com/us/massachusetts/adams-animal-clinic-91146",
    "http://adamsanimalclinic1.placeweb.site",
    "https://vets.greatpetcare.com/woburn/adams-animal-clinic/24952",
    "https://reviews.birdeye.com/adams-animal-clinic-155778604913726"
@@ -24135,8 +24236,8 @@
   "offer": "stringing prices and drop-off times",
   "hours": "",
   "source": [
-   "https://cars.superpages.com/woburn-ma/tennis-racket-restringing-repairing",
    "https://www.mapquest.com/us/massachusetts/nett-strings-co-350750520",
+   "https://cars.superpages.com/woburn-ma/tennis-racket-restringing-repairing",
    "http://www.nettstringsco.com"
   ],
   "date": "2026-12-24",
@@ -24212,6 +24313,9 @@
   "hours": "",
   "source": [
    "https://johnnovelloelectrician.com/",
+   "https://www.yellowpages.com/woburn-ma/mip/john-novello-electrician-553645489",
+   "https://data.cambridgema.gov/api/v3/views/hvtc-3ab9/export.csv?accessType=DOWNLOAD",
+   "https://data.somervillema.gov/api/v3/views/nneb-s3f7/export.csv?accessType=DOWNLOAD",
    "https://angi.com/companylist/us/ma/woburn/john-novello-electrician-reviews-1.htm"
   ],
   "date": "2026-12-24",
@@ -24309,6 +24413,9 @@
   "offer": "grooming, day care and how to book",
   "hours": "",
   "source": [
+   "https://startpage.mapquest.com/us/massachusetts/a-pets-choice-42955243",
+   "https://www.yellowpages.com/woburn-ma/mip/a-pets-choice-503696231",
+   "https://www.checkbook.org/ma/woburn/dog-groomers/a-pet-s-choice/re6u3",
    "http://www.apetschoice.com/",
    "https://checkbook.org/ma/woburn/dog-groomers/a-pet-s-choice/re6u3",
    "https://www.mapquest.com/us/massachusetts/a-pets-choice-42955243"
@@ -24336,7 +24443,8 @@
   "source": [
    "https://www.yellowpages.com/woburn-ma/mip/doucet-remodeling-ltd-26206478",
    "https://angi.com/companylist/us/ma/woburn/doucet-roofing-and-remodeling-ltd-reviews-2097046.htm",
-   "https://www.networx.com/c.doucet-roofing-remodeling"
+   "https://www.networx.com/c.doucet-roofing-remodeling",
+   "https://data.somervillema.gov/api/v3/views/nneb-s3f7/export.csv?accessType=DOWNLOAD"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -24439,8 +24547,8 @@
  {
   "id": "Wob-1691",
   "name": "Just Nails",
-  "open": "probably",
-  "why": "Fresha listing agrees on address and phone; nothing dated 2026",
+  "open": "yes",
+  "why": "Customer review dated June 2026 on Loc8NearMe",
   "site": "page",
   "phone": "(781) 935-4694",
   "phone_ok": "listed",
@@ -24454,7 +24562,9 @@
   "offer": "services, prices and hours on one page",
   "hours": "",
   "source": [
+   "https://www.loc8nearme.com/massachusetts/woburn/just-nails/4069596/",
    "https://www.fresha.com/lvp/just-nails-main-street-woburn-D7w3Za",
+   "https://www.fresha.com/lp/en/bt/nail-salons/in/us-boston/woburn",
    "https://just-nails-ma-3.hub.biz"
   ],
   "date": "2026-12-24",
@@ -24463,8 +24573,8 @@
  {
   "id": "Wob-1720",
   "name": "Doughty & Sons, Inc.",
-  "open": "probably",
-  "why": "Own site loads with a 2026 footer (set by the site vendor); BBB and Birdeye list it. Newest review seen is about two years old.",
+  "open": "yes",
+  "why": "Cambridge gas permit issued June 2, 2026 under the license number on their own website, and a Google review dated January 24, 2026 on Birdeye",
   "site": "old",
   "phone": "(781) 932-3291",
   "phone_ok": "site",
@@ -24478,7 +24588,10 @@
   "offer": "a tap-to-call button for heating service",
   "hours": "",
   "source": [
+   "https://data.cambridgema.gov/api/v3/views/5cra-jws5/export.csv?accessType=DOWNLOAD",
+   "https://data.cambridgema.gov/api/v3/views/qu2z-8suj/export.csv?accessType=DOWNLOAD",
    "https://doughtyandsonsinc.com/",
+   "https://reviews.birdeye.com/doughty-sons-inc-166844127615067?rsource=2",
    "https://reviews.birdeye.com/doughty-sons-inc-166844127615067"
   ],
   "date": "2026-12-24",
@@ -24723,10 +24836,12 @@
   "offer": "your own number, big and tappable",
   "hours": "",
   "source": [
+   "https://checkbook.org/ma/woburn/plumbers/richard-l-black-plumbing/ov1s0",
+   "https://www.homeyou.com/ma/plumber-woburn-costs",
+   "http://www.richardblackplumbing.com",
    "https://www.checkbook.org/ma/woburn/plumbers/richard-l-black-plumbing/ov1s0",
    "http://www.richardblackplumbing.com/",
-   "https://angi.com/companylist/us/ma/woburn/richard-black-plumbing-inc-reviews-148667.htm",
-   "https://www.homeyou.com/ma/plumber-woburn-costs"
+   "https://angi.com/companylist/us/ma/woburn/richard-black-plumbing-inc-reviews-148667.htm"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -24829,8 +24944,8 @@
  {
   "id": "Wob-2012",
   "name": "Chiller Technology",
-  "open": "probably",
-  "why": "Own site and BBB listing agree; federal contracts dated 2025 in a directory. Nothing from 2026 found.",
+  "open": "yes",
+  "why": "US Air Force renewed its chiller maintenance contract with them on April 27, 2026; it now runs to May 11, 2027. A chiller rental contract was renewed April 8, 2026.",
   "site": "old",
   "phone": "(781) 491-0910",
   "phone_ok": "site",
@@ -24844,6 +24959,9 @@
   "offer": "a clean, safe page for service calls",
   "hours": "",
   "source": [
+   "https://api.usaspending.gov/api/v2/awards/CONT_AWD_FA283525P0016_9700_-NONE-_-NONE-/",
+   "https://api.usaspending.gov/api/v2/awards/CONT_AWD_FA283525P0028_9700_-NONE-_-NONE-/",
+   "https://www.govconinabox.com/explore/contractors/profile/chiller-technology-inc-njf9jf",
    "https://www.chillertechnology.com/",
    "https://govconinabox.com/explore/contractors/profile/chiller-technology-inc-njf9jf"
   ],
@@ -24991,6 +25109,8 @@
   "hours": "Thu 2-6:30",
   "source": [
    "https://bexbeautystudio.glossgenius.com/",
+   "https://bexbeautystudio.glossgenius.com/about",
+   "https://bexbeautystudio.glossgenius.com/contact",
    "https://www.beautynailhairsalons.com/US/Woburn/104994962123116/BEX-beauty-studio"
   ],
   "date": "2026-12-24",
@@ -25208,7 +25328,10 @@
   "offer": "class schedule and online registration",
   "hours": "Holiday break Dec 23-Jan 1",
   "source": [
+   "https://www.justdancin.net/just-dancin_newsevents.htm",
+   "https://www.justdancin.net/just-dancin_schedule.htm",
    "https://www.justdancin.net/index.html",
+   "https://beakid.com/ma/woburn/just-dancin--address",
    "https://justdancin.net/",
    "https://www.zoominfo.com/c/just-dancin/478996384"
   ],
@@ -25256,6 +25379,7 @@
   "offer": "a button to send a print file",
   "hours": "",
   "source": [
+   "https://www.loc8nearme.com/massachusetts/woburn/wholesale-printing/8761996/",
    "http://www.wholesaleprintinginc.com/",
    "http://www.wholesaleprintinginc.com/contact.html",
    "https://bbb.org/us/ma/woburn/category/printing-broker"
@@ -25524,8 +25648,9 @@
   "source": [
    "https://startpage.mapquest.com/us/massachusetts/woburn-smiles-646116041",
    "https://npifinder.com/1518534353/woburn-smiles-pc",
-   "https://www.woburnsmiles.com/",
-   "https://www.zocdoc.com/dentist/soo-song-dmd-816915"
+   "https://www.zocdoc.com/dentist/soo-song-dmd-816915",
+   "https://www.zocdoc.com/dentist/katie-kim-dds-820379",
+   "https://www.woburnsmiles.com/"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -25911,8 +26036,9 @@
   "offer": "commercial project photos and a bid request",
   "hours": "",
   "source": [
-   "http://www.w-electric.com/",
    "http://www.w-electric.com/contactus.html",
+   "https://rdap.verisign.com/com/v1/domain/w-electric.com",
+   "http://www.w-electric.com/",
    "http://www.w-electric.com/home.html"
   ],
   "date": "2026-12-24",
@@ -26034,9 +26160,11 @@
   "offer": "class dates and a sign-up button",
   "hours": "",
   "source": [
+   "https://prod.bbb.org/us/ma/woburn/category/driving-lessons",
+   "https://www.yellowpages.com/woburn-ma/driving-instruction",
+   "https://www.superpages.com/woburn-ma/other-schools-instruction",
    "http://www.porterdrivingschool.com/",
-   "https://bbb.org/us/ma/woburn/category/driving-lessons",
-   "https://www.yellowpages.com/woburn-ma/driving-instruction"
+   "https://bbb.org/us/ma/woburn/category/driving-lessons"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -26044,8 +26172,8 @@
  {
   "id": "Wob-4058",
   "name": "Hammond Square Children's School",
-  "open": "probably",
-  "why": "Care.com and MapQuest both list it at 533 Main St with the same hours; undated",
+  "open": "unsure",
+  "why": "We had it as probably open on two undated listings. No license record turned up, and nothing newer than 2013.",
   "site": "down",
   "phone": "(781) 376-9009",
   "phone_ok": "listed",
@@ -26055,12 +26183,14 @@
   "page": "",
   "note": "Preschool for ages about 2 to 5. No dated 2026 sign found and no new search was possible.",
   "skip": "",
-  "wrong": "The web address listed for you, hammondsqschool.org, doesn't load at all.",
-  "offer": "ages, hours and a tour request button",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
    "https://www.mapquest.com/us/massachusetts/hammond-square-childrens-school-91988",
    "https://www.care.com/b/l/hammond-square-children-s-school/woburn-ma",
+   "https://childcarecenter.us/massachusetts/woburn_ma_childcare",
+   "https://childcarecenter.us/massachusetts/woburn_ma_childcare?page=2",
    "http://hammondsqschool.org",
    "https://startpage.mapquest.com/us/massachusetts/hammond-square-childrens-school-91988"
   ],
@@ -26142,8 +26272,8 @@
  {
   "id": "Wob-4093",
   "name": "Pro Trades Academy",
-  "open": "probably",
-  "why": "Own Linktree joined Nov 2025 with a grand-opening raffle and WhatsApp link; no 2026-dated post seen",
+  "open": "yes",
+  "why": "Their own Linktree page was last changed February 21, 2026. That's the only 2026 date found, so it's thin",
   "site": "uc",
   "phone": "(857) 800-2011",
   "phone_ok": "site",

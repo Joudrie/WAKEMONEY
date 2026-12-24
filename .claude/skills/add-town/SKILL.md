@@ -82,14 +82,14 @@ Run `listings.py` on that list too, then pile it the same way (prefix `danb`). N
 ```
 node tools/site.mjs open && node $S/apply.mjs && python3 -I $S/plan.py && node $S/verify.js && python3 -I $S/cross.py
 ```
-Run `python3 -I $S/probe.py --plan ~/leads/wide.json` too, in the background: it tries name + trade addresses for everybody without a working website, and a hit marked phone is nearly always theirs. `verify.js` opens every website on the plan again and says where "what's wrong" may not be true anymore. `cross.py` holds the plan against the Yellow Pages lists and shows every other phone number or website. Look at each one it prints. Then open ten random names by hand: website, phone, proof that they're open. If two or more are wrong, that pile gets done again.
+Run `python3 -I $S/probe.py --plan ~/leads/wide.json` too, in the background: it tries name + trade addresses for everybody without a working website, and a hit marked phone is nearly always theirs. `verify.js` opens every website on the plan again and says where "what's wrong" may not be true anymore. `cross.py` holds the plan against the Yellow Pages lists and shows every other phone number or website. Look at each one it prints. Never say a site is tiny on a phone if it loads its files from `assets.myregisteredsite.com`: those are blocked for us, and the site is fine on a real phone. Then open ten random names by hand: website, phone, proof that they're open. If two or more are wrong, that pile gets done again.
 
 ## 7. The call plan
 Settings are in `work/leads/plan.json`: who calls which towns, how many a day, the first day, days off, and `done`, the IDs already called. One person per town, so nobody gets called twice. Names from a new town fill the days that are still open, then get days after the last one. The rest wait under "Next", grouped by kind.
 
-Days that are already set stay put. When a name drops out, `plan.py` puts the best one of the same kind in its place and says so. `--fresh` deals every day again, so never use it once Sean is calling. More settings, each a list of IDs with the reason:
+Days that are already set stay put. When a name drops out, `plan.py` puts the best one of the same kind in its place and says so. If nobody is waiting, it takes one from the last days, so only the end of the plan gets shorter. `--fresh` deals every day again, so never use it once Sean is calling. More settings, each a list of IDs with the reason:
 - `hold`: off the plan until the right phone is proven.
-- `late`: goes on the very last day, because the newest sign of life is old.
+- `late`: goes on the very last days, because the newest sign of life is old.
 - `kind` and `name`: when the records have the wrong kind of business or an old name.
 
 Two more lists live in `work/leads/`. `no-mail.json` holds businesses whose only email looked personal: `apply.mjs` empties it and keeps the phone. Make it with `mail.py`. `no-address.json` holds places whose street address we don't print.

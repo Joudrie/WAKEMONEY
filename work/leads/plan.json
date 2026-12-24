@@ -37,7 +37,7 @@
    "max": 1000,
    "per_day": 20,
    "start": "2027-01-05",
-   "note": "Monday, January 18 is a holiday, so it's skipped. The very last day is places with only old signs of life, so some may be gone."
+   "note": "Monday, January 18 is a holiday, so it's skipped. Most of the last two days are places with only old signs of life, so some may be gone."
   }
  ],
  "next": "These were looked up once, so check their website on your phone before you dial.",
@@ -52,7 +52,8 @@
   "Bev-1873": "Shop",
   "Med-1298": "Painter, yard, cleaning, home help",
   "Bev-1100": "Garage, body shop",
-  "Med-385": "Shop"
+  "Med-385": "Shop",
+  "Med-1125": "Doctor, clinic"
  },
  "hold": {
   "Sau-571": "Two phone numbers, 233-9191 on the listings and 231-9191 on Justia. Neither is proven.",
@@ -72,10 +73,18 @@
   "Pea-1014": "Newest sign is from 2019.",
   "Bev-1002": "They have a phone version that works, it only looks dated. A hard sell.",
   "Dan-1483": "Newest review is about 6 years old.",
-  "Bev-1811": "Their site is short and from 2016, but it fits a phone. A hard sell."
+  "Bev-1811": "Their site is short and from 2016, but it fits a phone. A hard sell.",
+  "Med-1063": "Newest dated sign is from 2014.",
+  "Med-1300": "Newest dated sign is from April 2020 and the website is gone.",
+  "Wob-1592": "Newest dated sign is a permit from 2016.",
+  "Wob-1467": "Newest review is from 2021 and the website is dead.",
+  "Sau-813": "Newest sign is a news story from September 2022.",
+  "Lyn-18": "Newest review is from January 2022, their site stops at the 2018-2019 season.",
+  "Mal-696": "Nothing dated after December 2017."
  },
  "name": {
   "Wak-21": "First Class Tattoo Removal (was New Beginnings)",
-  "Mal-696": "Maplewood Dental Associates"
+  "Mal-696": "Maplewood Dental Associates",
+  "Med-2654": "Perez Landscape & Construction"
  }
 }

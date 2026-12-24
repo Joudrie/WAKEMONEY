@@ -65,17 +65,25 @@ for who in S['who']:
     # "late" in plan.json: the newest sign of life is old, so they get the very last days.
     LATE=[p for p in L if p['id'] in S.get('late',{})]; by={p['id']:p for p in L if p not in LATE}; old=collections.defaultdict(list); [old[o['date']].append(o) for o in OLD if o['who']==who['name'] and o['date']]; old={d:q for d,q in old.items() if not all(o['id'] in S.get('late',{}) for o in q)}
     kept={o['id'] for q in old.values() for o in q if o['id'] in by}; pool=[p for p in by.values() if p['id'] not in kept]; D=[]; per=who['per_day']; near=lambda p,w:min(G[p['g']][1],4)==min(w,4)
-    for d in sorted(old):
-        q=[by[o['id']] for o in old[d] if o['id'] in by]; mon=dt.date.fromisoformat(d).weekday()==0
+    ds=sorted(old); cur={d:[by[o['id']] for o in old[d] if o['id'] in by] for d in ds}; hair=lambda p,d:p['g']==4 and dt.date.fromisoformat(d).weekday()==0
+    def take(d,g):
+        """The next name for a gap on day d: same kind first, then a kind called at the same time of day. From the names without a day, or else from the last days, so it's always the end of the plan that gets shorter."""
+        for ok in (lambda p:p['g']==g,lambda p:near(p,G[g][1]) and not hair(p,d)):
+            for q in [pool]+[cur[e] for e in reversed(ds) if e>d]:
+                new=next((p for p in sorted(q,key=lambda p:-p['rank']) if ok(p)),None)
+                if new: q.remove(new); return new
+    for d in ds:
+        q=cur[d]
         for o in old[d]:
-            if o['id'] in by: continue
-            w=G[gi(o['kind'])][1]; new=next((p for p in pool if p['g']==gi(o['kind'])),None) or next((p for p in pool if near(p,w) and not(mon and p['g']==4)),None); print(d,o['id'],o['name'],'is out,',(new['id']+' '+new['name']+' takes the place') if new else 'nobody of that kind left')
-            if new: pool.remove(new); q.append(new)
-        while len(q)<per and pool:
-            new=next((p for p in pool if p['g'] in {x['g'] for x in q}),None) or next((p for p in pool if not(mon and p['g']==4)),None)
+            if o['id'] in by or d==ds[-1] and o['id'] in S.get('late',{}): continue
+            new=take(d,gi(o['kind'])); print(d,o['id'],o['name'],'is out,',(new['id']+' '+new['name']+' takes the place') if new else 'nobody left for the place')
+            if new: q.append(new)
+        while 0<len(q)<per and d!=ds[-1]:
+            new=next(filter(None,(take(d,g) for g,_ in collections.Counter(p['g'] for p in q).most_common())),None)
             if not new: break
-            pool.remove(new); q.append(new)
-        if q: D.append((dt.date.fromisoformat(d),q))
+            q.append(new)
+    for d in ds:
+        if cur[d]: D.append((dt.date.fromisoformat(d),cur[d]))
     nxt=lambda:D[-1][0]+dt.timedelta(1) if D else dt.date.fromisoformat(who['start'])
     D+=order(pack(pool,per),nxt()); short=D.pop()[1] if LATE and D and len(D[-1][1])<per else []; D+=order(pack(short,per),nxt()) if not LATE else []
     if LATE:   # fill up the last short day with them, then their own days
