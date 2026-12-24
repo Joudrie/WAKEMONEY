@@ -11,6 +11,7 @@ const code = t => t.code || t.n.replace(/ /g, '').slice(0, 3); // a town whose f
 for (const t of has(W('towns.json')) ? J(W('towns.json')) : []) {
   const f = W(t.dir + '/town.json'); if (!has(f)) { console.log(t.n, 'has no town.json yet, skipped'); continue; }
   const T = J(P('towns.json')), i = T.findIndex(x => x.n == t.n), row = { n: t.n, busy: t.busy, ...(t.park ? { park: t.park } : {}), ...(t.code ? { code: t.code } : {}) };
+  if (i < 0 && t.code && code(t) != t.n.replace(/ /g, '').slice(0, 3) && !/\bcode\b['"]/.test(rd(join(R, 'tools/sheet.py'), 'utf8')) && !process.argv.includes('--anyway')) { console.log(t.n, 'left out: tools/sheet.py has to read the towns\' own "code" first, or it stops. The one line is in work/2-status.md.'); continue; }
   if (i < 0) T.push(row); else T[i] = row; wr(P('towns.json'), JSON.stringify(T, null, 1));
   if (new Set(T.map(code)).size < T.length) throw new Error(t.n + ' starts with the same three letters as another town, so their IDs would clash. Give it its own "code" in towns.json, three letters nobody uses. CODE in tools/sheet.py has to read it too.');
   if (i < 0) cols('add', f); // a town that's already in keeps its rows

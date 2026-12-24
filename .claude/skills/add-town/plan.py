@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Writes the call plan from private/ (after apply.mjs) and work/leads/fixes.json. Run it from the repo.
-  python3 -I .claude/skills/add-town/plan.py
+  python3 -I .claude/skills/add-town/plan.py            days already in call-plan.json stay, new names go after them
+  python3 -I .claude/skills/add-town/plan.py --fresh    deal out all the days again
 Settings are in work/leads/plan.json: who calls which towns, how many, the first day, days to skip, and "done", the IDs already called. Writes work/leads/call-plan.md (to read) and call-plan.json (for the site).
 Only names that were looked up and passed go in: open yes or probably, a confirmed phone, no good website, not a chain. The dated days only take names that were looked at twice. The rest wait under "Next"."""
-import json,re,datetime as dt,collections
+import json,re,sys,os,datetime as dt,collections
 J=lambda f:json.load(open(f)); A,T,CO,CARDS,X,S=J('private/all.json'),J('private/towns.json'),J('private/cols.json'),J('private/calls.json'),{x['id']:x for x in J('work/leads/fixes.json')},J('work/leads/plan.json')
 KIND=CO['cols'][0]['o']; code=lambda t:t.get('code') or t['n'].replace(' ','')[:3]; n=[0]*len(T); card={b['i']:b for d in CARDS['days'] for b in d['l']}; DONE=set(S.get('done',[]))
 # group: heading, when to call (order in the day, words, short), the words that stay the same all day, kinds in it
@@ -23,7 +24,7 @@ tel=lambda p:re.sub(r'\D','',p)[-10:]; fmt=lambda p:'-'.join((tel(p)[:3],tel(p)[
 P=[]
 for i,a in enumerate(A):
     t=a.get('tn') or 0; n[t]+=1; ID=f"{code(T[t])}-{n[t]}"; x=X.get(ID); b=card.get(i) or {}
-    if not x or ID in DONE or x['open'] not in('yes','probably') or x['site'] in('fine','ask') or x['skip'] or len(tel(x['phone'] or ''))<10 or x['phone_ok']=='no' or a['S'].get('no') and not b: continue
+    if not x or ID in DONE or ID in S.get('hold',{}) or x['open'] not in('yes','probably') or x['site'] in('fine','ask') or x['skip'] or len(tel(x['phone'] or ''))<10 or x['phone_ok']=='no' or a['S'].get('no') and not b: continue
     ask=x['ask_for'] or b.get('ask','') or ''; ask='' if re.match(r'(the |an? |owner|office|manager|whoever)',ask,re.I) else ask; k=S.get('kind',{}).get(ID) or KIND[a['S']['v'][0]]   # "kind" in plan.json fixes a place the records call the wrong thing
     P.append(dict(id=ID,name=a['n'].strip(),town=T[t]['n'],kind=k,g=gi(k),phone=fmt(x['phone']),ask=ask,open=x['open'],why=x['why'],site=x['site'],wrong=x['wrong'] or x['note'],offer=x['offer'],hours=x['hours'],stars=x['stars'],score=a['S']['t'],twice=bool(x['wrong']) and (x.get('looks',1)>1 or T[t]['n'] not in S['new']),fp=b.get('fp',''),
       rank=a['S']['t']+(12 if b.get('fp') else 0)+(4 if x['open']=='yes' else 0)+(3 if x['site'] in('down','uc') else 0)-(15 if gi(k)==8 else 0)))
@@ -31,6 +32,7 @@ seen={}   # same phone twice = one call
 for p in sorted(P,key=lambda p:(not p['twice'],-p['rank'])): seen.setdefault(p['phone'],p)
 P=sorted(seen.values(),key=lambda p:(-p['rank'],p['id'])); print(len(P),'names passed',dict(collections.Counter(p['town'] for p in P)))
 used=set(); OUT=[]
+OLD=[] if '--fresh' in sys.argv or not os.path.exists('work/leads/call-plan.json') else J('work/leads/call-plan.json')
 def pack(L,per):
     """Fill days with one kind each. What's left over goes together, kinds that share a time of day first."""
     by=collections.defaultdict(list); [by[p['g']].append(p) for p in L]; days=[]; rest=[]
@@ -59,7 +61,17 @@ def row(p,j): return f"{j}. **{esc(p['name'])}**{' ✓' if p['open']=='yes' else
 M=[S['top'].strip(),'']; save=lambda p,**k:OUT.append(dict(**k,time=G[p['g']][2],group=G[p['g']][0],line=G[p['g']][3],**{c:p[c] for c in('id','name','town','kind','phone','ask','open','why','site','wrong','offer','hours','stars','score','fp')}))
 for who in S['who']:
     home=[p for p in P if p['twice'] and p['town'] in who['towns'] and p['id'] not in used]; more=[p for p in P if p['twice'] and p['town'] in who.get('fill',[]) and p['id'] not in used]; L=(home+more)[:who['max']]; used|={p['id'] for p in L}
-    D=order(pack(L,who['per_day']),dt.date.fromisoformat(who['start'])); M+=[f"# {who['name']}: {len(L)} names",'',who['note'],'']
+    # Days already handed out stay as they are. Whoever dropped out is replaced by the best name of the same kind, and new names get new days after the last one.
+    old=collections.defaultdict(list); by={p['id']:p for p in L}; [old[o['date']].append(o) for o in OLD if o['who']==who['name'] and o['date']]; kept={o['id'] for q in old.values() for o in q if o['id'] in by}; pool=[p for p in L if p['id'] not in kept]; D=[]
+    for d in sorted(old):
+        q=[by[o['id']] for o in old[d] if o['id'] in by]
+        for o in old[d]:
+            if o['id'] in by: continue
+            w=G[gi(o['kind'])][1]; new=next((p for p in pool if p['g']==gi(o['kind'])),None) or next((p for p in pool if G[p['g']][1]==w and p['g']!=4),None); print(d,o['id'],o['name'],'is out,',(new['id']+' '+new['name']+' takes the place') if new else 'nobody of that kind left')
+            if new: pool.remove(new); q.append(new)
+        if q: D.append((dt.date.fromisoformat(d),q))
+    D+=order(pack(pool,who['per_day']),D[-1][0]+dt.timedelta(1) if D else dt.date.fromisoformat(who['start']));
+    M+=[f"# {who['name']}: {len(L)} names",'',who['note'],'']
     for k,(d,q) in enumerate(D,1):
         q.sort(key=lambda p:(G[p['g']][1],p['g'],-p['rank'])); gs=list(dict.fromkeys(p['g'] for p in q)); big=[g for g,_ in collections.Counter(p['g'] for p in q).most_common(2)]; M+=[f"## Day {k}, {d.strftime('%a %b')} {d.day}: {' + '.join(G[g][0].split(',')[0] if len(gs)>1 else G[g][0] for g in big)}{' + more' if len(gs)>2 else ''}",'']; j=0
         for g in gs:

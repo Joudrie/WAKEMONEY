@@ -3,7 +3,11 @@
  "new": [
   "Peabody",
   "Medford",
-  "Malden"
+  "Malden",
+  "Lynn",
+  "Danvers",
+  "Beverly",
+  "Salem"
  ],
  "off": [
   "2027-01-18"
@@ -24,15 +28,19 @@
    "fill": [
     "Peabody",
     "Medford",
-    "Malden"
+    "Malden",
+    "Lynn",
+    "Danvers",
+    "Beverly",
+    "Salem"
    ],
-   "max": 200,
+   "max": 1000,
    "per_day": 20,
    "start": "2027-01-05",
    "note": "Monday, January 18 is a holiday, so it's skipped."
   }
  ],
- "next": "Ready when the first 200 are done. These were looked up once, so check their website on your phone before you dial.",
+ "next": "These were looked up once, so check their website on your phone before you dial.",
  "kind": {
   "Pea-1014": "Remodeler, builder",
   "Pea-1841": "Shop",
@@ -40,5 +48,8 @@
   "Wak-328": "Shop",
   "Wob-1467": "Shop",
   "Mal-1274": "Daycare, preschool"
+ },
+ "hold": {
+  "Sau-571": "Two phone numbers, 233-9191 on the listings and 231-9191 on Justia. Neither is proven."
  }
 }

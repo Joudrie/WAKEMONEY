@@ -22,5 +22,32 @@
   "box": "-71.10,-71.01,42.41,42.45",
   "busy": "eastern ave|pleasant st|main st|broadway|salem st|highland ave|ferry st|centre st|lebanon st|summer st|washington st|maplewood st|cross st|exchange st|medford st|florence st|beach st|fellsway|lynn st|holden st|riverside park",
   "park": "commercial st|canal st|kennedy dr|charles st|quarry ln|savin st|dartmouth st"
+ },
+ {
+  "n": "Lynn",
+  "busy": "western ave|lynnway|boston st|union st|washington st|essex st|chestnut st|broadway|lynnfield st|market st|exchange st|lewis st|broad st|summer st|munroe st|central ave|eastern ave|state st",
+  "code": "Lnn",
+  "dir": "../towns/lynn"
+ },
+ {
+  "n": "Salem",
+  "busy": "highland ave|essex st|washington st|congress st|lafayette st|derby st|loring ave|canal st|bridge st|boston st|north st|jefferson ave|wharf st|federal st|front st|church st|mason st",
+  "park": "technology way|swampscott rd|jefferson ave park",
+  "code": "Sal",
+  "dir": "../towns/salem"
+ },
+ {
+  "n": "Beverly",
+  "busy": "cabot st|rantoul st|dodge st|hale st|enon st|elliott st|herrick st|park st|essex st|conant st|west st",
+  "park": "cummings ctr|cummings center|dunham rd|dunham ridge|sohier rd|tozer rd|brimbal ave|enon st park",
+  "code": "Bev",
+  "dir": "../towns/beverly"
+ },
+ {
+  "n": "Danvers",
+  "busy": "newbury st|andover st|maple st|endicott st|independence way|high st|sylvan st|elm st|conifer hill dr|water st|liberty st|centre st|garden st",
+  "park": "electronics ave|corporate pl|southside rd|liberty tree mall|rosewood dr|prince pl|cherry hill dr|ferncroft rd|constitution ln|conant st",
+  "code": "Dan",
+  "dir": "../towns/danvers"
  }
 ]
