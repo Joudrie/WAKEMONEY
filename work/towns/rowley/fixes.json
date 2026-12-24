@@ -196,7 +196,11 @@
    "https://www.superpages.com/rowley-ma/bpp/rowley-ready-mix-inc-458794821",
    "http://www.rowleyconcretecutting.com"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I tried rowleyconcretecutting.com and it doesn't load.",
+  "offer": "a button to order a concrete delivery",
+  "hours": ""
  },
  {
   "id": "Row-158",
@@ -207,17 +211,22 @@
   "phone_ok": "site",
   "website": "http://www.platinum-pools.com",
   "website_state": "old",
-  "note": "Site is a basic free WordPress blog with a thin About page. A designer's 2026 version is also online at arthurflammia.github.io/platinum-pools-site, so someone may already be rebuilding it.",
+  "note": "Site is a free WordPress.com blog; it fits a phone but the About Us page is blank and photos date to 2016. Another design is online at arthurflammia.github.io/platinum-pools-site, so someone may already be pitching them.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://platinumpools.wordpress.com/about-us/",
    "https://platinumpools.wordpress.com/",
    "https://arthurflammia.github.io/platinum-pools-site/",
    "https://www.checkbook.org/ma/rowley/swimming-pool-services/platinum-pools/168yo"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I looked at your website and the About Us page is blank.",
+  "offer": "book a pool opening or closing",
+  "hours": "8 AM - 5 PM (weekdays)"
  },
  {
   "id": "Row-175",
@@ -276,11 +285,16 @@
   "stars": "",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/rowley-ma/mip/begins-woodworking-2621302",
    "https://www.yellowpages.com/rowley-ma/carpenters",
    "https://beginswoodworking.localsearch.com/",
    "https://www.bbb.org/us/ma/rowley/category/woodworking"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "photos of your woodwork",
+  "hours": ""
  },
  {
   "id": "Row-181",
@@ -311,17 +325,22 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Licensed center for 44 children, listed at 303B Haverhill St. No website of their own found. Facebook page on record asked for a login.",
+  "note": "Licensed center for 44 children, listed at 303B Haverhill St. No website of their own found.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/rowley-ma/mip/small-hands-big-feats-546709622",
    "https://childcarecenter.us/provider_detail/small-hands-big-feats-llp-rowley-ma",
    "https://www.yellowpages.com/rowley-ma/child-care",
    "https://www.care.com/b/l/small-hands-big-feats/rowley-ma"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "enrollment info and a tour request",
+  "hours": ""
  },
  {
   "id": "Row-205",
@@ -366,23 +385,29 @@
  {
   "id": "Row-239",
   "name": "Ipswich Animal Hospital",
-  "open": "probably",
-  "why": "Several undated listings agree on the address",
+  "open": "unsure",
+  "why": "Several undated listings; own domain gone (410) and no dated 2026 sign found; newest review seen June 2022",
   "phone": "(978) 948-8189",
   "phone_ok": "listed",
   "website": "https://www.ipswichanimalhospital.com/",
   "website_state": "down",
-  "note": "Their domain ipswichanimalhospital.com returns 'site not found' (410). Some directories show other numbers, such as (978) 561-9036.",
+  "note": "ipswichanimalhospital.com says the site was not found. Directories give several different numbers; check they are still open when calling.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://startpage.mapquest.com/us/massachusetts/ipswich-animal-hospital-138192",
+   "https://www.yellowpages.com/rowley-ma/mip/ipswich-animal-hospital-486791477",
    "https://www.yellowpages.com/rowley-ma/veterinarians",
    "https://www.ipswichanimalhospital.com/",
    "https://www.wellness.com/dir/6364568/veterinarians/ma/rowley/ipswich-animal-hospital"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Row-242",
@@ -617,11 +642,17 @@
   "stars": "",
   "page": "",
   "source": [
+   "https://www.buildzoom.com/contractor/david-f-jaquith",
+   "https://www.yellowpages.com/rowley-ma/mip/jaquith-david-f-454487551",
    "https://www.bbb.org/us/ma/rowley/category/architect",
    "https://the-bac.edu/Documents/Events/2025/04_April/David_F_Jaquith_Bio.pdf",
    "http://www.jaquitharchitects.com"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I tried jaquitharchitects.com and it doesn't load.",
+  "offer": "photos of your past projects",
+  "hours": ""
  },
  {
   "id": "Row-359",
@@ -638,9 +669,14 @@
   "stars": "",
   "page": "",
   "source": [
+   "https://childcarecenter.us/provider_detail/fiers_brenda_l_rowley_ma",
    "https://childcarecenter.us/provider_detail/fiers-brenda-rowley-ma"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "ages, hours and openings for parents",
+  "hours": ""
  },
  {
   "id": "Row-379",
@@ -752,10 +788,15 @@
   "stars": "",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/rowley-ma/mip/wjc-services-492738619",
    "http://www.wjcservices.net/",
    "https://www.mapquest.com/us/massachusetts/wjc-services-358866420"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website is tiny on a phone, I had to pinch to read it.",
+  "offer": "photos of your patios and stone walls",
+  "hours": ""
  },
  {
   "id": "Row-451",

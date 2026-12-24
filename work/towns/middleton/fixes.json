@@ -185,22 +185,27 @@
   "id": "Mid-208",
   "name": "F2BG",
   "open": "probably",
-  "why": "Website and several listings agree; no dated 2026 proof",
+  "why": "Own site and listings agree; no dated 2026 proof",
   "phone": "(781) 307-3632",
   "phone_ok": "site",
   "website": "https://www.fit2bgroomed.com/",
   "website_state": "old",
-  "note": "Fit To Be Groomed. Site is tiny on a phone, has stray numbers down one side and a date string as its title. Good prospect.",
+  "note": "Fit To Be Groomed. Site is tiny on a phone, with stray numbers down the page and a date string as its title.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/1889763524635209",
   "source": [
    "https://www.fit2bgroomed.com/",
-   "https://www.superpages.com/middleton-ma/pet-boarding",
-   "https://form.jotform.com/202797056286061"
+   "https://www.yellowpages.com/middleton-ma/mip/fit-to-be-groomed-481092943",
+   "https://form.jotform.com/202797056286061",
+   "https://www.superpages.com/middleton-ma/pet-boarding"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your site is tiny on a phone, and a long string of stray numbers shows up on the home page.",
+  "offer": "easy booking requests and grooming policies",
+  "hours": "9am-3pm"
  },
  {
   "id": "Mid-230",
@@ -226,12 +231,12 @@
   "id": "Mid-239",
   "name": "Ben Franklin Print Co., Inc.",
   "open": "probably",
-  "why": "MapQuest and Yellow Pages agree; latest dated review seen is April 2025",
+  "why": "Yellow Pages and MapQuest agree; a MapQuest review reads about a year old",
   "phone": "(978) 624-7341",
   "phone_ok": "listed",
   "website": "https://www.benfranklinprintco.com",
   "website_state": "down",
-  "note": "Listed website is broken: page not found over http, certificate or server error over https. Screen printing, embroidery and vinyl graphics.",
+  "note": "Listed website shows page not found, or a certificate warning over https. Screen printing, embroidery, vehicle graphics.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -241,7 +246,11 @@
    "https://phoenix.aws.mapquest.com/us/massachusetts/ben-franklin-print-284301334",
    "http://benfranklinprintco.com"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I tried benfranklinprintco.com and got an error instead of your site.",
+  "offer": "photos of shirt and truck lettering work",
+  "hours": ""
  },
  {
   "id": "Mid-243",
@@ -268,22 +277,28 @@
   "id": "Mid-249",
   "name": "Abner Plumbing & Heating",
   "open": "probably",
-  "why": "Yellow Pages, its directory page and BBB agree; nothing dated 2026",
+  "why": "Yellow Pages listing and its directory page agree; nothing dated 2026",
   "phone": "(978) 750-4005",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "No website of its own, only directory pages (localsearch) and the Facebook page on record. Yellow Pages also lists a same-named business in Lynn.",
+  "note": "No website found, only directory pages and a Facebook page. A search summary of BBB shows 18 Lonergan Road instead, so confirm the location.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/169781693036683",
   "source": [
-   "https://www.yellowpages.com/search?search_terms=Abner+Plumbing&geo_location_terms=Middleton%2C+MA",
+   "https://www.yellowpages.com/middleton-ma/mip/abner-plumbing-heating-2864238",
    "https://abnerplumbingheating.localsearch.com/",
+   "https://www.homeyou.com/ma/plumber-middleton-costs",
+   "https://www.yellowpages.com/search?search_terms=Abner+Plumbing&geo_location_terms=Middleton%2C+MA",
    "https://bbb.org/us/ma/middleton/category/plumber"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "a call button for plumbing and heating jobs",
+  "hours": ""
  },
  {
   "id": "Mid-253",
@@ -308,28 +323,34 @@
   "id": "Mid-256",
   "name": "Lemay Construction Co Inc",
   "open": "probably",
-  "why": "BBB, Yellow Pages and ZoomInfo agree; nothing dated 2026",
+  "why": "Yellow Pages and its directory page agree; nothing dated 2026",
   "phone": "(978) 774-1430",
   "phone_ok": "listed",
   "website": "www.lemaycc.com",
   "website_state": "down",
-  "note": "ZoomInfo gives www.lemaycc.com, which does not resolve. No newer site found.",
+  "note": "lemaycc.com does not resolve. No newer site found.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/557394814273743",
   "source": [
+   "https://www.yellowpages.com/middleton-ma/mip/lemay-construction-co-inc-468804993",
+   "https://lemayconstructioncoinc.localsearch.com/",
    "https://www.zoominfo.com/c/lemay-construction/410349331",
    "https://www.yellowpages.com/search?search_terms=Lemay+Construction&geo_location_terms=Middleton%2C+MA",
    "http://lemaycc.com"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "www.lemaycc.com, the web address listed for you, doesn't load.",
+  "offer": "photos of kitchens and second-floor additions",
+  "hours": ""
  },
  {
   "id": "Mid-257",
   "name": "MacFarland Construction",
   "open": "probably",
-  "why": "BBB and Yellow Pages agree on name and address; nothing dated",
+  "why": "Yellow Pages and its directory page agree; nothing dated",
   "phone": "(978) 762-4769",
   "phone_ok": "listed",
   "website": "",
@@ -338,12 +359,17 @@
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/288115171361562",
   "source": [
    "https://www.yellowpages.com/search?search_terms=MacFarland+Construction&geo_location_terms=Middleton%2C+MA",
+   "https://macfarlandconstruction.localsearch.com/",
    "https://bbb.org/us/ma/middleton/category/home-builders"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "photos of your kitchens and bathrooms",
+  "hours": ""
  },
  {
   "id": "Mid-267",
@@ -411,61 +437,75 @@
   "id": "Mid-297",
   "name": "Olimpio John C",
   "open": "yes",
-  "why": "Own website carries a 2026 copyright line",
+  "why": "Own website footer says 2026",
   "phone": "(978) 750-6699",
   "phone_ok": "site",
   "website": "https://www.olimpiolaw.com/",
   "website_state": "old",
-  "note": "Lawyer and CPA. Site is tiny on a phone, and its contact.html address returned a server error.",
+  "note": "Lawyer and CPA. Site is tiny on a phone and contact.html gives a server error today.",
   "skip": "",
   "ask_for": "John Olimpio",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/765000740320364",
   "source": [
    "https://www.olimpiolaw.com/",
-   "https://www.olimpiolaw.com/contact.html"
+   "https://www.olimpiolaw.com/contact.html",
+   "https://www.yellowpages.com/middleton-ma/mip/olimpio-john-c-aty-9196364"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your site is tiny on a phone; I had to pinch to read it.",
+  "offer": "tax and legal services, readable on phones",
+  "hours": ""
  },
  {
   "id": "Mid-326",
   "name": "Campbell Landscape Construction",
   "open": "probably",
-  "why": "BBB and Yellow Pages agree on name and address; nothing dated",
+  "why": "Yellow Pages listing agrees with record; nothing dated",
   "phone": "(978) 739-1582",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "No website; Yellow Pages links its Facebook page as the website.",
+  "note": "No website found; Yellow Pages links Facebook. campbelllandscape.com is a different Campbell (610 area code).",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "http://facebook.com/campbell-landscape-construction-117299808330640",
   "source": [
    "https://www.yellowpages.com/middleton-ma/mip/campbell-landscape-construction-15918454",
+   "https://campbelllandscape.com/contact/",
    "https://bbb.org/us/ma/middleton/category/landscape-design"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only a Facebook link and listings.",
+  "offer": "photos of your landscape construction jobs",
+  "hours": ""
  },
  {
   "id": "Mid-344",
   "name": "Louis Benson Electrician",
   "open": "probably",
-  "why": "BBB and Angi listings agree on name and town; nothing dated 2026",
-  "phone": "(978) 479-9156",
-  "phone_ok": "listed",
+  "why": "BBB and Angi listings seen in search agree on name and town; nothing dated 2026",
+  "phone": "",
+  "phone_ok": "no",
   "website": "",
   "website_state": "page",
-  "note": "No website found, only the Facebook page on record (login wall, not read) and directory listings.",
+  "note": "Could not confirm (978) 479-9156 on any page that would open. No website found.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/1116304161846690",
   "source": [
    "https://angi.com/companylist/us/ma/middleton/louis-benson-reviews-1.htm",
    "https://bbb.org/us/ma/middleton/category/electrician"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Mid-347",
@@ -511,42 +551,53 @@
  {
   "id": "Mid-382",
   "name": "Discount Auto Sales",
-  "open": "probably",
-  "why": "BBB and Yellow Pages agree on name, address and phone; nothing dated",
+  "open": "unsure",
+  "why": "Old listings only for this name; Auto Choice of Middleton has its own current site at the same address with another number",
   "phone": "(978) 774-7332",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "No website found. Some sites list Auto Choice of Middleton at the same address, so ask who answers.",
+  "note": "Auto Choice of Middleton, (978) 307-7944, now shows 69 N Main St and has a website. Discount Auto Sales may be an old name.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/195562037153267",
   "source": [
    "https://www.yellowpages.com/search?search_terms=Discount+Auto+Sales&geo_location_terms=Middleton%2C+MA",
+   "https://discountautosalesma.localsearch.com/",
+   "https://www.autochoiceofmiddleton.com/",
    "https://bbb.org/us/ma/middleton/category/used-car-dealers",
    "https://www.superpages.com/middleton-ma/dynamic-used-auto"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Mid-388",
   "name": "Magnifico Brothers Plumbing & Heating Gas",
   "open": "yes",
-  "why": "Yelp review 18 Jul 2026 (shown on MapQuest)",
+  "why": "Yelp review about five months old, shown on MapQuest (read Dec 2026)",
   "phone": "(978) 836-2193",
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Plumbing and heating since 1989, per the listing, which says to call Mark. No website found.",
+  "note": "Plumbing and heating since 1989. The listing says to call Mark. No website found.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (14)",
   "page": "",
   "source": [
-   "https://startpage.mapquest.com/us/massachusetts/magnifico-plumbing-heating-283169805"
+   "https://startpage.mapquest.com/us/massachusetts/magnifico-plumbing-heating-283169805",
+   "https://www.yellowpages.com/middleton-ma/mip/magnifico-brothers-plumbing-heating-gas-20860294"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings with your Yelp reviews.",
+  "offer": "your reviews and a call button",
+  "hours": ""
  },
  {
   "id": "Mid-393",
@@ -557,17 +608,22 @@
   "phone_ok": "site",
   "website": "http://www.gallagherelectricco.com/",
   "website_state": "old",
-  "note": "Dated site with a basic phone version and no working https. Mostly commercial and restaurant work. Yellow Pages shows another number, (978) 750-8899.",
+  "note": "Dated, plain site that does have a phone version; https fails. Mostly restaurant and commercial work. Yellow Pages shows (978) 750-8899.",
   "skip": "",
   "ask_for": "John Gallagher",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/116949901700293",
   "source": [
    "http://www.gallagherelectricco.com/",
    "http://www.gallagherelectricco.com/contact.html",
+   "https://www.yellowpages.com/middleton-ma/mip/gallagher-electric-inc-12069179",
    "https://www.yellowpages.com/search?search_terms=Gallagher+Electric&geo_location_terms=Middleton%2C+MA"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "If I type https before your web address, I get a security warning instead of your site.",
+  "offer": "restaurant fit-out projects with photos",
+  "hours": ""
  },
  {
   "id": "Mid-430",
@@ -694,24 +750,30 @@
  {
   "id": "Mid-519",
   "name": "Middleton Transmission & Auto Repair",
-  "open": "probably",
-  "why": "Yellow Pages (claimed listing) and Superpages agree on address and phone; nothing dated 2026",
+  "open": "unsure",
+  "why": "Listings only for this name; a Lantern listing ties it to Essex County Auto Repair, which has a current site at 26 Lonergan Rd",
   "phone": "(978) 777-7072",
   "phone_ok": "listed",
-  "website": "http://Middletonautorepair.com/",
-  "website_state": "down",
-  "note": "Old .com is parked for sale and the .biz address on Yellow Pages does not resolve. Some listings put it at 26 Lonergan Rd. Rating is Google's as shown by Lantern.",
+  "website": "https://essexcountyautorepairs.com/",
+  "website_state": "fine",
+  "note": "Appears to trade as Essex County Auto Repair, (978) 624-7040, which has a phone-friendly site. Do not pitch without checking.",
   "skip": "",
   "ask_for": "",
   "stars": "4.8 (50)",
-  "page": "",
+  "page": "https://www.facebook.com/389437731873551",
   "source": [
    "https://www.yellowpages.com/middleton-ma/mip/middleton-transmission-auto-repair-497715373",
+   "https://lantern.llc/b/middleton-transmission-auto-repair-essex-county-auto-repair-middleton/book",
+   "https://essexcountyautorepairs.com/",
+   "https://startpage.mapquest.com/us/massachusetts/essex-county-auto-repair-358069309",
    "http://www.middletonautorepair.com/",
-   "http://www.middletonautorepair.biz",
-   "https://lantern.llc/b/middleton-transmission-auto-repair-essex-county-auto-repair-middleton/book"
+   "http://www.middletonautorepair.biz"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Mid-520",
@@ -737,22 +799,28 @@
   "id": "Mid-547",
   "name": "Reilly & Rosnov, LLP",
   "open": "probably",
-  "why": "Avvo and Yellow Pages list the firm at 161 S Main St; nothing dated 2026",
+  "why": "Yellow Pages lists the firm; Avvo shows it at the same street address as Reilly, Newton & Rosnov; nothing dated 2026",
   "phone": "(978) 750-3666",
   "phone_ok": "listed",
   "website": "http://www.reillyrosnovlaw.com/",
   "website_state": "down",
-  "note": "Old domain is dead. Avvo now calls the firm Reilly, Newton & Rosnov, LLP; no newer website found.",
+  "note": "Ask for Reilly, Newton & Rosnov, the name Avvo now uses. Old domain is dead and no newer site found.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://www.yellowpages.com/search?search_terms=Reilly+Rosnov&geo_location_terms=Middleton%2C+MA",
+   "https://www.yellowpages.com/middleton-ma/mip/reilly-rosnov-llp-524363557",
+   "https://reillyrosnovllp.localsearch.com/",
    "https://www.avvo.com/attorneys/01949-ma-elena-rosnov-1429677.html",
-   "http://www.reillyrosnovlaw.com/"
+   "http://www.reillyrosnovlaw.com/",
+   "https://www.yellowpages.com/search?search_terms=Reilly+Rosnov&geo_location_terms=Middleton%2C+MA"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "reillyrosnovlaw.com, the web address listed for you, doesn't load.",
+  "offer": "practice areas and a consultation request",
+  "hours": ""
  },
  {
   "id": "Mid-833",

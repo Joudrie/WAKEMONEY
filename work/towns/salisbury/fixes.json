@@ -23,21 +23,26 @@
   "id": "Slb-72",
   "name": "Hatheway Automotive Services",
   "open": "yes",
-  "why": "Google reviews shown on Birdeye dated late 2026 (page shows Dec 21, 2026)",
+  "why": "Google review dated Dec 21, 2026, shown on Birdeye",
   "phone": "(978) 465-9525",
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Well-reviewed repair shop with no website found.",
+  "note": "Recent five-star reviews, one dated Dec 21, 2026. No website of its own found.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (12)",
   "page": "",
   "source": [
    "https://reviews.birdeye.com/hatheway-automotive-services-156041176695251",
-   "https://www.checkbook.org/ma/salisbury/auto-repair-shops/hatheway-automotive-service/vnm2y"
+   "https://www.checkbook.org/ma/salisbury/auto-repair-shops/hatheway-automotive-service/vnm2y",
+   "https://www.yellowpages.com/salisbury-ma/mip/hatheway-automotive-service-470806579"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "The website button on your Yellow Pages listing goes to GM parts, not to your shop.",
+  "offer": "your repair services and reviews, with a call button",
+  "hours": ""
  },
  {
   "id": "Slb-83",
@@ -65,22 +70,28 @@
   "id": "Slb-98",
   "name": "Lkb Tires",
   "open": "probably",
-  "why": "Superpages and Birdeye listings agree; the newest review shown is from 2022",
+  "why": "Listings agree; newest review seen is about 4 years old",
   "phone": "(978) 462-2658",
   "phone_ok": "listed",
   "website": "http://www.lkbtires.com",
   "website_state": "uc",
-  "note": "Busy-looking tire shop whose website is only an under construction page.",
+  "note": "Tire shop with many reviews. Its web address shows a default under-construction page.",
   "skip": "",
   "ask_for": "",
   "stars": "4.7 (162)",
   "page": "",
   "source": [
+   "http://www.lkbtires.com",
+   "https://reviews.birdeye.com/lkb-tires-156070604216473",
+   "https://www.yellowpages.com/salisbury-ma/mip/lkb-tires-470593291",
    "http://lkbtires.com/",
-   "https://www.superpages.com/salisbury-ma/tire-customizing",
-   "https://reviews.birdeye.com/lkb-tires-156070604216473"
+   "https://www.superpages.com/salisbury-ma/tire-customizing"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "lkbtires.com just says Under Construction.",
+  "offer": "tire services, hours and a quote request",
+  "hours": ""
  },
  {
   "id": "Slb-115",
@@ -148,21 +159,26 @@
   "id": "Slb-158",
   "name": "Little Gavin C DO",
   "open": "probably",
-  "why": "Disability directory and Doximity listings agree on phone and suite; nothing dated 2026",
+  "why": "Directory listings agree on phone and suite; nothing dated 2026",
   "phone": "(978) 462-3433",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Primary care office in Suite C. Only directory profiles found; the record has a Healthgrades page.",
+  "note": "Primary care office in Unit C. The directory record is from 2020, so confirm the doctor still sees patients there.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://disabilityinfo.org/physicians/little-gavin-c",
    "https://disabilityinfo.org/physicians/gavin-little-do-llc",
    "https://www.doximity.com/pub/gavin-little-do"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for your office, only directory profiles.",
+  "offer": "new patient information and office hours",
+  "hours": ""
  },
  {
   "id": "Slb-163",
@@ -172,17 +188,23 @@
   "phone": "(978) 462-3009",
   "phone_ok": "listed",
   "website": "",
-  "website_state": "none",
-  "note": "Gastroenterology practice in Unit B. The practice record was last updated in 2013, so ask if it is still taking calls here.",
+  "website_state": "page",
+  "note": "Gastroenterology practice, also listed as Coastal Medical Salisbury. Only automatic directory pages found. The practice record is old.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://npifinder.com/1821141219/william-g-jackson-md-llc",
+   "https://drwilliamgroverjacksonmd.localsearch.com/",
+   "https://williamjacksone6a.dr-leonardo.com/about-us.html",
    "https://www.medifind.com/doctors/william-g-jackson/11283944"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website of your own, only directory and template pages.",
+  "offer": "referral and new patient information",
+  "hours": ""
  },
  {
   "id": "Slb-179",
@@ -227,21 +249,27 @@
   "id": "Slb-204",
   "name": "Kilkelly William Contracting Service",
   "open": "probably",
-  "why": "BBB and Birdeye listings agree; newest reviews seen are about 5 years old",
+  "why": "BBB and Birdeye listings agree; newest reviews are about 5 years old",
   "phone": "(978) 462-0124",
   "phone_ok": "listed",
-  "website": "",
-  "website_state": "none",
-  "note": "Also listed as William Kilkelly Contracting. No website found.",
+  "website": "http://kilkellycontractingservice.com",
+  "website_state": "down",
+  "note": "Their old web address now carries an unrelated blog. Reviews are old, so confirm they still take work.",
   "skip": "",
   "ask_for": "",
   "stars": "4.8 (8)",
   "page": "",
   "source": [
+   "https://www.kilkellycontractingservice.com/",
    "https://reviews.birdeye.com/william-kilkelly-contracting-165927036738675",
+   "https://www.yellowpages.com/salisbury-ma/mip/kilkelly-william-contracting-service-332236",
    "https://bbb.org/us/ma/salisbury/category/gutters"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "The website on your Yellow Pages listing now shows someone else's blog.",
+  "offer": "photos of your jobs and a quote request",
+  "hours": ""
  },
  {
   "id": "Slb-217",
@@ -447,12 +475,12 @@
   "id": "Slb-333",
   "name": "Bristle and Blush Salon",
   "open": "probably",
-  "why": "Several listings agree on the address; none dated",
+  "why": "Several listings agree on address and phone; none dated",
   "phone": "(978) 420-7512",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "No website of its own found; the GlossGenius booking link now just goes to GlossGenius's home page. Listings also show (978) 499-9728 and (978) 463-4211.",
+  "note": "No website of its own found. Use 420-7512.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -461,7 +489,11 @@
    "http://bristleandblushsalon.glossgenius.com/",
    "https://www.fresha.com/lp/en/tt/women%27s-haircuts/in/us-boston/salisbury"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "The GlossGenius link listed for your salon just opens GlossGenius's own home page.",
+  "offer": "a working button to book an appointment",
+  "hours": ""
  },
  {
   "id": "Slb-337",
@@ -486,12 +518,12 @@
   "id": "Slb-348",
   "name": "Santo Marble & Granite",
   "open": "probably",
-  "why": "Birdeye, Yellow Pages and Checkbook listings agree; nothing dated 2026",
+  "why": "Birdeye, Checkbook and search listings agree; nothing dated 2026",
   "phone": "(978) 462-2200",
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Countertop company at 44 Bridge Rd with no website found.",
+  "note": "Countertop company. santomarble.com shows an under-construction page, but nothing ties it to them.",
   "skip": "",
   "ask_for": "",
   "stars": "4.9 (7)",
@@ -500,27 +532,36 @@
    "https://reviews.birdeye.com/santo-marble-granite-171166146908630",
    "https://www.checkbook.org/ma/salisbury/countertop-suppliers/santo-marble-and-granite/9qiok"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "photos of your finished countertops",
+  "hours": ""
  },
  {
   "id": "Slb-379",
   "name": "Kathy's Pet Grooming & Boarding",
   "open": "probably",
-  "why": "MapQuest page shows a Yelp review about 5 months old and weekday hours",
+  "why": "MapQuest shows a Yelp review marked 5 months ago, and weekday hours",
   "phone": "(978) 465-0788",
   "phone_ok": "listed",
   "website": "http://www.kathyspetgrooming-boarding.com",
   "website_state": "down",
-  "note": "Old domain no longer works. The number appears on a Superpages listing under an older Lafayette Rd address.",
+  "note": "Old domain is dead. An older listing at Lafayette Rd is marked moved and has the same number.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://startpage.mapquest.com/us/massachusetts/kathys-pet-grooming-boarding-135195",
-   "https://www.superpages.com/salisbury-ma/pet-grooming-boarding"
+   "https://www.superpages.com/salisbury-ma/pet-grooming-boarding",
+   "https://kathyspetgroomingma.localsearch.com/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "kathyspetgrooming-boarding.com doesn't load.",
+  "offer": "grooming and boarding services, hours and booking",
+  "hours": ""
  },
  {
   "id": "Slb-381",
@@ -567,64 +608,79 @@
   "id": "Slb-393",
   "name": "Superior Roofing",
   "open": "probably",
-  "why": "Superpages and a directory-built page agree; undated",
+  "why": "Superpages and directory page agree; undated",
   "phone": "(978) 465-3158",
   "phone_ok": "listed",
   "website": "http://superiorroofing21.placeweb.site/",
   "website_state": "page",
-  "note": "The old website now sends visitors to an unrelated news site. There is a one-page directory-built site at superiorroofingma.localsearch.com whose text also uses the name J and M.",
+  "note": "Listing text calls them J and M. jmsuperiorroofing.com is a guessed address that showed a bot check and was not opened; ask whether it is theirs.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://superiorroofing21.placeweb.site/",
+   "http://superiorroofing21.placeweb.site/",
    "https://superiorroofingma.localsearch.com/",
+   "https://www.yellowpages.com/salisbury-ma/mip/superior-roofing-476314953",
+   "https://superiorroofing21.placeweb.site/",
    "https://www.superpages.com/amesbury-ma/roofing-contractors"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your old web address, superiorroofing21.placeweb.site, now sends people to a domain-parking page.",
+  "offer": "roofing job photos and a free estimate form",
+  "hours": ""
  },
  {
   "id": "Slb-396",
   "name": "Harrison and Sons",
   "open": "probably",
-  "why": "Yellow Pages and BBB listings agree with its website; nothing dated 2026",
+  "why": "Listings agree with its own website; nothing dated 2026",
   "phone": "(978) 462-9624",
   "phone_ok": "site",
   "website": "http://www.wharrisonandsons.com/",
   "website_state": "old",
-  "note": "Excavation and site work company. The website is tiny on a phone.",
+  "note": "Excavation and site work company. Website is not made for phones.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "http://www.wharrisonandsons.com/",
-   "https://www.yellowpages.com/salisbury-ma/excavating-contractors",
-   "https://bbb.org/us/ma/salisbury/category/excavating-contractors"
+   "https://bbb.org/us/ma/salisbury/category/excavating-contractors",
+   "https://www.yellowpages.com/salisbury-ma/excavating-contractors"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your site is tiny on a phone; I had to pinch to read it.",
+  "offer": "site work photos and services, readable on phones",
+  "hours": ""
  },
  {
   "id": "Slb-397",
   "name": "Laudani C M Plumbing & Heating",
   "open": "probably",
-  "why": "Yellow Pages and directory listings agree; undated",
+  "why": "Yellow Pages and other listings agree; undated",
   "phone": "(978) 465-2239",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Only a directory-built page on localsearch.com; it loads and fits a phone.",
+  "note": "Only a directory-built page on localsearch.com.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://www.yellowpages.com/salisbury-ma/plumbers",
    "https://cmlaudaniplumbingheating.localsearch.com/",
+   "https://www.yellowpages.com/salisbury-ma/mip/c-m-laudani-plumbing-heating-1336645",
+   "https://www.yellowpages.com/salisbury-ma/plumbers",
    "https://www.bestprosintown.com/ma/salisbury/hvac/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website of your own, only a directory page.",
+  "offer": "plumbing and heating services with a call button",
+  "hours": ""
  },
  {
   "id": "Slb-406",
@@ -650,22 +706,28 @@
   "id": "Slb-417",
   "name": "Advantage Auto Sales",
   "open": "probably",
-  "why": "Yellow Pages, Superpages and Cars.com listings agree; nothing dated 2026",
+  "why": "Yellow Pages and localsearch agree; nothing dated 2026",
   "phone": "(978) 499-0498",
   "phone_ok": "listed",
   "website": "http://www.advantageautosalesma.com",
   "website_state": "down",
-  "note": "Used car dealer. The website address on record no longer exists.",
+  "note": "Used car dealer whose own domain no longer exists.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://advantageautosalesincorporated.localsearch.com/",
+   "https://www.yellowpages.com/salisbury-ma/mip/advantage-auto-sales-incorporated-603695",
+   "http://www.advantageautosalesma.com",
    "https://www.yellowpages.com/salisbury-ma/used-car-dealers",
-   "https://cars.com/dealers/210122/advantage-auto-sales",
-   "http://www.advantageautosalesma.com"
+   "https://cars.com/dealers/210122/advantage-auto-sales"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "advantageautosalesma.com doesn't load at all.",
+  "offer": "your used cars with photos and prices",
+  "hours": ""
  },
  {
   "id": "Slb-420",
@@ -675,8 +737,8 @@
   "phone": "(978) 462-7223",
   "phone_ok": "listed",
   "website": "",
-  "website_state": "none",
-  "note": "Listed as Architectural Fence; it is a fence company, not an architect. BBB also shows an Amesbury address, 82 Haverhill Rd, with (978) 388-1415.",
+  "website_state": "page",
+  "note": "Fence company, not an architect. architecturalfenceplus.com is under construction and may be theirs; not confirmed.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -684,9 +746,14 @@
   "source": [
    "https://www.superpages.com/salisbury-ma/fence",
    "https://architecturalfence.localsearch.com/",
+   "http://architecturalfenceplus.com/",
    "https://bbb.org/us/ma/amesbury/category/fence-contractors"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a working website for you, only a directory page.",
+  "offer": "photos of your fences and an estimate request",
+  "hours": ""
  },
  {
   "id": "Slb-425",

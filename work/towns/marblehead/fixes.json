@@ -29,16 +29,20 @@
   "phone_ok": "site",
   "website": "http://gilbertandcole.com/",
   "website_state": "old",
-  "note": "Old site, tiny on a phone. The site signs off as Matthew and Jeremy.",
+  "note": "Old site, very tiny on a phone. It signs off as Matthew and Jeremy.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/111622678893079",
   "source": [
    "http://gilbertandcole.com/",
    "https://locations.andersenwindows.com/united-states/ma/marblehead/gilbert-cole-building-supply,-inc/57622"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website is so small on a phone that I had to zoom in to read it.",
+  "offer": "product list, hours and a quote button",
+  "hours": ""
  },
  {
   "id": "Mar-123",
@@ -69,28 +73,32 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Solo dentist. Some listings still show an old address, 100 Pleasant St. A guessed domain, jamesricedmd.com, shows an unnamed under-construction page that may not be theirs.",
+  "note": "Solo dentist. Some listings show 100 Pleasant St. jamesricedmd.com is an unnamed under-construction page that may not be theirs.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (8)",
-  "page": "",
+  "page": "https://www.facebook.com/138700256177907",
   "source": [
    "https://reviews.birdeye.com/james-u-rice-dmd-pc-169112257918178",
    "https://practicefinder.newpatientsinc.com/dental/james-u-rice-dmd-pc-marblehead-ma/",
    "https://npifinder.com/1164580478/james-u-rice-dmd-pc"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory and chamber of commerce listings.",
+  "offer": "new patient information and a call button",
+  "hours": ""
  },
  {
   "id": "Mar-225",
   "name": "Lawrence J Digiammarino, Attorney At Law, Llc",
   "open": "probably",
-  "why": "Justia and Avvo listings agree; no dated 2026 proof",
+  "why": "Justia, Avvo and Yellow Pages listings agree on the phone or address; no dated 2026 proof",
   "phone": "(781) 631-0849",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Real estate lawyer. Only directory listings (hub.biz, Justia, Avvo).",
+  "note": "Real estate lawyer. Only directory listings. Yellow Pages shows 100 Pleasant St.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -99,7 +107,11 @@
    "https://lawyers.justia.com/lawyer/lawrence-john-digiammarino-1782011",
    "https://www.avvo.com/all-lawyers/ma/marblehead.html"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "closing and refinance services with a contact button",
+  "hours": ""
  },
  {
   "id": "Mar-240",
@@ -207,18 +219,24 @@
   "why": "Several listings agree; nothing dated 2026",
   "phone": "(781) 631-7300",
   "phone_ok": "listed",
-  "website": "",
-  "website_state": "page",
-  "note": "Listings say it has been at the same location since 1980. No website of their own found.",
+  "website": "http://europeandoggrooming.com",
+  "website_state": "down",
+  "note": "Yellow Pages links europeandoggrooming.com, which does not load. Listed there since 1980.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/134326946619705",
   "source": [
-   "https://www.superpages.com/marblehead-ma/bpp/european-dog-grooming-11634767",
-   "https://startpage.mapquest.com/us/massachusetts/european-dog-grooming-132403"
+   "http://europeandoggrooming.com",
+   "https://www.yellowpages.com/marblehead-ma/mip/european-dog-grooming-11634767",
+   "https://startpage.mapquest.com/us/massachusetts/european-dog-grooming-132403",
+   "https://www.superpages.com/marblehead-ma/bpp/european-dog-grooming-11634767"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "europeandoggrooming.com, the address on your Yellow Pages listing, doesn't load.",
+  "offer": "grooming services and a button to book",
+  "hours": ""
  },
  {
   "id": "Mar-336",
@@ -265,12 +283,12 @@
   "id": "Mar-344",
   "name": "Treasured Child",
   "open": "probably",
-  "why": "Care.com shows a license check dated Feb 2026",
+  "why": "Care.com license check dated Feb 2026",
   "phone": "(781) 771-9662",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Small home daycare. The number on record, (781) 631-1303, was not confirmed; a BeAKid listing gives 771-9662.",
+  "note": "Small home daycare. BeAKid lists this number with their Facebook page.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -279,7 +297,11 @@
    "https://www.care.com/b/l/the-treasured-child/marblehead-ma",
    "https://beakid.com/ma/marblehead/treasured-child-address"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only child care directory listings.",
+  "offer": "ages served, daily program and openings",
+  "hours": ""
  },
  {
   "id": "Mar-346",
@@ -384,12 +406,12 @@
   "id": "Mar-456",
   "name": "Carlton Electrical Construction Corporation",
   "open": "probably",
-  "why": "BBB and Homeyou listings and their own website agree; no dated 2026 proof",
+  "why": "BBB and directory listings agree with their own site as read by the first look; no dated 2026 proof",
   "phone": "(781) 631-2729",
   "phone_ok": "site",
   "website": "https://carltonecc.com",
   "website_state": "old",
-  "note": "Old site that does not fit a phone. Does commercial and heavy electrical work such as pumping stations and street lighting.",
+  "note": "Commercial and heavy electrical work. Their site refused this second check, so the site and phone rest on the first look and Yellow Pages.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -400,7 +422,11 @@
    "https://homeyou.com/carlton-electrical-construction-corporation-marblehead-ma",
    "https://bbb.org/us/ma/marblehead/category/electrician"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website doesn't fit a phone screen.",
+  "offer": "photos of pumping station and lighting jobs",
+  "hours": ""
  },
  {
   "id": "Mar-464",
@@ -409,20 +435,26 @@
   "why": "Several listings agree; nothing dated 2026",
   "phone": "(781) 631-2691",
   "phone_ok": "listed",
-  "website": "http://andersonstreetautobodyinc.com/",
-  "website_state": "down",
-  "note": "Old web address no longer exists; no newer one found.",
+  "website": "http://www.andersonstreetautobody.com",
+  "website_state": "ask",
+  "note": "Hold: Yellow Pages and Superpages link andersonstreetautobody.com, which shows a bot check. Look at it on a phone before calling.",
   "skip": "",
   "ask_for": "",
   "stars": "4.6 (39)",
   "page": "https://www.facebook.com/680419158720975",
   "source": [
+   "https://www.yellowpages.com/marblehead-ma/mip/anderson-street-auto-body-inc-14956868",
    "https://www.superpages.com/marblehead-ma/auto-body-shop",
+   "http://www.andersonstreetautobody.com",
    "https://startpage.mapquest.com/us/massachusetts/anderson-street-auto-body-132637",
    "https://reviews.birdeye.com/d/automotive/marblehead-ma",
    "http://andersonstreetautobodyinc.com/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Mar-495",
@@ -506,12 +538,12 @@
   "id": "Mar-580",
   "name": "Willard & Son",
   "open": "probably",
-  "why": "Town harbor manual 2025 lists them; nothing from 2026 seen",
+  "why": "Town harbor manual 2025 lists them; nothing dated 2026 seen",
   "phone": "(781) 631-2707",
-  "phone_ok": "listed",
+  "phone_ok": "site",
   "website": "http://www.willardandsons.com/",
   "website_state": "old",
-  "note": "Mooring service, not printing or signs. Site is not built for phones. The 631-2386 on their site is the Harbormaster's number.",
+  "note": "Mooring service, not printing or signs. The 631-2386 on their site is the Harbormaster.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -520,29 +552,37 @@
    "http://www.willardandsons.com/",
    "https://marbleheadma.gov/wp-content/uploads/2025/04/2025-Manual-for-Marblehead-Water.pdf"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website is tiny on a phone and some of the pictures are broken.",
+  "offer": "spring launch date requests from a phone",
+  "hours": ""
  },
  {
   "id": "Mar-582",
   "name": "Oceanside Cabinets",
   "open": "probably",
-  "why": "BBB, Houzz and Birdeye listings agree; newest reviews seen are not from 2026",
+  "why": "BBB, Houzz and Birdeye listings agree; no dated 2026 proof, reviews seen are many years old",
   "phone": "(781) 639-4199",
   "phone_ok": "listed",
   "website": "https://oceansidecabinets.com",
   "website_state": "down",
-  "note": "Their website's security certificate expired Oct 14, 2026, so visitors get a warning or an error. Cabinet showroom.",
+  "note": "Site security certificate has expired, so visitors get a warning. Cabinet showroom.",
   "skip": "",
   "ask_for": "Matthew Desmond",
   "stars": "4.6 (11)",
-  "page": "",
+  "page": "https://www.facebook.com/297120462891",
   "source": [
    "https://www.houzz.com/pro/matt-desmond",
    "https://reviews.birdeye.com/oceanside-cabinets-428349632",
    "https://prod.bbb.org/us/ma/marblehead/profile/kitchen-cabinets-and-equipment/oceanside-cabinets-inc-0021-75220",
    "https://oceansidecabinets.com"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "oceansidecabinets.com gives a security warning because its certificate expired.",
+  "offer": "photos of kitchens you have done",
+  "hours": ""
  },
  {
   "id": "Mar-589",
@@ -553,18 +593,22 @@
   "phone_ok": "listed",
   "website": "http://atlanticmotorworks.com",
   "website_state": "down",
-  "note": "Their domain only frames an old Google business site that now returns 'not found', so visitors see a blank page.",
+  "note": "The domain only frames an old Google business site that is gone.",
   "skip": "",
   "ask_for": "",
   "stars": "4.6 (31)",
-  "page": "",
+  "page": "https://www.facebook.com/119931916329418",
   "source": [
    "http://atlanticmotorworks.com/",
    "https://atlantic-motor-works.business.site",
    "https://reviews.birdeye.com/atlantic-motor-works-167479250932728",
    "https://phoenix.aws.mapquest.com/us/massachusetts/atlantic-motor-works-428932918"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "atlanticmotorworks.com shows a Google \"404\" error page on my phone.",
+  "offer": "a call button and your repair services",
+  "hours": ""
  },
  {
   "id": "Mar-603",
@@ -690,23 +734,28 @@
  {
   "id": "Mar-712",
   "name": "Pond St. Motors, Inc.",
-  "open": "probably",
-  "why": "Several listings agree; newest reviews seen are about 5 years old",
+  "open": "unsure",
+  "why": "Birdeye says permanently closed; newest reviews seen are about 5 years old; no dated sign of life",
   "phone": "(781) 631-8322",
   "phone_ok": "listed",
-  "website": "",
-  "website_state": "page",
-  "note": "Only a directory-made page (pondstmotors.localsearch.com), no website of their own found.",
+  "website": "http://www.pondstmotorgroup.com",
+  "website_state": "down",
+  "note": "Hold: may be closed. Birdeye marks it permanently closed and the website it links does not load.",
   "skip": "",
   "ask_for": "",
   "stars": "4.5 (12)",
   "page": "",
   "source": [
-   "https://www.superpages.com/marblehead-ma/bpp/pond-st-motors-2770702",
+   "https://reviews.birdeye.com/pond-st-motors-inc-166074720388636",
+   "http://www.pondstmotorgroup.com",
    "https://pondstmotors.localsearch.com/",
-   "https://reviews.birdeye.com/pond-st-motors-inc-166074720388636"
+   "https://www.superpages.com/marblehead-ma/bpp/pond-st-motors-2770702"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Mar-742",
@@ -717,17 +766,21 @@
   "phone_ok": "listed",
   "website": "http://www.hndarchitects.com",
   "website_state": "down",
-  "note": "Houzz lists www.hndarchitects.com, but the address does not resolve. Listings differ on the street number (52A or 59 Atlantic Ave).",
+  "note": "www.hndarchitects.com does not load. Listings differ on the address (52A or 59 Atlantic Ave, or 32 High St).",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/671364912902067",
   "source": [
    "https://www.houzz.com.au/pro/hndarch1/hnd-architects",
    "https://phoenix.aws.mapquest.com/us/massachusetts/hnd-architects-356320773",
    "https://prod.bbb.org/us/ma/marblehead/category/architect"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "hndarchitects.com, the address on your Houzz profile, doesn't load.",
+  "offer": "photos of your house projects",
+  "hours": ""
  },
  {
   "id": "Mar-999",

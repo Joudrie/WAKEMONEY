@@ -8,16 +8,20 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Repair shop at 126 Main St; listings show units 8-9. No website found.",
+  "note": "Also listed as Rilo's Auto Service, 126 Main St units 8-9. No website found.",
   "skip": "",
   "ask_for": "",
   "stars": "4.9 (35)",
-  "page": "",
+  "page": "https://www.facebook.com/112102422187341",
   "source": [
    "https://www.loc8nearme.com/massachusetts/wakefield/rilos-auto-repair-inc/4612396/",
    "https://startpage.mapquest.com/us/massachusetts/rilos-auto-service-269750276"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "services list and a call button",
+  "hours": ""
  },
  {
   "id": "Nor-74",
@@ -68,26 +72,30 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "State inspection shop; a reviewer says it does not do repairs, and another says cash only. No website found.",
+  "note": "Inspection shop; reviewers say it does no repairs and takes cash only.",
   "skip": "",
   "ask_for": "",
   "stars": "4.8 (30)",
-  "page": "",
+  "page": "https://www.facebook.com/106316214903079",
   "source": [
    "https://reviews.birdeye.com/lews-167820371834479"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only review and directory listings.",
+  "offer": "inspection hours and how to pay",
+  "hours": ""
  },
  {
   "id": "Nor-118",
   "name": "Foxy Auto & Truck Repair",
   "open": "probably",
-  "why": "MapQuest, Birdeye and BBB listings agree; newest dated review seen is 2023",
+  "why": "Directory listings agree; newest dated review seen is about three years old",
   "phone": "(978) 664-6624",
   "phone_ok": "listed",
   "website": "https://foxyauto.com",
   "website_state": "down",
-  "note": "foxyauto.com now forwards to a GoDaddy for-sale page. Well reviewed, but the reviews seen are a few years old.",
+  "note": "Old web address forwards to a for-sale page. Yellow Pages shows a second number, (978) 664-2487, first.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (54)",
@@ -95,9 +103,14 @@
   "source": [
    "https://foxyauto.com",
    "https://reviews.birdeye.com/foxy-auto-truck-repair-156041689609791",
-   "https://startpage.mapquest.com/us/massachusetts/foxy-auto-and-truck-repair-273819853"
+   "https://startpage.mapquest.com/us/massachusetts/foxy-auto-and-truck-repair-273819853",
+   "https://www.yellowpages.com/north-reading-ma/mip/foxy-auto-and-truck-repair-468239740"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "foxyauto.com, your old web address, goes to a for-sale page.",
+  "offer": "services list and a call button",
+  "hours": ""
  },
  {
   "id": "Nor-121",
@@ -176,21 +189,27 @@
   "id": "Nor-203",
   "name": "Law Office Of Joseph P. Diblasi",
   "open": "probably",
-  "why": "Several directory listings agree; nothing dated 2026 found",
+  "why": "Own site and directory listings agree; nothing dated 2026 found",
   "phone": "(978) 664-6500",
-  "phone_ok": "listed",
-  "website": "",
-  "website_state": "none",
-  "note": "Solo law office at 348 Park St Suite 201. No website found.",
+  "phone_ok": "site",
+  "website": "https://diblasilaw.com",
+  "website_state": "fine",
+  "note": "Has a working, phone-friendly website. Nothing to sell here.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (2)",
   "page": "",
   "source": [
+   "https://diblasilaw.com/",
+   "https://www.yellowpages.com/north-reading-ma/mip/law-office-of-joseph-diblasi-16675416",
    "https://lawyers.justia.com/lawyer/joseph-p-diblasi-1666890",
    "https://www.avvo.com/attorneys/01864-ma-joseph-diblasi-1330634.html"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Nor-228",
@@ -333,21 +352,25 @@
   "id": "Nor-338",
   "name": "Veteran Glass Co.",
   "open": "yes",
-  "why": "Customer reviews about 5 to 10 months old on Birdeye, seen Dec 2026",
+  "why": "Customer reviews about 5 to 10 months old on Birdeye, read Dec 2026",
   "phone": "(617) 571-3988",
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Auto glass shop with strong reviews and no website found. Listings differ between 90 and 92 Main St.",
+  "note": "Auto glass shop with strong reviews. Listings differ between 90 and 92 Main St.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (53)",
-  "page": "",
+  "page": "https://www.facebook.com/716615481784331",
   "source": [
    "https://reviews.birdeye.com/veteran-glass-co-156037282957247",
    "https://www.checkbook.org/ma/north-reading/auto-glass-repair/veteran-glass/ebwb4"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only review and directory listings.",
+  "offer": "photos of glass jobs and a quote button",
+  "hours": ""
  },
  {
   "id": "Nor-346",
@@ -417,12 +440,12 @@
   "id": "Nor-383",
   "name": "Carriere Heating and Air Conditioning",
   "open": "probably",
-  "why": "BBB and Carrier dealer listings agree on the address; no dated 2026 item",
+  "why": "BBB, Yellow Pages and Carrier dealer listings agree on the address; no dated 2026 item",
   "phone": "(978) 664-5596",
   "phone_ok": "listed",
   "website": "http://www.carriercoolknight.com/",
   "website_state": "down",
-  "note": "Old website is a parked page. A Carrier dealer listing gives (978) 396-0585 instead, under Carriere Inc; try that if the first fails.",
+  "note": "Old website is parked. A Carrier dealer listing gives (978) 396-0585 under Carriere Inc; try it if the first number fails.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -432,26 +455,36 @@
    "https://www.pr.com/press-release/577643",
    "https://www.carrier.com/residential/en/us/dealers/ma/north-reading/50-winter-st-9379-loc"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "carriercoolknight.com, your old website, only shows a parked page.",
+  "offer": "a button to call for heating service",
+  "hours": ""
  },
  {
   "id": "Nor-391",
   "name": "Seagull Motors",
   "open": "probably",
-  "why": "Listings agree; newest trace is photos added April 2026, newest review seen 2017",
+  "why": "Listings agree; photos added April 2026, newest review seen is years old",
   "phone": "(978) 664-0440",
   "phone_ok": "listed",
   "website": "",
-  "website_state": "none",
-  "note": "Auto repair at 81 Main St B. No website found; few reviews, so confirm it is still running.",
+  "website_state": "page",
+  "note": "Only a directory-made page found. Few reviews, so confirm it's still running. Some listings say 85 Main St.",
   "skip": "",
   "ask_for": "",
   "stars": "2.0 (4)",
-  "page": "",
+  "page": "https://www.facebook.com/233963450098462",
   "source": [
-   "https://www.loc8nearme.com/massachusetts/north-reading/seagull-motors/5358130/"
+   "https://www.loc8nearme.com/massachusetts/north-reading/seagull-motors/5358130/",
+   "https://seagullmotors.localsearch.com/",
+   "https://www.yellowpages.com/north-reading-ma/mip/seagull-motors-10285053"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only a directory page.",
+  "offer": "repairs you do and your hours",
+  "hours": ""
  },
  {
   "id": "Nor-423",
@@ -562,36 +595,44 @@
   "phone_ok": "site",
   "website": "http://www.mercuriolaw.com/",
   "website_state": "old",
-  "note": "Own site is not phone-friendly and its copyright says 2005-2007. One MapQuest listing was marked closed, others show the office active.",
+  "note": "Own site is tiny on a phone and its copyright says 2005-2007.",
   "skip": "",
   "ask_for": "Douglas Mercurio",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/148213501888410",
   "source": [
    "http://www.mercuriolaw.com/",
    "https://profiles.superlawyers.com/massachusetts/north-reading/lawyer/douglas-m-mercurio/df3ee632-87e6-4e39-9709-8ee56c98f991.html"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website is tiny on a phone, and the bottom still says 2007.",
+  "offer": "a phone-friendly request for a free consultation",
+  "hours": ""
  },
  {
   "id": "Nor-526",
   "name": "Forest Riding Academy",
   "open": "probably",
-  "why": "Listings agree; newest dated review seen is May 2024",
+  "why": "Listings agree; newest dated review seen is from 2024",
   "phone": "(978) 664-4779",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Riding lessons and horse boarding. Only directory listings found, including the hub.biz one on record. Confirm it is still operating.",
+  "note": "Riding lessons and horse boarding. Only directory listings found. Confirm it is still operating.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/101017818533540",
   "source": [
    "https://phoenix.aws.mapquest.com/us/massachusetts/forest-riding-academy-112132",
    "https://beakid.com/ma/north-reading/forest-riding-academy-horse-boarding-address"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "lesson and boarding details with horse photos",
+  "hours": ""
  },
  {
   "id": "Nor-541",
@@ -737,22 +778,26 @@
   "id": "Nor-591",
   "name": "Hanson Estate and Elder Law Center",
   "open": "probably",
-  "why": "Own site and several directory listings agree; nothing dated 2026 found",
+  "why": "Own site and directory listings agree; nothing dated 2026 found",
   "phone": "(978) 276-9030",
   "phone_ok": "site",
   "website": "http://www.hansonlegal.com/",
   "website_state": "old",
-  "note": "Site is not phone-friendly and says copyright 2009. Own site gives 348 Park St Suite 103; some listings say 350 Park St.",
+  "note": "Site is tiny on a phone, copyright 2009. It gives Suite 103; some listings say 350 Park St.",
   "skip": "",
   "ask_for": "Linda Hanson",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/111780470482896",
   "source": [
    "http://www.hansonlegal.com/",
    "http://www.hansonlegal.com/about-us.htm",
    "https://www.martindale.com/attorney/linda-therese-hanson-2003614/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website is tiny on a phone, and the bottom says 2009.",
+  "offer": "a phone-friendly button to book a consultation",
+  "hours": ""
  },
  {
   "id": "Nor-638",

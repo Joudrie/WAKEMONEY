@@ -24,12 +24,12 @@
   "id": "Geo-12",
   "name": "Jerry's Auto Service",
   "open": "probably",
-  "why": "Listings agree; newest reviews are 1 to 2 years old",
+  "why": "Listings agree; newest review seen is April 2025",
   "phone": "(978) 352-8764",
   "phone_ok": "site",
   "website": "http://gerardsauto.com/",
   "website_state": "old",
-  "note": "Website is Jerry's own but dated 2012 and not made for phones.",
+  "note": "Own website dated 2012 and not made for phones.",
   "skip": "",
   "ask_for": "",
   "stars": "4.8 (35)",
@@ -37,9 +37,14 @@
   "source": [
    "http://gerardsauto.com/",
    "http://gerardsauto.com/jerrys_location.aspx",
+   "http://gerardsauto.com/jerrys_hours.aspx",
    "https://reviews.birdeye.com/jerrys-auto-service-state-inspections-166979379257720"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your site is tiny on a phone; I had to pinch to read it.",
+  "offer": "inspection hours and appointment requests on phones",
+  "hours": "Repair 8-5, inspections 7:30-5 (usual weekday)"
  },
  {
   "id": "Geo-36",
@@ -66,12 +71,12 @@
   "id": "Geo-40",
   "name": "Design Mechanical Inc.",
   "open": "probably",
-  "why": "Listings agree; newest dated item found is a federal truck inspection from Aug 2024",
+  "why": "Listings agree; newest dated item is a federal truck inspection from Aug 2024",
   "phone": "(978) 352-3335",
   "phone_ok": "listed",
   "website": "https://www.dmigeorgetown.com/",
   "website_state": "old",
-  "note": "Commercial plumbing contractor. Home page loads (copyright 2019) but its About and Contact addresses return 404. Cheever Mechanical is listed with the same number next door.",
+  "note": "Commercial plumbing contractor, possibly larger than most on the list. Home page styling also fails to load on a phone.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -82,7 +87,11 @@
    "https://www.superpages.com/georgetown-ma/design-mechanical",
    "https://ai.fmcsa.dot.gov/SMS/Event/Inspection/82494588.aspx"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "The Contact page on your website comes up Not Found.",
+  "offer": "working contact page and commercial project photos",
+  "hours": ""
  },
  {
   "id": "Geo-52",
@@ -107,23 +116,27 @@
  {
   "id": "Geo-66",
   "name": "Essex Column Corp",
-  "open": "probably",
-  "why": "BBB and directory listings agree on the address; undated",
+  "open": "unsure",
+  "why": "Only undated directory listings; no dated sign found",
   "phone": "(978) 352-7670",
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Column maker at 95 Tenney St, listed as established 1988. No website of theirs found.",
+  "note": "Column maker listed since 1988. Very little trace, so check they are still operating.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://www.superpages.com/georgetown-ma/columns",
    "https://www.superpages.com/georgetown-ma/bpp/essex-column-corp-3200713",
-   "https://prod.bbb.org/us/ma/georgetown/category/building-construction-consultants"
+   "https://prod.bbb.org/us/ma/georgetown/category/building-construction-consultants",
+   "https://www.superpages.com/georgetown-ma/columns"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Geo-67",
@@ -175,18 +188,23 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "No website found; veritasprosthodontics.com is only a parked GoDaddy page. Superpages lists the same number under Howard D. Hill, DDS.",
+  "note": "Same number is listed under Howard D. Hill, DDS, so ask who the practice is now.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://www.stedi.com/site/npi-registry/npis/1063897551",
+   "https://npifinder.com/1063897551/veritas-prosthodontics-pc",
    "https://www.superpages.com/georgetown-ma/dentists",
    "https://howardhill.localsearch.com/",
+   "https://www.stedi.com/site/npi-registry/npis/1063897551",
    "https://veritasprosthodontics.com/lander"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for your practice, only registry listings.",
+  "offer": "new patient information and office hours",
+  "hours": ""
  },
  {
   "id": "Geo-75",
@@ -213,22 +231,28 @@
   "id": "Geo-87",
   "name": "Family Care Associates",
   "open": "probably",
-  "why": "NPI record active and listings agree; nothing dated 2026",
+  "why": "Yellow Pages, WebMD and registry listings agree; nothing dated 2026",
   "phone": "(978) 352-7780",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Small family practice; no website found, only the Facebook page on record (not opened). Some older listings show 66 E Main St with the same number.",
+  "note": "Small family practice. Some older listings show 66 E Main St with the same number.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/232338103477247",
   "source": [
+   "https://drstephensberzanskymd.localsearch.com/",
+   "https://doctor.webmd.com/practice/family-care-associates-llc-5592e6c7-4703-e211-a42b-001f29e3eb44-overview",
+   "https://disabilityinfo.org/physicians/family-care-associates-llc",
    "https://startpage.mapquest.com/us/massachusetts/family-care-associates-564581090",
-   "https://www.stedi.com/site/npi-registry/npis/1417969817",
-   "https://disabilityinfo.org/physicians/family-care-associates-llc"
+   "https://www.stedi.com/site/npi-registry/npis/1417969817"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for your practice.",
+  "offer": "new patient information and office hours",
+  "hours": ""
  },
  {
   "id": "Geo-94",
@@ -355,43 +379,53 @@
   "id": "Geo-118",
   "name": "Mansfield Plumbing & Heating",
   "open": "probably",
-  "why": "Superpages, Birdeye and Localsearch agree; newest review is about 4 years old",
+  "why": "Superpages, Birdeye and localsearch agree; newest review about 4 years old",
   "phone": "(978) 352-5493",
   "phone_ok": "listed",
   "website": "",
-  "website_state": "none",
-  "note": "No website of their own found, only directory pages. Reviews mention Mark.",
+  "website_state": "page",
+  "note": "Only directory pages found.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (3)",
   "page": "",
   "source": [
-   "https://www.superpages.com/georgetown-ma/plumbing",
+   "https://mansfieldplumbingheatingma.localsearch.com/",
    "https://reviews.birdeye.com/mansfield-plumbing-heating-169630135129237",
-   "https://mansfieldplumbingheatingma.localsearch.com/"
+   "https://www.superpages.com/georgetown-ma/plumbing"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website of your own, only directory pages.",
+  "offer": "plumbing and heating services with a call button",
+  "hours": ""
  },
  {
   "id": "Geo-128",
   "name": "Repairs Unlimited",
   "open": "yes",
-  "why": "Google review shown on Birdeye as '5 days ago' (seen Dec 2026); Plymouth Rock shop list Sep 2026",
+  "why": "Google review dated Dec 19, 2026, shown on Birdeye",
   "phone": "(978) 352-6808",
-  "phone_ok": "listed",
+  "phone_ok": "site",
   "website": "https://repairsunlimited.net/",
   "website_state": "old",
-  "note": "Busy family collision shop. Website is not made for phones and its copyright stops at 2022.",
+  "note": "Busy family collision shop. Site is not made for phones and its copyright stops at 2022.",
   "skip": "",
   "ask_for": "Edward J. Force",
   "stars": "4.4 (48)",
   "page": "",
   "source": [
-   "https://repairsunlimited.net/",
+   "http://repairsunlimited.net/",
+   "http://repairsunlimited.net/contact-2/",
    "https://reviews.birdeye.com/repairs-unlimited-156051860804987",
+   "https://repairsunlimited.net/",
    "https://www.plymouthrock.com/pdf/repair-shops/ma/Essex.pdf"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your site is tiny on a phone; I had to pinch to read it.",
+  "offer": "collision repair and insurance claim help, on phones",
+  "hours": ""
  },
  {
   "id": "Geo-131",
@@ -482,32 +516,37 @@
   "id": "Geo-180",
   "name": "B and B Auto Clinic",
   "open": "probably",
-  "why": "Listings agree; newest dated review seen is Oct 2025 (Checkbook)",
+  "why": "Listings agree; newest dated comment is Oct 20, 2025 (Checkbook)",
   "phone": "(978) 352-6001",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "No website found, only the Facebook page on record (login wall, not opened). Well reviewed repair and body shop.",
+  "note": "Well reviewed repair and body shop. Facebook page on record was not opened.",
   "skip": "",
   "ask_for": "",
   "stars": "4.8 (36)",
   "page": "https://www.facebook.com/126815914038615",
   "source": [
    "https://www.checkbook.org/ma/georgetown/auto-repair-shops/b-and-b-auto-clinic/mf313",
-   "https://reviews.birdeye.com/b-b-auto-clinic-167687821893938"
+   "https://reviews.birdeye.com/b-b-auto-clinic-167687821893938",
+   "https://bbautoclinicinc.localsearch.com/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory pages.",
+  "offer": "repair and body work with your reviews",
+  "hours": ""
  },
  {
   "id": "Geo-205",
   "name": "Rose Paganelli Me Time Wellness",
   "open": "yes",
-  "why": "Booking page has a service entry created Sep 2026",
+  "why": "Booking page has a service entry created Sep 13, 2026",
   "phone": "(978) 729-5955",
   "phone_ok": "site",
   "website": "http://metimewellness.yolasite.com/",
   "website_state": "old",
-  "note": "Has a basic free Yola site not made for phones, plus a GlossGenius booking page.",
+  "note": "Basic free Yola site plus a GlossGenius booking page.",
   "skip": "",
   "ask_for": "Rose Paganelli",
   "stars": "5.0 (3)",
@@ -517,7 +556,11 @@
    "https://metimewellness.glossgenius.com/services",
    "https://reviews.birdeye.com/rose-paganelli-me-time-wellness-170064519771047"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your Yola site is not set up for phones, so the text comes up small.",
+  "offer": "treatments and booking on one phone-friendly page",
+  "hours": ""
  },
  {
   "id": "Geo-220",
@@ -666,43 +709,53 @@
   "id": "Geo-318",
   "name": "Saugus Construction Corporation",
   "open": "probably",
-  "why": "Rhode Island annual report filed 2025 and listings agree; nothing from 2026 seen",
+  "why": "Rhode Island annual report filed Feb 2025 and listings agree; nothing from 2026",
   "phone": "(978) 352-7997",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Listings differ: home builder or highway and bridge work. Only a hub.biz directory page, no website of their own found.",
+  "note": "Filing codes them as highway and bridge construction, so may mostly do public work. A second number, 352-7171, is also listed.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://www.superpages.com/georgetown-ma/general-contractors",
    "https://business.sos.ri.gov/CORP_DRIVE1/2025/0205/000000000/3989/202564067860_1.pdf",
+   "https://www.yellowpages.com/georgetown-ma/mip/saugus-construction-corp-7656505",
+   "https://www.superpages.com/georgetown-ma/general-contractors",
    "https://saugus-construction-corp.hub.biz"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website of your own, only directory pages.",
+  "offer": "project photos and the work you take on",
+  "hours": ""
  },
  {
   "id": "Geo-322",
   "name": "Geometric Engineering Co",
   "open": "probably",
-  "why": "BBB and directory listings agree on name and phone; all undated",
+  "why": "BBB and directory listings agree on name and phone; undated",
   "phone": "(978) 352-4651",
   "phone_ok": "listed",
   "website": "",
-  "website_state": "none",
-  "note": "Engineering and machine shop firm. Listings show both 2 Moulton St and 97 Tenney St. No website of theirs found.",
+  "website_state": "page",
+  "note": "Engineering and machine shop. Listed at both 2 Moulton St and 97 Tenney St.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://geometricengineeringcoma.localsearch.com/",
-   "https://www.superpages.com/georgetown-ma/engineers-professional",
-   "https://prod.bbb.org/us/ma/georgetown/category/machine-shop"
+   "https://www.yellowpages.com/georgetown-ma/mip/geometric-engineering-co-510471229",
+   "https://prod.bbb.org/us/ma/georgetown/category/machine-shop",
+   "https://www.superpages.com/georgetown-ma/engineers-professional"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website of your own, only a directory page.",
+  "offer": "your engineering and machining capabilities",
+  "hours": ""
  },
  {
   "id": "Geo-346",
@@ -766,12 +819,12 @@
   "id": "Geo-377",
   "name": "Steven S. Epstein Attorney at Law",
   "open": "probably",
-  "why": "Superpages, Birdeye and NORML listings agree; nothing dated",
+  "why": "NORML and Birdeye listings agree; nothing dated",
   "phone": "(978) 352-3300",
   "phone_ok": "listed",
   "website": "http://stevensepsteinattorney.net",
   "website_state": "down",
-  "note": "The website listed on Birdeye no longer resolves. Listed as Epstein & Epstein on one directory.",
+  "note": "Listed website is dead. Listings differ on street address.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -781,7 +834,11 @@
    "https://lawyers.norml.org/massachusetts/steve-s-epstein",
    "http://stevensepsteinattorney.net"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "The website listed for you, stevensepsteinattorney.net, doesn't load.",
+  "offer": "practice areas and a consultation request",
+  "hours": ""
  },
  {
   "id": "Geo-379",

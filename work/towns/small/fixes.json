@@ -2,33 +2,39 @@
  {
   "id": "Sml-55",
   "name": "Spring Tide Farm",
-  "open": "probably",
-  "why": "Listing with reviews up to Feb 2025; nothing dated 2026.",
+  "open": "unsure",
+  "why": "Same phone is listed at 97 High Rd Newbury and at 283 Main St Boxford; no 2026 proof",
   "phone": "(978) 317-1826",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Horse farm (riding, boarding); only Instagram and Facebook on record. Another listing puts a Spring Tide Farm at 283 Main St, Boxford, so ask where they are now.",
+  "note": "Horse farm. It may now be in Boxford, and another listing puts Autumn Sky Farm at 97 High Rd. springtidefarm.com is an unrelated yarn farm.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://startpage.mapquest.com/us/massachusetts/spring-tide-farm-21029202",
+   "https://madbarn.com/directory/kathy-borylo/",
+   "https://api.beakid.com/ma/newbury/autumn-sky-farm-address",
    "https://www.instagram.com/spring_tide_farm/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Sml-228",
   "name": "Den-Mar Health and Rehabilitation Center",
   "open": "yes",
-  "why": "Medicare (CMS) data from Nov 2025 and Jan 2026, inspection June 2025; now named Oceanside Rehabilitation and Nursing Center.",
+  "why": "CMS data as of January 2026, under the name Oceanside",
   "phone": "(978) 546-6311",
   "phone_ok": "listed",
   "website": "http://denmar-health.com",
   "website_state": "down",
-  "note": "Renamed Oceanside Rehabilitation and Nursing Center, a 76-bed nursing home. The old Den-Mar address is dead and no Oceanside website was found.",
+  "note": "Now Oceanside Rehabilitation and Nursing Center, a 76-bed nursing home. Ask for Oceanside, not Den-Mar.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -38,7 +44,11 @@
    "https://nursinghomedata.org/massachusetts/rockport/oceanside-rehabilitation-and-nursing-center-225456.html",
    "https://www.carelistings.com/skilled-nursing-facilities/rockport-ma/oceanside-rehabilitation-and-nursing-center/5ace885b93efd2372f982260"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for Oceanside, and the old Den-Mar address is dead.",
+  "offer": "care offered, photos and a tour request",
+  "hours": ""
  },
  {
   "id": "Sml-245",
@@ -84,12 +94,12 @@
   "id": "Sml-375",
   "name": "Law Office of Michael T Cupoli III",
   "open": "probably",
-  "why": "Several lawyer directories agree on the address and phone",
+  "why": "Several lawyer directories agree; nothing dated by the office",
   "phone": "(978) 526-9600",
   "phone_ok": "listed",
   "website": "http://www.cupolilaw.com",
   "website_state": "down",
-  "note": "Solo law office. cupolilaw.com now forwards to an unrelated lawyer-finder site.",
+  "note": "A business listing gives (508) 776-7591 at 48 Central St; try it if the 978 number fails.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -97,10 +107,15 @@
   "source": [
    "https://lawyers.justia.com/lawyer/michael-cupoli-iii-1333526",
    "https://lawyers.law.cornell.edu/lawyer/michael-cupoli-iii-1333526",
-   "https://www.ampliz.com/company/the-law-office-of-michael-t-cupoli-iii/88345928",
-   "http://www.cupolilaw.com"
+   "https://www.yellowpages.com/manchester-ma/mip/the-law-office-of-michael-t-cupoli-iii-468016588",
+   "http://www.cupolilaw.com",
+   "https://www.ampliz.com/company/the-law-office-of-michael-t-cupoli-iii/88345928"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "cupolilaw.com now sends people to a lawyer-finder site, not to you.",
+  "offer": "practice areas and a consultation request",
+  "hours": ""
  },
  {
   "id": "Sml-488",
@@ -122,24 +137,30 @@
  {
   "id": "Sml-624",
   "name": "Egan Law Center",
-  "open": "probably",
-  "why": "Reviews through Aug 2025 and listings agree; nothing dated 2026 seen.",
-  "phone": "(978) 225-0765",
-  "phone_ok": "listed",
-  "website": "http://www.eganlawcenter.com/",
-  "website_state": "down",
-  "note": "Their website shows 'Website Expired', a good opening. Listings give 60 Summer St, not 49 Union St.",
+  "open": "yes",
+  "why": "Own website, copyright 2026, under the new name Poppy Legal Group",
+  "phone": "(978) 526-0485",
+  "phone_ok": "site",
+  "website": "https://www.poppylegalgroup.com/",
+  "website_state": "fine",
+  "note": "Egan Law Center renamed itself Poppy Legal Group and has a good current website. Do not call as a lead.",
   "skip": "",
   "ask_for": "Lindsey Egan",
   "stars": "4.9 (33)",
-  "page": "",
+  "page": "https://www.instagram.com/poppylegalgroupllc",
   "source": [
-   "http://eganlawcenter.com/",
+   "https://www.poppylegalgroup.com/",
+   "https://www.avvo.com/attorneys/01944-ma-lindsey-egan-4669106.html",
    "https://reviews.birdeye.com/egan-law-center-169710592028386",
+   "http://eganlawcenter.com/",
    "https://cheetah-rhino-ndxk.squarespace.com/about",
    "https://capeannchamber.com/member-spotlight-egan-law-center-2/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Sml-642",
@@ -343,24 +364,28 @@
  {
   "id": "Sml-918",
   "name": "Raggs Septic Service",
-  "open": "probably",
-  "why": "Website and directories agree; Superpages lists this address and phone. No dated 2026 proof.",
-  "phone": "(978) 213-9958",
+  "open": "unsure",
+  "why": "Nothing dated after a 2020 town list; Topsfield address appears only in directories",
+  "phone": "(978) 369-1100",
   "phone_ok": "listed",
   "website": "http://www.raggsinc.com",
   "website_state": "old",
-  "note": "Website is from 2011 and tiny on a phone. The company is mainly listed in Concord and Acton (main number (978) 369-1100); Topsfield appears only in directories.",
+  "note": "A Concord/Acton company. The (978) 213-9958 number and Topsfield address come only from directory listings.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "http://www.raggsinc.com",
+   "https://actonma.gov/DocumentCenter/Home/View/2427",
    "https://cars.superpages.com/topsfield-ma/septic-tanks-systems",
-   "https://startpage.mapquest.com/us/massachusetts/raggs-septic-service-277028892",
-   "https://actonma.gov/DocumentCenter/Home/View/2427"
+   "https://startpage.mapquest.com/us/massachusetts/raggs-septic-service-277028892"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Sml-955",
@@ -483,20 +508,26 @@
   "id": "Sml-1123",
   "name": "Standley's Garage",
   "open": "yes",
-  "why": "Customer reviews dated May and Aug 2026 on MapQuest (via Yelp).",
+  "why": "Yelp reviews about 4 and 6 months old, shown on MapQuest (read Dec 2026)",
   "phone": "(978) 526-4906",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "No website found; our record has a Facebook page (login wall, not read).",
+  "note": "No website found; Facebook page on record (not opened).",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://phoenix.aws.mapquest.com/us/massachusetts/standleys-garage-376336133"
+   "https://phoenix.aws.mapquest.com/us/massachusetts/standleys-garage-376336133",
+   "https://www.superpages.com/manchester-ma/auto-repair",
+   "https://www.yellowpages.com/manchester-ma/auto-repair"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for your garage, only directory listings.",
+  "offer": "repairs, hours and a tap-to-call button",
+  "hours": ""
  },
  {
   "id": "Sml-1146",
@@ -644,15 +675,20 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Well-reviewed repair shop with no website found.",
+  "note": "Well-reviewed repair shop with no website found. burbankautorepair.com is a parked domain, not theirs.",
   "skip": "",
   "ask_for": "",
   "stars": "4.9 (33)",
   "page": "",
   "source": [
-   "https://reviews.birdeye.com/burbank-auto-repair-156045322473846"
+   "https://reviews.birdeye.com/burbank-auto-repair-156045322473846",
+   "https://www.yellowpages.com/rockport-ma/mip/burbank-auto-repair-6403970"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for your shop, only review and directory pages.",
+  "offer": "services, hours and your customer reviews",
+  "hours": ""
  },
  {
   "id": "Sml-1372",

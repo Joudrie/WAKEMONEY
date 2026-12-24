@@ -3,28 +3,33 @@
   "id": "Ame-13",
   "name": "Felco Car Wash",
   "open": "probably",
-  "why": "Superpages, Checkbook and Loc8NearMe listings agree; no dated 2026 proof",
+  "why": "Listings agree on name, address and phone; newest dated reviews seen are from 2024",
   "phone": "(978) 388-6262",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "No website of their own found, only directory listings (hub.biz, Superpages, Checkbook).",
+  "note": "Car wash with no website of its own found, only directory listings.",
   "skip": "",
   "ask_for": "",
   "stars": "2.6 (57)",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/amesbury-ma/mip/felco-car-wash-11264430",
+   "https://www.loc8nearme.com/massachusetts/amesbury/felco-car-wash/4374130/",
    "https://www.superpages.com/amesbury-ma/car-wash",
-   "https://www.checkbook.org/ma/amesbury/car-washes/felco-car-wash/7tb5x",
-   "https://www.loc8nearme.com/massachusetts/amesbury/felco-car-wash/4374130/"
+   "https://www.checkbook.org/ma/amesbury/car-washes/felco-car-wash/7tb5x"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for your car wash, only directory listings.",
+  "offer": "wash packages, prices and hours",
+  "hours": ""
  },
  {
   "id": "Ame-22",
   "name": "Eddie's Barbershop",
   "open": "yes",
-  "why": "Booksy reviews dated December 2026",
+  "why": "Booksy page with activity dated December 2026",
   "phone": "(978) 792-5891",
   "phone_ok": "listed",
   "website": "",
@@ -33,12 +38,17 @@
   "skip": "",
   "ask_for": "Eddie Costello",
   "stars": "5.0 (906)",
-  "page": "",
+  "page": "https://www.instagram.com/eddie_scissorhands_",
   "source": [
    "https://booksy.com/en-us/310620_eddies-barbershop_barber-shop_117981_south-hampton",
+   "https://www.yellowpages.com/amesbury-ma/mip/eddies-barber-shop-560602792",
    "https://www.yellowpages.com/amesbury-ma/barbers"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website of your own, only your Booksy page.",
+  "offer": "a button to book a cut",
+  "hours": "9am-5:30pm (Booksy)"
  },
  {
   "id": "Ame-51",
@@ -66,7 +76,7 @@
   "phone_ok": "site",
   "website": "http://www.rapntapdanceschool.com/",
   "website_state": "old",
-  "note": "Site is current but tiny on a phone. Its history page says Shantell Sabino carries on the school founded by Carolyn Hanley-Tapley.",
+  "note": "Site is current but tiny on a phone. Older listings show 47 Main St; the site says 35 Water St.",
   "skip": "",
   "ask_for": "Shantell Sabino",
   "stars": "",
@@ -76,27 +86,37 @@
    "http://www.rapntapdanceschool.com/contact.html",
    "http://www.rapntapdanceschool.com/studio.html"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website is tiny on a phone; I had to pinch to read it.",
+  "offer": "a class schedule that reads on phones",
+  "hours": "Office 3:45-8pm weekdays"
  },
  {
   "id": "Ame-60",
   "name": "Brothers Auto Center",
-  "open": "probably",
-  "why": "Superpages and Birdeye listings agree; no dated 2026 proof seen",
+  "open": "yes",
+  "why": "Birdeye shows Google reviews from about a month and 3-4 months ago (read Dec 2026)",
   "phone": "(978) 388-6514",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Listed as Brothers Auto II Inc on Superpages. Only directory pages found; brothersautocenter.com is a domain for sale.",
+  "note": "Listed as Brothers Auto II Inc on Yellow Pages. brothersautocenter.com is a domain for sale, not theirs. Recent reviews are mixed.",
   "skip": "",
   "ask_for": "",
-  "stars": "4.5 (143)",
+  "stars": "4.4 (161)",
   "page": "",
   "source": [
-   "https://www.superpages.com/amesbury-ma/auto-repair-service",
-   "https://reviews.birdeye.com/brothers-auto-center-167703536705209"
+   "https://reviews.birdeye.com/brothers-auto-center-167703536705209",
+   "https://www.yellowpages.com/amesbury-ma/mip/brothers-auto-ii-inc-560596740",
+   "http://brothersautocenter.com",
+   "https://www.superpages.com/amesbury-ma/auto-repair-service"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for your shop, only directory listings.",
+  "offer": "inspection stickers, services and how to book",
+  "hours": ""
  },
  {
   "id": "Ame-153",
@@ -277,22 +297,27 @@
   "id": "Ame-310",
   "name": "Centerline Machine",
   "open": "probably",
-  "why": "Superpages and other directory listings agree; no dated 2026 proof",
+  "why": "Directory listings agree on address and phone; no dated 2026 proof",
   "phone": "(978) 388-6077",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Machine shop doing spindle repair and grinding. No website of its own found; centerlinemachine.com is a Wisconsin company.",
+  "note": "Machine shop (spindle repair, grinding), not a car garage. centerlinemachine.com is a Wisconsin company.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://www.superpages.com/amesbury-ma/machine-shops",
+   "https://centerline-machine.usautos.repair",
    "https://www.bloomberg.com/profile/company/4155525Z:US",
-   "https://centerline-machine.usautos.repair"
+   "https://centerlinemachine.com/",
+   "https://www.superpages.com/amesbury-ma/machine-shops"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for your shop; centerlinemachine.com is a Wisconsin company.",
+  "offer": "spindle repair and grinding services with photos",
+  "hours": ""
  },
  {
   "id": "Ame-311",
@@ -335,22 +360,26 @@
   "id": "Ame-313",
   "name": "Golden Oak Massage and Wellness",
   "open": "probably",
-  "why": "Directory listings and its booking page agree; nothing dated 2026",
+  "why": "Own booking page is live with this address and phone; no dated 2026 activity seen",
   "phone": "(978) 332-2627",
-  "phone_ok": "listed",
+  "phone_ok": "site",
   "website": "",
   "website_state": "page",
-  "note": "Books through GlossGenius; no website of its own loads. One professional directory gives Salisbury rather than Amesbury, so confirm the location.",
+  "note": "Books through GlossGenius. A professional directory gives Salisbury, so confirm the location.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://goldenoakmassage.glossgenius.com/",
-   "https://www.atly.com/location/Golden-Oak-Massage-Wellness-LLC",
-   "https://www.abmpmembers.com/profile/LauraHolt1"
+   "https://www.abmpmembers.com/profile/LauraHolt1",
+   "https://www.atly.com/location/Golden-Oak-Massage-Wellness-LLC"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website of your own, only your GlossGenius booking page.",
+  "offer": "massage services, prices and a book button",
+  "hours": "9am-3pm (booking page)"
  },
  {
   "id": "Ame-330",
@@ -546,12 +575,12 @@
   "id": "Ame-563",
   "name": "Thermo-dynamics International",
   "open": "probably",
-  "why": "Own site and directory listings agree; newest dated item on the site is from 2015",
+  "why": "Own site and listings agree; newest dated item on the site is May 2015",
   "phone": "(978) 683-5842",
   "phone_ok": "site",
   "website": "https://tdinsulation.com",
   "website_state": "old",
-  "note": "Mechanical insulation contractor. The site fits a phone but shows copyright 2015 and its last news post is May 2015. Toll free is 888-330-5842.",
+  "note": "Mechanical insulation contractor. The site does work on a phone, so pitch its age, not the layout. Toll free 888-330-5842.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -561,60 +590,76 @@
    "https://tdinsulation.com/contact/",
    "https://tdinsulation.com/news/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website still says 2015, and the latest news on it is from May 2015.",
+  "offer": "recent insulation projects and a quote form",
+  "hours": ""
  },
  {
   "id": "Ame-591",
   "name": "E V Jutras and Sons",
-  "open": "probably",
-  "why": "Directory listing and a 2024 obituary service there; nothing dated 2026 found",
+  "open": "unsure",
+  "why": "Only undated listings; a search found no 2026 obituaries or notices",
   "phone": "(978) 388-0430",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "This is a funeral home, not a daycare. No website found; Facebook page on record, not opened.",
+  "note": "A funeral home, not a daycare. No website found. Call with care; check it is still operating.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/search?search_terms=jutras&geo_location_terms=Amesbury%2C+MA",
    "https://www.legacy.com/funeral-homes/listing/massachusetts/amesbury",
    "https://everloved.com/life-of/maurice-garand/obituary/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Ame-595",
   "name": "Hillside Rest Home",
   "open": "probably",
-  "why": "On a state cost-report list updated May 2026 (seen in search); 2024 news story",
+  "why": "Listings agree; first look saw it on a state cost-report list updated May 2026",
   "phone": "(978) 388-1010",
   "phone_ok": "listed",
   "website": "http://hillsidecare.com",
   "website_state": "down",
-  "note": "Rest home with 28 beds. Their old address hillsidecare.com is now for sale; no newer site found.",
+  "note": "Rest home with 28 beds. hillsidecare.com is for sale; hillsideresthome.com is an unrelated food site.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://hillsidecare.com",
+   "https://carelistings.com/assisted-living-homes/amesbury-ma/HILLSIDE-REST-HOME/5acd020ba71d8c15cf68bf04",
+   "https://www.yellowpages.com/amesbury-ma/mip/hillside-rest-home-inc-7211702",
    "https://www.chiamass.gov/long-term-care-facility-cost-reports",
    "https://thetowncommon.com/2024/06/04/hillside-rest-home-celebrating-60th-anniversary/",
    "https://www.seniorhousingnet.com/seniorliving-detail/530695",
    "http://hillsidecare.com"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your old address, hillsidecare.com, is up for sale.",
+  "offer": "photos, care offered and how to visit",
+  "hours": ""
  },
  {
   "id": "Ame-623",
   "name": "Hawkes Woodworking and Design",
   "open": "probably",
-  "why": "Own site with this address and phone, plus a directory listing; nothing dated",
+  "why": "Own site with this address and phone; nothing dated",
   "phone": "(978) 388-7747",
   "phone_ok": "site",
   "website": "http://www.hhmillwork.com/",
-  "website_state": "old",
-  "note": "Custom woodworking, trading on the site as Hawkes & Huberdeau Woodworking, not a print or sign shop. The site fits a phone but is mostly photos with almost no text.",
+  "website_state": "fine",
+  "note": "Custom woodworking (Hawkes & Huberdeau). The site fits a phone and shows good photos and owner profiles.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -622,9 +667,14 @@
   "source": [
    "http://www.hhmillwork.com/",
    "http://www.hhmillwork.com/contact-us",
+   "http://www.hhmillwork.com/?page/459373/meet-the-crew",
    "https://prospeo.io/c/hawkes-woodworking-design"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Ame-642",
@@ -670,22 +720,28 @@
   "id": "Ame-741",
   "name": "Bobs Auto Repair",
   "open": "probably",
-  "why": "Yellow Pages, Superpages and Mechanic Advisor list it at 265 Elm St; nothing dated",
+  "why": "Yellow Pages and other listings agree; nothing dated",
   "phone": "(978) 388-3159",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "No website found; the address on record is only a Superpages tracking link. Facebook page on record, not opened.",
+  "note": "No website of their own; only an auto-made directory page and a Facebook page on record (not opened).",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/amesbury-ma/mip/bobs-auto-repair-22563419",
+   "https://bobsautorepair22563419.localsearch.com/",
    "https://www.yellowpages.com/amesbury-ma/auto-repair",
    "https://cars.superpages.com/amesbury-ma/auto-repair",
    "https://www.mechanicadvisor.com/ma/amesbury/auto-repair-pg-10"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for your shop, only directory listings.",
+  "offer": "repairs offered and a tap-to-call button",
+  "hours": ""
  },
  {
   "id": "Ame-812",
@@ -711,33 +767,38 @@
   "id": "Ame-861",
   "name": "Amesbury Glass & Mirror Co",
   "open": "probably",
-  "why": "Yellow Pages and Superpages list it at 58 Macy St; nothing dated",
+  "why": "Listings agree on name and phone; nothing dated",
   "phone": "(978) 388-1561",
   "phone_ok": "listed",
   "website": "http://www.amesburyglassco.com",
   "website_state": "down",
-  "note": "The website domain no longer resolves. Some older listings give 25 Oakland St with the same number.",
+  "note": "The domain no longer resolves. Some listings give 25 Oakland St instead of 58 Macy St.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/amesbury-ma/mip/amesbury-glass-mirror-co-561360733",
+   "http://www.amesburyglassco.com",
    "https://www.yellowpages.com/amesbury-ma/windows",
-   "https://www.superpages.com/amesbury-ma/door-window-screens",
-   "http://www.amesburyglassco.com"
+   "https://www.superpages.com/amesbury-ma/door-window-screens"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website, amesburyglassco.com, doesn't load at all.",
+  "offer": "shower doors, mirrors, screens and quotes",
+  "hours": ""
  },
  {
   "id": "Ame-950",
   "name": "Lallier Munroe",
   "open": "probably",
-  "why": "Several legal directories list the firm and phone; nothing dated 2026",
+  "why": "Legal directories and Yellow Pages list the firm and phone; nothing dated 2026",
   "phone": "(978) 388-1100",
   "phone_ok": "listed",
   "website": "https://lalliermunroe.com",
   "website_state": "down",
-  "note": "The firm's domain shows a GoDaddy parking page. Listings give 159 Main St, not 100 Main St.",
+  "note": "Domain shows a parking page. Listings give 159 Main St, not 100 Main St.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -745,9 +806,14 @@
   "source": [
    "https://lalliermunroe.com/lander",
    "https://www.regionaldirectory.us/ma/10602655.htm",
+   "https://www.yellowpages.com/amesbury-ma/mip/lallier-law-office-477673113",
    "https://lawyers.justia.com/lawyer/kristofer-c-munroe-1487469"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your web address, lalliermunroe.com, doesn't show your firm any more.",
+  "offer": "practice areas and a consultation request",
+  "hours": ""
  },
  {
   "id": "Ame-1048",

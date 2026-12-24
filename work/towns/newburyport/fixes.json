@@ -84,22 +84,31 @@
  {
   "id": "New-64",
   "name": "Newburyport Periodontics",
-  "open": "probably",
-  "why": "NPI registry entry (updated 2024) and directory listings agree",
+  "open": "unsure",
+  "why": "Only old or undated listings (registry record from 2011); an older directory puts the same name in North Andover",
   "phone": "(978) 358-7522",
   "phone_ok": "listed",
-  "website": "",
-  "website_state": "none",
-  "note": "Registered as Newburyportperio Ltd PC, 21 Highland Ave Ste 6. No website found.",
+  "website": "http://www.newburyportperiodontics.com",
+  "website_state": "down",
+  "note": "newburyportperiodontics.com does not load. The registered dentist, Howard Zolot, also lists a North Andover office, (978) 687-7788. Confirm before pitching.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/gloucester-ma/mip/newburyport-periodontics-479760730",
+   "http://www.newburyportperiodontics.com",
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&organization_name=Newburyport*perio*",
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&last_name=Zolot&state=MA",
+   "https://disabilityinfo.org/dentists/zolot-howard-d-m-d",
    "https://npifinder.com/1720379993/newburyportperioltdpc",
    "https://practicefinder.newpatientsinc.com/dental/newburyportperioltd-pc-newburyport-ma/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "New-72",
@@ -457,22 +466,28 @@
   "id": "New-813",
   "name": "Paul's Auto Service",
   "open": "probably",
-  "why": "Superpages, Birdeye and BBB listings agree; nothing dated 2026",
+  "why": "Superpages, Birdeye and directory page agree; nothing dated 2026",
   "phone": "(978) 255-7951",
   "phone_ok": "listed",
-  "website": "",
-  "website_state": "none",
-  "note": "Auto repair at 72 Merrimac St. No website found.",
+  "website": "http://paulsautoservice.net/",
+  "website_state": "down",
+  "note": "Auto repair. Birdeye lists paulsautoservice.net, which does not load. There is also a directory-made page.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (5)",
   "page": "",
   "source": [
-   "https://www.superpages.com/newburyport-ma/automotive",
    "https://reviews.birdeye.com/pauls-auto-services-156044064881040",
+   "https://paulsautoservice2316479.localsearch.com",
+   "https://www.superpages.com/newburyport-ma/automotive",
+   "http://paulsautoservice.net",
    "https://bbb.org/us/ma/newburyport/category/auto-repair"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "A listing for you shows paulsautoservice.net, and it doesn't load.",
+  "offer": "your services and a repair appointment request",
+  "hours": ""
  },
  {
   "id": "New-816",
@@ -630,21 +645,26 @@
   "id": "New-1055",
   "name": "Cebula Design",
   "open": "probably",
-  "why": "Own site and several design listings agree; nothing dated 2026",
+  "why": "Own website and design listings agree; nothing dated 2026",
   "phone": "(978) 462-6984",
   "phone_ok": "site",
   "website": "https://cebuladesign.com/",
   "website_state": "old",
   "note": "Interior design firm. The site is tiny on a phone and still shows a Google+ icon. Houzz lists another number, (978) 608-8503.",
   "skip": "",
-  "ask_for": "",
+  "ask_for": "Michael Cebula",
   "stars": "",
-  "page": "",
+  "page": "https://facebook.com/cebuladesign",
   "source": [
    "https://cebuladesign.com/",
+   "https://cebuladesign.com/about-us.html",
    "https://www.houzz.com/pro/cebuladesign"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website is tiny on a phone and still has a Google+ button.",
+  "offer": "large photos of your finished rooms",
+  "hours": ""
  },
  {
   "id": "New-1074",
@@ -734,16 +754,21 @@
   "phone_ok": "listed",
   "website": "https://www.parkhurstcharters.com/",
   "website_state": "down",
-  "note": "Domain is now a parked GoDaddy page. A second number, (978) 961-3084, also appears in listings.",
+  "note": "Fishing charters. The domain is now a parked page. A second number, (978) 961-3084, also appears in listings.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (21)",
   "page": "",
   "source": [
    "https://www.parkhurstcharters.com/",
-   "https://fishingcharterfinder.com/fishing-guides/massachusetts/newburyport/parkhurst-charters"
+   "https://fishingcharterfinder.com/fishing-guides/massachusetts/newburyport/parkhurst-charters",
+   "https://app.advcollective.com/local-experts/private-fishing-charters-parkhurst-charters-newburyport"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "parkhurstcharters.com no longer shows your charters, just a parked page.",
+  "offer": "trip types, prices and booking requests",
+  "hours": ""
  },
  {
   "id": "New-1164",

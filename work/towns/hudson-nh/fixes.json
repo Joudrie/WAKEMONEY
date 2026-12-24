@@ -3,23 +3,30 @@
   "id": "Hud-38",
   "name": "Stonewood School LLC",
   "open": "probably",
-  "why": "Several listings agree and show a state license number; no 2026 inspection or post found",
+  "why": "Several listings agree; no dated 2026 sign seen",
   "phone": "(603) 594-4195",
   "phone_ok": "listed",
   "website": "http://www.stonewoodschool.com",
   "website_state": "down",
-  "note": "Their old web address no longer exists. Child care and school at 99 Lowell Rd.",
+  "note": "The old web address does not resolve. No newer site found. State license page could not be opened.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/889462361086843",
   "source": [
    "http://www.stonewoodschool.com",
+   "https://www.yellowpages.com/hudson-nh/mip/stonewood-school-452408345",
+   "https://www.privateschoolreview.com/stonewood-school-profile",
+   "https://thedaycarebook.pages.dev/daycare/stonewood-school",
    "https://www.carelulu.com/childcare-in-hudson-nh-03051/stonewood-school/54952",
    "https://childcarecenter.us/new_hampshire/03051_childcare",
    "https://winnie.com/place/stonewood-school-hudson"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "The web address I have for you, stonewoodschool.com, doesn't open.",
+  "offer": "programs, ages, hours and a tour request",
+  "hours": ""
  },
  {
   "id": "Hud-94",
@@ -45,22 +52,29 @@
   "id": "Hud-156",
   "name": "Automotive Repair Specialists Inc",
   "open": "yes",
-  "why": "Yelp review dated Nov 21 2026, shown on MapQuest",
+  "why": "Yelp review about a month old on MapQuest, seen Dec 2026",
   "phone": "(603) 880-9494",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Only directory listings. The website Yellow Pages links (autorepairspecialistsinc.com) belongs to a shop in Freeport, IL.",
+  "note": "Only directory listings found. automotiverepairspecialistsinc.com shows an under-construction page; not confirmed it is theirs. The MapQuest description is copied from the Illinois shop.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://startpage.mapquest.com/us/new-hampshire/automotive-repair-specialists-357786",
-   "https://www.yellowpages.com/hudson-nh/auto-repair",
-   "https://www.autorepairspecialistsinc.com/"
+   "https://www.yellowpages.com/hudson-nh/mip/automotive-repair-specialists-inc-535432338",
+   "https://www.yellowpages.com/hudson-nh/mip/automotive-repair-specialists-inc-3247043",
+   "https://www.autorepairspecialistsinc.com/",
+   "http://automotiverepairspecialistsinc.com",
+   "https://www.yellowpages.com/hudson-nh/auto-repair"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "One Yellow Pages listing for you links to the website of a different shop, in Freeport, Illinois.",
+  "offer": "your services, hours and a call button",
+  "hours": ""
  },
  {
   "id": "Hud-163",
@@ -86,22 +100,28 @@
   "id": "Hud-242",
   "name": "Hudson Medical Associates, Pllc",
   "open": "probably",
-  "why": "Several listings agree on the name and phone; none with a 2026 date",
+  "why": "Several listings agree on name and phone; none with a 2026 date",
   "phone": "(603) 595-8989",
   "phone_ok": "listed",
   "website": "",
-  "website_state": "none",
-  "note": "Listings show both 225 Derry Rd and 290 Derry Rd, with the same phone. No website found.",
+  "website_state": "page",
+  "note": "Ask which address is current (225 or 290 Derry Rd). Only directory-made mini-pages found.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://www.superpages.com/hudson-nh/doctors",
+   "https://hudsonmedicalassociates.localsearch.com",
+   "https://hudsonmedicalassociatesnh.localsearch.com",
    "https://doctor.webmd.com/practice/hudson-medical-associates-6d4dac8a-5fe8-431f-bb53-40000af1da67",
    "https://www.doximity.com/pub/christopher-mckay-pa"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory pages, and they show two different addresses: 225 and 290 Derry Rd.",
+  "offer": "correct address, office hours and patient forms",
+  "hours": ""
  },
  {
   "id": "Hud-269",
@@ -127,22 +147,27 @@
   "id": "Hud-331",
   "name": "Patco Cabinets",
   "open": "probably",
-  "why": "Directory listings agree; no 2026 proof found",
+  "why": "Directory listings agree; no dated 2026 sign seen",
   "phone": "(603) 578-9763",
   "phone_ok": "listed",
   "website": "https://www.patcocabinets.com/",
   "website_state": "uc",
-  "note": "patcocabinets.com says coming soon; it matches their name but shows no contact details. The wellborn.com address on record is a cabinet maker whose dealer they are listed as.",
+  "note": "patcocabinets.com matches the name but shows no contact details. Newest review seen is years old.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (2)",
   "page": "https://www.facebook.com/184247194938041",
   "source": [
    "https://www.patcocabinets.com/",
-   "https://www.superpages.com/hudson-nh/cabinets",
-   "https://www.superpages.com/hudson-nh/bpp/patco-cabinets-465623823"
+   "https://www.yellowpages.com/hudson-nh/mip/patco-cabinets-465623823",
+   "https://www.superpages.com/hudson-nh/bpp/patco-cabinets-465623823",
+   "https://www.superpages.com/hudson-nh/cabinets"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I looked up patcocabinets.com and it only says coming soon.",
+  "offer": "photos of your finished kitchens",
+  "hours": ""
  },
  {
   "id": "Hud-366",
@@ -185,12 +210,12 @@
   "id": "Hud-399",
   "name": "Andy's Auto Body",
   "open": "yes",
-  "why": "Yelp review on MapQuest from mid 2026",
+  "why": "Yelp review about 6 months old on MapQuest, seen Dec 2026",
   "phone": "(603) 883-8881",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Only directory listings and the Facebook page on record; no website of their own found.",
+  "note": "Rust and body repair. One directory says by appointment only.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (12)",
@@ -198,9 +223,14 @@
   "source": [
    "https://startpage.mapquest.com/us/new-hampshire/andys-auto-body-365503173",
    "https://reviews.birdeye.com/andys-auto-body-156052879783758",
-   "https://www.superpages.com/hudson-nh/bpp/andys-auto-body-16277987"
+   "https://www.superpages.com/hudson-nh/bpp/andys-auto-body-16277987",
+   "https://www.yellowpages.com/hudson-nh/mip/andys-auto-body-16277987"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "before and after photos of rust repair",
+  "hours": ""
  },
  {
   "id": "Hud-403",
@@ -232,7 +262,7 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Patio and landscape work. Only a directory-made mini-page and the Facebook page on record.",
+  "note": "Patios, retaining walls and drainage. Only a directory-made mini-page found.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -242,7 +272,11 @@
    "http://americanwallpatio.localsearch.com",
    "https://www.superpages.com/hudson-nh/patio-builders"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only a one-page directory listing.",
+  "offer": "photos of your patios and stone walls",
+  "hours": ""
  },
  {
   "id": "Hud-415",
@@ -287,12 +321,12 @@
   "id": "Hud-421",
   "name": "Three Auto Inc",
   "open": "yes",
-  "why": "Google reviews on Birdeye about 4 to 9 months old (2026)",
+  "why": "Google reviews on Birdeye about 4 to 9 months old, seen Dec 2026",
   "phone": "(978) 761-2731",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Used car dealer with no website found. Birdeye shows a different number, (978) 328-8654. Facebook needs a login, so it wasn't opened.",
+  "note": "Listings disagree on the phone: Birdeye shows (978) 328-8654, another directory shows (978) 761-2731.",
   "skip": "",
   "ask_for": "",
   "stars": "4.4 (16)",
@@ -301,28 +335,38 @@
    "https://reviews.birdeye.com/three-auto-169905909457709",
    "https://uscarjunker.com/jy-41477-three-auto-hudson"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only listings, and they show two different phone numbers.",
+  "offer": "the cars you have for sale, with photos",
+  "hours": ""
  },
  {
   "id": "Hud-424",
   "name": "Abel Feliz Auto Body and Collision",
   "open": "yes",
-  "why": "Google review on Birdeye about 2 months old (fall 2026)",
+  "why": "Google review on Birdeye about 2 months old, seen Dec 2026",
   "phone": "(603) 577-1139",
   "phone_ok": "listed",
-  "website": "",
-  "website_state": "page",
-  "note": "Active body shop with no website found. Yellow Pages still shows 64 Lowell Rd and (603) 275-5623.",
+  "website": "http://abelfelizautobody.com",
+  "website_state": "down",
+  "note": "Claimed Birdeye profile shows this number. Yellow Pages still shows 64 Lowell Rd and (603) 275-5623.",
   "skip": "",
   "ask_for": "",
   "stars": "4.8 (16)",
   "page": "https://www.facebook.com/104537742296803",
   "source": [
    "https://reviews.birdeye.com/abel-feliz-auto-body-collision-167610610370145",
+   "https://www.yellowpages.com/hudson-nh/mip/abel-feliz-auto-body-collision-575359325",
+   "http://abelfelizautobody.com",
    "https://www.loc8nearme.com/new-hampshire/hudson/auto-repair/",
    "https://www.yellowpages.com/hudson-nh/auto-body-shops"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "The web address Yellow Pages shows for you, abelfelizautobody.com, doesn't open.",
+  "offer": "collision repair photos and an estimate request",
+  "hours": ""
  },
  {
   "id": "Hud-451",
@@ -389,21 +433,26 @@
   "id": "Hud-476",
   "name": "Smith Plumbing & Heating",
   "open": "probably",
-  "why": "Yellow Pages, Birdeye and BBB agree; no 2026 review seen",
+  "why": "Yellow Pages, Birdeye and other listings agree; no dated 2026 sign",
   "phone": "(603) 889-9432",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Long-running plumber at 35 Central St with no website found.",
+  "note": "smithplumbingandheating.com is a different company in Port Jervis, NY.",
   "skip": "",
   "ask_for": "",
   "stars": "4.8 (30)",
   "page": "https://www.facebook.com/727185254295277",
   "source": [
    "https://reviews.birdeye.com/smith-plumbing-heating-166868864649505",
-   "https://www.yellowpages.com/hudson-nh/mip/smith-plumbing-heating-12389928"
+   "https://www.yellowpages.com/hudson-nh/mip/smith-plumbing-heating-12389928",
+   "https://www.smithplumbingandheating.com/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "services list and a button to call",
+  "hours": ""
  },
  {
   "id": "Hud-511",
@@ -487,22 +536,27 @@
   "id": "Hud-587",
   "name": "Beginning Discoveries Learning",
   "open": "probably",
-  "why": "Several listings agree and show a state license number; no 2026 date",
+  "why": "Several listings agree; no dated 2026 sign",
   "phone": "(603) 598-6310",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Child care center. No website of their own found.",
+  "note": "Child care center. The web address on Yellow Pages (dct4x.com) does not resolve and does not look like theirs.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/1310444495486118",
   "source": [
    "https://www.care.com/b/l/beginning-discoveries-learning-center-llc/hudson-nh",
-   "https://www.trulia.com/schools/NH-hudson-beginning_discoveries_learning_center-5700288610",
-   "https://childcarecenter.us/new_hampshire/03051_childcare"
+   "https://www.yellowpages.com/hudson-nh/mip/beginning-discoveries-learning-center-11163260",
+   "https://childcarecenter.us/new_hampshire/03051_childcare",
+   "https://www.trulia.com/schools/NH-hudson-beginning_discoveries_learning_center-5700288610"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "ages, hours and a tour request",
+  "hours": ""
  },
  {
   "id": "Hud-601",
@@ -545,12 +599,12 @@
   "id": "Hud-612",
   "name": "America's Pets",
   "open": "probably",
-  "why": "Listings agree; newest dated reviews seen are from 2025",
+  "why": "Listings agree; newest dated review seen is about a year old",
   "phone": "(603) 881-9247",
   "phone_ok": "listed",
   "website": "http://www.americaspetsnh.com",
   "website_state": "down",
-  "note": "Pet food and supply store with grooming. Their web address no longer resolves and no newer one was found.",
+  "note": "Pet supply store with grooming. No 2026 proof, so confirm they are still there.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -560,29 +614,40 @@
    "https://startpage.mapquest.com/us/new-hampshire/americas-pets-357741",
    "https://www.dogdog.org/pet-supply-store/americas-pets-llc-hudson"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your web address, americaspetsnh.com, doesn't open.",
+  "offer": "pet food brands, grooming and hours",
+  "hours": ""
  },
  {
   "id": "Hud-613",
   "name": "Kodiak Veterinary Hospital",
-  "open": "probably",
-  "why": "Several listings agree on address and phone; no 2026 proof found",
+  "open": "unsure",
+  "why": "Newest reviews seen are about 6 years old, the web address now shows a casino, and Pets Best also lists another vet at 142 Lowell Rd",
   "phone": "(603) 439-2000",
   "phone_ok": "listed",
   "website": "http://www.kodiakvetcenter.com/",
   "website_state": "down",
-  "note": "The web address that listings give for them now shows an online casino. No newer site found.",
+  "note": "Check they are still open before pitching. Pets Best also lists Dr. Dan's Integrative Pet Hospital at 142 Lowell Rd.",
   "skip": "",
   "ask_for": "",
-  "stars": "",
+  "stars": "4.5 (95)",
   "page": "",
   "source": [
-   "https://kodiakvetcenter.com",
-   "https://www.petsbest.com/veterinarians/NH/Hudson/kodiak-veterinary-hospital-59061",
+   "http://www.kodiakvetcenter.com",
+   "https://reviews.birdeye.com/kodiak-veterinary-hospital-155740923400806",
    "https://startpage.mapquest.com/us/new-hampshire/kodiak-veterinary-hospital-289914091",
-   "https://vets.greatpetcare.com/new-hampshire/hudson"
+   "https://petsbest.com/veterinarians/NH/Hudson/dr-dans-integrative-pet-hospital-3199029",
+   "https://vets.greatpetcare.com/new-hampshire/hudson",
+   "https://kodiakvetcenter.com",
+   "https://www.petsbest.com/veterinarians/NH/Hudson/kodiak-veterinary-hospital-59061"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Hud-637",
@@ -652,17 +717,22 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Use (603) 886-7342; the (888) number on record wasn't found on any listing. Only a directory-made mini-page, no site of their own.",
+  "note": "Only a directory-made mini-page found. labrieplumbing.com refused the connection and is not confirmed as theirs.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/101674999100190",
   "source": [
-   "https://www.yellowpages.com/hudson-nh/plumbers",
    "http://labriejosephplumbingheatingservicesinc.localsearch.com",
-   "https://www.bbb.org/us/nh/hudson/category/plumber"
+   "https://www.yellowpages.com/hudson-nh/mip/labrie-joseph-plumbing-heating-services-inc-468780412",
+   "https://www.bbb.org/us/nh/hudson/category/plumber",
+   "https://www.yellowpages.com/hudson-nh/plumbers"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only a one-page directory listing.",
+  "offer": "plumbing, boiler and sewer line services",
+  "hours": ""
  },
  {
   "id": "Hud-711",
@@ -673,17 +743,23 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Family child care. Only a directory-made mini-page, no site of their own.",
+  "note": "Family child care. Only directory pages found.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/274874529224200",
   "source": [
-   "https://www.yellowpages.com/hudson-nh/child-care",
+   "http://pennyschildcare.localsearch.com",
+   "https://www.yellowpages.com/hudson-nh/mip/pennys-child-care-23685713",
    "https://www.superpages.com/hudson-nh/child-care",
-   "http://pennyschildcare.localsearch.com"
+   "https://www.carelulu.com/childcare-in-hudson-nh-03051/pennys-child-care/182208",
+   "https://www.yellowpages.com/hudson-nh/child-care"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory pages.",
+  "offer": "ages, hours and open spots",
+  "hours": ""
  },
  {
   "id": "Hud-722",
@@ -790,7 +866,7 @@
   "phone_ok": "listed",
   "website": "http://saccaelectric.com",
   "website_state": "uc",
-  "note": "Their address shows an under construction page, and the secure https version has a broken certificate.",
+  "note": "The https version does not load properly. No recent sign of life, so confirm they are still working.",
   "skip": "",
   "ask_for": "",
   "stars": "4.4 (7)",
@@ -798,8 +874,13 @@
   "source": [
    "http://saccaelectric.com",
    "https://reviews.birdeye.com/sacca-electric-167479437410346",
+   "https://www.yellowpages.com/hudson-nh/mip/sacca-electric-470729024",
    "https://naicslist.com/company-profile/sacca-electric-llc-hudson-nh-03051"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I looked up saccaelectric.com and it just says a new website is coming soon.",
+  "offer": "services, lighting upgrades and a quote request",
+  "hours": ""
  }
 ]

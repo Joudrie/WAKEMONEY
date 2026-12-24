@@ -48,7 +48,7 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "No website found. Gas station with repair, also listed as Arvo's Gulf or Arvo's Mobil.",
+  "note": "No website found. Gas station with repair, listed as Arvo's Auto, Arvo's Gulf or Arvo's Ipswich Mobil. One listing says 18 Topsfield Rd.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -57,7 +57,11 @@
    "https://www.checkbook.org/ma/ipswich/car-washes/arvo-s-auto/imlwv",
    "https://startpage.mapquest.com/us/massachusetts/arvos-ipswich-mobil-269891884"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "a button to call about a repair",
+  "hours": ""
  },
  {
   "id": "Ips-137",
@@ -83,22 +87,29 @@
   "id": "Ips-138",
   "name": "Boston Express Collision",
   "open": "yes",
-  "why": "Customer review November 8, 2026; on insurer's September 2026 repair shop list",
+  "why": "Customer review November 8, 2026; own website updated April 2026",
   "phone": "(978) 561-3379",
-  "phone_ok": "listed",
-  "website": "https://www.bostonautocollisioncenter.com",
-  "website_state": "down",
-  "note": "Busy, well-reviewed body shop. The website on record is gone, and the Google business.site page linked on Birdeye shows a 404.",
+  "phone_ok": "site",
+  "website": "https://bostonexpressinc.com",
+  "website_state": "fine",
+  "note": "Not a lead: they have a modern, phone-friendly site at bostonexpressinc.com with this number.",
   "skip": "",
   "ask_for": "",
   "stars": "4.9 (69)",
   "page": "",
   "source": [
+   "https://bostonexpressinc.com/",
+   "https://bostonexpressinc.com/contact/",
+   "https://www.yellowpages.com/ipswich-ma/mip/boston-express-detail-inc-577673056",
    "https://reviews.birdeye.com/boston-express-collision-center-167687821404518",
    "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://bostonexpresscollisioncenter.business.site/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "",
+  "offer": "",
+  "hours": ""
  },
  {
   "id": "Ips-171",
@@ -129,17 +140,23 @@
   "phone": "(978) 356-9409",
   "phone_ok": "listed",
   "website": "",
-  "website_state": "none",
-  "note": "No website found.",
+  "website_state": "page",
+  "note": "No website of their own, only an automatic directory page at mccarthysonlandscapinginc.localsearch.com. One old listing shows 6 Emery Ln.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://mccarthysonlandscapinginc.localsearch.com/",
+   "https://www.yellowpages.com/ipswich-ma/mip/mccarthy-son-landscaping-inc-454432292",
    "https://www.checkbook.org/ma/ipswich/landscapers/mccarthy-and-son-landscaping/9zqep",
    "https://naicslist.com/company-profile/mccarthy-son-landscaping-inc-ipswich-ma-01938"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "photos of your landscaping jobs",
+  "hours": ""
  },
  {
   "id": "Ips-223",
@@ -148,19 +165,24 @@
   "why": "Superpages, MapQuest and Checkbook agree; latest dated review Nov 2023",
   "phone": "(978) 356-5340",
   "phone_ok": "listed",
-  "website": "",
-  "website_state": "none",
-  "note": "No website found. Some listings say 36 Essex Rd.",
+  "website": "https://dipnclip-ipswich.com",
+  "website_state": "down",
+  "note": "Yellow Pages links dipnclip-ipswich.com, which no longer resolves. Some listings say 36 Essex Rd.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/ipswich-ma/mip/dip-n-clip-6541968",
    "https://www.superpages.com/ipswich-ma/pet-grooming",
    "https://www.checkbook.org/ma/ipswich/dog-groomers/dip-n-clip/as5o6",
    "https://phoenix.aws.mapquest.com/us/massachusetts/dip-n-clip-276332712"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your Yellow Pages listing links to dipnclip-ipswich.com, and it doesn't load.",
+  "offer": "a button to book a grooming",
+  "hours": ""
  },
  {
   "id": "Ips-240",
@@ -192,16 +214,21 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "No website found. An opening post gives (978) 219-9213 for booking appointments.",
+  "note": "No website found. Nothing recent seen. A 2017 opening post gives (978) 219-9213 for booking appointments.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/ipswich-ma/mip/uptown-dog-540891481",
    "https://www.superpages.com/ipswich-ma/pet-grooming",
    "https://patch.com/massachusetts/danvers/uptown-dog-full-service-doggie-salon-opens-78-turnpike-road-ipswich"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "your grooming services and a booking button",
+  "hours": ""
  },
  {
   "id": "Ips-273",
@@ -232,16 +259,21 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "No website found. Listed as a builder and roofer; no dated sign of activity.",
+  "note": "No website found. Builder and roofer. Listings disagree on the street: 51 Heartbreak Rd or 161 Topsfield Rd. No dated sign of activity.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (2)",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/ipswich-ma/mip/linehan-j-w-co-1635338",
    "https://www.superpages.com/ipswich-ma/home-builders",
    "https://reviews.birdeye.com/d/contractors/ipswich-ma/?page=2"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "photos of your roofing and building jobs",
+  "hours": ""
  },
  {
   "id": "Ips-276",
@@ -301,7 +333,11 @@
    "https://www.superpages.com/ipswich-ma/photo-finishing",
    "https://www.yellowpages.com/ipswich-ma/photo-finishing"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "what you print and your opening hours",
+  "hours": ""
  },
  {
   "id": "Ips-315",
@@ -332,18 +368,24 @@
   "phone": "(978) 356-0088",
   "phone_ok": "listed",
   "website": "",
-  "website_state": "none",
-  "note": "No confirmed website. stingraydetailing.com is a \"Launching Soon\" placeholder (2025) with nothing showing it is theirs.",
+  "website_state": "page",
+  "note": "Only a directory page found. stingraydetailing.com says 'Launching Soon' with nothing showing it is theirs, so ask before mentioning it.",
   "skip": "",
   "ask_for": "",
   "stars": "4.7 (15)",
   "page": "",
   "source": [
+   "https://stingraycompletecarboat.localsearch.com/",
+   "https://www.yellowpages.com/ipswich-ma/mip/stingray-complete-car-boat-7463167",
    "https://www.superpages.com/ipswich-ma/car-wash",
    "https://reviews.birdeye.com/d/car-inspectors/ipswich-ma",
    "https://stingraydetailing.com/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "car and boat detailing with prices",
+  "hours": ""
  },
  {
   "id": "Ips-356",
@@ -373,17 +415,22 @@
   "phone_ok": "site",
   "website": "http://www.kallmanlaw.com",
   "website_state": "old",
-  "note": "Site is Richard M. Kallman's law office, Suite 11, and is tiny on a phone. Attorney M. Donna Mandriota is listed at the same office and number.",
+  "note": "The website is Richard M. Kallman's law office, Suite 11. Attorney M. Donna Mandriota is listed at the same office and number. Nothing dated 2026.",
   "skip": "",
   "ask_for": "Richard Kallman",
   "stars": "",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/ipswich-ma/mip/kallman-richard-atty-453093978",
    "http://www.kallmanlaw.com/",
    "https://www.yellowpages.com/ipswich-ma/attorneys",
    "https://www.martindale.com/residential-real-estate-lawyers/ipswich/massachusetts"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website is tiny on a phone, I had to pinch to read it.",
+  "offer": "your practice areas and a call button",
+  "hours": ""
  },
  {
   "id": "Ips-424",
@@ -481,10 +528,15 @@
   "stars": "",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/ipswich-ma/mip/pauls-auto-truck-service-12062499",
    "https://www.superpages.com/ipswich-ma/automotive",
    "https://local.yahoo.com/towing/ma/ipswich"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "a tap-to-call button for towing and repairs",
+  "hours": ""
  },
  {
   "id": "Ips-469",
@@ -533,18 +585,25 @@
   "why": "Superpages, Birdeye and other listings agree; reviews about 4 years old",
   "phone": "(978) 356-9121",
   "phone_ok": "listed",
-  "website": "",
-  "website_state": "none",
-  "note": "No website found. Steam and hot water heating.",
+  "website": "http://matalbotheating.com",
+  "website_state": "down",
+  "note": "matalbotheating.com, listed as their site, shows 'Site not found'. Steam and hot water heating.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (3)",
   "page": "",
   "source": [
+   "http://matalbotheating.com/",
+   "https://www.yellowpages.com/ipswich-ma/mip/m-a-talbot-heating-9001820",
+   "https://www.localmint.com/us/m-a-talbot-heating-ipswich-hours-1078492",
    "https://www.superpages.com/ipswich-ma/heating-contractors",
    "https://reviews.birdeye.com/m-a-talbot-heating-165370831143393"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I looked you up and matalbotheating.com says 'Site not found'.",
+  "offer": "a button to call when heat is out",
+  "hours": ""
  },
  {
   "id": "Ips-514",
@@ -555,7 +614,7 @@
   "phone_ok": "site",
   "website": "http://husariallc.com/",
   "website_state": "old",
-  "note": "Website is just a few lines and tiny on a phone. Home of polo horses.",
+  "note": "Website is only a welcome line and contact details. Active and retired polo horses; no service for sale is shown, so it may not be much of a lead.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -564,7 +623,11 @@
    "http://husariallc.com/",
    "https://issuu.com/mcleancommunications/docs/myopia_polo_2025"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website is just your contact details, and it's tiny on a phone.",
+  "offer": "photos and story of your polo horses",
+  "hours": ""
  },
  {
   "id": "Ips-541",
@@ -656,18 +719,23 @@
   "phone_ok": "listed",
   "website": "https://www.bobsautobodyma.com",
   "website_state": "down",
-  "note": "Active body shop with a dead web address. bobsautobody.com is a different shop in Revere, not this one.",
+  "note": "Body shop with a dead web address. bobsautobody.com is a different shop in Revere.",
   "skip": "",
   "ask_for": "",
   "stars": "4.9 (52)",
   "page": "",
   "source": [
+   "https://www.yellowpages.com/ipswich-ma/mip/bobs-auto-body-11411390",
    "https://www.safetyinsurance.com/doclib/claims_services/collision/essex.pdf",
    "https://reviews.birdeye.com/bobs-auto-body-156051861411123",
    "https://www.superpages.com/ipswich-ma/auto-repair-shops",
    "https://www.bobsautobody.com/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I tried bobsautobodyma.com and it doesn't load.",
+  "offer": "photos of your body work and reviews",
+  "hours": ""
  },
  {
   "id": "Ips-691",

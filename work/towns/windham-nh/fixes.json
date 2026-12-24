@@ -126,23 +126,28 @@
   "id": "Win-187",
   "name": "Law Office of Ann K. Barber, PLLC",
   "open": "probably",
-  "why": "Superpages, Martindale and Avvo agree on the Windham office; nothing dated 2026.",
+  "why": "Superpages, Yellow Pages and Martindale agree on the Windham office; nothing dated 2026",
   "phone": "(603) 421-1865",
   "phone_ok": "listed",
   "website": "http://www.annbarberlaw.com/",
   "website_state": "down",
-  "note": "Website domain is dead and no newer one was found.",
+  "note": "Website domain does not resolve and no newer one was found. Listings differ on suite 11 or 12.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (1)",
   "page": "",
   "source": [
    "https://www.superpages.com/windham-nh/bpp/barber-ann-k-16557791",
+   "https://www.yellowpages.com/windham-nh/mip/barber-ann-k-16557791",
+   "http://www.annbarberlaw.com/",
    "https://www.martindale.com/bankruptcy-lawyers/windham/new-hampshire/",
-   "https://www.avvo.com/attorneys/03087-nh-ann-barber-1349969.html",
-   "http://www.annbarberlaw.com/"
+   "https://www.avvo.com/attorneys/03087-nh-ann-barber-1349969.html"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "annbarberlaw.com, the site your listings point to, doesn't load.",
+  "offer": "practice areas and a consultation request",
+  "hours": ""
  },
  {
   "id": "Win-223",
@@ -153,17 +158,21 @@
   "phone_ok": "listed",
   "website": "https://goldenblasting.com/",
   "website_state": "down",
-  "note": "Blasting contractor, not a remodeler. goldenblasting.com is a parked GoDaddy page.",
+  "note": "Blasting contractor, not a remodeler. First look saw a parked GoDaddy page; our second try was refused.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/145845925288701",
   "source": [
    "https://www.yellowpages.com/windham-nh/mip/golden-blasting-inc-10962435",
    "https://naicslist.com/company-profile/golden-blasting-inc-windham-nh-03087",
    "https://goldenblasting.com/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't get a website to come up for you at goldenblasting.com.",
+  "offer": "blasting services and a quote request",
+  "hours": ""
  },
  {
   "id": "Win-252",
@@ -188,22 +197,27 @@
   "id": "Win-267",
   "name": "Independence Therapy Associates",
   "open": "probably",
-  "why": "Own site is up and NPI and BBB listings agree; no dated 2026 sign",
+  "why": "Own site, NPI and BBB listings agree; no dated 2026 sign",
   "phone": "(603) 952-4560",
-  "phone_ok": "listed",
+  "phone_ok": "site",
   "website": "https://independencetherapy.com/",
   "website_state": "old",
-  "note": "Occupational therapy practice (hand and arm, industrial rehab). The site is tiny on a phone and quotes a 2008-2010 source.",
+  "note": "Occupational therapy practice. Their contact page gives 32 Indian Rock Rd, Unit 4, not 25.",
   "skip": "",
   "ask_for": "John Moran",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/116648871685336",
   "source": [
    "https://independencetherapy.com/",
+   "https://independencetherapy.com/contact.html",
    "https://npiindex.com/npi/1134382096",
    "https://prod.bbb.org/us/nh/windham/profile/occupational-therapy/independence-therapy-associatesjohn-moran-ot-0051-92046895/complaints"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
+  "offer": "new patient info and a call button",
+  "hours": "6:30am-6:30pm (Thursday)"
  },
  {
   "id": "Win-294",
@@ -417,22 +431,26 @@
   "id": "Win-406",
   "name": "Thompson's Sewer Service",
   "open": "yes",
-  "why": "Yelp review about 8 months old (around April 2026), shown on MapQuest.",
+  "why": "Yelp review about 8 months old (around April 2026), shown on MapQuest",
   "phone": "(603) 898-7016",
   "phone_ok": "listed",
   "website": "http://www.thompsonssewerservicenh.com/",
   "website_state": "down",
-  "note": "Website domain no longer resolves and no newer one was found. Good lead.",
+  "note": "Septic and sewer service. Website domain does not resolve and no newer one was found.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/500469510009073",
   "source": [
    "https://startpage.mapquest.com/us/new-hampshire/thompsons-sewer-service-283583828",
    "https://www.septic.com/septic-services/new-hampshire/windham/thompsons-sewer-service/",
    "http://www.thompsonssewerservicenh.com/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "thompsonssewerservicenh.com doesn't load at all.",
+  "offer": "a tap-to-call button for septic service",
+  "hours": ""
  },
  {
   "id": "Win-412",
@@ -500,64 +518,78 @@
  {
   "id": "Win-431",
   "name": "Windham Marine and Powersports",
-  "open": "probably",
-  "why": "MapQuest shows Yelp reviews from about 5 and 6 months ago; another MapQuest listing is reported closed",
+  "open": "yes",
+  "why": "Yelp reviews about 5 and 6 months old, shown on MapQuest",
   "phone": "(603) 893-7032",
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Boat and powersports service. Phone matches the MapQuest listing. An older-looking second listing says closed and Manta has a different number (893-0999), so confirm on the call.",
+  "note": "Boat and powersports service. Manta shows another number, (603) 893-0999. A second MapQuest listing was reported closed by the first look.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (6)",
-  "page": "",
+  "page": "https://www.facebook.com/102058569893069",
   "source": [
    "https://startpage.mapquest.com/us/new-hampshire/windham-marine-and-powersports-276015666",
-   "https://mapquest.com/us/new-hampshire/windham-marine-powersports-llc-276015666",
-   "https://www.manta.com/mb_55_B63AD000_CTL/sporting_goods_and_bicycle_shops/windham_nh"
+   "https://www.manta.com/mb_55_B63AD000_CTL/sporting_goods_and_bicycle_shops/windham_nh",
+   "https://mapquest.com/us/new-hampshire/windham-marine-powersports-llc-276015666"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory listings and a Facebook page.",
+  "offer": "boat service list and a booking request",
+  "hours": ""
  },
  {
   "id": "Win-445",
   "name": "Dmt Electric & Communications",
   "open": "probably",
-  "why": "Own site is up and ZoomInfo lists the same phone; newest date on the site is 2023",
+  "why": "Own site is up and ZoomInfo and Yellow Pages list the same phone; newest date on the site is 2023",
   "phone": "(603) 458-2577",
   "phone_ok": "site",
   "website": "http://www.dmtelectric.com/",
   "website_state": "old",
-  "note": "Electrical and data contractor. The site is tiny on a phone and marked copyright 2023; the https address did not connect. The site does not show the street address.",
+  "note": "Electrical and data contractor. The site does not show the street address.",
   "skip": "",
   "ask_for": "Doug Anshewitz",
   "stars": "",
   "page": "",
   "source": [
    "http://www.dmtelectric.com/",
+   "https://www.yellowpages.com/windham-nh/mip/dmt-electric-460806758",
    "https://www.zoominfo.com/c/dmt-electric--communications/347502221"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your site is tiny on a phone and still shows a 2012-13 NFPA member badge.",
+  "offer": "service list and a quote request",
+  "hours": ""
  },
  {
   "id": "Win-449",
   "name": "Salem Sign Llc",
   "open": "probably",
-  "why": "Superpages and BBB listings place it at 60 Rockingham Rd, Windham; no 2026 date seen.",
+  "why": "Superpages and BBB listings place it at 60 Rockingham Rd, Windham; no 2026 date seen",
   "phone": "(603) 898-0808",
   "phone_ok": "site",
-  "website": "https://salemsign.wixsite.com/salemsign",
+  "website": "http://salemsignnh.net",
   "website_state": "old",
-  "note": "Has a free Wix site built mostly from flyer images, dated 2023 and still showing a Salem, NH address. Superpages lists another number, (603) 560-9818.",
+  "note": "salemsignnh.net forwards to a free Wix site that still gives a Salem address. Confirm where the shop is now. Superpages lists (603) 560-9818.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "http://salemsignnh.net",
    "https://salemsign.wixsite.com/salemsign",
    "https://www.superpages.com/windham-nh/bpp/salem-sign-578695644",
    "https://bbb.org/us/nh/windham/category/signs"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website still gives 368 North Broadway in Salem as your address.",
+  "offer": "sign and lettering photos with current address",
+  "hours": ""
  },
  {
   "id": "Win-455",
@@ -684,12 +716,12 @@
   "id": "Win-631",
   "name": "Edward N Herbert Associates Inc",
   "open": "probably",
-  "why": "Superpages listing with office hours and the firm's own web page agree on address and phone; nothing dated.",
+  "why": "Superpages listing and the firm's own page agree on address and phone; nothing dated",
   "phone": "(603) 432-2462",
   "phone_ok": "site",
   "website": "http://www.enhinc.comcastbiz.net/1801/1873.html",
   "website_state": "old",
-  "note": "Has a website: a bare one-page contact form on an old Comcast address, tiny on a phone. The page names Peter Zohdi as president.",
+  "note": "Surveying and civil engineering firm. Its website is a single contact form on an old Comcast address.",
   "skip": "",
   "ask_for": "Peter Zohdi",
   "stars": "",
@@ -698,7 +730,11 @@
    "http://www.enhinc.comcastbiz.net/1801/1873.html",
    "https://www.superpages.com/windham-nh/bpp/edward-n-herbert-associates-inc-9424244"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your web page is just a contact form, and it's tiny on a phone.",
+  "offer": "surveying and engineering services with past work",
+  "hours": ""
  },
  {
   "id": "Win-657",

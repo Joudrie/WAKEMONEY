@@ -28,7 +28,7 @@
   "phone_ok": "site",
   "website": "https://www.lakestreet.com/",
   "website_state": "old",
-  "note": "Garden center whose website is tiny on a phone (not mobile friendly). The latest events listed there are from 2025.",
+  "note": "Tidy site with good photos, but not built for phones. Events page shows nothing newer than March 2025.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -36,9 +36,14 @@
   "source": [
    "https://www.lakestreet.com/",
    "https://www.lakestreet.com/events",
+   "https://www.lakestreet.com/hours",
    "https://startpage.mapquest.com/us/new-hampshire/lake-street-garden-center-368037"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website comes up tiny on a phone, I had to pinch to read it.",
+  "offer": "hours, classes and plants readable on a phone",
+  "hours": "9am-5pm"
  },
  {
   "id": "SNH-486",
@@ -49,17 +54,24 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Only social pages and a booking form found. underworldtattoocompany.com shows a Wix domain error; not confirmed it was theirs.",
+  "note": "Yellow Pages also shows this number for Allan Construction. underworldtattoocompany.com shows a Wix error; not confirmed it is theirs.",
   "skip": "",
   "ask_for": "Tyler Malek",
   "stars": "",
   "page": "http://www.instagram.com/UnderworldTattooCompany",
   "source": [
    "https://form.jotform.com/232706983970164",
+   "https://www.yellowpages.com/salem-nh/mip/underworld-tattoo-co-504661655",
+   "https://www.yellowpages.com/salem-nh/mip/allan-construction-503817356",
+   "https://underworldtattoocompany.com",
    "https://www.yellowpages.com/georgetown-ma/tattoos",
    "http://underworldtattoocompany.com/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only social pages and a booking form.",
+  "offer": "artist portfolio and booking requests",
+  "hours": ""
  },
  {
   "id": "SNH-715",
@@ -168,16 +180,22 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "OB-GYN practice with no website found. The newest dated items seen are years old, so check it is still practicing.",
+  "note": "OB-GYN practice. Newest dated reviews are over ten years old, so check the practice is still seeing patients. Yellow Pages shows the same number for another doctor.",
   "skip": "",
   "ask_for": "",
-  "stars": "",
+  "stars": "4.9 (120)",
   "page": "",
   "source": [
    "https://npifinder.com/1710036348/william-h-edwards-md-pc",
-   "https://reviews.birdeye.com/edwards-william-md-155729432662659"
+   "https://reviews.birdeye.com/edwards-william-md-155729432662659",
+   "https://www.doximity.com/pub/william-edwards-md-b8b3f498",
+   "https://www.yellowpages.com/salem-nh/mip/castellanos-mendez-hugo-r-md-571679743"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for your practice, only directory listings.",
+  "offer": "office hours, services and patient forms",
+  "hours": ""
  },
  {
   "id": "SNH-1008",
@@ -188,16 +206,21 @@
   "phone_ok": "site",
   "website": "https://instockflooring.com/",
   "website_state": "old",
-  "note": "Website is a fixed wide desktop layout, so it is tiny on a phone. Last changed in 2022 by its server date.",
+  "note": "The site is readable on a phone, so do not call it tiny. It looks dated.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://instockflooring.com/",
+   "https://www.yellowpages.com/salem-nh/mip/instock-flooring-16395509",
    "https://angi.com/companylist/us/nh/salem/instock-flooring-reviews-4346915.htm"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website looks dated on a phone: it's a little wider than the screen, with old-style buttons.",
+  "offer": "recent installation photos and an appointment request",
+  "hours": "9am-4pm"
  },
  {
   "id": "SNH-1104",
@@ -402,12 +425,12 @@
   "id": "SNH-1277",
   "name": "Bumpy's Auto Service",
   "open": "probably",
-  "why": "Birdeye and Superpages listings agree; reviews seen were years old",
+  "why": "Birdeye and Superpages listings agree; newest reviews are about six years old",
   "phone": "(603) 458-5690",
   "phone_ok": "listed",
-  "website": "http://bumpysautoservice.localsearch.com",
+  "website": "",
   "website_state": "page",
-  "note": "Only a one-page directory site (localsearch) with name, hours and phone.",
+  "note": "Listed as 47 or 47A Lawrence Rd. Only a directory-made page (localsearch).",
   "skip": "",
   "ask_for": "",
   "stars": "4.7 (104)",
@@ -415,9 +438,14 @@
   "source": [
    "https://bumpysautoservice.localsearch.com/",
    "https://reviews.birdeye.com/bumpys-auto-service-156041949586820",
+   "https://www.yellowpages.com/salem-nh/mip/bumpys-auto-service-473540004",
    "https://www.superpages.com/salem-nh/auto-repair-shops"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only a one-page directory listing.",
+  "offer": "repair services, hours and appointment requests",
+  "hours": ""
  },
  {
   "id": "SNH-1308",
@@ -546,18 +574,23 @@
   "phone_ok": "listed",
   "website": "https://www.mwautorepair.com",
   "website_state": "down",
-  "note": "Also listed as Mobile Welding & Auto Repair. Superpages links to mwautorepair.com, which no longer resolves.",
+  "note": "Also listed as Mobile Welding & Auto Repair.",
   "skip": "",
   "ask_for": "",
   "stars": "4.8 (110)",
   "page": "",
   "source": [
-   "https://www.carfax.com/Reviews-MW-Auto-Repair-Salem-NH_KA8N5ASBMF",
-   "https://www.superpages.com/salem-nh/auto-repair-shops",
+   "http://mwautorepair.com",
    "https://reviews.birdeye.com/mobile-welding-auto-repair-156044300417167",
-   "http://mwautorepair.com"
+   "https://www.yellowpages.com/salem-nh/mip/mobile-welding-auto-repair-9662890",
+   "https://www.superpages.com/salem-nh/auto-repair-shops",
+   "https://www.carfax.com/Reviews-MW-Auto-Repair-Salem-NH_KA8N5ASBMF"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your web address, mwautorepair.com, doesn't open.",
+  "offer": "repairs, welding and appointment requests",
+  "hours": ""
  },
  {
   "id": "SNH-1499",
@@ -689,17 +722,23 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "No website found. The Facebook page on record asks for a login, so it was not checked. State license status not confirmed.",
+  "note": "State license status not confirmed (state lookup did not load).",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/176163105811995",
   "source": [
+   "https://patsyshouse.localsearch.com",
+   "https://www.yellowpages.com/salem-nh/mip/patsys-house-7316685",
+   "https://thedaycarebook.pages.dev/daycare/patsys-house-day-care-learning-center",
    "https://www.care.com/b/l/patsy-s-house-day-care-learning/salem-nh",
-   "https://www.trulia.com/schools/NH-salem-patsy_s_house_daycare_learning_center-5700091171",
-   "https://thedaycarebook.pages.dev/daycare/patsys-house-day-care-learning-center"
+   "https://www.trulia.com/schools/NH-salem-patsy_s_house_daycare_learning_center-5700091171"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for you, only directory pages.",
+  "offer": "ages, programs and a tour request",
+  "hours": ""
  },
  {
   "id": "SNH-1670",
@@ -725,24 +764,29 @@
   "id": "SNH-1704",
   "name": "Genesse Auto Repair Inc",
   "open": "yes",
-  "why": "Carfax reviews from 2026 (seen in search results)",
+  "why": "Carfax reviews from 2026 (seen in search results by the first look)",
   "phone": "(603) 898-1899",
   "phone_ok": "listed",
   "website": "https://genesse.autos/",
   "website_state": "down",
-  "note": "The website listings give (genesse.autos) now shows a may-be-for-sale page, and genesseautorepair.com does not resolve. Superpages lists a different number, (603) 898-6940.",
+  "note": "Yellow Pages and Superpages show (603) 898-6940 as the main number; Birdeye and MapQuest show (603) 898-1899, which Yellow Pages lists as an extra phone.",
   "skip": "",
   "ask_for": "",
-  "stars": "4.9 (136)",
+  "stars": "4.9 (137)",
   "page": "",
   "source": [
-   "https://www.carfax.com/Reviews-Genesse-Auto-Repair-Inc-Salem-NH_1RLGQX61EC",
-   "https://startpage.mapquest.com/us/new-hampshire/genesse-auto-repair-367401",
-   "https://reviews.birdeye.com/genesse-auto-repair-inc-156041698628659",
    "https://genesse.autos/",
-   "https://www.superpages.com/salem-nh/auto-repair-shops"
+   "https://reviews.birdeye.com/genesse-auto-repair-inc-156041698628659",
+   "https://startpage.mapquest.com/us/new-hampshire/genesse-auto-repair-367401",
+   "https://www.yellowpages.com/salem-nh/mip/genesse-auto-repair-inc-3617785",
+   "https://www.superpages.com/salem-nh/auto-repair-shops",
+   "https://www.carfax.com/Reviews-Genesse-Auto-Repair-Inc-Salem-NH_1RLGQX61EC"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "The website listings give for you, genesse.autos, now says the domain may be for sale.",
+  "offer": "repairs, inspections and appointment requests",
+  "hours": ""
  },
  {
   "id": "SNH-1707",

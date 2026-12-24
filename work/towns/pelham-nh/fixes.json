@@ -160,23 +160,27 @@
   "id": "Pel-84",
   "name": "Woody's Auto Repair and Towing",
   "open": "yes",
-  "why": "Google review 5 days before 2026-12-24, as shown on Birdeye",
+  "why": "Google review 5 days old on Birdeye, seen 2026-12-24",
   "phone": "(603) 635-3371",
   "phone_ok": "site",
   "website": "http://www.woodysautorepair.com/stowing.asp",
   "website_state": "old",
-  "note": "Busy family towing and repair shop. Its towing page does not fit a phone and the home page shows a server error.",
+  "note": "Family towing and repair shop. The home page shows a server error; the towing page is tiny on a phone.",
   "skip": "",
   "ask_for": "",
   "stars": "4.8 (126)",
   "page": "",
   "source": [
-   "http://www.woodysautorepair.com/stowing.asp",
    "http://www.woodysautorepair.com/",
+   "http://www.woodysautorepair.com/stowing.asp",
    "https://reviews.birdeye.com/woodys-auto-repair-166044360301171",
    "https://startpage.mapquest.com/us/new-hampshire/woodys-auto-repair-304476993"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "woodysautorepair.com shows a server error page instead of your home page.",
+  "offer": "a tap-to-call tow button that works on phones",
+  "hours": ""
  },
  {
   "id": "Pel-89",
@@ -219,21 +223,27 @@
   "id": "Pel-131",
   "name": "Gagne Landscaping Co., LLC",
   "open": "probably",
-  "why": "Own site is up and listings agree; no dated 2026 proof.",
+  "why": "Own site is up and listings agree; no dated 2026 proof",
   "phone": "(603) 508-6326",
   "phone_ok": "site",
   "website": "https://gagnelandscaping.com/",
   "website_state": "old",
-  "note": "Site does not fit a phone; footer says 2010-2018. Listings call it Ryan R. Gagne Landscaping Co.",
+  "note": "Yellow Pages shows a second number, (603) 765-0941; their own site has 508-6326.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/1432641197028668",
   "source": [
    "https://gagnelandscaping.com/",
+   "https://gagnelandscaping.com/contacts.htm",
+   "https://www.yellowpages.com/pelham-nh/mip/ryan-r-gagne-landscaping-co-508769917",
    "https://angi.com/companylist/us/nh/pelham/ryan-r-gagne-landscaping-co,-llc-reviews-8743518.htm"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your site is tiny on a phone and still says 2010-2018 at the bottom.",
+  "offer": "phone-friendly photos of your brick and lawn work",
+  "hours": ""
  },
  {
   "id": "Pel-133",
@@ -318,22 +328,28 @@
   "id": "Pel-168",
   "name": "Boutwell Real Estate",
   "open": "probably",
-  "why": "Birdeye and property listings name the brokerage; nothing dated 2026",
+  "why": "Directory and property listings name the brokerage; nothing dated 2026",
   "phone": "(603) 635-2222",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Real estate brokerage with no website of its own found.",
+  "note": "Real estate brokerage. Only directory listings and a Facebook page found.",
   "skip": "",
   "ask_for": "",
   "stars": "3.0 (2)",
   "page": "https://www.facebook.com/230356660803277",
   "source": [
+   "https://boutwellrealestatenh.localsearch.com/",
+   "https://www.yellowpages.com/pelham-nh/mip/boutwell-real-estate-20416795",
    "https://reviews.birdeye.com/d/real-estate/pelham-nh",
    "https://www.anneerwin.com/listings/956-abc-bridge-street-pelham-nh-03076-4990465",
    "https://www.homes.com/pelham-nh/p2"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I couldn't find a website for your office, only directory listings and a Facebook page.",
+  "offer": "your current listings with a contact button",
+  "hours": ""
  },
  {
   "id": "Pel-171",
@@ -381,22 +397,27 @@
   "id": "Pel-195",
   "name": "Me Engineering Co",
   "open": "probably",
-  "why": "Listings agree on name, address and phone; all undated.",
+  "why": "Three listings agree on name, address and phone; all undated",
   "phone": "(603) 635-7646",
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Engineering firm. meengineering.com is a different, unrelated company (M/E Engineering).",
+  "note": "Weak trace: only old-style directory listings. A MapQuest description of LEED projects seems to belong to a different firm.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://www.superpages.com/pelham-nh/m-e-engineering",
+   "https://www.yellowpages.com/pelham-nh/mip/m-e-engineering-co-5413220",
    "https://phoenix.aws.mapquest.com/us/new-hampshire/m-e-engineering-366369",
+   "https://www.superpages.com/pelham-nh/m-e-engineering",
    "https://www.meengineering.com"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "I looked you up and couldn't find a website for you, only directory listings.",
+  "offer": "a page listing your engineering services",
+  "hours": ""
  },
  {
   "id": "Pel-210",
@@ -422,21 +443,26 @@
   "id": "Pel-212",
   "name": "The Perfect Place for Children",
   "open": "yes",
-  "why": "State child care license CCCB-06784 issued Jan 2026, active to Dec 2028.",
+  "why": "State child care license CCCB-06784 issued Jan 1 2026, active to Dec 2028",
   "phone": "(603) 635-9207",
   "phone_ok": "listed",
   "website": "http://www.qualitylearningcenters.com",
   "website_state": "down",
-  "note": "Licensed to Sunny Side Up Development, LLC. The old web address now shows an unrelated ad page.",
+  "note": "Licensed daycare at 125 Main St, Unit A. One listing also shows 35 Old Gage Hill Rd under the same number.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/141985762487686",
   "source": [
    "https://childcarecenter.us/provider_detail/the_perfect_place_for_children_pelham_nh",
-   "http://www.qualitylearningcenters.com"
+   "http://www.qualitylearningcenters.com",
+   "https://perfectplaceforchildrennh.localsearch.com/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "qualitylearningcenters.com, the web address your listings give, now shows a web hosting ad.",
+  "offer": "programs, hours and a tour request form",
+  "hours": ""
  },
  {
   "id": "Pel-215",
@@ -484,41 +510,50 @@
   "id": "Pel-233",
   "name": "Bob's Tees",
   "open": "probably",
-  "why": "Own website with hours and phone, but its footer says 2020",
+  "why": "Own site with hours and phone (seen by first look), Yellow Pages agrees; newest date seen 2020",
   "phone": "(603) 635-8510",
   "phone_ok": "site",
   "website": "http://www.bobstees.biz/",
   "website_state": "old",
-  "note": "Screen printing and embroidery shop. The site reads fine on a phone but runs a little too wide, isn't secure (no https) and is dated 2020.",
+  "note": "Screen printer. The site refused our second look, so its state rests on the first look. It was only slightly too wide for a phone, so this is a weaker pitch.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/102304812453747",
   "source": [
-   "http://www.bobstees.biz/"
+   "http://www.bobstees.biz/",
+   "https://www.yellowpages.com/pelham-nh/mip/bobs-tees-5160259"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your website still shows 2020 and runs a bit wider than a phone screen.",
+  "offer": "photos of shirts and a quote request",
+  "hours": ""
  },
  {
   "id": "Pel-234",
   "name": "North East Discount Pet Center",
-  "open": "probably",
-  "why": "Listings agree; newest review found is from May 2025.",
+  "open": "yes",
+  "why": "Yelp review about 6 months old (around June 2026), shown on MapQuest",
   "phone": "(603) 635-8650",
   "phone_ok": "listed",
   "website": "http://www.northeastpetcenter.com",
   "website_state": "down",
-  "note": "Their domain shows a for-sale placeholder. Also listed as Northeast Pet Center.",
+  "note": "Pet and fish store, also listed as Northeast Pet Center. Their domain is a for-sale placeholder.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/135011256832110",
   "source": [
    "http://www.northeastpetcenter.com",
    "https://startpage.mapquest.com/us/new-hampshire/northeast-pet-center-422434310",
    "https://www.yellowpages.com/windham-nh/pet-stores"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "northeastpetcenter.com just shows a page saying the domain may be for sale.",
+  "offer": "store hours and what pets you carry",
+  "hours": ""
  },
  {
   "id": "Pel-254",
@@ -628,15 +663,20 @@
   "phone_ok": "site",
   "website": "http://www.sunrisehorsefarmnh.com/",
   "website_state": "old",
-  "note": "Horse boarding and riding lessons. Site has no mobile layout.",
+  "note": "Horse boarding and riding lessons. Site has no phone layout.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/143062899111924",
   "source": [
-   "http://www.sunrisehorsefarmnh.com/"
+   "http://www.sunrisehorsefarmnh.com/",
+   "http://www.sunrisehorsefarmnh.com/rates.html"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
+  "offer": "boarding and lesson rates, readable on phones",
+  "hours": ""
  },
  {
   "id": "Pel-281",
@@ -662,20 +702,24 @@
   "id": "Pel-288",
   "name": "Chippaway Art Glass",
   "open": "yes",
-  "why": "Own website carries a 2026 copyright.",
+  "why": "Own website carries a 2026 copyright",
   "phone": "(603) 893-2286",
   "phone_ok": "site",
   "website": "http://www.chippaway.com/",
   "website_state": "old",
-  "note": "Stained glass studio, not a remodeler. Site is kept up to date but is not built for phones.",
+  "note": "Stained glass studio, not a remodeler. Site is kept up to date but has no phone layout.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/443124039143968",
   "source": [
    "http://www.chippaway.com/"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your site isn't made for phones, so the text comes up tiny.",
+  "offer": "photo gallery of your stained glass birds",
+  "hours": "By appointment or by chance"
  },
  {
   "id": "Pel-321",
@@ -702,12 +746,12 @@
   "id": "Pel-373",
   "name": "Rockingham Sheet Metal",
   "open": "probably",
-  "why": "Own site and listings agree; nothing dated found.",
+  "why": "Own site and listings agree; nothing dated",
   "phone": "(603) 886-1799",
   "phone_ok": "site",
   "website": "http://www.rockinghamsheetmetal.com",
   "website_state": "old",
-  "note": "A few lines of text, not built for phones; the https www address has a certificate error.",
+  "note": "Ductwork fabricator. The site is a few lines of text with no phone layout.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -716,7 +760,11 @@
    "http://www.rockinghamsheetmetal.com",
    "https://www.yellowpages.com/sandown-nh/sheet-metal-work"
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-24",
+  "looks": 2,
+  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
+  "offer": "photos of your ductwork jobs",
+  "hours": ""
  },
  {
   "id": "Pel-403",
