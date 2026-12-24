@@ -28,11 +28,12 @@ const faults = [
   ['an empty section', '<section data-part="empty" style="height:200px"></section>', /empty section/],
 ];
 fs.writeFileSync(home, fs.readFileSync(home, 'utf8').replace('</main>', faults.map(f => f[1]).join('\n') + '</main>'));
+fs.writeFileSync(home, fs.readFileSync(home, 'utf8').replace(/<main[^>]*>/, '$&<div style="height:900px">Welcome</div>')); faults.push(['the first button far below the first screen', '', /the first button .* below the first screen/]);
 fs.writeFileSync(page, fs.readFileSync(page, 'utf8').replace(/<title>[^<]*/, '<title>'));
 faults.push(['a page without a title', '', /no title/]);
 fs.appendFileSync(d + '/answers.txt', '\nPlease say Dottie Marsh won, shes 9 and in my class\n'); fs.appendFileSync(d + '/answers.txt', '\nThe other number is 978-555-0177, and a wash is $613\n'); faults.push(['a number the owner gave that got forgotten', '', /978-555-0177 and it isn’t on the site/], ['a price the owner gave that got forgotten', '', /aren’t on the site: .*\$613/]);
 if (item) { item.price = '$1'; fs.appendFileSync(d + '/answers.txt', '\nWe have 1 rule\n'); faults.push(['the wrong price next to the right thing', '', new RegExp(`${item.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')} is \\$1 on the site`)]); }
-J.at = '99 Wrong Rd'; faults.push(['a wrong address', '', /at is “99 Wrong Rd”/]); fs.writeFileSync(d + '/site.json', JSON.stringify(J)); const later = new Date(Date.now() + 6e4); fs.utimesSync(home, later, later);
+J.season = [{ look: 'sale', from: '2027-03-05', until: '2027-03-07', say: '73% off for everybody' }]; faults.push(['a sale the owner never had', '', /73 isn’t in the answers .*sale look/]); J.at = '99 Wrong Rd'; faults.push(['a wrong address', '', /at is “99 Wrong Rd”/]); fs.writeFileSync(d + '/site.json', JSON.stringify(J)); const later = new Date(Date.now() + 6e4); fs.utimesSync(home, later, later);
 const r = spawnSync(process.execPath, ['engine/check.mjs'], { cwd: d, encoding: 'utf8' }), out = r.stdout + r.stderr; let missed = 0;
 for (const [what, , say] of faults) if (!say.test(out)) { missed++; console.log(`NOT FOUND: ${what}`); }
 if (r.status === 0) { missed++; console.log('the check said it was fine'); }

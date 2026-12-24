@@ -4,6 +4,7 @@ import fs from 'fs'; import path from 'path'; import http from 'http'; import { 
 const T0 = Date.now(), root = process.cwd(), here = import.meta.dirname, out = path.join(root, 'site'), need = createRequire(import.meta.url), only = process.argv.slice(2).filter(a => !a.startsWith('-'));
 // only three browsers at once on one computer
 if (!process.env.SLOT && fs.existsSync(here + '/slot.sh')) { const c = spawn('bash', [here + '/slot.sh', process.execPath, ...process.argv.slice(1)], { stdio: 'inherit', env: { ...process.env, SLOT: '1' } }); c.on('exit', x => process.exit(x ?? 1)); await new Promise(() => { }); }
+for (const w of ['uncaughtException', 'unhandledRejection']) process.on(w, e => { console.log(/closed|crashed|SIGTERM|Target page/i.test(e?.message || '') ? 'The browser was stopped before the check was done, so this says nothing yet. Run it again.' : `The check itself broke: ${String(e?.stack || e).split('\n').slice(0, 3).join(' ')}`); process.exit(2); });
 const bad = [], see = [], no = (where, what) => { const l = `${where}: ${what}`; if (!bad.includes(l)) bad.push(l); }, note = s => { if (!see.includes(s)) see.push(s); };
 const site = JSON.parse(fs.readFileSync(path.join(root, 'site.json'), 'utf8')), ok = site.ok || {}, left = site.left || {}, answers = fs.readFileSync(path.join(root, 'answers.txt'), 'utf8'), pretend = /pretend owner/i.test(answers);
 const newest = d => fs.existsSync(d) ? fs.statSync(d).isDirectory() ? Math.max(0, ...fs.readdirSync(d).filter(f => f != 'in').map(f => newest(path.join(d, f)))) : fs.statSync(d).mtimeMs : 0;
@@ -142,6 +143,13 @@ const sizes = async () => { const c = await browser.newContext({ viewport: { wid
     if (w < 700 && f == list.find(x => nameOf(x) == 'home')) { const b = p.locator('.burger').first(); if (await b.count() && await b.isVisible()) { await b.click().catch(() => { }); await p.waitForTimeout(350); for (const x of await look(1)) no(`${n} menu at ${w}`, x); await p.keyboard.press('Escape'); await p.waitForTimeout(250); } } }
 } catch (e) { no(n, `the check couldn’t finish the other screen sizes: ${e.message.split('\n')[0]}`); } } await c.close().catch(() => { }); };
 
+// the owner's name and first button are on the first screen, holiday strip and all
+const first = async () => { const f = list.find(x => nameOf(x) == 'home'); if (!f) return; const c = await browser.newContext({ viewport: { width: 402, height: 744 }, reducedMotion: 'reduce' }), p = await c.newPage(); await p.addInitScript(no3d);
+  for (const [w, h] of [[360, 640], [402, 744], [1280, 720], [1366, 768]]) { try { await p.setViewportSize({ width: w, height: h }); await p.goto(base + url(f), { waitUntil: 'load', timeout: 20000 }); await p.waitForTimeout(250);
+    const r = await p.evaluate(() => { const see = e => e.checkVisibility({ opacityProperty: true, visibilityProperty: true }), b = [...document.querySelectorAll('main [data-act], main .btn, main .bar')].filter(see).map(e => [e.textContent.replace(/\s+/g, ' ').trim().slice(0, 30), e.getBoundingClientRect()]).sort((a, b) => a[1].top - b[1].top)[0], h1 = document.querySelector('h1')?.getBoundingClientRect(); return { b: b && [b[0], Math.round(b[1].bottom - innerHeight)], h: h1 && Math.round(h1.bottom - innerHeight) }; });
+    if (!r.b) no(`home at ${w}x${h}`, 'no button on the front page'); else if (r.b[1] > 0) no(`home at ${w}x${h}`, `the first button (“${r.b[0]}”) is ${r.b[1]} px below the first screen`); if (r.h > 0) no(`home at ${w}x${h}`, `the headline runs ${r.h} px below the first screen`);
+  } catch (e) { no(`home at ${w}x${h}`, e.message.split('\n')[0]); } } await c.close().catch(() => { }); };
+
 // every seasonal look, on the front page and one more, on a phone and a computer
 const looks = async () => { const c = await browser.newContext({ ...PHONE, reducedMotion: 'reduce' }), p = await c.newPage(); listen(p, 'seasonal looks'); await p.addInitScript(no3d); const some = [list.find(f => nameOf(f) == 'home'), list.find(f => nameOf(f) != 'home' && nameOf(f) != '404')].filter(Boolean);
   for (const s of [].concat(site.season || [])) for (const f of some) for (const w of [390, 1280]) { const at = `${nameOf(f)} with the ${s.look} look at ${w}`; try { await p.setViewportSize({ width: w, height: 744 }); await p.goto(`${base}${url(f)}?look=${s.look}`, { waitUntil: 'load', timeout: 20000 }); await p.waitForTimeout(350);
@@ -150,7 +158,7 @@ const looks = async () => { const c = await browser.newContext({ ...PHONE, reduc
     if (axe) { await p.evaluate(axe); for (const v of await p.evaluate(() => axe.run(document, { runOnly: { type: 'rule', values: ['color-contrast'] }, resultTypes: ['violations'] }).then(r => r.violations.flatMap(v => v.nodes.slice(0, 2).map(x => x.html.replace(/\s+/g, ' ').slice(0, 80)))))) no(at, `hard to read: ${v}`); }
   } catch (e) { no(at, `couldn’t open it: ${e.message.split('\n')[0]}`); } } await c.close().catch(() => { }); };
 
-if (!only.length) { await real(); await plain(); if (site.season) await looks(); }
+if (!only.length) { await real(); await plain(); await first(); if (site.season) await looks(); }
 const run = async () => { for (let j; j = jobs.shift();) await view(...j); }; await Promise.all([run(), run(), run(), sizes()]);
 if (!only.length) said(alltext.join('\n') + '\n' + [...links.keys()].join('\n'));
 
