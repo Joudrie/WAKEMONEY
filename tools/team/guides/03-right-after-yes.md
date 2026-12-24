@@ -1,5 +1,6 @@
 # Right after a yes
 group: Sell
+who: sean
 time: 15 minutes, before you leave
 need: The agreement; A receipt; 2 pens
 find: sign signed agreement half down deposit

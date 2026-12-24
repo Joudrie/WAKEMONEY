@@ -9,7 +9,7 @@ source: Google Voice, your phone's number | https://support.google.com/voice/ans
 Your marks, notes and done pile are saved on that phone only.
 ## Move your marks
 {move-marks}
-On the old phone, open this site, go to the bottom of the home page and tap **Move to a new phone**. Send yourself what it copies. On the new phone, tap the same button and paste it in.
+On the old phone, open this site, tap **How do I...?**, and go down to **Move to a new phone**. Send yourself what it copies. On the new phone, tap the same button and paste it in.
 ## Check the done pile
 Open **Leads** on the new phone. Is the done pile the same number?
 ## Put this site on the home screen

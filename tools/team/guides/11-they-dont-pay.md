@@ -4,7 +4,7 @@ time: A few texts over 30 days
 need: Their agreement; The day it went live
 find: late owe offline take down overdue second half
 ## The day it's live
-> You're live at [their web address]! The other [half] is due today. You can pay here: [pay link]. Once that's in, I'll put everything in your name.
+> You're live at [their web address]! The other [half] is due today. You can pay here: [pay link]. Once that's in, it's all yours.
 ## They say "I'll pay you later"
 Get a day and an amount, by text. Then put that day on the board.
 > No problem at all. What day works, and how much? Text it to me and I'll write it down.

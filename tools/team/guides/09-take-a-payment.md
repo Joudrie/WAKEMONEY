@@ -1,5 +1,6 @@
 # Take a payment
 group: Money
+who: sean
 time: 5 minutes
 need: The amount from the agreement; A receipt
 find: cash check venmo paypal invoice card fee pay
@@ -8,7 +9,7 @@ source: PayPal, what it costs | https://www.paypal.com/us/business/accept-paymen
 source: Venmo, what it costs | https://venmo.com/legal/fees/
 source: Venmo, buying and selling | https://help.venmo.com/cs/articles/buying-and-selling-on-venmo-faq-vhel138
 ## Offer cash or check first
-It's $25 off for them and there's no fee for you. Offer it to everybody. Never say "card fee" or "Venmo fee."
+There's no fee for you, and they get $25 off a website or package. Not a plan or an extra. Offer it to everybody. Never say "card fee" or "Venmo fee."
 ## Cash
 Count it in front of them. Write the receipt right there.
 ## Check

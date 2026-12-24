@@ -1,5 +1,6 @@
 # Make a call and get the meeting
 group: Sell
+who: sean
 time: 5 minutes a call
 need: The Voice app; The business open on your screen
 find: phone cold call dial script voicemail

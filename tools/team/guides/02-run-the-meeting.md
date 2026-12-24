@@ -12,9 +12,9 @@ Don't talk while they scroll. Then ask one thing.
 Put it on the table and go from the top. The [question sheet](https://joudrie.github.io/WAKEMONEY/questions/) on your phone does the same thing.
 ## Ask if it's one place or more
 > Is it just this place, or do you have another one?
-One is $800 with photos. More than one is $1,000.
+One is $800 with photos. More than one starts at $1,000, and photos are $150 more.
 ## Say the price, then stop talking
-> When I looked it up online, a website like this was $1,000 to $5,000. I live here and I'm just getting started, so it's $800, and that's the whole website and the photos. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today. So you could have it for $750.
+> When I looked it up online, a website like this was $1,000 to $5,000. I live here and I'm just getting started, so it's $800, and that's the whole website and the photos. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all up front. So you could have it for $750.
 Let them go first.
 ## They stop at the price?
 Ask this, then go down the list in [[scripts/2a-meeting#6. If they hesitate]].

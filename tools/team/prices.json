@@ -3,8 +3,8 @@
   "packs": [
     ["Website and photos", 800, "Say this first"],
     ["Just the website", 700, "They send their own photos"],
-    ["The works", 950, "Photos that move, a month of posts, a year of care"],
-    ["More than one place", 1000, "The website, for two or more"]
+    ["The works", 950, "Photos that move, a month of post ideas, a year of care"],
+    ["More than one place", 1000, "Starts here. Photos are $150 more"]
   ],
   "rows": [
     ["Fix-it plan, a year", "$50", "$70", "Or $5 a month. It breaks, we fix it"],
@@ -14,7 +14,7 @@
     ["New section or page", "$75", "$100", ""],
     ["One seasonal look", "$25", "$35", "Colors, a banner, a sale"],
     ["Google listing", "$50", "$50", "Set up or fixed. $50 for each place"],
-    ["Month of posts", "$40", "$40", "What to post and when. They post it"],
+    ["Month of post ideas", "$40", "$40", "What to post and when. They post it"],
     ["Small fix, no plan", "$25", "$25", ""]
   ]
 }

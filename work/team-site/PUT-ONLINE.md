@@ -29,6 +29,7 @@ cp work/after/files/*.pdf private/files/
 cp work/after/lists/prices.json private/prices.json
 cp work/after/app/app.css work/after/app/app.js work/after/app/maker.js private/app/
 node work/after/lists/one-price.mjs private
+node work/after/lists/old-pages.mjs private      # three older pages, brought up to date
 # chats 2 and 6: every town and lookup, from a temporary folder. Cleaned on the way in
 SRC=$(mktemp -d)
 git archive origin/claude/sleepy-dijkstra-w91v8v work/leads .claude/skills/add-town | tar x -C "$SRC"
