@@ -28,7 +28,6 @@
  },
  "logo": { "file": "logo", "plate": 0 },
  "piece": {
-  "on": 1,
   "use": "pasta",
   "hint": "Twirl it"
  },

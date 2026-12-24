@@ -26,7 +26,6 @@
   "second": "#1746a8"
  },
  "piece": {
-  "on": 1,
   "use": "tow",
   "hint": "Tap the lights"
  },

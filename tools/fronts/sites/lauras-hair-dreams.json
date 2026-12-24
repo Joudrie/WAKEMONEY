@@ -26,7 +26,6 @@
  },
  "logo": { "file": "logo", "plate": 1 },
  "piece": {
-  "on": 1,
   "use": "braid",
   "hint": "Tap for a color"
  },

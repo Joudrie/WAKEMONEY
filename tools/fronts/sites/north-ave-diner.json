@@ -27,7 +27,6 @@
  },
  "logo": { "file": "logo", "plate": 1 },
  "piece": {
-  "on": 1,
   "use": "stack",
   "hint": "Tap to flip"
  },
