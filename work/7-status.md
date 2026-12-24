@@ -1,5 +1,5 @@
 # Chat 7 status: Sean's own website
-**Live at joudrie.github.io since December 24, 2026, in look 1, The wall. The update with logo 1, chat 4's nine word fixes and chat 5's finished samples (d843da9) is on this branch, ready to go online.** See `our-website/site.jpg`.
+**Live at joudrie.github.io since December 24, 2026, in look 1, The wall. Logo 1, chat 4's nine word fixes and chat 5's samples (d843da9) are live too. A small update with chat 5's holiday fixes (de5da10) is on this branch, not online yet.** See `our-website/site.jpg`.
 ## Done
 - `our-website/site/`: home page, `/work/` (10 kinds of business in 5 styles, opens and flips through), `/questions/` (15 common questions, reads on its own), privacy, 404.
 - Typing a name puts it on the real samples, in the text to Sean and in the link.
