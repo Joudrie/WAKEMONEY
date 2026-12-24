@@ -1,0 +1,74 @@
+{
+ "kind": "garage",
+ "type": "tires",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Bruhm’s Tire",
+ "full": "Bruhm’s Tire Service & Auto Repair",
+ "at": "99 Lincoln Ave",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "spot": "Open weekdays. Call for today’s hours.",
+ "phone": "(781) 233-2223",
+ "colors": {
+  "main": "#c0341f",
+  "second": "#f5a778"
+ },
+ "logo": { "file": "logo", "plate": 1 },
+ "piece": {
+  "use": "wheel",
+  "hint": "Lift the car"
+ },
+ "home": {
+  "say": "Tires, alignment, brakes and full auto repair in Saugus since 1958.",
+  "photo": "shop"
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["book", "what-s-my-tire-size", "warning-light-on", "is-my-car-ready", "winter-tires", "directions"],
+ "actions": {
+  "quote": { "label": "Get a tire quote", "short": "Quote" },
+  "what-s-my-tire-size": { "label": "What’s my tire size?", "icon": "ruler", "soon": "A picture that shows where the numbers are on the tire, and what they mean." },
+  "warning-light-on": { "label": "Warning light on?", "icon": "gauge", "soon": "They type what the car is doing. You call them back." },
+  "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
+  "winter-tires": { "label": "Winter tires", "icon": "snowflake", "soon": "They book the swap before the first snow, not after." },
+  "book": { "label": "Book a service" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Tires & alignment", "note": "When it’s worn out, or pulls to one side" },
+    { "name": "Brake repairs", "note": "When it squeaks or grinds" },
+    { "name": "Oil change", "note": "When the sticker says so" },
+    { "name": "Suspension work", "note": "When it bounces or clunks" },
+    { "name": "Exhaust services", "note": "When the whole street can hear you" },
+    { "name": "AC repair", "note": "When it only blows warm" },
+    { "name": "Engine diagnostics", "note": "When a light comes on" },
+    { "name": "Transmission services", "note": "When it slips or won’t shift" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "shop", "alt": "The shop on Lincoln Ave, with the rock ledge behind it" }
+ ],
+ "about": {
+  "text": [
+   "Tires are in the name, but the shop takes care of the rest of the car too, from an oil change to the transmission.",
+   "Look for the charcoal building up against the rock ledge, with the garage bays down the left side."
+  ],
+  "photo": "sign"
+ },
+ "notes": {
+  "beats": [
+   "Brakes: If the pedal feels soft, don’t wait on it. Call the shop.",
+   "Tires: New tires, and an alignment so they wear evenly.",
+   "Since 1958: Cars have been coming here for more than 60 years."
+  ],
+  "src": "The sign, the photo and the list of services came from your own sign and pictures online, just to show you how it could look."
+ }
+}

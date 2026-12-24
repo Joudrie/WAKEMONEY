@@ -1,0 +1,83 @@
+{
+ "kind": "shop",
+ "type": "print",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Gregory’s Graphics",
+ "at": "137 Water St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(978) 308-2115",
+ "hours": {
+  "mon": ["9:00-18:00"],
+  "tue": ["9:00-18:00"],
+  "wed": ["9:00-18:00"],
+  "thu": ["9:00-18:00"],
+  "fri": ["9:00-18:00"],
+  "sat": ["10:00-16:00"],
+  "sun": []
+ },
+ "colors": {
+  "main": "#1b120b",
+  "second": "#ffd21f"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "press",
+  "hint": "Spin the press"
+ },
+ "home": {
+  "say": "Printed shirts, stitched hats, signs and stickers, on Water Street in Wakefield.",
+  "photo": "press"
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["upload-your-logo", "design-a-shirt", "team-orders", "smallest-order", "photos", "directions"],
+ "actions": {
+  "quote": { "label": "Get a quote", "short": "Quote" },
+  "upload-your-logo": { "label": "Upload your logo", "icon": "upload", "soon": "They send the file, or a photo of a napkin." },
+  "design-a-shirt": { "label": "Design a shirt", "icon": "shirt", "soon": "They put their logo on a shirt and see it." },
+  "team-orders": { "label": "Team orders", "icon": "users", "soon": "Everybody picks a size and pays on their own." },
+  "smallest-order": { "label": "Smallest order", "icon": "circle-help", "soon": "How few you’ll print, and how long it takes." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Shirts & hoodies", "note": "Kids’ sizes to extra big" },
+    { "name": "Screen printing", "note": "Up to 12 colors" },
+    { "name": "Embroidery", "note": "Hats, polos, jackets and towels" },
+    { "name": "Logo design", "note": "If you don’t have one yet" },
+    { "name": "Signs & banners", "note": "And vehicle lettering" },
+    { "name": "Stickers" },
+    { "name": "Business cards", "note": "Flyers, postcards and brochures too" },
+    { "name": "Pens, mugs & magnets" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "press", "alt": "The screen printing press with its colored screens fanned out" },
+  { "file": "screen", "alt": "Red ink on a screen over a yellow shirt" },
+  { "file": "stitch", "alt": "The embroidery machine stitching a name" },
+  { "file": "ink", "alt": "A bucket of red ink with the Gregorys Graphics logo" }
+ ],
+ "about": {
+  "text": [
+   "A print shop at 137 Water St in Wakefield. We print shirts from kids’ sizes to extra big, and stitch your logo on hats, polos, jackets and towels.",
+   "No logo yet? We can design one for you. Come by Monday to Saturday, or ask for a price from your phone."
+  ],
+  "photo": "screen"
+ },
+ "notes": {
+  "beats": [
+   "Printed shirts: Up to 12 colors, on kids’ sizes to extra big.",
+   "Stitched hats: Polos, jackets and towels too. Your logo, turned into thread.",
+   "Signs & stickers: Banners, truck lettering, business cards and flyers."
+  ],
+  "src": "The logo and photos came from your own website and Google page, just to show you how it could look."
+ }
+}

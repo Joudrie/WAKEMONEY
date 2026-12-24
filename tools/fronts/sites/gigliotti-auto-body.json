@@ -1,0 +1,70 @@
+{
+ "kind": "body",
+ "style": "classic",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Gigliotti Auto Body",
+ "at": "1 N Emerson St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-4949",
+ "hours": {
+  "mon": ["8:00-17:00"],
+  "tue": ["8:00-17:00"],
+  "wed": ["8:00-17:00"],
+  "thu": ["8:00-17:00"],
+  "fri": ["8:00-17:00"],
+  "sat": ["8:00-12:00"],
+  "sun": []
+ },
+ "colors": {
+  "main": "#c4131f",
+  "second": "#1550b8"
+ },
+ "piece": {
+  "use": "car",
+  "hint": "Tap the dent"
+ },
+ "home": {
+  "say": "Auto body and engine repair on North Emerson Street in Wakefield."
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["insurance-claim", "before-after", "is-my-car-ready", "book", "reviews", "directions"],
+ "actions": {
+  "quote": { "label": "Get an estimate", "short": "Estimate" },
+  "insurance-claim": { "label": "Insurance claim", "icon": "shield-check", "soon": "They send the claim number and photos before they come in." },
+  "before-after": { "label": "Before & after", "icon": "images", "soon": "Photos of your jobs, before and after." },
+  "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "book": { "label": "Book a drop-off" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Dents & dings", "note": "Shopping carts, car doors, parking lots", "guess": 1 },
+    { "name": "Collision work", "note": "After an accident", "guess": 1 },
+    { "name": "Paint", "note": "One panel or more", "guess": 1 },
+    { "name": "Engine repair", "note": "Not just the outside", "guess": 1 }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "We’re at 1 N Emerson St in Wakefield. We fix dents and collision damage, paint cars, and work on engines too.",
+   "Open weekdays 8 to 5 and Saturday mornings until noon, so you can bring it by before the weekend gets going."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Dents out: From a parking lot ding to a real collision.",
+   "Paint on: Scratches, scrapes and whole panels.",
+   "Engines too: While it’s here, we can fix what’s under the hood."
+  ],
+  "src": ""
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "kind": "body",
+ "style": "photo",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Stylin’ Line Auto Body",
+ "at": "103 Foundry St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-2244",
+ "hours": {
+  "mon": ["9:00-17:00"],
+  "tue": ["9:00-17:00"],
+  "wed": ["9:00-17:00"],
+  "thu": ["9:00-17:00"],
+  "fri": ["9:00-17:00"],
+  "sat": ["9:00-12:00"],
+  "sun": []
+ },
+ "colors": {
+  "main": "#0a1a9c",
+  "second": "#f3e9d2"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "neon",
+  "hint": "Give it a tap"
+ },
+ "home": {
+  "say": "Collision repair and paint on Foundry Street in Wakefield.",
+  "photo": "coupe"
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["insurance-claim", "photos", "is-my-car-ready", "services", "reviews", "directions"],
+ "actions": {
+  "quote": { "label": "Get an estimate", "short": "Estimate" },
+  "insurance-claim": { "label": "Insurance claim", "icon": "shield-check", "soon": "They send the claim number and photos before they come in." },
+  "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Collision repair", "note": "All makes and models" },
+    { "name": "Insurance claims", "note": "We work with every insurance company" },
+    { "name": "Rust repair" },
+    { "name": "Classic cars", "note": "Paint and body, start to finish" },
+    { "name": "Spray booth", "note": "Right here in the shop" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "coupe", "alt": "A red 1930s coupe with fresh paint, outside the shop" },
+  { "file": "wet", "alt": "Fresh maroon paint on a classic car, still masked" },
+  { "file": "roadster", "alt": "The same maroon roadster finished, outside the shop" },
+  { "file": "muscle", "alt": "A maroon muscle car from behind" },
+  { "file": "limo", "alt": "A long black antique car in front of the shop" }
+ ],
+ "about": {
+  "text": [
+   "An auto body shop at 103 Foundry St in Wakefield. We fix collision damage and rust on any make and model, and work with every insurance company.",
+   "The spray booth is right here in the shop. We paint classic cars too, start to finish."
+  ],
+  "photo": "wet"
+ },
+ "notes": {
+  "beats": [
+   "Primer: Dents out, metal smooth, first coat on.",
+   "Sealer: So the color goes on even and stays put.",
+   "Clear coat: Sprayed in our own booth. Any make, any model."
+  ],
+  "src": ""
+ }
+}

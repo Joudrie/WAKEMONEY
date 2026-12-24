@@ -1,0 +1,73 @@
+{
+ "kind": "nails",
+ "style": "clean",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Stylish Ten",
+ "at": "405 Lowell St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 246-9901",
+ "hours": {
+  "tue": ["9:30-19:00"],
+  "wed": ["9:30-19:00"],
+  "thu": ["9:30-19:00"],
+  "fri": ["9:30-19:00"],
+  "sat": ["9:30-19:00"],
+  "sun": [],
+  "mon": []
+ },
+ "colors": {
+  "main": "#2f1b5e",
+  "second": "#ffd936"
+ },
+ "logo": { "file": "logo", "plate": 1 },
+ "piece": {
+  "use": "flutter",
+  "hint": "Make it flap"
+ },
+ "home": {
+  "say": "Manicures, pedicures and nail art on Lowell Street in Wakefield."
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["send-a-design", "pick-a-color", "prices", "wait-time", "gift-cards", "directions"],
+ "actions": {
+  "book": { "label": "Book a chair", "short": "Book" },
+  "send-a-design": { "label": "Send a design", "icon": "camera", "soon": "They send a picture of the nails they want, so you know before they sit down." },
+  "pick-a-color": { "label": "Pick a color", "icon": "palette", "soon": "Your colors, so they show up already knowing." },
+  "wait-time": { "label": "Wait time", "icon": "hourglass", "soon": "How long the wait is right now." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Manicure", "guess": 1 },
+    { "name": "Gel manicure", "guess": 1 },
+    { "name": "Spa manicure", "guess": 1 },
+    { "name": "Pedicure", "guess": 1 },
+    { "name": "Gel mani & pedi", "guess": 1 },
+    { "name": "Nail art", "guess": 1 }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Ten fingers, ten toes, one stop. Come in for your hands, your feet or both, Tuesday to Saturday.",
+   "Bring a picture of the nails you like, or pick a color when you get here."
+  ],
+  "photo": "logo"
+ },
+ "notes": {
+  "beats": [
+   "Manicure: Regular, gel or spa, one nail at a time.",
+   "Pedicure: Shoes off, feet in the water. Ten more to go.",
+   "Nail art: Bring a picture, or make one up when you get here."
+  ],
+  "src": "The sign is redrawn from your own on Lowell Street, just to show you how it could look."
+ }
+}

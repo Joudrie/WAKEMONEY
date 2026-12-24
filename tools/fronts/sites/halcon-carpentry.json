@@ -1,0 +1,73 @@
+{
+ "kind": "builder",
+ "type": "carpenter",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Halcon Carpentry",
+ "full": "Halcon Carpentry Inc.",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "phone": "(617) 820-1784",
+ "colors": {
+  "main": "#720104",
+  "second": "#e9b48a"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "house",
+  "hint": "Spin it"
+ },
+ "home": {
+  "say": "Decks, roofs, siding and paint in Saugus. The estimate is free.",
+  "photo": "deck"
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["text", "call", "photos", "book", "reviews"],
+ "actions": {
+  "quote": { "label": "Free estimate", "short": "Estimate" },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "book": { "label": "Book a visit" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Decks", "note": "New ones built, old ones brought back" },
+    { "name": "Roofs", "note": "Replaced or repaired" },
+    { "name": "Siding" },
+    { "name": "Painting" },
+    { "name": "Exterior carpentry" },
+    { "name": "Interior carpentry" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "deck", "alt": "A finished deck with white posts, black balusters and brown steps" },
+  { "file": "before", "alt": "Before: the old deck, with a railing falling off" },
+  { "file": "after", "alt": "After: the same house with the new deck" },
+  { "file": "bare", "alt": "Before: a roof stripped down to the boards" },
+  { "file": "ridge", "alt": "After: the new shingles, all the way along the ridge" },
+  { "file": "ridge2", "alt": "New shingles and a new ridge cap" },
+  { "file": "chimney", "alt": "New shingles up to the chimney" }
+ ],
+ "about": {
+  "text": [
+   "Halcón is Spanish for falcon. That’s the bird landing inside the house in the logo.",
+   "A family-owned carpentry company with more than 10 years of experience, inside and out: decks, roofs, siding, paint and more. In 2025 it was a Neighborhood Favorite on Nextdoor."
+  ],
+  "photo": "sign"
+ },
+ "notes": {
+  "beats": [
+   "Decks: New ones built, old ones brought back.",
+   "Roofs: Replaced or repaired, down to the bare boards when it needs it.",
+   "Siding and paint: The outside of the house, start to finish."
+  ],
+  "src": "The logo and photos came from your own pages online, just to show you how it could look. At the top the logo is in one light color so it shows on the red."
+ }
+}

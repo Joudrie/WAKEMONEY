@@ -1,0 +1,69 @@
+{
+ "kind": "dentist",
+ "style": "clean",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Joy Dental Care",
+ "at": "384 Lowell St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-5788",
+ "hours": {
+  "tue": ["8:00-17:00"],
+  "thu": ["8:00-17:00"]
+ },
+ "hoursNote": "Friday: by appointment.",
+ "colors": {
+  "main": "#0b3a40",
+  "second": "#ffe07a"
+ },
+ "logo": { "file": "logo", "plate": 1 },
+ "piece": {
+  "use": "tooth",
+  "hint": "Say hi"
+ },
+ "home": {
+  "say": "Checkups, cleanings and dental care on Lowell Street in Wakefield."
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["call", "new-patient-forms", "insurance-we-take", "pay-a-bill", "meet-the-dentist", "directions"],
+ "actions": {
+  "book": { "label": "Book a visit", "short": "Book" },
+  "new-patient-forms": { "label": "New patient forms", "icon": "clipboard-list", "soon": "Filled out at home, not in the waiting room." },
+  "insurance-we-take": { "label": "Insurance we take", "icon": "shield-check", "soon": "A list, so nobody has to call and ask." },
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "meet-the-dentist": { "label": "Meet the dentist", "icon": "users", "soon": "A photo and a few words about each person." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Checkups", "guess": 1 },
+    { "name": "Cleanings", "guess": 1 },
+    { "name": "X-rays", "guess": 1 },
+    { "name": "Fillings", "guess": 1 },
+    { "name": "Crowns", "guess": 1 },
+    { "name": "Toothaches", "note": "Call and tell us where it hurts", "guess": 1 }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Joy Dental Care is a dentist’s office at 384 Lowell St in Wakefield. We see patients Tuesday and Thursday, and Friday by appointment.",
+   "New here, or been a while? Call us and we’ll find you a time."
+  ],
+  "photo": "logo"
+ },
+ "notes": {
+  "beats": [
+   "Checkups and cleanings: The visit that keeps the other visits away.",
+   "A closer look: We check each tooth, so nothing sneaks up on you.",
+   "New patients: Never been here? Call us, or book your first visit."
+  ],
+  "src": ""
+ }
+}

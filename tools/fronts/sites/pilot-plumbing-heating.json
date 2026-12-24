@@ -1,0 +1,60 @@
+{
+ "kind": "plumber",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Pilot Plumbing & Heating",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 621-5199",
+ "colors": {
+  "main": "#0e5a94",
+  "second": "#7c2511"
+ },
+ "piece": {
+  "use": "pipes",
+  "hint": "Turn the valve"
+ },
+ "home": {
+  "say": "Plumbing and heating in Wakefield. Leaks, boilers, furnaces and water heaters."
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["call", "book", "pay-a-bill", "where-we-work", "reviews"],
+ "actions": {
+  "quote": { "label": "Get a quote", "short": "Quote" },
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "book": { "label": "Book a visit" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Plumbing repairs", "note": "Drips, leaks and clogs", "guess": 1 },
+    { "name": "Boilers", "guess": 1 },
+    { "name": "Furnaces", "guess": 1 },
+    { "name": "Water heaters", "note": "No hot water, or not enough", "guess": 1 },
+    { "name": "Heating checkups", "note": "Before the cold gets here", "guess": 1 }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "We’re a plumbing and heating company in Wakefield. A leak, a cold house or a water heater on its way out: call and tell us what it’s doing.",
+   "It helps to know the make of the boiler or furnace, and about how old it is. A photo of the label works too."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Drips and leaks: Faucets, toilets, and the pipe behind the wall.",
+   "No heat?: Boilers and furnaces, fixed or replaced.",
+   "Keep it lit: Get the heat looked at before it quits."
+  ],
+  "src": ""
+ }
+}

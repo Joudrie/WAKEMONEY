@@ -1,0 +1,76 @@
+{
+ "kind": "barber",
+ "style": "bold",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Felinos Barbershop",
+ "at": "407 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 587-0827",
+ "hours": {
+  "mon": ["10:00-19:00"],
+  "tue": ["10:00-19:00"],
+  "wed": ["10:00-19:00"],
+  "thu": ["10:00-19:00"],
+  "fri": ["10:00-19:00"],
+  "sat": ["10:00-19:00"]
+ },
+ "hoursNote": "Sunday: opens at 10 AM.",
+ "colors": {
+  "main": "#14100c",
+  "second": "#ffc233"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "lion",
+  "hint": "Make him roar"
+ },
+ "home": {
+  "say": "Fades, beard trims and hot towel shaves on Main Street in Wakefield. Walk in.",
+  "photo": "front"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["wait-time", "photos", "the-second-game", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Save my spot", "short": "Join line" },
+  "wait-time": { "label": "Wait time", "icon": "hourglass", "soon": "How long the wait is right now." },
+  "the-second-game": { "label": "The 10 second game", "icon": "clock", "soon": "The rules, and who won a free cut this week." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Haircuts", "note": "Skin fades, tapers, textured crops" },
+    { "name": "Styling" },
+    { "name": "Beard trim", "note": "Shaped up and lined" },
+    { "name": "Head shave" },
+    { "name": "Hot towel shave" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "front", "alt": "The white Felinos storefront with a barber pole on each side" }
+ ],
+ "about": {
+  "text": [
+   "Felinos is a walk-in barbershop on Main Street, open seven days a week. Look for the lion in the window.",
+   "We have a game, too. Stop the clock at exactly 10 seconds and your cut is free. Ask us for the rules."
+  ],
+  "photo": "window"
+ },
+ "notes": {
+  "beats": [
+   "The fade: Skin fades, tapers and textured crops.",
+   "The beard: Shaped up and lined, or shaved off with a hot towel.",
+   "10 seconds: Stop the clock at exactly 10 at the shop and your cut is free. Ask us for the rules."
+  ],
+  "src": "The logo and photos came from your own pages online, just to show you how it could look."
+ }
+}

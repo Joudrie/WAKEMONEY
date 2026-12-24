@@ -1,0 +1,83 @@
+{
+ "kind": "garage",
+ "type": "towing",
+ "style": "bold",
+ "wants": {
+  "send-my-location": 1,
+  "moving": 1
+ },
+ "name": "Howe’s Towing",
+ "at": "68 North Ave",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-2468",
+ "hours": {
+  "mon": ["0:00-24:00"],
+  "tue": ["0:00-24:00"],
+  "wed": ["0:00-24:00"],
+  "thu": ["0:00-24:00"],
+  "fri": ["0:00-24:00"],
+  "sat": ["0:00-24:00"],
+  "sun": ["0:00-24:00"]
+ },
+ "colors": {
+  "main": "#b5121d",
+  "second": "#1746a8"
+ },
+ "piece": {
+  "on": 1,
+  "use": "tow",
+  "hint": "Tap the lights"
+ },
+ "home": {
+  "say": "Towing and road service in Wakefield, any hour of any day.",
+  "photo": "humvee"
+ },
+ "first": "send-my-location",
+ "second": "call",
+ "do": ["services", "what-it-costs", "got-towed", "pay-online", "photos", "reviews"],
+ "actions": {
+  "send-my-location": { "label": "Send my location", "icon": "navigation", "soon": "Their phone sends you the exact spot. No guessing." },
+  "what-it-costs": { "label": "What it costs", "icon": "receipt", "soon": "They say from where to where. You send a price." },
+  "got-towed": { "label": "Got towed?", "icon": "car", "soon": "They look up their car and what to bring." },
+  "pay-online": { "label": "Pay online", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "services": { "label": "What we tow" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Cars", "note": "All four wheels off the ground", "guess": 1 },
+    { "name": "Trucks & work vans", "guess": 1 },
+    { "name": "School buses", "guess": 1 },
+    { "name": "Containers", "guess": 1 },
+    { "name": "Flatbed jobs", "note": "Even a Humvee", "guess": 1 },
+    { "name": "Road service", "note": "Any hour, any day", "guess": 1 }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "humvee", "alt": "A Howe’s flatbed carrying a white Humvee" },
+  { "file": "van", "alt": "A Howe’s truck towing a big white work van" },
+  { "file": "bus", "alt": "A Howe’s truck towing a school bus" },
+  { "file": "box", "alt": "A Howe’s truck with a big container on the back" },
+  { "file": "sidewalk", "alt": "A Howe’s truck with a school bus on the hook" }
+ ],
+ "about": {
+  "text": [
+   "Howe’s Towing is at 68 North Ave in Wakefield, open 24 hours a day, 365 days a year.",
+   "We’ve got a flatbed for cars and trucks, and a wrecker for work vans and school buses."
+  ],
+  "photo": "van"
+ },
+ "notes": {
+  "beats": [
+   "Flatbed towing: Your car rides up top, all four wheels off the ground.",
+   "Vans and buses: We’ve got a truck for the big ones too.",
+   "Day or night: 24 hours a day, 365 days a year."
+  ],
+  "src": ""
+ }
+}

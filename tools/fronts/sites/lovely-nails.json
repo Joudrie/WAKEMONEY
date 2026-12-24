@@ -1,0 +1,75 @@
+{
+ "kind": "nails",
+ "style": "warm",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Lovely Nails",
+ "at": "979 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Greenwood Plaza",
+ "phone": "(781) 587-0513",
+ "hours": {
+  "mon": ["9:00-19:00"],
+  "tue": ["9:00-19:00"],
+  "wed": ["9:00-19:00"],
+  "thu": ["9:00-19:00"],
+  "fri": ["9:00-19:00"],
+  "sat": ["9:00-18:00"],
+  "sun": ["10:00-16:00"]
+ },
+ "colors": {
+  "main": "#14235e",
+  "second": "#ffe45c"
+ },
+ "piece": {
+  "use": "lacquer",
+  "hint": "Next color"
+ },
+ "home": {
+  "say": "Manicures and pedicures in Greenwood Plaza, Wakefield."
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["prices", "pick-a-color", "nail-photos", "bring-friends", "gift-cards", "directions"],
+ "actions": {
+  "book": { "label": "Book a time", "short": "Book" },
+  "pick-a-color": { "label": "Pick a color", "icon": "palette", "soon": "Your polish wall on their phone, so they sit down already knowing." },
+  "nail-photos": { "label": "Nail photos", "icon": "images", "soon": "Your best photos, big and easy to swipe." },
+  "bring-friends": { "label": "Bring friends", "icon": "users", "soon": "They say how many chairs and what day. You say yes or no." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Manicures" },
+    { "name": "Pedicures" },
+    { "name": "Men’s nails", "note": "Hands and feet" },
+    { "name": "Gel" },
+    { "name": "Dip powder" },
+    { "name": "Acrylics" },
+    { "name": "Extensions" },
+    { "name": "Nail art" }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "A nail salon at 979 Main St, in the Greenwood part of Wakefield. We’re open seven days a week, and until 7 on weeknights.",
+   "Get a manicure or a pedicure, or ask for gel, dip powder, acrylics, extensions or nail art. Men are welcome too."
+  ],
+  "photo": "sign"
+ },
+ "notes": {
+  "beats": [
+   "Hands: Manicures, gel, dip powder and acrylics.",
+   "Feet: Pedicures for everybody, men too. Wear your flip-flops.",
+   "Pick a color: Look over the polish and take your time."
+  ],
+  "src": "The sign is redrawn from your own in Greenwood Plaza and the services came from a public listing, just to show you how it could look."
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "kind": "builder",
+ "style": "bold",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Able Concrete Pumping",
+ "at": "51 New Salem St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-1307",
+ "colors": {
+  "main": "#14181f",
+  "second": "#ffc51f"
+ },
+ "piece": {
+  "use": "boom",
+  "hint": "Say hi"
+ },
+ "home": {
+  "say": "Concrete pumping in Wakefield, for the spots a mixer truck can’t reach."
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["call", "quote", "how-many-yards", "before-we-show-up", "where-we-work"],
+ "actions": {
+  "book": { "label": "Book a pump", "short": "Book" },
+  "how-many-yards": { "label": "How many yards?", "icon": "calculator", "soon": "They type the length, width and depth and see how much to order." },
+  "before-we-show-up": { "label": "Before we show up", "icon": "clipboard-check", "soon": "Where to park the truck and what to have ready." },
+  "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." },
+  "quote": { "label": "Get a quote" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Foundations", "guess": 1 },
+    { "name": "Floors & slabs", "guess": 1 },
+    { "name": "Walls", "guess": 1 },
+    { "name": "Patios & pool decks", "note": "Around back, over the house", "guess": 1 },
+    { "name": "Upper floors", "guess": 1 },
+    { "name": "Hard to reach spots", "guess": 1 }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "A mixer truck can only get so close. We pump the concrete the rest of the way: around the house, over it, or up to the next floor.",
+   "Call with the date, the address and how many yards. We’re on New Salem Street in Wakefield."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Over the house: The truck stays out front. The concrete goes out back.",
+   "Up high: Upper floors and tall forms, straight from the hose.",
+   "Tight spots: If a wheelbarrow can’t get there, the boom can."
+  ],
+  "src": ""
+ }
+}

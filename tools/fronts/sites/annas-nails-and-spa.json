@@ -1,0 +1,118 @@
+{
+ "kind": "nails",
+ "style": "warm",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Anna’s Nails & Spa",
+ "at": "442 Main St",
+ "town": "Melrose",
+ "state": "MA",
+ "zip": "02176",
+ "phone": "(781) 665-1383",
+ "hours": {
+  "mon": ["8:00-20:00"],
+  "tue": ["8:00-20:00"],
+  "wed": ["8:00-20:00"],
+  "thu": ["8:00-20:00"],
+  "fri": ["8:00-20:00"],
+  "sat": ["8:00-20:00"],
+  "sun": ["9:00-18:00"]
+ },
+ "colors": {
+  "main": "#7d0c3d",
+  "second": "#eed3bf"
+ },
+ "piece": {
+  "use": "nails",
+  "hint": "Spin the clock"
+ },
+ "home": {
+  "say": "Manicures, pedicures and waxing on Main Street in Melrose. Open seven days.",
+  "photo": "room"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["gift-cards", "photos", "pick-a-color", "pick-your-tech", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book online", "short": "Book" },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend. Yours are on Fresha already." },
+  "pick-a-color": { "label": "Pick a color", "icon": "palette", "soon": "Your wall of polish on their phone, so they sit down already knowing." },
+  "pick-your-tech": { "label": "Pick your tech", "icon": "users", "soon": "They choose who does their nails, or whoever is free first." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "Feet",
+   "items": [
+    { "name": "Princess pedicure", "price": "$30" },
+    { "name": "Express pedicure", "price": "$40" },
+    { "name": "Classic pedicure", "price": "$50" },
+    { "name": "Pedicure with a 20-minute massage", "price": "$65" },
+    { "name": "10-minute massage pedicure", "note": "With Dazzle Dry polish", "price": "$65" },
+    { "name": "Queen spa pedicure", "note": "An hour and 15 minutes", "price": "$100" }
+   ]
+  },
+  {
+   "name": "Hands",
+   "items": [
+    { "name": "Dazzle Dry manicure", "note": "Dries hard in 5 minutes, no UV light", "price": "$35" },
+    { "name": "Gel manicure", "price": "$40" },
+    { "name": "Gel French", "price": "$50" },
+    { "name": "Builder gel", "price": "$50" },
+    { "name": "Dip powder", "price": "$55" },
+    { "name": "Gel X full set", "price": "$80" },
+    { "name": "Gentlemen’s manicure", "price": "$30" },
+    { "name": "Collagen gloves", "note": "Add-on", "price": "$15" }
+   ]
+  },
+  {
+   "name": "Nail art",
+   "items": [
+    { "name": "Two designs", "note": "With any service", "price": "Free" },
+    { "name": "All ten fingers", "price": "$30" }
+   ]
+  },
+  {
+   "name": "Packages",
+   "items": [
+    { "name": "Massage pedicure and dip manicure", "note": "With a neck and shoulder massage", "price": "$105" },
+    { "name": "Spa pedicure and gel manicure", "note": "With a brow wax", "price": "$110" },
+    { "name": "Dazzle Dry, hands and feet", "note": "With a brow wax", "price": "$90" }
+   ]
+  },
+  {
+   "name": "Waxing",
+   "items": [
+    { "name": "Brows", "price": "$15" },
+    { "name": "Lip", "price": "$10" },
+    { "name": "Brows, lip and chin", "price": "$35" }
+   ]
+  }
+ ],
+ "listAsOf": "These are starting prices. Two nail art designs are free with any service.",
+ "photos": [
+  { "file": "room", "alt": "The whole salon: pedicure chairs, lit manicure tables and the copper gear clock on the wall" },
+  { "file": "chairs", "alt": "Four quilted pedicure chairs with striped steps" },
+  { "file": "desk", "alt": "The front desk, dark leather with a crystal in every button" }
+ ],
+ "book": {
+  "url": "https://www.fresha.com/a/annas-nails-and-spa-melrose-442-main-street-f73rc05g"
+ },
+ "about": {
+  "text": [
+   "Anna’s Nails & Spa is on Main Street in Melrose, open seven days a week. Take a chair under the big copper clock and put your feet in.",
+   "Two nail art designs are free with any service. So is a bottle of water or a soda."
+  ],
+  "photo": "roses"
+ },
+ "notes": {
+  "beats": [
+   "Dry in five: Dazzle Dry polish dries hard in 5 minutes, with no UV light.",
+   "Princess to Queen: Six pedicures, from $30 to $100.",
+   "Free nail art: Two designs with any service."
+  ],
+  "src": ""
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "kind": "shop",
+ "style": "warm",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Wakefield Bowladrome",
+ "at": "92 Water St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-7062",
+ "hours": {
+  "fri": ["17:00-21:00"],
+  "sat": ["12:00-20:00"],
+  "sun": ["12:00-18:00"],
+  "mon": [],
+  "tue": [],
+  "wed": [],
+  "thu": []
+ },
+ "colors": {
+  "main": "#3b1d10",
+  "second": "#f4b92f"
+ },
+ "piece": {
+  "use": "pins",
+  "hint": "Tap to bowl"
+ },
+ "home": {
+  "say": "Candlepin bowling on Water Street in Wakefield since the 1950s."
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["prices", "leagues", "how-to-play", "gift-certificates", "photos", "directions"],
+ "actions": {
+  "book": { "label": "Book a party", "short": "Party" },
+  "prices": { "label": "Prices", "icon": "tag", "soon": "By the game, with shoes, so nobody has to ask." },
+  "leagues": { "label": "Leagues", "icon": "trophy", "soon": "When they play, how to join and who’s winning." },
+  "how-to-play": { "label": "How to play", "icon": "circle-help", "soon": "Candlepin, explained in five lines." },
+  "gift-certificates": { "label": "Gift certificates", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "photos": { "label": "Photos", "icon": "images", "soon": "Your best photos, big and easy to swipe." }
+ },
+ "about": {
+  "text": [
+   "Wakefield Bowladrome is a candlepin alley at 92 Water St in Wakefield, and it’s been here since the 1950s. You still keep score by hand, on paper.",
+   "We’re open Friday to Sunday. Bring cash."
+  ],
+  "photo": "logo"
+ },
+ "notes": {
+  "beats": [
+   "Little ball: It fits in your hand, so kids can throw it too.",
+   "Three tries: You get three balls a turn to knock them all down.",
+   "Paper and pencil: You keep your own score, the old way."
+  ],
+  "src": "The sign came from your own pages online, just to show you how it could look."
+ }
+}

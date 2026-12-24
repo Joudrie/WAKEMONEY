@@ -1,0 +1,85 @@
+{
+ "kind": "yard",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "A & AL Landscaping",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "phone": "(339) 440-7611",
+ "colors": {
+  "main": "#2048a8",
+  "second": "#ffd23b"
+ },
+ "logo": { "file": "logo", "plate": 1 },
+ "piece": {
+  "use": "planet",
+  "hint": "Floor it"
+ },
+ "home": {
+  "say": "Yards, patios, leaves and snow for homes and businesses in Woburn.",
+  "photo": "leaves"
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["book", "snow-plowing", "pick-your-mulch", "pick-your-pavers", "photos"],
+ "actions": {
+  "quote": { "label": "Free quote", "short": "Quote" },
+  "snow-plowing": { "label": "Snow plowing", "icon": "snowflake", "soon": "They get on your list before the first storm." },
+  "pick-your-mulch": { "label": "Pick your mulch", "icon": "palette", "soon": "Black, dark brown, brown, red or natural. They tap a color and tell you where it goes." },
+  "pick-your-pavers": { "label": "Pick your pavers", "icon": "brick-wall", "soon": "The paver catalogs you already link to, all in one place." },
+  "book": { "label": "Book a cleanup" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Spring & fall cleanups", "note": "Leaf removal too", "photo": "hose" },
+    { "name": "Mulch", "note": "Five colors", "photo": "mulch" },
+    { "name": "Patios", "photo": "patio" },
+    { "name": "Walkways, walls & stairs", "photo": "walk" },
+    { "name": "Snow plowing", "note": "Sand and salt too", "photo": "plow" },
+    { "name": "Trees, hedges & bushes", "photo": "tree" },
+    { "name": "Shed & garage prep", "note": "A flat, solid base", "photo": "shed" },
+    { "name": "Lawns", "note": "New ones, and care on a schedule", "photo": "lawn" },
+    { "name": "Fences" },
+    { "name": "Power washing" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "leaves", "alt": "A big yellow leaf vacuum sucking a long pile of maple leaves into a dump truck" },
+  { "file": "lawn", "alt": "A striped lawn with a round red mulch bed and a white fence" },
+  { "file": "driveway", "alt": "A paver driveway next to a house" },
+  { "file": "stone", "alt": "A green lawn with a brick edge and a stone bed" },
+  { "file": "wet", "alt": "A gray paver patio, still wet" },
+  { "file": "daffodils", "alt": "Daffodils in fresh mulch beds" },
+  { "file": "wall", "alt": "Clipped hedges on top of a block wall" },
+  { "file": "red", "alt": "A fresh mulch bed along a red house" },
+  { "file": "hose", "alt": "The leaf vacuum hose in a pile of leaves" },
+  { "file": "mulch", "alt": "Five colors of mulch side by side" },
+  { "file": "patio", "alt": "A paver patio with two wooden chairs" },
+  { "file": "walk", "alt": "A new paver walk with the A & AL sign next to it" },
+  { "file": "plow", "alt": "A truck with a big yellow plow in deep snow" },
+  { "file": "tree", "alt": "A round tree getting trimmed, with a tall ladder next to it" },
+  { "file": "shed", "alt": "A flat base for a shed, framed in wood" }
+ ],
+ "about": {
+  "text": [
+   "One crew for all four seasons: cleanups and mulch in spring, lawns and patios in summer, leaves in fall, plowing, sand and salt in winter.",
+   "Mulch comes in five colors, and you can pick your pavers from the makers’ catalogs. Homes and businesses both. Estimates are free."
+  ],
+  "photo": "sign"
+ },
+ "notes": {
+  "beats": [
+   "Lawns: New ones put in, and maintenance on a schedule.",
+   "Leaves? Gone: Raked to the curb and sucked up into the truck.",
+   "A clean edge: Hedges, bushes and trees trimmed back into shape."
+  ],
+  "src": "The logo is redrawn from your lawn sign and the photos came from your own website, just to show you how it could look."
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "kind": "restaurant",
+ "type": "caterer",
+ "style": "photo",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Harvest Catering",
+ "full": "Harvest Catering, Inc.",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-3407",
+ "colors": {
+  "main": "#12361a",
+  "second": "#ffd64d"
+ },
+ "piece": {
+  "use": "lobster",
+  "hint": "Tip the hat"
+ },
+ "home": {
+  "say": "Raw bars, dinners and big parties, catered out of Wakefield.",
+  "photo": "fruit"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["quote", "menus", "photos", "where-we-go", "reviews"],
+ "actions": {
+  "book": { "label": "Check a date", "short": "Dates" },
+  "menus": { "label": "Menus", "icon": "book-open", "soon": "Your menus, easy to read on a phone and easy to forward to a boss." },
+  "where-we-go": { "label": "Where we go", "icon": "map", "soon": "The towns you cover, on a map." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "quote": { "label": "Get a price" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Upper Crustaceans", "note": "Our New England raw bar", "photo": "boat" },
+    { "name": "Company events", "note": "For the whole office", "photo": "barrels" },
+    { "name": "Dinner at home", "note": "A quiet dinner for friends", "photo": "table" },
+    { "name": "Backyard barbecue", "note": "At sunset, if you like", "photo": "wings" },
+    { "name": "Sunday brunch", "note": "Fruit, bread and muffins", "photo": "bread" },
+    { "name": "Big parties", "note": "Two hundred people is fine", "photo": "buffet" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "fruit", "alt": "A platter of watermelon wedges, strawberries, pineapple and melon" },
+  { "file": "boat", "alt": "The raw bar in a blue boat full of ice, with starfish and shells" },
+  { "file": "table", "alt": "A dinner table with pink peonies, crystal and china" },
+  { "file": "wings", "alt": "Chicken wings on the grill" },
+  { "file": "buffet", "alt": "Shellfish on ice at an evening raw bar" },
+  { "file": "bread", "alt": "Baskets of fresh rolls and muffins with bowls of spreads" },
+  { "file": "barrels", "alt": "A table set in a wine barrel room" },
+  { "file": "toast", "alt": "Flatbread squares with cream cheese, tomatoes and chives" }
+ ],
+ "about": {
+  "text": [
+   "Harvest Catering does company events, backyard barbecues, Sunday brunch and dinner at home for a few friends. Big parties too, up to a couple hundred people.",
+   "Upper Crustaceans is their raw bar, with oysters and clams on ice, New England style."
+  ],
+  "photo": "sign"
+ },
+ "notes": {
+  "beats": [
+   "Raw bar: It’s called Upper Crustaceans. Oysters on ice, New England style.",
+   "Dinner in: Friends over? We set the table and you sit down.",
+   "Party of 200: Company events, backyard barbecues and Sunday brunch."
+  ],
+  "src": "The logo, photos and services came from your own website, just to show you how it could look."
+ }
+}

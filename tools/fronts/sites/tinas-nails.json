@@ -1,0 +1,121 @@
+{
+ "kind": "nails",
+ "style": "photo",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Tina’s Nails",
+ "full": "Tina’s Nails & Spa",
+ "at": "1114 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-0070",
+ "hours": {
+  "mon": ["9:00-19:00"],
+  "tue": ["9:00-19:00"],
+  "wed": ["9:00-19:00"],
+  "thu": ["9:00-19:00"],
+  "fri": ["9:00-19:00"],
+  "sat": ["9:00-19:00"],
+  "sun": ["10:30-17:00"]
+ },
+ "colors": {
+  "main": "#4a0f22",
+  "second": "#ff9f86"
+ },
+ "logo": { "file": "logo", "plate": 1 },
+ "piece": {
+  "use": "nails",
+  "hint": "Tap for a new set"
+ },
+ "home": {
+  "say": "Nails, pedicures and waxing on Main Street in Wakefield. Walk in or call ahead.",
+  "photo": "polish"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["photos", "prices", "pick-a-color", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book a time", "short": "Book" },
+  "pick-a-color": { "label": "Pick a color", "icon": "palette", "soon": "Your colors, so they show up already knowing." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "Hands",
+   "items": [
+    { "name": "Regular manicure", "note": "With a sugar scrub" },
+    { "name": "Spa manicure", "note": "With a mask and a hot towel" },
+    { "name": "French or American" },
+    { "name": "Shellac", "note": "Plain or French" },
+    { "name": "Polish change and shape" }
+   ]
+  },
+  {
+   "name": "Feet",
+   "items": [
+    { "name": "Regular pedicure", "note": "Massage, mask, hot towel, hot stone" },
+    { "name": "Spa pedicure", "note": "A full hour, with a special mask" },
+    { "name": "Quick pedicure", "note": "No massage" },
+    { "name": "Polish change" }
+   ]
+  },
+  {
+   "name": "Nails",
+   "items": [
+    { "name": "Acrylic", "note": "Full set or fill" },
+    { "name": "Gel with powder", "note": "Full set or fill" },
+    { "name": "Liquid gel set" },
+    { "name": "Silk wrap", "note": "Full set or fill" },
+    { "name": "Nail art", "note": "One nail or all ten" },
+    { "name": "One nail fixed" }
+   ]
+  },
+  {
+   "name": "Waxing",
+   "items": [
+    { "name": "Face", "note": "Eyebrows, lip, chin or all of it" },
+    { "name": "Arms", "note": "Half, full or underarms" },
+    { "name": "Legs", "note": "Upper, lower or full" },
+    { "name": "Back" },
+    { "name": "Bikini", "note": "Traditional or Brazilian" }
+   ]
+  },
+  {
+   "name": "Treat someone",
+   "items": [
+    { "name": "Beauty package one", "note": "Full face wax, spa manicure and pedicure" },
+    { "name": "Beauty package two", "note": "Full body wax, spa manicure and pedicure" },
+    { "name": "Gift certificates" },
+    { "name": "Groups", "note": "Ask about the discount" }
+   ]
+  }
+ ],
+ "listAsOf": "Call for today’s prices.",
+ "photos": [
+  { "file": "polish", "alt": "The salon, with a tall wall of polish and white arches" },
+  { "file": "stars", "alt": "Navy stars on short nails, next to a red rose" },
+  { "file": "leopard", "alt": "Long red, black and leopard nails" },
+  { "file": "pink", "alt": "Pink nails that fade to white" },
+  { "file": "chairs", "alt": "A row of burgundy pedicure chairs" },
+  { "file": "arches", "alt": "White arches and an orchid in the salon" }
+ ],
+ "about": {
+  "text": [
+   "Tina’s is a full nail salon: manicures, pedicures, Shellac, gel, acrylics and nail art. We do waxing too.",
+   "We’re open until 7 Monday to Saturday, and until 5 on Sundays. Coming with friends? Ask about the group discount."
+  ],
+  "photo": "stars"
+ },
+ "notes": {
+  "beats": [
+   "Classic: Manicures, Shellac, gel and acrylic.",
+   "Nail art: Stars, leopard, stones. One nail or the whole set.",
+   "Soft & simple: French tips, or just a fresh coat of polish."
+  ],
+  "src": ""
+ }
+}

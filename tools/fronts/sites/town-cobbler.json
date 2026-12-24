@@ -1,0 +1,72 @@
+{
+ "kind": "shop",
+ "type": "fixit",
+ "style": "classic",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "The Town Cobbler",
+ "at": "15 Albion St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Open Tuesday to Saturday. Call for the hours",
+ "phone": "(781) 245-8937",
+ "colors": {
+  "main": "#3a1d0c",
+  "second": "#f7b733"
+ },
+ "piece": {
+  "use": "boot",
+  "hint": "New color"
+ },
+ "home": {
+  "say": "Shoe, boot and bag repair on Albion Street in Wakefield, since 1981.",
+  "photo": "front"
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["photos", "is-it-ready", "services", "dye-to-match", "reviews", "directions"],
+ "actions": {
+  "quote": { "label": "Get a price", "short": "Price" },
+  "is-it-ready": { "label": "Is it ready?", "icon": "bell", "soon": "They check here, or get a text when it’s done." },
+  "dye-to-match": { "label": "Dye to match", "icon": "palette", "soon": "They send a picture of the dress. You dye the shoes to go with it." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "services": { "label": "Prices" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Heels", "note": "While you wait" },
+    { "name": "Soles" },
+    { "name": "Zippers" },
+    { "name": "Handbags" },
+    { "name": "Dyeing", "note": "Fabric shoes and bags" },
+    { "name": "Polish & laces", "note": "For sale at the counter" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "front", "alt": "The Town Cobbler sign and shop window on Albion Street" },
+  { "file": "before", "alt": "Before: black boots with worn-out soles" },
+  { "file": "soles", "alt": "The old soles, off for good" },
+  { "file": "after", "alt": "After: the same boots with fresh soles and a shine" }
+ ],
+ "about": {
+  "text": [
+   "The Town Cobbler has been fixing shoes in Wakefield since 1981. New heels go on while you wait, and worn-out soles come off for fresh ones.",
+   "They also fix zippers and handbags, and dye fabric shoes and bags. Polish and laces are for sale at the counter."
+  ],
+  "photo": "sign"
+ },
+ "notes": {
+  "beats": [
+   "New soles: The worn ones come off and fresh ones go on.",
+   "Heels while you wait: Snapped one at lunch? Come right in.",
+   "Dye & shine: Fabric shoes and bags dyed, tired leather brought back."
+  ],
+  "src": "The sign and photos came from your Google page, just to show you how it could look."
+ }
+}

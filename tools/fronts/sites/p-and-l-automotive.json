@@ -1,0 +1,69 @@
+{
+ "kind": "body",
+ "style": "warm",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "P & L Automotive",
+ "full": "P & L Automotive Collision Repair Experts",
+ "at": "155 Foundry St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 224-4320",
+ "hours": {
+  "sat": [],
+  "sun": []
+ },
+ "hoursNote": "Monday to Friday: open until 6.",
+ "colors": {
+  "main": "#2ecfc2",
+  "second": "#ffb42b"
+ },
+ "piece": {
+  "use": "billboard",
+  "hint": "Flip the sign"
+ },
+ "home": {
+  "say": "Collision repair and paint in Wakefield. Family owned since 1993."
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["book", "show-off-your-car", "insurance-claim", "is-my-car-ready", "reviews", "directions"],
+ "actions": {
+  "quote": { "label": "Get an estimate", "short": "Estimate" },
+  "show-off-your-car": { "label": "Show off your car", "icon": "images", "soon": "Customers send a picture of their finished car, and it goes up here. They are your advertisement." },
+  "insurance-claim": { "label": "Insurance claim", "icon": "shield-check", "soon": "They send the claim number and photos before they come in." },
+  "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "book": { "label": "Book a drop-off" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Collision repair", "guess": 1 },
+    { "name": "Paint", "guess": 1 },
+    { "name": "Dents & dings", "guess": 1 },
+    { "name": "Scratches", "guess": 1 },
+    { "name": "Bumpers", "guess": 1 },
+    { "name": "Frame straightening", "guess": 1 }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "P & L is a family business that has been fixing cars since 1993. The shop is at 155 Foundry St in Wakefield.",
+   "We straighten what got hit, take out dents, dings and scratches, and paint it. Call before you come by."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Got hit?: Collision repair. The front end goes back where it was.",
+   "Fresh paint: A new color, or the one it came with.",
+   "What dent?: Dents, dings and scratches come out. Nobody has to know."
+  ],
+  "src": ""
+ }
+}

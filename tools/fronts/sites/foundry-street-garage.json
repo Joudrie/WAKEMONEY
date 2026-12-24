@@ -1,0 +1,74 @@
+{
+ "kind": "garage",
+ "style": "clean",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Foundry Street Garage",
+ "at": "153R Foundry St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-0649",
+ "hours": {
+  "mon": ["7:00-16:00"],
+  "tue": ["7:00-16:00"],
+  "wed": ["7:00-16:00"],
+  "thu": ["7:00-16:00"],
+  "fri": ["7:00-16:00"],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#1b1405",
+  "second": "#ffc21a"
+ },
+ "piece": {
+  "use": "wheel",
+  "hint": "Spin it"
+ },
+ "home": {
+  "say": "Auto repair in Wakefield, around back at 153R Foundry Street.",
+  "photo": "car"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["quote", "is-my-car-ready", "early-drop-off", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book a repair", "short": "Book" },
+  "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
+  "early-drop-off": { "label": "Early drop-off", "icon": "key", "soon": "Where to park and where the key goes." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "quote": { "label": "Get a quote" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Brakes", "note": "Pads, rotors, or just a squeal", "guess": 1 },
+    { "name": "Tires", "note": "Flats, swaps and new ones", "guess": 1 },
+    { "name": "Engines", "note": "Tune-ups and repairs", "guess": 1 },
+    { "name": "That noise", "note": "Whatever it is, bring it in.", "guess": 1 }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "car", "alt": "A silver classic car in the garage, seen from behind" }
+ ],
+ "about": {
+  "text": [
+   "Foundry Street Garage does brakes, tires, engines and general auto repair. If it’s making a noise and you can’t place it, bring it in and we’ll take a look.",
+   "We’re the rear building, so come around behind 153 Foundry Street. Weekends we’re closed."
+  ],
+  "photo": "shirt"
+ },
+ "notes": {
+  "beats": [
+   "Brakes, tires, engines: One garage for all of it.",
+   "Around the back: We’re the rear building, behind 153 Foundry Street.",
+   "Open at 7 AM: Drop it off on your way to work."
+  ],
+  "src": ""
+ }
+}

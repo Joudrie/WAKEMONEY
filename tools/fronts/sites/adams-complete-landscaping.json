@@ -1,0 +1,89 @@
+{
+ "kind": "yard",
+ "style": "photo",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Adam’s Complete Landscaping",
+ "full": "Adam’s Complete Landscaping, Masonry & Tree Service",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "phone": "(781) 346-4826",
+ "colors": {
+  "main": "#d9673a",
+  "second": "#ffdf6b"
+ },
+ "logo": { "file": "logo", "plate": 1 },
+ "piece": {
+  "use": "tree",
+  "hint": "Shake it"
+ },
+ "home": {
+  "say": "Tree work, stone work and yards, out of Saugus. Se habla español.",
+  "photo": "trucks"
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["call", "text", "photos", "en-espa-ol", "reviews"],
+ "actions": {
+  "quote": { "label": "Free estimate", "short": "Estimate" },
+  "en-espa-ol": { "label": "En español", "icon": "languages", "soon": "The whole page in Spanish, one tap away." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Tree removal", "note": "Trimming too", "photo": "logs" },
+    { "name": "Stump grinding", "photo": "stump" },
+    { "name": "Stone steps", "photo": "steps" },
+    { "name": "Walks & patios", "photo": "walk" },
+    { "name": "Stone edging", "photo": "edge" },
+    { "name": "Pool patios", "photo": "pool" },
+    { "name": "Driveways", "note": "New ones and repairs", "photo": "drive" },
+    { "name": "Fences & gates", "photo": "fence" },
+    { "name": "Lawn care & mulch", "note": "Shrubs and planting too" },
+    { "name": "Brick & stone repair" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "trucks", "alt": "The white bucket truck, the orange chipper and the black Adam’s dump truck, seen from up in the bucket" },
+  { "file": "drive0", "alt": "Before: a dirt drive full of potholes" },
+  { "file": "drive1", "alt": "A long driveway, freshly paved" },
+  { "file": "walk0", "alt": "Before: loose stepping stones in the grass" },
+  { "file": "walk1", "alt": "After: a paver walk with granite steps" },
+  { "file": "steps0", "alt": "Before: bare dirt in front of the porch" },
+  { "file": "steps1", "alt": "After: granite steps and a paver landing" },
+  { "file": "bucket", "alt": "Two of the crew on the ground, seen from up in the bucket" },
+  { "file": "saw", "alt": "A chainsaw resting on a fresh stump" },
+  { "file": "tall", "alt": "One very tall tree left standing over the houses at dusk" },
+  { "file": "close", "alt": "Three granite steps going in, tools still out" },
+  { "file": "picket", "alt": "A white picket fence around a front lawn" },
+  { "file": "logs", "alt": "Huge logs from a tree that just came down" },
+  { "file": "stump", "alt": "A cut log and a wide stump in the sun" },
+  { "file": "steps", "alt": "New granite steps next to a stone wall" },
+  { "file": "walk", "alt": "A paver walk with a dark border" },
+  { "file": "edge", "alt": "A curved path with a cobblestone edge" },
+  { "file": "pool", "alt": "A band of pavers along a pool deck" },
+  { "file": "drive", "alt": "A new asphalt driveway" },
+  { "file": "fence", "alt": "A tall white fence along a lawn" }
+ ],
+ "about": {
+  "text": [
+   "One crew for trees and stone. We take down the giants, grind the stump, and lay the granite steps, the paver walk or the new driveway.",
+   "We show up with a bucket truck, a dump truck and a chipper. Estimates are free, and we take emergency calls. Se habla español."
+  ],
+  "photo": "drive0"
+ },
+ "notes": {
+  "beats": [
+   "Too tall?: The bucket truck goes up and the tree comes down in pieces.",
+   "Stump gone: We grind it down, so there’s nothing left to mow around.",
+   "Then the stone: Granite steps, paver walks and cobblestone edges."
+  ],
+  "src": "The logo is redrawn from your truck door and the photos came from your own pages online, just to show you how it could look."
+ }
+}

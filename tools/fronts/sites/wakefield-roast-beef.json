@@ -1,0 +1,76 @@
+{
+ "kind": "restaurant",
+ "type": "sandwich",
+ "style": "clean",
+ "wants": {
+  "order": 1,
+  "moving": 1
+ },
+ "name": "Wakefield Roast Beef & Seafood",
+ "at": "650 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 300-0044",
+ "hours": {
+  "mon": ["11:00-21:00"],
+  "tue": ["11:00-21:00"],
+  "wed": ["11:00-21:00"],
+  "thu": ["11:00-21:00"],
+  "fri": ["11:00-21:00"],
+  "sat": ["11:00-21:00"],
+  "sun": []
+ },
+ "colors": {
+  "main": "#17130f",
+  "second": "#ffd91c"
+ },
+ "piece": {
+  "use": "beef",
+  "hint": "Squash it"
+ },
+ "home": {
+  "say": "Roast beef, seafood and subs to go, on Main Street in Wakefield."
+ },
+ "first": "order",
+ "second": "call",
+ "do": ["today-s-special", "doordash", "party-platters", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "order": { "label": "Order online", "short": "Order" },
+  "today-s-special": { "label": "Today’s special", "icon": "tag", "soon": "What’s good today, right up front." },
+  "doordash": { "label": "DoorDash", "icon": "bike", "soon": "One tap to your DoorDash page." },
+  "party-platters": { "label": "Party platters", "icon": "party-popper", "soon": "They send the date and how many people. You call them back." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "King Beef", "note": "Come hungry" },
+    { "name": "Roast beef" },
+    { "name": "Fish & Chips Special" },
+    { "name": "Seafood" },
+    { "name": "Subs" },
+    { "name": "Grill" },
+    { "name": "Salads" },
+    { "name": "Rice bowls" }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "A roast beef and seafood place at 650 Main St in Wakefield. Besides the beef there are subs, salads, rice bowls and things off the grill.",
+   "Open Monday to Saturday, from 11 in the morning until 9 at night. Call it in, or just walk in."
+  ],
+  "photo": "logo"
+ },
+ "notes": {
+  "beats": [
+   "Piled high: Come hungry and ask for the King Beef.",
+   "Fish & chips: Not in the mood for beef? There’s a Fish & Chips Special.",
+   "To go: Call it in, swing by, eat it hot."
+  ],
+  "src": "The logo is redrawn from your own wall and the menu came from your front window, just to show you how it could look."
+ }
+}

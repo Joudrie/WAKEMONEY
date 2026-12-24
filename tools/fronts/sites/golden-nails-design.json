@@ -1,0 +1,78 @@
+{
+ "kind": "nails",
+ "style": "classic",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Golden Nails Design",
+ "at": "396 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 224-9611",
+ "hours": {
+  "mon": ["9:30-19:00"],
+  "tue": ["9:30-19:00"],
+  "wed": ["9:30-19:00"],
+  "thu": ["9:30-19:00"],
+  "fri": ["9:30-19:00"],
+  "sat": ["9:30-18:00"],
+  "sun": []
+ },
+ "colors": {
+  "main": "#c3122e",
+  "second": "#f0c25e"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "petals",
+  "hint": "New color"
+ },
+ "home": {
+  "say": "Gel, dip powder, acrylics and nail art on Main Street in Wakefield.",
+  "photo": "gold"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["photos", "weddings-prom", "pick-a-color", "prices", "gift-cards", "directions"],
+ "actions": {
+  "book": { "label": "Book a time", "short": "Book" },
+  "weddings-prom": { "label": "Weddings & prom", "icon": "heart", "soon": "They send the date and how many people need nails." },
+  "pick-a-color": { "label": "Pick a color", "icon": "palette", "soon": "Your colors, so they show up already knowing." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Manicures" },
+    { "name": "Pedicures" },
+    { "name": "Gel" },
+    { "name": "Dip powder" },
+    { "name": "Acrylics" },
+    { "name": "Nail art" },
+    { "name": "Waxing" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "gold", "alt": "Two hands with gold cat eye nails" },
+  { "file": "red", "alt": "Two hands with glossy red almond nails" }
+ ],
+ "about": {
+  "text": [
+   "Golden Nails Design has been doing nails in Wakefield for more than 20 years. The shop is at 396 Main St, open Monday to Saturday.",
+   "Pick gel, dip powder, acrylics or plain polish. There are pedicures and waxing too, and if you want nail art, bring a picture."
+  ],
+  "photo": "sign"
+ },
+ "notes": {
+  "beats": [
+   "Any color: Gel, dip powder, acrylic or plain polish.",
+   "Cat eye: Tilt your hand and a stripe of light moves right across the gold.",
+   "Nail art: Flowers, French tips, gold lines. Bring a picture."
+  ],
+  "src": "The logo and sign are redrawn from your own and the photos came from your Google page, just to show you how it could look."
+ }
+}

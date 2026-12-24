@@ -1,0 +1,101 @@
+{
+ "kind": "salon",
+ "type": "spa",
+ "style": "warm",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Glow Theory",
+ "full": "Glow Theory by Emma Grace",
+ "at": "64 Albion St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Suite 3",
+ "phone": "(931) 307-8481",
+ "hours": {
+  "mon": ["10:00-19:00"],
+  "tue": ["10:00-19:00"],
+  "fri": ["10:00-19:00"],
+  "thu": ["10:00-16:30"],
+  "sat": ["10:00-15:00"],
+  "wed": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#b23f3b",
+  "second": "#ffe6da"
+ },
+ "piece": {
+  "use": "glow",
+  "hint": "Wake it up"
+ },
+ "home": {
+  "say": "Facials, lashes, brows and waxing on Albion Street in Wakefield."
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["our-work", "which-facial", "before-you-come", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book online", "short": "Book" },
+  "our-work": { "label": "Our work", "icon": "images", "soon": "Brows, lashes and skin, before and after." },
+  "which-facial": { "label": "Which facial?", "icon": "sparkles", "soon": "Three quick questions and it picks one." },
+  "before-you-come": { "label": "Before you come", "icon": "clipboard-list", "soon": "What to skip the day before." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "Facials",
+   "items": [
+    { "name": "Express", "note": "45 minutes", "price": "$80" },
+    { "name": "Anti-aging", "note": "60 minutes", "price": "$100" },
+    { "name": "Calming", "note": "75 minutes", "price": "$140" }
+   ]
+  },
+  {
+   "name": "Lashes",
+   "items": [
+    { "name": "Lift", "note": "45 minutes", "price": "$75" },
+    { "name": "Tint", "note": "30 minutes", "price": "$30" },
+    { "name": "Lift and tint", "note": "60 minutes", "price": "$95" }
+   ]
+  },
+  {
+   "name": "Brows",
+   "items": [
+    { "name": "Lamination", "note": "45 minutes", "price": "$75" },
+    { "name": "Tint", "note": "30 minutes", "price": "$30" },
+    { "name": "Lamination and tint", "note": "60 minutes", "price": "$95" },
+    { "name": "Wax", "note": "15 minutes", "price": "$15" },
+    { "name": "Wax and tint", "note": "45 minutes", "price": "$45" }
+   ]
+  },
+  {
+   "name": "Wax",
+   "items": [
+    { "name": "Lip", "note": "15 minutes", "price": "$10" },
+    { "name": "Face", "note": "Brows, lip and chin", "price": "$35" }
+   ]
+  }
+ ],
+ "book": {
+  "url": "https://glowtheorybyeg.glossgenius.com/book"
+ },
+ "about": {
+  "text": [
+   "Glow Theory is Emma Grace’s place for skin, lashes and brows, in Suite 3 at 64 Albion Street. There are three facials to pick from, starting at $80 for 45 minutes.",
+   "The price list says how long everything takes. Pick what you want and book it online, day or night."
+  ],
+  "photo": "logo"
+ },
+ "notes": {
+  "beats": [
+   "Facials: Express, anti-aging or calming. From 45 to 75 minutes.",
+   "Lashes & brows: Lifts, lamination and tints. Close your eyes and lie back.",
+   "After work: Open until 7 PM on Monday, Tuesday and Friday."
+  ],
+  "src": "The logo, photo and prices came from your own pages online, just to show you how it could look."
+ }
+}

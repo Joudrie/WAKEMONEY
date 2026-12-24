@@ -1,0 +1,75 @@
+{
+ "kind": "salon",
+ "type": "spa",
+ "style": "clean",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Skin Glow Esthetics",
+ "at": "380 Lowell St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Suite 202B",
+ "phone": "(978) 972-9575",
+ "hours": {
+  "wed": ["11:00-19:00"],
+  "fri": ["11:00-19:00"],
+  "thu": ["11:00-20:00"],
+  "sat": ["10:00-18:00"],
+  "sun": [],
+  "mon": [],
+  "tue": []
+ },
+ "colors": {
+  "main": "#5a0f35",
+  "second": "#ffe066"
+ },
+ "piece": {
+  "use": "peach",
+  "hint": "Make it blush"
+ },
+ "home": {
+  "say": "Facials, dermaplaning and lashes on Lowell Street in Wakefield."
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["prices", "first-time", "wedding-skin", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book a facial", "short": "Book" },
+  "first-time": { "label": "First time?", "icon": "circle-help", "soon": "What happens, how long it takes and what to skip the day before." },
+  "wedding-skin": { "label": "Wedding skin", "icon": "heart", "soon": "They send the date. You plan their facials back from there." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Facials", "note": "With a holistic approach" },
+    { "name": "Dermaplaning", "note": "Goodbye, peach fuzz" },
+    { "name": "Lashes" },
+    { "name": "Makeup" },
+    { "name": "Waxing" },
+    { "name": "Body scrubs" },
+    { "name": "Body wraps" }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Skin Glow Esthetics is in Suite 202B at 380 Lowell St in Wakefield. The facials take a holistic approach, and dermaplaning takes care of the peach fuzz.",
+   "There’s also waxing, makeup, body scrubs and body wraps, Wednesday to Saturday."
+  ],
+  "photo": "sign"
+ },
+ "notes": {
+  "beats": [
+   "Dermaplaning: One little blade, and the peach fuzz is gone.",
+   "Facials & wraps: Facials, body scrubs and body wraps. Lie back.",
+   "Lashes & makeup: For a big day or a plain Friday."
+  ],
+  "src": "The logo is redrawn from your own and the services came from public listings, just to show you how it could look."
+ }
+}

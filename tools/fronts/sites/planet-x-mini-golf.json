@@ -1,0 +1,73 @@
+{
+ "kind": "shop",
+ "style": "bold",
+ "wants": {
+  "ask-about-a-party": 1,
+  "moving": 1
+ },
+ "name": "Planet X Mini Glow Golf",
+ "at": "1201 Broadway",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "spot": "Inside Square One Mall",
+ "phone": "(520) 305-0242",
+ "colors": {
+  "main": "#ff62bd",
+  "second": "#a5f52f"
+ },
+ "piece": {
+  "use": "orbit",
+  "hint": "Putt"
+ },
+ "home": {
+  "say": "18 holes of glow in the dark mini golf at Square One Mall in Saugus.",
+  "photo": "room"
+ },
+ "first": "ask-about-a-party",
+ "second": "call",
+ "do": ["open-today", "what-it-costs", "buy-tickets", "big-groups", "scorecard", "directions"],
+ "actions": {
+  "ask-about-a-party": { "label": "Ask about a party", "icon": "party-popper", "soon": "They send the date and how many kids. You call them back." },
+  "open-today": { "label": "Open today?", "icon": "clock", "soon": "Today’s hours, right up top, so nobody drives over to find out." },
+  "what-it-costs": { "label": "What it costs", "icon": "tag", "soon": "Your prices, what’s included and any discounts, all in one place." },
+  "buy-tickets": { "label": "Buy tickets", "icon": "ticket", "soon": "They pay on their phone and walk right up to the desk." },
+  "big-groups": { "label": "Big groups", "icon": "users", "soon": "Camps, schools and teams send a day and a head count." },
+  "scorecard": { "label": "Scorecard", "icon": "trophy", "soon": "They keep score on their phone, three rounds of it, and your name is at the top." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "18 holes", "note": "All of them glow, all of them are indoors." },
+    { "name": "Three rounds", "note": "They come with your admission." },
+    { "name": "Four space walls", "note": "A solar system, a desert planet, a cave and a spaceship." },
+    { "name": "Military discount", "note": "For active military. Just ask." },
+    { "name": "Wheelchair access", "note": "At the entrance and in the parking lot." },
+    { "name": "Parking", "note": "Free, in the mall lot or the garage." }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "room", "alt": "The whole Planet X course glowing under black light, with painted space walls and neon lanes" },
+  { "file": "sun", "alt": "A painted solar system glowing over the course" },
+  { "file": "cave", "alt": "A yellow slot machine hole, a purple car and an astronaut painted on the wall" },
+  { "file": "putters", "alt": "Putters on the rack, next to an orange lane" },
+  { "file": "bowl", "alt": "A giant golf ball full of neon balls on the front desk" }
+ ],
+ "about": {
+  "text": [
+   "Planet X is 18 holes of mini golf under black light, inside Square One Mall. Admission covers three rounds, so whoever loses the first one gets two more chances.",
+   "Four big space scenes are painted on the walls. Look closely at the astronauts. They’re playing golf too."
+  ],
+  "photo": "desert"
+ },
+ "notes": {
+  "beats": [
+   "Three rounds: One admission, three trips around all 18 holes. Plenty of time for a rematch.",
+   "Golfers in space: The astronauts painted on our walls brought their clubs. See if you can find them.",
+   "Grab a ball: They glow, and they’re waiting in a giant golf ball on the front desk."
+  ],
+  "src": "The photos came from your Google listing, just to show you how it could look."
+ }
+}

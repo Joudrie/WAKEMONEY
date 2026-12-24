@@ -1,0 +1,89 @@
+{
+ "kind": "restaurant",
+ "type": "diner",
+ "style": "warm",
+ "wants": {
+  "order": 1,
+  "moving": 1
+ },
+ "name": "North Ave Diner",
+ "at": "247 North Ave",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-9420",
+ "hours": {
+  "mon": ["6:00-15:00"],
+  "tue": ["6:00-15:00"],
+  "wed": ["6:00-20:00"],
+  "thu": ["6:00-20:00"],
+  "fri": ["6:00-20:00"],
+  "sat": ["6:00-15:00"],
+  "sun": ["6:00-13:00"]
+ },
+ "colors": {
+  "main": "#7a0a14",
+  "second": "#ffdd7a"
+ },
+ "logo": { "file": "logo", "plate": 1 },
+ "piece": {
+  "on": 1,
+  "use": "stack",
+  "hint": "Tap to flip"
+ },
+ "home": {
+  "say": "Breakfast all day and lunch on North Avenue in Wakefield.",
+  "photo": "front"
+ },
+ "first": "order",
+ "second": "call",
+ "do": ["menu", "today-s-specials", "doordash", "catering", "gift-cards", "directions"],
+ "actions": {
+  "order": { "label": "Order online", "short": "Order" },
+  "today-s-specials": { "label": "Today’s specials", "icon": "tag", "soon": "What’s good today, right up front." },
+  "doordash": { "label": "DoorDash", "icon": "bike", "soon": "One tap to your DoorDash page." },
+  "catering": { "label": "Catering", "icon": "utensils", "soon": "They send the date and how many people. You call them back." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Buttermilk pancakes", "note": "Short stack", "price": "$8.49", "photo": "pancakes" },
+    { "name": "Fruity Belgian waffle", "price": "$14.99", "photo": "waffle" },
+    { "name": "Fruity French toast", "price": "$14.99", "photo": "toast" },
+    { "name": "Steak & eggs", "note": "Home fries and toast", "price": "$18.99", "photo": "steak" },
+    { "name": "Eggs Benedict", "note": "Weekends", "price": "$14.99", "photo": "benedict" },
+    { "name": "Omelettes", "note": "Home fries and toast", "price": "from $9.39", "photo": "omelette" },
+    { "name": "Club sandwiches", "note": "With fries", "price": "$14.49", "photo": "club" },
+    { "name": "Texas cheeseburger", "note": "Bacon, cheese and BBQ sauce", "price": "$17.99", "photo": "burger" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "front", "alt": "North Ave. Diner from the street, with its red and cream awning" },
+  { "file": "pancakes", "alt": "Two buttermilk pancakes" },
+  { "file": "waffle", "alt": "Belgian waffle covered in fruit" },
+  { "file": "toast", "alt": "French toast with strawberries" },
+  { "file": "steak", "alt": "Steak, two eggs and home fries" },
+  { "file": "benedict", "alt": "Eggs Benedict with home fries" },
+  { "file": "omelette", "alt": "Omelette with home fries" },
+  { "file": "club", "alt": "Club sandwich with fries" },
+  { "file": "burger", "alt": "Burger with bacon, cheese and fries" }
+ ],
+ "about": {
+  "text": [
+   "A breakfast and lunch place at 247 North Ave in Wakefield, with pancakes, omelettes and French toast on the grill from 6 in the morning.",
+   "Lobster rolls are on the specials every day, and the pies, muffins and cookies are homemade."
+  ],
+  "photo": "pancakes"
+ },
+ "notes": {
+  "beats": [
+   "Breakfast all day: Pancakes, omelettes, waffles and French toast.",
+   "Lobster roll: It’s on the specials every day.",
+   "Save room for pie: Homemade, with muffins, cookies and rice pudding too."
+  ],
+  "src": ""
+ }
+}

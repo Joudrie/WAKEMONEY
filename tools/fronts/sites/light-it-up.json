@@ -1,0 +1,63 @@
+{
+ "kind": "electrician",
+ "style": "warm",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Light It Up",
+ "full": "Light It Up LLC",
+ "town": "Wakefield",
+ "state": "MA",
+ "phone": "(339) 227-3443",
+ "colors": {
+  "main": "#2a1c8c",
+  "second": "#ffd434"
+ },
+ "piece": {
+  "use": "bulb",
+  "hint": "Pull the chain"
+ },
+ "home": {
+  "say": "Electricians in Wakefield, for homes and businesses."
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["call", "book", "for-businesses", "our-work", "where-we-work"],
+ "actions": {
+  "quote": { "label": "Free estimate", "short": "Estimate" },
+  "for-businesses": { "label": "For businesses", "icon": "store", "soon": "Lights, fire alarms and data lines, on a page just for them." },
+  "our-work": { "label": "Our work", "icon": "images", "soon": "Photos of your best jobs, with the lights on." },
+  "where-we-work": { "label": "Where we work", "icon": "map", "soon": "Essex, Middlesex and Suffolk, on a map." },
+  "book": { "label": "Book a visit" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Additions & remodels" },
+    { "name": "Panel upgrades" },
+    { "name": "Fixtures & outlets" },
+    { "name": "Commercial jobs" },
+    { "name": "Fire alarms" },
+    { "name": "Phone & data lines" },
+    { "name": "Free estimates", "note": "Credit cards are fine" }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Light It Up is an electrical company in Wakefield. The work goes from a new outlet or light to a panel upgrade, or the wiring for a whole addition.",
+   "Shops and offices can get lights, fire alarms, phone and data lines. Estimates are free, and credit cards are fine."
+  ],
+  "photo": "logo"
+ },
+ "notes": {
+  "beats": [
+   "Adding on?: Wires, outlets and lights for additions and remodels.",
+   "Still on fuses?: A new panel, so the lights don’t blink when the dryer starts.",
+   "Shops & offices: Lights, fire alarms, phone and data lines for your business."
+  ],
+  "src": "The logo is redrawn from your own, and the services came from your listings, just to show you how it could look."
+ }
+}

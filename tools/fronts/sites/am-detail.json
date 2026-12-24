@@ -1,0 +1,77 @@
+{
+ "kind": "body",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "AM Detail",
+ "full": "AM Detail Inc.",
+ "at": "1315 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 231-3343",
+ "hours": {
+  "mon": ["8:30-17:00"],
+  "tue": ["8:30-17:00"],
+  "wed": ["8:30-17:00"],
+  "thu": ["8:30-17:00"],
+  "fri": ["8:30-17:00"],
+  "sat": ["10:00-13:00"],
+  "sun": []
+ },
+ "colors": {
+  "main": "#0c1420",
+  "second": "#ffd54a"
+ },
+ "piece": {
+  "use": "dent",
+  "hint": "Go ahead, dent it"
+ },
+ "home": {
+  "say": "Auto body repair on Main Street in Wakefield, from small dents to big hits.",
+  "photo": "front"
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["photos", "insurance-claim", "book", "is-my-car-ready", "reviews", "directions"],
+ "actions": {
+  "quote": { "label": "Get an estimate", "short": "Estimate" },
+  "insurance-claim": { "label": "Insurance claim", "icon": "shield-check", "soon": "They send the claim number and photos before they come in." },
+  "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "book": { "label": "Book a drop-off" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Dents and dings", "note": "The small stuff too", "guess": 1 },
+    { "name": "Collision damage", "note": "The big hits", "guess": 1 },
+    { "name": "Rust", "note": "Better now than after it spreads", "guess": 1 },
+    { "name": "Bumpers", "note": "Fixed or replaced", "guess": 1 }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "front", "alt": "The shop on Main Street with an old police car out front" },
+  { "file": "dusk", "alt": "The old black and white police car outside at dusk" },
+  { "file": "inside", "alt": "The same car inside the shop" }
+ ],
+ "about": {
+  "text": [
+   "The name says detail, but we’re an auto body shop. We fix dents, collision damage, rust and bumpers.",
+   "Come by 1315 Main Street and let us look at it. We’re here Monday to Friday, and Saturdays from 10 to 1."
+  ],
+  "photo": "dusk"
+ },
+ "notes": {
+  "beats": [
+   "Dents: Door dings, creases and the pole you didn’t see.",
+   "Rust: Better to fix it now than after it spreads.",
+   "Bumpers: Cracked, scraped or hanging off. Fixed or replaced."
+  ],
+  "src": ""
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "kind": "roofer",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Roberto Brothers Roofing",
+ "at": "87 New Salem St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 246-7677",
+ "colors": {
+  "main": "#1f4279",
+  "second": "#ffb62e"
+ },
+ "piece": {
+  "use": "roof",
+  "hint": "Tap the roof"
+ },
+ "home": {
+  "say": "New roofs, leaks, skylights and gutters in Wakefield."
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["call", "before-after", "license-insurance", "pick-your-shingles", "storm-damage", "reviews"],
+ "actions": {
+  "quote": { "label": "Get a quote", "short": "Quote" },
+  "before-after": { "label": "Before & after", "icon": "images", "soon": "Photos of your jobs, before and after." },
+  "license-insurance": { "label": "License & insurance", "icon": "shield-check", "soon": "Your papers, one tap away, for anyone who asks." },
+  "pick-your-shingles": { "label": "Pick your shingles", "icon": "palette", "soon": "They see each color on a house first." },
+  "storm-damage": { "label": "Storm damage", "icon": "cloud-lightning", "soon": "What to take photos of and who to call first." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Whole new roofs" },
+    { "name": "Flat rubber roofs", "note": "Leaks found and fixed" },
+    { "name": "Skylights" },
+    { "name": "Storm damage" },
+    { "name": "Gutters" }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "A roofing company on New Salem Street in Wakefield. We work on shingle roofs and flat rubber ones, from one small leak to the whole roof.",
+   "Got storm damage? Call and tell us what happened."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "New roof: Old shingles off, new ones on, and the yard cleaned up every day.",
+   "Skylights & leaks: Fixed at the source, on shingles or a flat rubber roof.",
+   "Gutters: So the rain runs away from the house, not into it."
+  ],
+  "src": "The list of jobs came from your Google reviews, just to show you how it could look."
+ }
+}

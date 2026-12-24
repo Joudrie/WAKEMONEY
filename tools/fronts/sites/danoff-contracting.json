@@ -1,0 +1,64 @@
+{
+ "kind": "builder",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Danoff Contracting",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(508) 989-8486",
+ "colors": {
+  "main": "#1a6cbf",
+  "second": "#1d2a5e"
+ },
+ "piece": {
+  "use": "house",
+  "hint": "Spin it"
+ },
+ "home": {
+  "say": "Home remodeling in Wakefield. Kitchens, baths, basements, decks and additions."
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["before-after", "book", "how-it-works", "pay-a-bill", "reviews"],
+ "actions": {
+  "quote": { "label": "Get a quote", "short": "Quote" },
+  "before-after": { "label": "Before & after", "icon": "images", "soon": "Photos of your jobs, before and after." },
+  "how-it-works": { "label": "How it works", "icon": "list-ordered", "soon": "From the first call to the last sweep, step by step." },
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "book": { "label": "Book a visit" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Kitchens", "guess": 1 },
+    { "name": "Bathrooms", "guess": 1 },
+    { "name": "Basements", "guess": 1 },
+    { "name": "Additions & decks", "guess": 1 },
+    { "name": "Tile & drywall", "guess": 1 },
+    { "name": "Doors & windows", "guess": 1 },
+    { "name": "Paint", "guess": 1 }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "We remodel homes, from a new bathroom to a whole addition, down to the tile, the drywall and the paint.",
+   "Our slogan is “Endless possibilities.” So start with the project you keep putting off."
+  ],
+  "photo": "sign"
+ },
+ "notes": {
+  "beats": [
+   "Additions and decks: More room inside, or a place to sit outside.",
+   "Kitchens and baths: And the basement, while we’re at it.",
+   "Finishing work: Tile, drywall, paint, doors and windows."
+  ],
+  "src": "The logo came from your own page online, just to show you how it could look."
+ }
+}

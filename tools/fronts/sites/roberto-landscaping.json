@@ -1,0 +1,65 @@
+{
+ "kind": "yard",
+ "style": "warm",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Roberto Landscaping",
+ "at": "30 Summer St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Suite 4",
+ "phone": "(617) 799-3695",
+ "colors": {
+  "main": "#0b3a1e",
+  "second": "#ffd83a"
+ },
+ "piece": {
+  "use": "planet",
+  "hint": "Floor it"
+ },
+ "home": {
+  "say": "Lawn mowing, yard cleanups, bushes and trees in Wakefield."
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["sign-up-for-mowing", "book", "before-after", "pay-a-bill", "reviews"],
+ "actions": {
+  "quote": { "label": "Get a quote", "short": "Quote" },
+  "sign-up-for-mowing": { "label": "Sign up for mowing", "icon": "tractor", "soon": "They pick every week or every other week, and the day to start." },
+  "before-after": { "label": "Before & after", "icon": "images", "soon": "Photos of your jobs, before and after." },
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "book": { "label": "Book a cleanup" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Lawn mowing", "guess": 1 },
+    { "name": "Spring & fall cleanups", "guess": 1 },
+    { "name": "Bushes & hedges", "guess": 1 },
+    { "name": "Tree trimming", "guess": 1 },
+    { "name": "Mulch & flower beds", "guess": 1 },
+    { "name": "New lawns & planting", "guess": 1 },
+    { "name": "Walks & patios", "guess": 1 }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Roberto Landscaping is at 30 Summer St in Wakefield. We cut lawns, rake out leaves, clear wild bushes and trim trees.",
+   "Call and tell us where the yard is and what it needs."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Fresh stripes: The lawn gets cut, and you get your Saturday back.",
+   "Leaves? What leaves?: Spring and fall cleanups. The whole yard, raked out.",
+   "A little off the top: Wild bushes cleared, trees trimmed. The bunny is up to you."
+  ],
+  "src": ""
+ }
+}

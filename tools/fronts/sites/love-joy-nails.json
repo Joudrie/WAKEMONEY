@@ -1,0 +1,86 @@
+{
+ "kind": "nails",
+ "style": "photo",
+ "wants": {
+  "directions": 1,
+  "moving": 1
+ },
+ "name": "Love Joy Nails",
+ "at": "410 Lincoln Ave",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "phone": "(781) 666-3959",
+ "hours": {
+  "mon": ["9:00-19:00"],
+  "tue": ["9:00-19:00"],
+  "wed": ["9:00-19:00"],
+  "thu": ["9:00-19:00"],
+  "fri": ["9:00-19:00"],
+  "sat": ["9:00-19:00"],
+  "sun": []
+ },
+ "colors": {
+  "main": "#a0185a",
+  "second": "#c9b3ea"
+ },
+ "logo": { "file": "logo", "plate": 1 },
+ "piece": {
+  "use": "lacquer",
+  "hint": "Next color"
+ },
+ "home": {
+  "say": "Nails, waxing and eyelash extensions on Lincoln Avenue in Saugus. Walk in or call.",
+  "photo": "fan"
+ },
+ "first": "directions",
+ "second": "call",
+ "do": ["new-colors", "photos", "book", "lashes-waxing", "gift-cards", "reviews"],
+ "actions": {
+  "directions": { "label": "Just walk in", "short": "Directions" },
+  "new-colors": { "label": "New colors", "icon": "palette", "soon": "A new collection comes in, you post it here, and everybody sees it." },
+  "lashes-waxing": { "label": "Lashes & waxing", "icon": "eye", "soon": "What you do, how long it takes and how to get ready." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "book": { "label": "Ask for a time" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Gel polish", "note": "This one is Sangria", "photo": "sangria" },
+    { "name": "Dipping powder", "note": "The Lady in Red colors", "photo": "reds" },
+    { "name": "Hybrid gel", "note": "The Ballerina Collection", "photo": "ballerina" },
+    { "name": "Nail art", "note": "Bows, snowflakes, sparkle", "photo": "bows" },
+    { "name": "Manicures" },
+    { "name": "Pedicures" },
+    { "name": "Waxing" },
+    { "name": "Eyelash extensions" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "fan", "alt": "A fan of red color sticks with the Love Joy Nails card on a white blanket" },
+  { "file": "sangria", "alt": "Long dark wine nails next to a bottle of Sangria gel polish" },
+  { "file": "reds", "alt": "Color sticks from bright red to deep burgundy" },
+  { "file": "ballerina", "alt": "The Ballerina Collection, 24 pinks, nudes and purples" },
+  { "file": "bows", "alt": "Red nails with white bows, silver glitter and stars" },
+  { "file": "snow", "alt": "Bright blue nails with white snowflakes, and the Love Joy Nails card" },
+  { "file": "fall", "alt": "Color sticks in fall colors: brown, wine, orange and green" }
+ ],
+ "about": {
+  "text": [
+   "Love Joy Nails is on Lincoln Avenue in Saugus. Call ahead for a time, or just walk in, Monday to Saturday.",
+   "The LADY IN RED colors come in gel polish and dipping powder, and the Ballerina Collection is a hybrid gel in soft pinks. Ask to see the color sticks."
+  ],
+  "photo": "sign"
+ },
+ "notes": {
+  "beats": [
+   "Lady in Red: A whole fan of reds, in gel polish and dipping powder.",
+   "Nail art: Bows, snowflakes, sparkle. Bring a picture.",
+   "Walk right in: Monday to Saturday, 9 to 7. Or call ahead."
+  ],
+  "src": "The logo is redrawn from your business card and the photos are ones the salon posted on Yelp, just to show you how it could look."
+ }
+}

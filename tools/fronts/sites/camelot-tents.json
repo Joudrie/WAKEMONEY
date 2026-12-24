@@ -1,0 +1,78 @@
+{
+ "kind": "shop",
+ "style": "photo",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Camelot Special Events & Tents",
+ "full": "Camelot Special Events & Tents, Inc.",
+ "at": "23 North Ave",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 246-0101",
+ "colors": {
+  "main": "#4d0410",
+  "second": "#ffd84a"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "castle",
+  "hint": "Raise the flags"
+ },
+ "home": {
+  "say": "Party tents, tables, chairs, stages and dance floors to rent in Wakefield.",
+  "photo": "tent"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["what-size-tent", "linen-colors", "pick-your-chairs", "drop-off-setup", "directions"],
+ "actions": {
+  "book": { "label": "Get a quote", "short": "Quote" },
+  "what-size-tent": { "label": "What size tent?", "icon": "tent", "soon": "They type how many guests and see the tent that fits." },
+  "linen-colors": { "label": "Linen colors", "icon": "palette", "soon": "Every tablecloth and napkin color, so they can pick at home." },
+  "pick-your-chairs": { "label": "Pick your chairs", "icon": "armchair", "soon": "Every chair you rent, each with a photo and the price." },
+  "drop-off-setup": { "label": "Drop-off & setup", "icon": "truck", "soon": "When you bring it, who puts it up and when you come back for it." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "60 inch round table", "note": "Seats 8 to 10", "price": "$15.30", "photo": "gym" },
+    { "name": "Dance floor", "note": "4 by 4 foot wood sections", "price": "Ask", "photo": "floor" },
+    { "name": "Wine glass", "note": "8½ ounce", "price": "$1.35", "photo": "glass" },
+    { "name": "Stage & ramp", "note": "Built in 4 by 4 foot sections", "price": "Ask", "photo": "ramp" },
+    { "name": "Pole & frame tents", "note": "By size, from 10 to 60 feet wide", "price": "Ask" },
+    { "name": "20 x 20 canopy", "note": "You put it up", "price": "$194" },
+    { "name": "White folding chair", "price": "$3.25" },
+    { "name": "Ballroom chair", "note": "Gold, silver or white, with a cushion", "price": "$9.70" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "tent", "alt": "A white pole tent with three high peaks on a green lawn" },
+  { "file": "gym", "alt": "A gym dressed up with blue and white drape, round tables and wood chairs" },
+  { "file": "floor", "alt": "A big wood dance floor shining under the lights" },
+  { "file": "glass", "alt": "Wine, champagne and martini glasses on a blue tablecloth" },
+  { "file": "ramp", "alt": "A black stage with a wheelchair ramp and railings" }
+ ],
+ "book": {
+  "url": "https://www.camelotspecialevents.com/ai/Quick%20Quote.htm"
+ },
+ "about": {
+  "text": [
+   "We rent the tent and what goes in it: tables, chairs, linen, china, glasses, stages, ramps and dance floors.",
+   "It can be dinner for 2 or a crowd of over 50,000. Tell us the date and how many are coming."
+  ],
+  "photo": "gym"
+ },
+ "notes": {
+  "beats": [
+   "The tent goes up: Tall peaks for the lawn, or a frame tent for the driveway, no stakes needed.",
+   "The round table: Linen, china, glasses and gold chairs. A 60 inch round seats 8 to 10.",
+   "The dance floor: Wood floors, stages, ramps and drape. From 2 guests to over 50,000."
+  ],
+  "src": "The logo and photos came from your own website and blog and the prices from your 2026 price list, just to show you how it could look."
+ }
+}

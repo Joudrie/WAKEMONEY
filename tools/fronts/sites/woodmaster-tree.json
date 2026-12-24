@@ -1,0 +1,69 @@
+{
+ "kind": "yard",
+ "type": "tree",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Woodmaster Tree Service",
+ "at": "64 North Ave",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 246-8733",
+ "colors": {
+  "main": "#17100a",
+  "second": "#ff8f1f"
+ },
+ "logo": { "file": "logo", "plate": 1 },
+ "piece": {
+  "use": "tree",
+  "hint": "Shake it"
+ },
+ "home": {
+  "say": "Trees trimmed, taken down and cleaned up, all over Wakefield.",
+  "photo": "logs"
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["call", "where-we-work", "photos", "license-insurance", "reviews"],
+ "actions": {
+  "quote": { "label": "Get a quote", "short": "Quote" },
+  "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." },
+  "license-insurance": { "label": "License & insurance", "icon": "shield-check", "soon": "Your papers, one tap away, for anyone who asks." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Tree removal", "note": "Piece by piece when the spot is tight" },
+    { "name": "Pruning & trimming", "note": "Dead wood and wild branches come off" },
+    { "name": "Stump grinding", "note": "Ground down flat and raked up" },
+    { "name": "Lot clearing" },
+    { "name": "Crane work", "note": "With an operator" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "logs", "alt": "A chainsaw cutting through a pile of fresh logs" },
+  { "file": "tree", "alt": "One of the crew looking up into a big green maple" },
+  { "file": "branch", "alt": "Sawdust flying as a big branch comes off" }
+ ],
+ "about": {
+  "text": [
+   "A tree service on North Ave in Wakefield. We prune trees, take them down, grind the stump and clear whole lots.",
+   "Not sure what your tree needs? Send a photo or give us a call."
+  ],
+  "photo": "logo"
+ },
+ "notes": {
+  "beats": [
+   "Trimmed: The dead wood and the wild branches come off. The tree stays.",
+   "Taken down: Big ones come out piece by piece, by crane when the spot is tight.",
+   "Stump gone: Ground down flat and raked up."
+  ],
+  "src": "The logo is redrawn from your crew shirts and the photos came from your Google page, just to show you how it could look."
+ }
+}

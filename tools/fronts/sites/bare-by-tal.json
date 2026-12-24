@@ -1,0 +1,141 @@
+{
+ "kind": "salon",
+ "type": "spa",
+ "style": "clean",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Bare By Tal",
+ "at": "480 Lincoln Ave",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "spot": "Suite 103",
+ "phone": "(617) 394-8711",
+ "hours": {
+  "mon": ["9:00-15:30"],
+  "wed": ["9:00-15:30"],
+  "tue": ["10:00-13:30"],
+  "thu": ["9:00-15:00"],
+  "fri": ["8:00-19:00"],
+  "sat": [],
+  "sun": ["8:00-19:00"]
+ },
+ "colors": {
+  "main": "#12110f",
+  "second": "#f3b8a2"
+ },
+ "piece": {
+  "use": "peach",
+  "hint": "Wax it"
+ },
+ "home": {
+  "say": "Waxing and dermaplaning on Lincoln Avenue in Saugus, one on one. Open Sundays.",
+  "photo": "wax"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["first-time", "wax-wednesdays", "packages", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book a time", "short": "Book" },
+  "first-time": { "label": "First time?", "icon": "circle-help", "soon": "How long to let it grow, what happens and how long it takes." },
+  "wax-wednesdays": { "label": "Wax Wednesdays", "icon": "star", "soon": "This week’s Wednesday price, right up front." },
+  "packages": { "label": "Packages", "icon": "package", "soon": "Three or seven at once. They pay here and book as they go." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "They pick $50, $75, $100, $200 or any amount and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "heart", "soon": "What your clients say, on your own page." }
+ },
+ "list": [
+  {
+   "name": "Wax Wednesdays",
+   "note": "Wednesdays only",
+   "items": [
+    { "name": "Brazilian", "note": "15 minutes", "price": "$60" },
+    { "name": "Brazilian and vajacial", "note": "45 minutes", "price": "$110" }
+   ]
+  },
+  {
+   "name": "Face",
+   "items": [
+    { "name": "Brows", "note": "Wax, trim and tweeze, 15 minutes", "price": "$25" },
+    { "name": "Upper lip", "note": "5 minutes", "price": "$10" },
+    { "name": "Chin", "note": "10 minutes", "price": "$10" },
+    { "name": "Brows, lip and chin", "note": "20 minutes", "price": "$38" },
+    { "name": "Full face", "note": "30 minutes", "price": "$60" },
+    { "name": "Full face and underarms", "note": "25 minutes", "price": "$75" },
+    { "name": "Dermaplaning", "note": "Peach fuzz, gone. 60 minutes", "price": "$100" }
+   ]
+  },
+  {
+   "name": "Arms & legs",
+   "items": [
+    { "name": "Underarms", "note": "10 minutes", "price": "$25" },
+    { "name": "Half arm", "note": "15 minutes", "price": "$45" },
+    { "name": "Full arm", "note": "20 minutes", "price": "$55" },
+    { "name": "Half leg", "note": "30 minutes", "price": "$70" },
+    { "name": "Full leg", "note": "40 minutes", "price": "$120" }
+   ]
+  },
+  {
+   "name": "Body",
+   "note": "Men are welcome for chest and back",
+   "items": [
+    { "name": "Shoulders", "note": "15 minutes", "price": "$25" },
+    { "name": "Half back", "note": "15 minutes", "price": "$42" },
+    { "name": "Full back", "note": "20 minutes", "price": "$75" },
+    { "name": "Chest", "note": "15 minutes", "price": "$45" },
+    { "name": "Chest and upper back", "note": "20 minutes", "price": "$78" },
+    { "name": "Stomach", "note": "15 minutes", "price": "$45" },
+    { "name": "Full body", "note": "90 minutes, $50 deposit", "price": "$310" }
+   ]
+  },
+  {
+   "name": "Bikini & Brazilian",
+   "items": [
+    { "name": "Bikini line", "note": "10 minutes", "price": "$50" },
+    { "name": "Bikini full", "note": "Women only, 15 minutes", "price": "$65" },
+    { "name": "Brazilian, first visit", "note": "15 minutes", "price": "$63" },
+    { "name": "Brazilian", "note": "20 minutes", "price": "$70" },
+    { "name": "Brazilian and underarms", "note": "20 minutes", "price": "$85" },
+    { "name": "Brazilian with a mask", "note": "30 minutes", "price": "$88" },
+    { "name": "Vajacial", "note": "60 minutes", "price": "$120" }
+   ]
+  },
+  {
+   "name": "Packages & gifts",
+   "items": [
+    { "name": "Three Brazilians", "note": "Saves $15", "price": "$195" },
+    { "name": "Seven Brazilians", "note": "Pay for six, the seventh is on Talia", "price": "$420" },
+    { "name": "Gift cards", "note": "$50, $75, $100, $200", "price": "Any amount" }
+   ]
+  }
+ ],
+ "listAsOf": "Hard wax only. The times are about how long you’ll be here.",
+ "photos": [
+  { "file": "wax", "alt": "A glossy twist of sky-blue wax on a stick, held up by copper glitter nails" },
+  { "file": "face", "alt": "Drawing of a face with the brows, upper lip, chin and sideburns marked" },
+  { "file": "brows", "alt": "Drawings of an eyebrow, lip and chin wax" },
+  { "file": "dermaplane", "alt": "Drawing of a dermaplaning treatment" },
+  { "file": "underarm", "alt": "Drawing of an underarm wax" },
+  { "file": "arm", "alt": "Drawing of a full arm wax" },
+  { "file": "legs", "alt": "Drawing of a leg wax" }
+ ],
+ "book": {
+  "url": "https://barebytal.glossgenius.com/book"
+ },
+ "about": {
+  "text": [
+   "Talia is the owner, the esthetician and the only hands behind every service. It’s a small, woman-owned studio: clean, cozy and judgment-free.",
+   "It’s hard wax only, hypoallergenic, vegan friendly and cruelty free. New to it? Let the hair grow 3 to 4 weeks first."
+  ],
+  "photo": "wednesdays"
+ },
+ "notes": {
+  "beats": [
+   "Wax Wednesdays: A lower price in the middle of the week. Wednesdays only.",
+   "Only Talia: One person, one client at a time.",
+   "Open Sundays: Fridays and Sundays, 8 to 7."
+  ],
+  "src": "The photo, the drawings and the prices came from your own booking page, just to show you how it could look."
+ }
+}

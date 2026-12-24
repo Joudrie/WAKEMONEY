@@ -1,0 +1,159 @@
+{
+ "kind": "restaurant",
+ "type": "pizza",
+ "style": "bold",
+ "wants": {
+  "order": 1,
+  "moving": 1
+ },
+ "name": "Wakefield House of Pizza",
+ "at": "43 Tuttle St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-5580",
+ "hours": {
+  "tue": ["11:00-20:00"],
+  "wed": ["11:00-20:00"],
+  "thu": ["11:00-20:00"],
+  "fri": ["11:00-20:00"],
+  "sat": ["11:00-20:00"],
+  "sun": ["11:00-20:00"],
+  "mon": []
+ },
+ "colors": {
+  "main": "#d8191f",
+  "second": "#ffcf5a"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "pizza",
+  "hint": "Tap to toss"
+ },
+ "home": {
+  "say": "Pizza and subs on Tuttle Street in Wakefield since 1971."
+ },
+ "first": "order",
+ "second": "call",
+ "do": ["the-usual", "doordash", "deals", "party-orders", "gift-cards", "directions"],
+ "actions": {
+  "order": { "label": "Order online", "short": "Order" },
+  "the-usual": { "label": "The usual", "icon": "repeat", "soon": "Regulars order the same thing again in two taps." },
+  "doordash": { "label": "DoorDash", "icon": "bike", "soon": "One tap to your DoorDash page." },
+  "deals": { "label": "Deals", "icon": "tag", "soon": "Tonight’s deal, right up front." },
+  "party-orders": { "label": "Party orders", "icon": "party-popper", "soon": "Ten large pies for Saturday, without a phone call." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
+ },
+ "list": [
+  {
+   "name": "Pizza",
+   "cols": ["Small", "Large"],
+   "items": [
+    { "name": "Cheese", "price": ["$10", "$18"] },
+    { "name": "Hawaiian", "note": "Ham and pineapple", "price": ["$18.25", "$27.99"] },
+    { "name": "Special", "note": "Onion, pepper, mushroom, sausage, bacon, pepperoni, hamburg", "price": ["$22.50", "$32.50"] },
+    { "name": "Meat Lovers", "note": "Hamburg, pepperoni, sausage, bacon", "price": ["$19.99", "$30.50"] },
+    { "name": "Veggie", "note": "Onion, pepper, mushroom, tomato, broccoli", "price": ["$19.99", "$30.50"] },
+    { "name": "Steak", "note": "Shaved ribeye", "price": ["$19.99", "$30.50"] },
+    { "name": "Buffalo chicken", "price": ["$19.99", "$30.50"] },
+    { "name": "BBQ chicken", "price": ["$19.99", "$30.50"] },
+    { "name": "Grilled chicken", "price": ["$19.99", "$30.50"] },
+    { "name": "Chicken finger", "price": ["$19.99", "$30.50"] }
+   ]
+  },
+  {
+   "name": "Subs",
+   "cols": ["Small", "Large"],
+   "items": [
+    { "name": "Cheesesteak", "note": "Shaved ribeye", "price": ["$14.50", "$17.50"] },
+    { "name": "Steak bomb", "note": "Ribeye, onion, pepper, mushroom, salami, American", "price": ["$16.50", "$19"] },
+    { "name": "Chicken bomb", "price": ["$16.50", "$19"] },
+    { "name": "Italian", "price": ["$13.50", "$15.50"] },
+    { "name": "Meatball", "price": ["$13.50", "$15.50"] },
+    { "name": "Eggplant parm", "price": ["$13.50", "$15.50"] },
+    { "name": "Veal cutlet parm", "price": ["$13.50", "$15.50"] },
+    { "name": "Tuna", "price": ["$13.50", "$15.50"] },
+    { "name": "Turkey", "price": ["$13.50", "$15.50"] },
+    { "name": "Ham", "price": ["$13.50", "$15.50"] },
+    { "name": "Genoa salami", "price": ["$13.50", "$15.50"] },
+    { "name": "Sausage", "price": ["$14.50", "$17.50"] },
+    { "name": "Hamburger", "price": ["$14.50", "$17.50"] },
+    { "name": "Roast beef", "price": ["$14.50", "$17.50"] },
+    { "name": "BLT", "price": ["$14.50", "$17.50"] },
+    { "name": "Chicken cutlet", "price": ["$14.50", "$17.50"] },
+    { "name": "Chicken finger", "price": ["$14.50", "$17.50"] },
+    { "name": "Chicken kabob", "note": "Lettuce, tomato, feta, Greek dressing", "price": ["$14.50", "$17.50"] },
+    { "name": "Buffalo finger", "price": ["$15", "$18.25"] }
+   ]
+  },
+  {
+   "name": "Calzones",
+   "items": [
+    { "name": "Cheese", "price": "$18" },
+    { "name": "Pepperoni", "price": "$23.50" },
+    { "name": "Meatball", "price": "$23.50" },
+    { "name": "Buffalo chicken", "price": "$23.50" },
+    { "name": "Chicken parm", "price": "$23.50" },
+    { "name": "Vegetarian", "price": "$24.50" },
+    { "name": "Meat Lovers", "price": "$24.50" },
+    { "name": "Steak and cheese", "price": "$24.50" },
+    { "name": "Chicken, broccoli and cheese", "price": "$25.50" }
+   ]
+  },
+  {
+   "name": "Dinners",
+   "items": [
+    { "name": "Chicken fingers or wings", "note": "Fries and onion rings", "price": "$18.99" },
+    { "name": "Buffalo fingers or wings", "note": "Fries and onion rings", "price": "$19.75" },
+    { "name": "Cheeseburger", "note": "With fries", "price": "$14.50" },
+    { "name": "Bacon cheeseburger", "note": "With fries", "price": "$18.25" },
+    { "name": "Chicken cutlet on a bulky roll", "note": "With fries", "price": "$14.50" }
+   ]
+  },
+  {
+   "name": "Spaghetti",
+   "note": "With bread and butter",
+   "items": [
+    { "name": "Meat sauce", "price": "$12.75" },
+    { "name": "Meatballs, sausage or eggplant", "price": "$16.25" },
+    { "name": "Veal or chicken cutlet", "price": "$16.25" },
+    { "name": "Any of those, parm style", "price": "$20.50" }
+   ]
+  },
+  {
+   "name": "Salads",
+   "items": [
+    { "name": "Garden", "price": "$10.75" },
+    { "name": "Greek", "price": "$13.50" },
+    { "name": "Meat, tuna, Buffalo chicken or chicken kabob", "price": "$19.75" }
+   ]
+  },
+  {
+   "name": "Sides",
+   "items": [
+    { "name": "Fries", "price": "$7.50" },
+    { "name": "Onion rings", "price": "$7.50" },
+    { "name": "Mozzarella sticks", "note": "Ten", "price": "$12.50" },
+    { "name": "Chicken fingers", "note": "Seven", "price": "$17.50" },
+    { "name": "Wings", "note": "Ten", "price": "$17.50" },
+    { "name": "Buffalo fingers or wings", "price": "$18" }
+   ]
+  }
+ ],
+ "listAsOf": "These are the delivery app prices, the newest ones online. Call for the shop’s own.",
+ "about": {
+  "text": [
+   "A family place at 43 Tuttle St in Wakefield. The pizza dough is made here every day.",
+   "There are 19 kinds of subs too, with calzones, spaghetti dinners and salads. Try your sub toasted."
+  ],
+  "photo": "logo"
+ },
+ "notes": {
+  "beats": [
+   "Fresh dough: We make our own here every day.",
+   "Two sizes: A small is 10 inches. A large is 16.",
+   "Since 1971: Family owned for more than 50 years."
+  ],
+  "src": "The logo came from your printed menu and the prices from a delivery app, just to show you how it could look."
+ }
+}

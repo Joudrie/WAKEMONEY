@@ -1,0 +1,71 @@
+{
+ "kind": "pets",
+ "type": "boarding",
+ "style": "warm",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "The Cat’s Pajamas Inn",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 587-1298",
+ "hoursNote": "Drop off & pickup: by appointment.",
+ "colors": {
+  "main": "#4d0a5c",
+  "second": "#ffcb3d"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "pajamas",
+  "hint": "Say hi"
+ },
+ "home": {
+  "say": "Boarding for cats, and only cats, right here in Wakefield.",
+  "photo": "room"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["come-take-a-look", "first-stay-form", "daily-photo", "the-rooms", "what-to-pack", "reviews"],
+ "actions": {
+  "book": { "label": "Book a stay", "short": "Book" },
+  "come-take-a-look": { "label": "Come take a look", "icon": "paw-print", "soon": "They pick a time to see the place before the first stay." },
+  "first-stay-form": { "label": "First stay form", "icon": "cat", "soon": "Vet, food, and what makes them hide." },
+  "daily-photo": { "label": "Daily photo", "icon": "camera", "soon": "A picture sent home every day." },
+  "the-rooms": { "label": "The rooms", "icon": "images", "soon": "Photos of every spot they’ll sleep and play in." },
+  "what-to-pack": { "label": "What to pack", "icon": "package", "soon": "Food, a favorite toy and the shot records." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "First cat", "note": "A day", "price": "$35" },
+    { "name": "Each extra cat", "note": "A day", "price": "$33" },
+    { "name": "Longer stays", "note": "Ask about the discount" },
+    { "name": "Every stay comes with", "note": "A tall kennel, clean litter, fresh water, catnip and play time" },
+    { "name": "To book", "note": "Two days’ deposit. Cash or check, no credit cards" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "room", "alt": "The cat room, with a climbing tree, a fish tank and tall wooden kennels" },
+  { "file": "nap", "alt": "Rosie, a gray tabby with white paws, asleep on a quilt" }
+ ],
+ "about": {
+  "text": [
+   "No dogs, just cats. They stay in tall wooden kennels with shelves to climb on, in a room with a stove, a fish tank and a climbing tree.",
+   "Soft music plays all night, and there’s someone here around the clock. The windows look out on a yard full of birds."
+  ],
+  "photo": "full"
+ },
+ "notes": {
+  "beats": [
+   "Check in: Bring their own food and a favorite toy, so it feels like home.",
+   "Lights out: Soft music plays all night, and there’s someone here around the clock.",
+   "Bird TV: Windows on a yard full of birds, and time to play every day."
+  ],
+  "src": "The logo, photos and prices came from your own website, just to show you how it could look."
+ }
+}

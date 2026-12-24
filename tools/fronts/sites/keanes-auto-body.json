@@ -1,0 +1,82 @@
+{
+ "kind": "body",
+ "style": "photo",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Keane’s Auto Body",
+ "at": "93 Bedford Rd",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "spot": "The brick shop with the maroon awning",
+ "phone": "(781) 933-1122",
+ "hours": {
+  "mon": ["8:00-17:00"],
+  "tue": ["8:00-17:00"],
+  "wed": ["8:00-17:00"],
+  "thu": ["8:00-17:00"],
+  "fri": ["8:00-17:00"],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#6d1d2a",
+  "second": "#f2b04c"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "car",
+  "hint": "Tap the dent"
+ },
+ "home": {
+  "say": "Collision repair, custom paint and classic cars on Bedford Road in Woburn.",
+  "photo": "store"
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["insurance-claim", "need-a-tow", "rental-car", "is-my-car-ready", "classics-custom-paint", "directions"],
+ "actions": {
+  "quote": { "label": "Free estimate", "short": "Estimate" },
+  "insurance-claim": { "label": "Insurance claim", "icon": "shield-check", "soon": "They send the claim number and photos before they come in." },
+  "need-a-tow": { "label": "Need a tow?", "icon": "truck", "soon": "They send where the car is. You send the truck." },
+  "rental-car": { "label": "Rental car", "icon": "key", "soon": "They ask for one for the days theirs is in the shop." },
+  "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
+  "classics-custom-paint": { "label": "Classics & custom paint", "icon": "palette", "soon": "A page for the old ones and the wild ones, with photos." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Collision repair", "note": "Foreign and domestic, any insurance company" },
+    { "name": "Paintless dent removal" },
+    { "name": "Frame straightening", "note": "On laser frame machines" },
+    { "name": "Custom paint", "note": "In our own down-draft booth" },
+    { "name": "Antiques & classics" },
+    { "name": "Glass replacement" },
+    { "name": "Rim repair" },
+    { "name": "Tow service" },
+    { "name": "Pick-up & drop-off", "note": "If you can’t get to the shop" },
+    { "name": "Rentals", "note": "While we have your car" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "store", "alt": "The brick shop on Bedford Road with its maroon and cream awning" }
+ ],
+ "about": {
+  "text": [
+   "A family-owned body shop at 93 Bedford Rd, in business for over 35 years. We fix every make and model, from antiques to the newest car on the road.",
+   "We work with all insurance companies. Our staff is ASE and I-CAR certified, and the work comes with a lifetime warranty."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Dents out: From a parking lot ding to a bent frame, set straight on laser frame machines.",
+   "Paint on: Sprayed in our own booth with water-based paint.",
+   "Old cars too: Antiques and classics, and custom paint if you want flames."
+  ],
+  "src": "The logo is traced from your own front door, and the photo and the services came from your own website, just to show you how it could look."
+ }
+}

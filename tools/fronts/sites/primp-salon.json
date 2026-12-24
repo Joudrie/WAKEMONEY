@@ -1,0 +1,116 @@
+{
+ "kind": "salon",
+ "style": "clean",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Primp Salon",
+ "full": "Primp Salon & Co",
+ "at": "1188 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "By appointment. Park on the street or in the church lot across from us.",
+ "phone": "(781) 224-1188",
+ "colors": {
+  "main": "#16110f",
+  "second": "#ffcf5c"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "on": 1,
+  "use": "dryer",
+  "hint": "Tap for more wind"
+ },
+ "home": {
+  "say": "Cuts, color and wedding hair on Main Street in Wakefield.",
+  "photo": "room"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["weddings-prom", "photos", "meet-the-stylists", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book online", "short": "Book" },
+  "weddings-prom": { "label": "Weddings & prom", "icon": "heart", "soon": "They send the date and how many people need hair." },
+  "meet-the-stylists": { "label": "Meet the stylists", "icon": "users", "soon": "A photo and a few words about each person." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "Cuts",
+   "items": [
+    { "name": "Cut, wash and blowdry", "price": "$55" },
+    { "name": "Wash and blowdry", "price": "$40" },
+    { "name": "Clipper cut", "price": "$40+" },
+    { "name": "Kids, 12 and under", "price": "$40" },
+    { "name": "Bang trim", "price": "$15" }
+   ]
+  },
+  {
+   "name": "Color",
+   "items": [
+    { "name": "Consultation", "price": "Free" },
+    { "name": "Root color", "price": "$75" },
+    { "name": "Root color and blowdry", "price": "$100" },
+    { "name": "Root color, cut and blowdry", "price": "$135" },
+    { "name": "Gloss and blowdry", "price": "$95" },
+    { "name": "9 minute color", "note": "Color only", "price": "$85" }
+   ]
+  },
+  {
+   "name": "Highlights",
+   "items": [
+    { "name": "Full highlights, with a cut", "price": "$185" },
+    { "name": "Partial highlights, with a cut", "price": "$155" },
+    { "name": "Mini highlights, with a cut", "price": "$135" },
+    { "name": "Balayage", "note": "Cut and blowdry not included", "price": "$165" },
+    { "name": "Mermaid colors", "note": "The price depends on the look" }
+   ]
+  },
+  {
+   "name": "Big days",
+   "items": [
+    { "name": "Updo", "price": "$65" },
+    { "name": "Prom hair and makeup", "price": "$125" },
+    { "name": "Bridal trial", "price": "$150" },
+    { "name": "Bridal updo", "price": "$150" },
+    { "name": "Makeup", "price": "$60" }
+   ]
+  },
+  {
+   "name": "Extras",
+   "items": [
+    { "name": "New extensions", "note": "The price depends on your hair", "price": "$200+" },
+    { "name": "Express keratin", "price": "$145" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "room", "alt": "Inside the salon, with the chairs on one side and the shelves on the other" },
+  { "file": "honey", "alt": "Long honey blonde waves" },
+  { "file": "cherry", "alt": "A cherry red bob" },
+  { "file": "layers", "alt": "Long dark layers" },
+  { "file": "bride", "alt": "A bridal braid with crystals" },
+  { "file": "lights", "alt": "Brunette hair with soft highlights" }
+ ],
+ "book": {
+  "url": "https://www.vagaro.com/primp70"
+ },
+ "about": {
+  "text": [
+   "A hair salon at 1188 Main St in Wakefield, by appointment. A color consultation is free.",
+   "For weddings and proms we do the hair and the makeup. Brides start with a trial."
+  ],
+  "photo": "honey"
+ },
+ "notes": {
+  "beats": [
+   "Blowout: A wash and blowdry is $40.",
+   "Balayage: It’s $165. Roots only, $75.",
+   "Big day: Prom hair and makeup is $125. Brides start with a trial."
+  ],
+  "src": ""
+ }
+}

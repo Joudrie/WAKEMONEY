@@ -1,0 +1,63 @@
+{
+ "kind": "garage",
+ "style": "classic",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "John’s Foreign Car",
+ "full": "John’s Foreign Car Service",
+ "at": "31 New Salem St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Open Monday to Friday. Call first.",
+ "phone": "(781) 246-0959",
+ "colors": {
+  "main": "#0b1c4d",
+  "second": "#ffd766"
+ },
+ "piece": {
+  "use": "engine",
+  "hint": "Tap to rev it"
+ },
+ "home": {
+  "say": "Mercedes-Benz and BMW repair in Wakefield. A family shop since 1963."
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["quote", "is-my-car-ready", "classics", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book a repair", "short": "Book" },
+  "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
+  "classics": { "label": "Classics", "icon": "key", "soon": "A page for the old ones you look after." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "quote": { "label": "Get a quote" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Mercedes-Benz", "note": "New ones and classics" },
+    { "name": "BMW", "note": "New ones and classics" },
+    { "name": "Volkswagen" },
+    { "name": "Audi" },
+    { "name": "Something else?", "note": "Call and ask" }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "We’ve been fixing foreign cars on New Salem Street since 1963, and it’s still the same family.",
+   "We work on Mercedes-Benz and BMW, new ones and classics, and on Volkswagen and Audi too. We’re open Monday to Friday, and it’s best to call before you come by."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "New ones: Mercedes-Benz, BMW, Volkswagen and Audi.",
+   "Classics: We look after the old ones too.",
+   "Same family: On New Salem Street for more than 60 years."
+  ],
+  "src": ""
+ }
+}

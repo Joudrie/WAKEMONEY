@@ -1,0 +1,78 @@
+{
+ "kind": "salon",
+ "style": "bold",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Salon 941",
+ "at": "941 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "In Greenwood",
+ "phone": "(781) 224-2468",
+ "hours": {
+  "sun": [],
+  "mon": []
+ },
+ "hoursNote": "Tuesday, Thursday: open until 7. Wednesday, Friday, Saturday: call for hours.",
+ "colors": {
+  "main": "#1c1420",
+  "second": "#ffe9b0"
+ },
+ "piece": {
+  "use": "numbers",
+  "hint": "Tap for a new color"
+ },
+ "home": {
+  "say": "Cuts, color and updos in Greenwood, Wakefield.",
+  "photo": "bob"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["prices", "photos", "meet-the-stylists", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book on Vagaro", "short": "Book" },
+  "meet-the-stylists": { "label": "Meet the stylists", "icon": "users", "soon": "A photo and a few words about each person." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Cuts" },
+    { "name": "Color and highlights", "photo": "blonde" },
+    { "name": "Corrective color", "note": "When the last one went wrong" },
+    { "name": "Updos and styling", "note": "Weddings, proms, any night out", "photo": "updo" },
+    { "name": "Perms" },
+    { "name": "Keratin treatments" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "bob", "alt": "A layered auburn bob, done at the salon" },
+  { "file": "blonde", "alt": "A curled ponytail with blonde ends" },
+  { "file": "updo", "alt": "A soft curled updo" },
+  { "file": "violet", "alt": "Long, dark violet hair from behind" }
+ ],
+ "book": {
+  "url": "https://www.vagaro.com/salon941"
+ },
+ "about": {
+  "text": [
+   "The name is the address: 941 Main St, in the Greenwood part of Wakefield.",
+   "We’re open until 7 on Tuesdays and Thursdays, so you can come in after work. Book any time on Vagaro, or call the salon."
+  ],
+  "photo": "blonde"
+ },
+ "notes": {
+  "beats": [
+   "Cuts: A trim or a whole new shape.",
+   "Color: Highlights, one color, or fixing the last one that went wrong.",
+   "Big nights: Updos for weddings, proms and any night out."
+  ],
+  "src": ""
+ }
+}

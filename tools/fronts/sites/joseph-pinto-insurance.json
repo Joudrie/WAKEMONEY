@@ -1,0 +1,64 @@
+{
+ "kind": "accountant",
+ "type": "insurance",
+ "style": "classic",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Joseph Pinto Insurance",
+ "full": "Joseph Pinto Insurance Agency",
+ "at": "7 Lincoln St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Suite 204",
+ "phone": "(781) 224-0503",
+ "colors": {
+  "main": "#1b75bc",
+  "second": "#f3e9d2"
+ },
+ "piece": {
+  "use": "umbrella",
+  "hint": "Spin it dry"
+ },
+ "home": {
+  "say": "Car, home and business insurance on Lincoln Street in Wakefield."
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["file-a-claim", "id-cards", "pay-a-bill", "change-my-policy", "meet-the-team", "directions"],
+ "actions": {
+  "quote": { "label": "Get a quote", "short": "Quote" },
+  "file-a-claim": { "label": "File a claim", "icon": "shield-check", "soon": "The right number for each company, day or night." },
+  "id-cards": { "label": "ID cards", "icon": "id-card", "soon": "They ask for a new card without calling." },
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "change-my-policy": { "label": "Change my policy", "icon": "repeat", "soon": "New car, new driver or new address." },
+  "meet-the-team": { "label": "Meet the team", "icon": "users", "soon": "A photo and a few words about each person." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Your policy now", "note": "So you can compare the two side by side", "guess": 1 },
+    { "name": "The car", "note": "Year, model and the VIN on the dash", "guess": 1 },
+    { "name": "The drivers", "note": "License numbers for everyone in the house", "guess": 1 },
+    { "name": "The house", "note": "The address, and how old the roof is", "guess": 1 }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "An insurance agency at 7 Lincoln St, Suite 204, just off Main Street in Wakefield.",
+   "Have your policy handy when you ask for a quote. That way you can compare the two side by side."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Your car: Auto insurance. Ask us for a quote.",
+   "Your home: Home insurance, from the roof down.",
+   "Your business: Run a shop? Ask for a quote on that too."
+  ],
+  "src": ""
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "kind": "garage",
+ "style": "photo",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Eurosport Performance",
+ "at": "414 Lowell St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(339) 219-6393",
+ "hours": {
+  "mon": ["8:00-17:00"],
+  "tue": ["8:00-17:00"],
+  "wed": ["8:00-17:00"],
+  "thu": ["8:00-17:00"],
+  "fri": ["8:00-17:00"],
+  "sun": []
+ },
+ "hoursNote": "Saturday: call first.",
+ "colors": {
+  "main": "#f04a3c",
+  "second": "#ffd60a"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "shifter",
+  "hint": "Tap to shift"
+ },
+ "home": {
+  "say": "European car repair and performance work on Lowell Street in Wakefield.",
+  "photo": "ferrari"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["quote", "warning-light-on", "photos", "is-my-car-ready", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book a repair", "short": "Book" },
+  "warning-light-on": { "label": "Warning light on?", "icon": "triangle-alert", "soon": "They tell you the car and which light, before they drive in." },
+  "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "quote": { "label": "Get a quote" }
+ },
+ "list": [
+  {
+   "name": "Keep it running",
+   "items": [
+    { "name": "Oil changes", "note": "Any make" },
+    { "name": "Brakes and ABS" },
+    { "name": "Tune-ups and emissions" },
+    { "name": "Belts and hoses" },
+    { "name": "Air conditioning" }
+   ]
+  },
+  {
+   "name": "Fix it",
+   "items": [
+    { "name": "Check engine light" },
+    { "name": "Electrical", "note": "Battery, starter, alternator" },
+    { "name": "Clutch and transmission" },
+    { "name": "Steering and suspension" },
+    { "name": "Engine repair and rebuilds" }
+   ]
+  },
+  {
+   "name": "Make it faster",
+   "items": [
+    { "name": "Turbo installs" },
+    { "name": "Exhaust work" },
+    { "name": "Track prep and setup" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "ferrari", "alt": "A red Ferrari in the shop, with a black Porsche behind it" },
+  { "file": "gt3", "alt": "A dark blue Porsche 911 GT3 in the shop" },
+  { "file": "turbo", "alt": "A silver Porsche 911 Turbo by the lift" },
+  { "file": "audi", "alt": "A gray Audi with its hood up" },
+  { "file": "engine", "alt": "A blue turbo engine being built" },
+  { "file": "carrera", "alt": "A black Porsche Carrera S from behind" },
+  { "file": "yellow", "alt": "A yellow Porsche GT3 under the shop’s banner" },
+  { "file": "bmw", "alt": "A BMW M steering wheel" }
+ ],
+ "about": {
+  "text": [
+   "Porsches, Ferraris, Audis and BMWs come through the shop at 414 Lowell St in Wakefield, and we do oil changes and brakes on any make.",
+   "We also rebuild engines, install turbos and get cars ready for the track."
+  ],
+  "photo": "gt3"
+ },
+ "notes": {
+  "beats": [
+   "Upkeep: Oil changes, brakes and tune-ups.",
+   "Big repairs: Engine rebuilds, clutches and transmissions.",
+   "More power: Turbos, exhaust and track prep."
+  ],
+  "src": ""
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "kind": "plumber",
+ "type": "heating",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Unified Mechanical",
+ "full": "Unified Mechanical Inc.",
+ "at": "6 Greenwood St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 224-4312",
+ "hours": {
+  "mon": ["9:00-18:00"],
+  "tue": ["9:00-18:00"],
+  "wed": ["9:00-18:00"],
+  "thu": ["9:00-18:00"],
+  "fri": ["9:00-18:00"],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#0a2340",
+  "second": "#ff9440"
+ },
+ "piece": {
+  "use": "dial",
+  "hint": "Turn it up"
+ },
+ "home": {
+  "say": "Heating, cooling and plumbing in Wakefield. In business since 1996."
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["call", "book", "pay-a-bill", "where-we-work", "reviews"],
+ "actions": {
+  "quote": { "label": "Get a quote", "short": "Quote" },
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "book": { "label": "Book a tune-up" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Heating repair", "note": "No heat, or not enough of it", "guess": 1 },
+    { "name": "New heating systems", "note": "When the old one is done", "guess": 1 },
+    { "name": "Air conditioning", "note": "Repairs and new systems", "guess": 1 },
+    { "name": "Plumbing", "note": "Leaks, pipes and fixtures", "guess": 1 },
+    { "name": "Water heaters", "note": "Fixed or replaced", "guess": 1 }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Unified Mechanical is a heating, cooling and plumbing company at 6 Greenwood St in Wakefield. We started in 1996.",
+   "The furnace, the air conditioner, the water heater and the pipes all go to one number. We’re open Monday to Friday, 9 to 6."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Too cold?: We fix the heat you have, or put in a new system.",
+   "Too hot?: Air conditioning, before the next heat wave shows up.",
+   "Too wet?: Leaks, pipes and water heaters."
+  ],
+  "src": ""
+ }
+}

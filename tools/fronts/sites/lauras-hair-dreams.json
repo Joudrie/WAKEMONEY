@@ -1,0 +1,116 @@
+{
+ "kind": "salon",
+ "style": "photo",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Laura’s Hair Dreams",
+ "at": "64 Albion St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Upstairs, door 6",
+ "phone": "(253) 951-0231",
+ "hours": {
+  "tue": ["10:30-21:00"],
+  "wed": ["10:00-20:00"],
+  "thu": ["11:00-20:00"],
+  "fri": ["10:00-17:00"],
+  "sat": ["9:00-17:00"]
+ },
+ "hoursNote": "Sunday, Monday: ask first.",
+ "colors": {
+  "main": "#3a0a3a",
+  "second": "#ffc09a"
+ },
+ "logo": { "file": "logo", "plate": 1 },
+ "piece": {
+  "on": 1,
+  "use": "braid",
+  "hint": "Tap for a color"
+ },
+ "home": {
+  "say": "Color, cuts and extensions, upstairs on Albion Street in Wakefield.",
+  "photo": "blue"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["free-consultation", "text", "photos", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book online", "short": "Book" },
+  "free-consultation": { "label": "Free consultation", "icon": "sparkles", "soon": "They send a photo of their hair and the color they want." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "Color",
+   "items": [
+    { "name": "Fantasy color", "note": "Free consultation first" },
+    { "name": "Color correction", "note": "Free consultation first" },
+    { "name": "Balayage" },
+    { "name": "Highlights", "note": "Full or partial" },
+    { "name": "One color, root tap, toner" }
+   ]
+  },
+  {
+   "name": "Smoothing",
+   "items": [
+    { "name": "Brazilian blowout" },
+    { "name": "Express keratin", "note": "Lasts up to four months" },
+    { "name": "Split end treatment", "note": "Lasts four to six weeks" }
+   ]
+  },
+  {
+   "name": "Cuts",
+   "items": [
+    { "name": "Women, men and kids" },
+    { "name": "Updos and blow-drys" }
+   ]
+  },
+  {
+   "name": "Extensions",
+   "items": [
+    { "name": "Tape-ins" },
+    { "name": "Beaded rows" },
+    { "name": "Move-ups and removal" }
+   ]
+  },
+  {
+   "name": "Makeup and brows",
+   "items": [
+    { "name": "Makeup", "note": "Weddings too" },
+    { "name": "Brow and lip wax" },
+    { "name": "Henna brows" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "blue", "alt": "Long royal blue waves, done by Laura" },
+  { "file": "fire", "alt": "Red and orange waves" },
+  { "file": "rainbow", "alt": "A braid over hidden rainbow color" },
+  { "file": "green", "alt": "Emerald green hair" },
+  { "file": "blonde", "alt": "Long blonde waves" },
+  { "file": "caramel", "alt": "Dark hair with caramel highlights" },
+  { "file": "copper", "alt": "A copper bob" }
+ ],
+ "book": {
+  "url": "https://mysite.vagaro.com/laurashairdreams/book-now"
+ },
+ "about": {
+  "text": [
+   "Want blue, green or fire red? Fantasy color starts with a free consultation, and so does fixing a color that went wrong.",
+   "Laura is upstairs at 64 Albion St, door 6, and open until 9 on Tuesdays."
+  ],
+  "photo": "fire"
+ },
+ "notes": {
+  "beats": [
+   "Fantasy color: Blue, emerald, fire red. It starts with a free consultation.",
+   "Smooth it out: Brazilian blowouts, and keratin that lasts up to four months.",
+   "Go longer: Tape-in and beaded row extensions."
+  ],
+  "src": ""
+ }
+}

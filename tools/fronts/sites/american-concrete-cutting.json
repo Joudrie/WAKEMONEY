@@ -1,0 +1,63 @@
+{
+ "kind": "builder",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "American Concrete Cutting",
+ "at": "87 New Salem St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-1997",
+ "colors": {
+  "main": "#c4161f",
+  "second": "#1d3b75"
+ },
+ "piece": {
+  "use": "blade",
+  "hint": "Spin it"
+ },
+ "home": {
+  "say": "Concrete cutting in Wakefield. Walls, floors and slabs, cut where you need them."
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["send-your-plans", "our-work", "book", "license-insurance", "where-we-work", "pay-a-bill"],
+ "actions": {
+  "quote": { "label": "Get a quote", "short": "Quote" },
+  "send-your-plans": { "label": "Send your plans", "icon": "upload", "soon": "They upload the drawing, or just a photo of the wall." },
+  "our-work": { "label": "Our work", "icon": "images", "soon": "Photos of your cuts, big and small." },
+  "license-insurance": { "label": "License & insurance", "icon": "shield-check", "soon": "Your papers, one tap away, for anyone who asks." },
+  "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." },
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "book": { "label": "Book a site visit" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Slab sawing", "note": "Floors, garages and driveways", "guess": 1 },
+    { "name": "Wall sawing", "guess": 1 },
+    { "name": "Core drilling", "note": "Round holes for pipes, vents and wires", "guess": 1 },
+    { "name": "Openings", "note": "For doors and windows", "guess": 1 }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "We saw slabs and walls, drill round holes for pipes and wires, and cut openings for doors and windows.",
+   "We’re at 87 New Salem St in Wakefield. Send the plans or a photo of the wall, and tell us what has to fit through it."
+  ],
+  "photo": "logo"
+ },
+ "notes": {
+  "beats": [
+   "Floors and slabs: Straight cuts through garage floors, driveways and patios.",
+   "Round holes: Core drilling for pipes, vents and wires.",
+   "New doorways: Openings cut in the wall for doors and windows."
+  ],
+  "src": "The logo came from your own page online, just to show you how it could look."
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "kind": "barber",
+ "style": "warm",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Leone’s Barber Shop",
+ "at": "935 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-1424",
+ "hours": {
+  "tue": ["10:00-18:00"],
+  "thu": ["10:00-18:00"],
+  "fri": ["10:00-18:00"],
+  "wed": ["10:00-17:00"],
+  "sat": ["9:00-16:30"],
+  "sun": [],
+  "mon": []
+ },
+ "colors": {
+  "main": "#ff6b63",
+  "second": "#0b1f86"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "clip",
+  "hint": "Grow it back"
+ },
+ "home": {
+  "say": "Haircuts in Greenwood, Wakefield. About 20 minutes and you’re done.",
+  "photo": "chairs"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["prices", "wait-time", "photos", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book a cut", "short": "Book" },
+  "wait-time": { "label": "Wait time", "icon": "hourglass", "soon": "How long the wait is right now." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Regular men’s cut", "note": "20 minutes", "price": "$40" },
+    { "name": "Kids under 12", "note": "20 minutes", "price": "$35" },
+    { "name": "Seniors over 65", "note": "20 minutes", "price": "$35" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "chairs", "alt": "Three black barber chairs along a red wall" },
+  { "file": "room", "alt": "The waiting chairs and Boston sports on the wall" }
+ ],
+ "book": {
+  "url": "https://book.squareup.com/appointments/f3dr0nyt0yiziv/location/7YHWJ2ZX5CM48/services"
+ },
+ "about": {
+  "text": [
+   "A barber shop at 935 Main St in the Greenwood part of Wakefield, with three chairs and Boston sports on the wall.",
+   "A cut takes about 20 minutes. Pick a time online, or call the shop."
+  ],
+  "photo": "sign"
+ },
+ "notes": {
+  "beats": [
+   "Regular cut: Forty dollars, twenty minutes, looking sharp.",
+   "All ages: Kids under 12 and seniors over 65 pay $35.",
+   "Book it: Pick a time online, or call the shop."
+  ],
+  "src": "The logo and sign are redrawn from your own. The prices came from your booking page and the photos, from 2016, came from your Google page, just to show you how it could look."
+ }
+}

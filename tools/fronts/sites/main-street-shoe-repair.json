@@ -1,0 +1,70 @@
+{
+ "kind": "shop",
+ "type": "fixit",
+ "style": "warm",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Main Street Shoe Repair",
+ "at": "399 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 246-1499",
+ "hours": {
+  "wed": ["10:00-17:00"],
+  "thu": ["10:00-17:00"],
+  "fri": ["10:00-17:00"],
+  "sat": ["9:30-14:30"]
+ },
+ "colors": {
+  "main": "#0b3a22",
+  "second": "#ffb072"
+ },
+ "piece": {
+  "use": "cobbler",
+  "hint": "Wind him up"
+ },
+ "home": {
+  "say": "Shoes, boots and bags, fixed on Main Street in Wakefield."
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["is-it-ready", "open-right-now", "services", "before-after", "reviews", "directions"],
+ "actions": {
+  "quote": { "label": "Can you fix this?", "short": "Ask" },
+  "is-it-ready": { "label": "Is it ready?", "icon": "bell", "soon": "They get a text when it’s done, so nobody walks over for nothing." },
+  "open-right-now": { "label": "Open right now?", "icon": "clock", "soon": "Shows if you’re in. Out on business? Flip it from your phone." },
+  "before-after": { "label": "Before & after", "icon": "footprints", "soon": "Photos of the shoes you saved." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "services": { "label": "Prices" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Heels" },
+    { "name": "Soles", "note": "Rubber half soles too" },
+    { "name": "Zippers" },
+    { "name": "Stretching" },
+    { "name": "Restoration", "note": "Shoes, boots and handbags" },
+    { "name": "Belts & leather goods" }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "A shoe repair shop at 399 Main St in Wakefield, open Wednesday to Saturday.",
+   "We put on new heels and soles, fix zippers and stretch tight shoes. Handbags, belts and other leather goods get fixed here too."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Heels & soles: New heels, new soles, and rubber half soles.",
+   "Bags & belts: Stuck zippers, handbags, belts and other leather goods.",
+   "Old boots: Stretched, restored and ready to walk again."
+  ],
+  "src": "The doll is drawn from the one in your window, and the list of repairs came from your listings, just to show you how it could look."
+ }
+}

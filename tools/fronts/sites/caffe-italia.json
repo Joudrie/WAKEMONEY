@@ -1,0 +1,91 @@
+{
+ "kind": "restaurant",
+ "style": "classic",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Caffe Italia",
+ "full": "Caffe Italia Trattoria & Bar",
+ "at": "21 Water St",
+ "what": "Italian restaurant",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-2245",
+ "hours": {
+  "mon": ["16:00-22:00"],
+  "tue": ["16:00-22:00"],
+  "wed": ["16:00-22:00"],
+  "thu": ["16:00-22:00"],
+  "fri": ["16:00-22:00"],
+  "sat": ["16:00-22:00"],
+  "sun": []
+ },
+ "colors": {
+  "main": "#a3151d",
+  "second": "#17653a"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "on": 1,
+  "use": "pasta",
+  "hint": "Twirl it"
+ },
+ "home": {
+  "say": "Italian dinners and a bar on Water Street in Wakefield.",
+  "photo": "room"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["order-to-go", "tonight-s-specials", "wine-drinks", "private-parties", "gift-cards", "directions"],
+ "actions": {
+  "book": { "label": "Book a table", "short": "Book" },
+  "order-to-go": { "label": "Order to go", "icon": "shopping-bag", "soon": "People order and pay on their phone. You just make it." },
+  "tonight-s-specials": { "label": "Tonight’s specials", "icon": "tag", "soon": "What’s good today, right up front." },
+  "wine-drinks": { "label": "Wine & drinks", "icon": "wine", "soon": "The wine list and the bar, on one page." },
+  "private-parties": { "label": "Private parties", "icon": "party-popper", "soon": "They send the date and the head count. You call them back." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Pappardelle Bolognese", "note": "Ribbon pasta with beef, veal and pork", "photo": "pasta" },
+    { "name": "Seafood", "note": "Shrimp, scallops and mussels", "photo": "seafood" },
+    { "name": "Fresh pasta", "note": "Layered with seafood", "photo": "baked" },
+    { "name": "Salads", "note": "Pears, walnuts and cheese", "photo": "salad" },
+    { "name": "Lollipop lamb chops", "note": "Grilled, over mixed greens" },
+    { "name": "Potato gnocchi Sorrentina", "note": "Plum tomato, spinach and mozzarella" },
+    { "name": "Veal Valdostana", "note": "Stuffed with prosciutto and mozzarella" },
+    { "name": "Rigatoni Norma", "note": "Roasted eggplant, tomato and basil" },
+    { "name": "Braised short ribs", "note": "Over parmesan risotto" },
+    { "name": "Linguini and meatballs", "note": "Homemade, in tomato sauce" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "room", "alt": "The Caffe Italia dining room, with white tablecloths" },
+  { "file": "pasta", "alt": "Ribbon pasta with meat sauce and basil" },
+  { "file": "seafood", "alt": "Shrimp, scallops and mussels" },
+  { "file": "bar", "alt": "The bar" },
+  { "file": "salad", "alt": "Salad with pears, walnuts and cheese" },
+  { "file": "table", "alt": "Tables set for dinner" },
+  { "file": "baked", "alt": "Fresh pasta with seafood" }
+ ],
+ "about": {
+  "text": [
+   "Caffe Italia is a trattoria and bar at 21 Water St in Wakefield. The Oliviero family has been at this for over 30 years.",
+   "Come in for homemade meatballs over linguini, or bring everybody. We do functions too."
+  ],
+  "photo": "pasta"
+ },
+ "notes": {
+  "beats": [
+   "Homemade meatballs: Over linguini, in tomato sauce.",
+   "Wine and a bar: Take a table, or pull up a seat at the bar.",
+   "Private functions: Tell us the date and how many are coming."
+  ],
+  "src": ""
+ }
+}

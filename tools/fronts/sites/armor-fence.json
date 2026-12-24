@@ -1,0 +1,84 @@
+{
+ "kind": "builder",
+ "type": "fence",
+ "style": "classic",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Armor Fence & Supply Co",
+ "full": "Armor Fence & Supply Co., Inc.",
+ "at": "116 Foundry St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Suite 1",
+ "phone": "(781) 245-2900",
+ "hours": {
+  "mon": ["7:00-17:00"],
+  "tue": ["7:00-17:00"],
+  "wed": ["7:00-17:00"],
+  "thu": ["7:00-17:00"],
+  "fri": ["7:00-17:00"]
+ },
+ "hoursNote": "Saturday: call first.",
+ "colors": {
+  "main": "#d3161d",
+  "second": "#0b8540"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "helmet",
+  "hint": "Knock knock"
+ },
+ "home": {
+  "say": "New fences and fence repair in Wakefield. We’ve been at it for more than 70 years.",
+  "photo": "picket"
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["measure-my-yard", "fence-repair", "wood-or-vinyl", "buy-supplies", "reviews", "directions"],
+ "actions": {
+  "quote": { "label": "Get a quote", "short": "Quote" },
+  "measure-my-yard": { "label": "Measure my yard", "icon": "ruler", "soon": "They type in how many feet each side is, so you know the size before you drive out." },
+  "fence-repair": { "label": "Fence repair", "icon": "hammer", "soon": "A gate that drags, a post that leans. They send a photo and you call back." },
+  "wood-or-vinyl": { "label": "Wood or vinyl?", "icon": "circle-help", "soon": "What each one costs, how long it lasts and how to look after it." },
+  "buy-supplies": { "label": "Buy supplies", "icon": "package", "soon": "What you sell over the counter, so they know before they come by." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "White picket", "photo": "picket" },
+    { "name": "Cedar privacy", "photo": "cedar" },
+    { "name": "White vinyl", "photo": "vinyl" },
+    { "name": "Gates", "photo": "lattice" },
+    { "name": "Business & industrial" },
+    { "name": "Repairs" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "picket", "alt": "A white picket fence running along a green yard" },
+  { "file": "cedar", "alt": "A new cedar privacy fence behind a lawn" },
+  { "file": "vinyl", "alt": "A tall white vinyl fence around a corner yard" },
+  { "file": "lattice", "alt": "White vinyl gates with an open top, next to a blue house" },
+  { "file": "yard", "alt": "White pickets in front, a tall white fence down the side" }
+ ],
+ "about": {
+  "text": [
+   "We put up wood and vinyl fences and gates, and we fix old ones. The shop is at 116 Foundry St in Wakefield.",
+   "We work on houses, stores and big industrial lots. Come by on a weekday from 7 AM, or call first on a Saturday."
+  ],
+  "photo": "cedar"
+ },
+ "notes": {
+  "beats": [
+   "White picket: Straight line, sharp points, and a gate that swings the way you want it.",
+   "No peeking: Tall cedar boards, side by side. What happens in the yard stays there.",
+   "Business too: Houses, shops and big industrial lots. New fences, and repairs on old ones."
+  ],
+  "src": "The logo is redrawn from your truck door and the photos came from your own listing, just to show you how it could look."
+ }
+}

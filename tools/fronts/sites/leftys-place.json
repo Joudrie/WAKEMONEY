@@ -1,0 +1,62 @@
+{
+ "kind": "pets",
+ "style": "clean",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Lefty’s Place",
+ "at": "85 Albion St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(978) 417-2953",
+ "colors": {
+  "main": "#3a0f52",
+  "second": "#35d6c8"
+ },
+ "piece": {
+  "use": "paw",
+  "hint": "High five"
+ },
+ "home": {
+  "say": "Dog grooming on Albion Street in Wakefield, one dog at a time."
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["prices-by-size", "nervous-dog", "quote", "first-visit", "gift-cards", "directions"],
+ "actions": {
+  "book": { "label": "Ask for a spot", "short": "Book" },
+  "prices-by-size": { "label": "Prices by size", "icon": "tag", "soon": "Small dog, big dog, extra fluffy dog." },
+  "nervous-dog": { "label": "Nervous dog?", "icon": "heart", "soon": "They tell you what scares the dog before they walk in." },
+  "first-visit": { "label": "First visit", "icon": "clipboard-list", "soon": "What to bring and what to tell you about the dog." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "quote": { "label": "Send a photo" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Dog grooming", "note": "Made to fit your dog" },
+    { "name": "Bathing" },
+    { "name": "Nail trimming" },
+    { "name": "Coat care" },
+    { "name": "One-on-one grooming", "note": "One dog at a time" }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "When it’s your dog’s turn, it’s only your dog’s turn. Tell us about the coat and the nails, and we’ll fit the visit to your dog.",
+   "Got a nervous one? Tell us before you walk in."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Bath: Washed and rinsed, right down between the toes.",
+   "Nails: Trimmed short. No more clicking across the floor.",
+   "Coat care: Tangles out, shine in. Fluffy stays fluffy."
+  ],
+  "src": "The services came from your page on makeitwakefield.com, just to show you how it could look."
+ }
+}

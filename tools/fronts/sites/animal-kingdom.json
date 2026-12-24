@@ -1,0 +1,81 @@
+{
+ "kind": "pets",
+ "style": "photo",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Animal Kingdom",
+ "at": "627 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 246-3313",
+ "hours": {
+  "tue": ["7:30-17:30"],
+  "wed": ["7:30-17:30"],
+  "thu": ["7:30-17:30"],
+  "fri": ["7:30-17:30"],
+  "sat": ["8:00-15:00"],
+  "sun": [],
+  "mon": []
+ },
+ "colors": {
+  "main": "#1f3a12",
+  "second": "#ffd34f"
+ },
+ "piece": {
+  "use": "dog",
+  "hint": "Pet the dog"
+ },
+ "home": {
+  "say": "Pet grooming on Main Street in Wakefield, nose to tail.",
+  "photo": "front"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["prices-by-size", "photos", "reviews", "first-visit", "gift-cards", "directions"],
+ "actions": {
+  "book": { "label": "Book a groom", "short": "Book" },
+  "prices-by-size": { "label": "Prices by size", "icon": "tag", "soon": "Small dog, big dog, extra fluffy dog." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "first-visit": { "label": "First visit", "icon": "paw-print", "soon": "Shots, allergies and what makes them nervous." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Grooming", "note": "Nose to tail" },
+    { "name": "Teeth brushing" },
+    { "name": "Ear cleaning" },
+    { "name": "Claw trimming" },
+    { "name": "Pet supplies", "note": "For dogs and other pets" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "front", "alt": "The Animal Kingdom awning and painted window on Main Street" },
+  { "file": "golden", "alt": "A golden retriever in a big red bow" },
+  { "file": "tongue", "alt": "A fluffy black dog with its tongue out" },
+  { "file": "pup", "alt": "A gray and white puppy in a plaid bow" },
+  { "file": "black", "alt": "A curly black puppy in a plaid bow" },
+  { "file": "schnauzer", "alt": "A freshly clipped schnauzer" },
+  { "file": "doodle", "alt": "A curly black dog in a red bow, lying down" }
+ ],
+ "about": {
+  "text": [
+   "Look for the black awning with the white paw prints and the painted window at 627 Main St.",
+   "We open at 7:30 in the morning, Tuesday to Friday, so you can come by before work. We carry pet supplies too."
+  ],
+  "photo": "awning"
+ },
+ "notes": {
+  "beats": [
+   "Bath: With clean ears, brushed teeth and trimmed claws.",
+   "Haircut: Doodles, terriers, retrievers and everyone else.",
+   "A bow: They go home looking like royalty."
+  ],
+  "src": ""
+ }
+}
