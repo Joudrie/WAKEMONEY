@@ -1,0 +1,29 @@
+# Rules for every chat
+Four chats work at the same time. These keep them out of each other's way.
+
+## Start
+1. `git fetch origin claude/keen-mayer-lpr33q && git checkout -B <your own branch> origin/claude/keen-mayer-lpr33q`. `main` is empty, so don't start there.
+2. Read the memories for this repo, then `README.md`, then your own plan.
+3. `node tools/site.mjs open` puts the working files in `private/`.
+
+## Stay in your lane
+- Only change the folders your plan names. Push only to your own branch.
+- **Never commit `docs/data.json` or `docs/files/`, and don't publish anything.** The first chat merges all four and publishes once.
+- `private/` is never committed. Anything you want kept goes in the folder your plan names.
+
+## How to work
+- Split the work between agents. At most 3 browser jobs at once on this computer, or pictures and tests start failing.
+- Commit and push after every finished piece. The plan's limit can stop a chat at any moment.
+- Keep `work/<your number>-status.md` up to date: done, left, what you learned. When Sean types "continue", read it and carry on.
+- Web searches come from one allowance shared by all chats. Chat 2 needs it most. If a search is refused, do what you can without it and say so. No Google or Google Maps through a script.
+- Test on a phone screen first, then a computer. Look at the pictures yourself. Say something works only after you saw it work.
+
+## Never
+- Contact an owner, send an email or message, open an account, or spend money.
+- Make up a fact, price, review or number. "Don't know" is fine.
+- Put a password on anything of ours.
+- Commit anything private. This repo is public: no home addresses, personal emails, logins, customer details, exact loan amounts, or anything personal about an owner.
+- Use AI phone calls or mass texts in any plan.
+
+## Talking to Sean
+Fewest words possible, plain, no tech talk. Don't ask questions on the way; pick the sensible option and write it down. End with: what's done, what's not, and the one thing Sean has to decide, if there is one.
