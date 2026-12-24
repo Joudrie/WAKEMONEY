@@ -55,7 +55,7 @@ def order(days,start):
         q=new[0]; left.remove(q); out.append((d,q)); d+=dt.timedelta(1)
     return out
 esc=lambda s:re.sub(r'\s+',' ',(s or '').replace('|','/')).strip(); up=lambda s:s[:1].upper()+s[1:]
-def row(p,j): return f"{j}. **{esc(p['name'])}**{' ✓' if p['open']=='yes' else ''}, {p['town']}<br>**{p['phone']}**{', '+esc(p['ask']) if p['ask'] else ''}. “{esc(p['wrong'])}” *{up(esc(p['offer']))}.*{' [Front page made]('+p['fp']+')' if p['fp'] else ''}"   # a list, not a table: a table runs off the side of a phone
+def row(p,j): return f"{j}. **{esc(p['name'])}**{' ✓' if p['open']=='yes' else ''}, {p['town']}<br>**{p['phone']}**{', '+esc(p['ask']) if p['ask'] else ''}. “{esc(p['wrong'])}” *Offer: {esc(p['offer'])}.*{' [Front page made]('+p['fp']+')' if p['fp'] else ''}"   # a list, not a table: a table runs off the side of a phone
 M=[S['top'].strip(),'']; save=lambda p,**k:OUT.append(dict(**k,time=G[p['g']][2],group=G[p['g']][0],line=G[p['g']][3],**{c:p[c] for c in('id','name','town','kind','phone','ask','open','why','site','wrong','offer','hours','stars','score','fp')}))
 for who in S['who']:
     home=[p for p in P if p['twice'] and p['town'] in who['towns'] and p['id'] not in used]; more=[p for p in P if p['twice'] and p['town'] in who.get('fill',[]) and p['id'] not in used]; L=(home+more)[:who['max']]; used|={p['id'] for p in L}

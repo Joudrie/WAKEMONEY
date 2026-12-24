@@ -7,6 +7,7 @@ Web searches ran out, so this round uses only pages that open directly. **Don't 
 ## What you have for each name
 - Our record (name, address, phone, website on record, email). An email at their own domain is a clue to their website.
 - `listing`, when there is one: their Yellow Pages entry, with phone, address, website, years in business. `page` is its address, which opens with curl and often shows hours, a website and other phones.
+- `hint`, when there is one: what somebody already found by opening pages. Start from it, but check it again before you hand it in.
 - `probe`, when there is one: a guessed website that loads. Check it's really theirs (same phone, street or town).
 
 ## Where to look, in this order
