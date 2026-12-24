@@ -3,7 +3,7 @@ Listen all the way through. Say it back to them. Then answer. On price, go one s
 
 ## "How much is it?"
 This is for when you're sitting with them. Before that, use **What to write back**.
-> It's $800, one time. That's your menu, your hours, [the other part], and I set it all up. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today.
+> It's $800, one time. That's your menu, your hours, [the other part], and I come take the photos. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today.
 
 Say it and stop. Don't explain the number unless they ask.
 
@@ -11,8 +11,8 @@ Say it and stop. Don't explain the number unless they ask.
 First find out what they mean.
 > I hear you. Is it more than you want to spend, or more than you think it's worth?
 
-If it's the money, throw something in first. Pick from **What to throw in**. Then the photos, same price.
-> Tell you what. I'll do the photos too, same $800.
+If it's the money, throw something in first. Pick from **What to throw in**.
+> Tell you what. I'll also [make you a sign with a scan code for the counter], no charge.
 
 **Still too much?** Take something out, so the lower price makes sense.
 > If you've got good photos already, just the website is $700.

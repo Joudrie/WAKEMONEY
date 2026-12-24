@@ -28,9 +28,9 @@ The website is one price. **The big goal is a plan on every website,** because t
 
 These are for one location. More than one? Add it up from the list.
 
-**Start with $800.** If they say yes, the photos come with it. If they stop at the price, say the photos are in the $800. Then it's $700 for just the website. The whole order is in **When they push back**.
+**Start with $800, website and photos.** If they stop at the price, throw something in. Then it's $700 for just the website. The whole order is in **When they push back**.
 
-> It's $800 for the website. Tell you what, I'll do the photos too, same price.
+> It's $800, one time. That's the whole website, and I come take the photos.
 
 **They like everything?**
 > The works is $950. That's the website, photos, one of them moving, a month of posts, and I look after it for the first year, with four new looks. After that it's $100 a year, and you can stop any time.

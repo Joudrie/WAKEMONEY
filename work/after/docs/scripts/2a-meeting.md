@@ -39,7 +39,7 @@ Tell them, so it isn't a shock later.
 **A website is $800,** no matter what kind of business it is. **More than one location is $1,000.** Not sure? Ask first.
 > Is it just this place, or do you have another one?
 
-> When I looked it up online, a website like this was $1,000 to $5,000. I live here and I'm just getting started, so it's $800. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today. So you could have it for $750.
+> When I looked it up online, a website like this was $1,000 to $5,000. I live here and I'm just getting started, so it's $800, and I come take the photos. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today. So you could have it for $750.
 
 **Two places or more?**
 > For both places it's $1,000. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today. So you could have it for $950. The plan is $70 a year.
@@ -56,17 +56,15 @@ The $1,000 to $5,000 is for a simple restaurant website from a freelancer, [from
 If it's the price, go in this order:
 1. **Throw something in.** Pick two or three that fit them from **What to throw in**.
 > Tell you what. I'll also [make you a sign with a scan code for the counter] and [write your About page], no charge.
-2. **Give them the photos.** Same $800.
-> I'll do the photos too, same price.
-3. **Just the website.**
+2. **Just the website.**
 > If you've got good photos already, just the website is $700.
-4. **Split it up.**
+3. **Split it up.**
 > Or we do $300 today, and $250 a month for two months. It goes live once the first $250 is in.
 
 At $700, it's $300 today and $200 a month for two months.
-5. **Make it smaller.**
+4. **Make it smaller.**
 > Or we start with one page, with your hours, menu and a call button. That costs less, and we can add the rest later.
-6. **Ask them.** A small yes beats no yes.
+5. **Ask them.** A small yes beats no yes.
 > What would you feel good paying? Tell me, and I'll tell you what I can do for it.
 
 On a smaller price, the two discounts are smaller too. **Make an agreement** tells you how much.
@@ -86,8 +84,8 @@ Get the yes on the website first. Then bring this up **every single time.** It's
 
 **They say no?** That's fine. Pick **No plan** and move on.
 
-**Did they say yes at $800? The photos come with it.** It's the website and photos package, so don't charge for them.
-> And I'll take the photos too. That's in the $800. What morning works?
+**They said yes at $800? The photos are in it.** Pick the day now.
+> When can I come take the photos? Mornings are best, and it takes about an hour.
 
 **They took just the website for $700?** Photos are $100. Offer them if theirs aren't good.
 

@@ -17,7 +17,6 @@ Small extras that are quick for us and feel big to them. The point is to make th
 Pick **one** of these when they're almost there. They have a real price, so say it.
 - **Fix up their Google listing.** It's $50 on its own. Hours, photos, the website button, a few words about them. Do it together on their phone, because it's their login. [Google says](https://support.google.com/business/answer/10515606) people are 70% more likely to visit a place with a complete one
 - **One seasonal look.** It's $25 on its own
-- **The photos.** That's the $800 package, website and photos. They're in it already if the price is $800, so say so
 > I'll fix up your Google listing too. That's $50 on its own.
 
 ## Good for anybody

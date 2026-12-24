@@ -12,11 +12,19 @@ Branch: `claude/gifted-cannon-0ojdtk`. Started December 24, 2026.
 
 A fresh reader played it all through as Sean and found 34 spots to fix. All fixed.
 
+**Plans, extras and referrals, done** in every page and all the printed sheets.
+
+**A new person can start in 5 minutes, in progress:**
+- `docs/scripts/0-book-it.md`: the short call. Done, needs a fresh reader.
+- `docs/scripts/0a-close-it.md`: the whole sale. Done, needs a fresh reader.
+- `files/Helper-agreement.pdf`: one page, pay left blank. `tools/helper.html` is where the words are.
+- `docs/documents/3-paying-helpers.md`: what the law says about paying callers. Being read at the source.
+
 ## Left
-**Don't merge yet.** New prices, plans and referrals (Dec 24 order) are going in:
-- Done: every page, the agreement, receipt, talk sheet and price card.
-- Being built: the plan reminders on the board. The app files in `work/after/app/` are still the ones from before.
-- Then: two fresh readers' fixes, every test, new printed copies.
+**Don't merge the app files yet.** `work/after/app/` is still the old round.
+- The plan reminders on the board. Being built.
+- The board for more than two people, each with their own town.
+- Then every test, one last time.
 
 ## For the command chat
 `MERGE.md` in `work/after/` says how to put it in.
