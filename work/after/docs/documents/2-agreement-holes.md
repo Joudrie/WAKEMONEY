@@ -1,0 +1,125 @@
+# Holes in the agreement
+Five helpers played the worst customers we could think of and tried to get out of paying. **Most of it already held.** The small gaps are fixed in the new version, and it's still one sheet, front and back.
+
+**Five new rules are waiting for your yes.** They're right below. The first one matters most.
+
+This is plain information we checked at the source on December 24, 2026. It isn't legal advice.
+
+## Five new rules, yes or no?
+None of these are in the agreement yet. Say which ones you want and they go in.
+1. **You can reuse your layouts.** Today it says you hand over all your rights once they've paid. If you build from templates, the first customer could say the template is theirs.
+> I can reuse my layouts and code for others, but never your name, words, logo or photos.
+2. **They sell the place or close.** Today it says nothing, and a new owner usually doesn't have to pay the old owner's bills.
+> If you sell or close, what's left is still owed, unless the new owner agrees in writing to take it over.
+3. **They never say it's done.** Today only 14 quiet days counts as a yes. Somebody who keeps writing "almost, one more thing" never has to pay the second half.
+> It also counts as a yes once you've used both rounds and everything on the list is done.
+4. **The business is an LLC.** Today only the company owes you, not the person. This makes it both. Some owners won't like it.
+> "You" means the business and the person signing.
+5. **They get all their money back.** Today it doesn't say who keeps the website.
+> If you get all your money back, the website goes back to me.
+
+**Our pick:** yes to 1, 2, 3 and 5. Ask a lawyer about 4.
+
+## What's already fixed
+These only make it clearer. The deal is the same.
+- **Number 4:** the 60 days start when you have their money **and** everything you need. Before, it didn't say when they start.
+- **Number 5:** if somebody says a photo, name or logo isn't theirs, you take it down until they sort it out.
+- **Number 6:** a round is one list, sent together. After two, changes are extra.
+- **Number 9:** a website only goes offline over the price of the website. Never over a $25 fix or a month of upkeep.
+- **Number 11:** half the price covers the time you set aside, so nobody can ask you to count hours.
+- **Number 12:** until it's paid, any copy of it is yours too.
+- **Number 14:** the upkeep year starts the day it goes live. Monthly stops when they text you.
+- **Number 17:** you don't promise it meets every law for their business.
+- **Number 18:** it's for a business, not for personal use. You can show it as your work even after it's theirs.
+- **The front:** a line for the legal name, address, cell and email, a date, a spot for initials by what's left to pay, and "First look **around**" and not "by."
+- **The short version** says you keep up to half once you start, and the whole price is owed once it's finished.
+- **The receipt** says the website, the files and your rights are theirs once it's paid in full. By law that has to be [in writing and signed by you](https://www.law.cornell.edu/uscode/text/17/204), so sign it.
+
+**Make an agreement** is safer too. It warns you before you print one nobody signed, asks before it clears the last one, and keeps the same date everywhere.
+
+## "I'll pay you the second half later"
+- **They go live, then stop answering.** Number 9 covers it. Ask for the money the day before, then collect it at the table, before you switch the web address over.
+> Tomorrow we put it live! The other [half] is due then, cash or check.
+- **You take it offline, but the practice link still works.** The site still opens at theirname.pages.dev. Save the folder, delete the site from your Cloudflare, then check both links on your phone. You can put it back later.
+- **You forget to remind them.** You promised two reminders, so skipping one makes you the one who broke it. **The board** tells you when.
+- **They hand you a small check that says "paid in full."** Cashing it [can wipe out the rest](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article3/Section3-311). Read every check. If it says that and it isn't true, hand it back.
+- **They take back a Venmo or PayPal payment later.** Number 15 says that counts as unpaid. Cash or a check is safest for the last half.
+
+## "Almost done, just one more thing"
+- **Changes one at a time, forever.** Number 6 covers it now. Send this with the first look:
+> Here's your first look: [link]. Show it to anybody who gets a say, then send me everything in one list. That's round one of two.
+- **"While you're in there, can you add ordering?"** Never text back "sure" without a price, because a text counts.
+> Happy to. That's not on our list, so it'd be [price]. Want it now, or after we're live?
+- **They're six weeks late with the photos, then say you're late.** Number 4 covers it. Tell them what you're waiting on.
+> I still need [the photos and prices]. The clock starts when I have the last one. Want me to come take the photos? It's $100.
+- **Upkeep turns into a change every day.** It's one small change a month.
+> Your one for this month is done. The next ones are $25 each, or I can do it in [month].
+
+## "I never agreed to that"
+- **"That's not my signature."** Their own words with the price in them are your best proof. Email them the agreement, then text this:
+> Hey [owner's name], I just emailed you our agreement. It's [price] total, [today] today and [left] the day it's live. Can you text back "I agree to [price], and it's OK to sign by text" and your full name, so we both have it?
+Then text back "Agreed. Sean Joudrie" and take a picture of the whole chat.
+- **"He just started without a paper."** Never start until it's **signed and paid**. Both.
+- **"Your copy says something different."** Take a picture of both sides of both copies before you leave.
+- **"My manager signed, not me."** If it isn't the owner signing, get a text from the owner first.
+> [Name] can sign the website agreement for us.
+
+## "I sold the place"
+- **Money still owed.** That's new rule 2. It's another reason to get the second half the day it goes live.
+- **They already paid.** Then it's theirs to sell. Be nice to the new owner, they might want upkeep.
+- **Two partners fight over it.** Don't change anything until both text you the same answer.
+- **The owner gets sick or dies.** Call or stop by before you use the 14 days, the 30 days or take anything offline. Stop the clock.
+- **You get sick.** If you can't finish it, they get everything back. So don't spend the first half until they've seen the finished website.
+
+## "I want all my money back"
+- **"You said I only pay if I'm happy."** Our own script used to say that. It's fixed. Say this:
+> The other half is due the day it's live, and you get two rounds of changes before that.
+- **They cancel the day after you start.** Number 11 covers it. Text "I'm starting on your website today" **before** you start.
+- **They say it was never finished.** Use the word.
+> Here's your finished website: [link]. Everything on our list is there and working.
+- **A photographer wants money for a photo.** Ask every time: "Are all the photos and the logo yours to use? Did somebody else take any of them?"
+- **You're late.** Add a week to every date you give. If you'll miss it, text a new day before the old one.
+
+## Do these every time
+1. Signed **and** paid before you start.
+2. A folder for each job: the agreement, both receipts, the "good to go" text and pictures of the finished website.
+3. Text them the day you start.
+4. Say "finished" when it's finished.
+5. Second half at the table, the day it goes live.
+6. Never write health or allergy promises on a menu page.
+7. Give money back the same way they paid it, after it clears.
+8. When Cam starts helping, Cam signs one line: "Anything I make for Sean's customers belongs to Sean."
+
+## What Massachusetts says
+- **A text or an email can count as a signature.** [The law](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter110G/Section7)
+- **Small claims court** goes up to [$7,000](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleI/Chapter218/Section21). It costs [$40 to $150](https://www.mass.gov/info-details/boston-municipal-court-and-district-court-filing-fees) to file and you don't need a lawyer. Yours is [Malden District Court](https://www.mass.gov/locations/malden-district-court), which is in Medford. You have [six years](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleV/Chapter260/Section2).
+- **You need their legal name and mailing address** to win there, so get both on the agreement.
+- **Playing dirty costs double or triple.** [That law](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter93A/Section11) covers businesses too. It's why you only take a site offline for the website price, after two reminders and 30 days.
+- **The three days to cancel** is only for [personal things](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter93/Section48), not for a business. Somebody wants a wedding or family website? Don't use this agreement for it.
+- **The $25 to turn it back on** is very likely fine, because it's for your time. Never call it a late fee, and never let it grow.
+- **Your name.** "Sean Joudrie" alone, nothing to file. "Sites by Sean Joudrie" most likely needs a [certificate from the town clerk](https://www.wakefieldma.gov/463/Business-Certificate-FAQs), $60 for four years. One call settles it.
+- **Paying Cam.** Massachusetts [counts most helpers as employees](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section148B). Ask a tax person before the first payment.
+
+## What a lawyer should look at
+An hour is plenty. In this order:
+1. **Taking a website offline** (9 and 10). It's the most likely thing to get called unfair.
+2. **When it becomes theirs** (12). Is your signed receipt enough? Can you still show it and reuse your layouts?
+3. **"The most I could owe you is what you paid"** (17). You don't have a company, so it's your own money. Should they cover you if a photo they gave you wasn't theirs?
+4. **14 quiet days counts as a yes, and then no refunds** (6 and 11). Fair enough to hold up?
+5. **Who owes you if it's an LLC, or the place is sold** (18).
+
+**Where to go**
+- [Boston Bar referral](https://bostonbar.org/lawyer-referral/). They say the first half hour is $25 at most. Start here.
+- [Dial-A-Lawyer](https://www.masslawhelp.com/). Free, first Wednesday of the month, 5:30 to 7:30. That's during your shift, so ask for the night off or skip it.
+- [Small Claims Advisory Service](https://masmallclaims.org/), (833) 365-7227. Free answers about small claims court.
+
+## Don't worry about these
+The agreement already covers them.
+- They change their mind the night before you start. They get everything back.
+- They pay $20 here and there. It has to be a day and an amount you both agreed to.
+- "It didn't bring me any customers." You never promised that.
+- They break it themselves. It's $25, unless they have upkeep.
+- They say you promised more out loud. Only what's written counts.
+- They leave a bad review. Don't try to stop it with a rule. [That's not allowed.](https://www.law.cornell.edu/uscode/text/15/45b)
+
+**We couldn't find** a Massachusetts case about somebody taking a customer's website offline, or a higher court ruling that a plain text counts as signing. That's why those two are on the lawyer list.
