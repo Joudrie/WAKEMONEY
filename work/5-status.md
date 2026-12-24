@@ -8,6 +8,8 @@
 - **The flip-through page:** `docs/templates/index.html`.
 - **Checks:** `check.js` (every page, phone and computer), `do.test.js` (everything you can tap), `yesno.sh` (everything off, almost nothing known, a long name).
 - Pictures: `work/templates/styles.jpg`, `colors.jpg`, `kinds.jpg`.
+- **Picky owners:** 30 of the 110 sites judged by three fresh agents as the owner. 6 to 9 out of 10, mostly 7 and 8. Every real bug they found is fixed.
+- **Speed:** eight front pages tried on a slow phone and connection open in 1.0 to 1.8 seconds.
 ## Decided
 - Built to chat 1's `site.json`. Chat 1's engine in `tools/maker/engine` runs these styles; class names stay as they are.
 - Samples hold no made-up reviews: the review spot says what goes there.
@@ -20,4 +22,5 @@
 - Classic: a bigger photo on phones when there's a logo.
 - Pick the corner of the moving piece per photo.
 - Real pairs for before and after; the samples use a faded copy and say so.
+- From the picky owners: dance classes in columns on a computer, a from-price on the first screen in Classic, plowing first on the yard sample in winter, fewer repeats of the same photo, Clean looks the most like a template, Photo has big empty color blocks when there are few pictures (accountant).
 - Nobody has tried it on a real phone yet.
