@@ -16,7 +16,7 @@ A pretend garage, before January 5. No owner, no money, no web address.
 **Bring:** a computer, and your phone.
 **It takes:** about 30 minutes, all in one chat.
 
-**Lost the chat?** Every step ends with a line like “Go on with the practice run: saugus-garage-4821.pages.dev, step 4”. Paste that into a new chat, with WAKEMONEY picked. Lost the line too? The name is in Workers & Pages.
+**Lost the chat?** Every step ends with a line like “Go on with the practice run: saugus-garage-4821.pages.dev, step 4”. Paste that into a new chat, with WAKEMONEY picked.
 
 ### 1. Open your account
 Cloudflare keeps our websites online, for free. It never needs a card.
@@ -162,21 +162,24 @@ Their web address is like a sign. Today you turn it to the new website. One or t
 ### Before you go
 1. You have the owner’s “good to go”. Send it to Claude, word for word, with their web address. Claude says it isn’t a plain yes, but it is? Ask for one more text with only “good to go”.
 2. Claude looks the address up and copies its settings. You’ll see: which company to go to, and where their email is.
-3. Claude says something’s missing on the website, like a license number? Get that from the owner first.
-4. Claude says STOP? Then nobody changes anything that day.
-5. **Go to the company Claude named, even if the owner says another one.** People often pay one company while another one keeps the settings.
+3. They have email on that address? Ask: “What do you type or tap to open it?” Tell Claude their words, before anybody changes a row. Their web address can be in there, like theirname.com/webmail, and that page can go away.
+4. Claude says the page goes away? The owner asks the company that has their email: “What else can I type to get to my email?” They try it, and see their inbox. Tell Claude what they type now.
+5. Claude says something’s missing on the website, like a license number? Get that from the owner first.
+6. Claude says STOP? Then nobody changes anything that day.
+7. **Go to the company Claude named, even if the owner says another one.** People often pay one company while another one keeps the settings.
 
 ### In your Cloudflare
 1. Open the website in [Workers & Pages](https://dash.cloudflare.com/?to=/:account/workers-and-pages).
 2. Tap **Custom domains**, then **Set up a custom domain**. A domain is a web address.
 3. Type www. and their address, like www.theirname.com.
 4. Tap **Continue**. It asks where the settings should be? Pick the one that keeps them at their company, never the one that moves them to Cloudflare. Not sure? Send a picture before you tap.
-5. Tell Claude “done”.
+5. Open **Custom domains** again. You’ll see: www.theirname.com in the list. It isn’t there? Send Claude a picture, and change nothing at their company yet.
+6. Tell Claude the line you see, letter by letter.
 
 ### At their company
 On your computer, open a private window: the three dots at the top right, then **New Incognito window**. The owner signs in there. Close it when you’re done, that signs them out. Say: “You type the password, I don’t need to see it. I’m only changing where your website goes. Your email stays how it is.”
 
-**They only get in on their phone?** Use the phone’s browser, not the app. They tap, you read. Text them the .pages.dev address.
+**They only get in on their phone?** Use the phone’s browser, not the app. It wants a password they don’t know? They tap “forgot password” and make a new one. They tap, you read. Text them the .pages.dev address.
 
 You’ll see a list of rows. Each one has a type, a name and a value.
 - **Take a picture of the whole list first.**
@@ -208,7 +211,7 @@ You’ll see a list of rows. Each one has a type, a name and a value.
 13. Pick **Permanent (301)**. No masking.
 14. Tap **Save**. You’ll see: the row with A and @ changes by itself and gets a lock. That’s right.
 15. Tell Claude “done”.
-16. Go back to the address. Switch on **Auto-renew**, then tap **Continue**. Say: “This is your one bill. If it runs out, your website and your email go off.”
+16. Go back to the address. Switch on **Auto-renew**, then tap **Continue**. Say: “If this bill isn’t paid, your website and your email go off.”
 17. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
 *From: [www](https://www.godaddy.com/help/edit-a-cname-record-19237), [forwarding](https://www.godaddy.com/help/forward-my-godaddy-domain-12123), [auto-renew](https://www.godaddy.com/help/turn-on-auto-renew-for-my-domain-41085).*
@@ -231,7 +234,7 @@ You’ll see a list of rows. Each one has a type, a name and a value.
 15. In **Value**, type https://www.theirname.com.
 16. Pick **Permanent (301)**.
 17. Tap **Save All Changes**, and tell Claude “done”.
-18. In Domain List, see that auto-renew is on. Say: “This is your one bill. If it runs out, your website and your email go off.”
+18. In Domain List, see that auto-renew is on. Say: “If this bill isn’t paid, your website and your email go off.”
 19. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
 Print it **with** the www. At Namecheap, https://theirname.com without www doesn’t open.
@@ -239,27 +242,28 @@ Print it **with** the www. At Namecheap, https://theirname.com without www doesn
 *From: [www](https://www.namecheap.com/support/knowledgebase/article.aspx/9646/2237/how-to-create-a-cname-record-for-your-domain/), [forwarding](https://www.namecheap.com/support/knowledgebase/article.aspx/385/2237/how-to-set-up-a-url-redirect-for-a-domain/). We didn’t find their page on auto-renew.*
 
 ### Squarespace
-Addresses that were with Google Domains are here now.
+Google Domains moved here.
 1. In the private window, they sign in at account.squarespace.com.
 2. Open **Domains**, and tap their address.
-3. Tap **DNS**, then **DNS settings**. You’ll see: a part called Squarespace Defaults, and one called Custom Records. Take the picture.
-4. Next to **Squarespace Defaults**, tap the red trash can. Only that one.
+3. Tap **DNS**, then **DNS settings**. Take the picture.
+4. Is there a part called **Squarespace Defaults**? Tap its red trash can. There isn’t one? Skip this. **Never the trash can on the Google part: that’s their email.**
 5. Under **Custom Records**, is there a row named www? Take that one out.
 6. Tap **Add Record**, and pick **CNAME**.
 7. In **Name**, type www.
 8. In **Data**, type the .pages.dev address Claude gave you, without https://.
 9. Tap **Save**.
 10. Tell Claude “done”. You’ll see: if it’s right.
-11. **Claude didn’t send the forwarding? Go to 17.** Tap **Website**, and scroll down to **Domain Forwarding Rules**.
-12. Tap **Add rule**. The owner types their password again.
-13. In **Subdomain**, type @.
-14. In **Website URL**, type www.theirname.com, without https://.
-15. Pick **Permanent Redirect (301)** and **Maintain paths**.
-16. Tap **Save**, and tell Claude “done”. Squarespace says a day or two for this one.
-17. On the address’s page, see that **Auto-renew** is on. Say: “This is your one bill. If it runs out, your website and your email go off.”
-18. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
+11. **Claude didn’t send the forwarding? Go to 18.** Claude names old rows with @? Tap the red trash can next to those, and only those. Tell Claude “done”.
+12. Tap **Website**, and scroll down to **Domain Forwarding Rules**.
+13. Tap **Add rule**. The owner types their password again.
+14. In **Subdomain**, type @.
+15. In **Website URL**, type www.theirname.com, without https://.
+16. Pick **Permanent Redirect (301)** and **Maintain paths**.
+17. Tap **Save**. It says “Unable to save this domain forwarding rule”? In DNS settings, take out the rows with @ that are type A or AAAA. Never MX or TXT. Then add the rule again. Tell Claude “done”.
+18. On the address’s page, see that **Auto-renew** is on. Say: “If this bill isn’t paid, your website and your email go off.”
+19. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
-*From: [www](https://support.squarespace.com/hc/en-us/articles/215744668-Point-a-Squarespace-domain-to-another-site), [forwarding](https://support.squarespace.com/hc/en-us/articles/214767107-Forward-a-domain-to-another-URL).*
+*From: [www](https://support.squarespace.com/hc/en-us/articles/215744668-Point-a-Squarespace-domain-to-another-site), [forwarding](https://support.squarespace.com/hc/en-us/articles/214767107-Forward-a-domain-to-another-URL), [the red trash cans](https://support.squarespace.com/hc/en-us/articles/360002101888), [the email part](https://support.squarespace.com/hc/en-us/articles/205812348).*
 
 ### Porkbun
 1. In the private window, they sign in at porkbun.com.
@@ -279,7 +283,7 @@ Addresses that were with Google Domains are here now.
 15. Pick **301 Permanent**, and tick **Include the requested URI path**.
 16. Tap **Submit**. You’ll see: it’s under Current Forwards. A red message means an old row is in the way. Take that row out first.
 17. Tell Claude “done”.
-18. In the list of addresses, tap the round arrow under **Renew**. It says **Enable Auto Renew**? Tap it. Say: “This is your one bill. If it runs out, your website and your email go off.”
+18. In the list of addresses, tap the round arrow under **Renew**. It says **Enable Auto Renew**? Tap it. Say: “If this bill isn’t paid, your website and your email go off.”
 19. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
 *From: [www](https://kb.porkbun.com/article/231-how-to-add-dns-records-on-porkbun), [forwarding](https://kb.porkbun.com/article/39-how-to-forward-a-domain-url), [auto-renew](https://kb.porkbun.com/article/70-how-to-turn-off-auto-renew).*
@@ -294,7 +298,7 @@ Addresses that were with Google Domains are here now.
 7. In **Value**, type the .pages.dev address Claude gave you, without https://.
 8. Tap **Save**, then **Save Changes**. It says “Hostname already in use”? Stop, and send Claude a picture.
 9. Tell Claude “done”. You’ll see: if it’s right.
-10. Open **Premium Subscriptions** and find the address. It has to show a date for the next payment. Say: “This is your one bill. If it runs out, your website and your email go off.”
+10. Open **Premium Subscriptions** and find the address. It has to show a date for the next payment. Say: “If this bill isn’t paid, your website and your email go off.”
 11. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
 **One thing doesn’t work at Wix:** theirname.com without the www keeps showing the old website. Say: “Use it with the www. Without it you still get the old website. We can fix that later for about $12.” That’s [moving the address to Porkbun](#moving-an-address-to-porkbun).
@@ -314,7 +318,7 @@ Addresses that were with Google Domains are here now.
 7. In **TTL**, pick the smallest number.
 8. Tap **Add** or **Edit** to save it.
 9. Tell Claude “done”. You’ll see: if it’s right. They say up to two hours.
-10. On the address’s page, see that auto-renew is on. Say: “This is your one bill. If it runs out, your website and your email go off.”
+10. On the address’s page, see that auto-renew is on. Say: “If this bill isn’t paid, your website and your email go off.”
 11. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
 **One thing costs extra here:** sending theirname.com without the www to the new website. It’s $19.49 the first year, then $29.99 a year. Don’t buy it. Say: “Use it with the www. Without it you still get the old website. We can fix that later for about $12.” That’s [moving the address to Porkbun](#moving-an-address-to-porkbun).
@@ -336,10 +340,11 @@ Addresses that were with Google Domains are here now.
 1. Say: “That’s all I need from you. It can take an hour, sometimes two days. You may see an error for a little while. That’s normal. I didn’t touch your email.”
 2. In 20 minutes, ask Claude “is it up yet?”
 3. **Not up and you have to go?** Go. Say: “I’ll text you the second it’s up.” You can do the rest from home.
-4. Claude says it’s live? Open it on your phone, with the wifi off.
+4. Claude says the www one is up? Then it’s live, even if the one without www takes two more days. Open it on your phone, with the wifi off.
 5. They have email on that address? Test that first. Send them one, and ask: “Did you get my email?”
 6. Text the owner the link, with the www: “You’re live at www.theirname.com! Turn your wifi off and tap it.” You left already? Add: “The other half is due today.”
 7. You’re still there? **Only after they’ve seen it,** ask for the second half. It’s due today.
+8. Claude says their email is part of the old plan? Say: “Keep paying your old web company. Your email is with them.”
 
 ## Path 3: they lost the login
 It can take days, so start the day they say yes. The new website waits on the practice link, and the old one stays up.
@@ -418,13 +423,13 @@ Say: “Your new website’s done. We’re only waiting on your login. Nothing b
 *From: [can’t log in](https://support.wix.com/en/article/unable-to-log-in-to-your-wix-account).*
 
 ### Back into Network Solutions
-**They need:** for the form, a color photo of their license and two papers with the name and address that are on the account, like a bank statement and a bill from the last 90 days.
+**They need:** for the form, a color photo of their license and two papers with the same name, and the name and address that are on the account. Like a bank statement and a bill from the last 90 days.
 **It takes:** minutes with the old email or phone. For the form, they don’t say.
 1. Open the sign in page at networksolutions.com.
 2. Tap **Forgot User ID?**
 3. Tap **Forgot Email? Search by domain**, and type the web address.
 4. Go back and tap **Forgot Password?** You’ll see: a text or an email.
-5. They can’t get those? Open the [recovery form](https://www.networksolutions.com/my-account/account-recovery-new) and pick **Domain Owner**.
+5. It goes to somebody else, like the nephew? Call them. They open it and set a new password for the owner. Nobody gets it? Open the [recovery form](https://www.networksolutions.com/my-account/account-recovery-new) and pick **Domain Owner**.
 6. They’re in. Change the email on the account to one they use.
 
 *From: [user ID and password](https://www.networksolutions.com/help/article/forgot-user-id-and-password), [what the form needs](https://www.networksolutions.com/help/article/ns-request-a-domain-registrant-email-update).*
@@ -432,7 +437,7 @@ Say: “Your new website’s done. We’re only waiting on your login. Nothing b
 ## If something looks wrong
 
 ### Their email stopped
-Fix this before anything else. Claude has a copy of every setting it could see, from before you started.
+Fix this before anything else.
 1. Tell Claude “their email stopped”. You’ll see: exactly which rows to put back, and what to type.
 2. The owner signs in at the company again.
 3. Put back the rows Claude names, **MX** and **TXT** first. Hold them against the picture you took.
@@ -446,7 +451,7 @@ Claude checks their email rows every time you say “done”, an hour later and 
 That’s not a yes and not a no. Nothing is broken. Wait a few minutes and say “done” again.
 
 ### An error, or the old website
-In the first hour that’s normal. Type it with the www, on another phone, with the wifi off. The next day it’s still there? Tell Claude what it says.
+Normal in the first hour. Type it with the www, on another phone, with the wifi off. Still there the next day? Tell Claude what it says.
 
 ## What owners ask
 **“Why does Porkbun want my license?”** Say: “They check some new accounts, to keep fakes out. They delete the picture after 15 days.” It’s [on their page](https://kb.porkbun.com/article/225-why-porkbun-id-verification).
@@ -459,7 +464,7 @@ In the first hour that’s normal. Type it with the www, on another phone, with 
 
 **“It runs out in January and I can’t get in.”** Start [Path 3](#path-3-they-lost-the-login) today, and renew it before you change anything. Search their email for the company’s name: every company has to [write about a month before, and again a week before](https://www.icann.org/resources/pages/domain-name-renewal-expiration-faqs-2018-12-07-en). After the last day there’s only a little time. At GoDaddy the website and the email [stop after 5 days](https://www.godaddy.com/help/standard-domain-expiration-timeline-609), at Porkbun [after about 10](https://kb.porkbun.com/article/37-what-happens-after-a-domain-expires).
 
-**“Do I keep paying for my old website?”** Say: “Keep it one more month. Then ask them: if I cancel this, do my email and my web address keep working? Only cancel on a yes.” At Wix and Network Solutions, [move the address](#moving-an-address-to-porkbun) first. Claude says their email is part of the old plan? Then they can’t cancel it.
+**“Do I keep paying for my old website?”** Say: “Keep it one more month. Then ask them: if I cancel this, do my email and my web address keep working? Only cancel on a yes.” At Wix and Network Solutions, [move the address](#moving-an-address-to-porkbun) first. Is their email part of the old plan? Then they can’t cancel it.
 
 **“Can I buy it somewhere else?”** Yes. Look for “renews at” before they pay. [Network Solutions](https://www.networksolutions.com/domains) is about $10 to $12 the first year and $34.99 a year after that. We couldn’t read GoDaddy’s, Namecheap’s or Wix’s prices. Anything that isn’t the web address itself is an extra. Say no.
 
@@ -468,7 +473,7 @@ In the first hour that’s normal. Type it with the www, on another phone, with 
 ## The second half
 **It’s due the day it goes live,** once they’ve seen it on their phone. Not paid 30 days later, and no new day? Then it comes down. When all of it is paid, plus the $25, it goes back up.
 
-Claude keeps the days, and won’t take it down early for anything but the owner asking. Before day 30 you get the reminder text to send. They need more time? Tell Claude the new day.
+Claude keeps the days, and gives you the reminder text to send. They need more time? Tell Claude the new day.
 
 ### Take it down
 **Bring:** a computer.
@@ -507,7 +512,7 @@ Never touch their web address, their email or their old website.
 7. Drop in the **website** file Claude sent, and tap **Deploy site**.
 8. Tell Claude the new link. You’ll see: if it’s right.
 9. In your account: **Custom domains**, the three dots, **Remove domain**. Now it’s down.
-10. In their account: **Custom domains**, **Set up a custom domain**, and type www.theirname.com. The settings stay at their company, like [last time](#in-your-cloudflare).
+10. In their account: **Custom domains**, **Set up a custom domain**, and type www.theirname.com. The settings stay at their company, like [last time](#in-your-cloudflare). Tell Claude the line you see.
 11. At their company, change the www row to the new .pages.dev address, without https://.
 12. Tell Claude “done”.
 13. Open it together. Say: “It’s all yours. The website, the files, the web address and the account.”
@@ -525,7 +530,7 @@ Only for Wix and Network Solutions, after it’s live. About $12, and it usually
 5. At [porkbun.com/transfer](https://porkbun.com/transfer), type the address and the code. Leave all three boxes ticked, and pay.
 6. Tap **Set Up DNS Now**, and upload the copy.
 7. Hold the list against your picture. Every MX and every TXT has to be there.
-8. At the old company, change the **nameservers** to Porkbun’s. That’s who keeps the settings. Claude gives you the buttons.
+8. At the old company, change the **nameservers** to Porkbun’s. Claude gives you the buttons.
 9. Tell Claude “done”, and wait till Claude says go.
 10. At Porkbun, tap **Start the transfer**. It takes 5 to 7 days. The website and the email keep working.
 11. Tell Claude “done”. You’ll see: the last step, for the address without www.

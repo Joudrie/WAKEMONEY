@@ -10,7 +10,7 @@ One program does all of it: `node engine/live.mjs`, from the customer's folder. 
 Sean has never done this and it's Sean's biggest worry. So:
 - **Send one step, never the list.** Word for word what `next` prints, with the "You'll see", "Careful", "Say to the owner" and "Lost this chat?" lines. Leave out the lines meant for you: the commands in brackets and `(Claude: …)`. Send that file, under the name it has. Every new version has the next number, so Sean never uploads an old one.
 - **Sean says "done": run `next`.** It checks, then prints the next step. "Not yet" means tell Sean what's wrong and that one step again.
-- **"Not there yet" is normal.** Tell Sean there's nothing to do, and look again yourself in 20 minutes (`send_later`).
+- **"Not there yet" is normal.** Tell Sean there's nothing to do, and look again yourself in 20 minutes (`send_later`). www is up and only the plain address is missing? Then it's live. The closing lines go out, and the program keeps an eye on the other one for two days.
 - **"I couldn't look" is not a yes.** Never turn it into "it's fine" or "it's gone". Try again in a few minutes, or ask Sean to open it on the phone.
 - **After it's live, look twice more:** an hour later and the next day (`send_later`, then `next`). The internet can remember an email row that's already gone, so right away proves little. From here Claude can't ask the company itself: only public lists answer. The program says which of the two it was.
 - **A picture from Sean:** find the button on it and say where it is. If the screen really is different, fix the words in `engine/live-where.mjs` too.
@@ -22,6 +22,7 @@ Sean has never done this and it's Sean's biggest worry. So:
 - **Files handed over before "paid in full".** Not the zip, not one page.
 - **Touch the owner's web address, email or old website.** They change their own address, with Sean next to them. Only www and the plain address, nothing marked MX or TXT.
 - **Go on after CAREFUL or STOP**, or when the check says something has to be on the page before it goes live, like a license number. Email comes first. `--meant "…"` only with the words of who changed it.
+- **The line in Cloudflare's list filled in by you.** Without a key only what Sean typed or what's on Sean's picture counts. Just "done"? Ask for the line. Until it's right, nobody changes a row at the owner's company.
 - **`--seen "…"` as a way around.** Only when Sean or the owner looked and says so, in their words.
 - **A key or password in the chat, in a file or in live.json.** A business name in a practice link. A second Cloudflare account for Sean. Anything with a bill in Sean's name.
 - **Customer details in WAKEMONEY.** It's public. Everything stays in their private repo.
@@ -42,13 +43,13 @@ No folder yet, only a web address? From WAKEMONEY: `node tools/maker/engine/live
 |---|---|---|
 | "start the practice run" | nothing | `bash .claude/skills/site-live/practice.sh` from WAKEMONEY. Sean's account is open and locked already? Then `next` two times |
 | "go on with the practice run: saugus-garage-4821.pages.dev, step 4" | nothing | `bash .claude/skills/site-live/practice.sh saugus-garage-4821.pages.dev 4`. No step? Leave it out, it looks at the link |
-| "done" | | `next`, or `next <word>` when it asks for a name or a link |
+| "done" | | `next`, or `next "<their words>"` when it asks for a name, a link or a line on the screen |
 | "who has tonys.com?" | | `who tonys.com` |
 | "they don't have an address" | | `buy`. Bought? Put it in site.json, build, check, and `up` first. Then `up live` |
 | "they lost the login" | | `lost` |
 | "where are we with Tony's?" | | `status`, then `next --again` |
 | "put it on a practice link" | it's built and checked | `up` |
-| "they said good to go" | you have the owner's words and the day | `up live --ok "<their words>, by text, Dec 24"` |
+| "they said good to go" | you have the owner's words and the day | `up live --ok "<their words>, by text, Dec 24"`. They have email on that address? Add `--opens "<what they type or tap to open it>"`, in their words. Nothing starts without it |
 | "somebody else does it" | who | the same, plus `--by "their old web person"` |
 | "is it up?" | | `next`, or `status` when nothing's waiting |
 | "their email stopped" | | `status` first, it names what changed. Email rows missing: `undo` gives only those, and the website stays up. None missing, or "still no email": `undo` gives the rest, and the old website comes back |

@@ -9,7 +9,7 @@ const walk = (d, p = '') => fs.readdirSync(d, { withFileTypes: true }).flatMap(e
 const unzip = f => { const b = fs.readFileSync(f), o = {}; for (let i = b.readUInt32LE(b.length - 6), n = b.readUInt16LE(b.length - 12); n--;) { const nl = b.readUInt16LE(i + 28), at = b.readUInt32LE(i + 42), z = b.readUInt32LE(i + 20), from = at + 30 + b.readUInt16LE(at + 26) + b.readUInt16LE(at + 28); o['/' + b.toString('utf8', i + 46, i + 46 + nl)] = zlib.inflateRawSync(b.subarray(from, from + z)); i += 46 + nl + b.readUInt16LE(i + 30) + b.readUInt16LE(i + 32) } return o };
 
 // dns: "theirname.com MX": ["10 mail.x.com"] · "who theirname.com": { by, since, until } · "theirname.com FORWARD": "https://…" · "www.x.com SITE": { code, body }
-// memory = the same rows, but what the public lists still remember · down = types nobody answers for, or "*" · closed = the company's nameserver can't be asked · extra = more websites in the account · ttl
+// memory = the same rows, but what the public lists still remember · down = types nobody answers for, or "*" · closed = the company's nameserver can't be asked · extra = more websites in the account · forgets = Cloudflare says yes to an address and doesn't keep it · ttl
 export async function pretend(port, dns = {}) {
   const P = {}, files = {}, log = [];
   const wire = d => ({ id: d.id, url: `https://${d.id.slice(0, 8)}.${d.p}.pages.dev`, project_name: d.p, environment: 'production', created_on: d.at, aliases: [], latest_stage: { name: 'deploy', status: 'success' }, deployment_trigger: { metadata: { branch: 'main', commit_message: d.say } } });
@@ -40,7 +40,7 @@ export async function pretend(port, dns = {}) {
     if (!what) return q.method == 'DELETE' ? (delete P[name], ok(null)) : ok(show(p)); if (what == 'upload-token') return ok({ jwt: JWT });
     if (what == 'deployments') { const d = p.all.find(d => d.id == id); if (id && !d) return no(404, 8000009, 'Deployment not found'); if (act == 'rollback') return ok(wire(p.now = d)); if (id) return ok(wire(d)); if (q.method != 'POST') return ok(p.all.map(wire));
       const f = await new Response(b, { headers: { 'content-type': q.headers['content-type'] } }).formData(); return ok(wire(put(p, f.get('commit_message'), JSON.parse(f.get('manifest'))))) }
-    if (what == 'domains') { if (q.method == 'POST') { const n = JSON.parse(b).name; if (p.domains[n]) return no(409, 8000018, 'You have already added this custom domain.'); p.domains[n] = 1; return ok({ name: n, status: 'initializing' }) } if (q.method == 'DELETE') { delete p.domains[id]; return ok(null) }
+    if (what == 'domains') { if (q.method == 'POST') { const n = JSON.parse(b).name; if (p.domains[n]) return no(409, 8000018, 'You have already added this custom domain.'); if (!dns.forgets) p.domains[n] = 1; return ok({ name: n, status: 'initializing' }) } if (q.method == 'DELETE') { delete p.domains[id]; return ok(null) }
       const st = n => ({ name: n, status: dot(dns[n + ' CNAME']?.[0]) == p.sub ? 'active' : 'pending' }); return ok(id ? st(id) : Object.keys(p.domains).map(st)) }
     no(404, 7003, 'Could not route') });
 
