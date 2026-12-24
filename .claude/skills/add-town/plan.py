@@ -62,15 +62,24 @@ M=[S['top'].strip(),'']; save=lambda p,**k:OUT.append(dict(**k,time=G[p['g']][2]
 for who in S['who']:
     home=[p for p in P if p['twice'] and p['town'] in who['towns'] and p['id'] not in used]; more=[p for p in P if p['twice'] and p['town'] in who.get('fill',[]) and p['id'] not in used]; L=(home+more)[:who['max']]; used|={p['id'] for p in L}
     # Days already handed out stay as they are. Whoever dropped out is replaced by the best name of the same kind, and new names get new days after the last one.
-    old=collections.defaultdict(list); by={p['id']:p for p in L}; [old[o['date']].append(o) for o in OLD if o['who']==who['name'] and o['date']]; kept={o['id'] for q in old.values() for o in q if o['id'] in by}; pool=[p for p in L if p['id'] not in kept]; D=[]
+    # "late" in plan.json: the newest sign of life is old, so they get the very last days.
+    LATE=[p for p in L if p['id'] in S.get('late',{})]; by={p['id']:p for p in L if p not in LATE}; old=collections.defaultdict(list); [old[o['date']].append(o) for o in OLD if o['who']==who['name'] and o['date']]; old={d:q for d,q in old.items() if not all(o['id'] in S.get('late',{}) for o in q)}
+    kept={o['id'] for q in old.values() for o in q if o['id'] in by}; pool=[p for p in by.values() if p['id'] not in kept]; D=[]; per=who['per_day']; near=lambda p,w:min(G[p['g']][1],4)==min(w,4)
     for d in sorted(old):
-        q=[by[o['id']] for o in old[d] if o['id'] in by]
+        q=[by[o['id']] for o in old[d] if o['id'] in by]; mon=dt.date.fromisoformat(d).weekday()==0
         for o in old[d]:
             if o['id'] in by: continue
-            w=G[gi(o['kind'])][1]; new=next((p for p in pool if p['g']==gi(o['kind'])),None) or next((p for p in pool if G[p['g']][1]==w and p['g']!=4),None); print(d,o['id'],o['name'],'is out,',(new['id']+' '+new['name']+' takes the place') if new else 'nobody of that kind left')
+            w=G[gi(o['kind'])][1]; new=next((p for p in pool if p['g']==gi(o['kind'])),None) or next((p for p in pool if near(p,w) and not(mon and p['g']==4)),None); print(d,o['id'],o['name'],'is out,',(new['id']+' '+new['name']+' takes the place') if new else 'nobody of that kind left')
             if new: pool.remove(new); q.append(new)
+        while len(q)<per and pool:
+            new=next((p for p in pool if p['g'] in {x['g'] for x in q}),None) or next((p for p in pool if not(mon and p['g']==4)),None)
+            if not new: break
+            pool.remove(new); q.append(new)
         if q: D.append((dt.date.fromisoformat(d),q))
-    D+=order(pack(pool,who['per_day']),D[-1][0]+dt.timedelta(1) if D else dt.date.fromisoformat(who['start']));
+    nxt=lambda:D[-1][0]+dt.timedelta(1) if D else dt.date.fromisoformat(who['start'])
+    D+=order(pack(pool,per),nxt()); short=D.pop()[1] if LATE and D and len(D[-1][1])<per else []; D+=order(pack(short,per),nxt()) if not LATE else []
+    if LATE:   # fill up the last short day with them, then their own days
+        room=(per-len(short))%per; q=short+LATE[:room]; D+=([(order([q],nxt())[0])] if q else []); D+=order(pack(LATE[room:],per),nxt()) if LATE[room:] else []
     M+=[f"# {who['name']}: {len(L)} names",'',who['note'],'']
     for k,(d,q) in enumerate(D,1):
         q.sort(key=lambda p:(G[p['g']][1],p['g'],-p['rank'])); gs=list(dict.fromkeys(p['g'] for p in q)); big=[g for g,_ in collections.Counter(p['g'] for p in q).most_common(2)]; M+=[f"## Day {k}, {d.strftime('%a %b')} {d.day}: {' + '.join(G[g][0].split(',')[0] if len(gs)>1 else G[g][0] for g in big)}{' + more' if len(gs)>2 else ''}",'']; j=0

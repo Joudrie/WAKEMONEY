@@ -3273,7 +3273,7 @@
   "id": "Mal-42",
   "name": "Expert Eyebrow Threading",
   "open": "probably",
-  "why": "Yellow Pages agrees on phone and address; no dated proof",
+  "why": "Yellow Pages and our record agree on phone and address; no dated proof",
   "site": "page",
   "phone": "(781) 333-1459",
   "phone_ok": "listed",
@@ -3281,7 +3281,7 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed as 14 years in business. Only a bare directory page found.",
+  "note": "Listed as 14 years in business. Only a bare directory page found. It lists Mon-Sat until 6 PM, closed Sunday.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "your services, prices and hours",
@@ -3291,7 +3291,7 @@
    "https://experteyebrowthreading.localsearch.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-64",
@@ -3320,7 +3320,7 @@
   "id": "Mal-94",
   "name": "Edwin C Lucey Insurance",
   "open": "probably",
-  "why": "Yellow Pages listing agrees with our phone and address; undated",
+  "why": "Yellow Pages and our record agree on phone and address; undated",
   "site": "down",
   "phone": "(781) 324-8050",
   "phone_ok": "listed",
@@ -3328,9 +3328,9 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed web address shows a blank server setup page. The listing also gives (781) 322-3773.",
+  "note": "Their listed web address shows only a hosting company's default page. Yellow Pages lists Mon-Fri 8:30 to 5, a second number (781) 322-3773, and an email at luceyins.com, so they may still use that address for mail.",
   "skip": "",
-  "wrong": "I looked you up and luceyins.com only shows a blank server setup page, not your agency.",
+  "wrong": "I opened luceyins.com and it just says Web Server's Default Page, your agency isn't on it.",
   "offer": "a button to ask for a quote",
   "hours": "",
   "source": [
@@ -3338,37 +3338,38 @@
    "https://www.yellowpages.com/malden-ma/mip/edwin-c-lucey-insurance-agency-10272050"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-106",
   "name": "J.K.A Auto & Truck Center",
   "open": "probably",
-  "why": "Record and Yellow Pages listing agree on phone and address; no dated proof",
-  "site": "none",
+  "why": "Yellow Pages listing and its directory page agree on phone and address. Nothing dated.",
+  "site": "page",
   "phone": "(781) 324-9741",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "The listing calls it JKA Automobile Stereo Sound Systems Service, so ask what they do now.",
+  "note": "The listing calls it JKA Automobile Stereo Sound Systems Service, so ask what they do now. No hours listed.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "a clear list of your auto services",
+  "wrong": "I couldn't find a website for you, only a listing under a car stereo name.",
+  "offer": "what you fix, cars and trucks",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/jka-automobile-stereo-sound-systems-service-503758731",
+   "https://jkaautomobilestereosoundsystemsservice.localsearch.com/",
    "http://jkaautomobilestereosoundsystemsservice.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-129",
   "name": "Paul's Foreign Auto Repair",
   "open": "probably",
-  "why": "Superpages listing agrees on phone and address, 35 years in business. Nothing dated.",
+  "why": "Yellow Pages and Superpages agree on phone and address, in business since 1991. Nothing dated.",
   "site": "down",
   "phone": "(781) 397-9020",
   "phone_ok": "listed",
@@ -3376,16 +3377,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed as Paul's Foreign Auto, since 1991. Their listed web address is no longer registered. A shop with a similar name in Newton is not shown to be connected.",
+  "note": "Listed as Paul's Foreign Auto, weekdays 8 to 5:30. Nobody owns paulsforeignautomalden.com any more, so it could be registered again.",
   "skip": "",
-  "wrong": "The web address listed for you, paulsforeignautomalden.com, doesn't open.",
-  "offer": "a button to book a repair",
+  "wrong": "The website listed for you, paulsforeignautomalden.com, doesn't open.",
+  "offer": "which foreign cars you fix, and hours",
   "hours": "",
   "source": [
-   "https://www.superpages.com/malden-ma/bpp/pauls-foreign-auto-591151"
+   "https://www.yellowpages.com/malden-ma/mip/pauls-foreign-auto-591151",
+   "https://www.superpages.com/malden-ma/bpp/pauls-foreign-auto-591151",
+   "https://rdap.verisign.com/com/v1/domain/paulsforeignautomalden.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-163",
@@ -3489,28 +3492,31 @@
  {
   "id": "Mal-250",
   "name": "The Pooch Room",
-  "open": "probably",
-  "why": "Lantern listings agree on a Malden shop at this address and phone, but they are undated",
-  "site": "none",
+  "open": "yes",
+  "why": "Own website poochroom.com lists this address and phone; its sitemap says it was updated Nov 13 2026 and the footer says 2026",
+  "site": "fine",
   "phone": "(617) 665-7297",
-  "phone_ok": "listed",
-  "website": "",
+  "phone_ok": "site",
+  "website": "https://poochroom.com/",
   "ask_for": "",
   "stars": "4.9 (324)",
-  "page": "",
-  "note": "Dog groomer, seen in the search on a directory called Lantern, which also lists a second shop in Winthrop. Patch wrote in Dec 2019 that it opened at 190 Salem St, so it seems to have moved since. thepoochroom.com only says Launching Soon and may not be theirs, so ask.",
+  "page": "https://www.facebook.com/thepoochroomtpr",
+  "note": "Dog groomer with two shops, Malden and Winthrop. Already has a good website at poochroom.com that fits a phone, so nothing to sell here.",
   "skip": "",
-  "wrong": "I couldn't find a working website for you. thepoochroom.com just says \"Launching Soon\", is that one yours?",
-  "offer": "a button to book a groom",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
+   "https://poochroom.com/",
+   "https://poochroom.com/our-pooch-room-reviews",
+   "https://poochroom.com/sitemap.website.xml",
+   "https://thepoochroom.com/",
    "https://lantern.llc/b/the-pooch-room-malden/book",
    "https://lantern.llc/b/the-pooch-room-crest-ave-winthrop",
-   "https://patch.com/massachusetts/malden/dog-groomer-opens-shop-malden",
-   "https://thepoochroom.com/"
+   "https://patch.com/massachusetts/malden/dog-groomer-opens-shop-malden"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-265",
@@ -3524,17 +3530,17 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Brake and alignment shop. Only directory pages found.",
+  "note": "Brake and alignment shop. Yellow Pages says Mon-Fri 9 to 4 and 37 years in business. The only web page is one the directory made.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "a button to call about brake work",
+  "offer": "a button to call about brakes",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/exchange-brake-alignment-inc-18159169",
    "https://exchangebrakealignmentinc.localsearch.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-302",
@@ -3564,32 +3570,33 @@
   "id": "Mal-315",
   "name": "Fernandez Style Barber Shop",
   "open": "yes",
-  "why": "Booksy page shows reviews dated December 2026",
+  "why": "Booksy page shows reviews dated up to Dec 23, 2026",
   "site": "page",
   "phone": "(781) 480-4097",
   "phone_ok": "listed",
   "website": "",
-  "ask_for": "",
+  "ask_for": "Rey Christopher Bernardo",
   "stars": "4.8 (199)",
-  "page": "https://www.facebook.com/Fernandez-style-Barber-Shop-104709218131061/",
-  "note": "Listed as Fernandez Barber at this address. Has a Booksy booking page and a bare directory page. A second shop, Fernandez BarberShop 2, books separately.",
+  "page": "https://www.instagram.com/fernandez_style",
+  "note": "Yellow Pages calls it Fernandez Barber. It has a Booksy booking page, which names Rey Christopher Bernardo as an owner. Fernandez BarberShop 2 at 1000 Eastern Ave is a separate page and a separate lead.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only your Booksy page and directory listings.",
   "offer": "your barbers, photos and a booking button",
-  "hours": "8am-8pm (Booksy)",
+  "hours": "Thu 8 AM - 8 PM (Booksy)",
   "source": [
    "https://booksy.com/en-us/492737_fernandez-style-barber-shop_barber-shop_22273_malden",
    "https://fernandezbarber.localsearch.com/",
-   "https://www.yellowpages.com/malden-ma/mip/fernandez-barber-559187991"
+   "https://www.yellowpages.com/malden-ma/mip/fernandez-barber-559187991",
+   "https://booksy.com/en-us/635743_fernandez-barbershop-2_barber-shop_22273_malden"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-336",
   "name": "Be Limitless Inc",
   "open": "probably",
-  "why": "Yellow Pages listing agrees with our record on name, phone and address; nothing dated 2026 found",
+  "why": "Yellow Pages agrees with our record on name, phone and address; nothing dated",
   "site": "none",
   "phone": "(781) 605-8115",
   "phone_ok": "listed",
@@ -3597,7 +3604,7 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed as a gym. Yellow Pages shows it open weekdays 5 am to 8 pm and Saturday 6 am to 2 pm, but that listing has no date.",
+  "note": "Listed as a gym. Yellow Pages shows weekdays 5 am to 8 pm and Saturday 6 am to 2 pm, undated. A hair salon is listed at the same address.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only a Yellow Pages listing.",
   "offer": "your gym hours and a way to join",
@@ -3606,7 +3613,7 @@
    "https://www.yellowpages.com/malden-ma/mip/be-limitless-inc-547307964"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-346",
@@ -3620,17 +3627,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Site has unfinished filler text. Skippy's Automotive is also listed at 93 Maplewood St.",
+  "note": "Newish site that fits a phone but was never finished: Latin filler where the reviews go, no contact form, and the buttons go nowhere. Skippy's Automotive, a different phone, is also listed at 93 Maplewood St.",
   "skip": "",
-  "wrong": "Your website, bostonautoworks.com, still has Latin filler text where your reviews should be.",
-  "offer": "your auto services and a quote request",
+  "wrong": "On your website the Get a Quote button does nothing, and the customer reviews are still Latin filler text.",
+  "offer": "a quote button that really works",
   "hours": "",
   "source": [
    "https://bostonautoworks.com/",
+   "https://www.yellowpages.com/malden-ma/mip/skippys-automotive-10534855",
    "http://bostonautoworksbestrepairsmalden.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-347",
@@ -3661,7 +3669,7 @@
   "id": "Mal-348",
   "name": "Tiger Auto",
   "open": "probably",
-  "why": "Only undated listings, but they agree on name, phone and hours; newest review found is from 2018",
+  "why": "Yellow Pages, Superpages and a directory page agree on name, phone and hours. Newest dated trace is a 2018 review.",
   "site": "page",
   "phone": "(781) 333-3663",
   "phone_ok": "listed",
@@ -3669,18 +3677,18 @@
   "ask_for": "",
   "stars": "1.0 (1)",
   "page": "",
-  "note": "Listed as Tiger Auto Service at 854 Eastern Ave, not 856. The only web page found is a bare directory page with phone and hours. Listings show Mon to Fri 8 to 6, Sat 8 to 3.",
+  "note": "Listed as Tiger Auto Service at 854 Eastern Ave, not 856, since 2006. Weekdays 8 to 6, Saturday 8 to 3. Listing also shows (781) 333-3526.",
   "skip": "",
-  "wrong": "I looked you up and couldn't find a website for you, only a bare listing page with your phone and hours.",
-  "offer": "repairs you do, hours, a call button",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "your repairs, hours and a call button",
   "hours": "",
   "source": [
-   "https://tigerautoservicema.localsearch.com/",
    "https://www.yellowpages.com/malden-ma/mip/tiger-auto-service-7077406",
-   "https://www.superpages.com/malden-ma/bpp/tiger-auto-service-7077406"
+   "https://www.superpages.com/malden-ma/bpp/tiger-auto-service-7077406",
+   "https://tigerautoservicema.localsearch.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-353",
@@ -3764,16 +3772,17 @@
   "ask_for": "",
   "stars": "",
   "page": "https://m.facebook.com/gpmotorcyclesupply",
-  "note": "Motorcycle parts and repair, listed as GP Motor Cycle Supply. The listing links a Facebook page that asks for a login.",
+  "note": "Yellow Pages calls it GP Motor Cycle Supply: motorcycle parts and repair, Mon-Fri 10 to 6, Sat 10 to 2. A body shop, Automotive Engineering, is listed at 420 Broadway too, with its own phone.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only listings and a Facebook link.",
-  "offer": "your repair services and shop hours",
+  "wrong": "I couldn't find a website for you, only a Yellow Pages listing with a Facebook link.",
+  "offer": "your repair services, parts and shop hours",
   "hours": "",
   "source": [
-   "https://www.yellowpages.com/malden-ma/mip/gp-motor-cycle-supply-8071703"
+   "https://www.yellowpages.com/malden-ma/mip/gp-motor-cycle-supply-8071703",
+   "https://www.yellowpages.com/malden-ma/mip/automotive-engineering-9472042"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-395",
@@ -3909,48 +3918,51 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Site fits a phone over http, but the https address fails with a certificate error and the footer says 2016.",
+  "note": "Weak lead: the site works and looks tidy on a phone. What's wrong is that it isn't secure, even on the form where patients ask for an appointment, and it's dated 2016.",
   "skip": "",
-  "wrong": "The secure https version of smartdentalma.com gives a security error, and the footer still says 2016.",
+  "wrong": "Your website says 'Not secure' at the top on a phone, and the bottom still says 2016.",
   "offer": "a secure new patient appointment request",
   "hours": "",
   "source": [
    "http://smartdentalma.com/",
    "http://smartdentalma.com/contact/",
+   "http://smartdentalma.com/appointments/",
    "https://www.yellowpages.com/malden-ma/mip/jeonglee-dmd-pc-inc-520643536"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-446",
   "name": "Malden Machine",
   "open": "probably",
-  "why": "Record and Yellow Pages listing agree on phone and address; no dated proof; listing says 34 years in business",
-  "site": "none",
+  "why": "Yellow Pages agrees on phone and address, 34 years in business. Nothing dated; its one review is from 2008.",
+  "site": "page",
   "phone": "(781) 322-3246",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "5.0 (1)",
   "page": "",
-  "note": "Listing hours: weekdays 8-5.",
+  "note": "Also listed as Malden Automotive, weekdays 8 to 5. maldenmachine.com shows only a web host's blank page and doesn't say whose it is. Ask if it's theirs.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "your machine shop and repair services listed",
+  "offer": "the machine work and repairs you do",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/malden-machine-5984565",
+   "https://maldenmachine.localsearch.com/",
+   "http://maldenmachine.com/",
    "http://maldenmachine.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-516",
   "name": "Federal Bookkeeping and Tax Services",
   "open": "probably",
-  "why": "Listing agrees on phone and address; nothing dated",
+  "why": "Yellow Pages and our record agree on phone and address, 53 years in business; nothing dated",
   "site": "down",
   "phone": "(781) 324-6195",
   "phone_ok": "listed",
@@ -3958,23 +3970,24 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Web address now goes to a domain for-sale page.",
+  "note": "Yellow Pages also calls them Federal Tax Service and says 53 years in business. The web address it gives now goes to a GoDaddy for-sale page.",
   "skip": "",
-  "wrong": "I looked you up and taxserviceinc.com is up for sale.",
+  "wrong": "Yellow Pages sends people to taxserviceinc.com, and that address is up for sale.",
   "offer": "your tax services and a call button",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/federal-bookkeeping-tax-service-26141301",
+   "http://taxserviceinc.com/",
    "http://taxserviceinc.com/lander"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-531",
   "name": "Malden Sewer Cleaning",
-  "open": "probably",
-  "why": "Yellow Pages listing matches our phone and address; only undated",
+  "open": "unsure",
+  "why": "Only one undated directory entry, repeated on a sister site, and an auto repair shop gives the same street address on its own website",
   "site": "none",
   "phone": "(781) 480-7327",
   "phone_ok": "listed",
@@ -3982,16 +3995,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only a directory listing found, which says open 24 hours. Generic name, so confirm who answers.",
+  "note": "Hardly any trace. The address is the same as WAR Automotive Technology, a car repair shop. The name is generic, so it could be a call service. Ask who you are talking to first.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "a tap-to-call button for sewer emergencies",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
-   "https://www.yellowpages.com/malden-ma/mip/malden-sewer-cleaning-475523907"
+   "https://www.yellowpages.com/malden-ma/mip/malden-sewer-cleaning-475523907",
+   "https://www.superpages.com/malden-ma/bpp/malden-sewer-cleaning-475523907",
+   "https://warautotech.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-539",
@@ -4020,7 +4035,7 @@
   "id": "Mal-547",
   "name": "Greater Boston Early Learning Academy",
   "open": "probably",
-  "why": "ChildcareCenter.us shows an active state license, last checked Oct 2, 2026",
+  "why": "ChildcareCenter.us shows an active state license, issued Mar 3, 2025, last checked Oct 2, 2026",
   "site": "down",
   "phone": "(781) 853-7509",
   "phone_ok": "listed",
@@ -4028,20 +4043,21 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Goes by Greater Boston Early Academy. The license listing gives (781) 853-7509 and 37 Florence St; our record had (781) 420-0326 and 144 Commercial St, which Care.com also showed. If the first number fails, that other one is not confirmed.",
+  "note": "Goes by Greater Boston Early Academy. The license listing gives this phone and 37 Florence St, not the 144 Commercial St we have. Another day care, Cherry Blossom Education Corp, is listed at 37 Florence St too, so ask who you've reached. Their web address looks like it ran out in September.",
   "skip": "",
-  "wrong": "I looked you up and greaterbostonearlyacademy.com only shows an error that says the page can't be displayed.",
+  "wrong": "I went to greaterbostonearlyacademy.com and your website doesn't come up.",
   "offer": "your programs, ages and a tour button",
   "hours": "",
   "source": [
    "https://childcarecenter.us/provider_detail/greater-boston-early-academy-malden-ma",
    "https://www.carelulu.com/childcare-in-malden-ma-02148/greater-boston-early-academy-malden/648501",
-   "https://www.care.com/b/l/greater-boston-early-academy/malden-ma",
    "https://www.greaterbostonearlyacademy.com/",
-   "https://rdap.verisign.com/com/v1/domain/greaterbostonearlyacademy.com"
+   "https://rdap.verisign.com/com/v1/domain/greaterbostonearlyacademy.com",
+   "https://www.yellowpages.com/malden-ma/mip/cherry-blossom-education-corp-523916430",
+   "https://www.care.com/b/l/greater-boston-early-academy/malden-ma"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-588",
@@ -4070,26 +4086,29 @@
  {
   "id": "Mal-620",
   "name": "F A Carmichael Dentistry Inc",
-  "open": "probably",
-  "why": "Record and listing agree on phone and address, undated",
-  "site": "down",
+  "open": "moved",
+  "why": "Lakeside Dental in Wakefield (site says 2026) has this phone, and two listings put Dr. Carmichael at its address, 607 North Ave",
+  "site": "fine",
   "phone": "(781) 324-5210",
-  "phone_ok": "listed",
-  "website": "https://carmichaeldmd.com",
+  "phone_ok": "site",
+  "website": "https://lakesidedentalma.com/",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "carmichaeldmd.com is now a GoDaddy parked page.",
-  "skip": "",
-  "wrong": "I looked you up and carmichaeldmd.com only shows a GoDaddy parked page.",
-  "offer": "a new patient appointment request button",
+  "note": "Now at 607 North Ave in Wakefield as Lakeside Dental, with a good website that fits a phone.",
+  "skip": "same as Wak-1033",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
-   "https://carmichaeldmd.com",
-   "https://www.yellowpages.com/malden-ma/mip/f-a-carmichael-dentistry-inc-531485776"
+   "https://lakesidedentalma.com/",
+   "https://www.yellowpages.com/wakefield-ma/mip/dr-francis-a-carmichael-dmd-580237780",
+   "https://practicefinder.newpatientsinc.com/dental/dr-francis-carmichael-dmd-wakefield-ma/",
+   "https://www.yellowpages.com/malden-ma/mip/f-a-carmichael-dentistry-inc-531485776",
+   "https://carmichaeldmd.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-637",
@@ -4214,31 +4233,34 @@
   "id": "Mal-696",
   "name": "Lender Maplewood Llc",
   "open": "probably",
-  "why": "Record and listings agree on phone and address, undated",
-  "site": "none",
+  "why": "Three Yellow Pages entries and a dental directory agree on phone and address, undated",
+  "site": "down",
   "phone": "(781) 321-2311",
   "phone_ok": "listed",
-  "website": "",
+  "website": "https://www.maplewooddent.com",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed at 635 Salem St under Dr. Philip Conti and Dr. Christopher McCormack; also appears as Maplewood Dental Associates.",
+  "note": "Ask for Maplewood Dental Associates, not Lender Maplewood. Dr. Conti and Dr. McCormack are listed there. Same place as Mal-1272, so call once.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
+  "wrong": "The web address listed for you, maplewooddent.com, doesn't open.",
   "offer": "a new patient appointment request button",
   "hours": "",
   "source": [
+   "https://practicefinder.newpatientsinc.com/dental/dr-philip-conti-dmd-malden-ma/",
+   "https://www.yellowpages.com/malden-ma/mip/maplewood-dental-associates-5613593",
    "https://www.yellowpages.com/malden-ma/mip/conti-philip-b-dmd-527603382",
-   "https://www.yellowpages.com/malden-ma/mip/mccormack-jr-christopher-dmd-552378522"
+   "https://www.yellowpages.com/malden-ma/mip/mccormack-jr-christopher-dmd-552378522",
+   "https://www.maplewooddent.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-725",
   "name": "T&J Auto Service, Inc.",
   "open": "probably",
-  "why": "Birdeye and BBB listings agree on 36 Charles St; no dated 2026 proof",
+  "why": "First look: Birdeye and BBB listings agree on 36 Charles St. Newest dated review we saw is from Dec 2016",
   "site": "down",
   "phone": "(781) 397-0801",
   "phone_ok": "listed",
@@ -4246,24 +4268,24 @@
   "ask_for": "",
   "stars": "4.6 (93)",
   "page": "",
-  "note": "Listed at 36 Charles St, not 30. The listing phone differs from the one on record, (781) 322-4343, which was not confirmed.",
+  "note": "Listed at 36 Charles St, not 30. Only Birdeye shows this number, our record had (781) 322-4343. If this one fails, try that one once.",
   "skip": "",
-  "wrong": "I typed in tjautoservice.com, the web address listed for you, and got an auto shop in Arlington, Virginia.",
-  "offer": "your repair and auto glass services",
+  "wrong": "I typed in tjautoservice.com, the web address listed for you, and got a garage in Arlington, Virginia.",
+  "offer": "your repairs, hours and a call button",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/t-j-auto-services-inc-156036515651036",
-   "https://bbb.org/us/ma/malden/category/auto-repair/accredited",
-   "https://tjautoservice.com"
+   "https://tjautoservice.com",
+   "https://bbb.org/us/ma/malden/category/auto-repair/accredited"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-757",
   "name": "Uni Auto Rental",
   "open": "probably",
-  "why": "Yellow Pages listing agrees with our phone and address; undated",
+  "why": "Yellow Pages and our record agree on phone and address; undated",
   "site": "none",
   "phone": "(781) 605-0345",
   "phone_ok": "listed",
@@ -4271,16 +4293,17 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Car rental at 369 Salem St. Only a directory listing found.",
+  "note": "Car and truck rental at 369 Salem St, listed as 10 years in business, Mon-Fri 9 to 7 and Sat 10 to 5. uniautorental.com exists but only shows a Google error page, and nothing on it says whose it is.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "your rental cars and how to reserve one",
   "hours": "",
   "source": [
-   "https://www.yellowpages.com/malden-ma/mip/uni-auto-rental-inc-540899302"
+   "https://www.yellowpages.com/malden-ma/mip/uni-auto-rental-inc-540899302",
+   "https://uniautorental.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-777",
@@ -4311,48 +4334,53 @@
   "id": "Mal-784",
   "name": "Law Office Of Debra A. Bergin",
   "open": "probably",
-  "why": "Yellow Pages listing agrees with our phone and address; undated",
-  "site": "none",
+  "why": "Two Yellow Pages entries agree with our phone, one of them with our address; undated",
+  "site": "page",
   "phone": "(781) 324-2700",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "A second listing has the same phone at 1 Pleasant St, so check the office address. Only directory pages found.",
+  "note": "General practice lawyer. Directories show the same phone at two addresses, 90 Salem St and 1 Pleasant St, so ask which office is right.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "your practice areas and how to reach you",
+  "wrong": "I couldn't find a website for you, only directory pages, and they give two different addresses, 90 Salem St and 1 Pleasant St.",
+  "offer": "your right address, hours and phone",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/law-office-of-debra-577772327",
-   "https://www.yellowpages.com/malden-ma/mip/debra-a-bergin-479696511"
+   "https://www.yellowpages.com/malden-ma/mip/debra-a-bergin-479696511",
+   "https://lawofficeofdebra.localsearch.com/",
+   "https://debraabergin.localsearch.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-798",
   "name": "Masters Auto Collision",
   "open": "probably",
-  "why": "Record and listing agree on phone and address, undated",
-  "site": "none",
+  "why": "Two directories, Yellow Pages and Hub.biz, agree on phone and address. Nothing dated.",
+  "site": "page",
   "phone": "(781) 605-0499",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/1554653471471944",
-  "note": "Only directory listings found. Their Facebook page asked for a login, so it was not read.",
+  "note": "Listing hours: Monday to Saturday 8 to 5. Several other garages list 165 Eastern Ave too, one of them also a collision shop, so ask for Masters by name.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "collision repair photos and an estimate button",
+  "offer": "before and after photos of collision work",
   "hours": "",
   "source": [
-   "https://www.yellowpages.com/malden-ma/mip/masters-auto-collision-inc-505635449"
+   "https://www.yellowpages.com/malden-ma/mip/masters-auto-collision-inc-505635449",
+   "https://mastersautocollisioninc.localsearch.com/",
+   "https://masters-auto-collision-inc.hub.biz/",
+   "https://www.yellowpages.com/malden-ma/mip/united-auto-repair-collision-center-482437109"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-802",
@@ -4406,7 +4434,7 @@
   "id": "Mal-814",
   "name": "BatCave",
   "open": "yes",
-  "why": "Service added to their booking page June 2026; Linktree updated December 2026",
+  "why": "Service added to their booking page June 12, 2026; Linktree updated Dec 23, 2026",
   "site": "page",
   "phone": "(617) 949-1184",
   "phone_ok": "site",
@@ -4414,17 +4442,20 @@
   "ask_for": "Bethany Terrill",
   "stars": "",
   "page": "https://instagram.com/b.a.t.hair",
-  "note": "BatCave books through a GlossGenius page under the name Bethany Terrill, at 4 Cross St Unit 4. The page shows Thursdays closed.",
+  "note": "BatCave books through a GlossGenius page under the name Bethany Terrill, at 4 Cross St Unit 4. The page shows Wednesdays, Thursdays and Sundays closed.",
   "skip": "",
   "wrong": "I couldn't find a website of your own, only a Linktree and a booking page.",
   "offer": "your haircut menu and a booking button",
-  "hours": "closed Thursdays (booking page)",
+  "hours": "Closed Thursdays (booking page)",
   "source": [
    "https://linktr.ee/battyrat",
+   "https://bethanyterrill.glossgenius.com/about",
+   "https://bethanyterrill.glossgenius.com/services",
+   "https://bethanyterrill.glossgenius.com/contact",
    "https://bethanyterrill.glossgenius.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-819",
@@ -4523,8 +4554,8 @@
  {
   "id": "Mal-910",
   "name": "E E Burns and Son",
-  "open": "probably",
-  "why": "Record and Yellow Pages agree on phone and address; only undated listings",
+  "open": "unsure",
+  "why": "One undated Yellow Pages listing. A second funeral home, Henry R Howard, is listed at the same address with another number",
   "site": "down",
   "phone": "(781) 322-0194",
   "phone_ok": "listed",
@@ -4532,18 +4563,19 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/162717633748082",
-  "note": "This is a funeral home, not a daycare. Their web address doesn't load.",
+  "note": "Funeral home, not a daycare. We couldn't prove it's still open: the web address is gone and another funeral home is listed at the same address.",
   "skip": "",
-  "wrong": "I looked you up and burnsfuneralhomemalden.com doesn't load.",
-  "offer": "service notices and how to reach you",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/e-e-burns-son-13078509",
+   "https://www.yellowpages.com/malden-ma/mip/howard-henry-r-funeral-home-14441660",
    "http://www.burnsfuneralhomemalden.com",
    "http://burnsfuneralhomemalden.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-921",
@@ -4557,18 +4589,18 @@
   "ask_for": "",
   "stars": "4.8 (272)",
   "page": "",
-  "note": "Used car dealer. Their old web address now shows a 'domain is no longer active' notice. Another auto business is listed at the same address. No review dated 2026 seen.",
+  "note": "Used car dealer. Their web address now shows a car-dealer software company's page saying the domain is no longer active. Several other businesses share 17 Charles St. No review dated 2026 seen.",
   "skip": "",
   "wrong": "I went to autosbazaar.com and it says the domain is no longer active.",
   "offer": "your cars for sale with photos and prices",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/autos-bazaar-corp-167733328634894",
-   "https://reviews.birdeye.com/d/automotive/malden-ma",
-   "https://www.autosbazaar.com/"
+   "https://www.autosbazaar.com/",
+   "https://reviews.birdeye.com/d/automotive/malden-ma"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-947",
@@ -4599,7 +4631,7 @@
   "id": "Mal-963",
   "name": "E&C Barber Shop",
   "open": "probably",
-  "why": "Yellow Pages agrees on phone and address; no dated proof",
+  "why": "Yellow Pages and our record agree on phone and address; no dated proof",
   "site": "page",
   "phone": "(781) 397-7740",
   "phone_ok": "listed",
@@ -4607,7 +4639,7 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Yellow Pages also calls it Ray's Barbershop and lists a second number, (781) 388-8277.",
+  "note": "Yellow Pages also calls it Ray's Barbershop and lists a second number, (781) 388-8277. No hours or reviews anywhere, so it's one of the thinner ones.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "your hours, prices and a call button",
@@ -4617,13 +4649,13 @@
    "https://ecbarbershop.localsearch.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-970",
   "name": "Birenbaum & Goldberg",
   "open": "probably",
-  "why": "Two listings agree with our phone and address; undated",
+  "why": "Two Yellow Pages entries agree with our phone and address; undated",
   "site": "down",
   "phone": "(781) 388-3700",
   "phone_ok": "listed",
@@ -4631,24 +4663,25 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Injury and workers comp firm. Their web address is parked at GoDaddy. A listing also gives (781) 399-4115.",
+  "note": "Injury law firm in Suite 202, the same suite as Ronald A Pressman. Their web address shows a GoDaddy parking page. The listing also gives (781) 399-4115.",
   "skip": "",
-  "wrong": "I looked you up and birengoldlaw.com only shows a GoDaddy parked page.",
-  "offer": "a free consultation request for injury cases",
+  "wrong": "I looked you up and birengoldlaw.com just shows a GoDaddy parking page with ads for lawyers.",
+  "offer": "a button for the free first consultation",
   "hours": "",
   "source": [
-   "https://birengoldlaw.com",
+   "https://www.yellowpages.com/malden-ma/mip/birenbaum-goldberg-llp-497578042",
    "https://www.yellowpages.com/malden-ma/mip/goldberg-jeffrey-p-aty-542750140",
-   "https://www.yellowpages.com/malden-ma/mip/birenbaum-goldberg-llp-497578042"
+   "https://birengoldlaw.com/lander",
+   "https://birengoldlaw.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-971",
   "name": "Ronald A Pressman",
   "open": "probably",
-  "why": "lawyer directory listings agree on address and phone; undated",
+  "why": "Lawyer directory listings agree on address and phone (first look); a second directory page also puts them in Suite 202; undated",
   "site": "page",
   "phone": "(781) 324-1111",
   "phone_ok": "listed",
@@ -4656,43 +4689,47 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/407432086120909",
-  "note": "Personal injury lawyer, Suite 202. The directories are all from one network, and nothing dated 2026 was seen.",
+  "note": "Lawyer in Suite 202, the same suite as Birenbaum & Goldberg. Another directory page gives a different number, (781) 338-5432, so try that if this one is wrong. That page calls it a divorce practice, not injury.",
   "skip": "",
-  "wrong": "I looked you up and couldn't find a website for your practice, only lawyer directory listings.",
-  "offer": "what injury cases you take, call button",
+  "wrong": "I couldn't find a website for you, only directory pages.",
+  "offer": "the right phone number and your case types",
   "hours": "",
   "source": [
+   "https://ronaldapressman.localsearch.com/",
+   "http://ronpressmanlaw.com",
    "https://lawyers.justia.com/lawyer/ronald-a-pressman-1493181",
-   "https://lawyers.law.cornell.edu/lawyer/ronald-a-pressman-1493181",
-   "https://lawyers.oyez.org/lawyers/massachusetts/malden"
+   "https://lawyers.oyez.org/lawyers/massachusetts/malden",
+   "https://lawyers.law.cornell.edu/lawyer/ronald-a-pressman-1493181"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-977",
   "name": "Bookman & Al-Marayati, Attorneys",
   "open": "probably",
-  "why": "Own site and listing show our phone and address; site footer says 2025",
+  "why": "Own site and Yellow Pages show our phone and address; site footer says 2025, newest case result is from 2017",
   "site": "old",
   "phone": "(781) 712-0007",
   "phone_ok": "site",
   "website": "http://www.bookmanlaw.net/",
-  "ask_for": "",
+  "ask_for": "Ghazi Al-Marayati",
   "stars": "",
   "page": "",
-  "note": "Criminal defense and injury lawyers. Their site does not fit a phone.",
+  "note": "Criminal defense and injury lawyers. The site opens but is tiny on a phone. The footer says Ghazi Al-Marayati designed it, so go easy when talking about it.",
   "skip": "",
-  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
-  "offer": "a tap-to-call free consultation button",
+  "wrong": "Your site bookmanlaw.net is tiny on a phone. I had to pinch to read the menu.",
+  "offer": "a tap-to-call button for free consultations",
   "hours": "",
   "source": [
    "http://www.bookmanlaw.net/",
    "http://www.bookmanlaw.net/contact.html",
+   "http://www.bookmanlaw.net/attorneys.html",
+   "http://www.bookmanlaw.net/results.html",
    "https://www.yellowpages.com/malden-ma/mip/bookman-al-marayati-526300555"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-983",
@@ -4780,19 +4817,21 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Site is not made for phones and the facility page says under construction. The https version fails a certificate check.",
+  "note": "Front end, diesel and general repairs, state inspections. The site isn't made for phones, and the repairs, tires, staff and facility pages all say under construction.",
   "skip": "",
-  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
-  "offer": "a button to schedule a state inspection",
+  "wrong": "Your site is tiny on a phone, and the repairs and tires pages still say under construction.",
+  "offer": "your repairs, tires and state inspections",
   "hours": "",
   "source": [
    "http://unitedautoservice.com/",
    "http://unitedautoservice.com/contact.php",
-   "http://unitedautoservice.com/about_facility.php",
-   "http://unitedautoservice.com/inspections.php"
+   "http://unitedautoservice.com/repairs_general.php",
+   "http://unitedautoservice.com/tires.php",
+   "http://unitedautoservice.com/inspections.php",
+   "http://unitedautoservice.com/about_facility.php"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1082",
@@ -4831,17 +4870,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Yellow Pages also lists a second phone, (617) 286-5430. The website it links doesn't load, and its name doesn't look like a carpenter's, so it may not be theirs.",
+  "note": "gosafeh20.com is a dead address and doesn't sound like a carpenter's, so it may never have been theirs. Yellow Pages also lists (617) 286-5430 and the name Cruz Carpentry. cruzcarpentry.com is a different business with a Florida phone number.",
   "skip": "",
-  "wrong": "Your Yellow Pages listing links to gosafeh20.com, and that address doesn't load.",
+  "wrong": "Your Yellow Pages listing links to gosafeh20.com, and that address doesn't open.",
   "offer": "photos of your carpentry jobs",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/cc-cruz-carpentry-corp-481309073",
-   "http://gosafeh20.com"
+   "http://gosafeh20.com",
+   "https://cruzcarpentry.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1088",
@@ -4941,50 +4981,57 @@
   "id": "Mal-1133",
   "name": "Mark A Caddell and Associates",
   "open": "probably",
-  "why": "Record and listing agree on phone and address, undated",
-  "site": "down",
+  "why": "Own website and two listings agree on the phone, undated",
+  "site": "fine",
   "phone": "(781) 324-6200",
-  "phone_ok": "listed",
-  "website": "https://www.maldenfamilydental.com",
+  "phone_ok": "site",
+  "website": "https://www.familydentalofmalden.com/",
   "ask_for": "",
-  "stars": "",
+  "stars": "5 (3)",
   "page": "",
-  "note": "maldenfamilydental.com now redirects to a domain for-sale page. Ala Ali And Associate (Mal-668) has the same number on record, so check the practice name.",
-  "skip": "",
-  "wrong": "I looked you up and maldenfamilydental.com goes to a page selling the domain.",
-  "offer": "a new patient appointment request button",
+  "note": "Now goes by Family Dental and Implant Center. The site works and is set up for phones, but it refused our browser, so nobody looked at a picture of it.",
+  "skip": "same as Mal-262",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
-   "https://www.maldenfamilydental.com",
-   "https://www.yellowpages.com/malden-ma/mip/mark-a-caddell-dds-887950"
+   "https://www.familydentalofmalden.com/",
+   "https://practicefinder.newpatientsinc.com/dental/dr-mark-caddell-d-d-s-malden-ma/",
+   "https://www.yellowpages.com/malden-ma/mip/mark-a-caddell-dds-887950",
+   "https://www.maldenfamilydental.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1135",
   "name": "Avedikian Suzanne DDS",
   "open": "probably",
-  "why": "Three listings agree on phone and address. Newest review seen is Mar 2022.",
-  "site": "down",
+  "why": "Three listings agree on phone and address. Newest review seen is Mar 2022",
+  "site": "fine",
   "phone": "(781) 322-2488",
   "phone_ok": "listed",
-  "website": "http://bestpleasantstdental.com",
+  "website": "https://www.familydentalofmalden.com/",
   "ask_for": "",
   "stars": "5 (37)",
   "page": "",
-  "note": "Dental office in Suite 202. The listed web address is no longer registered, so the email on record at that address likely fails too. One directory ties the dentist to another dental office in the building, but the phone is different.",
-  "skip": "",
-  "wrong": "The website listed for you, bestpleasantstdental.com, doesn't open.",
-  "offer": "a new patient form",
+  "note": "Looks like part of the Caddell dental office, now Family Dental and Implant Center, which has a working website. Same suite, same fax number, and Healthline names the office as Mark A. Caddell.",
+  "skip": "part of a bigger one",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
+   "https://care.healthline.com/find-care/provider/dr-suzanne-avedikian-1851507032",
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1851507032",
+   "https://www.yellowpages.com/malden-ma/mip/mark-a-caddell-dds-887950",
+   "https://www.patientconnect365.com/MicrositeContact/Massachusetts/Malden/02148/Suzanne_M_Avedikian_DMD",
    "https://local.newpatientsinc.com/dental/dr-suzanne-avedikian-dmd-malden-ma",
-   "https://www.patientconnect365.com/Dentists/Massachusetts/Malden/02148/Suzanne_M_Avedikian_DMD",
-   "https://care.healthline.com/find-care/provider/dr-suzanne-avedikian-1851507032"
+   "https://www.familydentalofmalden.com/",
+   "http://bestpleasantstdental.com",
+   "https://www.patientconnect365.com/Dentists/Massachusetts/Malden/02148/Suzanne_M_Avedikian_DMD"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1142",
@@ -5022,9 +5069,9 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "General contractor and developer. Their website has an expired security certificate, so it does not load safely.",
+  "note": "The site's security certificate only ran out on December 13, 2026, so it could be fixed any day, and the site behind it may be good. Open it on your phone right before you call. Yellow Pages also lists (781) 395-6952 and 47 years in business.",
   "skip": "",
-  "wrong": "Your website, eacolangeli.com, gives a security warning instead of loading.",
+  "wrong": "Your website, eacolangeli.com, gives a security warning instead of opening.",
   "offer": "photos of your building projects",
   "hours": "",
   "source": [
@@ -5033,7 +5080,7 @@
    "https://colangeliea.localsearch.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1149",
@@ -5047,7 +5094,7 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Masonry, patios, driveways and retaining walls. Only directory pages found.",
+  "note": "Masonry, patios, driveways and retaining walls. Two Yellow Pages entries, one says 13 years in business. artisticstoneworksinc.com is a different business with a Florida phone number.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "photos of your patios and stone walls",
@@ -5055,10 +5102,11 @@
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/artistic-stoneworks-535189882",
    "https://www.yellowpages.com/malden-ma/mip/artistic-stoneworks-503563327",
-   "https://artisticstoneworksma.localsearch.com/"
+   "https://artisticstoneworksma.localsearch.com/",
+   "https://www.artisticstoneworksinc.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1151",
@@ -5072,18 +5120,20 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Collision and towing. Another directory entry puts a Malden Auto Body at this address, but that shop's own site says Everett.",
+  "note": "Collision repair and towing, Mon-Fri 8 to 5 on Yellow Pages. Two other body shops, Malden Auto Body and American Mastercraft, are listed at 9 Whitman St too, so ask if you've reached Middlesex Collision.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "a button to ask for a tow or estimate",
+  "offer": "a button to request a tow",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/middlesex-collision-inc-6253026",
    "https://middlesexcollisioninc.localsearch.com/",
+   "https://www.yellowpages.com/malden-ma/mip/malden-auto-body-569925767",
+   "https://www.yellowpages.com/malden-ma/mip/american-mastercraft-15388980",
    "https://www.maldenauto.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1167",
@@ -5114,7 +5164,7 @@
   "id": "Mal-1175",
   "name": "Eurasia Collision and Service Center",
   "open": "probably",
-  "why": "Record and Yellow Pages listing agree on phone and address; no dated proof; listing says 52 years in business",
+  "why": "Yellow Pages agrees on phone and address, 52 years in business. Nothing dated.",
   "site": "down",
   "phone": "(781) 324-4466",
   "phone_ok": "listed",
@@ -5122,17 +5172,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed as Eurasia LT Inc.",
+  "note": "Listed as Eurasia LT Inc., weekdays 8 to 5, Saturday 8 to 4. Nobody owns eurasiaautocollision.com any more, so it could be registered again.",
   "skip": "",
-  "wrong": "I looked you up and eurasiaautocollision.com doesn't load.",
-  "offer": "collision repair photos and an estimate request",
+  "wrong": "The website listed for you, eurasiaautocollision.com, doesn't open.",
+  "offer": "your collision, repair and electrical work",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/eurasia-lt-inc-10831094",
+   "https://rdap.verisign.com/com/v1/domain/eurasiaautocollision.com",
    "http://eurasiaautocollision.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1187",
@@ -5163,23 +5214,23 @@
   "name": "The Fireplace Guys LLC",
   "open": "probably",
   "why": "Own site shows the same phone and town; footer says 2021",
-  "site": "old",
+  "site": "fine",
   "phone": "(617) 455-5086",
   "phone_ok": "site",
   "website": "https://thefireplaceguysllc.com",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Family fireplace service company. Short one-page site that fits a phone but still carries a COVID-19 notice.",
+  "note": "The home page works and looks good on a phone, and the menu lists services, products, a gallery, testimonials and contact. What's stale is a COVID-19 mask notice and copyright 2021. Only the home page was opened.",
   "skip": "",
-  "wrong": "Your website still has the COVID-19 safety notice on it, and the bottom says 2021.",
-  "offer": "a button to book fireplace service or repair",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
    "https://thefireplaceguysllc.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1209",
@@ -5280,7 +5331,7 @@
   "id": "Mal-1257",
   "name": "DJ's Martial Arts Center",
   "open": "probably",
-  "why": "Listing agrees on phone and address; nothing dated",
+  "why": "Yellow Pages, claimed by the business, agrees with our record on phone and address; nothing dated",
   "site": "page",
   "phone": "(857) 266-2787",
   "phone_ok": "listed",
@@ -5288,7 +5339,7 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only directory listings, including an auto-made localsearch page.",
+  "note": "Martial arts classes and equipment, 16 years in business per Yellow Pages. Only directory listings, including an auto-made localsearch page.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "your martial arts class schedule",
@@ -5298,13 +5349,13 @@
    "https://djsmartialartscenter.localsearch.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1264",
   "name": "Royal Battery Company",
   "open": "probably",
-  "why": "Google reviews shown on Birdeye, newest Nov 18, 2025; Yellow Pages, Superpages and Birdeye agree",
+  "why": "Newest Google review on Birdeye is Nov 18, 2025, 13 months old. Yellow Pages and Birdeye agree on phone and address",
   "site": "down",
   "phone": "(781) 322-6863",
   "phone_ok": "listed",
@@ -5312,19 +5363,19 @@
   "ask_for": "",
   "stars": "5.0 (30)",
   "page": "https://www.facebook.com/pages/Royal-Battery/111061202291158",
-  "note": "Battery shop at 705 Rear Eastern Ave, 63 years in business per Yellow Pages. Both listings link carandtruckbatteriesma.com, which shows only a hosting company's default page. Listed hours disagree: Mon to Fri 8 to 4:30, or Mon to Wed 8 to 4.",
+  "note": "Battery shop behind 705 Eastern Ave, 63 years in business per Yellow Pages. Reviews say the owner works in the store. Yellow Pages has them open only Monday to Wednesday, 8 to 4, so call early in the week.",
   "skip": "",
   "wrong": "I looked you up and carandtruckbatteriesma.com says there's no website at that address.",
   "offer": "battery testing, hours and a call button",
   "hours": "",
   "source": [
-   "http://carandtruckbatteriesma.com/",
    "https://reviews.birdeye.com/royal-battery-co-156037959052200",
    "https://www.yellowpages.com/malden-ma/mip/royal-battery-co-8668822",
+   "http://carandtruckbatteriesma.com/",
    "https://www.superpages.com/02148/automobile-parts-supplies"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1267",
@@ -5338,22 +5389,22 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Site does not adjust to a phone and says 2013. Their site gives the 800 number, not the 855 one we had. Today is Christmas Eve.",
+  "note": "Electricians, mostly commercial, who also rent out a bucket truck. The site is a shrunken desktop page on a phone and says 2013. The site says they answer 24 hours a day.",
   "skip": "",
   "wrong": "Your site is tiny on a phone and the bottom still says 2013.",
-  "offer": "a tap-to-call button for electrical repairs",
-  "hours": "6 a.m.-5 p.m.",
+  "offer": "a page for your bucket truck rentals",
+  "hours": "Mon-Fri 6 a.m.-5 p.m.",
   "source": [
    "https://www.theelectricians.us/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1270",
   "name": "Sasso Landscaping Inc",
   "open": "probably",
-  "why": "Yellow Pages listing matches our phone and address; no 2026 activity seen",
+  "why": "Yellow Pages and Superpages entries match our phone and address; undated",
   "site": "down",
   "phone": "(781) 321-4838",
   "phone_ok": "listed",
@@ -5361,17 +5412,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Their site's security certificate expired Oct 19, 2026. Listing says Mon-Fri 7-4.",
+  "note": "Their site gives a security warning because its certificate ran out on Oct 19, 2026. We did not go past the warning, so there may be a decent site behind it. They may only need a repair.",
   "skip": "",
-  "wrong": "Your website's security certificate expired in October, so sassolandscapinginc.com won't open safely.",
-  "offer": "photos of your landscaping work and estimates",
+  "wrong": "I tried sassolandscapinginc.com and it opens to a security warning. Its certificate ran out in October.",
+  "offer": "a site that opens, with yard photos",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/sasso-landscaping-inc-4276146",
-   "https://www.sassolandscapinginc.com/"
+   "https://www.superpages.com/malden-ma/bpp/sasso-landscaping-inc-4276146",
+   "https://www.sassolandscapinginc.com/",
+   "http://sassolandscaping.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1274",
@@ -5385,7 +5438,7 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Licensed home daycare, also listed as Tima's Child Care, open weekdays 7 to 5.",
+  "note": "Licensed home daycare, not a remodeler, also listed as Tima's Child Care, open weekdays 7 to 5. The second look found no website either, but couldn't open the Upwards listing again.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only your page on Upwards.",
   "offer": "a button to book a tour",
@@ -5394,7 +5447,7 @@
    "https://upwards.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1305",
@@ -5447,7 +5500,7 @@
   "id": "Mal-1328",
   "name": "Overlander",
   "open": "probably",
-  "why": "Listing and directory profile agree on phone and address, undated",
+  "why": "Yellow Pages listing, claimed by the business, and its directory page agree on phone and address. Nothing dated.",
   "site": "down",
   "phone": "(781) 397-2900",
   "phone_ok": "listed",
@@ -5455,18 +5508,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Services Land Rover and other European cars. Listing also shows (617) 269-4554. Exclusive Auto Design lists the same street address.",
+  "note": "Fixes Land Rover, BMW, Audi, Mercedes and Volkswagen, since 2012. Listing hours: weekdays 7:30 to 5:30. Listing also shows (617) 269-4554. Exclusive Auto Design lists the same street address.",
   "skip": "",
-  "wrong": "The web address listed for you, overlanderboston.com, doesn't open.",
-  "offer": "a button to book European car service",
+  "wrong": "The website listed for you, overlanderboston.com, doesn't open.",
+  "offer": "Land Rover repair, with a booking button",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/overlander-496814908",
    "https://overlanderma.localsearch.com/",
+   "https://rdap.verisign.com/com/v1/domain/overlanderboston.com",
    "http://www.overlanderboston.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1333",
@@ -5644,7 +5698,7 @@
   "id": "Mal-1378",
   "name": "John Cacciatore Plumbing & Heating Inc",
   "open": "probably",
-  "why": "Listing matches our phone and address; only undated",
+  "why": "Yellow Pages matches our phone and address; only undated",
   "site": "down",
   "phone": "(781) 480-3267",
   "phone_ok": "listed",
@@ -5652,17 +5706,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "jcplg.com no longer resolves. Listed as JC Plumbing & Heating.",
+  "note": "Listed as JC Plumbing & Heating, so ask for that name. jcplg.com doesn't exist any more, and the only other page is a bare one the Yellow Pages made.",
   "skip": "",
-  "wrong": "Your web address, jcplg.com, doesn't load at all.",
+  "wrong": "I looked you up and jcplg.com doesn't open at all.",
   "offer": "a button to call for plumbing or heating",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/jc-plumbing-heating-542035985",
-   "https://jcplumbingheatingma.localsearch.com/"
+   "https://jcplumbingheatingma.localsearch.com/",
+   "http://jcplg.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1387",
@@ -5690,26 +5745,28 @@
  {
   "id": "Mal-1388",
   "name": "Metro North Childrens Learning",
-  "open": "probably",
-  "why": "Record and Yellow Pages agree on phone and address (27 years in business); only undated listings",
-  "site": "none",
+  "open": "unsure",
+  "why": "A daycare directory built from state license records says it's not in the current state data (license last issued May 2018). Yellow Pages still lists it, undated",
+  "site": "down",
   "phone": "(781) 324-2028",
   "phone_ok": "listed",
-  "website": "",
+  "website": "http://www.metronorthchildren.com",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/182115646969",
-  "note": "Child care center. Only directory listings found; their Facebook page needs a login.",
+  "note": "May be closed: a daycare directory no longer finds its state license. It had a website, metronorthchildren.com, which is gone.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "your programs, hours and how to enroll",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
+   "https://childcarecenter.us/provider_detail/metro_north_childrens_learning_center_inc_malden_ma",
    "https://www.yellowpages.com/malden-ma/mip/metro-north-childrens-learning-ctr-466641640",
-   "https://metronorthchildrenslearningctr.localsearch.com/"
+   "https://metronorthchildrenslearningctr.localsearch.com/",
+   "http://www.metronorthchildren.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1395",
@@ -5739,7 +5796,7 @@
   "id": "Mal-1408",
   "name": "Tire Center William",
   "open": "probably",
-  "why": "Birdeye listing with Google reviews; newest seen about a year old (2025)",
+  "why": "Birdeye listing with Google reviews; newest shown is about a year old",
   "site": "page",
   "phone": "(857) 266-2701",
   "phone_ok": "listed",
@@ -5747,7 +5804,7 @@
   "ask_for": "",
   "stars": "4.9 (15)",
   "page": "https://www.facebook.com/100903302886379",
-  "note": "Tire shop in a very small garage. Broadway Auto Motors is listed at the same address.",
+  "note": "Tire shop in a very small garage at the side of 495 Broadway; other vehicle businesses share the address. No review dated 2026 seen.",
   "skip": "",
   "wrong": "I looked you up and couldn't find a website for you, only review listings.",
   "offer": "call button for tires, with directions",
@@ -5756,7 +5813,7 @@
    "https://reviews.birdeye.com/tire-center-william-167815517198094"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1409",
@@ -5785,25 +5842,28 @@
   "id": "Mal-1413",
   "name": "Finishline Auto Body and Repair",
   "open": "probably",
-  "why": "Record and Yellow Pages listing agree on phone and address; no dated proof",
-  "site": "none",
+  "why": "Yellow Pages listing and its directory page agree on phone and address. Nothing dated.",
+  "site": "page",
   "phone": "(781) 605-2281",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed as Finish Line Collision.",
+  "note": "Listed as Finish Line Collision. Somebody owns finishlineautobodymalden.com, renewed May 2026, but no page is on it. Ask if it's theirs. City Line Auto Brokers lists the same address.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "photos of collision repairs, before and after",
+  "offer": "photos of your body work and repairs",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/finish-line-collision-562097705",
+   "https://finishlinecollisionma.localsearch.com/",
+   "https://rdap.verisign.com/com/v1/domain/finishlineautobodymalden.com",
+   "https://www.yellowpages.com/malden-ma/mip/city-line-auto-brokers-472674659",
    "http://finishlinecollisionma.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1420",
@@ -5817,10 +5877,10 @@
   "ask_for": "Paul Renzella",
   "stars": "",
   "page": "",
-  "note": "Diesel engine machine shop. Site says Paul Renzella opened it in the 1970s; it is tiny on a phone and marked 2010.",
+  "note": "Diesel engine machine shop, open since the 1970s. The site is marked 2010 and shows as a tiny desktop page on a phone.",
   "skip": "",
-  "wrong": "Your website is tiny on a phone, I had to pinch to read it, and the bottom still says 2010.",
-  "offer": "your diesel engine rebuilding services, readable on phones",
+  "wrong": "Your site is tiny on a phone, I had to pinch to read it, and the bottom says 2010.",
+  "offer": "photos of your diesel engine rebuilds",
   "hours": "",
   "source": [
    "http://www.hillsidemachineinc.com/",
@@ -5828,31 +5888,33 @@
    "http://www.hillsidemachineinc.com/about.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1425",
   "name": "Al's Auto Center",
   "open": "probably",
-  "why": "Record and Yellow Pages listing agree on phone and address; no dated proof",
-  "site": "none",
+  "why": "Yellow Pages listing and its directory page agree on phone and address. Nothing dated.",
+  "site": "page",
   "phone": "(617) 455-8087",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listing hours: weekdays 8-6, Saturday 8:30-2:30.",
+  "note": "Listing hours: weekdays 8 to 6, Saturday 8:30 to 2:30. Does repairs and body work. alsautocenter.com belongs to a different shop with a California number.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "a button to request a repair appointment",
+  "offer": "your repairs, body work and Saturday hours",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/als-auto-center-531757900",
+   "https://alsautocenterma.localsearch.com/",
+   "https://alsautocenter.com/",
    "http://alsautocenterma.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1427",
@@ -5882,7 +5944,7 @@
   "id": "Mal-1428",
   "name": "Bodyworks Unlimited Inc.",
   "open": "probably",
-  "why": "Record and Yellow Pages listing agree on phone and address; no dated proof; listing says 38 years in business",
+  "why": "Yellow Pages agrees on phone and address, 38 years in business. Nothing dated. Somebody renewed their web address in May 2026.",
   "site": "down",
   "phone": "(781) 322-1606",
   "phone_ok": "listed",
@@ -5890,17 +5952,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listing also shows (781) 480-7369. Another business on our list (Shinebox) is recorded at the same address.",
+  "note": "Listing hours: weekdays 7:30 to 4:30. bodyworksunlimitedinc.com is still paid for until May 2027 but leads nowhere, so they may be paying for nothing. Listing also shows (781) 480-7369.",
   "skip": "",
-  "wrong": "I looked you up and bodyworksunlimitedinc.com doesn't load.",
-  "offer": "collision repair photos and an estimate request",
+  "wrong": "The website listed for you, bodyworksunlimitedinc.com, doesn't open.",
+  "offer": "your body work and diesel repairs",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/bodyworks-unlimited-9443412",
+   "https://rdap.verisign.com/com/v1/domain/bodyworksunlimitedinc.com",
    "http://bodyworksunlimitedinc.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1434",
@@ -5962,18 +6025,20 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only a directory-built page at bostonmasonryrestoration.localsearch.com. Boston Masonry Inc at bostonmasonry.com is a different business, with a Boston address and another phone.",
+  "note": "Yellow Pages says 17 years in business, they come to you, no credit cards, 7 to 7 every day. bostonmasonryrestoration.com shows \"Website Unavailable\" and nothing says whose it is. Boston Masonry Inc is a different business.",
   "skip": "",
   "wrong": "I couldn't find a website of your own, only a directory page on localsearch.com.",
   "offer": "photos of your brick and stone work",
   "hours": "Mon-Sun 7am-7pm",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/boston-masonry-restoration-531535211",
+   "https://bostonmasonryrestoration.localsearch.com/",
+   "http://bostonmasonryrestoration.com",
    "http://bostonmasonryrestoration.localsearch.com",
    "https://www.bostonmasonry.com/contact/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1466",
@@ -6052,7 +6117,7 @@
   "id": "Mal-1483",
   "name": "Inter-City Oil Heating",
   "open": "probably",
-  "why": "Listing and directory page match phone and address; only undated",
+  "why": "Yellow Pages matches phone and address; only undated",
   "site": "page",
   "phone": "(781) 321-0565",
   "phone_ok": "listed",
@@ -6060,7 +6125,7 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only directory pages found. Yellow Pages says 70 years in business.",
+  "note": "Heating oil and heating service. Yellow Pages says 70 years in business. The only page found is a bare one the Yellow Pages made.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "a button to request oil or heating service",
@@ -6070,7 +6135,7 @@
    "https://intercityoilheatinginc.localsearch.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1496",
@@ -6098,8 +6163,8 @@
  {
   "id": "Mal-1528",
   "name": "Elite Collision And Repair",
-  "open": "probably",
-  "why": "Listing agrees on phone and address, undated",
+  "open": "unsure",
+  "why": "Impact Collision Center runs a live website at this same address, 61 Madison St, with a different phone. Elite's listing even points to an old Impact web address. Newest Elite trace is a 2014 review.",
   "site": "down",
   "phone": "(781) 480-4531",
   "phone_ok": "listed",
@@ -6107,17 +6172,20 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "A 2014 review on the listing gives another number, (617) 872-5894. The dead web address uses the name Impact Collision.",
-  "skip": "",
-  "wrong": "The web address listed for you, impactcollisionmalden.com, doesn't open.",
-  "offer": "a button to ask for a collision estimate",
+  "note": "Looks like an old or second name for Impact Collision Center (Mal-208), which has a good website. Skip it.",
+  "skip": "same as Mal-208",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/elite-collision-and-repair-inc-495655794",
+   "https://impactcollisioninc.com/",
+   "https://impactcollisioninc.com/contact/",
+   "https://www.yellowpages.com/malden-ma/mip/impact-collision-center-inc-528312658",
    "http://impactcollisionmalden.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1531",
@@ -6147,7 +6215,7 @@
   "id": "Mal-1540",
   "name": "BMR Music Lessons",
   "open": "probably",
-  "why": "Record and Yellow Pages agree on phone and address; only undated listings",
+  "why": "Our record and Yellow Pages agree on phone and address, 30 years in business; only undated listings",
   "site": "down",
   "phone": "(781) 321-3313",
   "phone_ok": "listed",
@@ -6155,24 +6223,25 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/344971222300603",
-  "note": "Music lessons. Their web address doesn't load. Yellow Pages also shows a second number, (781) 605-0358.",
+  "note": "Music lessons. Their old web address doesn't exist any more. Yellow Pages also shows a second number, (781) 605-0358, and afternoon hours, weekdays from 3 pm.",
   "skip": "",
-  "wrong": "I looked you up and your web address, bmrmusic.rocks, doesn't load.",
+  "wrong": "I looked you up and your web address, bmrmusic.rocks, doesn't open.",
   "offer": "lesson types, times and how to sign up",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/bmr-music-5876911",
    "https://bmrmusic.localsearch.com/",
-   "http://www.bmrmusic.rocks/"
+   "http://www.bmrmusic.rocks/",
+   "https://rdap.org/domain/bmrmusic.rocks"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1571",
   "name": "Law Offices of Lisa A. Cheney",
   "open": "probably",
-  "why": "Yellow Pages listing agrees with our phone and address; undated",
+  "why": "Yellow Pages and Superpages entries agree with our phone and address; undated",
   "site": "down",
   "phone": "(617) 512-0115",
   "phone_ok": "listed",
@@ -6180,17 +6249,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Bankruptcy and estate planning lawyer. The web address on record no longer exists.",
+  "note": "Bankruptcy and estate planning lawyer. lisacheneylaw.com no longer exists. Yellow Pages now links to a plain directory-made page instead.",
   "skip": "",
-  "wrong": "I looked you up and lisacheneylaw.com doesn't load at all.",
-  "offer": "bankruptcy help and a consultation request",
+  "wrong": "I looked you up and lisacheneylaw.com doesn't open. All I found is a directory page.",
+  "offer": "bankruptcy and estate planning explained simply",
   "hours": "",
   "source": [
-   "http://www.lisacheneylaw.com/",
-   "https://www.yellowpages.com/malden-ma/mip/law-offices-of-lisa-a-cheney-460078688"
+   "https://www.yellowpages.com/malden-ma/mip/law-offices-of-lisa-a-cheney-460078688",
+   "https://www.superpages.com/malden-ma/bpp/law-offices-of-lisa-a-cheney-460078688",
+   "https://lawofficesoflisaacheney.localsearch.com/",
+   "http://www.lisacheneylaw.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-1621",
@@ -6365,8 +6436,8 @@
  {
   "id": "Mal-2329",
   "name": "National Collision Center of Malden, LLC",
-  "open": "probably",
-  "why": "Record and Yellow Pages listing agree on phone and address; no dated proof",
+  "open": "unsure",
+  "why": "Another body shop, WM Body Work, has a live website (2026) at the same address, 171 Maplewood St, with a different phone. National has only undated listings.",
   "site": "down",
   "phone": "(781) 480-4228",
   "phone_ok": "listed",
@@ -6374,17 +6445,21 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listing hours: weekdays 8-5, Saturday 9-1.",
+  "note": "Could be gone or could share the building with WM Body Work. If you call, ask first if this is still National Collision.",
   "skip": "",
-  "wrong": "I looked you up and nationalcollisionma.com doesn't load.",
-  "offer": "collision repair photos and an estimate request",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/national-collision-center-of-malden-470094946",
+   "https://nationalcollisioncenterofmalden.localsearch.com/",
+   "https://www.wmbodyworkinc.com/",
+   "https://www.yellowpages.com/malden-ma/mip/wm-body-work-533038793",
+   "https://rdap.verisign.com/com/v1/domain/nationalcollisionma.com",
    "http://nationalcollisioncenterofmalden.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-2344",
@@ -6414,7 +6489,7 @@
   "id": "Mal-2348",
   "name": "Exclusive Auto Design",
   "open": "probably",
-  "why": "Listing and directory profile agree on phone and address, undated",
+  "why": "Yellow Pages listing and its directory page agree on phone and address, 19 years in business. Nothing dated.",
   "site": "down",
   "phone": "(781) 480-4442",
   "phone_ok": "listed",
@@ -6422,24 +6497,25 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Body and repair shop. Listing also shows (781) 333-5409. Overlander lists the same street address.",
+  "note": "Body and repair shop. Listing also shows (781) 333-5409. Overlander lists the same street address. Nobody owns exclusiveautodesign.com any more, so it could be registered again.",
   "skip": "",
-  "wrong": "The web address listed for you, exclusiveautodesign.com, doesn't open.",
+  "wrong": "The website listed for you, exclusiveautodesign.com, doesn't open.",
   "offer": "before and after photos of body work",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/exclusive-auto-design-481096491",
    "https://exclusiveautodesign.localsearch.com/",
+   "https://rdap.verisign.com/com/v1/domain/exclusiveautodesign.com",
    "http://www.exclusiveautodesign.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-2356",
   "name": "Varada Properties",
   "open": "probably",
-  "why": "Listings agree on phone and address; nothing dated",
+  "why": "Yellow Pages matches phone and address; nothing dated",
   "site": "page",
   "phone": "(781) 605-3246",
   "phone_ok": "listed",
@@ -6447,17 +6523,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only directory pages found. Real estate management on Pleasant St.",
+  "note": "Property management and real estate. The only page found is a bare one the Yellow Pages made. varadaproperties.com exists but didn't open for us, and we don't know whose it is, so try it on your own phone first.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "what you manage and how to reach you",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/varada-properties-544418405",
-   "https://varadaproperties.localsearch.com/"
+   "https://varadaproperties.localsearch.com/",
+   "http://varadaproperties.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-2371",
@@ -6488,7 +6565,7 @@
   "id": "Mal-2402",
   "name": "Fathom Academics",
   "open": "probably",
-  "why": "Record and Yellow Pages agree on phone and address; only undated listings",
+  "why": "Our record and Yellow Pages agree on phone and address; only undated listings",
   "site": "down",
   "phone": "(650) 483-9867",
   "phone_ok": "listed",
@@ -6496,18 +6573,20 @@
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/102348701587084",
-  "note": "Tutoring and college counseling. The site shows an error page, and the secure address has the wrong certificate. The number has a California area code.",
+  "note": "Tutoring and college counseling. Their web address only shows an error page. The number has a California area code.",
   "skip": "",
-  "wrong": "I looked you up and fathomacademics.com just says 'Page cannot be displayed'.",
+  "wrong": "I looked you up and fathomacademics.com only shows an error page.",
   "offer": "your tutoring and college counseling services",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/fathom-academics-562814406",
+   "https://fathomacademics.localsearch.com/",
    "http://fathomacademics.com/college-counseling/",
+   "http://fathomacademics.com/",
    "https://fathomacademics.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-2461",
@@ -6537,25 +6616,25 @@
   "id": "Mal-2522",
   "name": "Junk Removal Hayoo Corp",
   "open": "yes",
-  "why": "Their own site hayoo.site shows 2026, this phone and 91 Broadway",
-  "site": "old",
+  "why": "Their own site, opened Dec 24, 2026, says 2026 and shows this phone and 91 Broadway",
+  "site": "page",
   "phone": "(617) 634-2444",
   "phone_ok": "site",
   "website": "https://hayoo.site",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "hayoo.site is only a contact card with a few lines. Our earlier record said not a website buyer.",
+  "note": "hayoo.site looks clean and fits a phone, but it is only a contact card with call, text and WhatsApp buttons. A weak lead: our earlier record said not a website buyer.",
   "skip": "",
-  "wrong": "hayoo.site is just a contact card: no services or photos of your work.",
-  "offer": "photos of junk jobs and a quote request",
+  "wrong": "hayoo.site is only a contact card. It has your phone and address, but no prices and no photos of finished jobs.",
+  "offer": "a send-a-photo-for-a-price button",
   "hours": "",
   "source": [
    "https://hayoo.site/",
    "https://info.hayoo.site/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mal-2547",
@@ -6666,10 +6745,10 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed as Pasquale Brothers Auto Body. The listed web address doesn't resolve.",
+  "note": "Listed as Pasquale Brothers Auto Body, 48 years in business, Mon-Thu 8 to 5, Fri 8 to 4 on Yellow Pages. Their web address no longer exists.",
   "skip": "",
-  "wrong": "pasqualeautobody.com, the web address on your Yellow Pages listing, doesn't load.",
-  "offer": "photos of your body work and an estimate button",
+  "wrong": "Your web address, pasqualeautobody.com, doesn't open.",
+  "offer": "photos of your body work, estimate button",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/pasquale-brothers-auto-body-4885467",
@@ -6677,7 +6756,7 @@
    "https://bestmecanic.blogspot.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-110",
@@ -6707,8 +6786,8 @@
  {
   "id": "Med-115",
   "name": "Finest Auto Body",
-  "open": "probably",
-  "why": "Listing and our record agree on phone and address; nothing dated 2026",
+  "open": "unsure",
+  "why": "Only an undated listing with no hours. Another body shop and a car detailer are listed at 24 James St too, and their web address is gone",
   "site": "down",
   "phone": "(781) 219-3038",
   "phone_ok": "listed",
@@ -6716,24 +6795,27 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "finestautobodyinc.com doesn't resolve, and the listing's localsearch page gives an error.",
+  "note": "May be gone. A & P Collision Center and Legacy Carsmetics are also listed at 24 James St, each with its own phone. finestautobodyinc.com no longer exists.",
   "skip": "",
-  "wrong": "Your web address, finestautobodyinc.com, doesn't load at all.",
-  "offer": "before and after photos, free estimate button",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/finest-auto-body-567056329",
+   "https://finestautobodyma.localsearch.com/",
+   "https://www.yellowpages.com/malden-ma/mip/a-p-collision-center-550452740",
+   "https://www.yellowpages.com/medford-ma/mip/legacy-carsmetics-inc-575952191",
    "http://www.finestautobodyinc.com/",
    "http://finestautobodyma.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-120",
   "name": "Play Academy",
   "open": "yes",
-  "why": "Own website says last updated September 28, 2026, and links 2026 and 2027 calendars",
+  "why": "Own website last updated September 28, 2026, with a 2027 calendar. License issued Sep 25, 2025, checked by a daycare directory Oct 2, 2026",
   "site": "old",
   "phone": "(781) 393-0022",
   "phone_ok": "site",
@@ -6741,17 +6823,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Daycare and preschool learning center at 29 Oakland St. The site is current but does not fit a phone: the text is tiny.",
+  "note": "Licensed daycare and preschool for up to 70 children. They keep the site up to date, but on a phone the whole page shrinks to tiny text.",
   "skip": "",
   "wrong": "Your website is tiny on a phone, I had to pinch to read it.",
   "offer": "programs by age and calendar, readable on phones",
   "hours": "",
   "source": [
    "https://play-academy.com/",
-   "https://play-academy.com/Historyof.html"
+   "https://play-academy.com/Historyof.html",
+   "https://childcarecenter.us/provider_detail/play_academy_medford_ma"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-172",
@@ -6780,14 +6863,14 @@
   "id": "Med-264",
   "name": "Hairspace Salon & Spa",
   "open": "yes",
-  "why": "Google review shown on Birdeye as 3 weeks old (seen Dec 2026)",
+  "why": "Google review dated Dec 1, 2026, shown on Birdeye",
   "site": "page",
   "phone": "(781) 888-4725",
-  "phone_ok": "listed",
+  "phone_ok": "site",
   "website": "",
   "ask_for": "",
   "stars": "5.0 (70)",
-  "page": "",
+  "page": "https://www.instagram.com/hairspace.medford/",
   "note": "Only a Vagaro booking page. hairspacesalon.com is a different salon in Easthampton.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only your Vagaro booking page.",
@@ -6799,13 +6882,13 @@
    "https://www.fresha.com/lp/en/tt/women's-haircuts/in/us-boston/downtown-medford"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-266",
   "name": "Chicken and Shakes Automotive",
   "open": "probably",
-  "why": "Listing and our record agree on phone and address; nothing dated 2026",
+  "why": "Yellow Pages and our record agree on phone and address; nothing dated 2026",
   "site": "page",
   "phone": "(617) 628-6622",
   "phone_ok": "listed",
@@ -6813,17 +6896,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only web page found is a directory-made localsearch.com page with address, phone and hours.",
+  "note": "Only web page found is a directory-made localsearch.com page with address, phone and hours. It lists Mon-Fri 8 to 5.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "your repair services and a call button",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/chicken-shakes-automotive-inc-559290005",
+   "https://chickenshakesautomotiveinc.localsearch.com/",
    "http://chickenshakesautomotiveinc.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-268",
@@ -6837,23 +6921,24 @@
   "ask_for": "Li Ma-Scholz",
   "stars": "",
   "page": "https://www.facebook.com/mimpilates",
-  "note": "Site loads without www, but its photos are broken and www.mimpilates.com shows a domain company's page. It says no open spots, waiting list only.",
+  "note": "Pilates studio. The site fits a phone, but the logo and photos are missing because www.mimpilates.com, the address Yellow Pages gives, goes to a web hosting company's page. It says no open spots, waiting list only, so they may not want more customers.",
   "skip": "",
-  "wrong": "I typed www.mimpilates.com and got a domain company's page, not your studio.",
+  "wrong": "I typed www.mimpilates.com and your studio's site doesn't come up.",
   "offer": "a working waiting list and class pricing",
-  "hours": "Mon-Thu 11-8:30, Fri 11-5, Sat 11-3",
+  "hours": "Thu 11am-8:30pm (Christmas Eve may differ)",
   "source": [
    "https://mimpilates.com/",
-   "http://www.mimpilates.com/"
+   "http://www.mimpilates.com/",
+   "https://www.yellowpages.com/medford-ma/mip/mind-in-motion-5755650"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-275",
   "name": "Dello Russo Funeral Service",
   "open": "yes",
-  "why": "Obituaries linked on their own site list services for Dec 27 and 28, 2026 (seen Dec 24)",
+  "why": "Their own site shows services dated December 2026",
   "site": "old",
   "phone": "(781) 396-9200",
   "phone_ok": "site",
@@ -6861,20 +6946,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Family funeral home in Medford, with a second home in Woburn. Their site is tiny on a phone and the footer says 2009.",
-  "skip": "",
-  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
+  "note": "Family funeral home with a second home in Woburn, McLaughlin - Dello Russo, on the same website. The Woburn one is also on our list as Wob-1595, so one call covers both. The site is tiny on a phone and the footer says 2009.",
+  "skip": "same as Wob-1595",
+  "wrong": "Your site is tiny on a phone, I had to pinch to read it, and the bottom still says 2009.",
   "offer": "service times and obituaries easy on phones",
   "hours": "",
   "source": [
    "https://www.dellorusso.net/",
    "https://www.dellorusso.net/contact.htm",
    "https://www.dellorusso.net/obituaries.htm",
-   "https://www.currentobituary.com/member/8",
-   "https://www.currentobituary.com/ShowObit.aspx?id=304521&member_id=8"
+   "https://www.currentobituary.com/member/8"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-294",
@@ -6905,10 +6989,10 @@
   "id": "Med-309",
   "name": "Like a Boss Barber Shop",
   "open": "yes",
-  "why": "Booksy reviews dated Dec 21, 2026",
+  "why": "Booksy reviews dated up to Dec 21, 2026",
   "site": "page",
   "phone": "(617) 294-4170",
-  "phone_ok": "listed",
+  "phone_ok": "site",
   "website": "",
   "ask_for": "",
   "stars": "5.0 (426)",
@@ -6923,30 +7007,30 @@
    "https://www.fresha.com/lp/en/tt/men's-haircuts/in/us-boston/downtown-medford"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-319",
   "name": "Caplin Realty",
   "open": "probably",
   "why": "Own site is up with the same phone; nothing dated 2026",
-  "site": "old",
+  "site": "ask",
   "phone": "(617) 834-8121",
   "phone_ok": "site",
   "website": "http://www.alancaplin.com/",
   "ask_for": "Alan Caplin",
   "stars": "",
   "page": "",
-  "note": "Site is a framed MLS template, tiny on a phone. It says licensed in 2003.",
+  "note": "Their site blocked us on the second look, so nobody could check it again.",
   "skip": "",
-  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
-  "offer": "buyer and seller help, easy to call",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
    "https://www.alancaplin.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-331",
@@ -7240,11 +7324,11 @@
  {
   "id": "Med-656",
   "name": "Hair Ties",
-  "open": "probably",
-  "why": "live booking page with hours and a matching listing; no dated 2026 proof seen",
+  "open": "yes",
+  "why": "Balayage added to their booking page May 11, 2026",
   "site": "page",
   "phone": "(617) 470-1622",
-  "phone_ok": "listed",
+  "phone_ok": "site",
   "website": "",
   "ask_for": "Melissa Kraus",
   "stars": "",
@@ -7260,7 +7344,7 @@
    "https://www.fresha.com/lp/en/tt/children's-haircuts/in/us-boston/downtown-medford"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-716",
@@ -7324,17 +7408,18 @@
   "ask_for": "",
   "stars": "5.0 (14)",
   "page": "",
-  "note": "Upholstery shop with strong Google reviews, as shown on Birdeye. No dated 2026 sign seen; no website found.",
+  "note": "Upholstery shop with strong Google reviews, as shown on Birdeye. Listed hours are weekdays 9 to 5 and Saturday 9 to 1, and one directory says by appointment. Newest reviews seen are about a year old.",
   "skip": "",
   "wrong": "I looked you up and couldn't find a website for you, only listings like Birdeye.",
   "offer": "before and after photos of your reupholstery",
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/nunzios-upholstering-156046425031892",
+   "https://upholsteryshops.pages.dev/massachusetts/medford/nunzio-s-upholstering/",
    "https://upholsteryshops.pages.dev/massachusetts/medford/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-806",
@@ -7393,7 +7478,7 @@
   "id": "Med-839",
   "name": "Medford Properties",
   "open": "probably",
-  "why": "Listing and our record agree on phone and address; nothing dated 2026",
+  "why": "Yellow Pages listing and our record agree on phone and address; nothing dated 2026",
   "site": "page",
   "phone": "(781) 395-1600",
   "phone_ok": "listed",
@@ -7401,17 +7486,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed as Medford Properties Design and Construction. Only web page found is a directory-made localsearch.com page.",
+  "note": "Listed as Medford Properties Design and Construction, under real estate agents, so ask what they mostly do. The listing says design, management and construction. Listed hours: Mon to Fri 9 to 5, Sat 9 to 1.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
+  "wrong": "I couldn't find a website for you, only a Yellow Pages listing.",
   "offer": "photos of your design and building work",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/medford-properties-design-and-construction-6019925",
+   "https://medfordpropertiesdesignandconstruction.localsearch.com/",
    "http://medfordpropertiesdesignandconstruction.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-842",
@@ -7440,7 +7526,7 @@
   "id": "Med-857",
   "name": "Law Offices-Monahan and Pdllr",
   "open": "probably",
-  "why": "Superpages listing agrees on phone and address. Nothing dated.",
+  "why": "Directory page agrees on phone and street; undated",
   "site": "page",
   "phone": "(781) 393-5500",
   "phone_ok": "listed",
@@ -7448,17 +7534,17 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Law office listed as Monahan & Padellaro. The only web page found is a directory-made one at localsearch.com; it shows weekday hours, 9 to 5.",
+  "note": "Law office listed as Monahan & Padellaro. Our record cuts the second name short, so say it in full.",
   "skip": "",
-  "wrong": "I couldn't find your own website, just a listing page that files you under Legal Service Plans.",
-  "offer": "the kinds of cases you take",
+  "wrong": "I couldn't find a website for you, only a directory page with your phone and hours.",
+  "offer": "what cases you take, hours and directions",
   "hours": "",
   "source": [
-   "https://www.superpages.com/medford-ma/bpp/monahan-padellaro-3697406",
-   "https://monahanpadellaro.localsearch.com/"
+   "https://monahanpadellaro.localsearch.com/",
+   "https://www.superpages.com/medford-ma/bpp/monahan-padellaro-3697406"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-893",
@@ -7512,7 +7598,7 @@
   "id": "Med-931",
   "name": "Healey Bros",
   "open": "probably",
-  "why": "Listing and our record agree on name, phone and town; listing gives no street; nothing dated 2026",
+  "why": "Yellow Pages listing and our record agree on name, phone and town; the listing gives no street; nothing dated 2026",
   "site": "page",
   "phone": "(781) 316-6133",
   "phone_ok": "listed",
@@ -7520,17 +7606,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed as Healey Brothers Windows. Only web page found is a directory-made localsearch.com page.",
+  "note": "Listed as Healey Brothers Windows: window sales, repair and installation, free estimates. Listed hours: every day 8 to 8.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
+  "wrong": "I couldn't find a website for you, only a Yellow Pages listing.",
   "offer": "window photos and a free estimate button",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/healey-brothers-windows-497341033",
+   "https://healeybrotherswindows.localsearch.com/",
    "http://healeybrotherswindows.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-932",
@@ -7568,17 +7655,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Site fits a phone but its pictures fail to load and it says 2018. Says they've worked since 1968.",
+  "note": "Electricians since 1968. The site fits a phone, but every picture on the front page is missing and it says 2018. It already has a request form, so pitch the pictures.",
   "skip": "",
-  "wrong": "The pictures on your website don't load; there are blank spots on my phone.",
-  "offer": "a button to request an electrical estimate",
+  "wrong": "The pictures on your website don't load, there are just blank spots on my phone.",
+  "offer": "photos of your finished electrical projects",
   "hours": "",
   "source": [
    "http://www.mwburnselectric.net/",
-   "http://www.mwburnselectric.net/contact.html"
+   "http://www.mwburnselectric.net/contact.html",
+   "http://www.mwburnselectric.net/projects.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-936",
@@ -7608,7 +7696,7 @@
   "id": "Med-939",
   "name": "Omjoza Construction Inc",
   "open": "probably",
-  "why": "Listing and our record agree on phone and address; nothing dated 2026",
+  "why": "Yellow Pages listing and our record agree on phone and address; nothing dated 2026",
   "site": "page",
   "phone": "(781) 395-1444",
   "phone_ok": "listed",
@@ -7616,41 +7704,45 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only web page found is a directory-made localsearch.com page with address, phone and hours.",
+  "note": "General contractor. omjoza.com is a parked page with nothing on it, and nothing shows it is theirs. Listed hours: Mon to Fri 7 to 5.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
+  "wrong": "I couldn't find a website for you, only a Yellow Pages listing.",
   "offer": "project photos and a call button",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/omjoza-construction-inc-17148601",
+   "https://omjozaconstructioninc.localsearch.com/",
+   "https://omjoza.com",
    "http://omjozaconstructioninc.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-942",
   "name": "Daniel N. O'Rourke Insurance",
   "open": "probably",
-  "why": "Own website up and BBB lists it at 429 High St with the same phone; no dated 2026 proof",
+  "why": "Own website up with this phone, and Yellow Pages lists the same phone at 429 High St; no dated 2026 proof",
   "site": "old",
   "phone": "(781) 396-8244",
   "phone_ok": "site",
-  "website": "http://orourkeinsurance.net/",
+  "website": "https://orourkeinsurance.net/",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Their site does not fit a phone screen and says copyright 2016. BBB also lists (781) 391-2975.",
+  "note": "Their site is a shrunken desktop page on a phone and says copyright 2016. Don't dial (781) 391-2975, Yellow Pages lists it as their fax.",
   "skip": "",
   "wrong": "Your website is tiny on a phone, I had to pinch to read it, and the bottom still says 2016.",
   "offer": "buttons for quotes, claims and certificates",
   "hours": "",
   "source": [
+   "https://orourkeinsurance.net/",
+   "https://www.yellowpages.com/medford-ma/mip/daniel-n-orourke-insurance-inc-2098786",
    "http://orourkeinsurance.net/",
    "https://www.bbb.org/search?find_country=USA&find_loc=Medford%2C+MA&find_text=O%27Rourke+Insurance"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-949",
@@ -7712,7 +7804,7 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "A tailor shop (alterations, repairs, leather work), not a remodeler. MapQuest shows 20 reviews.",
+  "note": "A tailor shop (alterations, repairs, leather work), not a remodeler. MapQuest shows 20 reviews. The second look found no website either.",
   "skip": "",
   "wrong": "I couldn't find a website for your shop, only directory listings like MapQuest.",
   "offer": "your alterations list and shop hours",
@@ -7721,7 +7813,7 @@
    "https://www.mapquest.com/us/massachusetts/hk-tailoring-21051832"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-980",
@@ -7833,17 +7925,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only a Yelp page and directory listings found. foreignanddomesticauto.com is under construction, but nothing on it ties it to this shop.",
+  "note": "Auto repair, Mon-Fri 8 to 5 and 41 years in business on Yellow Pages, which links to a Yelp page. Shares 364 Boston Ave with Pasquale Brothers Auto Body, a separate shop with its own phone.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only a Yelp page and directory listings.",
   "offer": "your repair services and a call button",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/foreign-domestic-auto-service-12645178",
+   "https://www.yellowpages.com/medford-ma/mip/pasquale-brothers-auto-body-4885467",
+   "http://foreignanddomesticauto.com",
    "https://foreignanddomesticauto.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1050",
@@ -7873,58 +7967,63 @@
   "id": "Med-1063",
   "name": "Degre Chiropractic, Llc",
   "open": "probably",
-  "why": "NPI-based directories agree on address and phone; one updated 2024",
-  "site": "none",
+  "why": "Yellow Pages and the federal provider list agree on address and phone; the federal entry was last updated Oct 2014",
+  "site": "down",
   "phone": "(781) 391-1072",
   "phone_ok": "listed",
-  "website": "",
+  "website": "http://degrechiropractic.com",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Solo chiropractic office, Suite DH32. No sign of activity dated 2026.",
+  "note": "Chiropractic office, Suite DH32, 22 years in business per Yellow Pages. The web address listed there doesn't exist any more. Yellow Pages also shows a second number, (781) 874-0665. No sign of activity dated 2026.",
   "skip": "",
-  "wrong": "I looked you up and couldn't find a website, only directory listings.",
+  "wrong": "Yellow Pages sends people to degrechiropractic.com, and it doesn't open.",
   "offer": "new patient information and appointment requests",
   "hours": "",
   "source": [
-   "https://npiprofile.com/npi/1073934204",
+   "https://www.yellowpages.com/medford-ma/mip/degre-chiropractic-llc-483861183",
+   "http://degrechiropractic.com/",
+   "https://rdap.verisign.com/com/v1/domain/degrechiropractic.com",
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1073934204",
    "https://npifinder.com/1073934204/degre-chiropractic-llc",
+   "https://npiprofile.com/npi/1073934204",
    "https://npiscan.com/npi/1073934204"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1073",
   "name": "Highland Development",
   "open": "probably",
-  "why": "Own site shows the same phone and address; newest sitemap date is 2025",
+  "why": "Own site shows the same phone and address; its team page was last changed March 2025, nothing dated 2026",
   "site": "old",
   "phone": "(781) 393-0006",
   "phone_ok": "site",
   "website": "https://www.highlanddevelopment.net/",
   "ask_for": "",
   "stars": "",
-  "page": "",
-  "note": "Construction management and development firm. Site is tiny on a phone. Its team page lists Ben Rogan as president.",
+  "page": "https://www.facebook.com/HighlandDevelopment",
+  "note": "Construction management and development firm, since 2002. Mostly commercial and apartment jobs. The site has good photos but shows the full desktop page shrunk onto a phone. Its team page lists Ben Rogan as president.",
   "skip": "",
-  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
+  "wrong": "Your site is tiny on a phone, I had to pinch to read the menu.",
   "offer": "photos of your finished building projects",
   "hours": "",
   "source": [
    "https://www.highlanddevelopment.net/",
    "https://www.highlanddevelopment.net/contact",
    "https://www.highlanddevelopment.net/team",
+   "https://www.highlanddevelopment.net/careers",
    "https://www.highlanddevelopment.net/sitemap.xml"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1074",
   "name": "Mas Painting",
   "open": "probably",
-  "why": "Record and Yellow Pages agree on phone and address; no dated proof",
+  "why": "Yellow Pages and Superpages entries agree with our phone and address; undated",
   "site": "down",
   "phone": "(781) 526-9856",
   "phone_ok": "listed",
@@ -7932,66 +8031,74 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "The web address on the listing forwards to a page about buying the domain.",
+  "note": "Painting contractor. The web address on the listing forwards to HugeDomains, a company that sells web addresses. MAS Landscaping in Saugus is a different business.",
   "skip": "",
-  "wrong": "The web address on your Yellow Pages listing, maspainting.com, goes to a domain sales page.",
+  "wrong": "I looked you up and maspainting.com, the web address on your Yellow Pages listing, goes to a company that sells web addresses.",
   "offer": "photos of your painting jobs",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/mas-painting-527651056",
-   "https://www.maspainting.com"
+   "https://www.superpages.com/medford-ma/bpp/mas-painting-527651056",
+   "https://www.maspainting.com",
+   "https://maslandscaping.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1077",
   "name": "Paul F. Levy, D.d.s., Pc",
   "open": "probably",
-  "why": "several dental listings agree on address and phone; no dated 2026 proof",
-  "site": "none",
+  "why": "Federal registry and a dental directory agree on address and phone, undated",
+  "site": "ask",
   "phone": "(781) 395-2000",
   "phone_ok": "listed",
-  "website": "",
+  "website": "https://www.medfordperiodontics.com/",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Periodontist (gum specialist). Listings disagree on whether new patients are accepted.",
-  "skip": "",
-  "wrong": "I couldn't find a website for your office, only directory listings.",
-  "offer": "a new patient and referral page",
+  "note": "Our Medford list has the same suite and phone as Medford Periodontics, with a site marked modern. That site refused us today, so we couldn't look.",
+  "skip": "same as Med-231",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
+   "https://www.medfordperiodontics.com/",
    "https://www.npino.org/npi/levy-paul-frank-1891861498.html",
+   "https://practicefinder.newpatientsinc.com/dental/dr-paul-levy-dds-medford-ma/",
    "https://npifinder.com/1891861498/paul-frank-levy"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1125",
   "name": "Murano J R DPM",
   "open": "probably",
-  "why": "BBB, Checkbook and the NPI registry agree on address and phone; undated",
-  "site": "none",
+  "why": "Yellow Pages, Checkbook and the federal provider list agree on address and phone; newest dated sign is a 2021 review",
+  "site": "page",
   "phone": "(781) 396-0120",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Podiatrist (Joseph R. Murano). A Raymond S. Murano, DPM, is listed in the same suite.",
+  "note": "Podiatry office. Yellow Pages lists the same phone and suite under Dr. Raymond S. Murano, also known as J R Murano. medfordpodiatry.com wouldn't open for us and we can't tell whose it is.",
   "skip": "",
   "wrong": "I couldn't find a website for your podiatry office, only directory listings.",
   "offer": "new patient information and how to book",
   "hours": "",
   "source": [
-   "https://www.bbb.org/us/ma/medford/category/podiatrist",
+   "https://www.yellowpages.com/medford-ma/mip/dr-raymond-s-murano-podiatrist-26221175",
+   "https://drjosephrobertmuranodpm.localsearch.com/",
    "https://www.checkbook.org/ma/medford/podiatrists/murano-j-r/n769c",
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1689748733",
+   "https://medfordpodiatry.com/",
+   "https://www.bbb.org/us/ma/medford/category/podiatrist",
    "https://www.npino.org/npi/murano-joseph-robert-1689748733.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1140",
@@ -8047,26 +8154,27 @@
   "id": "Med-1153",
   "name": "The Men's Room",
   "open": "yes",
-  "why": "Booksy page showing holiday hours for Dec 2026",
+  "why": "Booksy page showing holiday hours for Dec 24-26, 2026",
   "site": "down",
   "phone": "(781) 393-0010",
-  "phone_ok": "listed",
+  "phone_ok": "site",
   "website": "https://www.mensroommedford.com",
   "ask_for": "Mike Novia",
   "stars": "4.9 (55)",
   "page": "https://www.instagram.com/the_mens_room_barbershops/",
-  "note": "Their Booksy page links to mensroommedford.com, and that address does not resolve.",
+  "note": "Their Booksy page still has a Website button to mensroommedford.com, and that address isn't registered to anybody any more. Booksy gives (781) 393-0010 as the shop line, call or text.",
   "skip": "",
   "wrong": "Your Booksy page links to mensroommedford.com, and that website doesn't load.",
   "offer": "prices, hours and a button to book",
-  "hours": "Closed Dec 24 (Booksy)",
+  "hours": "Closed Dec 24 and 25, open Dec 26 12:30 - 4 PM (Booksy)",
   "source": [
    "https://booksy.com/en-us/960907_men-s-room-barbershop-medford-sq_barber-shop_22276_medford",
    "https://www.mensroommedford.com",
+   "https://rdap.verisign.com/com/v1/domain/mensroommedford.com",
    "https://www.fresha.com/lp/en/tt/men's-haircuts/in/us-boston/downtown-medford"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1158",
@@ -8094,8 +8202,8 @@
  {
   "id": "Med-1161",
   "name": "Alex's Auto Repair",
-  "open": "probably",
-  "why": "Listing and our record agree on phone and address; nothing dated 2026",
+  "open": "unsure",
+  "why": "Newest sign is a 2010 review, and another repair shop, Alewife Autowerks, gives 33 Mystic Ave as its address on its own site",
   "site": "down",
   "phone": "(781) 396-6100",
   "phone_ok": "listed",
@@ -8103,18 +8211,20 @@
   "ask_for": "",
   "stars": "5.0 (1)",
   "page": "",
-  "note": "alexautoglass.com forwards to an unrelated news site. There is also a directory-made localsearch.com page.",
+  "note": "May be gone. Alewife Autowerks, a different repair shop with its own website and phone, is at 33 Mystic Ave. The web address on record opens a news site.",
   "skip": "",
-  "wrong": "The web address I have for you, alexautoglass.com, sends people to an unrelated news page.",
-  "offer": "your repair list and a booking button",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/alexs-auto-repair-3785063",
+   "https://alexsautorepair3785063.localsearch.com/",
    "http://alexautoglass.com",
+   "https://www.alewifeautowerks.com/",
    "http://alexsautorepair3785063.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1182",
@@ -8244,27 +8354,29 @@
  {
   "id": "Med-1235",
   "name": "Meford Plumbing Heating and Cooling",
-  "open": "probably",
-  "why": "Record and Yellow Pages agree on phone and address; only undated listings",
+  "open": "unsure",
+  "why": "Signs point both ways: the Yellow Pages lists it, but about 20 other plumbing and sewer listings in Medford with street or town names have numbers in the same (781) 658-3xxx block, and the web address on record belongs to GEM, a big company",
   "site": "none",
-  "phone": "(781) 658-3097",
-  "phone_ok": "listed",
+  "phone": "",
+  "phone_ok": "no",
   "website": "",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Thin trace: directory listings only. The web address on record (www.gemplumbing.com) doesn't open, and without www it goes to GEM, a different company. Listing also shows (617) 420-5279.",
-  "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "a button to call for heating repair",
+  "note": "Probably not a local shop. It looks like one of a batch of directory listings that send calls somewhere else. The name is misspelled the same way in two other listings with other Medford addresses. Don't spend a call on it.",
+  "skip": "not a business",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/meford-plumbing-heating-cooling-474270456",
    "https://mefordplumbingheatingcooling.localsearch.com/",
+   "https://mefordplumbingheatingco.localsearch.com/",
+   "https://mefordsewerco.localsearch.com/",
    "https://askgem.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1256",
@@ -8275,20 +8387,21 @@
   "phone": "(781) 910-0736",
   "phone_ok": "site",
   "website": "http://www.customtees.biz/",
-  "ask_for": "",
+  "ask_for": "Barry Delaney",
   "stars": "",
-  "page": "",
-  "note": "Very old site, tiny on a phone, copyright 2003. Screen printing, embroidery and promotional items.",
+  "page": "https://www.facebook.com/customteesma",
+  "note": "Screen printing, embroidery and promotional items. The site is a shrunken desktop page on a phone and says 2003. It names Barry Delaney as president, but the page is old, so check. It already has a quote form.",
   "skip": "",
   "wrong": "Your website is tiny on a phone and still says 2003 at the bottom.",
-  "offer": "a quote request for printed shirts",
-  "hours": "",
+  "offer": "photos of shirts you've printed",
+  "hours": "Mon-Fri 8am-5pm",
   "source": [
    "http://www.customtees.biz/",
-   "http://www.customtees.biz/contact_us.htm"
+   "http://www.customtees.biz/contact_us.htm",
+   "http://www.customtees.biz/about_us.htm"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1271",
@@ -8344,24 +8457,25 @@
   "name": "Iccom Services Inc",
   "open": "probably",
   "why": "Listing agrees on phone and address; undated",
-  "site": "none",
+  "site": "page",
   "phone": "(781) 393-0334",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed as a janitorial and building cleaning service, not a remodeler. Only directory listings found.",
+  "note": "Janitorial and building cleaning, not a remodeler. Yellow Pages says 32 years in business, also known as Cooperative Services Inc, second phone (781) 289-1807.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "a list of your cleaning services",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/iccom-service-inc-13071896",
+   "https://iccomserviceinc.localsearch.com/",
    "http://iccomserviceinc.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1300",
@@ -8375,18 +8489,20 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "theguttergiants.com shows \"Site not found\". The listing also gives (857) 288-8808 as the main number. The other web address on record stops at a bot check.",
+  "note": "Gutter installation, repair, cleaning and ice dams. Yellow Pages has two entries: this number is the main one in Saugus, and (857) 288-8808 is the main one in Medford. Listed hours Monday to Saturday 8 to 6.",
   "skip": "",
-  "wrong": "theguttergiants.com shows a \"Site not found\" page.",
+  "wrong": "I looked you up and theguttergiants.com shows a \"Site not found\" page.",
   "offer": "a free estimate button for gutter work",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/the-gutter-giants-531727909",
+   "https://www.yellowpages.com/saugus-ma/mip/the-gutter-giants-555126384",
+   "http://www.theguttergiants.com/",
    "http://theguttergiants.com",
    "http://amerikanskiuluci.bg/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1301",
@@ -8439,7 +8555,7 @@
   "id": "Med-1321",
   "name": "J P Pino General Contracting",
   "open": "probably",
-  "why": "Listing and our record agree on phone and address; nothing dated 2026",
+  "why": "Yellow Pages listing and our record agree on phone and address; nothing dated 2026",
   "site": "page",
   "phone": "(781) 395-3948",
   "phone_ok": "listed",
@@ -8447,17 +8563,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only web page found is a directory-made localsearch.com page. The listing also gives (781) 396-0611.",
+  "note": "General contractor, also listed for painting. The second number on the listing, (781) 396-0611, is listed to Wilder Painting Contractors at the same address, so use the first one.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
+  "wrong": "I couldn't find a website for you, only a Yellow Pages listing.",
   "offer": "job photos and a call button",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/j-p-pino-general-contracting-3463037",
+   "https://jppinogeneralcontracting.localsearch.com/",
+   "https://www.yellowpages.com/medford-ma/mip/wilder-painting-contractors-inc-464978233",
    "http://jppinogeneralcontracting.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1340",
@@ -8471,19 +8589,21 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "medfordautomotive.com goes to a for-sale page. The email on file is at asoboston.com, which doesn't resolve either.",
+  "note": "Repairs and tires. Yellow Pages has them open Mon-Sat, Wed until 8. medfordautomotive.com goes to a for-sale page and the domain of the email on file no longer exists.",
   "skip": "",
-  "wrong": "Your old web address, medfordautomotive.com, now goes to a page offering it for sale.",
+  "wrong": "Your web address, medfordautomotive.com, goes to a page selling the name.",
   "offer": "a button to book a repair visit",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/automotive-services-of-boston-1540322",
+   "https://automotiveservicesofboston.localsearch.com/",
    "http://www.medfordautomotive.com/",
-   "http://automotiveservicesofboston.localsearch.com",
-   "http://asoboston.com"
+   "http://asoboston.com",
+   "http://automotiveservicesofboston.com",
+   "http://automotiveservicesofboston.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1355",
@@ -8605,7 +8725,7 @@
   "id": "Med-1385",
   "name": "Peter Needham Electrical & HVAC",
   "open": "probably",
-  "why": "Record and Yellow Pages agree on phone and address; no dated 2026 proof",
+  "why": "Yellow Pages agrees on phone and address; no dated 2026 proof",
   "site": "down",
   "phone": "(781) 396-4800",
   "phone_ok": "listed",
@@ -8613,17 +8733,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Their web address now shows a GoDaddy parked page.",
+  "note": "Electrical, heating and cooling. Their web address shows a GoDaddy parked page with ads. Yellow Pages says 21 years in business.",
   "skip": "",
-  "wrong": "peterneedhamelectrical.net shows a GoDaddy parked page, not your business.",
+  "wrong": "I looked you up and peterneedhamelectrical.net shows a GoDaddy page with ads, not your business.",
   "offer": "a button to call for electrical or HVAC",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/peter-needham-electrical-457951312",
-   "https://peterneedhamelectrical.net/"
+   "https://peterneedhamelectrical.net/",
+   "https://peterneedhamelectrical.net/contact"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1386",
@@ -8660,9 +8781,9 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Main site is tiny on a phone; a separate bare mobile page exists at /mobile/ but the main address doesn't send phones there. Also lists (781) 665-8877.",
+  "note": "Family business. The main site is a shrunken desktop page on a phone and says 2010. A bare phone page exists at /mobile/, but the main address doesn't send phones there. Second number on the site: (781) 665-8877.",
   "skip": "",
-  "wrong": "Your website is tiny on a phone; I had to pinch to read it.",
+  "wrong": "Your website is tiny on a phone, I had to pinch to read it, and the bottom still says 2010.",
   "offer": "an oil-to-gas conversion quote request",
   "hours": "",
   "source": [
@@ -8671,7 +8792,7 @@
    "https://www.yellowpages.com/medford-ma/mip/whites-plumbing-heating-462912409"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1405",
@@ -8765,7 +8886,7 @@
    "https://www.giftly.com/gift-card/clean-paws-pet-salon-medford"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1414",
@@ -8793,8 +8914,8 @@
  {
   "id": "Med-1420",
   "name": "Sams Auto Care",
-  "open": "probably",
-  "why": "Listing and our record agree on phone and address; nothing dated 2026",
+  "open": "unsure",
+  "why": "Newest sign is a 2017 review, and another repair shop, Stevo Auto Repair Inc, gives 348 Salem St as its address on its own site",
   "site": "page",
   "phone": "(339) 674-9283",
   "phone_ok": "listed",
@@ -8802,17 +8923,19 @@
   "ask_for": "",
   "stars": "4.0 (4)",
   "page": "",
-  "note": "Only web page found is a directory-made localsearch.com page.",
+  "note": "Probably replaced. Stevo Auto Repair Inc, (781) 257-6177, has a working website with this same address, 348 Salem St.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "your repair services and a call button",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/sams-auto-care-15585084",
+   "https://samsautocare.localsearch.com/",
+   "https://www.stevoautorepair.com/contact",
    "http://samsautocare.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1421",
@@ -8912,7 +9035,7 @@
   "id": "Med-1476",
   "name": "Ali Mashayekhi Family Dentistry",
   "open": "probably",
-  "why": "Provider registry and dental directory agree on name and phone; nothing dated 2026",
+  "why": "Federal registry (2022) and a dental directory agree on name, phone and address",
   "site": "none",
   "phone": "(781) 350-5578",
   "phone_ok": "listed",
@@ -8920,17 +9043,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listings give 0 Governors Ave, Suite 23, not 2 Governors Ave.",
+  "note": "One-dentist office. The right address is 0 Governors Ave, Suite 23, not 2 Governors Ave.",
   "skip": "",
   "wrong": "I couldn't find a website for your office, only directory listings.",
-  "offer": "services and how to book a visit",
+  "offer": "cleanings, crowns and how to book",
   "hours": "",
   "source": [
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1740941426",
    "https://practicefinder.newpatientsinc.com/dental/dr-ali-mashayekhi-dmd-medford-ma/",
    "https://npifinder.com/1740941426/ali-mashayekhi-dmd-family-dentistry-pc"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1482",
@@ -9011,32 +9135,33 @@
  {
   "id": "Med-1503",
   "name": "Ace of Wands",
-  "open": "probably",
-  "why": "Booking page is live and Fresha lists the same address and phone; undated",
+  "open": "no",
+  "why": "Their own booking page says 'Currently closed but stay tuned on instagram', seen Dec 24, 2026; the message has no date",
   "site": "page",
   "phone": "(781) 307-6516",
   "phone_ok": "site",
   "website": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
-  "note": "Hair, tarot and Reiki. Only a GlossGenius booking page. Fresha also shows Suite 38; their page says Suite 17.",
+  "page": "https://www.instagram.com/scissorwizz",
+  "note": "Don't call now. The About page on their booking site says they're currently closed and to watch Instagram for updates. May reopen.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only your GlossGenius booking page.",
-  "offer": "explain your healing haircut and book it",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
+   "https://aceofwands.glossgenius.com/about",
    "https://aceofwands.glossgenius.com/",
    "https://www.fresha.com/lp/en/bt/waxing-salons/in/us-boston/medford"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1506",
   "name": "The Glam Den",
-  "open": "probably",
-  "why": "live booking page with services, hours and phone; no dated 2026 proof seen",
+  "open": "yes",
+  "why": "After-hours services added to their booking page July 30, 2026",
   "site": "page",
   "phone": "(508) 816-4028",
   "phone_ok": "site",
@@ -9055,7 +9180,7 @@
    "https://www.atly.com/location/TheGlamDen"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1509",
@@ -9213,18 +9338,20 @@
   "website": "http://www.coelhocontracting.com/",
   "ask_for": "",
   "stars": "",
-  "page": "",
-  "note": "Site does not fit a phone and the text is very small.",
+  "page": "https://www.facebook.com/Coelho-Contracting-Inc-105679306122103/",
+  "note": "Family business: roofing, painting, kitchens and baths, over 23 years. The site shows a shrunken desktop page on a phone and was last changed in November 2022. A Boston Voyager interview also gives (781) 395-0974 and the name Urban Green.",
   "skip": "",
   "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
   "offer": "photos of your kitchen and bathroom jobs",
   "hours": "",
   "source": [
    "http://www.coelhocontracting.com/",
+   "http://www.coelhocontracting.com/about.html",
+   "https://bostonvoyager.com/interview/conversations-inspiring-karla-e-mahuchy/",
    "http://coelhocontracting.com/contact.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1589",
@@ -9302,7 +9429,7 @@
   "id": "Med-1601",
   "name": "Delta Design & Construction",
   "open": "probably",
-  "why": "Listing and our record agree on phone and address; nothing dated 2026",
+  "why": "Yellow Pages listing and our record agree on phone and address; nothing dated 2026",
   "site": "down",
   "phone": "(781) 395-0600",
   "phone_ok": "listed",
@@ -9310,18 +9437,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "deltaconstruct.com goes to a for-sale page. The listing also shows the name Brazcon Construction and a second number, (781) 223-2370.",
+  "note": "deltaconstruct.com is up for sale. It came from our record, and nothing I opened shows it was ever theirs, so ask. They may answer as Brazcon Construction. Second number on the listing: (781) 223-2370.",
   "skip": "",
-  "wrong": "Your web address, deltaconstruct.com, now goes to a page offering it for sale.",
+  "wrong": "I looked you up, and the web address I had for you, deltaconstruct.com, is up for sale.",
   "offer": "photos of your design-build projects",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/delta-design-construction-inc-16215574",
-   "http://deltadesignconstructioninc.localsearch.com",
-   "https://deltaconstruct.com"
+   "https://deltadesignconstructioninc.localsearch.com/",
+   "https://deltaconstruct.com",
+   "http://deltadesignconstructioninc.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1602",
@@ -9498,7 +9626,7 @@
   "id": "Med-1812",
   "name": "Evergreen Tree & Landscape Company",
   "open": "probably",
-  "why": "Record and Yellow Pages agree on phone and address; no dated proof",
+  "why": "Yellow Pages and Superpages entries agree with our phone and address; undated",
   "site": "down",
   "phone": "(781) 393-9808",
   "phone_ok": "listed",
@@ -9506,17 +9634,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Website does not open. The listing gives a Medford address, but its description says the company is in Woburn.",
+  "note": "Tree and landscape company. The listing has a Medford address, but its own description says Woburn, so ask where they are now.",
   "skip": "",
-  "wrong": "The website on your listing, masstreeandlandscape.com, doesn't open.",
-  "offer": "photos of your tree and landscaping work",
+  "wrong": "I looked you up and masstreeandlandscape.com, the web address on your Yellow Pages listing, doesn't open.",
+  "offer": "tree removal photos and a quote button",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/evergreen-tree-landscaping-company-9535107",
+   "https://www.superpages.com/medford-ma/bpp/evergreen-tree-landscaping-company-9535107",
+   "https://www.masstreeandlandscape.com",
    "http://www.masstreeandlandscape.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1819",
@@ -9544,8 +9674,8 @@
  {
   "id": "Med-1828",
   "name": "Little People's Child Care & Preschool",
-  "open": "probably",
-  "why": "Record and Yellow Pages listing agree on phone and address; no dated sign from 2026",
+  "open": "unsure",
+  "why": "One undated Yellow Pages listing. Its number isn't on any of the 19 centers or 47 home daycares a license-based directory lists in Medford",
   "site": "down",
   "phone": "(781) 395-2771",
   "phone_ok": "listed",
@@ -9553,18 +9683,21 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "The old web address does not resolve. Only directory listings found.",
+  "note": "Hardly any trace. Only Yellow Pages lists it, and its web address is gone.",
   "skip": "",
-  "wrong": "The web address listed for you, littlepeopleschildcaremedford.com, doesn't open.",
-  "offer": "your programs and how to ask about openings",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/little-peoples-child-care-preschool-26236921",
-   "http://littlepeopleschildcarepreschool.localsearch.com",
-   "http://www.littlepeopleschildcaremedford.com/"
+   "https://littlepeopleschildcarepreschool.localsearch.com/",
+   "https://childcarecenter.us/massachusetts/medford_ma_childcare",
+   "https://childcarecenter.us/massachusetts_homecare/medford_ma_city",
+   "http://www.littlepeopleschildcaremedford.com/",
+   "http://littlepeopleschildcarepreschool.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-1861",
@@ -9629,41 +9762,44 @@
   "ask_for": "",
   "stars": "2.5 (3)",
   "page": "",
-  "note": "Listed as Johnson Automatic Transmissions. The web address and the email at the same domain look dead.",
+  "note": "Listed as Johnson Automatic Transmissions, Mon-Fri 7 to 5. Its web address no longer exists and its newest review is from 2012. A tree company's own site also gives 340 Middlesex Ave as its Medford office.",
   "skip": "",
-  "wrong": "Your web address, johnsontransmissionsmedford.com, doesn't load.",
+  "wrong": "Your web address, johnsontransmissionsmedford.com, doesn't open.",
   "offer": "your transmission services and a call button",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/johnson-automatic-transmissions-21594617",
-   "http://www.johnsontransmissionsmedford.com"
+   "https://johnsonautomatictransmissions.localsearch.com/",
+   "http://www.johnsontransmissionsmedford.com",
+   "https://www.barretttreeeast.com/areas-we-serve/medford"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-2295",
   "name": "Celiberti Realty Llc",
   "open": "probably",
-  "why": "Listing agrees on phone and address; undated",
-  "site": "none",
+  "why": "Yellow Pages matches phone and address; undated",
+  "site": "page",
   "phone": "(781) 391-3800",
   "phone_ok": "listed",
   "website": "",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only directory listings found.",
+  "note": "Real estate office. The only page found is a bare one the Yellow Pages made. Yellow Pages says 15 years in business.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "your services and a call button",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/celiberti-realty-651383",
+   "https://celibertirealty.localsearch.com/",
    "http://celibertirealty.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-2371",
@@ -9751,17 +9887,18 @@
   "ask_for": "Joe Ronayne",
   "stars": "",
   "page": "",
-  "note": "Site is a few lines, too wide for a phone, copyright 2011.",
+  "note": "Two short pages with small print, copyright 2011. The site's selling point is a carpentry and building background.",
   "skip": "",
-  "wrong": "Your site still says 2011 and the text is small on a phone.",
+  "wrong": "Your website is only a few lines and still says copyright 2011 at the bottom.",
   "offer": "buying, selling and your remodeling know-how",
   "hours": "",
   "source": [
    "https://www.ronaynerealty.com/",
+   "https://www.ronaynerealty.com/about",
    "https://www.yellowpages.com/medford-ma/mip/ronayne-realty-487882865"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-2532",
@@ -9791,7 +9928,7 @@
   "id": "Med-2566",
   "name": "Burigo's Painting Contractor",
   "open": "probably",
-  "why": "Record and Yellow Pages agree on phone and address; no dated proof",
+  "why": "Yellow Pages and Superpages entries agree with our phone and address; undated",
   "site": "down",
   "phone": "(617) 629-2666",
   "phone_ok": "listed",
@@ -9799,17 +9936,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "The web address does not resolve. The listing also shows (781) 395-1915 and (617) 306-1939.",
+  "note": "Painting contractor. burigospainting.net no longer exists. The listing also shows (781) 395-1915 and (617) 306-1939.",
   "skip": "",
-  "wrong": "The website on your Yellow Pages listing, burigospainting.net, doesn't open.",
+  "wrong": "I looked you up and burigospainting.net, the web address on your Yellow Pages listing, doesn't open.",
   "offer": "photos of your painting jobs",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/burigos-painting-16175608",
+   "https://www.superpages.com/medford-ma/bpp/burigos-painting-16175608",
    "http://burigospainting.net"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-2624",
@@ -9838,7 +9976,7 @@
   "id": "Med-2654",
   "name": "perezlandscape and construction",
   "open": "probably",
-  "why": "Record and Yellow Pages agree on phone and address; no dated 2026 proof",
+  "why": "Yellow Pages and Superpages entries agree with our phone and address; undated",
   "site": "down",
   "phone": "(617) 767-2972",
   "phone_ok": "listed",
@@ -9846,17 +9984,19 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Web address on record doesn't resolve; only directory pages found. The listing text also mentions Somerville.",
+  "note": "Landscaping and construction. The web address on record no longer exists. The listing says Medford, but its description says Somerville.",
   "skip": "",
-  "wrong": "Your web address, perezlandscapeandconstruction.net, doesn't open at all.",
+  "wrong": "I looked you up and perezlandscapeandconstruction.net doesn't open. All I found is a directory page.",
   "offer": "photos of your landscaping and construction jobs",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/perez-landscape-construction-526349543",
-   "https://perezlandscapeconstructionma.localsearch.com/"
+   "https://www.superpages.com/medford-ma/bpp/perez-landscape-construction-526349543",
+   "https://perezlandscapeconstructionma.localsearch.com/",
+   "http://www.perezlandscapeandconstruction.net"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-2656",
@@ -9910,7 +10050,7 @@
   "id": "Med-2663",
   "name": "BuffaloTeamBJJ",
   "open": "probably",
-  "why": "Record and Yellow Pages listing agree on phone and address; no dated sign from 2026",
+  "why": "Our record and Yellow Pages agree on phone and address, 17 years in business; nothing dated",
   "site": "down",
   "phone": "(339) 221-5393",
   "phone_ok": "listed",
@@ -9918,24 +10058,26 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed as Wild Buffalo Team Martial Arts. The old web address does not resolve.",
+  "note": "Listed as Wild Buffalo Team Martial Arts. Their old web address doesn't exist any more. Other businesses share 313 Mystic Ave.",
   "skip": "",
-  "wrong": "The web address listed for you, wildbuffaloteam.com, doesn't open.",
+  "wrong": "The web address I have for you, wildbuffaloteam.com, doesn't open.",
   "offer": "your class schedule and how to start",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/wild-buffalo-team-martial-arts-451809009",
-   "http://wildbuffaloteammartialarts.localsearch.com",
-   "http://www.wildbuffaloteam.com/"
+   "https://wildbuffaloteammartialarts.localsearch.com/",
+   "http://www.wildbuffaloteam.com/",
+   "https://rdap.verisign.com/com/v1/domain/wildbuffaloteam.com",
+   "http://wildbuffaloteammartialarts.localsearch.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-2726",
   "name": "Greg Hale Plumbing and Heating",
   "open": "probably",
-  "why": "Record and Yellow Pages agree on phone and address; site certificate ran out Nov 19 2026",
+  "why": "Yellow Pages agrees on phone and address; the website's security certificate was issued Aug 21 2026 and ran out Nov 19 2026",
   "site": "down",
   "phone": "(617) 628-3505",
   "phone_ok": "listed",
@@ -9943,17 +10085,18 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Listed website gregtheplumber.com gives a security warning (certificate expired Nov 19 2026), so its contents weren't checked.",
+  "note": "gregtheplumber.com gives a security warning because its certificate ran out Nov 19 2026, so we didn't look at what's behind it. Try it on your own phone right before you call, a renewal would fix it.",
   "skip": "",
-  "wrong": "gregtheplumber.com shows a security warning because its certificate ran out in November.",
-  "offer": "a click-to-call button for plumbing and heating",
+  "wrong": "I looked you up and gregtheplumber.com shows a security warning instead of your site.",
+  "offer": "a tap-to-call button for plumbing and heating",
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/greg-hale-plumbing-heating-579985834",
+   "http://gregtheplumber.com",
    "https://gregtheplumber.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Med-2822",

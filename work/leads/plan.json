@@ -47,9 +47,15 @@
   "Pea-1020": "Daycare, preschool",
   "Wak-328": "Shop",
   "Wob-1467": "Shop",
-  "Mal-1274": "Daycare, preschool"
+  "Mal-1274": "Daycare, preschool",
+  "Med-978": "Shop"
  },
  "hold": {
-  "Sau-571": "Two phone numbers, 233-9191 on the listings and 231-9191 on Justia. Neither is proven."
+  "Sau-571": "Two phone numbers, 233-9191 on the listings and 231-9191 on Justia. Neither is proven.",
+  "Mal-725": "Two phone numbers, 397-0801 on Birdeye and 322-4343 on our record. Neither is proven."
+ },
+ "late": {
+  "Med-2092": "Newest review is from 2012, the web address is gone.",
+  "Mal-1151": "Two other body shops are listed at the address."
  }
 }
