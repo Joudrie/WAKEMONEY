@@ -2,6 +2,21 @@
 Newest first. Sean decided these in the command chat.
 
 ## Dec 24, 2026
+**Front pages in the new styles (chats 3 and 5).** Sean said yes: redo the front pages in Chat 5's styles, with everything already on the list for each business. When all 80 are done and the command chat has checked them, they go online.
+1. Use Chat 5's styles and Chat 1's engine and `site.json`, not a layout of our own. Then the sample an owner sees is already the start of the real website.
+2. Pick the style that fits each business, and use all five. Two barbershops in a row shouldn't look the same.
+3. Keep each one's own logo, photos, menu, hours, buttons, address on the web, clip and sample label. The moving piece stays, small.
+4. Do five first, one in each style, in one picture, `work/fronts/five-styles.jpg`, and message the command chat. Then keep going.
+
+**Chat 8 (new):** redo the team site. Plan in `chats/8-team-site.md`.
+
+**How the plans work (chats 1 and 4).** The command chat's pick, Sean can change it.
+- **Fix-it, $5 a month or $50 a year:** something broke, or they broke it, and we fix it. Not changes.
+- **Year-round, $10 a month or $100 a year:** fix-it, one small change a month like hours or a price, and the 4 seasonal looks.
+- The plan has its own line on every agreement with the price in plain sight. They sign next to it or cross it off. It starts 30 days after the site goes live.
+- Plan customers' sites sit on our free hosting. They still own their web address, and there's never a bill in Sean's name.
+- When somebody pays less than the regular price, the year-round plan comes with it.
+
 **Styles (chat 5):** Sean wants multiple styles. All five stay.
 
 **Chat 7 (new):** redo Sean's own website. Plan in `chats/7-our-website.md`. Three looks first, then Sean picks.
