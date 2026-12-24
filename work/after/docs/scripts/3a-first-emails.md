@@ -47,7 +47,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I was looking up the garage and you've got 4.8 stars from 53 reviews, which is awesome. But you're around the back at 153R, and I couldn't find a website that tells a new person that. If you have one and I missed it, my bad.
 >
-> I design websites for a living, so I actually made you a front page already. There's a car wheel with Foundry Street on the tire, and when you scroll it comes apart and goes back together. Then it tells people to come around behind 153. It's only a sample.
+> I design websites for a living, so I actually made you a front page already. It tells people you're around back, it has your hours, weekdays 7 to 4, and buttons to book a repair, call or get directions. There's also a car wheel with Foundry Street on the tire. It's only a sample.
 >
 > Want to see it? I can call you, or stop by some morning and show you on my phone. Whatever your budget is, we can make something work.
 >
@@ -62,7 +62,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/foundry-street-garage/).
 > Here it is: https://joudrie.github.io/foundry-street-garage/
 >
-> Give the wheel a spin, then scroll slow and watch it come apart. It's just a sketch, so buttons like Book a repair don't go anywhere yet. Do new people have a hard time finding you back there?
+> Give the wheel a spin, then check that I got your hours right. It's just a sketch, so buttons like Book a repair don't go anywhere yet. Do new people have a hard time finding you back there?
 >
 > Sean
 > (781) 281-9615
@@ -77,7 +77,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I saw on your Facebook page that you're family owned and you've been at it since 1995. Then I tapped the website on there and got a page of error code. I didn't know if anybody had told you.
 >
-> I design websites, so I went ahead and made you a front page. It's a diamond blade with your name on it. As you scroll, it cuts a slab in half, drills a round hole, then cuts a doorway in a wall. It's a rough sketch, but I think you'll like it.
+> I design websites, so I went ahead and made you a front page. It has a button to get a quote, your phone number, and a list of what you cut: slabs, walls, round holes for pipes, openings for doors. I put a diamond blade with your name on there too. It's a rough sketch, but I think you'll like it.
 >
 > If you've got five minutes, I'd be happy to call, or come to you and show you. I'll work with whatever budget you have.
 >
@@ -92,7 +92,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/american-concrete-cutting/).
 > Here it is: https://joudrie.github.io/american-concrete-cutting/
 >
-> Scroll slow so you can watch the blade cut. It's a rough sketch, so the Get a quote button doesn't go anywhere yet. What do you want more of, slabs, walls or core drilling?
+> Spin the blade, then read the list of what you cut. It's a rough sketch, so the Get a quote button doesn't go anywhere yet. What do you want more of, slabs, walls or core drilling?
 >
 > Sean
 > (781) 281-9615
@@ -108,7 +108,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I'm Sean Joudrie, by the way, a Wakefield resident. I design websites for a living, so when I saw that, I figured I should probably reach out.
 >
-> I already put together a front page for Danoff Contracting, just as a sample. It starts as a blueprint of a house, with your logo up top. You scroll and the house gets built, and then the lights come on. All it's missing is photos of your real jobs.
+> I already put together a front page for Danoff Contracting, just as a sample. Your logo's up top with a button to get a quote, and the work you do is all spelled out, from kitchens and bathrooms to additions and decks. There's a house on it drawn like a blueprint. All it's missing is photos of your real jobs.
 >
 > I can give you a quick call, or meet you wherever you're working and show you. Big budget or small one, we'll figure it out.
 >
@@ -123,7 +123,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/danoff-contracting/).
 > Here it is: https://joudrie.github.io/danoff-contracting/
 >
-> Keep scrolling until the lights come on in the house. This is a sketch, so most of the buttons don't go anywhere yet, and I guessed at some of the details. Is anything on the services list wrong?
+> You can spin the house, but the services are the part I'd look at first. This is a sketch, so most of the buttons don't go anywhere yet, and I guessed at some of the details. Is anything on the services list wrong?
 >
 > Sean
 > (781) 281-9615
@@ -138,7 +138,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I typed in the Howe's Towing web address and it sent me over to Facebook. That's fine if I'm on the couch. If I'm stuck on the side of 128 at two in the morning, I just want a big button that calls you.
 >
-> I design websites, so I made you a front page with that button right up top. There's a blue Howe's flatbed on it. The bed tips, a car rides up, and it drives off into the night. I put some pictures of your own trucks on there too. It's a sample, nothing final.
+> I design websites, so I made you a front page with that button right up top. It says you're open 24 hours, it lists what you tow, and I put some pictures of your own trucks on there too, along with a little blue Howe's flatbed with its lights going. It's a sample, nothing final.
 >
 > Can I show it to you? A quick call works, or I'll come by North Ave when it's slow. Whatever you'd want to spend, I'll work with that.
 >
@@ -153,7 +153,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/howes-towing/).
 > Here it is: https://joudrie.github.io/howes-towing/
 >
-> Tap the lights on the truck, then scroll down to the pictures of your own trucks. The Call button works, but it's a sample, so Send my location doesn't go anywhere yet. Which truck would you want people to see first?
+> Tap the lights on the little truck, then go find the pictures of your real ones. The Call button works, but it's a sample, so Send my location doesn't go anywhere yet. Which truck would you want people to see first?
 >
 > Sean
 > (781) 281-9615
@@ -168,7 +168,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I should back up. I'm Sean Joudrie, I'm 25, and I've been a Wakefield resident pretty much the whole time. I design websites for a living. On my phone the words on yours come up really tiny, and it's remote starter season.
 >
-> The page I made has a big speaker that thumps when you tap it. Keep scrolling and it turns into a backup camera, then a remote starter. It's only a sketch.
+> The page I made lists what you put in, from remote starters to alarms, boats too, plus a button to get a price and one to call the shop. It also has a speaker that thumps when you tap it. It's only a sketch.
 >
 > I'd be happy to call, or walk into the shop some morning and show you. Any budget is fine, we'd make it work.
 >
@@ -183,7 +183,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/auto-mated-stereos/).
 > Here it is: https://joudrie.github.io/auto-mated-stereos/
 >
-> Tap the speaker for some bass, then scroll down and watch the backup camera. It's only a sketch, so Get a price and Book an install don't go anywhere yet. What do people ask you for the most this time of year?
+> Tap the speaker for some bass, then tap Services and see if I left anything off. It's only a sketch, so Get a price doesn't go anywhere yet. What do people ask you for the most this time of year?
 >
 > Sean
 > (781) 281-9615
@@ -199,7 +199,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I'm Sean Joudrie, a Wakefield resident. I design websites, so when I noticed that, I figured I'd say something.
 >
-> I also made you a front page. It's just a sample. There's an old school heart tattoo on it that says OOPS, and when you scroll, a laser goes over it, the ink breaks up and floats off, and a butterfly is left. It says New Beginnings right now, but that's easy to change.
+> I also made you a front page. It's just a sample. I put on what I'd look for if it was my tattoo: a button to book a visit, one to call with questions, and directions. There's a heart tattoo on it that says OOPS. The page says New Beginnings right now, but that's easy to change.
 >
 > Want to take a look? I could call, or come by North Ave and show you. Tell me what you'd be comfortable spending and I can work with it.
 >
@@ -214,7 +214,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/new-beginnings/).
 > Here it is: https://joudrie.github.io/new-beginnings/
 >
-> Tap the tattoo first, then scroll until you see the butterfly. It's a sample, so you can't really book on it yet, the buttons just say what they'd do. Which name should go on it?
+> Tap the tattoo first, then look at the phone number, because I came across two. It's a sample, so you can't really book on it yet, the buttons just say what they'd do. Which name should go on it?
 >
 > Sean
 > (781) 281-9615
@@ -229,7 +229,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I was on the Catch the FUNk website and saw the 2026-27 schedule is up. To sign up though, parents have to print the form and get it back to you with cash or a check. I design websites for a living, and I figured I should reach out, because they could do that from their phone.
 >
-> I actually made you a sample front page already. It's a big mirror ball, and when you scroll, the little mirrors fly off and make a 2, for age two and up, and then a star.
+> I actually made you a sample front page already. The main button is the class schedule, there's one for signing up, and it lists ballet, tap, jazz, lyrical and hip-hop. And it has a mirror ball, because how could it not.
 >
 > Could I show you sometime? I can call, or stop by the studio when there's no class going on. Whatever your budget is, I'm happy to work with it.
 >
@@ -244,7 +244,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/catch-the-funk/).
 > Here it is: https://joudrie.github.io/catch-the-funk/
 >
-> Give the mirror ball a spin, then scroll until it turns into a star. It's still a sample, so Sign up doesn't go anywhere yet. If we only fixed one thing first, would it be sign-ups or the schedule?
+> Give the mirror ball a spin, then tap Classes and tell me if I missed one. It's still a sample, so Sign up doesn't go anywhere yet. If we only fixed one thing first, would it be sign-ups or the schedule?
 >
 > Sean
 > (781) 281-9615
@@ -258,7 +258,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I'm Sean Joudrie, a Wakefield resident, and I design websites for a living. I found your Facebook page but couldn't find a website, so tell me if I missed it.
 >
-> I ended up making you a front page, just to show you what it could look like. There's a super shaggy dog on it, and if you pet it, the tail goes. Then you scroll and it gets a bath, a haircut and a bow. Some dogs from your own photos are on there too. It's only a sample.
+> I ended up making you a front page, just to show you what it could look like. It has your hours, a button to book a groom, and what's included, like teeth brushing and claw trimming. Some dogs from your own photos are on there too, and so is a super shaggy one you can pet. It's a sample for now.
 >
 > I can call you, or pop in when it's not crazy in there, whatever's easier. If you like it, we'll find something that fits your budget, whatever that is.
 >
@@ -273,7 +273,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/animal-kingdom/).
 > Here it is: https://joudrie.github.io/animal-kingdom/
 >
-> Pet the dog first, then scroll down for the bath and the haircut. It's a sample, so Book a groom doesn't go anywhere yet. Would you want people to book on there, or would you rather they just call you?
+> Pet the dog first, then look at the hours and tell me if they're off. It's a sample, so Book a groom doesn't go anywhere yet. Would you want people to book on there, or would you rather they just call you?
 >
 > Sean
 > (781) 281-9615
@@ -289,7 +289,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I'm Sean Joudrie, a Wakefield resident, and websites are what I do.
 >
-> You guys make stuff for everybody else, so I made something for you. It's a sample front page with a screen printing press on it. Shirts go around, the screens come down, and every pass adds another color. Keep going and it stitches a hat. Your logo's on there too.
+> You guys make stuff for everybody else, so I made something for you. It's a sample front page with your logo, your hours, a button for getting a quote, and all the stuff you make, from hoodies and hats to signs and business cards. There's a little screen printing press on it too.
 >
 > If you've got a few minutes, I'd love to show you. I can call, or come by Water Street some morning. Whatever you've got for a budget, we can do something good with it.
 >
@@ -304,7 +304,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/gregorys-graphics/).
 > Here it is: https://joudrie.github.io/gregorys-graphics/
 >
-> Tap the press to spin it, then keep scrolling for the hat and the signs. It's a sketch, so Upload your logo doesn't go anywhere yet. Do most people show up with a logo, or do you end up making it for them?
+> Tap the press to spin it, then look at the photos I used from your website. It's a sketch, so the quote button doesn't go anywhere yet. Do most people show up with a logo, or do you end up making it for them?
 >
 > Sean
 > (781) 281-9615
@@ -317,9 +317,9 @@ Only if they gave you their number and said yes to a text.
 >
 > I'm Sean Joudrie, a Wakefield resident for pretty much my whole 25 years. I was on your booking page and saw you do a free 15 minute skin analysis first. That's a really nice way to start.
 >
-> I couldn't find a website for Skin Deep besides that page, so tell me if I missed it. I design websites for a living, so I actually made you a front page already. It has a big pink peony on it. Tap it and it blooms, and as you scroll the petals blow off and there's a lash lift underneath. The free skin analysis is the first thing it talks about.
+> I couldn't find a website for Skin Deep besides that page, so tell me if I missed it. I design websites for a living, so I've already made you a front page. Your prices are right on it, with the free skin analysis first. Your hours are there day by day, and Book online goes to the page you already use. It also has a pink peony, and if you tap it, it blooms.
 >
-> It's only a sketch. If you want to see it, I can call you, or stop by Albion Street between clients. Whatever your budget is, we can make something work.
+> It's just a first sketch. If you want to see it, I can call you, or stop by Albion Street between clients. Whatever budget you've got, we can make something work.
 >
 > [sign-off]
 >
@@ -332,7 +332,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/skin-deep-beauty-bar/).
 > Here it is: https://joudrie.github.io/skin-deep-beauty-bar/
 >
-> Tap the flower first, then scroll slow and watch the petals. It's a sketch, so Book goes to the page you already have, but most of the other buttons don't go anywhere yet. Are those the right prices to show, or would you pick different ones?
+> Tap the flower first, then tap Prices. It's a sketch, so Book goes to the page you already have, but most of the other buttons don't go anywhere yet. Are those the right prices to show, or would you pick different ones?
 >
 > Sean
 > (781) 281-9615
@@ -344,11 +344,9 @@ Only if they gave you their number and said yes to a text.
 >
 > I went looking for All Things Beauty and found you on Vagaro, with a review from December. I couldn't find a website that's just yours though. Did I miss it?
 >
-> My name's Sean Joudrie, I'm a Wakefield resident and I design websites for a living, so I went ahead and made you a front page. It has your logo up top and two big green eyes that follow you around. When you scroll, the lashes get longer, the brows get cleaned up, and then sunglasses come down for the spray tans.
+> My name's Sean Joudrie, I'm a Wakefield resident and I design websites for a living, so I went ahead and made you a front page. Your logo's up top, and people can see right away that you do lashes, brows, facials and spray tans. You'd keep Vagaro for booking. The Book button already goes there.
 >
-> You'd keep Vagaro for booking. The Book button already goes there.
->
-> It's a sample, so nothing on it is final. I'd love to show you, on a quick call or in person. Tell me what you'd be comfortable spending and I'll work with it.
+> It also has two big green eyes that follow you around. It's a sample, so nothing on it is final. I'd love to show you, on a quick call or in person. Tell me what you'd be comfortable spending and I'll work with it.
 >
 > [sign-off]
 >
@@ -361,7 +359,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/all-things-beauty/).
 > Here it is: https://joudrie.github.io/all-things-beauty/
 >
-> Tap the eyes and you'll get a wink. Then scroll until the sunglasses come down. It's only a sketch, so past Book, Call and Directions the buttons don't do much yet. What do people ask you for the most, lashes, brows or tans?
+> Tap the eyes and you'll get a wink. Then try Book, which opens your real Vagaro page. It's only a sketch, so past Book, Call and Directions the buttons don't do much yet. What do people ask you for the most, lashes, brows or tans?
 >
 > Sean
 > (781) 281-9615
@@ -375,7 +373,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I was looking for your hours and what else you carry, and I couldn't find a website. Is there one I missed?
 >
-> I'm Sean Joudrie, a Wakefield resident, and websites are what I do for a living. So I actually made Fringe a front page already. There's a present on it, under a skirt of bright fringe. Give it a spin and the fringe flies out. Keep scrolling and the box opens up. Your own photos are under that, with the candles, the painted shells and that clock.
+> I'm Sean Joudrie, a Wakefield resident, and websites are what I do for a living. So I actually made Fringe a front page already. It says when you're open, Thursday to Saturday, and what you make, from the soy candles to the T-shirt quilts. Your own photos are on it, with the painted shells and that clock, and so is a present wrapped in bright fringe.
 >
 > It's just a sample for now. I could stop in while you're open and show you, or give you a call. If you like it, we'd start from whatever budget you have.
 >
@@ -390,7 +388,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/fringe-on-main/).
 > Here it is: https://joudrie.github.io/fringe-on-main/
 >
-> Give the fringe a spin, then keep scrolling until the box opens. It's a sketch, so Shop online doesn't go anywhere yet, and nobody can buy anything from it. Do you want to sell online at all, or do you like people coming in?
+> Give the fringe a spin, then check the days and hours I put. It's a sketch, so Shop online doesn't go anywhere yet, and nobody can buy anything from it. Do you want to sell online at all, or do you like people coming in?
 >
 > Sean
 > (781) 281-9615
@@ -402,9 +400,9 @@ Only if they gave you their number and said yes to a text.
 >
 > The old Salon 941 website doesn't come up for me anymore, I only found you on Vagaro. I wasn't sure if you meant to let it go.
 >
-> I'm Sean Joudrie, I've been a Wakefield resident for pretty much all 25 years of my life, and I design websites. I actually made the salon a new front page already. The number 941 is made out of hair. Tap it and it changes color, and as you scroll it goes from straight to wavy to curly. Your own photos are on there too, like the ponytail with the blonde ends.
+> I'm Sean Joudrie, I've been a Wakefield resident for pretty much all 25 years of my life, and I design websites. I actually made the salon a new front page already. Booking would stay on Vagaro, so the main button goes right there, with your services and a call button next to it. I used your own photos too, like the ponytail with the blonde ends. And there's a 941 made out of hair.
 >
-> It's a sketch, not a finished website, and booking would stay on Vagaro. Want me to come by the salon with it, or is a quick call easier? Any budget is fine, we'll figure it out.
+> It's a sketch, not a finished website. Want me to come by the salon with it, or is a quick call easier? Any budget is fine, we'll figure it out.
 >
 > [sign-off]
 >
@@ -417,7 +415,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/salon-941/).
 > Here it is: https://joudrie.github.io/salon-941/
 >
-> Tap the 941 a few times to change the color, then scroll to see it curl. It's a sketch. Book goes to your Vagaro, but buttons like Gift cards and Meet the stylists don't go anywhere yet. Who should be on the stylists part?
+> Tap the 941 a few times to change the color. It's a sketch. Book goes to your Vagaro, but a lot of the other buttons don't go anywhere yet. I have you open until 7 on Tuesday and Thursday. What should I put for the other days?
 >
 > Sean
 > (781) 281-9615
@@ -431,7 +429,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I was looking up Mitrano's and saw you've moved over to Reading, studio 4 inside Sola. I found your page with them, but I couldn't find a website that's just yours and works. Do you have one?
 >
-> My name is Sean Joudrie and I'm a Wakefield resident. I design websites for a living, so when I noticed that, I made you a front page. It's got a big pair of barber shears with gold handles, and as you scroll they cut the page in half and there's a new color behind it. Your new address is on there too.
+> My name is Sean Joudrie and I'm a Wakefield resident. I design websites for a living, so when I noticed that, I made you a front page. It has your new address with directions to Sola, a button to book a time, and what you do, from kids' cuts to keratin. It's got a pair of barber shears with gold handles, too.
 >
 > It's a rough sample and I'd still need your photos. I'm happy to take a ride over and show you, or we can do a quick call. Whatever you want to spend, I can work with that.
 >
@@ -446,7 +444,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/mitrano-hair-salon/).
 > Here it is: https://joudrie.github.io/mitrano-hair-salon/
 >
-> Tap the shears to make them snip, then scroll and let them cut the page. It's a sketch, so Book a time doesn't go anywhere yet, and I went off public listings for the services. Did I get those right?
+> Tap the shears to make them snip, then tap Directions and see if it takes you to the right place. It's a sketch, so Book a time doesn't go anywhere yet, and I went off public listings for the services. Did I get those right?
 >
 > Sean
 > (781) 281-9615
@@ -456,11 +454,11 @@ Only if they gave you their number and said yes to a text.
 **Subject:** The heart with the wings
 > Hi Angela,
 >
-> I really like your logo, the glitter heart with the wings. So I made you a front page where the wings flap, and if you tap the heart the glitter goes everywhere.
+> I really like your logo, the glitter heart with the wings. So I made you a front page to go with it. Your lash prices and Julia's sit side by side, so people can see both at once.
 >
 > I should probably say who I am. I'm Sean Joudrie, a Wakefield resident for pretty much my whole life, and I design websites. I found your booking page and there's a lot on it, but I couldn't find a website for the lounge besides that.
 >
-> On the one I made, your lash prices and Julia's sit side by side, so people can see both at once. Booking still goes to the page you have now. It's only a sample, and you'd know what to change.
+> On the one I made, your hours and photos are right there, and booking still goes to the page you have now. And yes, the wings flap. It's only a sample, and you'd know what to change.
 >
 > Could I stop in for five minutes between clients? A call works too. Whatever your budget is, we'd make it work.
 >
@@ -475,7 +473,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/angelas-beauty-lounge/).
 > Here it is: https://joudrie.github.io/angelas-beauty-lounge/
 >
-> Tap the heart first. Then hit Prices to see yours and Julia's next to each other. It's still a sketch, so Book works, but Gift cards, Reviews and a few others don't go anywhere yet. Is that how you'd want the lash prices to look?
+> Tap the heart first. Then hit Prices to see yours and Julia's next to each other. It's still a sketch, so Book works, but plenty of the others don't go anywhere yet. Is that how you'd want the lash prices to look?
 >
 > Sean
 > (781) 281-9615
@@ -488,7 +486,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I saw your photo of the braid with the rainbow color hidden under it, and that's really cool.
 >
-> Your Vagaro page says the best way to get in with you is to call or text. I looked for a website and only found Vagaro and your Instagram, so I made you a front page with a button on it that says Text Laura. There's long hair on it that braids itself while you scroll, and then the pink flowers from your logo open up all the way down.
+> Your Vagaro page says the best way to get in with you is to call or text. I looked for a website and only found Vagaro and your Instagram, so I made you a front page with a button on it that says Text Laura. It also has your hours, your own color photos, and everything you do, from balayage to beaded rows. There's some long hair on there too that changes color when you tap it.
 >
 > I'm Sean Joudrie, by the way, a Wakefield resident, and I design websites for a living. It's a first try, not a finished website.
 >
@@ -505,7 +503,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/lauras-hair-dreams/).
 > Here it is: https://joudrie.github.io/lauras-hair-dreams/
 >
-> Tap the hair for a new color, then scroll and it braids itself. Your color photos are a little further down. It's a sketch, and buttons like Gift cards and Reviews don't go anywhere yet. Should the big button be Book online or Text Laura?
+> Tap the hair for a new color, then find your real color photos. It's a sketch, and some of the buttons don't go anywhere yet. Should the big button be Book online or Text Laura?
 >
 > Sean
 > (781) 281-9615
@@ -518,7 +516,7 @@ Only if they gave you their number and said yes to a text.
 >
 > The pumpkin with the towel on its head and the pink face mask is great.
 >
-> I'm Sean Joudrie, a Wakefield resident, and I make websites for a living. Your booking page was the only thing I could find for Glow Theory, so I made you a front page to go with the pumpkin. It's a sleepy little sun getting a facial. It gets a mask and cucumbers, and by the time you've scrolled through, the night has turned into morning. Your prices are on there too, from the express facial down to a lip wax.
+> I'm Sean Joudrie, a Wakefield resident, and I make websites for a living. Your booking page was the only thing I could find for Glow Theory, so I made you a front page. Your prices are on it, from the express facial down to a lip wax, and so are your hours. Book online goes to your same booking page. And to keep the pumpkin company, there's a sleepy little sun with a towel on its head.
 >
 > It's just a sketch to see what you think. I could call you, or stop by suite 3 and show you. If you end up wanting it, we'll find something that fits your budget.
 >
@@ -533,7 +531,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/glow-theory/).
 > Here it is: https://joudrie.github.io/glow-theory/
 >
-> Tap the sun to wake it up, then scroll for the mask and the cucumbers. It's a sketch, so Book goes to your real booking page, but Which facial? and Gift cards don't go anywhere yet. Is there a facial you'd want people to see first?
+> Tap the sun to wake it up, then go through the prices and see if they're still right. It's a sketch, so Book goes to your real booking page, but a few of the other buttons don't go anywhere yet. Is there a facial you'd want people to see first?
 >
 > Sean
 > (781) 281-9615
@@ -547,9 +545,9 @@ Only if they gave you their number and said yes to a text.
 >
 > I was looking up Primp and noticed the web address goes straight to your Vagaro page. That's fine for booking, but it looks a lot like everybody else's page, and I think the salon has more personality than that.
 >
-> My name's Sean Joudrie. I'm a Wakefield resident and I design websites. I actually made you a front page already. It's bright pink with a big hair dryer on it, and the wind knocks the letters of your name around. Your own price list is right underneath, from bang trims to bridal updos. Book online still goes to Vagaro, so that part stays the same.
+> My name's Sean Joudrie. I'm a Wakefield resident and I design websites. I actually made you a front page already. Your own price list is on it, from bang trims to bridal updos, with your hair photos and a button to call. Book online still goes to Vagaro, so that part stays the same. It's bright pink, with a hair dryer blowing your name around.
 >
-> It's a sample, not a finished website. Could I give you a quick call, or stop by Main Street and show you on my phone? Whatever your budget is, we can make something work.
+> It's a sample, not a finished website. Could I give you a quick call, or stop by Main Street and show you on my phone? And whatever your budget is, big or small, we can make something work.
 >
 > [sign-off]
 >
@@ -577,7 +575,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I'm Sean Joudrie, a Wakefield resident for pretty much my whole 25 years. I design websites for a living, so when I noticed this, I figured I should probably reach out.
 >
-> I went ahead and made you a sample front page, too. It has a big hand mirror you can spin, and the hair inside it turns like a kaleidoscope. The guys get their own section, mustache mirror and all.
+> I went ahead and made you a sample front page, too. It has your hours, your services from cuts to weddings, and a button to book a time. The guys get their own section, mustache mirror and all. There's a hand mirror that turns like a kaleidoscope, too.
 >
 > It's just a sketch. If you're curious, I could call you, or come by Salem Street between clients. Any budget is OK with me.
 >
@@ -592,7 +590,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/mirrored-image/).
 > Here it is: https://joudrie.github.io/mirrored-image/
 >
-> Give the mirror a spin first, then scroll down to see your services. It's only a sketch, so most of the buttons don't go anywhere yet. Do people ask you more about color or about cuts?
+> Give the mirror a spin first, then tap Services to see your list. It's only a sketch, so most of the buttons don't go anywhere yet. Do people ask you more about color or about cuts?
 >
 > Sean
 > (781) 281-9615
@@ -604,11 +602,11 @@ Only if they gave you their number and said yes to a text.
 **Subject:** Couldn't find a website for Daniel's
 > Hi there,
 >
-> You know the jar of blue stuff the combs sit in? I made you a front page where it's a fish tank. The combs and scissors swim around, and if you tap the glass they all take off.
+> If a guy needs a haircut on a Saturday, he just wants to know if you're open. So I made you a front page that tells him, with your hours, your number and a button to ask for a time.
 >
 > Anyway, hi. My name is Sean Joudrie, I'm a Wakefield resident, and making websites is what I do. I was looking for a website for the shop and all I could find was your Facebook page. If you do have one and I missed it, tell me.
 >
-> It's only a sample, with your name, your hours, and a button to ask for a time. I could swing by Water Street and show you, or call when the chair's empty. Whatever you'd want to spend, we can work with it.
+> It lists your cuts and beard trims too, and the jar of blue stuff the combs sit in is a fish tank. It's a sample, so all of it can change. I could swing by Water Street and show you, or call when the chair's empty. Whatever you'd want to spend, we can work with it.
 >
 > [sign-off]
 >
@@ -621,7 +619,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/daniels-barber-shop/).
 > Here it is: https://joudrie.github.io/daniels-barber-shop/
 >
-> Tap the glass, then keep scrolling and the scissors jump out and do a haircut. It's a sketch, so most of the buttons don't go anywhere yet. I have you open Tuesday to Friday 8 to 6, and Saturday 8 to 3. Is that still right?
+> Tap the glass and watch the combs take off. It's a sketch, so Ask for a time and most of the others don't go anywhere yet. I have you open Tuesday to Friday 8 to 6, and Saturday 8 to 3. Is that still right?
 >
 > Sean
 > (781) 281-9615
@@ -634,7 +632,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I went to look up what's on a Shnurble, and the Fred's Franks website just says "Account Suspended." It might be a quick fix, so I figured I'd say something.
 >
-> I'm Sean Joudrie, a Wakefield resident, and I design websites, so I made you a sample front page while I was at it. There's a big hot dog on it that gets its toppings as you scroll, and you can tap to load it up. Your menu's on there too, copied from a photo of your board, with the Shnurble first. One button is for checking if the truck is out today.
+> I'm Sean Joudrie, a Wakefield resident, and I design websites, so I made you a sample front page while I was at it. Your menu's right on it, copied from a photo of your board, with the Shnurble first. One button is for checking if the truck is out today, and there's directions to where you park it. There's also a hot dog you can put toppings on.
 >
 > It's not finished. I can come find you by the lake some morning and show you, or we can do a quick call. Whatever budget you've got, I'll work with it.
 >
@@ -649,7 +647,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/freds-franks/).
 > Here it is: https://joudrie.github.io/freds-franks/
 >
-> Tap the hot dog to put toppings on, then hit Menu. It's a sketch, so most of the buttons don't go anywhere yet. I got the prices from a photo of your board and they may be old. Which ones should I fix?
+> Tap the hot dog to put toppings on, then hit Menu. It's just a sketch, so the Open today button doesn't do anything yet. I got the prices from a photo of your board and they may be old. Which ones should I fix?
 >
 > Sean
 > (781) 281-9615
@@ -662,9 +660,9 @@ Only if they gave you their number and said yes to a text.
 >
 > Cats only, music playing around the clock, and birds out the window. I read your whole website and it sounds better than most of my vacations. But it's pretty hard to read on a phone.
 >
-> I'm Sean Joudrie, a Wakefield resident, and I design websites for a living. I already made you a sample front page. A gray tabby in striped pajamas checks in with a suitcase, gets tucked in, and wakes up to the birds. Your logo, your rates and your photo of the cat room are on it too, nice and big.
+> I'm Sean Joudrie, and I'm a Wakefield resident who designs websites for a living. I already made you a sample front page. Your logo, your rates and your photo of the cat room are on it, nice and big, with a button for booking a stay and one for calling you. There's a gray tabby in striped pajamas on there too.
 >
-> It's only a sketch. I saw that visits are by appointment, so I won't just show up. Could we do a quick call, or set a time for me to stop by? Whatever your budget is, we can make it work.
+> This one's only a sketch. I saw that visits are by appointment, so I won't just show up. Could we do a quick call, or set a time for me to stop by? Whatever your budget is, we can make it work.
 >
 > [sign-off]
 >
@@ -677,7 +675,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/cats-pajamas-inn/).
 > Here it is: https://joudrie.github.io/cats-pajamas-inn/
 >
-> Tap the cat to say hi, then scroll slowly so you see bedtime. It's a sketch, so most of the buttons don't go anywhere yet. The rates came from your website. Are $35 for the first cat and $33 for each extra still right?
+> Tap the cat to say hi, then tap Rates. It's a sketch, so nobody can really book a stay on it yet. The rates came from your website. Are $35 for the first cat and $33 for each extra still right?
 >
 > Sean
 > (781) 281-9615
@@ -691,7 +689,7 @@ Only if they gave you their number and said yes to a text.
 >
 > Upper Crustaceans is a great name for a raw bar. That's what got me reading the rest of the Harvest Catering website, and on a phone it comes up really tiny.
 >
-> So I made you a new front page, as a sample. A lobster in a top hat brings out the raw bar, then sets the table for a dinner, then carries trays for a big party as you scroll. It has your carrot logo and your food photos, even the blue boat full of ice.
+> So I made you a new front page, as a sample. Somebody planning a party gets a button to check a date, one to call you, and a list of what you do, from the raw bar to Sunday brunch. It has your carrot logo and your food photos, even the blue boat full of ice, plus a lobster in a top hat.
 >
 > I'm Sean Joudrie, a Wakefield resident, and I build websites. I couldn't tell if you're still taking parties, so if you're not, just say so. If you are, I'd love to call, or meet wherever's easy for you. We can work with any budget.
 >
@@ -706,7 +704,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/harvest-catering/).
 > Here it is: https://joudrie.github.io/harvest-catering/
 >
-> Scroll slowly and watch the lobster, then tap him and he tips his hat. It's a sketch, so most of the buttons don't go anywhere yet. Do you still bring out the blue boat for the raw bar?
+> Tap the lobster and he tips his hat. It's a sketch, so Check a date doesn't go anywhere yet. Do you still bring out the blue boat for the raw bar?
 >
 > Sean
 > (781) 281-9615
@@ -720,7 +718,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I went through the Joy Dental Care website the way somebody looking for a new dentist would. Your name isn't on the first page, so I didn't know who I'd be seeing until I opened About Us. I think that's the first thing people want to know.
 >
-> My name is Sean Joudrie. I'm a Wakefield resident, have been for pretty much all 25 years, and I design websites. I already put together a sample front page for your office. It has one big shiny tooth that gets brushed, gets a closer look, and ends up smiling. There are buttons for meeting the dentist, new patient forms and insurance.
+> I'm Sean Joudrie. I'm a Wakefield resident, have been for pretty much all 25 years, and I design websites. I already put together a sample front page for your office. There's a button to book a visit, and others for meeting the dentist, new patient forms and insurance. The days you're open are on it too, along with one very shiny tooth.
 >
 > It's a sketch, not the final thing. I could call on a Tuesday or Thursday, or stop by when it's quiet. We can work with whatever budget the office has.
 >
@@ -735,7 +733,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/joy-dental-care/).
 > Here it is: https://joudrie.github.io/joy-dental-care/
 >
-> Scroll down slowly and the tooth gets brushed, then smiles at the end. It's a sketch, so most of the buttons don't go anywhere yet. I have you open Tuesday and Thursday, 8 to 5, and Friday by appointment. Is that still right?
+> Look for the Meet the dentist button, since that's where your name and photo would go. It's a sketch, so most of the buttons don't go anywhere yet. I have you open Tuesday and Thursday, 8 to 5, and Friday by appointment. Is any of that off?
 >
 > Sean
 > (781) 281-9615
@@ -748,7 +746,7 @@ Only if they gave you their number and said yes to a text.
 >
 > 1928 is a long time to keep a law office going. I was reading on your website about how it started as Viola and Singer. On a phone, though, I had a hard time reading it.
 >
-> I'm a Wakefield resident named Sean Joudrie, and I design websites. I already made a sample front page for the firm. It opens on an old red typewriter with your name on it, typing one letter at a time. Further down, a will folds into an envelope and gets a wax seal, and then there's a plain list of what you do.
+> I'm a Wakefield resident named Sean Joudrie, and I design websites. I already made a sample front page for the firm. It has a plain list of what you do, from wills and real estate to family law, a button to set up a meeting, and directions to the office. There's an old red typewriter on it with your name on the front.
 >
 > It's a rough draft. If you'd like to see it, I'd be happy to do a short call or come by North Avenue when it suits you. Whatever budget you have in mind is fine.
 >
@@ -763,7 +761,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/singer-and-singer/).
 > Here it is: https://joudrie.github.io/singer-and-singer/
 >
-> Tap the typewriter and it types like mad, then scroll down to watch the envelope get sealed. It's a sketch, so most of the buttons don't go anywhere yet. Do you have any old photos of the office? I left a spot for the story since 1928.
+> Tap the typewriter and it types like mad, then read the list of what you do and see if it's right. It's a rough draft, so Set up a meeting doesn't go anywhere yet. Do you have any old photos of the office? They'd go well with the story since 1928.
 >
 > Sean
 > (781) 281-9615
@@ -775,9 +773,9 @@ Only if they gave you their number and said yes to a text.
 >
 > That white house with the black shutters is the first thing on your website, and I'd keep it that way. On a phone, though, everything around it is too small to read.
 >
-> So I took a shot at a new front page for the firm. A book opens and your house pops up out of the pages, porch, chimneys and all. Turn the page and there's a street of houses for real estate, then a family tree for estate planning.
+> So I took a shot at a new front page for the firm. What you do is easy to find on it, real estate, estate planning, probate and injury cases, and so is a button to book a visit. Your house is still there, popping up out of an open book.
 >
-> I'm Sean Joudrie, a Wakefield resident for pretty much my whole life, and I design websites. This one's only a sample, and I'm sure you'd word some of it better.
+> I'm Sean Joudrie, a Wakefield resident just about my whole life, and I design websites. This one's only a sample, and I'm sure you'd word some of it better.
 >
 > Would you be open to a quick call, or could I stop in and show whoever handles the website? Whatever budget makes sense for the office, I'll work with it.
 >
@@ -792,7 +790,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/curley-curley-monahan/).
 > Here it is: https://joudrie.github.io/curley-curley-monahan/
 >
-> Scroll and the pages turn. Tap the book and it snaps shut and springs back open. It's a sketch, so most of the buttons don't go anywhere yet. Should houses or wills come first?
+> Tap the book and it snaps shut and springs back open. Then tap Services, because that's the part I'd want you to fix. It's a sketch, so Book a visit doesn't go anywhere yet. Should houses or wills come first?
 >
 > Sean
 > (781) 281-9615
@@ -802,13 +800,13 @@ Only if they gave you their number and said yes to a text.
 **Subject:** Does Light It Up have a website?
 > Hi there,
 >
-> I'm Sean Joudrie, a Wakefield resident for pretty much my whole 25 years.
+> I'm Sean Joudrie. I'm 25, and I've been a Wakefield resident just about the whole time.
 >
 > I came across Light It Up on Facebook and couldn't find a website that's yours. If I missed it, tell me.
 >
-> I design websites for a living, and with a name like that I couldn't help myself. I actually made you a front page already. It starts out dark, then the chain gets pulled on a big glass light bulb and the whole page goes bright yellow. The glowing wire inside the bulb is the L from your logo. Scroll down and an old fuse box turns into a new panel.
+> I design websites for a living, and I've got a front page made for you already. Free estimate is the big button, there's another one to call you, and your services are listed, from panel upgrades to fire alarms. And with a name like that I couldn't help myself, so there's a glass light bulb with the L from your logo glowing inside.
 >
-> It's only a sample, but I'd love to show you. I can call, or meet you wherever you're working that day. Whatever your budget is, we can make something work.
+> It's only a sample, but I'd love to show you. I can call, or meet you wherever you're working that day. Any size budget, we can make something work.
 >
 > [sign-off]
 >
@@ -821,7 +819,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/light-it-up/).
 > Here it is: https://joudrie.github.io/light-it-up/
 >
-> Tap the bulb to pull the chain, then scroll down and watch the house get wired. It's a sketch, so most of the buttons don't go anywhere yet. Did I get the list of services right?
+> Tap the bulb to pull the chain. It's a sketch, so Free estimate doesn't go anywhere yet. Did I get the list of services right?
 >
 > Sean
 > (781) 281-9615
@@ -835,7 +833,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I went looking for your prices and could only find the Facebook page, no website. Sorry if I missed it. I did see 5.0 stars from 105 reviews, so clearly you take good care of people.
 >
-> My name's Sean Joudrie, I've been a Wakefield resident for all 25 years of my life, pretty much. I make websites for a living, so I went ahead and made you a sample front page. There's a fuzzy peach on it with a face. As you scroll, a little blade takes the fuzz off until it shines, then it gets cream and cucumbers, then lipstick and a wink.
+> My name's Sean Joudrie, I've been a Wakefield resident for all 25 years of my life, pretty much. I make websites for a living, so I went ahead and made you a sample front page. It shows what you do, from facials and dermaplaning to body wraps, with a button to book, one to call and one for directions. Your prices could go right on there too. And there's a fuzzy peach that blushes.
 >
 > It's not finished, but I'd love for you to see it. I could call, or stop by Lowell Street between clients. Any budget is fine, we'd figure it out together.
 >
@@ -850,7 +848,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/skin-glow-esthetics/).
 > Here it is: https://joudrie.github.io/skin-glow-esthetics/
 >
-> Tap the peach and it blushes, then keep scrolling for the wink. It's only a sketch, so most of the buttons don't do anything yet, like Book a facial. How do people book with you right now?
+> Tap the peach and it blushes, then see if the hours I found are still your hours. It's only a sketch, so most of the buttons don't do anything yet, like Book a facial. How do people book with you right now?
 >
 > Sean
 > (781) 281-9615
@@ -863,7 +861,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I found the page with your stone work, like the fieldstone posts with the granite caps. It's really nice work, but on a phone it's tiny and you have to zoom way in. Do you have a newer site?
 >
-> I'm Sean Joudrie, a Wakefield resident for pretty much my whole life, and I design websites for a living. So I put together a front page for you. It opens on a stone fire pit with a marshmallow over the fire. When you scroll, those same stones move and build a pillar, then a fireplace, then a patio. Pictures of your jobs come after that.
+> I'm Sean Joudrie, a Wakefield resident for pretty much my whole life, and I design websites for a living. So I put together a front page for you. It has pictures of your own jobs that you don't need to zoom in on, a button to get an estimate, and what you build, from walls and patios to chimneys. There's a stone fire pit on it, marshmallow and all.
 >
 > It's just a sketch, nothing's final. I can call, or swing by a job and show you in five minutes. Tell me what you'd want to spend and I'll work with it.
 >
@@ -878,7 +876,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/scharaffa-masonry/).
 > Here it is: https://joudrie.github.io/scharaffa-masonry/
 >
-> Tap the fire to stoke it, then scroll slow and watch the stones move. It's a sketch, so the estimate button and most of the others don't go anywhere yet. Which job are you proudest of? I'd put that one first.
+> Tap the fire to stoke it, then look through the job pictures I picked. It's a sketch, so the estimate button and most of the others don't go anywhere yet. Which job are you proudest of? I'd put that one first.
 >
 > Sean
 > (781) 281-9615
@@ -892,7 +890,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I was on the Camelot website on my phone and the front page slides around sideways. Some of the other pages look new, so if somebody's already working on it, you can skip this.
 >
-> If not, I'm Sean Joudrie, a Wakefield resident since pretty much forever (I'm 25). I design websites for a living, and I made you a sample front page. It's a castle where every tower is a party tent, with two little knights at the drawbridge. Scroll and they put up a big tent, then a round table, then the dance floor. Some of your 2026 prices are right on the page too, so nobody has to download the list.
+> If not, I'm Sean Joudrie, a Wakefield resident since pretty much forever (I'm 25). I design websites for a living, and I made you a sample front page. Some of your 2026 prices are right on the page, so nobody has to download the list, and Get a quote goes to the form you already have. Your event photos are on there, and so is a castle where every tower is a party tent.
 >
 > Could I stop by North Ave and show you, or give you a quick call? I can work with whatever budget you have.
 >
@@ -907,7 +905,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/camelot-tents/).
 > Here it is: https://joudrie.github.io/camelot-tents/
 >
-> Tap the castle for flags and confetti, then scroll down to the price list. It's a sketch, so buttons like Check my date don't go anywhere yet. What do people call and ask you the most?
+> Tap the castle for flags and confetti, then tap Prices. It's a sketch, so Get a quote opens your real form, but most of the rest don't go anywhere yet. What do people call and ask you the most?
 >
 > Sean
 > (781) 281-9615
@@ -921,7 +919,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I was reading through the Wakefield Music website and saw that every new student gets a free first lesson. That's a great thing to offer, but it's only on the Lessons page, so a parent in a hurry could miss it.
 >
-> My name is Sean Joudrie. I've been a Wakefield resident for pretty much my whole 25 years, and I design websites. I made you a sample front page with the free lesson on the very first button. There's a violin playing itself, with the music coming out in colored lines. Further down a viola joins in, and then a whole family of violins lands on piano keys, tiniest one first.
+> My name is Sean Joudrie. I've been a Wakefield resident for pretty much my whole 25 years, and I design websites. I made you a sample front page with the free lesson on the very first button. It also covers what a parent asks next, like which instruments, how young kids can start, and how long a lesson runs. And there's a violin on it that plays itself.
 >
 > I'm happy to call, or come by Elm Street when nobody's in a lesson. We can make it fit whatever budget you have.
 >
@@ -936,7 +934,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/wakefield-music/).
 > Here it is: https://joudrie.github.io/wakefield-music/
 >
-> Tap the violin to pluck a string, then scroll down to meet the viola. It's only a sketch, so the free lesson button and most of the others don't go anywhere yet. Are you taking new students right now?
+> Tap the violin to pluck a string, then tap Lessons and see if I got it all right. It's only a sketch, so the free lesson button and most of the others don't go anywhere yet. Are you taking new students right now?
 >
 > Sean
 > (781) 281-9615
@@ -948,7 +946,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I found Lefty's Place on the Make It Wakefield list, and I like that you do one-on-one grooming. The website button there goes to Facebook, so I'm guessing you don't have your own site.
 >
-> I'm Sean Joudrie, a Wakefield resident, 25 years and counting. Websites are what I do for a living, so I already made you a front page. A giant fluffy paw comes up through it and gives you a high five. It's a left one, of course. Then it gets a bubble bath with a rubber duck, a nail trim, a brushing and a red bandana that says Lefty.
+> I'm Sean Joudrie, a Wakefield resident, 25 years and counting. Websites are what I do for a living, so I already made you a front page. It says one dog at a time right away, it lists what you do, from baths to nail trims, and there's a button to ask for a spot and one to call you. There's also a fluffy paw that gives you a high five, a left one of course.
 >
 > It's a rough sample, but it's a fun one. Want me to stop by Albion Street and show you, or is a call easier? Whatever you can spend, we'll make it work.
 >
@@ -963,7 +961,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/leftys-place/).
 > Here it is: https://joudrie.github.io/leftys-place/
 >
-> Tap the paw for a high five, then scroll down for the bath. It's a sketch, so asking for a spot and most of the other buttons don't work yet. Which dogs do you see the most, little ones or big fluffy ones?
+> Tap the paw for a high five, then try Directions, since that one's real. It's a sketch, so asking for a spot and most of the other buttons don't work yet. Which dogs do you see the most, little ones or big fluffy ones?
 >
 > Sean
 > (781) 281-9615
@@ -976,7 +974,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I was looking at the CSS Architects website on my phone, and I couldn't read about any of the projects without pinching the screen. That's a shame, because you've been at this since 1980.
 >
-> I'm Sean Joudrie, a Wakefield resident, and I design websites for a living. I've already made a sample front page for you. The three blue blocks from your logo are stacked up on it, and as you scroll they turn into little buildings: a public works garage, a brick front, a clock tower. Your own projects are underneath, like Capen Court.
+> I'm Sean Joudrie, I'm a Wakefield resident, and designing websites is what I do. I've already made a sample front page for you. Your own projects are on it with pictures, like Capen Court, along with the kinds of work you do, from town buildings to homes, and a button for starting a project. The three blue blocks from your logo are stacked up on it too.
 >
 > I'd be happy to set up a quick call or stop by Audubon Road, and any budget works. If somebody else there handles the website, I'd really appreciate you passing this along.
 >
@@ -991,7 +989,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/css-architects/).
 > Here it is: https://joudrie.github.io/css-architects/
 >
-> Tap the blocks to spin them, then scroll and watch each one turn into a building. It's a sketch, so Start a project and most of the other buttons don't go anywhere yet. Which project would you want people to see first?
+> Tap the blocks to spin them, then look at the project pictures. It's a sketch, so Start a project and most of the other buttons don't go anywhere yet. Which project would you want people to see first?
 >
 > Sean
 > (781) 281-9615
@@ -1003,7 +1001,7 @@ Only if they gave you their number and said yes to a text.
 >
 > I tried to pull up the Vinci Electrical website and it doesn't load anymore. Is there a newer one?
 >
-> My name's Sean Joudrie, I'm a Wakefield resident, pretty much my whole life, and I design websites. I already made you a front page, and with the name Vinci it had to be one of Leonardo's flying machines. It's got canvas wings, wooden gears and light bulbs all over it. When you scroll, it lowers a little house down on ropes and wires it up.
+> My name's Sean Joudrie, I'm a Wakefield resident, pretty much my whole life, and I design websites. I already made you a front page. Your phone number and a button to get a quote are right up front, and your services are in plain words, from wiring new homes to dimmers and security alarms. And with the name Vinci, I had to put one of Leonardo's flying machines on it.
 >
 > It's just a sketch to show you what I'd do. I can stop by North Ave or give you a call, whatever's easier. Same with the budget, tell me what you have in mind and I'll work with it.
 >
@@ -1018,7 +1016,7 @@ Only if they gave you their number and said yes to a text.
 **When they say yes, reply with this.** [See it first](https://joudrie.github.io/steven-vinci-electrical/).
 > Here it is: https://joudrie.github.io/steven-vinci-electrical/
 >
-> Tap the flying machine to crank it, then scroll down and watch it wire the house. It's only a sketch, so Get a quote and most of the other buttons don't go anywhere yet. What kind of work do you want more of?
+> Tap the flying machine to crank it, then read what I put for services. It's only a sketch, so Get a quote and most of the other buttons don't go anywhere yet. What kind of work do you want more of?
 >
 > Sean
 > (781) 281-9615
