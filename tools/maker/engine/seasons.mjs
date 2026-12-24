@@ -42,20 +42,21 @@ const HEAD = L => `(function(D,L){try{var e=D.documentElement,r=D.currentScript.
 // runs where the strip belongs. A notice that is showing moves into the same strip
 const BAND = `(function(D){var k=D.documentElement.season,s=D.currentScript,t=s.previousElementSibling,n=t.previousElementSibling,p,b;if(k==null)return;p=t.content.children[k];b=D.createElement('div');b.className='s-band';b.append(p);if(n&&n.matches('.notice:not([hidden])')){b.classList.add('two');b.append(n)}s.after(b)})(document)`;
 
-export default ({ site, kind = {}, files, S, c, warn, notes }) => {
+export default ({ site, kind = {}, files, S, c, vars, warn, notes }) => {
   const L = read(site.season, { kind: kind.kind || site.kind, warn }); if (!L.length) return;
   // the whole set of colors the style makes from two, the same steps as in build.mjs
   const set = c => { const v = { '--main': c.main, '--second': c.second, '--motif': `url("data:image/svg+xml,${encodeURIComponent((motifs[site.motif || kind.motif] || motifs.plain)(c, C))}")`, ...S.vars?.(site, { ...c }, C) }; v['--on'] ??= C.on(v['--main']); v['--on2'] ??= C.on(v['--second']); const all = { '--bg': '#ffffff', '--ink': '#16181d', '--tint': '#f1f3f5', ...v }; C.mend(all); return all; }, was = set(c), made = {};
+  const own = `${site.css || ''}${fs.existsSync('extra.css') ? fs.readFileSync('extra.css', 'utf8') : ''}`;   // what this site sets by hand stays
   const paint = ({ look, quiet }) => {
     const P = PAINT[look], m = c.main, two = quiet || P.second.some(x => far(x, c.second) < 85) ? c.second : P.second.find(x => C.contrast(x, m) >= 2.4) || P.second.find(x => C.contrast(x, m) >= 1.7) || c.second; let v; try { v = set({ ...c, main: m, second: two }); } catch { v = { ...was }; }
     // the light band leans toward the season as far as every color that could be read on it still can
-    const t0 = v['--tint']; if (P.pale && isHex(t0) && C.lum(t0) > .5) for (let k = quiet ? .35 : .75; k > .05; k -= .1) { const t1 = C.mix(t0, P.pale, k); if (Object.values(v).every(x => !isHex(x) || x == t0 || [4.5, 3].every(n => C.contrast(x, t0) < n || C.contrast(x, t1) >= n))) { for (const n in v) if (v[n] == t0) v[n] = t1; break; } }
+    const t0 = vars['--tint'] && v['--tint']; if (P.pale && isHex(t0) && C.lum(t0) > .5) for (let k = quiet ? .35 : .75; k > .05; k -= .1) { const t1 = C.mix(t0, P.pale, k); if (Object.values(v).every(x => !isHex(x) || x == t0 || [4.5, 3].every(n => C.contrast(x, t0) < n || C.contrast(x, t1) >= n))) { for (const n in v) if (v[n] == t0) v[n] = t1; break; } }
     const deep = C.lum(m) < .2 ? C.mix(m, '#0b1020', C.lum(m) < .05 ? .15 : .42) : C.mix(m, '#10131c', .74), band = quiet && look != 'sale' ? deep : P.band.find(b => far(b, m) > 75 && far(b, v['--deep'] || m) > 50) || P.band[0], on = C.on(band), acc = [two, ...P.second].find(x => C.contrast(x, band) >= 3) || on;
     return { v, band, on, acc, two, main: m };
   };
   const [CSS, JS] = ['seasons/season.css', 'client/season.js'].map(f => { const t = fs.readFileSync(`${import.meta.dirname}/${f}`, 'utf8'), r = spawnSync('node_modules/.bin/esbuild', ['--loader=' + f.split('.').at(-1), '--minify', '--target=chrome111,safari16.4', '--log-level=error'], { input: t, encoding: 'utf8' }); return (r.status === 0 ? r.stdout : t).trim(); });
   for (const s of L) { const id = `${s.look}${s.quiet ? '-quiet' : ''}`; made[id] ??= (() => {
-    const p = paint(s), A = art[s.look](p, C, s.quiet), diff = Object.entries(p.v).filter(([k, x]) => x != was[k]).map(([k, x]) => `${k}:${x}`), img = n => A[n] && !(s.quiet && n != 'trim' && n != 'glow') ? [`--s-${n}:url("${uri(A[n].svg)}")`, `--s-${n}-w:${A[n].w}px`, `--s-${n}-h:${A[n].h}px`, ...A[n].one ? [`--s-${n}-one:1`] : []] : [];
+    const p = paint(s), A = art[s.look](p, C, s.quiet), diff = Object.entries(p.v).filter(([k, x]) => x != was[k] && k in vars && !own.includes(k + ':')).map(([k, x]) => `${k}:${x}`), img = n => A[n] && !(s.quiet && n != 'trim' && n != 'glow') ? [`--s-${n}:url("${uri(A[n].svg)}")`, `--s-${n}-w:${A[n].w}px`, `--s-${n}-h:${A[n].h}px`, ...A[n].one ? [`--s-${n}-one:1`] : []] : [];
     const css = `:root[data-season]{${[...diff, `--s-band:${p.band}`, `--s-on:${p.on}`, `--s-acc:${C.read(p.acc, p.band)}`, ...['trim', 'glow', 'hero', 'foot'].flatMap(img)].join(';')}}\n` + CSS;
     const js = JS, put = (n, b) => { const f = `a/${n.replace('.', `-${hash(b)}.`)}`; files.set(f, b); return f; };
     if ((Buffer.byteLength(css) + Buffer.byteLength(js)) > 12288) warn.push(`season: the ${id} look is ${Math.ceil((css.length + js.length) / 1024)} KB, that’s over 12.`);
