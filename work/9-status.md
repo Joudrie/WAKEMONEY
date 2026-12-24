@@ -12,7 +12,7 @@
 - What to change on the pages, and logo 1, 2 or 3. The cover uses 1 until then.
 - A photo of Sean for the cover, later. Until then three samples fill its spot.
 ## Left
-- New pictures when chat 5 says the Photo and Bold fixes are in: get their branch again, run `shots.mjs` and the rest. The ones now are from 5698c16.
+- Nothing on the pictures: they're from chat 5's frozen styles, d843da9.
 - Sean's changes. After the English is approved: Spanish and Portuguese, checked by a second reader.
 ## Printing
 - Letter, color, "actual size" or 100%. Every page has a white edge on purpose, so no printer cuts anything off. Words stay clear of the holes.
