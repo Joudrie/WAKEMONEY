@@ -42,6 +42,7 @@ node tools/site.mjs build
 # chat 9: the binder. Papers links to it by itself
 mkdir -p docs/binder
 cp work/binder/screen/* work/binder/Binder.pdf docs/binder/
+# chat 5: the flip-through page. If its files are in docs/templates/ by now, Papers and the search link to it by themselves
 # chat 8: the new site
 node tools/team/build.mjs docs
 ```
