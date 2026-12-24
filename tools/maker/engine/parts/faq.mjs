@@ -1,0 +1,2 @@
+// Questions and answers that open. Plain <details>, so it works without any script.
+export default { html(site, o, h) { const L = (o.items || site.faq || []).filter(x => x?.[0] && x[1]).slice(0, o.max || 99); return L.length ? `<div class="p-faq-all">${L.map(([q, a]) => `<details class="p-faq-one"><summary>${h.esc(q)}</summary><div class="p-faq-say">${[].concat(a).map(p => `<p>${h.esc(p)}</p>`).join('')}</div></details>`).join('')}</div>` : ''; } };

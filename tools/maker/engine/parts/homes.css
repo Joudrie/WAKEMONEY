@@ -1,0 +1,16 @@
+/* Homes */
+.p-homes-in{margin-bottom:28px}
+.p-homes-all{list-style:none;margin:0;padding:0;display:grid;gap:48px}
+.p-homes-one{min-width:0}
+.p-homes-photo{position:relative;aspect-ratio:3/2;border-radius:var(--rad);overflow:hidden;background:var(--tint);display:grid;place-items:center}
+.p-homes-photo img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.p-homes-photo svg{width:64px;height:64px;opacity:.5}
+.p-homes-status{position:absolute;left:14px;top:14px;padding:7px 12px;border-radius:min(var(--rad),8px);background:var(--bg);color:var(--ink);font-size:16px;line-height:1.2;font-weight:700}
+.p-homes-what{padding-top:18px}
+.p-homes-one h3{margin:0;font:var(--w) clamp(24px,2.4vw,30px)/1.15 var(--face);letter-spacing:var(--ls)}
+.p-homes-one h3 span{display:block;margin-top:4px;font:400 18px/1.4 var(--text);letter-spacing:0}
+.p-homes-one p{margin:4px 0 0}
+.p-homes-one .p-homes-price{margin-top:10px;font-size:22px;font-weight:700}
+.p-homes-one .row{margin-top:18px}
+.p-homes-one.is-gone .p-homes-photo img{filter:grayscale(1);opacity:.75}
+@media (min-width:900px){.p-homes-all{grid-template-columns:1fr 1fr;gap:64px 32px}.p-homes-all.n-3{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}.p-homes-all.n-1{grid-template-columns:minmax(0,760px)}}

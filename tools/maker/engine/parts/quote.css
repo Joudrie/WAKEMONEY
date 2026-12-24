@@ -1,0 +1,9 @@
+/* Ask for a price */
+.p-quote-photos{justify-self:start;padding-left:14px;gap:12px}
+.p-quote-photos::before{content:'';width:22px;height:22px;flex:none;border:2px solid currentColor;border-radius:5px;display:grid;place-items:center}
+.p-quote-photos:has(input:checked)::before{background:linear-gradient(currentColor,currentColor) center/10px 10px no-repeat}
+.p-quote-again{margin:0;font-size:17px}
+.p-quote-clear{min-height:48px;padding:0 6px;border:0;background:none;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.go-out{display:flex;flex-wrap:wrap;gap:12px}
+.go-out .btn{min-height:64px;padding-inline:28px}
+@media (max-width:899px){.go-out .btn{flex:1 1 100%}}

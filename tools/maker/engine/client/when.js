@@ -1,0 +1,40 @@
+// One clock for the whole site: the time in Massachusetts, the hours of any day, and "Open now, until 5". Works in node and in the browser.
+export const DAY = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'], NAME = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+export const MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const ZONE = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' });
+const utc = iso => new Date(iso + 'T12:00Z');
+export const weekday = iso => utc(iso).getUTCDay();
+export const add = (iso, n) => { const d = utc(iso); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+export const apart = (a, b) => Math.round((utc(b) - utc(a)) / 864e5);
+// { iso: '2026-12-24', day: 4, min: 930 }, min = minutes since midnight
+export const now = (at = new Date()) => { const p = Object.fromEntries(ZONE.formatToParts(at).map(x => [x.type, x.value])), iso = `${p.year}-${p.month}-${p.day}`; return { iso, day: weekday(iso), min: +p.hour * 60 + +p.minute }; };
+// 'Friday, December 25'. short = 'Fri, Dec 25'
+export const date = (iso, short) => { const [, m, d] = iso.split('-'), w = NAME[weekday(iso)], M = MONTH[m - 1]; return short ? `${w.slice(0, 3)}, ${M.slice(0, 3)} ${+d}` : `${w}, ${M} ${+d}`; };
+
+const mins = s => { const m = /^\s*(\d{1,2})(?::(\d\d))?\s*$/.exec(s); if (!m || m[1] > 30 || m[2] > 59) throw Error(`Hours: can’t read “${s}”. Write them like 9:00-17:00.`); return m[1] * 60 + +(m[2] || 0); };
+// 1020 or '17:00' → '5', '5:30', 'noon', 'midnight'. ap = 1 adds am or pm
+export const time = (t, ap) => { const n = typeof t == 'number' ? t : mins(t), m = n % 1440, h = Math.floor(m / 60), r = m % 60; if (m == 720) return 'noon'; if (!m) return 'midnight'; return ((h + 11) % 12 + 1) + (r ? ':' + String(r).padStart(2, '0') : '') + (ap ? h < 12 ? ' am' : ' pm' : ''); };
+// '8:00-17:00' → [480, 1020]. Past midnight goes over 1440
+export const span = s => { const p = String(s).split(/\s*[-–]\s*/); if (p.length != 2) throw Error(`Hours: can’t read “${s}”. Write them like 9:00-17:00.`); const a = mins(p[0]), b = mins(p[1]); return [a, b <= a ? b + 1440 : b]; };
+const spans = L => L == null ? null : L.map(span).sort((a, b) => a[0] - b[0]);
+// The hours of one date. spans: [] = closed, null = we don't know
+export const dayHours = (site, iso) => { const o = (site.holidays || []).find(x => x.on == iso), h = site.hours || {}; return { iso, day: weekday(iso), name: o ? o.name || 'Holiday' : '', spans: spans(o ? o.hours : h[DAY[weekday(iso)]]) }; };
+export const allDay = L => L?.length == 1 && L[0][1] - L[0][0] >= 1440;
+// '8 to 5', '11 to 2, 5 to 9', 'Closed', '' when we don't know
+export const text = L => L == null ? '' : !L.length ? 'Closed' : allDay(L) ? 'Open 24 hours' : L.map(([a, b]) => `${time(a)} to ${time(b)}`).join(', ');
+export const hoursText = (site, day) => text(spans((site.hours || {})[day]));
+
+// { known, on, until, next, name, say }. say = the finished words, '' when today's hours aren't known
+export const open = (site, at = now()) => {
+  const none = { known: false, on: false, until: null, next: null, name: '', say: '' }, T = dayHours(site, at.iso), Y = dayHours(site, add(at.iso, -1)), late = Y.spans?.find(([, b]) => at.min < b - 1440);
+  const cur = late ? [late[0] - 1440, late[1] - 1440] : T.spans?.find(([a, b]) => at.min >= a && at.min < b);
+  if (cur) { // runs on over midnight into the next day's hours, for places that never close
+    let end = cur[1], iso = at.iso, n = 0; while (end >= 1440 && n < 8) { iso = add(iso, 1); const j = dayHours(site, iso).spans?.find(([a]) => a <= end - 1440); if (!j) break; end = j[1]; n++; }
+    if (n > 6 || allDay([cur])) return { ...none, known: true, on: true, name: T.name, say: 'Open 24 hours' };
+    return { ...none, known: true, on: true, until: time(end), name: T.name, say: `Open now, until ${time(end, end >= 1440)}` };
+  }
+  if (!T.spans) return none;
+  const out = { ...none, known: true, name: T.name }, why = T.name && !T.spans.length ? `Closed for ${T.name}` : 'Closed';
+  for (let i = 0; i < 15; i++) { const d = i ? dayHours(site, add(at.iso, i)) : T; if (!d.spans) break; const s = d.spans.find(([a]) => i || a > at.min); if (!s) continue; const t = time(s[0], s[0] < 420 || s[0] >= 960); out.next = { iso: d.iso, day: d.day, in: i, at: time(s[0]) }; const w = !i ? '' : i == 1 ? 'tomorrow ' : i < 7 ? NAME[d.day] + ' ' : date(d.iso) + ' '; return { ...out, say: `${why}, opens ${w}at ${t}` }; }
+  return { ...out, say: why == 'Closed' ? 'Closed now' : why };
+};

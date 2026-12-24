@@ -1,0 +1,2 @@
+// What customers said, word for word. Only reviews the owner gave us to use.
+export default { html(site, o, h) { const L = (site.said || []).filter(x => x?.say).slice(0, o.max || 99); return L.length ? `<div class="p-said-all n-${Math.min(L.length, 3)}">${L.map(x => { const n = x.say.length; return `<figure class="p-said-one ${n < 70 ? 'is-short' : n > 240 ? 'is-long' : 'is-mid'}"><blockquote><p>“${h.esc(x.say.replace(/^[“"]|[”"]$/g, ''))}”</p></blockquote>${x.who ? `<figcaption>${h.esc(x.who)}</figcaption>` : ''}</figure>`; }).join('')}</div>` : ''; } };

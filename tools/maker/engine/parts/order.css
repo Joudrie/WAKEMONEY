@@ -1,0 +1,43 @@
+/* Order */
+.p-order-in{display:grid;gap:48px}
+.p-order-group+.p-order-group{margin-top:44px}
+.p-order h3{margin:0;padding-bottom:12px;font:var(--w) clamp(24px,2.6vw,30px)/1.15 var(--face);letter-spacing:var(--ls);border-bottom:2px solid var(--ink)}
+.p-order-about,.p-order-asof{margin:12px 0 0}
+.p-order-asof{font-size:16px;margin-top:28px}
+.p-order-in ul{list-style:none;margin:0;padding:0}
+.p-order-item{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.p-order-what{flex:1 1 150px;min-width:0;font-size:18px;line-height:1.35}
+.p-order-what b{font-weight:600}
+.p-order-what p{margin:3px 0 0;font-size:16px;line-height:1.4}
+.p-order-sizes{display:flex;flex-wrap:wrap;gap:8px}
+.p-order-add{position:relative;display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 14px;border:1px solid var(--line);border-radius:var(--rad);background:var(--bg);color:inherit;font-size:17px;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums;cursor:pointer}
+.p-order-add:hover{border-color:var(--ink)}
+.p-order-add svg{width:20px;height:20px}
+.p-order-add.is-on{background:var(--main);border-color:var(--main);color:var(--on)}
+.p-order-add.is-on svg{display:none}
+.p-order-add em{min-width:20px;font-style:normal;text-align:center;font-weight:800}
+.p-order-add em::before{content:'× '}
+.p-order-slip{padding:clamp(20px,4vw,28px);border-radius:var(--rad);background:var(--tint);scroll-margin-top:calc(var(--top,0px) + 16px)}
+.p-order-slip:focus{outline:none}
+.p-order-slip p{margin:14px 0 0}
+.p-order-list li{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.p-order-name{font-weight:600;line-height:1.3}
+.p-order-cost{font-variant-numeric:tabular-nums}
+.p-order-count{display:flex;align-items:center;gap:6px;grid-column:1/-1}
+.p-order-count b{min-width:32px;text-align:center;font-variant-numeric:tabular-nums}
+.p-order-count button{width:48px;height:48px;padding:0;border:1px solid var(--line);border-radius:var(--rad);background:var(--bg);color:inherit;font-size:24px;line-height:1;cursor:pointer}
+.p-order-sum{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.p-order-sum b{font-size:26px;font-variant-numeric:tabular-nums}
+.p-order-send{margin-top:24px;display:grid;gap:16px}
+.p-order-send .send{padding:0;background:none}
+.p-order-send>.btn+.send{border-top:1px solid var(--line);padding-top:20px}
+.p-order-slip .p-order-how,.p-order-slip .p-order-pay{margin:0;font-weight:700}
+.p-order-clear{justify-self:start;min-height:48px;padding:0;border:0;background:none;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.p-order-bar{position:sticky;bottom:calc(var(--dock,0px) + 12px);z-index:4;display:flex;justify-content:space-between;width:100%;margin-top:24px}
+.p-order-bar.is-away{visibility:hidden}
+.go-out{display:flex;flex-wrap:wrap;gap:12px}
+.go-out .btn{min-height:64px;padding-inline:28px}
+.go-out p{flex:1 1 100%;margin:10px 0 0}
+@media (max-width:899px){.go-out .btn{flex:1 1 100%}}
+@media (min-width:900px){.p-order-in{grid-template-columns:minmax(0,1fr) 400px;gap:64px;align-items:start}.p-order-slip{position:sticky;top:calc(var(--top,0px) + 24px);max-height:calc(100vh - var(--top,0px) - 48px);overflow:auto}.p-order-bar{display:none}}
+@media print{.p-order-slip,.p-order-bar,.p-order-add svg{display:none!important}}

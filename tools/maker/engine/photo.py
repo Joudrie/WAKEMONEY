@@ -1,0 +1,677 @@
+#!/usr/bin/env python3
+# Turns the owner's pictures (photos/in) into website pictures (photos/*.webp) and tells the truth about each one.
+HELP = """Run it inside the customer's folder.
+  photo.py                      every picture in photos/in -> photos/*.webp, a table, and shots/photos.jpg (before | after)
+  photo.py look <name> [...]    one picture big with a percent grid -> shots/photo.jpg. With choices behind it: only tries them
+                                (to read a menu: look menu crop 0,0,100,50)
+  photo.py set <name> [...]     do it again from the original with these choices. Kept in photos/edits.json
+      as <new-name>             call it something else            also <new-name>   a second picture out of the same original
+      turn 90 | -90 | 180       90 = to the right (clockwise)    straighten 2.5    a little to the right, minus = to the left
+      crop x,y,w,h              percent of the whole picture, after turning. The grid in shots/photo.jpg shows it
+      blur x,y,w,h              number plates, faces, phone numbers. Each blur is added, 'blur off' takes them all away
+      bright 1.2                1 = as it is                     warm 3 | cool 3   1 a touch, 10 a lot
+      bw                        black and white                  asis              leave light and color alone
+      cut                       flat background to see-through. 'cut all' = also inside letters, 'cut edge' = only around it
+      <choice> off              forget that one                  reset             forget them all
+  photo.py logo <name> [corners x,y x,y x,y x,y] [...]   a logo, or a photo of a sign -> photos/logo.webp, see-through, and shots/logo.jpg
+      corners                   top left, top right, bottom right, bottom left of the sign, in percent
+      wide 1.2                  stretch it back sideways when the sign was photographed from the side
+      whole                     keep the background (a painted board that belongs to the sign)
+Needs only Pillow. HEIC also needs pillow-heif, heif-convert, ImageMagick or a Mac. PDF needs pdftoppm (poppler). Without them it says so and goes on."""
+import sys, os, re, json, math, io, time, shutil, subprocess, tempfile
+from concurrent.futures import ProcessPoolExecutor
+try:
+    from PIL import Image, ImageChops, ImageCms, ImageDraw, ImageFile, ImageFilter, ImageFont, ImageMath, ImageOps, ImageStat
+except ImportError:
+    sys.exit('This needs Pillow: pip install Pillow')
+Image.MAX_IMAGE_PIXELS = 400_000_000
+BIG, Q = 1600, 82  # build.mjs makes the smaller sizes itself
+PIC, HEIC = {'.jpg', '.jpeg', '.jfif', '.png', '.webp', '.gif', '.bmp', '.tif', '.tiff', '.avif', '.mpo'}, {'.heic', '.heif', '.hif'}
+IN, OUT, EDITS = 'photos/in', 'photos', 'photos/edits.json'
+KEYS = ['turn', 'straighten', 'corners', 'wide', 'crop', 'blur', 'bright', 'warm', 'bw', 'asis', 'cut', 'whole']
+SQ = [i * i for i in range(256)]
+clamp = lambda v, a, b: max(a, min(b, v))
+slug = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-') or 'photo'
+
+# ---------- opening
+def run(*cmd):
+    try: return subprocess.run(cmd, capture_output=True, timeout=90).returncode == 0
+    except (OSError, subprocess.TimeoutExpired): return False
+
+def heic(path, tmp):
+    out = os.path.join(tmp, 'h.png')
+    try:
+        import pillow_heif; pillow_heif.register_heif_opener(); return path
+    except ImportError: pass
+    for cmd in (['heif-dec', path, out], ['heif-convert', path, out], ['sips', '-s', 'format', 'png', path, '--out', out], ['magick', path + '[0]', out], ['convert', path + '[0]', out]):
+        if shutil.which(cmd[0]) and run(*cmd) and os.path.exists(out): return out
+    raise ValueError('can’t open HEIC on this computer. pip install pillow-heif, or ask for it as a JPG')
+
+def load(path, need=BIG):  # the picture the right way up, in normal web colors, plus what the camera wrote in it
+    with tempfile.TemporaryDirectory() as tmp:
+        h = os.path.splitext(path)[1].lower() in HEIC
+        src = heic(path, tmp) if h else path
+        info, cutoff = {}, 0
+        for tries in (0, 1):
+            ImageFile.LOAD_TRUNCATED_IMAGES = bool(tries)
+            im = Image.open(src)
+            size, ex = im.size, im.getexif()
+            if im.format in ('JPEG', 'MPO') and need < max(size): im.draft(None, (need * size[0] // max(size), need * size[1] // max(size)))
+            icc = im.info.get('icc_profile')
+            try: im.load(); break
+            except OSError:
+                if tries: raise
+                cutoff = 1
+        ImageFile.LOAD_TRUNCATED_IMAGES = False
+    o = 1 if src != path else ex.get(0x112, 0)
+    sub = ex.get_ifd(0x8769)
+    info = dict(camera=bool(ex.get(0x10f) or ex.get(0x110)) or h, place=bool(ex.get_ifd(0x8825)), marked=o > 0, cutoff=cutoff, shot='screenshot' in str(sub.get(0x9286, '')).lower(), fmt=im.format, pdf=0)
+    if im.mode.startswith('I') or im.mode == 'F':
+        im = im.convert('F'); hi = im.getextrema()[1]; im = im.point(lambda v: v * (1 / 257 if hi > 255 else 1) + 0).convert('L')
+    see = im.mode in ('RGBA', 'LA', 'PA', 'La', 'RGBa') or 'transparency' in im.info
+    alpha = im.convert('RGBA').getchannel('A') if see else None
+    if im.mode in ('P', 'PA', 'LA', '1', 'La', 'RGBa', 'RGBA', 'HSV'): im = im.convert('RGBA').convert('RGB')
+    if icc:
+        try:
+            p = ImageCms.ImageCmsProfile(io.BytesIO(icc))
+            if im.mode == 'CMYK' or 'srgb' not in ImageCms.getProfileDescription(p).lower(): im = ImageCms.profileToProfile(im, p, ImageCms.createProfile('sRGB'), outputMode='RGB')
+        except Exception: pass
+    if im.mode != 'RGB': im = im.convert('RGB')
+    if alpha and alpha.getextrema()[0] < 250: im.putalpha(alpha)
+    t = {2: 0, 3: 3, 4: 1, 5: 5, 6: 4, 7: 6, 8: 2}.get(o)
+    if t is not None: im = im.transpose(t)
+    info['size'] = size if o < 5 else size[::-1]
+    im.info = {}
+    return im, info
+
+# ---------- measuring
+def fit(im, L, up=0):
+    k = L / max(im.size)
+    if k >= 1 and not up: return im
+    s = (max(1, round(im.width * k)), max(1, round(im.height * k)))
+    if im.mode == 'RGBA': return im.convert('RGBa').resize(s, Image.LANCZOS).convert('RGBA')
+    return im.resize(s, Image.LANCZOS, reducing_gap=3.0)
+
+def shift(g, x, y): return ImageChops.difference(g, ImageChops.offset(g, x, y))
+def cells(im, nx, ny, n=0): return im.resize((nx, ny), Image.BOX, (0, 0, nx * n, ny * n) if n else None).tobytes()
+def energy(im): return sum(map(int.__mul__, im.histogram(), SQ)) / (im.width * im.height)
+
+def crisp(g):  # 0.06 = mush, 0.1 = just sharp enough, 0.2 and up = crisp. Only where there's something to see, the middle counts most
+    w, h = g.size; nx, ny = (11, max(3, round(11 * h / w))) if w >= h else (max(3, round(11 * w / h)), 11)
+    A, B = [[shift(g, k, 0), shift(g, 0, k)] for k in (1, 4)]; T = []
+    for j in range(ny):
+        for i in range(nx):
+            b = (4 + i * (w - 4) // nx, 4 + j * (h - 4) // ny, 4 + (i + 1) * (w - 4) // nx, 4 + (j + 1) * (h - 4) // ny)
+            T.append((math.hypot((i + .5) / nx - .5, (j + .5) / ny - .5) / .707, [energy(x.crop(b)) for x in A], [energy(x.crop(b)) for x in B]))
+    noise = [sorted(t[1][k] for t in T)[len(T) // 12] for k in (0, 1)]; top = [max(t[2][k] for t in T) for k in (0, 1)]; R = []
+    for c, a, b in T:
+        r = [max(0, a[k] - noise[k]) / (b[k] - noise[k]) for k in (0, 1) if b[k] - noise[k] > max(30, .05 * top[k])]
+        if r: R.append((min(r) if len(r) > 1 else r[0] * .9, c))
+    if len(R) < 2: return None, None
+    mean = lambda L, k: sum(L[:k]) / len(L[:k])
+    everywhere = mean(sorted((r * (1 - .3 * c * c) for r, c in R), reverse=True), max(3, len(T) // 8))
+    mid = sorted((r for r, c in R if c < .5), reverse=True)
+    return everywhere, mean(mid, max(2, len(T) // 16)) if len(mid) > 1 else None
+
+def sharpness(im):  # a score, and up to how many pixels (longest side) it still looks sharp
+    g = im.convert('L'); S = []; n = max(im.size); L = min(BIG, n)
+    while 1:
+        a, m = crisp(fit(g, L))
+        if a is None: return (S[0][1] if S else None), n, 0
+        S.append((L, a if m is None else .35 * a + .65 * m, m is not None and m < .085 and a > m * 1.5))
+        if S[-1][1] >= .095 or L < 280: break
+        L = round(L * .72)
+    use = S[-1][0] if S[-1][1] >= .095 else S[-1][0] * .7
+    if len(S) > 1 and S[-1][1] >= .095: use *= (S[-2][0] / S[-1][0]) ** ((S[-1][1] - .095) / max(.001, S[-1][1] - S[-2][1]))
+    return S[0][1], round(use), S[0][2]
+
+def writing(im):  # share of the picture that is lines of text on something flat, how clean it is around it, and which way the lines run
+    g = fit(im.convert('L'), 900); w, h = g.size; n = 36; nx, ny = w // n, h // n
+    if max(im.size) < 500 or not nx or not ny: return 0, 0
+    def grow(g, op):
+        for o in ((1, 0), (2, 0), (4, 0), (0, 1), (0, 2), (0, 4)): g = op(g, ImageChops.offset(g, *o))
+        return g
+    best = (0, 0)
+    for q in (g, ImageChops.invert(g)):
+        paper = ImageChops.offset(grow(grow(q, ImageChops.lighter), ImageChops.darker), -7, -7)
+        ink = ImageChops.subtract(paper, q).point(lambda v: 255 if v > 28 else 0)
+        C, X, Y, R = [cells(x, nx, ny, n) for x in (ink, shift(ink, 1, 0), shift(ink, 0, 1), shift_blur(paper))]
+        text = mess = 0
+        for c, x, y, r in zip(C, X, Y, R):
+            if 8 < c < 100 and x + y > 18 and r < 5: text += 1
+            elif r >= 5 or c >= 100: mess += 1
+        N = nx * ny; best = max(best, (text / (text + mess + .01 * N) if text / N > .06 else 0, text / N))
+    return best
+def shift_blur(g): return ImageChops.difference(g, g.filter(ImageFilter.GaussianBlur(5)))
+
+def lines(im):  # how strongly things line up level and upright, and at what angle
+    g = fit(im.convert('L'), 360); w, h = g.size; box = tuple(int(v) for v in (w * .17, h * .17, w * .83, h * .83)); out = []
+    for e, up in ((shift(g, 0, 1), 0), (shift(g, 1, 0), 1)):
+        e = e.point(lambda v: min(255, v * 4)); S = {}
+        def s(a):
+            if a not in S:
+                r = e.rotate(a, Image.BILINEAR).crop(box); p = r.resize((r.width, 1) if up else (1, r.height), Image.BOX).tobytes()
+                S[a] = sum((x - y) ** 2 for x, y in zip(p, p[1:])) / len(p)
+            return S[a]
+        b = max(range(-12, 13), key=s)
+        for a in (b - .5, b + .5): s(a)
+        b = max(S, key=S.get); out.append((b, S[b] / max(.01, sorted(S.values())[len(S) // 2]), S[b]))
+    return out
+
+def crooked(L):  # degrees to straighten, only when upright things (door frames, walls, signs) clearly agree
+    (ha, hr, hs), (va, vr, vs) = L
+    if vr > 5 and vs > 60 and abs(va) < 12: a = va
+    elif hr > 5 and hs > 60 and vr > 2 and abs(ha - va) < 1.6: a = ha
+    else: return 0
+    return a if abs(a) >= 1 else 0
+
+def sideways(im, L, paper):
+    (_, hr, hs), (_, vr, vs) = L
+    if paper: return vs > hs * 1.6
+    s = fit(im.convert('RGB'), 200); g = s.convert('L'); w, h = s.size; e = shift_blur(g); sat = s.convert('HSV').getchannel('S')
+    def diff(a, b): return sum(k * (ImageStat.Stat(x.crop(p)).mean[0] - ImageStat.Stat(x.crop(q)).mean[0]) / d for x, p, q, k, d in
+        ((g, a, b, 1, ImageStat.Stat(g).stddev[0] + 1), (e, b, a, .6, ImageStat.Stat(e).mean[0] + .5), (sat, b, a, .4, ImageStat.Stat(sat).stddev[0] + 1)))
+    v = diff((0, 0, w, int(h * .3)), (0, int(h * .7), w, h)); x = diff((0, 0, int(w * .3), h), (int(w * .7), 0, w, h))
+    return abs(x) - abs(v) > 1.3  # only the clearest: a picture alone can't say which way is up
+
+def finger(im):  # a big smooth skin-colored blob in a corner
+    s = im.convert('RGB').resize((64, max(8, round(64 * im.height / im.width))) if im.width >= im.height else (max(8, round(64 * im.width / im.height)), 64), Image.BOX)
+    w, h = s.size; b = s.tobytes(); P = [b[i:i + 3] for i in range(0, len(b), 3)]
+    g = fit(im.convert('L'), 640); D = cells(ImageChops.difference(g, g.filter(ImageFilter.GaussianBlur(2))), w, h); busy = sum(D) / len(D)
+    for name, cx, cy in (('top left', 0, 0), ('top right', w - 1, 0), ('bottom left', 0, h - 1), ('bottom right', w - 1, h - 1)):
+        a = cy * w + cx; seen = {a}; todo = [a]; far = lambda p, q: abs(p[0] - q[0]) + abs(p[1] - q[1]) + abs(p[2] - q[2])
+        while todo:
+            i = todo.pop()
+            for j in (i - 1 if i % w else -1, i + 1 if i % w < w - 1 else -1, i - w, i + w):
+                if 0 <= j < w * h and j not in seen and far(P[j], P[i]) < 36 and far(P[j], P[a]) < 110: seen.add(j); todo.append(j)
+        n = len(seen); x = sum(cy * w + i in seen for i in range(w)) / w; y = sum(i * w + cx in seen for i in range(h)) / h
+        r, gr, bl = [sum(P[i][k] for i in seen) / n for k in range(3)]
+        if .05 < n / (w * h) < .3 and .1 < x < .65 and .1 < y < .75 and r > 80 and gr >= bl * .95 and .3 < (r - bl) / r < .75 and r - gr > (gr - bl) * 1.3 and sum(D[i] for i in seen) / n < busy * .4: return name
+
+def flat(im):  # share of neighbors with exactly the same color: cameras make little of it, screens and drawings a lot
+    g = im.convert('RGB').convert('L'); return (shift(g, 1, 0).histogram()[0] + shift(g, 0, 1).histogram()[0]) / (2 * g.width * g.height)
+
+def inside(im):  # the photo inside a screenshot, as a crop in percent
+    s = im.convert('RGB').resize((120, 240), Image.BOX); g = s.quantize(24, dither=0); h = 240; w = 120; b = g.tobytes(); full = shift(im.convert('L'), 1, 0).point(lambda v: 255 if v else 0).resize((w, h), Image.BOX).tobytes()
+    def band(n, busy):
+        best = (0, 0); a = gap = 0; start = None
+        for i in range(n + 1):
+            if i < n and busy(i):
+                if start is None: start = i
+                end = i; gap = 0
+            elif start is not None:
+                gap += 1
+                if gap > 2 or i == n: best = max(best, (end - start, start)); start = None; gap = 0
+        return best[1], best[1] + best[0] + 1
+    y0, y1 = band(h, lambda y: sum(v > 100 for v in full[y * w:(y + 1) * w]) > w * .45)
+    if (y1 - y0) < h * .14: return
+    x0, x1 = band(w, lambda x: sum(full[y * w + x] > 100 for y in range(y0, y1)) > (y1 - y0) * .35)
+    if (x1 - x0) < w * .4 or (y1 - y0) * (x1 - x0) > .97 * w * h: return
+    r = [(x0 + .6) / w if x0 > 1 else 0, (y0 + .8) / h, (x1 - .6) / w if x1 < w - 1 else 1, (y1 - .8) / h]
+    return [round(100 * v, 1) for v in (r[0], r[1], r[2] - r[0], r[3] - r[1])]
+
+def bar(im):  # the strip with the time and the battery at the top of a phone's screen
+    w, h = im.size; s = im.convert('L').crop((0, round(h * .014), w, round(h * .045))); H = s.histogram(); c = max(range(256), key=lambda i: H[i]); s = s.point(lambda v: 255 if abs(v - c) > 60 else 0)
+    part = lambda a, b: ImageStat.Stat(s.crop((int(w * a), 0, int(w * b), s.height))).mean[0] / 255
+    return sum(H[max(0, c - 8):c + 9]) > .6 * sum(H) and part(0, .34) > .008 and part(.66, 1) > .008 and part(.34, .66) < .5
+
+def one_color(im):  # how much of it is the same color as the background
+    s = im.convert('RGB').resize((80, 80), Image.NEAREST); q = s.quantize(24, dither=0); h = q.histogram(); k = max(range(24), key=lambda i: h[i]) * 3
+    d = ImageChops.difference(s, Image.new('RGB', s.size, tuple(q.getpalette()[k:k + 3]))).split(); return sum(ImageChops.lighter(ImageChops.lighter(d[0], d[1]), d[2]).histogram()[:13]) / 6400
+
+def kind(im, info, crop):  # photo, shot (screenshot), paper, or art (a logo, a drawing)
+    if im.mode == 'RGBA': return 'art'
+    f = flat(im); w, h = im.size; share, text = writing(im); W, H = info['size']; png = info['fmt'] == 'PNG'
+    if info['pdf']: return 'paper' if text > .05 else 'art'
+    if not info['camera'] and not crop:
+        if info['shot'] or (H / W > 1.9 or H / W > 1.7 and W in (640, 720, 750, 828, 1080, 1125, 1170, 1179, 1206, 1242, 1260, 1284, 1290, 1320, 1440)) and (f > .65 or f > .3 and (png or bar(im))): return 'shot'
+    plain = 0 if info['camera'] else one_color(im); art = plain > .5 or not info['camera'] and f > .65 and sum(shift(im.convert('L'), 1, 0).histogram()[40:]) > .025 * w * h
+    if share > .38 and (text > .2 or not art): return 'paper'
+    if art: return 'art'
+    return 'shot' if png and not info['camera'] and not crop and W > H and W >= 1000 and f > .45 else 'photo'
+
+def median(g, p=.5):
+    n = 0; h = g.histogram(); t = sum(h) * p
+    for i, c in enumerate(h):
+        n += c
+        if n >= t: return i / 255
+    return 1
+
+# ---------- light and color, gently
+def cast(s):  # how far off grey the light was (log of red/green and blue/green), and only when four ways of looking agree
+    b = s.tobytes(); P = [p for p in (b[i:i + 3] for i in range(0, len(b), 3)) if 25 < max(p) < 250]
+    if len(P) < 200: return 0, 0
+    mean = lambda Q: [sum(p[k] for p in Q) / len(Q) for k in range(3)]
+    ratio = lambda m: (math.log((m[0] + 1) / (m[1] + 1)), math.log((m[2] + 1) / (m[1] + 1)))
+    e = [10 * (a + b) for a, b in zip(ImageStat.Stat(shift(s, 1, 0)).rms, ImageStat.Stat(shift(s, 0, 1)).rms)]
+    top = sorted(P, key=lambda p: p[0] * 3 + p[1] * 6 + p[2])[len(P) * 88 // 100:]; grey = sorted(P, key=lambda p: (max(p) - min(p)) / (max(p) + 8))[:len(P) // 5]
+    E, T, M, G = ratio(e), ratio(mean(top)), ratio(mean(P)), ratio(mean(grey)); out = []
+    for k in (0, 1):
+        d = 1 if T[k] + G[k] > 0 else -1; slack = .15 if d == (-1, 1)[k] else .1
+        out.append(d * clamp((min(d * T[k], d * G[k] + slack / 2, d * E[k] + slack, d * M[k] + slack) - .04) * .85, 0, .32))
+    return out
+
+def light(im, e, paper=0):  # one curve per color for the whole picture: exposure, a calmer light color, a touch of contrast. Nothing painted, nothing invented
+    s = im.convert('RGB').resize((160, max(1, round(160 * im.height / im.width))) if im.width > im.height else (max(1, round(160 * im.width / im.height)), 160), Image.BOX)
+    c = s.split(); g = s.convert('L'); q = lambda p: median(g, p); lo, mid, hi = q(.005), q(.5), median(ImageChops.lighter(ImageChops.lighter(c[0], c[1]), c[2]), .995); auto = not e.get('asis')
+    gain = gam = 1; black = con = 0; wr = wb = 0; lift = 0
+    if auto:
+        black = clamp((lo - .03) * .75, 0, .16)
+        top = (hi - black) / (1 - black); gain = clamp((.95 / max(top, .05)) ** .9, 1, 2.1) if top < .92 else 1
+        m = clamp((mid - black) / (1 - black) * gain, .01, .99); want = clamp(.26 + m, .3, .42)  # a picture that's dark on purpose stays dark
+        if m < want: gam = clamp(math.log(m + (want - m) * .65) / math.log(m), .7, 1)
+        elif m > .72 and lo > .12 and not paper: gam = 1.12
+        con = .05 * clamp((.8 - (q(.95) - q(.05)) * gain) / .3, 0, 1)
+        wr, wb = cast(s)
+        if m < .28 and not paper: wr *= .5; wb *= .5
+        lift = .75 * clamp((.24 - q(.3)) / .12, 0, 1) * clamp((q(.97) - .6) / .25, 0, 1) * clamp((.3 - mid) / .1, 0, 1)
+    n = e.get('warm', 0); wr -= .013 * n; wb += .018 * n
+    k = [math.exp(-wr), 1, math.exp(-wb)]; y = .3 * k[0] + .59 + .11 * k[2]; k = [v / y for v in k]; gam /= e.get('bright', 1) ** 1.3; lut = []
+    for c in k:
+        for i in range(256):
+            v = max(0, (i / 255 - black) / (1 - black)) * gain * c; t = min(.85, gain * c * .85); n = (gain * c - t) / (1 - t)
+            if v > t: v = t + (1 - t) * n * ((v - t) / (gain * c - t)) / (1 + (n - 1) * ((v - t) / (gain * c - t)))  # bright spots roll off: white stays white, nothing burns out
+            v = clamp(v, 0, 1); toe = clamp(v / .18, 0, 1); toe = .2 + .8 * toe * toe * (3 - 2 * toe) if gam < 1 else 1; v = v ** gam * toe + v * (1 - toe)  # black stays black
+            lut.append(round(255 * clamp(v + con * math.sin(2 * math.pi * (v - .5)) * .6 * (1 if v > .5 else 1), 0, 1)))
+    push = gain / gam; out = im.point(lut)
+    if push > 1.5:  # a dark picture made lighter shows colored speckles: calm the color, keep the drawing
+        Y, U, V = out.convert('YCbCr').split(); r = max(im.size) / 700 * clamp(push - 1, .5, 1.6); U, V = [c.filter(ImageFilter.GaussianBlur(r)) for c in (U, V)]
+        out = Image.merge('YCbCr', (Y, U, V)).convert('RGB')
+    if lift:  # a bright window behind: open the shadows a little, leave the window
+        soft = out.convert('L').filter(ImageFilter.GaussianBlur(max(im.size) / 28)).point(lambda v: round(255 * lift * clamp((120 - v) / 90, 0, 1)))
+        out = Image.composite(out.point([round(255 * (i / 255) ** .62) for i in range(256)] * 3), out, soft)
+    return out, dict(push=push, warm=wr, blue=wb)
+
+# ---------- shape
+def straighten(im, a):
+    if not a: return im
+    w, h = im.size; r = math.radians(abs(a)); k = min(w / (w * math.cos(r) + h * math.sin(r)), h / (w * math.sin(r) + h * math.cos(r)))
+    r = im.rotate(-a, Image.BICUBIC); cw, ch = int(w * k) - 2, int(h * k) - 2; x, y = (w - cw) // 2, (h - ch) // 2
+    return r.crop((x, y, x + cw, y + ch))
+
+def box(p, size, pad=0):
+    x, y, w, h = p; W, H = size
+    b = [clamp(round(v), 0, m) for v, m in (((x - w * pad) * W / 100, W), ((y - h * pad) * H / 100, H), ((x + w * (1 + pad)) * W / 100, W), ((y + h * (1 + pad)) * H / 100, H))]
+    if b[2] - b[0] < 2 or b[3] - b[1] < 2: raise ValueError('that box is outside the picture: ' + ','.join(f'{v:g}' for v in p))
+    return b
+
+def hide(im, p):  # gone for good: only about 6 squares of color are left, then smoothed, with a soft edge outside the box
+    b = box(p, im.size, .18); c = box(p, im.size, .09); r = im.crop(b).convert('RGB'); w, h = r.size; n = 6 / max(w, h); soft = min(w, h) * .025
+    r = r.resize((max(1, round(w * n)), max(1, round(h * n))), Image.BOX).resize((w, h), Image.BICUBIC).filter(ImageFilter.GaussianBlur(max(w, h) / 16))
+    m = Image.new('L', (w + 80, h + 80), 0); d = [40 + v - o if 0 < v - o < e else (0 if v - o <= 0 else e + 80) for v, o, e in zip(c, (b[0], b[1]) * 2, (w, h) * 2)]
+    ImageDraw.Draw(m).rectangle(d, fill=255); m = m.filter(ImageFilter.GaussianBlur(soft)).crop((40, 40, 40 + w, 40 + h))
+    im = im.copy(); im.paste(r, b[:2], m); return im
+
+def flatten(im, c, wide=1):  # four corners of a sign -> a straight rectangle
+    W, H = im.size; c = [(x * W / 100, y * H / 100) for x, y in c]; d = lambda a, b: math.dist(c[a], c[b])
+    w, h = (d(0, 1) + d(3, 2)) / 2 * wide, (d(0, 3) + d(1, 2)) / 2; k = min(1, 1800 / max(w, h)); w, h = round(w * k), round(h * k)
+    if min(w, h) < 8: raise ValueError('those corners are too close together')
+    A = []
+    for (x, y), (u, v) in zip(((0, 0), (w, 0), (w, h), (0, h)), c): A += [[x, y, 1, 0, 0, 0, -u * x, -u * y, u], [0, 0, 0, x, y, 1, -v * x, -v * y, v]]
+    for i in range(8):
+        p = max(range(i, 8), key=lambda r: abs(A[r][i])); A[i], A[p] = A[p], A[i]
+        if abs(A[i][i]) < 1e-9: raise ValueError('those four corners don’t make a shape. Order: top left, top right, bottom right, bottom left')
+        for r in range(8):
+            if r != i and A[r][i]: f = A[r][i] / A[i][i]; A[r] = [a - f * b for a, b in zip(A[r], A[i])]
+    return im.transform((w, h), Image.PERSPECTIVE, [A[i][8] / A[i][i] for i in range(8)], Image.BICUBIC)
+
+# ---------- a plain background to see-through
+def spread(im, mask):  # colors under the mask, smoothly carried on to everywhere else
+    a = im.convert('RGB'); a.putalpha(mask); out = None
+    for r in (60, 24, 9, 3, 1):
+        s = a.convert('RGBa').filter(ImageFilter.GaussianBlur(r * max(im.size) / 160)); p = s.convert('RGBA'); c = p.convert('RGB')
+        out = c if out is None else Image.composite(c, out, s.getchannel(3).point(lambda v: clamp((v - 12) * 5, 0, 255)))
+    return out
+
+def cut(im, how=1):
+    if im.mode == 'RGBA': b = im.getchannel('A').point(lambda v: 255 if v > 8 else 0).getbbox(); return (im.crop(b) if b else im), 'was see-through already'
+    small = fit(im, 560); w, h = small.size; b = fit(im, 120).tobytes(); sw, sh = fit(im, 120).size; P = [b[i:i + 3] for i in range(0, len(b), 3)]
+    rim = [i for i in range(sw * sh) if i < sw or i >= sw * (sh - 1) or i % sw in (0, sw - 1)]; c = [sorted(P[i][k] for i in rim)[len(rim) // 2] for k in range(3)]
+    far = lambda p, q: max(abs(p[0] - q[0]), abs(p[1] - q[1]), abs(p[2] - q[2]))
+    seen = {i for i in rim if far(P[i], c) < 40}; plain = len(seen) / len(rim); todo = list(seen)
+    while todo:  # follow the background inward, so a shadow or uneven light still counts as background
+        i = todo.pop()
+        for j in (i - 1 if i % sw else -1, i + 1 if i % sw < sw - 1 else -1, i - sw, i + sw):
+            if 0 <= j < sw * sh and j not in seen and far(P[j], P[i]) < 9 and far(P[j], c) < 70: seen.add(j); todo.append(j)
+    mask = Image.frombytes('L', (sw, sh), bytes(255 if i in seen else 0 for i in range(sw * sh))).filter(ImageFilter.MinFilter(3))
+    back = spread(fit(im, 120), mask).resize(im.size, Image.BICUBIC)
+    D = ImageChops.difference(im, back).split(); D = ImageChops.lighter(ImageChops.lighter(D[0], D[1]), D[2])
+    noise = 255 * median(Image.composite(fit(D, 120), Image.new('L', (sw, sh)), mask), 1 - .02 * len(seen) / (sw * sh)); low = clamp(noise * 1.5, 9, 40)
+    if not seen or mask.getextrema()[1] == 0: return im, 'the background isn’t plain, so it’s still there'
+    def most(g, steps):  # the strongest difference close by
+        for k in steps: g = ImageChops.lighter(g, ImageChops.offset(g, k, 0)); g = ImageChops.lighter(g, ImageChops.offset(g, 0, k))
+        return ImageChops.offset(g, -(sum(steps) // 2), -(sum(steps) // 2))
+    near, wide = most(D, (1, 2, 3)), most(D, (1, 2, 4, 8, 3))
+    calc = getattr(ImageMath, 'unsafe_eval', None) or ImageMath.eval
+    matte = calc(f'convert(min(max(min(((d - {low}) / max(n - {low}, 1) - .14) * 354, (d / max(w, 1) - .13) * 2500), 0), 255), "L")', d=D.convert('F'), n=near.convert('F'), w=wide.convert('F'))  # the second part drops the dirt a jpg leaves around letters
+    # which of the background is really outside
+    bg = bytes(1 if v < low * 1.6 else 0 for v in D.resize((w, h), Image.BOX).tobytes()); part = [0] * (w * h); inks = {}; holes = {}
+    def fill(a, k, v):  # every pixel of the same sort that touches this one
+        part[a] = k; todo = [a]; x0 = x1 = a % w; y0 = y1 = a // w; near = {}; n = 0
+        while todo:
+            n += 1; i = todo.pop(); x = i % w; y = i // w; x0 = min(x0, x); x1 = max(x1, x); y0 = min(y0, y); y1 = max(y1, y)
+            for j in (i - 1 if x else -1, i + 1 if x < w - 1 else -1, i - w, i + w):
+                if 0 <= j < w * h and not part[j]:
+                    if bg[j] == v: part[j] = k; todo.append(j)
+                elif 0 <= j < w * h and part[j] != k: near[part[j]] = near.get(part[j], 0) + 1
+        return n, x0, y0, x1, y1, max(near, key=near.get) if near else 0
+    for a in [i for i in range(w * h) if i < w or i >= w * (h - 1) or i % w in (0, w - 1)]:
+        if bg[a] and not part[a]: fill(a, 1, 1)
+    for a in range(w * h):
+        if not bg[a] and not part[a]: inks[-a - 2] = fill(a, -a - 2, 0)
+    for a in range(w * h):
+        if not part[a]:
+            f = fill(a, a + 2, 1)
+            if f[0] > 3: holes.setdefault(f[5], []).append((a + 2, *f))
+    X = [v for f in inks.values() if f[0] > 9 for v in (f[1], f[3])]; Y = [v for f in inks.values() if f[0] > 9 for v in (f[2], f[4])]; W, H = (max(X) - min(X) + 1, max(Y) - min(Y) + 1) if X else (w, h); keep = {1}; kept = 0
+    for owner, L in holes.items():  # the hole in an O shows what's behind the logo. White letters on a red badge, or a white panel in a frame, belong to it
+        n, x0, y0, x1, y1, _ = inks.get(owner, (1, 0, 0, w, h, 0)); size = n + sum(o[1] for o in L); full = size / ((x1 - x0 + 1) * (y1 - y0 + 1)); real = [o for o in L if o[1] > .012 * size]
+        island = lambda o: sum(p < 0 and p != owner for y in range(o[3], o[5] + 1) for p in part[y * w + o[2]:y * w + o[4] + 1]) > .03 * o[1]
+        badge = full > .6 and (len(real) > 3 or any(island(o) for o in real))
+        for o in L:
+            panel = o[4] - o[2] > .4 * W and o[5] - o[3] > .4 * H
+            if how == 'all' or how != 'edge' and not badge and not panel: keep.add(o[0])
+            elif o[1] > 30: kept += 1
+    outside = Image.frombytes('L', (w, h), bytes(255 if p in keep else 0 for p in part)).filter(ImageFilter.MaxFilter(5)).resize(im.size, Image.BILINEAR).point(lambda v: 255 if v > 40 else 0)
+    alpha = Image.composite(matte, Image.new('L', im.size, 255), outside)
+    solid = alpha.point(lambda v: 255 if v > 245 else 0); im = Image.composite(im, spread_near(im, solid), solid); im.putalpha(alpha)
+    b = alpha.point(lambda v: 255 if v > 60 else 0).getbbox()
+    if not b: raise ValueError('nothing is left after taking the background away')
+    im = im.crop((max(0, b[0] - 2), max(0, b[1] - 2), min(im.width, b[2] + 2), min(im.height, b[3] + 2)))
+    note = [] if plain > .85 else ['the background isn’t plain, look closely at the edges']
+    if kept and how != 'edge': note.append('parts inside with the color of the background were kept. To make those see-through too: cut all')
+    return im, '. '.join(note)
+
+def spread_near(im, solid):  # half see-through edge pixels take the color of the solid pixel next to them, so no white line stays around it
+    a = im.convert('RGB'); a.putalpha(solid); a = a.convert('RGBa'); out = im
+    for r in (6, 2.5, 1): s = a.filter(ImageFilter.GaussianBlur(r)); out = Image.composite(s.convert('RGBA').convert('RGB'), out, s.getchannel(3).point(lambda v: 255 if v > 6 else 0))
+    return out
+
+# ---------- one picture
+def whole(path, e, need=BIG):  # opened, turned and straightened: the picture that percents are counted on
+    im, info = load(path, need); t = {90: Image.ROTATE_270, 180: Image.ROTATE_180, 270: Image.ROTATE_90}.get(e.get('turn', 0) % 360)
+    if t is not None: im = im.transpose(t); info['size'] = info['size'] if t == Image.ROTATE_180 else info['size'][::-1]
+    return straighten(im, e.get('straighten', 0)), info
+
+def need(e):
+    c = e.get('crop'); return round(BIG * 1.15 / (max(.05, min(c[2], c[3]) / 100) if c else 1)) if not e.get('corners') else 6000
+
+def make(path, e, logo=0, key=''):
+    full, info = whole(path, e, need(e)); im = full; info['pdf'] = '.pdf#' in key.lower()
+    for b in e.get('blur', []): im = hide(im, b)
+    if e.get('corners'): im = flatten(im, e['corners'], e.get('wide', 1))
+    elif e.get('wide'): im = im.resize((round(im.width * e['wide']), im.height), Image.LANCZOS)
+    c = e.get('crop') and not e.get('corners')
+    if c: im = im.crop(box(e['crop'], im.size))
+    k = max(info['size']) / max(full.size); size = [round(v * k) for v in im.size] if not e.get('corners') else list(im.size)
+    im = fit(im, BIG); before = im; what = kind(im, info, c or e.get('corners')) if not logo else 'art'; rgb = im.convert('RGB')
+    s, use, back = sharpness(rgb) if min(im.size) > 40 else (0, 0, 0); g = fit(rgb, 200).convert('L'); m = ImageStat.Stat(g).mean[0] / 2.55
+    r = dict(size=size, kind=what, sharp=s, use=use, back=back, light=round(m), dark=median(g, .5) < .13 and median(g, .97) < .5, warn=[], info=info)
+    L = lines(rgb) if what in ('photo', 'paper') and max(im.size) > 300 else None
+    r['tilt'] = crooked(L) if L and what == 'photo' and not e.get('straighten') else 0
+    r['side'] = L and not info['marked'] and 'turn' not in e and sideways(rgb, L, what == 'paper')
+    r['finger'] = what == 'photo' and not c and finger(rgb)
+    r['inside'] = inside(full) if what == 'shot' else None
+    r['sig'] = list(rgb.convert('L').resize((24, 24), Image.BOX).tobytes())
+    if what in ('photo', 'paper') or not (logo and info['camera']) and (e.get('bright') or e.get('warm')):
+        lit, how = light(rgb, e if what in ('photo', 'paper') else {**e, 'asis': 1}, what == 'paper')
+        if im.mode == 'RGBA': lit.putalpha(im.getchannel('A'))
+        im = lit; r['push'] = how['push']
+    if e.get('bw'): a = im.getchannel('A') if im.mode == 'RGBA' else None; im = im.convert('L').convert('RGB'); a and im.putalpha(a)
+    note = ''
+    if logo and info['camera'] and im.mode == 'RGB': im = light(im, e, 1)[0].filter(ImageFilter.MedianFilter(3))
+    if e.get('cut') or logo and not e.get('whole'): im, note = cut(im, e.get('cut') or 1)
+    if what in ('photo', 'paper') and im.mode == 'RGB': im = im.filter(ImageFilter.UnsharpMask(.9, 45 if r.get('push', 1) < 1.5 else 25, 2))
+    r['note'] = note
+    return im, before, r
+
+def save(im, path, q=Q):
+    out = Image.new(im.mode, im.size); out.paste(im); tmp = path + '.tmp'  # a new picture: no location, camera or date can come along
+    out.save(tmp, 'WEBP', quality=q, method=4); os.replace(tmp, path)
+
+def judge(r):
+    w, h = r['size']; info = r['info']; W = r['warn']; n = max(w, h); px = math.sqrt(w * h) * min(1, r['use'] / n); s = r['sharp']; k = r['kind']
+    r['good'] = 'big' if px >= 740 else 'small only' if px >= 330 else 'don’t use'
+    if k == 'shot':
+        r['good'] = 'don’t use'; c = r['inside']
+        W.append('looks like a screenshot' + (': the photo in it is  crop ' + ','.join(f'{v:g}' for v in c) + '  (better: ask for the photo itself)' if c else ''))
+    if k == 'paper': r['good'] = 'don’t use'; W.append('a page to read: type it in, don’t show it' if info['pdf'] else 'looks like paper or a menu: read it, type it in, don’t show it')
+    if k == 'art': W.append('looks like a logo or a drawing, not a photo: try  logo')
+    if math.sqrt(w * h) < 330: W.append('tiny: ask for the original')
+    elif math.sqrt(w * h) < 740 and k == 'photo': W.append('small file: ask for the original')
+    if s is not None and s < .095 and k in ('photo', 'paper'): W.append('focus is on the background' if r['back'] else 'blurry' if s < .075 or r['good'] == 'don’t use' else 'a little soft')
+    if r['dark']:
+        W.append('very dark' + (', grainy when made lighter' if r['light'] < 9 else ''))
+        if r['light'] < 9 and r['good'] == 'big': r['good'] = 'small only'
+    if r['side']: W.append('maybe on its side: look')
+    if r['tilt']: W.append(f'crooked: straighten {-r["tilt"]:g}'.replace('--', ''))
+    if r['finger']: W.append(f'maybe a finger, {r["finger"]}: crop')
+    if info['cutoff']: W.append('the file is cut off, ask for it again')
+    if r['note']: W.append(r['note'])
+    r['score'] = None if s is None else round(100 * (1 - math.exp(-max(0, s - .05) / .06)))
+    return r
+
+def job(a):
+    root, src, page, name, e = a; os.chdir(root)
+    try:
+        im, before, r = make(src, e, 0, page); judge(r); os.makedirs(OUT, exist_ok=True); save(im, f'{OUT}/{name}.webp', 90 if r['kind'] in ('art', 'shot') else Q)
+        r.update(name=name, out=im.size, thumbs=[fit(x, 520) for x in (before, im)]); return r
+    except Exception as x: return dict(name=name, bad=str(x) or type(x).__name__)
+
+# ---------- all of them
+def edits():
+    if not os.path.exists(EDITS): return {}
+    try: return json.load(open(EDITS))
+    except ValueError: sys.exit(f'{EDITS} is broken. Fix it or delete it.')
+
+def sources(tmp, only=None):  # [key, path, name] for every picture, pdf pages one by one, and what was left alone
+    S, left, used = [], [], set()
+    for f in sorted(os.listdir(IN)) if os.path.isdir(IN) else []:
+        p, x = f'{IN}/{f}', os.path.splitext(f)[1].lower()
+        if f.startswith('.') or x in ('.aae', '.db', '.ini') or os.path.isdir(p): continue
+        n = slug(os.path.splitext(f)[0]); n = n if n not in used else f'{n}-{x[1:]}'
+        while n in used: n += '-2'
+        if x in PIC or x in HEIC: used.add(n); S.append((f, p, n))
+        elif x == '.pdf':
+            d = f'{tmp}/{len(S)}'; os.makedirs(d)
+            if not shutil.which('pdftoppm') or not run('pdftoppm', '-l', '20', '-scale-to', '2200', '-png', p, d + '/p'): left.append(f'{f}: can’t open PDF pages here (needs pdftoppm). Read it another way'); continue
+            P = sorted(os.listdir(d))
+            for i, q in enumerate(P): m = n if len(P) == 1 else f'{n}-{i + 1}'; used.add(m); S.append((f'{f}#{i + 1}', f'{d}/{q}', m))
+        else: left.append(f'{f}: ' + ('a video, not a picture' if x in ('.mov', '.mp4', '.m4v', '.avi') else 'a drawing that stays sharp at any size: best as the logo, open it by hand' if x in ('.svg', '.ai', '.eps') else 'not a picture'))
+    return S, left
+
+def plan(S, E):  # one line per finished picture: [key, path, name, choices]
+    out = []
+    for key, path, name in S:
+        mine = [(n, e) for n, e in E.items() if e.get('from') == key]
+        if not any(n == name or not e.get('also') for n, e in mine): out.append((key, path, name, {}))
+        out += [(key, path, n, e) for n, e in mine]
+    return out
+
+def find(P, name):
+    n = name.lower(); n = n[:-5] if n.endswith('.webp') else n
+    for test in (lambda p: p[2] == n, lambda p: p[0].lower() == n, lambda p: os.path.splitext(p[0])[0].lower() == n, lambda p: p[2] == slug(n)):
+        for p in P:
+            if test(p): return p
+    sys.exit(f'No picture called {name}. There is: ' + (', '.join(p[2] for p in P) or 'nothing in photos/in'))
+
+def dupes(R):
+    def norm(a): m = sum(a) / len(a); a = [v - m for v in a]; n = math.sqrt(sum(v * v for v in a)) or 1; return [v / n for v in a]
+    N = 24; part = lambda s, x, y: norm([s[j * N + i] for j in range(3 + y, N - 3 + y) for i in range(3 + x, N - 3 + x)]); mid = [part(r['sig'], 0, 0) for r in R]
+    for i, a in enumerate(R):
+        for j in range(i):
+            if a['src'] == R[j]['src']: continue
+            c = sum(map(float.__mul__, mid[i], mid[j]))
+            if .6 < c < .94: c = max(sum(map(float.__mul__, mid[j], part(a['sig'], x, y))) for x in range(-3, 4) for y in range(-3, 4))
+            if c >= .94:
+                q = lambda r: (r['good'] == 'big', r['good'] == 'small only', min(r['use'], max(r['size'])) * (r['sharp'] or 0)); b, w = (a, R[j]) if q(a) > q(R[j]) else (R[j], a)
+                w['warn'].insert(0, f'nearly the same as {b["name"]}, use that one'); break
+
+def table(R):
+    cols = [('name', lambda r: r['name']), ('size', lambda r: '{}x{}'.format(*r['size'])), ('sharp', lambda r: '?' if r['score'] is None else f'{r["score"]}'), ('light', lambda r: f'{r["light"]}'), ('good for', lambda r: r['good']), ('watch out', lambda r: '. '.join(r['warn']))]
+    rows = [[c[0] for c in cols]] + [[c[1](r) for c in cols] for r in R]; w = [max(len(r[i]) for r in rows) for i in range(len(cols))]
+    for r in rows: print('  '.join(v.ljust(w[i]) for i, v in enumerate(r)).rstrip())
+
+def font(n):
+    try: return ImageFont.load_default(n)
+    except TypeError: return ImageFont.load_default()
+
+def onto(im, tile=10, dark='#cfcfcf'):  # see-through shows as a checkerboard
+    if im.mode != 'RGBA': return im
+    b = Image.new('RGB', im.size, 'white'); d = ImageDraw.Draw(b)
+    for y in range(0, im.height, tile):
+        for x in range(y // tile % 2 * tile, im.width, 2 * tile): d.rectangle((x, y, x + tile - 1, y + tile - 1), fill=dark)
+    b.paste(im, (0, 0), im); return b
+
+def sheet(R):  # before | after, two or three across, at most 24 on one picture
+    os.makedirs('shots', exist_ok=True); files = []
+    for f in os.listdir('shots'):
+        if re.fullmatch(r'photos(-\d+)?\.jpg', f): os.remove('shots/' + f)
+    for n in range(0, len(R), 24):
+        A = R[n:n + 24]; cols = 1 if len(A) == 1 else 2 if len(A) <= 8 else 3; pw, ph = (390, 300) if cols < 3 else (262, 216); cw, ch = pw * 2 + 18, ph + 58
+        S = Image.new('RGB', (cols * cw, math.ceil(len(A) / cols) * ch), '#f3f3f3'); d = ImageDraw.Draw(S); f1, f2 = font(17), font(14)
+        for i, r in enumerate(A):
+            x, y = i % cols * cw + 6, i // cols * ch + 6
+            for k, im in enumerate(r['thumbs']): t = im.copy(); t.thumbnail((pw, ph)); S.paste(onto(t), (x + k * (pw + 4) + (pw - t.width) // 2, y + 44 + (ph - t.height) // 2))
+            d.text((x, y), r['name'], fill='#111', font=f1); a = d.textlength(r['name'], font=f1); d.text((x + a + 10, y + 2), r['good'], fill={'big': '#0a7a33', 'small only': '#a65f00'}.get(r['good'], '#c01818'), font=f2)
+            w = '. '.join(r['warn']) or 'before | after'
+            while d.textlength(w, font=f2) > cw - 16: w = w[:-2].rstrip('…') + '…'
+            d.text((x, y + 22), w, fill='#555', font=f2)
+        p = 'shots/photos.jpg' if not n else f'shots/photos-{n // 24 + 1}.jpg'; S.save(p, quality=86); files.append(p)
+    return files
+
+def everything():
+    t = time.time(); E = edits()
+    with tempfile.TemporaryDirectory() as tmp:
+        S, left = sources(tmp); P = plan(S, E)
+        if not P and not left: sys.exit('Nothing in photos/in. Put the owner’s pictures there.')
+        jobs = [(os.getcwd(), p, k, n, e) for k, p, n, e in P if not e.get('logo')]
+        with ProcessPoolExecutor(min(6, os.cpu_count() or 1, len(jobs) or 1)) as pool: R = list(pool.map(job, jobs))
+        for r, j in zip(R, jobs): r['src'] = j[2]
+        ok = [r for r in R if 'bad' not in r]; dupes(ok); table(ok)
+        for k, p, n, e in P:
+            if e.get('logo'): print(); logo(p, n, e)
+    files = sheet(ok) if ok else []
+    for r in R:
+        if 'bad' in r: print(f'{r["name"]}: NOT DONE, {r["bad"]}')
+    for x in left: print(x)
+    gone = {k.split('#')[0] for k in (e.get('from', '') for e in E.values())} - {k.split('#')[0] for k, _, _ in S}
+    for g in sorted(gone): print(f'{g}: has choices in {EDITS} but isn’t in {IN} any more')
+    n = sum(r['info']['place'] for r in ok)
+    print(f'\n{len(ok)} pictures in {time.time() - t:.0f} seconds.' + (f' {n} had a location in them: taken out of photos/, still in photos/in.' if n else ''))
+    loose = [r['name'] for r in ok if not r['info']['marked'] and r['kind'] == 'photo']
+    if loose: print('No mark for which way is up in ' + (', '.join(loose) if len(loose) < 13 else f'{len(loose)} of them') + '.')
+    if files: print(f'Now LOOK at {" and ".join(files)}. Sideways, faces of customers and kids, number plates and phone numbers are for you to spot. Then: photo.py set <name> …')
+
+# ---------- one by one
+def words(a, E0):  # the words behind set / look / logo, on top of what was already chosen
+    e = {k: v for k, v in E0.items()}; extra = {}; i = 0; num = re.compile(r'-?\d+(\.\d+)?$')
+    def take(what):
+        nonlocal i
+        if i >= len(a): sys.exit(f'What comes after “{what}”? See photo.py help')
+        i += 1; return a[i - 1]
+    def number(what):
+        v = take(what)
+        if not num.match(v): sys.exit(f'“{what}” needs a number, not “{v}”')
+        return float(v) if '.' in v else int(v)
+    def pair(what, n):
+        v = take(what).replace('%', '').strip(',').split(',')
+        if len(v) != n or not all(num.match(x) for x in v): sys.exit(f'“{what}” needs {n} numbers with commas and no spaces, in percent')
+        return [float(x) for x in v]
+    while i < len(a):
+        w = take('').lower()
+        if w in KEYS + ['cool'] and i < len(a) and a[i].lower() in ('off', 'none'): i += 1; e.pop('warm' if w == 'cool' else w, None)
+        elif w in ('as', 'also'): extra[w] = slug(take(w))
+        elif w == 'turn':
+            e['turn'] = number(w)
+            if e['turn'] % 90: sys.exit('turn is 90, -90 or 180. For a few degrees use straighten')
+        elif w in ('straighten', 'bright', 'wide'): e[w] = number(w)
+        elif w == 'warm': e['warm'] = number(w)
+        elif w == 'cool': e['warm'] = -number(w)
+        elif w == 'crop': e['crop'] = pair(w, 4)
+        elif w == 'blur': e['blur'] = e.get('blur', []) + [pair(w, 4)]
+        elif w == 'corners': e['corners'] = [pair(w, 2) for _ in range(4)]
+        elif w in ('bw', 'asis', 'whole'): e[w] = 1
+        elif w == 'cut': e['cut'] = 1; e['cut'] = a[i].lower() if i < len(a) and a[i].lower() in ('all', 'edge') else 1; i += e['cut'] != 1
+        elif w == 'reset': e = {k: v for k, v in e.items() if k in ('from', 'also', 'logo')}
+        else: sys.exit(f'I don’t know “{w}”. See photo.py help')
+    if e.get('bright') is not None and not .3 <= e['bright'] <= 3: sys.exit('bright is between 0.3 and 3')
+    if abs(e.get('straighten', 0)) > 45: sys.exit('straighten is at most 45. To turn it, use turn 90')
+    return e, extra
+
+def grid(im, e):  # the whole picture with percents around it, and boxes where it's cropped or blurred
+    im = fit(im.convert('RGB') if im.mode != 'RGBA' else onto(im), 980, 1); w, h = im.size; S = Image.new('RGB', (w + 34, h + 22), 'white'); S.paste(im, (34, 22)); d = ImageDraw.Draw(S, 'RGBA'); f = font(13)
+    for i in range(0, 101, 10):
+        x, y = 34 + i * (w - 1) / 100, 22 + i * (h - 1) / 100
+        d.line((x, 22, x, 22 + h), fill=(0, 0, 0, 70)); d.line((x + 1, 22, x + 1, 22 + h), fill=(255, 255, 255, 90)); d.line((34, y, 34 + w, y), fill=(0, 0, 0, 70)); d.line((34, y + 1, 34 + w, y + 1), fill=(255, 255, 255, 90))
+        d.text((min(x - 7, w + 6), 3), str(i), fill='#c00', font=f); d.text((3, min(y - 7, h + 6)), str(i), fill='#c00', font=f)
+    at = lambda x, y: (34 + x * w / 100, 22 + y * h / 100)
+    for p, c in ([(e['crop'], '#00b050')] if e.get('crop') else []) + [(b, '#e00000') for b in e.get('blur', [])]: d.rectangle((*at(p[0], p[1]), *at(min(100, p[0] + p[2]), min(100, p[1] + p[3]))), outline=c, width=3)
+    if e.get('corners'): d.line([at(*p) for p in e['corners'] + e['corners'][:1]], fill='#e00000', width=3)
+    return S
+
+def beside(a, b, path):
+    b = onto(b); os.makedirs('shots', exist_ok=True); b = fit(b, max(a.size) - 22); S = Image.new('RGB', (a.width + b.width + 12, max(a.height, b.height + 22)), '#f3f3f3') if a.width <= a.height * 1.4 else Image.new('RGB', (max(a.width, b.width + 34), a.height + b.height + 12), '#f3f3f3')
+    S.paste(a, (0, 0)); S.paste(b, (a.width + 12, 22) if a.width <= a.height * 1.4 else (34, a.height + 12)); S.save(path, quality=88)
+
+def one(cmd, name, a):
+    E = edits()
+    with tempfile.TemporaryDirectory() as tmp:
+        key, path, name, old = find(plan(sources(tmp)[0], E), name); e, extra = words(a, old if cmd != 'look' or not a else {k: v for k, v in old.items() if k in ('turn', 'straighten')}); new = extra.get('also') or extra.get('as') or name
+        if cmd == 'look':
+            im, _, r = make(path, e, 0, key); judge(r); beside(grid(whole(path, e)[0], e), im, 'shots/photo.jpg')
+            r['name'] = name; table([r]); return print('The whole picture with percents, and how it comes out: shots/photo.jpg. Nothing was changed.')
+        if new != name and (new in E or any(n == new for _, _, n, _ in plan(sources(tmp + '/')[0] if 0 else sources(tempfile.mkdtemp(dir=tmp))[0], E))): sys.exit(f'There already is a picture called {new}')
+        e['from'] = key
+        if 'also' in extra: e['also'] = 1
+        im, _, r = make(path, e, 0, key); judge(r); os.makedirs(OUT, exist_ok=True); save(im, f'{OUT}/{new}.webp', 90 if r['kind'] in ('art', 'shot') else Q)
+        if 'also' not in extra and new != name:
+            E.pop(name, None)
+            if os.path.exists(f'{OUT}/{name}.webp'): os.remove(f'{OUT}/{name}.webp')
+        E[new] = e; keep(E); beside(grid(whole(path, e)[0], e), im, 'shots/photo.jpg'); r['name'] = new; table([r])
+        say = lambda k: k if e[k] == 1 and k in ('bw', 'asis', 'cut', 'whole') else f'{k} {json.dumps(e[k])}'
+        print(f'{OUT}/{new}.webp is {im.width}x{im.height}. Kept for next time: ' + (', '.join(say(k) for k in KEYS if k in e) or 'nothing') + '. LOOK at shots/photo.jpg')
+
+def keep(E):
+    with open(EDITS + '.tmp', 'w') as f: f.write('{\n' + ',\n'.join(f'  {json.dumps(k)}: {json.dumps(v)}' for k, v in E.items()) + '\n}\n')
+    os.replace(EDITS + '.tmp', EDITS)
+
+def logo(path, name, e):  # twice the size it's shown at: at most 400 x 200 on the page
+    if not e.get('corners'):
+        im, info = whole(path, e); c = fit(im.convert('RGB'), 120)
+    im, before, r = make(path, e, 1); own = max(im.size); k = min(1, 800 / im.width, 400 / im.height)
+    if k < 1: im = fit(im, own * k)
+    os.makedirs(OUT, exist_ok=True); save(im, f'{OUT}/{name}.webp', 92); sharp = r['use'] if r['sharp'] is not None else max(r['size']); part = own / max(before.size); real = min(max(r['size']), sharp) * part
+    a = im.getchannel('A') if im.mode == 'RGBA' else Image.new('L', im.size, 255); wide = round(real / max(im.size) * im.width / 2)
+    S = Image.new('RGB', (1240, 700), 'white'); d = ImageDraw.Draw(S); f = font(15); t = onto(before.convert('RGB')); t = fit(t, 600); t.thumbnail((600, 330)); S.paste(t, (10, 10))
+    for i, c in enumerate(['#ffffff', '#14110f', '#ffc21a']):
+        x, y0 = (10, 630)[(i + 1) % 2], (10, 360)[(i + 1) // 2]; t = im.copy(); t.thumbnail((560, 300)); d.rectangle((x, y0, x + 600, y0 + 330), fill=c, outline='#ccc'); S.paste(t, (x + 300 - t.width // 2, y0 + 165 - t.height // 2), t if t.mode == 'RGBA' else None)
+    os.makedirs('shots', exist_ok=True); S.save('shots/logo.jpg', quality=90)
+    print(f'{OUT}/{name}.webp is {im.width}x{im.height}, sharp up to about {wide} px wide on the page.')
+    k = min(1, real / max(im.size)); real = math.sqrt(im.width * im.height) * k; solid = a.point(lambda v: 255 if v > 128 else 0)
+    print('Too blurry or too small to use. Ask for the file from whoever made it or the sign shop, have it redrawn, or leave it out: the big name does the job.' if real < 130 else 'Only small, like in the bar at the top. Ask for the original file.' if real < 210 else 'Good enough to use.')
+    ring = ImageChops.subtract(solid, ImageOps.expand(solid, 2).filter(ImageFilter.MinFilter(5)).crop((2, 2, im.width + 2, im.height + 2))); y = im.convert('L').histogram(ring); n = sum(y) or 1
+    if sum(y[205:]) > .3 * n: print('Its edge is light, so it gets lost on a light page: put a dark plate behind it there' + ('.' if e.get('whole') else ', or keep its own background: logo ' + name + ' whole'))
+    if sum(y[:60]) > .3 * n: print('Its edge is dark, so it gets lost on a dark page: put a light plate behind it there.')
+    if r['note']: print(r['note'][0].upper() + r['note'][1:] + '.' + ('' if e.get('corners') or 'plain' not in r['note'] else ' For a photo of a sign, give the four corners of the sign: photo.py look ' + name + ' shows percents.'))
+    print('LOOK at shots/logo.jpg: before, on white, on dark, on a color.')
+
+def main(a):
+    if a and a[0] in ('help', '-h', '--help'): return print(HELP)
+    if not os.path.isdir(IN):
+        up = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        if os.path.isdir(f'{up}/{IN}'): os.chdir(up)
+        else: sys.exit('There’s no photos/in here. Run this inside the customer’s folder, with the owner’s pictures in photos/in.')
+    if not a: return everything()
+    if a[0] not in ('set', 'look', 'logo') or len(a) < 2: sys.exit(HELP)
+    try:
+        if a[0] != 'logo': return one(a[0], a[1], a[2:])
+        E = edits()
+        with tempfile.TemporaryDirectory() as tmp:
+            P = plan(sources(tmp)[0], E); old = E.get('logo', {}); hit = [p for p in P if p[2] == 'logo' and p[3].get('logo')]
+            key, path, name, _ = hit[0] if a[1].lower() == 'logo' and hit else find([p for p in P if not p[3].get('logo')] or P, a[1])
+            e, extra = words(a[2:], old if old.get('from') == key and old.get('logo') else {}); new = extra.get('as') or 'logo'; e.update({'from': key, 'logo': 1, 'also': 1})
+            logo(path, new, e); E[new] = e; keep(E)
+    except ValueError as x: sys.exit(str(x))
+
+if __name__ == '__main__': main(sys.argv[1:])

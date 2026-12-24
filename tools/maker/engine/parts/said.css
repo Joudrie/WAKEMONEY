@@ -1,0 +1,16 @@
+/* What customers said */
+.p-said-all{display:grid;gap:40px}
+.p-said-one{margin:0;padding-left:22px;border-left:4px solid var(--main);break-inside:avoid}
+.p-said-one blockquote{margin:0}
+.p-said-one p{margin:0;font-size:22px;line-height:1.4;font-weight:500;text-wrap:pretty}
+.p-said-one.is-short p{font-size:26px;line-height:1.3}
+.p-said-one.is-long p{font-size:19px;line-height:1.5}
+.p-said-one figcaption{margin-top:14px;font-size:17px;font-weight:600}
+@media (min-width:900px){
+.p-said-all{display:block;columns:2;column-gap:72px}
+.p-said-one+.p-said-one{margin-top:48px}
+.p-said-all.n-1{columns:1;max-width:860px}
+.p-said-all.n-1 p{font-size:32px;line-height:1.35}
+.p-said-all.n-2{columns:auto;display:grid;grid-template-columns:1fr 1fr;gap:72px}
+.p-said-all.n-2 .p-said-one{margin:0}
+}

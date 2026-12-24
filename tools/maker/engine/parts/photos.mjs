@@ -1,0 +1,12 @@
+// The photos. as: 'wall' (default, even rows), 'strip' (one long row you push sideways) or 'ring' (a turning ring). max: 6 = a short one with a button to the rest. Tap one to see it big.
+import { size, slug, whole } from './lib.mjs';
+export default { js: 1, html(site, o, h) {
+  let L = (site.photos || []).filter(p => p?.file); if (o.only) L = L.filter(p => [].concat(p.in || []).some(x => o.only.includes(x))); if (!L.length) return '';
+  const all = L.length, more = o.max && all > o.max ? whole(h, ['photos'], 'See all the photos') : '', cut = o.max && all > o.max ? o.max : 0; if (cut && more) L = L.slice(0, cut);
+  let as = ['wall', 'strip', 'ring'].includes(o.as) ? o.as : 'wall'; if (L.length < 3) as = 'wall'; else if (as == 'ring' && L.length < 5) as = 'strip';
+  const kinds = [...new Set(L.flatMap(p => p.in || []))], filter = !o.max && !o.only && L.length > 7 && kinds.length > 1, big = as == 'ring' ? '(min-width:900px) 420px, 70vw' : '(min-width:900px) 40vw, 80vw';
+  const one = (p, i) => { const img = h.pic(p.file, { alt: p.alt || p.say || 'Photo', sizes: big }), [w, H] = size(img), late = cut && !more && i >= cut; return `<li class="p-photos-one${w < 480 ? ' is-small' : ''}${p.say ? ' has-say' : ''}" style="--r:${(w / H).toFixed(3)};--px:${w}px"${filter ? ` data-in="${[].concat(p.in || []).map(slug).join(' ')}"` : ''}${late ? ' hidden data-late' : ''}><button type="button" class="p-photos-open">${img}</button>${p.say ? `<p class="p-photos-say">${h.esc(p.say)}</p>` : ''}</li>`; };
+  const arrows = as == 'wall' ? '' : `<div class="p-photos-move"><button type="button" class="btn" data-go="-1" aria-label="Photo before">${h.icon('arrow-left')}</button><button type="button" class="btn" data-go="1" aria-label="Next photo">${h.icon('arrow-right')}</button></div>`;
+  return `${filter ? `<div class="row p-photos-in" role="group" aria-label="Which photos"><button type="button" class="chip" aria-pressed="true" data-in="">All</button>${kinds.map(k => `<button type="button" class="chip" aria-pressed="false" data-in="${slug(k)}">${h.esc(k)}</button>`).join('')}</div>` : ''}
+<ul class="p-photos-all is-${as} n-${Math.min(L.length, 9)}"${as == 'strip' ? ' tabindex="0" aria-label="Photos, scroll sideways"' : as == 'ring' ? ' tabindex="0" aria-label="Photos. The arrow keys turn them, Enter opens one"' : ''}>${L.map(one).join('')}</ul>${arrows}${cut && !more ? `<p class="see-all"><button type="button" class="btn" data-all>See all the photos</button></p>` : more}`;
+} };

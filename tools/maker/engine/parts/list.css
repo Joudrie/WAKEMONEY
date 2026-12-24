@@ -1,0 +1,96 @@
+/* Services, prices, menu */
+.p-list-all{display:grid;grid-template-columns:minmax(0,1fr);gap:52px}
+.p-list-group{scroll-margin-top:calc(var(--top,0px) + 88px)}
+.p-list-top{display:flex;justify-content:space-between;align-items:end;gap:16px;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.p-list-name{margin:0;font:var(--w) clamp(24px,2.6vw,30px)/1.15 var(--face);letter-spacing:var(--ls)}
+.p-list-name:focus{outline:none}
+.p-list-cols{display:flex;margin:0;font-size:16px;line-height:1.2;font-weight:600}
+.p-list-cols span,.has-cols .p-list-price{width:4.4em;text-align:right}
+.is-stacked .p-list-top{flex-wrap:wrap;justify-content:flex-end}
+.is-stacked .p-list-name{flex:1 1 100%}
+.p-list-about{margin:12px 0 4px;max-width:36em}
+.p-list-items{list-style:none;margin:0;padding:0}
+.p-list-item{padding:15px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+.p-list-line{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.p-list-what{font-size:18px;line-height:1.35;font-weight:600;min-width:0;overflow-wrap:break-word}
+.p-list-prices{display:flex;flex:none;font-size:18px;line-height:1.35;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.p-list-prices:has(.is-long){flex:0 1 auto;max-width:48%}
+.p-list-price.is-long{width:auto}
+.p-list-note{margin:3px 0 0;font-size:17px;line-height:1.45;max-width:34em}
+.has-cols .p-list-prices{font-size:17px}
+.is-stacked .p-list-line{flex-wrap:wrap;gap:0;justify-content:flex-end}
+.is-stacked .p-list-what{flex:1 1 100%}
+.p-list-asof{margin:28px 0 0;font-size:16px}
+.no-prices .p-list-item{padding:16px 0}
+
+/* jump links: a bar on a phone, a column on a computer */
+.p-list-jump{position:sticky;top:var(--top,0px);z-index:3;margin:0 calc(var(--pad)*-1) 32px;background:var(--bg);border-bottom:1px solid var(--line)}
+.p-list-jump ul{list-style:none;margin:0;padding:0 calc(var(--pad) - 12px);display:flex;overflow-x:auto;scrollbar-width:none;position:relative}
+.p-list-jump ul::-webkit-scrollbar{display:none}
+.p-list-jump li{flex:none}
+.p-list-jump a{display:flex;align-items:center;min-height:56px;padding:0 12px;color:inherit;font-weight:600;font-size:17px;text-decoration:none;white-space:nowrap;box-shadow:inset 0 0 0 var(--main)}
+.p-list-jump a[aria-current]{box-shadow:inset 0 -3px 0 var(--main)}
+.p-list-jump a:focus-visible{outline-offset:-4px}
+
+/* board: a line of dots to the price */
+.is-board .p-list-group{padding:clamp(20px,4vw,36px);border:1px solid var(--line);border-radius:var(--rad);background:var(--tint)}
+.is-board .p-list-item{border:0;padding:9px 0}
+.is-board .p-list-items{padding-top:10px}
+.is-board .p-list-line{gap:10px;align-items:last baseline}
+.is-board .p-list-prices{order:2}
+.is-board .p-list-line::after{content:'';flex:1 0 24px;order:1;border-bottom:2px dotted var(--ink);opacity:.45}
+.is-board :is(.no-price,.is-stacked) .p-list-line::after{display:none}
+
+/* cards: with photos. On a phone the photo sits beside the words */
+.is-cards .p-list-top{border:0;padding-bottom:4px}
+.is-cards .p-list-items{display:grid;gap:14px;margin-top:14px}
+.is-cards .p-list-item{padding:18px;border:1px solid var(--line);border-radius:var(--rad);background:var(--bg);overflow:hidden}
+.is-cards .has-photo{display:grid;grid-template-columns:112px 1fr;grid-template-rows:auto 1fr;column-gap:16px;padding:0 16px 0 0;align-content:center}
+.is-cards .p-list-photo{grid-row:1/3;width:100%;height:100%;min-height:112px;contain:size;object-fit:cover;display:block}
+.is-cards .has-photo .p-list-line{padding-top:16px}
+.is-cards .has-photo .p-list-note{padding-bottom:16px}
+.is-cards .p-list-line{flex-wrap:wrap;gap:4px 16px;align-content:start}
+.is-cards .p-list-prices{gap:4px 16px;flex-wrap:wrap;text-align:left}
+.is-cards .p-list-price{width:auto;text-align:left}
+.is-cards .p-list-price small{font-size:16px;font-weight:400}
+
+@media (min-width:900px){
+.p-list-all{columns:2;column-gap:80px;display:block}
+.p-list-group{break-inside:avoid;padding-bottom:56px;scroll-margin-top:calc(var(--top,0px) + 32px)}
+.p-list-group.is-long{break-inside:auto;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.p-list-top,.p-list-about{break-after:avoid}
+.is-one{columns:1}
+.is-one .p-list-group{padding-bottom:0}
+.is-one .p-list-items:has(>:nth-child(7)){columns:2;column-gap:80px}
+.is-one:not(.is-cards) .p-list-group:not(:has(.p-list-items>:nth-child(7))){max-width:760px}
+.is-board{column-gap:28px}
+.is-board .p-list-group,.is-board.is-one .p-list-group{padding:36px;margin-bottom:28px}
+.is-cards{columns:1}
+.is-cards .p-list-items{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;columns:auto!important}
+.is-cards .p-list-item{padding:22px}
+.is-cards .has-photo{display:block;padding:0 0 22px;align-content:normal}
+.is-cards .has-photo>:not(img){padding:18px 22px 0}
+.is-cards .has-photo .p-list-note{padding:4px 22px 0}
+.is-cards .p-list-photo{height:auto;contain:none;aspect-ratio:4/3}
+.is-plain>.is-stacked .p-list-line,.is-plain>.is-stacked .p-list-top{flex-wrap:nowrap;justify-content:space-between;gap:16px}
+.is-plain>.is-stacked :is(.p-list-what,.p-list-name){flex:0 1 auto}
+.p-list .in:has(>.p-list-jump){display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:64px;align-items:start}
+.p-list .in>.p-list-asof,.p-list .in:has(>.p-list-jump)>.see-all{grid-column:2}
+.p-list-jump{top:calc(var(--top,0px) + 24px);margin:0;border:0;background:none;grid-row:1/3;max-height:calc(100vh - var(--top,0px) - 48px);overflow:auto}
+.p-list-jump ul{display:block;padding:0}
+.p-list-jump a{min-height:48px;padding:6px 16px;white-space:normal;line-height:1.25;border-left:1px solid var(--line)}
+.p-list-jump a[aria-current]{box-shadow:inset 3px 0 0 var(--main)}
+.p-list-jump+.p-list-all{column-gap:56px}
+}
+@media (min-width:900px) and (max-width:1179px){.p-list-jump+.p-list-all{columns:1}}
+@media print{
+.p-list-jump,.p-list .see-all{display:none!important}
+.p-list{color:#000;background:none}
+.p-list .in{display:block!important}
+.p-list-all{display:block;columns:2;column-gap:36px}
+.p-list-group{padding:0 0 18px!important;border:0!important;background:none!important;break-inside:auto}
+.p-list-item{padding:4px 0!important}
+.p-list-name{font-size:18pt}
+.p-list-what,.p-list-prices,.p-list-note,.p-list-about{font-size:11pt}
+.p-list-photo{display:none!important}
+}

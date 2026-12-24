@@ -1,0 +1,47 @@
+make the site
+Kind: dentist (dentist)
+Style: you pick
+Business: Kowalczyk & Rao Family Dental
+Town: Woburn
+Phone: (781) 555-0110
+Address: 305 Pell St, first floor, lot is in back
+Website now: kowalczykdental.example
+Color: you pick, not that hospital blue
+First button: Call
+Second button: New patients
+Online booking: no, they want people to call
+Meet the team: Dr. Anselm Kowalczyk, Dr. Priya Rao, Bernadette at the front desk, hygienists Joanne and Tyrell
+Forms: yes, see notes
+Questions and answers: yes, insurance, nervous people, what to bring, kids
+Emergency calls: same number, call before 10 and they try to see you that day
+Reviews: don’t know
+Something that moves: yes, you pick, nothing with a drill
+Services:
+- Cleanings and checkups
+- Fillings
+- Crowns
+- Root canals (front teeth only, they send you out for the back ones)
+- Dentures, fixing them too
+- Whitening: $249
+- Kids from age 3
+- Night guards
+- New patient, no insurance. Exam, x rays and cleaning: $149
+Hours: Mon 8 to 5, Tue 8 to 7, Wed 8 to 5, Thu 8 to 7, Fri 8 to 1, Sat closed, Sun closed
+Hours note: phones are off 12 to 1 for lunch
+Holidays: Closed Dec 24 to 27 and Jan 1
+Photos: she says take them off the old website. She doesnt have any herself. The old web company put them up, she thinks some are real patients and some are models
+Logo: no, the sign still says Kowalczyk Dental, new one is coming
+Web address: kowalczykdental.example
+Who has it: an old web person
+Can log in now: no
+Email on that address: yes
+Texts go to: nobody, they dont text
+Email for the site: frontdesk@kowalczykdental.example
+Insurance: Delta Dental, Blue Cross Blue Shield, MetLife, Guardian. MassHealth for kids only. Anything else call and Bernadette will look it up
+About them: Dr. Kowalczyk opened it in 1991. Dr. Rao came in 2018 and is a partner as of this year, thats why the new name. Half the patients are nervous, they had a bad dentist when they were little. You can say stop any time by putting your hand up and they stop. Same hygienist every time if you want
+Don’t want: The word painless. Bernadette wants it, Dr. K says over his dead body. No teeth closeups
+Who decides: Dr. Kowalczyk, but really Dr. Rao
+Notes: I talked to Bernadette at the desk not the dentists. She wants people to send their medical history and a picture of the insurance card thru the website so she can stop with the clipboard. She also said put “voted best dentist in Woburn” and when I asked who voted she said everybody. The old web guy doesnt call back. Parking is free. Ramp is in back by the lot
+Still missing: license, pictures
+
+(Pretend owner for testing.)

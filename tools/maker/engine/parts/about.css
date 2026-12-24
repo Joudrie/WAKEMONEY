@@ -1,0 +1,6 @@
+.about{display:grid;gap:36px}
+.about p{max-width:36em;text-wrap:pretty}
+.about p+p{margin-top:1.1em}
+.about .first{font-size:clamp(21px,2vw,27px);line-height:1.42;max-width:28em}
+.about img{width:100%;border-radius:min(var(--rad),12px);max-height:640px;object-fit:cover}
+@media (min-width:900px){.about.with{grid-template-columns:6fr 5fr;gap:clamp(40px,6vw,96px);align-items:start}}

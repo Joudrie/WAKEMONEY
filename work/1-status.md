@@ -2,7 +2,7 @@
 **Goal:** pasted answers to a finished website in under an hour, 10 out of 10.
 
 ## Orders from the command chat, Dec 24 (written down in chats/orders.md on the shared branch)
-Practical and premium first, 3D is one accent the owner says yes or no to. Sites may look related. Chat 5 makes the styles, so facts, working parts and look are kept apart (`tools/maker/SITE.md`). New: a rough outline on the phone right after the questions. The questions are mostly yes or no, anything custom is marked as extra, the last button copies one prompt with the kind, the style and the answers. Two look-overs, then done.
+The website is the sundae, the moving piece is the cherry: one yes or no question at the end, and the site is complete without it. Practical and premium first, 3D is one accent the owner says yes or no to. Sites may look related. Chat 5 makes the styles, so facts, working parts and look are kept apart (`tools/maker/SITE.md`). New: a rough outline on the phone right after the questions. The questions are mostly yes or no, anything custom is marked as extra, the last button copies one prompt with the kind, the style and the answers. Two look-overs, then done.
 
 ## Decided
 - Every customer is a folder of its own with a copy of the maker in it. Nothing about them comes in this repo. The format is `tools/maker/SITE.md`: one `site.json`, plain data.

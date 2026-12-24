@@ -1,0 +1,14 @@
+// Services, prices or a menu, from site.list. as: 'plain' (default), 'board' (dotted lines to the price) or 'cards' (with photos). only: [groups], max: 6 = a short one with a button to the rest.
+import { groups, slug, vh, guess, whole } from './lib.mjs';
+const SEE = { menu: 'See the whole menu', services: 'See everything we do', prices: 'See all prices' };
+export default { js: 1, html(site, o, h) {
+  const as = ['plain', 'board', 'cards'].includes(o.as) ? o.as : 'plain', short = o.max || o.only, more = short ? whole(h, ['menu', 'services', 'prices'], SEE) : '';
+  // Nothing is ever cut off without a way to see the rest
+  const L = groups(site, { only: o.only, max: more ? o.max : 0 }); if (!L.length) return ''; const items = L.flatMap(g => g.items), priced = items.some(x => x.p.length), jump = !short && L.length > 3 && L.every(g => g.name), ids = {}, id = n => { const s = slug(n); ids[s] = (ids[s] || 0) + 1; return `${s}${ids[s] > 1 ? '-' + ids[s] : ''}`; }; L.forEach(g => { g.id = id(g.name); });
+  const cost = (x, g) => x.p.length ? `<span class="p-list-prices">${x.p.map((p, i) => `<span class="p-list-price${p.length > 9 ? ' is-long' : ''}" data-fact="price">${g.cols?.[i] ? (as == 'cards' ? `<small>${h.esc(g.cols[i])}</small> ` : vh(h.esc(g.cols[i]) + ' ')) : ''}${h.esc(p)}</span>`).join('')}</span>` : '';
+  const item = (x, g) => `<li class="p-list-item${x.p.length ? '' : ' no-price'}${x.note ? ' has-note' : ''}${as == 'cards' && x.photo ? ' has-photo' : ''}"${guess(x, [x.name, ...x.p].join(', '), h)}>${as == 'cards' && x.photo ? h.pic(x.photo, { alt: '', sizes: '(min-width:900px) 380px, 120px', cls: 'p-list-photo' }) : ''}<div class="p-list-line"><span class="p-list-what">${h.esc(x.name)}</span>${cost(x, g)}</div>${x.note ? `<p class="p-list-note">${h.esc(x.note)}</p>` : ''}</li>`;
+  const group = g => `<div class="p-list-group${g.cols ? ` has-cols${g.cols.length > 2 && as != 'cards' ? ' is-stacked' : ''}` : ''}${g.items.length > 24 ? ' is-long' : ''}${g.items.some(x => x.photo) ? ' has-photos' : ''}" id="${g.id}">${g.name && (L.length > 1 || o.head?.[0] != g.name) ? `<div class="p-list-top"><h3 class="p-list-name" tabindex="-1">${h.esc(g.name)}</h3>${g.cols && as != 'cards' ? `<p class="p-list-cols" aria-hidden="true">${g.cols.map(c => `<span>${h.esc(c)}</span>`).join('')}</p>` : ''}</div>` : ''}${g.note ? `<p class="p-list-about">${h.esc(g.note)}</p>` : ''}${g.items.length ? `<ul class="p-list-items">${g.items.map(x => item(x, g)).join('')}</ul>` : ''}</div>`;
+  return `${jump ? `<nav class="p-list-jump" aria-label="Jump to"><ul>${L.map(g => `<li><a href="#${g.id}">${h.esc(g.name)}</a></li>`).join('')}</ul></nav>` : ''}
+<div class="p-list-all is-${as}${priced ? '' : ' no-prices'}${L.length == 1 ? ' is-one' : ''}">${L.map(group).join('\n')}</div>
+${site.listAsOf && priced ? `<p class="p-list-asof">${h.esc(site.listAsOf)}</p>` : ''}${more}`;
+} };

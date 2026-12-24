@@ -1,0 +1,45 @@
+make the site
+Kind: salon (nails)
+Style: standard
+Business: Lacquer Row
+Town: Melrose
+Phone: (781) 555-0107
+Address: 19 Wexcombe St, upstairs over the shoe repair
+Color: hot pink AND lime green, both, the brightest ones you have. gold too if theres room
+First button: Book a time
+Second button: Prices
+Online booking: yes, Vagaro https://www.vagaro.com/example-lacquer-row
+Show prices: yes
+Photo gallery: yes
+Reviews: you pick
+Something that moves: yes, you pick
+Services:
+- Hands:
+- Classic manicure: $28
+- Gel manicure: $45
+- Dip powder: from $55
+- Full set, gel X: from $75
+- Fill (depends how long its been, dont leave it 6 weeks)
+- Take off: $15, free if you get a new set
+- Feet:
+- Classic pedicure: $45
+- Gel pedi: from $60
+- Mani pedi together: $70
+- Extras:
+- Nail art: from $5 a nail, depends, bring a picture
+- Fix one nail: $6
+- Little kids mani, under 10: $15
+Hours: Tue to Fri 10 to 7, Sat 9 to 6, Sun 11 to 4, Mon closed
+Hours note: last appointment is an hour before closing
+Photos: she texted 8, a couple are off her Instagram
+Logo: no
+Web address: don’t know
+Email for the site: don’t know
+Instagram: @example.lacquer.row
+About them: Thuy-Linh Dao. 14 years doing nails, 9 of them in somebody elses shop. Opened her own in March. Three chairs. Her mother does the pedicures and is “the boss of everybody”
+Don’t want: To look like a spa. No bamboo, no stones, no water
+Who decides: Thuy-Linh, but her mother has to like it
+Notes: Lettering. She wants the swirly wedding invitation cursive for EVERYTHING, prices too. And she wants the name in big fat varsity letters like a hockey jersey. I said thats two different things and she said yes. Her words, “a bachelorette party at a hockey game”. People walk up the wrong stairs, its the door on the LEFT of the shoe repair
+Still missing: web address, email for the site
+
+(Pretend owner for testing.)

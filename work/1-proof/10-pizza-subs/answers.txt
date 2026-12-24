@@ -1,0 +1,119 @@
+make the site
+Kind: food (pizza and subs)
+Style: standard
+Business: Stavro & Dee’s Pizza & Subs
+Town: Malden
+Phone: (781) 555-0188
+Address: 171 Dunmarrow St
+Color: red and white, like the boxes
+First button: Order online
+Second button: Menu
+Online ordering: yes, Toast https://www.toasttab.com/example-shop
+Show prices: yes
+Photo gallery: yes
+Online booking: no
+Quote form: yes, asks: What day? How many people?
+Reviews: you pick
+Something that moves: yes, 3D piece that moves, a sub
+Menu: see below, Dee typed it on her phone
+Menu photo: Sean takes a photo of it
+Hours: Mon closed, Tue to Thu 11 to 9, Fri 11 to 10, Sat 11 to 10, Sun 12 to 8
+Hours note: kitchen stops 15 min before
+Holidays: Closed Christmas eve and Christmas, open New Years eve til 6
+Photos: the owner sends them
+Logo: no
+Web address: don’t know
+Texts go to: nobody, call the store
+Email for the site: don’t know
+Towns: they deliver Malden, Melrose, Medford line. $15 minimum, $3 delivery
+About them: Stavro and Dee Kalantzis, bought it from Stavro’s uncle in 1997. She does the dough at 6 in the morning, he does the grill and the talking. Their son is on the Friday shift
+Don’t want: No DoorDash or any of those, they take 30 percent
+Who decides: Dee
+Notes: Dee says use the prices she typed. The paper menu is from before September when everything went up, but the paper has the items spelled right. They cater, call 2 days ahead
+Still missing: web address
+
+DEES MENU (copied from her text)
+
+pizza sm 10in / lg 16in
+cheese 9.75 / 15.25
+peperoni 11 / 17.50
+1 toping 11 / 17.5  each xtra 1.25 sm 2 lg
+veggie (pepers onion mush olive tomato) 13.5/ 21
+meat lovers 14/22.50
+hawian 12.50 /19.75
+the stavro (sausage, hot peppers, feta, onion) 14 / 22.5
+greek  spinach feta tomato 13.50 / 21
+bbq chix 13.5 21
+buff chicken 13.5 / 21
+white w garlic and ricota 12.75 / 20
+gluten free crust 10in only  add 3
+
+calzones  sm lg
+ham n cheese 11 / 18
+spinich feta 11/18
+italan calzone 11.5 / 18.5
+stk n cheese calzone 12.5/ 20
+chix parm calzone 12 / 19
+
+subs   sm 8in  lg 12in
+italian  9.25 11.25
+turkey 9.25 / 11.25
+ham and chese 8.75 10.75
+tuna 9 / 11
+meatball 9.50 11.5
+chix parm 9.75 / 11.75
+eggplant parm 9.5 / 11.50
+sausage pepper onion 9.5 11.5
+stake and cheese 10.50 / 12.75
+steak bomb 11.5 / 13.75
+chicken cutlet 9.75 / 11.75
+chix kabob sub 10.25  12.5
+BLT 8.75 / 10.75
+veg sub 8 10
+cheeseburger sub 9.75 / 11.75
+pastrami 10.5 12.75
+xtra cheese or bacon 1
+
+roll ups 9.95 all of them
+chix ceasar
+buffalo chix
+greek
+turkey bacon ranch
+
+salads  sm / lg
+garden 7.5 / 9.75
+greek salad 8.95 / 1.25
+ceaser 8 10.5
+antipasto 10.5 / 13.5
+chef sald 10.50/ 13.5
+add chix 4  add stk tips 7
+
+dinners w ff or rice + sm salad
+chicken kabob plate 15.95
+steak tips 19.95
+gyro plate 14.95
+chix finger dinner 14.50
+haddock FRI ONLY 17.95 sometimes more depends on the fish
+chix parm w ziti 15.5
+spagetti n meatball 13.5
+lasagna
+
+on the side
+ff sm 4 lg 6
+onion rings 5 / 7.5
+moz sticks (6) 8.5
+wings 6 for 9.50 12 for 17  hot, bbq, plain
+chix fingers (5) 9.5
+garlic bread 4.5 w chese 5.50
+grape leaves (6) 7
+stk bomb sm 11.50 lg 13.25
+gravy 1
+
+sweet
+baklava 4  dee makes it
+cannoli 4.25 not every day
+cans 1.75  2 liter 4
+
+ok thats it. did i do the kids pizza?? 7.50
+
+(Pretend owner for testing.)

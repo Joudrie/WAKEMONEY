@@ -1,0 +1,16 @@
+/* Book a time */
+.p-book-days{display:flex;gap:10px;overflow-x:auto;min-height:100px;margin:0 calc(var(--pad)*-1);padding:3px var(--pad) 8px;scroll-padding-inline:var(--pad);scroll-snap-type:x proximity;scrollbar-width:none}
+.p-book-days::-webkit-scrollbar{display:none}
+.ask-day{position:relative;flex:none;width:76px;min-height:92px;padding:10px 4px;display:grid;justify-items:center;align-content:center;gap:3px;scroll-snap-align:start;border:1px solid var(--line);border-radius:var(--rad);background:var(--bg);text-align:center;cursor:pointer}
+.ask-day small{font-size:16px;line-height:1.1}
+.ask-day b{font-size:27px;line-height:1.1;font-weight:700;font-variant-numeric:tabular-nums}
+.ask-day:hover{border-color:var(--ink)}
+.ask-day:has(input:checked){background:var(--main);border-color:var(--main);color:var(--on)}
+.ask-day:has(input:focus-visible){outline:3px solid var(--ink);outline-offset:1px}
+.p-book-parts{min-height:52px;margin-bottom:16px}
+.p-book-exact{max-width:300px}
+.go-out{display:flex;flex-wrap:wrap;gap:12px}
+.go-out .btn{min-height:64px;padding-inline:28px}
+.go-out p{flex:1 1 100%;margin:10px 0 0;max-width:34em}
+@media (max-width:899px){.go-out .btn{flex:1 1 100%}}
+@media (min-width:900px){.p-book-days{display:grid;grid-template-columns:repeat(7,1fr);margin:0;padding:0;overflow:visible}.ask-day{width:auto}}

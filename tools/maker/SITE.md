@@ -13,6 +13,7 @@ Every website is a folder of its own (`~/sites/<slug>/`, later the customer's pr
   site/           the finished website. This folder is what goes online
   ASK.md          made by the build: what to ask the owner, and every guess they have to OK
   times.txt       when each step was run
+  live.json live/ where it is online, and the zips to drop in by hand. Made by engine/live.mjs
 ```
 
 Commands, all from inside `<site>/`:
@@ -23,6 +24,7 @@ Commands, all from inside `<site>/`:
 | `node engine/look.mjs piece 0,1,2,3` | the moving piece at each scroll step, in `shots/look.png` |
 | `python3 engine/photo.py` | fixes everything in photos/in, says which are too small or blurry, and makes `shots/photos.jpg` |
 | `node engine/check.mjs` | the one check. Ends with `0 bad` or a list of what to fix |
+| `node engine/live.mjs` | online, off, back on, hand over (skill `site-live`) |
 
 **Three things are kept apart, so any one can change without the others:** the facts and words (`site.json`), the working parts (`engine/parts`), and the look (`engine/styles/<name>`). Changing the style is one word in site.json.
 
