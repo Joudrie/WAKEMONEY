@@ -11,7 +11,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Beverly | 4,309 | 74 | 40 | 9 |
 | Danvers | 3,412 | 53 | 40 | 11 |
 | North Reading | 1,430 | 29 | 40 | 10 |
-| Middleton | 1,178 | 22 | 0 | 0 |
+| Middleton | 1,178 | 22 | 40 | 13 |
 | Marblehead | 1,759 | 37 | 40 | 13 |
 | Swampscott with Nahant | 1,196 | 28 | 40 | 12 |
 | Pelham NH | 718 | 22 | 40 | 10 |
@@ -22,11 +22,11 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Newburyport | 2,565 | 34 | 0 | 0 |
 | Amesbury | 1,464 | 21 | 0 | 0 |
 | Ipswich | 1,193 | 20 | 0 | 0 |
-| Salisbury | not yet | | | |
+| Salisbury | 865 | 24 | 0 | 0 |
 | Rowley | 599 | 16 | 0 | 0 |
 | Georgetown | 537 | 14 | 0 | 0 |
 | Small towns | not yet | | | |
-| **All** | **37,934** | **749** | **320** | **89** |
+| **All** | **38,799** | **773** | **360** | **102** |
 
 ## The five best in each town
 
@@ -42,7 +42,7 @@ Best first, only from the ones we looked up.
 
 **North Reading:** Law Office of Douglas M. Mercurio, (978) 276-3100; Veteran Glass Co., (617) 571-3988; Rilos Auto Repair Inc, (781) 246-5588; Lew's, (978) 664-2421; Hanson Estate and Elder Law Center, (978) 276-9030
 
-**Middleton:** not looked up yet
+**Middleton:** Olimpio John C, (978) 750-6699; Magnifico Brothers Plumbing & Heating Gas, (978) 836-2193; Louis Benson Electrician, (978) 479-9156; Abner Plumbing & Heating, (978) 750-4005; Middleton Transmission & Auto Repair, (978) 777-7072
 
 **Marblehead:** James U Rice DMD, (781) 631-3162; Atlantic Motor Works, (781) 990-3122; HND Architects, (781) 631-7299; Oceanside Cabinets, (781) 639-4199; Marblehead Children's Center, (781) 631-1954
 
@@ -63,6 +63,8 @@ Best first, only from the ones we looked up.
 **Amesbury:** not looked up yet
 
 **Ipswich:** not looked up yet
+
+**Salisbury:** not looked up yet
 
 **Rowley:** not looked up yet
 

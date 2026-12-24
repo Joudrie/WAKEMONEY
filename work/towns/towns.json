@@ -108,6 +108,12 @@
   "code": "Ips"
  },
  {
+  "n": "Salisbury",
+  "busy": "elm st|bridge rd|lafayette rd|beach rd|main st|merrill st|rabbit rd|fanaras dr|broadway|old elm st|north end blvd|toll rd",
+  "dir": "salisbury",
+  "code": "Slb"
+ },
+ {
   "n": "Rowley",
   "busy": "newburyport tpke|main st|newburyport turnpike|haverhill st|central st|dodge rd|glen st|wethersfield st|turcotte memorial dr",
   "park": "forest ridge dr|kathleen dr",

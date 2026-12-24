@@ -1,0 +1,819 @@
+[
+ {
+  "id": "Mid-22",
+  "name": "Ignite Power Yoga",
+  "open": "yes",
+  "why": "Mindbody class reviews dated December 2026, latest Dec 23",
+  "phone": "(978) 624-7338",
+  "phone_ok": "listed",
+  "website": "https://ignitepoweryoga.org",
+  "website_state": "ask",
+  "note": "Has its own address, ignitepoweryoga.org, but a bot check kept us out, so check it on a phone before calling. Rating is from ClassPass.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.9 (1000+)",
+  "page": "",
+  "source": [
+   "https://www.mindbodyonline.com/explore/locations/ignite-power-yoga",
+   "https://classpass.com/studios/ignite-power-yoga-middleton",
+   "https://www.yellowpages.com/search?search_terms=Ignite+Power+Yoga&geo_location_terms=Middleton%2C+MA",
+   "https://ignitepoweryoga.org/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-25",
+  "name": "Clips N Dips Pet Grooming",
+  "open": "yes",
+  "why": "Yelp review 18 Jun 2026; website dated 2026",
+  "phone": "(978) 774-1982",
+  "phone_ok": "site",
+  "website": "http://www.clipsndipspetgroomingma.com",
+  "website_state": "fine",
+  "note": "Their site fits a phone and is current, so there is little to sell. In business since 1995.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.0 (10)",
+  "page": "",
+  "source": [
+   "http://www.clipsndipspetgroomingma.com",
+   "https://startpage.mapquest.com/us/massachusetts/clips-n-dips-pet-grooming-303218386"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-43",
+  "name": "Danvers Hand Wash & Detail",
+  "open": "unsure",
+  "why": "MapQuest marks it permanently closed; newest Yelp review seen Jun 2025, yet the website still answers",
+  "phone": "(781) 771-8722",
+  "phone_ok": "listed",
+  "website": "http://www.danvershwd.com/",
+  "website_state": "ask",
+  "note": "May be closed. Their site showed a bot check so we could not see it. Confirm they are still there before pitching.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.5 (34)",
+  "page": "",
+  "source": [
+   "https://startpage.mapquest.com/us/massachusetts/danvers-hand-wash-detail-369284794",
+   "https://www.danvershwd.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-51",
+  "name": "Allied Collision Center of Middleton LLC",
+  "open": "yes",
+  "why": "Yelp review 16 Dec 2026 (shown on MapQuest)",
+  "phone": "(978) 750-6200",
+  "phone_ok": "listed",
+  "website": "http://www.alliedcollision.com",
+  "website_state": "ask",
+  "note": "Busy body shop. A directory gives alliedcollision.com, which would not open for us (connection reset / upstream error). Check it on a phone before pitching.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.5 (21)",
+  "page": "",
+  "source": [
+   "https://startpage.mapquest.com/us/massachusetts/allied-collision-center-284605073",
+   "https://www.regionaldirectory.us/ma/10562463.htm"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-120",
+  "name": "William R Bebrin, DMD",
+  "open": "probably",
+  "why": "Orthodontist directory, NPI and other listings agree; no dated 2026 proof",
+  "phone": "(978) 777-1300",
+  "phone_ok": "listed",
+  "website": "http://www.bebrinorthodontics.com",
+  "website_state": "ask",
+  "note": "Orthodontist, listed as Acorn Orthodontics, with other offices in other towns. Their site showed a verification screen so we could not judge it.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (5)",
+  "page": "",
+  "source": [
+   "https://startpage.mapquest.com/us/massachusetts/bebrin-william-21031103",
+   "https://aaoinfo.org/locator/dr-william-r-bebrin-4",
+   "http://www.bebrinorthodontics.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-135",
+  "name": "Jody's Quik Print",
+  "open": "unsure",
+  "why": "No listing or dated sign found; their domain no longer resolves",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://jodysquikprint.com/",
+  "website_state": "down",
+  "note": "Could not find any trace of the shop. May be gone. Phone not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://jodysquikprint.com/",
+   "https://bbb.org/us/ma/middleton/category/printing-services"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-143",
+  "name": "Way of Life - Fitness",
+  "open": "unsure",
+  "why": "No listing or dated sign found; their domain no longer resolves",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://TheWayofLifeFitness.com/",
+  "website_state": "down",
+  "note": "Could not find any trace of the gym. Phone not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://TheWayofLifeFitness.com/",
+   "https://bbb.org/us/ma/middleton/category/fitness-center"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-145",
+  "name": "Arizzi Chiropractic",
+  "open": "yes",
+  "why": "Own website says 2026",
+  "phone": "(978) 774-8492",
+  "phone_ok": "site",
+  "website": "https://arizzichiropractic.com/",
+  "website_state": "fine",
+  "note": "Good phone-friendly site. Only the www version of the address, the one on record, throws a certificate warning.",
+  "skip": "",
+  "ask_for": "Laurie Arizzi",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://arizzichiropractic.com/",
+   "https://arizzichiropractic.com/contact-us/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-160",
+  "name": "Law Office Of Laurence Von Barta",
+  "open": "unsure",
+  "why": "Only an undated Avvo profile",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Avvo lists John Laurence von Barta IV at this office. No phone or website found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.avvo.com/attorneys/01949-ma-john-vonbarta-1314335.html"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-208",
+  "name": "F2BG",
+  "open": "probably",
+  "why": "Website and several listings agree; no dated 2026 proof",
+  "phone": "(781) 307-3632",
+  "phone_ok": "site",
+  "website": "https://www.fit2bgroomed.com/",
+  "website_state": "old",
+  "note": "Fit To Be Groomed. Site is tiny on a phone, has stray numbers down one side and a date string as its title. Good prospect.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.fit2bgroomed.com/",
+   "https://www.superpages.com/middleton-ma/pet-boarding",
+   "https://form.jotform.com/202797056286061"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-230",
+  "name": "114USED CAR SUPERSTORE",
+  "open": "unsure",
+  "why": "Only an undated Yellow Pages listing; Alliance Motor Group is also listed at the same address",
+  "phone": "(978) 774-3700",
+  "phone_ok": "listed",
+  "website": "https://www.alliancemotorgroup.com/",
+  "website_state": "ask",
+  "note": "Alliance Motor Group, at 184 N Main St, has its own website, which blocked us. No source says it is the same dealer as 114 Used Car Superstore. Check that before calling.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/middleton-ma/mip/114-used-car-superstore-504687796",
+   "https://reviews.birdeye.com/alliance-motor-group-156072909445478"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-239",
+  "name": "Ben Franklin Print Co., Inc.",
+  "open": "probably",
+  "why": "MapQuest and Yellow Pages agree; latest dated review seen is April 2025",
+  "phone": "(978) 624-7341",
+  "phone_ok": "listed",
+  "website": "https://www.benfranklinprintco.com",
+  "website_state": "down",
+  "note": "Listed website is broken: page not found over http, certificate or server error over https. Screen printing, embroidery and vinyl graphics.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/search?search_terms=Ben+Franklin+Print&geo_location_terms=Middleton%2C+MA",
+   "https://phoenix.aws.mapquest.com/us/massachusetts/ben-franklin-print-284301334",
+   "http://benfranklinprintco.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-243",
+  "name": "Bwk Construction Co",
+  "open": "probably",
+  "why": "Listings agree; no dated 2026 proof. Levelset shows no jobs in the last 12 months",
+  "phone": "(978) 777-0607",
+  "phone_ok": "listed",
+  "website": "https://bwkconstruction.com",
+  "website_state": "ask",
+  "note": "General contractor doing commercial and school projects. Their site has a certificate error and refused us over plain http, so we could not judge it.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://levelset.com/contractors/bwk-construction-co",
+   "https://thebluebook.com/iProView/266351",
+   "https://bwkconstruction.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-249",
+  "name": "Abner Plumbing & Heating",
+  "open": "probably",
+  "why": "Yellow Pages, its directory page and BBB agree; nothing dated 2026",
+  "phone": "(978) 750-4005",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "No website of its own, only directory pages (localsearch) and the Facebook page on record. Yellow Pages also lists a same-named business in Lynn.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/search?search_terms=Abner+Plumbing&geo_location_terms=Middleton%2C+MA",
+   "https://abnerplumbingheating.localsearch.com/",
+   "https://bbb.org/us/ma/middleton/category/plumber"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-253",
+  "name": "Middleton Pilates",
+  "open": "unsure",
+  "why": "No listing or dated sign of the studio found",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.middletonpilates.com/",
+  "website_state": "down",
+  "note": "Website shows only a WordPress server error. Phone on record not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.middletonpilates.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-256",
+  "name": "Lemay Construction Co Inc",
+  "open": "probably",
+  "why": "BBB, Yellow Pages and ZoomInfo agree; nothing dated 2026",
+  "phone": "(978) 774-1430",
+  "phone_ok": "listed",
+  "website": "www.lemaycc.com",
+  "website_state": "down",
+  "note": "ZoomInfo gives www.lemaycc.com, which does not resolve. No newer site found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.zoominfo.com/c/lemay-construction/410349331",
+   "https://www.yellowpages.com/search?search_terms=Lemay+Construction&geo_location_terms=Middleton%2C+MA",
+   "http://lemaycc.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-257",
+  "name": "MacFarland Construction",
+  "open": "probably",
+  "why": "BBB and Yellow Pages agree on name and address; nothing dated",
+  "phone": "(978) 762-4769",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "No website found, only directory listings and the Facebook page on record.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/search?search_terms=MacFarland+Construction&geo_location_terms=Middleton%2C+MA",
+   "https://bbb.org/us/ma/middleton/category/home-builders"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-267",
+  "name": "Air Tight Weatherization",
+  "open": "unsure",
+  "why": "Only undated listings, and their domain has expired",
+  "phone": "(978) 998-0690",
+  "phone_ok": "listed",
+  "website": "http://air-tightweatherization.com",
+  "website_state": "down",
+  "note": "Website shows an expired-domain page. Listings give a different Middleton address and (978) 998-0690, not the number on record. Seen in only one listing with that number.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://air-tightweatherization.com",
+   "https://www.buildzoom.com/contractor/air-tight-weatherization-llc-ma"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-281",
+  "name": "Cudmore & Associates",
+  "open": "yes",
+  "why": "Google review shown on Birdeye as 6 months old (about mid-2026)",
+  "phone": "(978) 423-6771",
+  "phone_ok": "listed",
+  "website": "https://cudmoreassociates.com/",
+  "website_state": "ask",
+  "note": "Real estate team at Century 21 North East; its Linktree still says RE/MAX On the River. It has its own site, which a bot check kept us out of.",
+  "skip": "part of a bigger one",
+  "ask_for": "Eric Cudmore",
+  "stars": "5.0 (49)",
+  "page": "https://www.facebook.com/cudmoreassociates",
+  "source": [
+   "https://reviews.birdeye.com/cudmore-associates-169774356697700",
+   "https://linktr.ee/cudmoreassociates",
+   "https://www.century21.com/agent/detail/ma/middleton/agents/eric-cudmore/aid-P00200000G9xg1Ac2z4C8u3zhfXjWKLiVXvkZ24Q",
+   "https://www-origin.c21.com/real-estate-agent/profile/eric-cudmore-P80134795"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-283",
+  "name": "Vicky Dimino",
+  "open": "yes",
+  "why": "Century 21 profile has a client review 2 months old and active listings",
+  "phone": "(617) 335-0007",
+  "phone_ok": "listed",
+  "website": "http://sellwithvickyd.com/",
+  "website_state": "down",
+  "note": "Agent at Century 21 North East. Her own address shows page not found.",
+  "skip": "part of a bigger one",
+  "ask_for": "Vicky Dimino",
+  "stars": "5.0 (3)",
+  "page": "",
+  "source": [
+   "https://www.century21.com/agent/detail/ma/middleton/agents/vicky-dimino/aid-P00200000G6DL6vYa4RdRaGGLI9YFeISwjtBXLn9",
+   "https://sellwithvickyd.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-297",
+  "name": "Olimpio John C",
+  "open": "yes",
+  "why": "Own website carries a 2026 copyright line",
+  "phone": "(978) 750-6699",
+  "phone_ok": "site",
+  "website": "https://www.olimpiolaw.com/",
+  "website_state": "old",
+  "note": "Lawyer and CPA. Site is tiny on a phone, and its contact.html address returned a server error.",
+  "skip": "",
+  "ask_for": "John Olimpio",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.olimpiolaw.com/",
+   "https://www.olimpiolaw.com/contact.html"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-326",
+  "name": "Campbell Landscape Construction",
+  "open": "probably",
+  "why": "BBB and Yellow Pages agree on name and address; nothing dated",
+  "phone": "(978) 739-1582",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "No website; Yellow Pages links its Facebook page as the website.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "http://facebook.com/campbell-landscape-construction-117299808330640",
+  "source": [
+   "https://www.yellowpages.com/middleton-ma/mip/campbell-landscape-construction-15918454",
+   "https://bbb.org/us/ma/middleton/category/landscape-design"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-344",
+  "name": "Louis Benson Electrician",
+  "open": "probably",
+  "why": "BBB and Angi listings agree on name and town; nothing dated 2026",
+  "phone": "(978) 479-9156",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "No website found, only the Facebook page on record (login wall, not read) and directory listings.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://angi.com/companylist/us/ma/middleton/louis-benson-reviews-1.htm",
+   "https://bbb.org/us/ma/middleton/category/electrician"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-347",
+  "name": "Marmadukes K9 Daycare & Boarding",
+  "open": "unsure",
+  "why": "Only undated directory listings; their domain no longer works",
+  "phone": "(978) 716-1579",
+  "phone_ok": "listed",
+  "website": "https://www.marmadukesdaycare.com/",
+  "website_state": "down",
+  "note": "Website is dead. A Yellow Pages listing has the same number as our record. Nothing from 2026 found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/haverhill-ma/dog-day-care?page=4",
+   "https://www.superpages.com/middleton-ma/pet-boarding",
+   "https://www.marmadukesdaycare.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-357",
+  "name": "Danvers Tree Service",
+  "open": "unsure",
+  "why": "Only undated BBB listings, and they disagree on number and address",
+  "phone": "(978) 774-1404",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "ask",
+  "note": "danverstree.com answers with a bot check, so we can't tell if it is theirs: check it before calling. BBB also shows (978) 774-1352 at another Middleton address.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://bbb.org/us/ma/middleton/category/tree-service",
+   "https://danverstree.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-382",
+  "name": "Discount Auto Sales",
+  "open": "probably",
+  "why": "BBB and Yellow Pages agree on name, address and phone; nothing dated",
+  "phone": "(978) 774-7332",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "No website found. Some sites list Auto Choice of Middleton at the same address, so ask who answers.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/search?search_terms=Discount+Auto+Sales&geo_location_terms=Middleton%2C+MA",
+   "https://bbb.org/us/ma/middleton/category/used-car-dealers",
+   "https://www.superpages.com/middleton-ma/dynamic-used-auto"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-388",
+  "name": "Magnifico Brothers Plumbing & Heating Gas",
+  "open": "yes",
+  "why": "Yelp review 18 Jul 2026 (shown on MapQuest)",
+  "phone": "(978) 836-2193",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Plumbing and heating since 1989, per the listing, which says to call Mark. No website found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (14)",
+  "page": "",
+  "source": [
+   "https://startpage.mapquest.com/us/massachusetts/magnifico-plumbing-heating-283169805"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-393",
+  "name": "Gallagher Electric Company",
+  "open": "probably",
+  "why": "Own website is up and Yellow Pages lists the same address; nothing dated",
+  "phone": "(978) 882-2147",
+  "phone_ok": "site",
+  "website": "http://www.gallagherelectricco.com/",
+  "website_state": "old",
+  "note": "Dated site with a basic phone version and no working https. Mostly commercial and restaurant work. Yellow Pages shows another number, (978) 750-8899.",
+  "skip": "",
+  "ask_for": "John Gallagher",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.gallagherelectricco.com/",
+   "http://www.gallagherelectricco.com/contact.html",
+   "https://www.yellowpages.com/search?search_terms=Gallagher+Electric&geo_location_terms=Middleton%2C+MA"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-430",
+  "name": "Rabbitt Law Group",
+  "open": "unsure",
+  "why": "Yellow Pages marks the Danvers office (55 Ferncroft Rd) closed; Avvo still lists the lawyer at 35 Village Rd, Middleton; nothing dated",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://rabbittlawgroup.com",
+  "website_state": "down",
+  "note": "The firm's listed web address shows an error. No phone could be confirmed, including the one on record.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/danvers-ma/mip/rabbitt-law-group-531248324",
+   "https://www.avvo.com/attorneys/01949-ma-manuel-rabbitt-1779684/reviews.html",
+   "http://rabbittlawgroup.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-449",
+  "name": "Moore Soccer Academy",
+  "open": "unsure",
+  "why": "Only an undated CoachUp profile, which places the academy in North Andover",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Hardly any trace, and it may not be based in Middleton. mooresocceracademy.com shows a Wix not-connected error.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.coachup.com/coaches/jason-tm",
+   "https://mooresocceracademy.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-456",
+  "name": "Tinkham landscapes",
+  "open": "unsure",
+  "why": "Newest trace is a 2015 Thumbtack review",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Only a Thumbtack profile seen. Our record has a Facebook page, which asked for a login. Phone not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (1)",
+  "page": "",
+  "source": [
+   "https://www.thumbtack.com/Landscape-Design-Maintenance-Middleton-MA/service/1974676"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-459",
+  "name": "Pace Auto and Truck Center",
+  "open": "unsure",
+  "why": "Only an undated directory listing; other auto businesses are listed at the same address",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://paceauto.com/",
+  "website_state": "down",
+  "note": "paceauto.com is a parked page that may be for sale. The number on record (978) 774-9113 could not be confirmed. Pace Auto Service in Whitinsville is a different business.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://paceauto.com/",
+   "https://www.mechanicadvisor.com/ma/middleton/chevrolet-truck-repair-shops-pg-2",
+   "https://local.demandforce.com/b/maplestreetservice"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-463",
+  "name": "Guarino Landscape Inc",
+  "open": "unsure",
+  "why": "Newest dated trace is customer reviews from 2022 on LawnStarter",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "No website found. Our record has a Facebook page, which asked for a login. Phone not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.lawnstarter.com/middleton-ma-landscaping"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-498",
+  "name": "Xtreme Boston Detailing and Graphics",
+  "open": "probably",
+  "why": "Linktree, Checkbook and Yellow Pages all show it; nothing dated 2026",
+  "phone": "(978) 396-0511",
+  "phone_ok": "listed",
+  "website": "https://www.xtremeboston.com/",
+  "website_state": "ask",
+  "note": "Has its own site, which a bot check kept us out of. Yellow Pages gives a different number, (978) 223-5186.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/xtremeboston",
+  "source": [
+   "https://linktr.ee/xtremeboston",
+   "https://www.checkbook.org/ma/middleton/car-washes/xtreme-boston-detailing-and-graphics/fivrq",
+   "https://www.yellowpages.com/search?search_terms=Xtreme+Boston&geo_location_terms=Middleton%2C+MA",
+   "https://www.xtremeboston.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-519",
+  "name": "Middleton Transmission & Auto Repair",
+  "open": "probably",
+  "why": "Yellow Pages (claimed listing) and Superpages agree on address and phone; nothing dated 2026",
+  "phone": "(978) 777-7072",
+  "phone_ok": "listed",
+  "website": "http://Middletonautorepair.com/",
+  "website_state": "down",
+  "note": "Old .com is parked for sale and the .biz address on Yellow Pages does not resolve. Some listings put it at 26 Lonergan Rd. Rating is Google's as shown by Lantern.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.8 (50)",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/middleton-ma/mip/middleton-transmission-auto-repair-497715373",
+   "http://www.middletonautorepair.com/",
+   "http://www.middletonautorepair.biz",
+   "https://lantern.llc/b/middleton-transmission-auto-repair-essex-county-auto-repair-middleton/book"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-520",
+  "name": "Land Pro Inc",
+  "open": "unsure",
+  "why": "Only an undated HomeAdvisor profile, and their domain has expired",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.land-proinc.com",
+  "website_state": "down",
+  "note": "Domain is parked as expired. Phone on record not confirmed. LandPro Landscape of Leominster is a different company.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://land-proinc.com/lander",
+   "https://www.homeadvisor.com/rated.LandProInc.14220581.html"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-547",
+  "name": "Reilly & Rosnov, LLP",
+  "open": "probably",
+  "why": "Avvo and Yellow Pages list the firm at 161 S Main St; nothing dated 2026",
+  "phone": "(978) 750-3666",
+  "phone_ok": "listed",
+  "website": "http://www.reillyrosnovlaw.com/",
+  "website_state": "down",
+  "note": "Old domain is dead. Avvo now calls the firm Reilly, Newton & Rosnov, LLP; no newer website found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/search?search_terms=Reilly+Rosnov&geo_location_terms=Middleton%2C+MA",
+   "https://www.avvo.com/attorneys/01949-ma-elena-rosnov-1429677.html",
+   "http://www.reillyrosnovlaw.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-833",
+  "name": "D&A Roofing",
+  "open": "unsure",
+  "why": "Only an undated Yellow Pages listing",
+  "phone": "(617) 697-8496",
+  "phone_ok": "listed",
+  "website": "http://dandaroofing.net/",
+  "website_state": "down",
+  "note": "Domain is gone and no newer site found. dandaroofing.com belongs to a different company.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/search?search_terms=D%26A+Roofing&geo_location_terms=Middleton%2C+MA",
+   "http://dandaroofing.net/",
+   "https://dandaroofing.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-836",
+  "name": "Associated Mechanical",
+  "open": "unsure",
+  "why": "Only undated listings for the Middleton address",
+  "phone": "(978) 777-2662",
+  "phone_ok": "listed",
+  "website": "https://amsboston.com/",
+  "website_state": "fine",
+  "note": "The domain on record now goes to AMS (Associated Mechanical Services), a commercial HVAC firm for Greater Boston with 781-937-8100 and a good site. Not confirmed it still has a Middleton office or is the same outfit; probably not worth calling.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://cars.superpages.com/middleton-ma/air-conditioning-contractors-systems",
+   "http://www.associated-mechanical.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "Mid-855",
+  "name": "Danny Cerqueira's Construction",
+  "open": "unsure",
+  "why": "Undated BBB and BuildZoom listings; BuildZoom shows no active license (old expiry 2014)",
+  "phone": "(978) 839-3235",
+  "phone_ok": "listed",
+  "website": "http://www.cerqueirasconstruction.com",
+  "website_state": "ask",
+  "note": "Their site refused us (403), so check it before pitching. Listings give a different Middleton address from the one on record.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.buildzoom.com/contractor/danny-cerqueiras-construction-llc",
+   "https://bbb.org/us/ma/middleton/category/construction-services",
+   "http://www.cerqueirasconstruction.com"
+  ],
+  "date": "2026-12-24"
+ }
+]
