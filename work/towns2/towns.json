@@ -4,5 +4,12 @@
   "busy": "main st|church st|mount vernon st|washington st|thompson st|swanton st|cross st|shore rd|mt vernon st|highland ave|cambridge st|waterfield rd|east st|lowell ave|winchester pl|holton st",
   "dir": "winchester",
   "code": "Wnc"
+ },
+ {
+  "n": "Andover",
+  "busy": "main st|park st|bartlet st|dundee park dr|andover st|haverhill st|chestnut st|lowell st|essex st|elm sq|central st",
+  "park": "minuteman rd|minuteman road|river rd|old river rd|tech dr|technology dr|federal st|brickstone sq|brickstone square|frontage rd|lowell junction rd|york st|campanelli dr|shattuck rd|bulfinch dr|dascomb rd|connector rd|burtt rd|new england business center dr|new england business center",
+  "dir": "andover",
+  "code": "And"
  }
 ]
