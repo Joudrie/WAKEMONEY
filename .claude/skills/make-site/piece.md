@@ -6,13 +6,13 @@ Write one line in `piece.what`: what it is, what happens as you scroll (three be
 The three beats show three real things about their work.
 
 ## 2. Put it together from ready-made things (10 minutes)
-Look at `engine/props/index.jpg`: ready-made 3D things, each with parts that move. `grep -B1 "^export const" engine/props/<file>.js` shows the options. `engine/props/moves.js` has ready-made ways to move them (fly in, explode, pour, hop, wave, unroll, confetti). **Use two or three of them and put your work into what happens,** plus the one part nobody else has, made by you: their sign, their dog, their exact truck color, their name painted on it.
+Look at `engine/props/index.jpg`: ready-made 3D things, each with parts that move. `grep -B1 "^export const" engine/props/<file>.js` shows the options. `engine/props/moves.js` has ready-made ways to move them (fly in, explode, grow up, hop, swap, trail, confetti, spring). **Use two or three of them and put your work into what happens,** plus the one part nobody else has, made by you: their sign, their dog, their exact truck color, their name painted on it.
 
 ```js
 // One line: what it is, what each beat does, what a tap does.
 import { THREE, group, mesh, M, shiny, paint, ss, hump, pop, mix, lit, blob, still } from './engine/kit.js';
 import { van } from './engine/props/cars.js';
-import { hop } from './engine/props/moves.js';
+import { moves } from './engine/props/moves.js';   // flyIn explode growUp hop swap trail confetti spring
 export default (S, D) => {                 // D.ink D.pop D.bg D.face (headline lettering) D.name D.opt
   S.size = 1.6; S.tilt = .16; S.sway = .3; // size = the radius that has to fit, so a bigger number makes it smaller. sway = rocks gently (it has a front). Leave sway out and it turns all the way around (S.idle = speed)
   lit(S);                                  // bright flat colors
