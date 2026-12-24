@@ -113,7 +113,24 @@ Make sure that's true: email them the files the day they finish paying, even if 
 ## "What do I pay after this?"
 > Your web address, about $10 to $20 a year, straight to the company you register it with, on your own card. Then there's the plan. It's $50 a year, starting 30 days after you're live, and if anything breaks, I fix it. For $100 I also make one small change a month and dress it up four times a year. It renews by itself, I remind you first, and you can stop any time.
 
-If they want online ordering or booking, tell them that company charges its own fees.
+Do they use Toast, Square or a booking app? That company charges its own fee.
+
+## "Can people order on it?"
+> Yeah. How do people order now?
+
+**They use Toast, Square or another one**
+> Keep it. I put an Order button on your website, and it opens yours. That's in the price.
+
+**They have nothing**
+> People pick from your menu, and the order comes to your cell as a text. They pay when they pick it up. That's in the price too.
+
+**They want people to pay by card**
+> I can set that up on Square with you for $75. You make the account, because it needs your bank info. There's no monthly fee. Square keeps 3.3% plus 30 cents of each online order, so on a $40 order that's $1.62.
+
+More than one place? It's $100.
+
+## "Can it go right into my register?"
+> If your register does online ordering, like Toast or Square, you turn that on and my button opens it. I don't build anything custom into a register.
 
 ## "Not interested"
 > Totally OK, thanks for letting me know. I wish you the best.

@@ -18,7 +18,9 @@ Other chats changed `app.js` or the same pages? Then compare first. The files he
 
 **The read-through is done.** What didn't match, and who fixes it: `work/4-path-check.md`. `old-pages.mjs` brings three older pages up to date (`1-plan`, `1b-ask-first`, `3-where-next`). They aren't mine, so leave that line out if you'd rather not.
 
-**The agreement's words changed,** so every copy of the PDFs has to be the new one, the binder's too.
+**Newest: online ordering prices.** Pages, prompts, price card, talk sheet and `1b-ask-first`. The agreement is the same as in `b8a7af1`. Built and tested on top of `324107a`: Chat 8's `site.test.js` is 501 good, 0 bad. One line for Chat 8's `prices.json` is in `work/4-path-check.md`.
+
+**The agreement's words changed in `b8a7af1`,** so every copy of the PDFs has to be the new one, the binder's too.
 
 **Chat 8's build** needs a folder for the two new sheets in `tools/team/where.json`, under `files`:
 ```

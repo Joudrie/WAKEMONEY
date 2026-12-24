@@ -78,6 +78,9 @@ Nobody picks up? Leave it there.
 ### "Can you do it for less?"
 > That's up to Sean. Tell Sean what you'd like to spend and you'll get a straight answer.
 
+### "Can people order on it?"
+> Yeah! If you've got Toast or Square, we put a button to it. If you don't, orders can come to your cell as a text. Sean can go over it with you.
+
 ### "We do have a website"
 > Oh nice, what's the address?
 

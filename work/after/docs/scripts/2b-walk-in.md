@@ -45,7 +45,12 @@ One line each, then quiet. Skip any page they don't care about.
 Whatever they say goes on the website. Write it down.
 
 **They like the Order or Book button?**
-> That button opens your own page, like Toast or Square, and that company charges its own fee. You don't have one? I can set it up with you. That part's extra, and I'll give you a price.
+> Do you use Toast or Square now? Then the button opens yours. If you don't, the order comes to your cell as a text, and they pay when they pick it up. Both are in the price.
+
+**They want people to pay by card on the website?**
+> I can set that up on Square with you for $75. You make the account, because it needs your bank info. There's no monthly fee. Square keeps 3.3% plus 30 cents of each online order.
+
+More than one place? It's $100.
 
 **Other things we can add**
 > These are extras. I'd only do the ones you'd really use. The Facebook page is free, and I'll tell you the price on the rest.

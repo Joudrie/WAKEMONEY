@@ -49,7 +49,7 @@ These only make it clearer. The deal is the same.
 - **Changes one at a time, forever.** Number 6 covers it now. Send this with the first look:
 > Here's your first look: [link]. Show it to anybody who gets a say, then send me everything in one list. That's round one of two.
 - **"While you're in there, can you add ordering?"** Never text back "sure" without a price, because a text counts.
-> Happy to. That's not on our list, so it'd be [price]. Want it now, or after we're live?
+> Happy to. A button to what you already use, or orders by text, is in the price. Setting you up on Square so people can pay by card is $75. Which one?
 - **They're six weeks late with the photos, then say you're late.** Number 4 covers it. Tell them what you're waiting on.
 > I still need [the photos and prices]. The clock starts when I have the last one. Want me to come take the photos? It's $100.
 - **The plan turns into a change every day.** Fix-it is for things that break, not new things.

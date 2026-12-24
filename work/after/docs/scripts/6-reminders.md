@@ -52,7 +52,7 @@ Give them a receipt too. If it's a check, wait for it to clear before you start.
 > 3. 5 to 10 photos. Are they all yours to use, or did somebody else take any?
 > 4. Your menu or price list, with today's prices
 > 5. Your hours, holidays too, and the phone number and email you want on the site
-> 6. Anything you already use, like Toast, Square or Vagaro
+> 6. Anything you already use, like Toast, Square or Vagaro. If orders come by text, which cell should they go to?
 > 7. The one thing you want people to do: call, order or book
 
 **You're taking the photos?** Change number 3 to this:

@@ -43,7 +43,7 @@ Pick **one** of these when they're almost there. They have a real price, so say 
 They take real time, or they already have a price.
 - A new page, an animation, a month of post ideas
 - Anything in 3D
-- Setting up online ordering or booking from scratch
+- Setting them up on Square so people can pay by card. That's $75, or $100 for more than one place. An Order button, or orders by text, is already in the price
 - **A plan.** It has its own price. A free year is only for sending a friend
 - More than two rounds of changes
 
