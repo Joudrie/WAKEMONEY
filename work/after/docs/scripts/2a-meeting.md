@@ -1,0 +1,86 @@
+# From the first call to getting paid
+**In order:** call, email, visit, show the sample, say the price, sign, get paid, receipt.
+
+## What goes in your folder
+Print these from the bottom of **Documents**.
+- 2 blank agreements. You both sign both, and each of you keeps one
+- 2 talk sheets. Fill it in together. There's a filled in one under **Documents** so you can see how
+- 2 receipts
+- 1 price card
+- 2 pens
+- Your phone, charged, with their sample already open
+
+## 1. Call and get their email
+> Hey, is [owner's name] around? My name's Sean Joudrie, I live here in Wakefield. I went to look you guys up and [the one thing you noticed]. I design websites, so I'd like to make you a free sample of what a new one could look like. What's the best email for you?
+
+Send the short email while you're still on the phone. The words for each place are in **First emails**. No email on our list? It's in **Emails for after the call**.
+> I just sent it. It might be in your spam, so look for Sean Joudrie. Write me back and I'll send you the sample.
+
+## 2. Set a time
+> Want me to stop by and show you? It takes about ten minutes. I can do [day] at [time].
+
+Keep it before 2:30.
+
+## 3. Show it, then listen
+Hand them your phone. **Don't talk while they scroll.**
+> What would you change?
+
+Put the talk sheet on the table and fill it in with them, from the top. Only make the homepage for free. The rest gets built after they pay.
+
+## 4. If they ask the price early
+Give them a range, so the real number isn't a shock later.
+> For a place like yours, probably [likely price] to [say first price], depending on what you want on it. The sample's free either way. Once I know what you need, I'll give you one number.
+
+**Always say "the sample is free."** Don't say "you don't pay if you don't like it" about the whole website. After they sign and you start building, that isn't true.
+
+## 5. Say the price
+Look up their type in **Documents**, then **Prices**. This one is for a restaurant you want $700 from.
+> When I looked it up online, a website like this was $1,000 to $5,000. I live here and I'm just getting started, so yours is $750. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today. So you could have it for $700.
+
+Then stop talking. Let them go first.
+
+The $1,000 to $5,000 is for a simple restaurant website from a freelancer, [from Owner.com](https://www.owner.com/blog/how-much-does-a-restaurant-website-cost). Every type in **Prices** has its own number.
+
+## 6. If they hesitate
+> Is it the price, or is it something else?
+
+If it's the price, go in this order:
+1. **Come down $50, one time, and get something for it.**
+> Tell you what. Introduce me to one other owner in town and I'll take $50 off. That's $650 if you do cash and pay it today.
+
+That takes the place of the $50 cash for sending a friend. They don't get both.
+2. **Split it up.**
+> Or we do $250 today, and $250 a month for two months. It goes live after the second one.
+3. **Make it smaller.**
+> Or we start with one page, with your hours, menu and a call button, for [smaller price]. We can add the rest later.
+
+Say it in your normal voice. Skip "between me and you." Owners here talk to each other, and you want the same story every time.
+
+## 7. After they say yes, offer one more thing
+Not before. Get the yes on the website first.
+> For $60 more, I'll look after it for the whole first year. If it breaks, I fix it. You get a small change every month, and I'll dress it up for one holiday. That's $159 if you buy them separately. So $710 for everything.
+
+If they say no, that's fine. Offer the photos if theirs aren't good. **One or two extras, not the whole list.**
+
+## 8. If they want something huge
+> I can do that. Let's get your main website up first, so you're not waiting on it. Then we'll add the fancy stuff after. Making it move is $100, and a 3D piece is $150.
+
+If they want the **whole** website in 3D:
+> That's a much bigger job than a normal website. Let's get you a great one now, and I'll price the 3D one separately.
+
+Never guess a number for that one on the spot. Look it over at home first.
+
+## 9. Sign it and get paid
+1. Fill in the agreement, or use **Make an agreement** on your phone. You both sign.
+2. Take the money. Checks go to **Sean Joudrie**.
+3. Give them a receipt. **Make a receipt** fills itself in from the agreement.
+4. Ask for the logo, photos, menu and web address login before you leave. The list is in **Instructions**, under **When they say yes**.
+5. Mark them **Said yes** on **The board**. It tells you what's next and when.
+6. Text them the day you start building.
+
+**The agreement and the receipt aren't the same thing.** The agreement is what you both promised. The receipt is what they've paid so far. Give one every time money changes hands, even for $25.
+
+## Don't say
+- **"This is usually $900."** Not until you've really charged somebody $900. In Massachusetts it has to be [a real price you offered](https://www.law.cornell.edu/regulations/massachusetts/940-CMR-6-05), and it's on you to prove it. Use what other people charge, like in step 5.
+- **"It's a Christmas price."** Only if it really goes up after Christmas.
+- **"That's a $200 value."** The real number is $159, from our own price list.

@@ -35,10 +35,10 @@ Send it the day you really start. Refunds change that day.
 Send it by the day you promised. Running late? Tell them and give a new day.
 
 **The first look**
-> Hey [owner's name], here's your website so far: [their link]. What would you change? Be picky.
+> Hey [owner's name], here's your website so far: [their link]. Show it to anybody who gets a say, then send me everything in one list. That's round one of two, so be picky.
 
 **It's finished**
-> Here's your website: [their link]. Take a good look at the prices, hours and phone number. If it's all good, text me back "good to go" and I'll put it live.
+> Here's your finished website: [their link]. Everything on our list is there and working. Take a good look at the prices, hours and phone number. If it's all good, text me back "good to go" and I'll put it live.
 
 **No answer after a few days**
 > Hey [owner's name], your website's ready when you are: [their link]. Tell me what to change, or text me "good to go." Our agreement counts it as a yes after 14 days, so I wanted to make sure you saw it.
@@ -46,9 +46,11 @@ Send it by the day you promised. Running late? Tell them and give a new day.
 **Still nothing?** Call before the 14 days are up. After that the second half is due.
 
 ## The day it goes live
-Send it once it loads on your phone.
+**The day before**
+> Hey [owner's name], tomorrow we put it live! The other [half] is due then, cash or check.
 
-**It's live**
+
+**It's live.** Send it once it loads on your phone.
 > Your website's up, [owner's name]! Try it on your phone: [their link]. It can take up to two days to show up everywhere.
 
 Sitting with them? Skip to the next one.
