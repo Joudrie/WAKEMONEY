@@ -1,0 +1,47 @@
+# Orders
+Newest first. Sean decided these in the command chat.
+
+## Dec 24, 2026
+**Everybody: prices.** Every website is the same price now: ask $800, aim for $700. Custom things cost extra for the first couple, then throw in a bunch of small ones for free. The point is to make the sale. The lowest Sean will go is in the memories. Never write it in this repo or on any page, because owners can open both. The other prices (upkeep, photos, holiday looks) stay as they are.
+
+**Chat 2, call list:** first calls are Tuesday, January 5, 2027. Woburn is Sean's. Make one call plan, for Sean, 20 a day starting that day, and skip Saturdays. No list for Cam yet. Cam lives on the South Shore and hasn't started, so that's Cam's area later.
+
+**Chat 4, after the call:** put the one price in the scripts, the meeting sheet and the plans page, in place of the prices by type. Add a short "what to throw in" list: small extras that are quick for us and feel big to an owner, and when to offer them. Everything has to be ready for January 5.
+
+**Chat 1, website maker:** the question sheet uses the one price. The first two custom things get marked as extra, the small ones after that as free.
+
+**Everybody who makes a page (chats 1, 3 and 5): the website is the sundae, the moving piece is the cherry.**
+Sean's point: we got this backwards. We're giving owners a real website home page that happens to have a flashy piece, not a flashy piece with a few buttons under it. The piece gets their attention. What they care about is practical: can my customers see the menu, book a time, call me, find me? The buttons still don't have to work on a sample. Good, proper website design comes first, and most of the work goes there.
+
+**Chat 3, front pages:** stop starting new moving pieces and do this first.
+1. Turn the shared layout in `tools/fronts/` into a real home page. In this order on a phone:
+   - **Top bar, always there:** their logo or name, a menu (Services or Menu, Prices, Photos, Hours, Contact) and a Call button.
+   - **First screen:** who they are, what they do and which town, in one plain line. The one or two buttons their customers need most (Order, See the menu, Book a time, Get a quote, Call). Today's hours if we know them. Their own photo if there's a good one. The moving piece sits here, about a third of the screen at most, and never pushes a button off.
+   - **The other buttons** that kind of owner asks about.
+   - **Menu or services,** with prices only if the business published them.
+   - **Photos,** a real gallery.
+   - **About,** two or three true sentences.
+   - **Hours, address, directions, phone.**
+   - **Bottom:** contact and social links.
+   The three full screens of scrolling animation go away. The piece can do one small thing when it's tapped.
+2. On a computer it has to look like a normal, well made website too.
+3. Try it on three first: a restaurant, a barber or salon, and a garage. Put before and after next to each other in `work/fronts/new-layout.jpg`, push it, message the command chat, and keep going.
+4. Then use it on all 80 that exist. They share the layout, so it's mostly checking each one. What's online now stays up until Sean says yes to the new look.
+5. Then the new ones on your list. Spend most of the effort on layout, words, photos and buttons. Reuse and recolor a piece we already have when it fits, just not for two places of the same kind in the same town.
+6. Change `tools/shop/BUILD.md` to say all this, so nobody goes back to the old way.
+
+**Chat 5, templates:** same idea. Judge every template with the moving piece turned off. If it isn't a great website without it, it isn't done.
+
+**Chat 1, website maker:** same idea. The moving piece is one yes or no question at the end, and the site is complete without it. Don't spend more on 3D parts until the plain sites come out great.
+
+**Chat 6, North Shore:** new. Lists for every other North Shore town, then Pelham and the towns around it. No Boston, no Worcester for now. The plan is `chats/6-north-shore.md`. Chat 2 keeps Peabody, Medford and Malden.
+
+**Chat 1, website maker**
+1. Practical and premium first. A moving 3D piece is one accent an owner can say yes or no to, not the base of the page. A plain, formal site has to be just as good.
+2. Sites can look related. "No two may look alike" is off.
+3. Chat 5 makes the looks. Keep the answers, facts and working parts separate from the look, so any style can be dropped in.
+4. New: as soon as the questions are answered, on the phone or in person, make a quick, rough outline on the phone. Gray boxes, their name, their sections and buttons. Sean shows it and says "this is the outline, I'll have it done by Friday."
+5. The questions are mostly yes or no taps: "Do you want online ordering? A gallery? Something that moves?" Same price for almost everybody. Anything custom gets marked as extra. The last button copies one prompt that names the template, the style and the answers.
+6. After the site is made: look it over twice, then done.
+
+**Chat 5, templates:** new. The plan is `chats/5-templates.md`.
