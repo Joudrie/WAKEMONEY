@@ -5,7 +5,7 @@ import { COLORS, STYLES } from './sets.mjs';
 const { chromium } = createRequire('/')('playwright'), run = promisify(execFile), [T, O, only] = process.argv.slice(2), W = O + '/sites'; fs.mkdirSync(W, { recursive: true }); fs.mkdirSync(O + '/raw', { recursive: true });
 const J = {}; const add = (n, kind, style, o = {}) => J[n] = { kind, style, ...o };
 for (const [s] of STYLES) for (const c of COLORS) add(`mix-${s}-${c.id}`, 'cafe', s, { colors: c, name: 'Your Place' });
-for (const [s] of STYLES) add(`style-${s}`, 'cafe', s, { name: 'Your Place' });
+const NAVY = COLORS[0]; for (const [s] of STYLES) add(`style-${s}`, 'cafe', s, { name: 'Your Place', colors: NAVY });
 add('food', 'restaurant', 'bold', { name: 'Your Place', full: 1 }); add('hair', 'salon', 'photo', { name: 'Your Place', full: 1 }); add('nails', 'nails', 'clean', { name: 'Your Place', full: 1 });
 add('trade', 'garage', 'bold', { name: 'Your Place', full: 1 }); add('build', 'builder', 'classic', { name: 'Your Place', full: 1 }); add('office', 'dentist', 'clean', { name: 'Your Place', full: 1 }); add('law', 'lawyer', 'classic', { name: 'Your Place', full: 1 });
 add('food-warm', 'restaurant', 'warm', { name: 'Your Place', full: 1 });
@@ -17,7 +17,7 @@ J.trade.parts = [['trade-list', '', '#list'], ['trade-book', 'book.html', 0], ['
 J.build.parts = [['build-ba', '', '#beforeafter'], ['build-quote', 'quote.html', 0], ['build-area', '', '#area'], ['build-photos', '', '#photos']];
 J.office.parts = [['office-book', 'book.html', 0], ['office-docs', '', '#docs'], ['office-people', '', '#people'], ['office-faq', '', '#faq'], ['office-list', '', '#list']];
 J.law.parts = [['law-people', '', '#people'], ['law-list', '', '#list']];
-add('plain', 'cafe', 'warm', { name: 'Your Place', colors: { main: '#2146b4', second: '#ff9a4d' } });
+add('plain', 'cafe', 'warm', { name: 'Your Place', colors: NAVY });
 add('xmas', 'cafe', 'warm', { name: 'Your Place', colors: { main: '#17603a', second: '#d3202a' }, xmas: 1, notice: { say: 'Christmas pies: order by December 20' } });
 add('moving', 'restaurant', 'bold', { name: 'Your Place', piece: 'pizza' });
 const Q = Object.entries(J).filter(([n]) => !fs.existsSync(`${O}/raw/${n}.png`) || only).filter(([n]) => !only || only.split(',').some(o => n.startsWith(o)));
@@ -26,7 +26,7 @@ const srv = http.createServer((q, r) => { let f = path.join(W, decodeURIComponen
 const b = await chromium.launch(), port = srv.address().port;
 await Promise.all([0, 1, 2].map(async () => { while (Q.length) { const [n, j] = Q.shift(); try {
   if (!fs.existsSync(`${W}/${n}/index.html`)) { const s = JSON.parse(fs.readFileSync(`${T}/sites/${j.kind}.json`)); s.name = j.name || s.name; delete s.notice; delete s.short; if (j.colors) { s.colors = { main: j.colors.main, second: j.colors.second }; delete s.styles; } if (j.notice) s.notice = j.notice; if (j.piece) { s.wants.moving = 1; s.piece = { use: j.piece }; } fs.writeFileSync(`${W}/${n}.json`, JSON.stringify(s)); await run('node', [`${T}/engine/build.mjs`, `${W}/${n}.json`, `${W}/${n}`, '--style', j.style, '--photos', `${T}/photos/${j.kind}`]); }
-  const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: j.full ? 3 : 2 }), g = await c.newPage();
+  const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: j.full ? 3 : 2, reducedMotion: j.piece ? 'no-preference' : 'reduce' }), g = await c.newPage();
   await g.addInitScript(() => { const D = Date, off = new D('2027-01-13T14:00:00-05:00') - D.now(); window.Date = class extends D { constructor(...a) { a.length ? super(...a) : super(D.now() + off); } static now() { return D.now() + off; } }; });
   await g.goto(`http://localhost:${port}/${n}/`, { waitUntil: 'load', timeout: 20000 }); await g.evaluate(() => document.fonts.ready); await g.waitForTimeout(j.piece ? 3500 : 500);
   // Christmas: a string of lights along the awning, the same thing we would add to a real one

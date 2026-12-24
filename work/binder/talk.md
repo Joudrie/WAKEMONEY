@@ -11,7 +11,7 @@ Half a page to practice with. One or two lines on each page, then quiet. Let the
 | **Your kind of place** | This is what I'd do for a place like yours. What do people call and ask you the most? |
 | **Other things** | These are extras. I'd only do the ones you'd really use. |
 | **How it goes** | I ask you a few questions and you see a rough one. We look it over twice, and then it's live. |
-| **It's yours** | The address is in your name, and once you're paid up the whole website is yours. If you want me to look after it, it's $50 a year. It renews by itself, I remind you first, and a text stops it. |
+| **It's yours** | The address is in your name, and once it's paid for, the whole website is yours. If you want me to look after it, it's $50 a year. It renews by itself, I remind you first, and a text stops it. |
 | **What it costs** | It's $800, one time, and I come take the photos. Half to start, half when it's live. *(Then stop talking.)* |
 | **Let's build yours** | Here, you take the marker. What goes at the top, your name or a picture? |
 

@@ -1,11 +1,6 @@
-// The five styles (chat 5's) and the eight color sets, used by the pictures, the pages and the screen version
-export const STYLES = [['classic', 'Classic', 'Quiet and formal'], ['clean', 'Clean', 'Straight to business'], ['bold', 'Bold', 'Like the side of a truck'], ['warm', 'Friendly', 'Your shopfront, drawn'], ['photo', 'Photos', 'Your pictures do the talking']];
+// The five styles and the eight color sets, the same names and colors as chat 5's templates (tools/templates/engine/colors.json there)
+export const STYLES = [['classic', 'Classic'], ['clean', 'Clean'], ['bold', 'Bold'], ['warm', 'Warm'], ['photo', 'Photo']];
 export const COLORS = [
-  { id: 'red', n: 1, name: 'Red and gold', main: '#c8201a', second: '#ffc62a' },
-  { id: 'navy', n: 2, name: 'Navy and red', main: '#1b2d4c', second: '#d0342c' },
-  { id: 'green', n: 3, name: 'Green and gold', main: '#1c5a38', second: '#f0b429' },
-  { id: 'blue', n: 4, name: 'Blue and orange', main: '#2146b4', second: '#ff9a4d' },
-  { id: 'plum', n: 5, name: 'Plum and peach', main: '#6b2a75', second: '#ffb38e' },
-  { id: 'teal', n: 6, name: 'Teal and lemon', main: '#0b6f73', second: '#ffe066' },
-  { id: 'black', n: 7, name: 'Black and orange', main: '#1c1c1c', second: '#f47b20' },
-  { id: 'brown', n: 8, name: 'Brown and cream', main: '#6a3d22', second: '#f3d9ae' }];
+  ['navy', 'Navy and red', '#1b2f5c', '#d8392b'], ['brick', 'Brick and gold', '#a8261c', '#f4b92f'], ['forest', 'Forest and brass', '#1d5a3f', '#e0b354'], ['teal', 'Teal and coral', '#0b6f78', '#ff8b5e'],
+  ['plum', 'Plum and peach', '#5f2a6e', '#f5a25d'], ['rose', 'Rose and gold', '#c2215f', '#ffc24b'], ['sun', 'Sunshine and blue', '#ffcf1a', '#12495a'], ['charcoal', 'Charcoal and orange', '#2b2f36', '#ff7a2f']
+].map(([id, name, main, second], i) => ({ id, n: i + 1, name, main, second, ink: id == 'sun' ? '#12495a' : '#fff' }));
