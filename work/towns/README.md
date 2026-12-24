@@ -12,7 +12,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Danvers | 3,412 | 53 | 40 | 11 |
 | North Reading | 1,430 | 29 | 40 | 10 |
 | Middleton | 1,178 | 22 | 0 | 0 |
-| Marblehead | 1,759 | 37 | 0 | 0 |
+| Marblehead | 1,759 | 37 | 40 | 13 |
 | Swampscott with Nahant | 1,196 | 28 | 0 | 0 |
 | Pelham NH | 718 | 22 | 40 | 10 |
 | Salem NH | 3,564 | 60 | 0 | 0 |
@@ -26,7 +26,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Rowley | not yet | | | |
 | Georgetown | not yet | | | |
 | Small towns | not yet | | | |
-| **All** | **36,798** | **719** | **240** | **64** |
+| **All** | **36,798** | **719** | **280** | **77** |
 
 ## The five best in each town
 
@@ -44,7 +44,7 @@ Best first, only from the ones we looked up.
 
 **Middleton:** not looked up yet
 
-**Marblehead:** not looked up yet
+**Marblehead:** James U Rice DMD, (781) 631-3162; Atlantic Motor Works, (781) 990-3122; HND Architects, (781) 631-7299; Oceanside Cabinets, (781) 639-4199; Marblehead Children's Center, (781) 631-1954
 
 **Swampscott:** not looked up yet
 
