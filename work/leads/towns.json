@@ -1,0 +1,26 @@
+[
+ {
+  "n": "Peabody",
+  "dir": "peabody",
+  "zip": "01960",
+  "box": "-71.02,-70.90,42.50,42.58",
+  "busy": "andover st|newbury st|newburyport turnpike|newburyport tpke|lowell st|main st|walnut st|lynn st|lynnfield st|central st|washington st|foster st|margin st|summit st|sylvan st|pulaski st|prospect st|peabody sq|northshore mall|tremont st",
+  "park": "centennial dr|centennial drive|essex center dr|essex center drive|essex green dr|corporate pl|1st ave|first ave|bourbon st|orthopedics dr|jubilee dr|corporation way|technology dr|dearborn rd|lakeland park dr|crane brook way|forest st"
+ },
+ {
+  "n": "Medford",
+  "dir": "medford",
+  "zip": "02155",
+  "box": "-71.16,-71.07,42.39,42.45",
+  "busy": "main st|high st|salem st|mystic ave|boston ave|riverside ave|mystic valley pkwy|mystic valley parkway|fellsway|fellsway w|middlesex ave|locust st|college ave|forest st|spring st|city hall mall|broadway|revere beach pkwy|winthrop st|playstead rd|harvard ave",
+  "park": "cabot rd|station landing|station lndg|rivers edge dr|governors ave|commercial st|shipyard way|hicks ave|sycamore ave|corporation way"
+ },
+ {
+  "n": "Malden",
+  "dir": "malden",
+  "zip": "02148",
+  "box": "-71.10,-71.01,42.41,42.45",
+  "busy": "eastern ave|pleasant st|main st|broadway|salem st|highland ave|ferry st|centre st|lebanon st|summer st|washington st|maplewood st|cross st|exchange st|medford st|florence st|beach st|fellsway|lynn st|holden st|riverside park",
+  "park": "commercial st|canal st|kennedy dr|charles st|quarry ln|savin st|dartmouth st"
+ }
+]

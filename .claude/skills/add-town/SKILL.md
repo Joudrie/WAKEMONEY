@@ -15,7 +15,7 @@ Read `chats/0-rules.md` if it's there. It wins over this file. Never contact an 
 ```
 git fetch origin && git status          # start from the branch README.md names, on your own branch
 node tools/site.mjs open                # puts the working files in private/
-S=.claude/skills/add-town; mkdir -p ~/leads/in ~/leads/out ~/towns; cp $S/lookup.md $S/check.md $S/open.js ~/leads/
+S=.claude/skills/add-town; mkdir -p ~/leads/in ~/leads/out ~/towns; cp $S/{lookup.md,check.md,open.js,open.sh} ~/leads/
 ```
 Look in `work/leads/towns.json` and `private/towns.json`. If the town is already in, this is a refresh: skip to step 4.
 
