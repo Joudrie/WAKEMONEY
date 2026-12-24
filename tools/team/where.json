@@ -1,0 +1,37 @@
+{
+  "how": "Which folder every page and file is in, and the small line under its name. The build stops if one is missing. Folders: leads, map, prices, call, papers, how. binder is the address of the binder once chat 9 is done, empty until then.",
+  "pages": {
+    "0-book-it.md": ["call", "The short call. What to say and what they say back"],
+    "0a-close-it.md": ["call", "The whole sale, step by step"],
+    "4-pushback.md": ["call", "Too much, I have Facebook, just email me, and more"],
+    "2a-meeting.md": ["call", "Call, visit, price, sign, get paid"],
+    "1-calls.md": ["call", "Sean's calls: broken website, no website, voicemail"],
+    "2-approaches.md": ["call", "Six ways to do it, and who each one fits"],
+    "4a-write-back.md": ["call", "30 things owners write, and what to answer"],
+    "6-reminders.md": ["call", "Texts to send from the yes to the last payment"],
+    "3-emails.md": ["call", "What to write for each situation"],
+    "3a-first-emails.md": ["call", "One for each front page, address checked"],
+    "3b-emails-after-the-call.md": ["call", "For the ones with no email on our list"],
+    "1-plans.md": ["prices", "Every price, the plans, and what to say"],
+    "1a-throw-in.md": ["prices", "Small free extras, and when to offer them"],
+    "5-numbers.md": ["prices", "Facts you can say, and what not to"],
+    "2-agreement-holes.md": ["papers", "What could go wrong, and the words that fix it"],
+    "3-where-next.md": ["map", "Which town next, and when to move on"],
+    "1-plan.md": ["how", "The first plan"],
+    "1a-accounts.md": ["how", "The work email and the work number"],
+    "1b-ask-first.md": ["how", "Ordering, booking and forms"],
+    "2-after-yes.md": ["how", "Everything after the yes, in one long page"],
+    "4-share-the-board.md": ["how", "Once, 5 minutes, free. Then every phone sees the same board"]
+  },
+  "binder": "",
+  "files": {
+    "Agreement.pdf": ["papers", "Blank agreement", "Print 2 for each meeting"],
+    "Talk-sheet.pdf": ["papers", "Talk sheet", "Write on it while you talk"],
+    "Receipt.pdf": ["papers", "Blank receipt", "Two on a page"],
+    "Price-card.pdf": ["papers", "Price card", "Everything they can add"],
+    "Helper-agreement.pdf": ["papers", "Helper agreement", "Between Sean and somebody who makes calls"],
+    "Agreement-sample.pdf": ["papers", "Sample agreement", "Filled in with a made-up business"],
+    "Talk-sheet-sample.pdf": ["papers", "Sample talk sheet", "Filled in with a made-up business"],
+    "Wakefield-leads.xlsx": ["leads", "The spreadsheet", "Every town, every column"]
+  }
+}

@@ -1,15 +1,15 @@
 // Splits the one big list into small files, so the site opens fast and a town loads only when it's opened.
 //   node tools/site.mjs open          first, so private/ has the working files
-//   node tools/team/split.mjs [out]   writes the files, private/team unless you say another folder
+//   node tools/team/split.mjs [out] [private]   writes the files, private/team unless you say another folder
 // Out: map.json (every border and who has it), leads.json (the day-by-day calls and what each card needs),
 //      names.json (for the search box, loads on the first tap), towns/<town>.json (one list each)
 import { readFileSync as rd, writeFileSync as wr, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { pack, slug, keysFor } from './pack.mjs';
-const here = import.meta.dirname, P = join(here, '../../private'), O = process.argv[2] || join(P, 'team'), js = f => JSON.parse(rd(f, 'utf8'));
+const here = import.meta.dirname, P = process.argv[3] || join(here, '../../private'), O = process.argv[2] || join(P, 'team'), js = f => JSON.parse(rd(f, 'utf8'));
 const all = js(join(P, 'all.json')), batch = js(join(P, 'batch.json')), calls = js(join(P, 'calls.json')), cols = js(join(P, 'cols.json')), who = js(join(here, 'who.json')), B = js(join(here, 'borders.json'));
-const OLD = ['x', 'm', 's', 'l', 'j', 'h', 'd', 'v'];                     // the old prices by type, and the notes that went with them
+const OLD = ['x', 'm', 's', 'l', 'j'];                                    // the old prices by type
 
 rmSync(join(O, 'towns'), { recursive: true, force: true }); mkdirSync(join(O, 'towns'), { recursive: true });
 const sizes = [], put = (f, o) => { const s = JSON.stringify(o); wr(join(O, f), s); sizes.push([f, s.length, gzipSync(s).length]); };
@@ -21,11 +21,11 @@ const names = [], count = [];
 cols.towns.forEach((n, t) => {
   const ix = []; all.forEach((a, i) => { if ((a.tn || 0) === t) ix.push(i); });
   ix.sort((x, y) => all[x].S.o - all[y].S.o);
-  put(`towns/${slug(n)}.json`, { town: n, t, ...pack(ix.map(i => ({ ...full[i], key: keys[i] }))) });
-  names.push(ix.map(i => full[i].n)); count.push({ n: ix.length, g: ix.filter(i => all[i].S.t >= 65).length });
+  put(`towns/${slug(n)}.json`, { town: n, t, ...pack(ix.map(i => ({ ...full[i], key: keys[i], gi: i }))) });
+  names.push({ n: ix.map(i => full[i].n), g: ix, i: ix.map(i => full[i].i), c: ix.map(i => 'GYCR'.indexOf(full[i].c[0])).join(''), k: Object.fromEntries(ix.flatMap((i, j) => keys[i] === slug(full[i].n) + '-' + t ? [] : [[j, keys[i]]])) }); count.push({ n: ix.length, g: ix.filter(i => all[i].S.t >= 65).length });
 });
 put('names.json', names);
-const days = calls.days.map(d => ({ ...d, l: d.l.map(b => { const c = { ...b }; if ('x' in c && 'm' in c) for (const k of ['x', 'm', 's']) delete c[k]; return { ...c, z: { ...full[b.i], key: keys[b.i] } }; }) }));
+const days = calls.days.map(d => ({ ...d, l: d.l.map(b => { const c = { ...b }; if ('x' in c && 'm' in c) for (const k of ['x', 'm', 's']) delete c[k]; return { ...c, z: { ...full[b.i], key: keys[b.i], gi: b.i } }; }) }));
 put('leads.json', { days });
 
 const nice = t => t.n + (t.s && !t.n.endsWith(' NH') ? ' NH' : ''), seen = new Set(), at = new Map(cols.towns.map((n, i) => [n, i]));
