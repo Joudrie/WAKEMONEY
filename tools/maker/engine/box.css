@@ -5,3 +5,5 @@
 /* a logo that isn't see-through stands on a white plate */
 .logo{object-fit:contain}.on-plate{background:#fff;padding:4px 6px;border-radius:min(var(--rad),8px)}
 fieldset{min-width:0}
+/* Call at the top of a phone, next to the menu. Not where the style already has a big one on that screen */
+.ring-us{display:none}@media(max-width:899px){.ring-us{display:grid;place-items:center;width:48px;height:48px;margin-right:-6px;color:inherit}.ring-us .ic{width:24px;height:24px}[data-style=classic] .ring-us,[data-style=clean] body:has(.h-now .ring) .ring-us,.home:is([data-style=bold],[data-style=photo]) .ring-us,:is([data-style=bold],[data-style=photo]) .home .ring-us{display:none}[data-style=photo] .ring-us{width:56px;height:56px;margin:0}[data-style=clean] .top .name{font-size:clamp(1.25rem,calc((100vw - 150px)/(var(--len)*.535)),2.15rem)}}

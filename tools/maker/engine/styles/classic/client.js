@@ -1,2 +1,2 @@
-// Writes today's hours on the plate, holidays included.
-export default t => { const H = t.hoursOn(t.now()), say = x => { const m = t.mins(x) % 1440; return m ? t.clock(m) : 'midnight'; }; if (H) t.$$('[data-today]').forEach(e => e.textContent = H.length ? 'Today ' + H.map(s => s.split('-').map(say).join(' to ')).join(', ') : 'Closed today'); };
+// Writes today's hours on the plate, holidays included. Just "Closed" once the day is over.
+export default t => { const say = x => { const m = t.mins(x) % 1440; return m ? t.clock(m) : 'midnight'; }, put = () => { const H = t.hoursOn(t.now()), o = t.open(); if (H) t.$$('[data-today]').forEach(e => e.textContent = H.length && (o?.on || o?.today) ? 'Today ' + H.map(s => s.split('-').map(say).join(' to ')).join(', ') : o?.on ? 'Open now' : 'Closed'); }; put(); setInterval(put, 60000); };

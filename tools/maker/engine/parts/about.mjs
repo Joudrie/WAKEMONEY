@@ -3,5 +3,5 @@ import { whole } from './lib.mjs';
 const arr = x => x == null || x === '' ? [] : [].concat(x);
 export default { html(site, o, h) {
   const a = { ...site.about, ...o }, all = arr(a.text); if (!all.length) return ''; const more = o.max && all.length > o.max || o.more ? whole(h, 'about', o.more || 'More about us') : '', T = more && o.max ? all.slice(0, o.max) : all;
-  return `<div class="who${a.photo ? '' : ' nopic'}">${a.photo ? `<figure>${h.pic(a.photo, { sizes: '(min-width: 900px) 45vw, 100vw' })}${a.caption ? `<figcaption>${h.esc(a.caption)}</figcaption>` : ''}</figure>` : ''}<div class="words">${T.map(p => `<p>${h.esc(p)}</p>`).join('')}${a.sign ? `<p class="sign">${h.esc(a.sign)}</p>` : ''}${more}</div></div>`;
+  return `<div class="who${a.photo ? '' : ' nopic'}">${a.photo ? `<figure>${h.pic(a.photo, { sizes: 'auto, (min-width: 900px) 45vw, 100vw' })}${a.caption ? `<figcaption>${h.esc(a.caption)}</figcaption>` : ''}</figure>` : ''}<div class="words">${T.map(p => `<p>${h.esc(p)}</p>`).join('')}${a.sign ? `<p class="sign">${h.esc(a.sign)}</p>` : ''}${more}</div></div>`;
 } };

@@ -1,8 +1,12 @@
 /* Small repairs on top of chat 5's styles, until their own copy has them. When it does, the line goes */
 @media(max-width:899px){footer.foot:not(:has(~.credit)){padding-bottom:104px}}
-[data-style=clean] a.now{min-height:44px;margin:-10px 0;padding:0}
+/* .01ms is still a transition: a script that measures right after a change (bold's big lines) gets the old size */
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:0s!important;transition-delay:0s!important}}
+/* clean, no photo and no piece: no big empty pattern, the words sit next to the form */
 [data-style=clean] .h-pic.none{display:none}
+@media(min-width:900px){[data-style=clean] .hero:has(.h-pic.none){grid-template-rows:auto 1fr;padding-top:36px}[data-style=clean] .hero:has(.h-pic.none) :is(.h-words,.h-now){grid-column:1/6}[data-style=clean] .hero:has(.h-pic.none) .h-now{align-self:start}[data-style=clean] .hero:has(.h-pic.none) .tool{grid-area:1/6/3/-1}}
+/* clean: today's hours twice on contact, a list without group names a third in, a stretched question */
 [data-style=clean] main:has(.p-hours) .hero.small .h-open{display:none}
 [data-style=clean] .g-top:not(:has(h3:not(:empty),.g-note,.g-cols)){display:none}
 [data-style=clean] .qs{align-content:start}
-@media(min-width:900px){[data-style=clean] .hero:has(.h-pic.none) .tool{grid-column:1/-1}[data-style=clean] .g-top:not(:has(h3:not(:empty)))~.items{grid-column:1/-1}}
+@media(min-width:900px){[data-style=clean] .g-top:not(:has(h3:not(:empty)))~.items{grid-column:1/-1}}

@@ -1,0 +1,49 @@
+{
+  "kind": "garage",
+  "type": "body",
+  "style": "classic",
+  "sample": 1,
+  "wants": { "book": 0, "quote": 1, "order": 0, "gallery": 0, "moving": 0 },
+  "name": "Petkus Auto Body",
+  "at": "88 Lobsterpot Ln",
+  "town": "Saugus",
+  "state": "MA",
+  "spot": "Behind the tile place, down the hill",
+  "phone": "(781) 555-0131",
+  "text": "(781) 555-0131",
+  "license": [ "Repair shop RS 4471" ],
+  "hours": { "mon": [ "8:00-17:00" ], "tue": [ "8:00-17:00" ], "wed": [ "8:00-17:00" ], "thu": [ "8:00-17:00" ], "fri": [ "8:00-17:00" ], "sun": [] },
+  "hoursNote": "Saturday by appointment",
+  "colors": { "main": "#2f3a44", "second": "#d9482b" },
+  "home": {
+    "head": [ "Dents, bumpers and paint", "in Saugus" ],
+    "say": "We call the adjuster so you don’t have to.",
+    "photo": "door"
+  },
+  "first": "quote",
+  "second": "call",
+  "list": [
+    {
+      "name": "What we fix",
+      "items": [
+        { "name": "Collision repair" },
+        { "name": "Dents" },
+        { "name": "Bumpers" },
+        { "name": "Scratches" },
+        { "name": "Rust" },
+        { "name": "Frame straightening" },
+        { "name": "Paint", "note": "Guaranteed as long as you own the car" }
+      ]
+    }
+  ],
+  "photos": [ { "file": "door", "alt": "A car door with a dent in it", "say": "Send us a picture like this one" } ],
+  "quote": { "ask": [ "What car is it?", "What happened?" ], "photos": 1 },
+  "about": { "text": [ "Vito opened the shop in 1986. Lorne, his nephew, took over in 2011. Lorne works here with his cousin Ray, and Dougie does the paint." ] },
+  "faq": [
+    [ "Do I have to use the insurance company’s shop?", "No. You can pick your own shop. It’s the law here." ],
+    [ "Do you work with my insurance?", "All of them. We call the adjuster." ],
+    [ "Do you do oil changes, brakes or stickers?", "No, only body work and paint." ]
+  ],
+  "ok": { "Sample website": "it is one, for practicing", "Guaranteed": "they wrote it: paint is garanteed as long as u own the car" },
+  "left": { "(781) 555-0132": "the towing company’s number" }
+}
