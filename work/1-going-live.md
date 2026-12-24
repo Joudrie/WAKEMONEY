@@ -437,9 +437,8 @@ Fix this before anything else. Claude has a copy of every setting it could see, 
 2. The owner signs in at the company again.
 3. Put back the rows Claude names, **MX** and **TXT** first. Hold them against the picture you took.
 4. Tell Claude “done”. You’ll see: that they’re back, or which ones are still missing.
-5. Say: “Your settings are back. Email can take an hour to catch up.”
-6. Send them a test email. It comes? Stop there. The website can stay.
-7. It doesn’t come? Tell Claude “still no email”. You’ll see: the rest to put back. Then the old website is back too.
+5. Send them a test email. It can take an hour. It comes? Stop there. The website can stay.
+6. It doesn’t come? Tell Claude “still no email”. You’ll see: the rest to put back. Then the old website is back too.
 
 Claude checks their email rows every time you say “done”, an hour later and the next day. A row that was just taken out can look fine for a while, because the internet remembers.
 
