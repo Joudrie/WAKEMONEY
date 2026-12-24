@@ -1,5 +1,5 @@
 # Where every page went
-Everything on the site on December 24, 2026, and the pages chat 4 is adding. The new site has a test that fails if one goes missing.
+Everything on the site on December 24, 2026, and the pages chat 4 is adding. The live list is `tools/team/where.json`, and the build stops if a page isn't in it.
 
 | Page now | New home |
 |---|---|
@@ -22,6 +22,8 @@ Everything on the site on December 24, 2026, and the pages chat 4 is adding. The
 | Emails and texts (`3-emails`), first emails (`3a`), after the call (`3b`) | **On a call** |
 | Reminders (`6-reminders`) | **On a call** |
 | Book it (`0-book-it`), Close it (`0a-close-it`) | **Start here**, and **On a call** |
+| The walk-in (`2b-walk-in`) | **On a call** |
+| The binder | **Papers** |
 | Question sheet (`docs/questions/`) | **On a call** |
 | Make an agreement, make a receipt, talk sheet, price card | **Papers** |
 | The PDFs and the spreadsheet | **Papers** |

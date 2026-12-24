@@ -12,10 +12,12 @@ execFileSync('node', [join(here, 'split.mjs'), T, P], { stdio: 'pipe' });
 const docs = ['documents', 'scripts', 'instructions'].flatMap(g => ls(join(P, 'docs', g)).filter(f => f.endsWith('.md')).sort().map(f => ({ g, f, md: txt(join(P, 'docs', g, f)) })));
 const guides = load(), bad = check(guides, join(P, 'docs')); if (bad.length) throw new Error('Guides: ' + bad.join('; '));
 const where = js(join(here, 'where.json')); for (const d of docs) if (!where.pages[d.f]) throw new Error(`${d.f} has no home. Give it one in tools/team/where.json.`);
+// The lines the new screens borrow from chat 4's pages. If one gets a new name, the build says so.
+for (const [f, L] of Object.entries({ '0-book-it.md': ['they have no website', 'their website is down', 'They ask again', 'They only want the link', 'Two days later', 'Text the owner', "The owner's not in", 'Nobody picks up'], '0a-close-it.md': ['One place', 'More than one', "3. If it's too much"] })) { const md = docs.find(d => d.f === f)?.md || ''; for (const x of L) if (!md.split('\n').some(l => /^(\*\*|#)/.test(l) && l.replace(/’/g, "'").toLowerCase().includes(x.toLowerCase()))) throw new Error(`${f} has no part called "${x}" anymore. The new screens use it: fix it in tools/team/site/shell.js.`); }
 const files = ls(join(P, 'files')).sort(), photos = ls(join(P, 'photos')).sort(); for (const f of files) if (!where.files[f]) throw new Error(`${f} has no home. Give it one in tools/team/where.json.`);
 const cols = js(join(T, 'cols.json')); rmSync(join(T, 'cols.json'));
 const M = js(join(T, 'map.json')), stat = cols.towns.map(n => { const t = M.towns.find(t => t.n === n); return { n, f: t.f, c: t.c, g: t.g, w: t.w, ...(t.by ? { by: t.by } : {}) }; });
-const core = { stat, camStarted: M.cam, docs, guides, where, files, photos, cols, prices: js(join(P, 'prices.json')), script: js(join(P, 'script.json')), batch: js(join(P, 'batch.json')).map(({ x, m, s, l, j, ...b }) => ({ ...b, ...(typeof j == 'number' ? { j } : {}) })), money: js(join(here, 'prices.json')) };
+const core = { binder: existsSync(join(O, 'binder/index.html')) ? existsSync(join(O, 'binder/Binder.pdf')) ? 2 : 1 : 0, stat, camStarted: M.cam, docs, guides, where, files, photos, cols, prices: js(join(P, 'prices.json')), script: js(join(P, 'script.json')), batch: js(join(P, 'batch.json')).map(({ x, m, s, l, j, ...b }) => ({ ...b, ...(typeof j == 'number' ? { j } : {}) })), money: js(join(here, 'prices.json')) };
 // Nothing private goes out. These are checked in every file that's written.
 const all = JSON.stringify(core), never = [/first month free/i, /lowest (price|number) is/i];
 for (const r of never) for (const g of guides) if (r.test(JSON.stringify(g))) throw new Error('A guide says ' + r);

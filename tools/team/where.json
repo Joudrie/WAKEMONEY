@@ -1,8 +1,9 @@
 {
-  "how": "Which folder every page and file is in, and the small line under its name. The build stops if one is missing. Folders: leads, map, prices, call, papers, how. binder is the address of the binder once chat 9 is done, empty until then.",
+  "how": "Which folder every page and file is in, and the small line under its name. The build stops if one is missing. Folders: leads, map, prices, call, papers, how.",
   "pages": {
     "0-book-it.md": ["call", "The short call. What to say and what they say back"],
     "0a-close-it.md": ["call", "The whole sale, step by step"],
+    "2b-walk-in.md": ["call", "With the binder, about ten minutes"],
     "4-pushback.md": ["call", "Too much, I have Facebook, just email me, and more"],
     "2a-meeting.md": ["call", "Call, visit, price, sign, get paid"],
     "1-calls.md": ["call", "Sean's calls: broken website, no website, voicemail"],
@@ -23,7 +24,6 @@
     "2-after-yes.md": ["how", "Everything after the yes, in one long page"],
     "4-share-the-board.md": ["how", "Once, 5 minutes, free. Then every phone sees the same board"]
   },
-  "binder": "",
   "files": {
     "Agreement.pdf": ["papers", "Blank agreement", "Print 2 for each meeting"],
     "Talk-sheet.pdf": ["papers", "Talk sheet", "Write on it while you talk"],
