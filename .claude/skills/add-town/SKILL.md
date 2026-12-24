@@ -15,7 +15,7 @@ Read `chats/0-rules.md` and `chats/orders.md` first. They win over this file. Ne
 ```
 git fetch origin && git status          # your own branch, started from the one README.md names
 node tools/site.mjs open                # puts the working files in private/
-S=.claude/skills/add-town; mkdir -p ~/leads/in ~/leads/out ~/towns; cp $S/{lookup,first,check,direct,again}.md $S/open.{js,sh} ~/leads/
+S=.claude/skills/add-town; mkdir -p ~/leads/in ~/leads/out ~/towns; cp $S/{lookup,first,check,direct,again,one}.md $S/open.{js,sh} ~/leads/
 ```
 Look in `work/leads/towns.json`, `work/towns/` and `private/towns.json`. If the town is already in, this is a refresh: skip to step 4.
 
@@ -64,7 +64,7 @@ Put today's date in the copies of `first.md`, `direct.md` and `again.md` in `~/l
 python3 -I $S/greens.py Danvers ~/leads/in/danvers2.json && python3 -I $S/listings.py Danvers ~/leads/in/danvers2.json
 python3 -I $S/cut.py ~/leads/in/danvers2.json ~/leads/in/danvers-probe.json ~/leads/in/danvers3.json ~/leads/in/danvers-later.json
 ```
-The names in `danvers-later.json` go in your status file. Agents write “unsure” when they just couldn't search. Take those out before you merge, or nobody ever looks again.
+If a few searches come back while you're still working, use them on the names in `danvers-later.json` with `one.md`, one search each. What's still left goes in your status file. Agents write “unsure” when they just couldn't search. Take those out before you merge, or nobody ever looks again.
 
 Then `python3 -I $S/merge.py ~/leads/in/danvers.json ~/leads/out/dan*.json`. It checks what they handed in. **Look at every line it flags.** Merge each file once. A name nobody could look up stays out of the file, so `greens.py` lists it again next time.
 
@@ -76,9 +76,9 @@ Run `listings.py` on that list too, then pile it the same way (prefix `danb`). N
 
 ## 6. Check it yourself
 ```
-node tools/site.mjs open && node $S/apply.mjs && python3 -I $S/plan.py && node $S/verify.js
+node tools/site.mjs open && node $S/apply.mjs && python3 -I $S/plan.py && node $S/verify.js && python3 -I $S/cross.py
 ```
-`verify.js` opens every website on the plan again and says where "what's wrong" may not be true anymore. Then open ten random names by hand: website, phone, proof that they're open. If two or more are wrong, that pile gets done again.
+`verify.js` opens every website on the plan again and says where "what's wrong" may not be true anymore. `cross.py` holds the plan against the Yellow Pages lists and shows every other phone number or website. Look at each one it prints. Then open ten random names by hand: website, phone, proof that they're open. If two or more are wrong, that pile gets done again.
 
 ## 7. The call plan
 Settings are in `work/leads/plan.json`: who calls which towns, how many a day, the first day, days off, and `done`, the IDs already called. One person per town, so nobody gets called twice. Names from a new town fill the days that are still open. The rest wait under "Next", grouped by kind.
