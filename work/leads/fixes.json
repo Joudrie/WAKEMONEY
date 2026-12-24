@@ -1990,8 +1990,8 @@
  {
   "id": "Lnn-30",
   "name": "New Angle Glass Co",
-  "open": "probably",
-  "why": "Birdeye and Regional Directory agree on phone and address; nothing dated 2026",
+  "open": "unsure",
+  "why": "We had them as probably open. Safelite, a chain, now lists its Lynn shop at their address.",
   "site": "down",
   "phone": "(781) 595-5752",
   "phone_ok": "listed",
@@ -2001,13 +2001,15 @@
   "page": "https://www.facebook.com/NewAngleGlass",
   "note": "Glass company, not a body shop: windshields, shower doors and other glass. Their web address still exists but shows a hosting error, with and without www.",
   "skip": "",
-  "wrong": "I looked you up and newangleglass.com shows an error page.",
-  "offer": "windshields, shower doors and a quote button",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
+   "https://www.safelite.com/stores/lynn-ma",
+   "https://reviews.birdeye.com/new-angle-glass-co-156037125938625",
+   "https://www.checkbook.org/ma/lynn/auto-glass-repair/new-angle-glass/lq5gb",
    "http://www.newangleglass.com",
    "http://newangleglass.com",
-   "https://reviews.birdeye.com/new-angle-glass-co-156037125938625",
    "https://www.regionaldirectory.us/ma/1287847.htm"
   ],
   "date": "2026-12-24",
@@ -2127,9 +2129,11 @@
   "offer": "tires, repairs, hours and a call button",
   "hours": "",
   "source": [
+   "https://www.loc8nearme.com/massachusetts/lynn/melos-tire-and-auto-service/4381492/",
+   "https://reviews.birdeye.com/melos-tire-and-auto-service-156070657905967",
+   "https://reviews.birdeye.com/d/tires/lynn-ma",
    "https://www.yellowpages.com/lynn-ma/mip/melos-tire-and-auto-service-532707828",
    "https://melostireandautoservice.localsearch.com/",
-   "https://reviews.birdeye.com/melos-tire-and-auto-service-156070657905967",
    "http://melostireandautoservice.localsearch.com"
   ],
   "date": "2026-12-24",
@@ -2283,6 +2287,7 @@
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/solutions-auto-repair-156065438126122",
+   "https://www.yellowpages.com/lynn-ma/mip/solutions-auto-repair-6570404",
    "https://www.superpages.com/lynn-ma/bpp/solutions-auto-repair-6570404",
    "https://solutionsautorepairma.localsearch.com/",
    "https://rdap.verisign.com/com/v1/domain/solutionsautorepairma.com"
@@ -2308,12 +2313,14 @@
   "offer": "photos of a day at the center",
   "hours": "",
   "source": [
+   "https://www.carelistings.com/assisted-living-homes/lynn-ma/LYNN-ZABOTA-ADULT-DAY-CARE/5acd020da71d8c15cf68c03c",
+   "https://itemlive.com/2017/04/24/zabota-adult-day-health-center-will-soon-be-expanding-services/",
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1801095476",
+   "https://lynnzabota.com",
    "https://lynnzabotaadultdaycareinc.localsearch.com/",
    "https://zabotacommunitycenterinc.localsearch.com/",
    "https://lynnzabota.com/",
-   "https://npifinder.com/1801095476/lynn-zabota-adult-day-care-inc",
-   "https://carelistings.com/assisted-living-homes/lynn-ma/LYNN-ZABOTA-ADULT-DAY-CARE/5acd020da71d8c15cf68c03c",
-   "https://itemlive.com/2017/04/24/zabota-adult-day-health-center-will-soon-be-expanding-services/"
+   "https://npifinder.com/1801095476/lynn-zabota-adult-day-care-inc"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -2337,11 +2344,11 @@
   "hours": "",
   "source": [
    "https://www.yellowpages.com/lynn-ma/mip/driscoll-freeman-associates-1785846",
+   "https://www.avvo.com/all-lawyers/massachusetts/lynn.html?page=2",
    "https://driscollfreemanassociates.localsearch.com/",
    "https://driscollfreeman.com/",
    "https://www.yellowpages.com/search?search_terms=driscoll+freeman&geo_location_terms=Lynn%2C+MA",
-   "http://driscollfreemanassociates.localsearch.com",
-   "https://www.avvo.com/all-lawyers/massachusetts/lynn.html?page=2"
+   "http://driscollfreemanassociates.localsearch.com"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -3011,7 +3018,7 @@
    "https://loopnet.ca/commercial-real-estate-brokers/profile/emma-dangelo/0cmqve1b"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lyn-258",
@@ -3038,7 +3045,7 @@
    "https://www.lawyer.com/jay-kimball.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lyn-365",
@@ -3112,7 +3119,7 @@
    "https://www.realtrends.com/team-profile/hixon-and-bevilacqua-home-group-massachusetts-coldwell-banker-realty/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lyn-443",
@@ -3138,7 +3145,7 @@
    "https://lawyers.law.cornell.edu/lawyer/paul-baker-1332338"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lyn-497",
@@ -3186,7 +3193,7 @@
    "https://www.npichecker.com/npi/1467661975/dental-care-north-inc"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lyn-646",
@@ -3257,7 +3264,7 @@
    "https://www.homes.com/real-estate-agents/angela-dirusso/c5ntcze"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lyn-758",
@@ -3283,7 +3290,7 @@
    "https://www.avvo.com/attorneys/01940-ma-william-griset-4473238.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lyn-773",
@@ -4664,6 +4671,7 @@
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/autos-bazaar-corp-167733328634894",
+   "https://www.loc8nearme.com/massachusetts/malden/autos-bazaar-corp/8430352/",
    "https://www.autosbazaar.com/",
    "https://reviews.birdeye.com/d/automotive/malden-ma"
   ],
@@ -4737,9 +4745,11 @@
   "offer": "a button for the free first consultation",
   "hours": "",
   "source": [
+   "https://trustanalytica.org/us/ma/malden/reviews/birenbaum-goldberg",
+   "https://lawyers.findlaw.com/profile/view/1090143_1",
+   "https://birengoldlaw.com/lander",
    "https://www.yellowpages.com/malden-ma/mip/birenbaum-goldberg-llp-497578042",
    "https://www.yellowpages.com/malden-ma/mip/goldberg-jeffrey-p-aty-542750140",
-   "https://birengoldlaw.com/lander",
    "https://birengoldlaw.com"
   ],
   "date": "2026-12-24",
@@ -4945,6 +4955,7 @@
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/cc-cruz-carpentry-corp-481309073",
+   "https://www.bbb.org/us/ma/malden/category/carpenter",
    "http://gosafeh20.com",
    "https://cruzcarpentry.com/"
   ],
@@ -5442,8 +5453,9 @@
   "hours": "",
   "source": [
    "https://reviews.birdeye.com/royal-battery-co-156037959052200",
-   "https://www.yellowpages.com/malden-ma/mip/royal-battery-co-8668822",
+   "https://www.loc8nearme.com/massachusetts/malden/royal-battery-co/5397435/",
    "http://carandtruckbatteriesma.com/",
+   "https://www.yellowpages.com/malden-ma/mip/royal-battery-co-8668822",
    "https://www.superpages.com/02148/automobile-parts-supplies"
   ],
   "date": "2026-12-24",
@@ -5571,8 +5583,8 @@
  {
   "id": "Mal-1328",
   "name": "Overlander",
-  "open": "probably",
-  "why": "Yellow Pages listing, claimed by the business, and its directory page agree on phone and address. Nothing dated.",
+  "open": "moved",
+  "why": "We had Overlander as probably open. It was sold in 2018, and our phone number is now listed for Boston Rover Repairs.",
   "site": "down",
   "phone": "(781) 397-2900",
   "phone_ok": "listed",
@@ -5582,10 +5594,13 @@
   "page": "",
   "note": "Fixes Land Rover, BMW, Audi, Mercedes and Volkswagen, since 2012. Listing hours: weekdays 7:30 to 5:30. Listing also shows (617) 269-4554. Exclusive Auto Design lists the same street address.",
   "skip": "",
-  "wrong": "The website listed for you, overlanderboston.com, doesn't open.",
-  "offer": "Land Rover repair, with a booking button",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
+   "https://www.mechanicadvisor.com/ma/malden/overlander",
+   "https://startpage.mapquest.com/us/massachusetts/boston-rover-repairs-421067560",
+   "https://patch.com/massachusetts/malden/overlander-auto-repair-services-opens-malden-0",
    "https://www.yellowpages.com/malden-ma/mip/overlander-496814908",
    "https://overlanderma.localsearch.com/",
    "https://rdap.verisign.com/com/v1/domain/overlanderboston.com",
@@ -7166,8 +7181,8 @@
  {
   "id": "Med-385",
   "name": "Le Grand Chic",
-  "open": "probably",
-  "why": "Own domain legrandchic.net registered March 2026; its page is up with the same phone as on record",
+  "open": "yes",
+  "why": "Their own web address, legrandchic.net, was registered March 21, 2026, and the page on it has their name, Medford and the same phone",
   "site": "uc",
   "phone": "(781) 395-9622",
   "phone_ok": "site",
@@ -8311,8 +8326,8 @@
  {
   "id": "Med-1182",
   "name": "Mystic Valley Travel",
-  "open": "probably",
-  "why": "Own site shows the same phone and address; newest date on it is October 2022",
+  "open": "yes",
+  "why": "Yelp reviews dated Nov 5, Nov 3 and Sept 25, 2026, shown on MapQuest with the same address and phone",
   "site": "old",
   "phone": "(781) 396-0710",
   "phone_ok": "site",
@@ -8326,6 +8341,7 @@
   "offer": "your upcoming tours and a call button",
   "hours": "Mon-Fri 9am-6pm",
   "source": [
+   "https://startpage.mapquest.com/us/massachusetts/mystic-valley-travel-210778",
    "https://mysticvalleytravel.com/",
    "https://mysticvalleytravel.com/about.html",
    "https://mysticvalleytravel.com/services.html",
@@ -10152,8 +10168,10 @@
   "hours": "",
   "source": [
    "https://www.yellowpages.com/medford-ma/mip/wild-buffalo-team-martial-arts-451809009",
-   "https://wildbuffaloteammartialarts.localsearch.com/",
+   "https://www.findmmagym.com/mmagym-massachusetts/wild-buffalo-team-medford/",
+   "https://insidemedford.com/2011/07/12/where-the-gridiron-meets-martial-arts",
    "http://www.wildbuffaloteam.com/",
+   "https://wildbuffaloteammartialarts.localsearch.com/",
    "https://rdap.verisign.com/com/v1/domain/wildbuffaloteam.com",
    "http://wildbuffaloteammartialarts.localsearch.com"
   ],
@@ -10259,7 +10277,7 @@
    "https://startpage.mapquest.com/us/massachusetts/annas-nails-spa-438262403"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-215",
@@ -10331,7 +10349,7 @@
    "https://www.lawcrossing.com/lawfirmprofile/K7MFq/Bell-and-Izzi-LLC/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-276",
@@ -10383,7 +10401,7 @@
    "https://www.doximity.com/pub/carlo-cecchetti-md"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-297",
@@ -10410,7 +10428,7 @@
    "https://newbizbot.ai/npi/provider/1912406091"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-333",
@@ -10437,7 +10455,7 @@
    "https://www.checkbook.org/ma/melrose/plumbers/hinchey-brothers-plumbing-and-heating/nbvf4"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-336",
@@ -10486,7 +10504,7 @@
    "https://www.avvo.com/attorneys/02176-ma-patrick-mcavoy-1343517.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-376",
@@ -10511,7 +10529,7 @@
    "https://www.career.com/job/teachable-moments-childhood-program/certified-preschool-teacher/j202604102302582156685"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-385",
@@ -10537,7 +10555,7 @@
    "https://trustanalytica.org/us/ma/melrose/reviews/melrose-family-chiropractic-sports-injury-centre"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-387",
@@ -10685,7 +10703,7 @@
    "https://www.yellowpages.com/melrose-ma/mip/auto-image-detailing-auto-492248956"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-464",
@@ -10711,7 +10729,7 @@
    "https://www.checkbook.org/ma/melrose/dog-groomers/a-better-companion/l161h"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-483",
@@ -10759,7 +10777,7 @@
    "https://lawyers.justia.com/lawyer/peter-andrew-belmonte-516703"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-527",
@@ -10810,7 +10828,7 @@
    "https://bbb.org/us/ma/melrose/category/landscape-contractors"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-605",
@@ -10838,7 +10856,7 @@
    "http://www.molar.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-620",
@@ -10914,7 +10932,7 @@
    "https://reviews.birdeye.com/dr-edward-fischer-md-155736233666678"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Mel-687",
@@ -16661,7 +16679,7 @@
    "http://www.mclaughlininsulation.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-170",
@@ -16685,7 +16703,7 @@
    "https://www.fresha.com/lvp/sola-salon-studios-general-way-reading-oowlEa"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-172",
@@ -16710,7 +16728,7 @@
    "https://reviews.birdeye.com/the-beauty-bar-169825232238457"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-274",
@@ -16762,7 +16780,7 @@
    "https://disabilityinfo.org/physicians/siegenberg-david"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-377",
@@ -16810,7 +16828,7 @@
    "https://ginaconnors.glossgenius.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-468",
@@ -16886,7 +16904,7 @@
    "https://www.yellowpages.com/reading-ma/family-law-attorneys"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-495",
@@ -16964,7 +16982,7 @@
    "https://www.yellowpages.com/reading-ma/latham-law-offices"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-562",
@@ -17015,7 +17033,7 @@
    "http://ideal-eyecare.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-587",
@@ -17038,7 +17056,7 @@
    "https://hairbymereditharsenault.glossgenius.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-590",
@@ -17112,7 +17130,7 @@
    "https://www.avvo.com/attorneys/01867-ma-joshua-garick-1931283.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-613",
@@ -17138,7 +17156,7 @@
    "https://wwwww.bbb.org/us/ma/reading/category/upholstery-fabric"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-642",
@@ -17190,7 +17208,7 @@
    "http://PatDeWolfe.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-670",
@@ -17341,7 +17359,7 @@
    "https://www.dematteofamilylaw.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Rea-914",
@@ -18447,7 +18465,7 @@
    "https://golfsimmap.com/venue/us/massachusetts/saugus/planet-x-mini-glow-golf"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-77",
@@ -18473,7 +18491,7 @@
    "http://bruhmstire.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-102",
@@ -18500,7 +18518,7 @@
    "https://playguitar.com/teachers/?p=15555"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-174",
@@ -18528,7 +18546,7 @@
    "http://bostonvisionworks.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-229",
@@ -18555,7 +18573,7 @@
    "http://www.indianrockstables.com/aboutus.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-286",
@@ -18581,7 +18599,7 @@
    "https://saugusdentalcenter.com/lander"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-354",
@@ -18606,7 +18624,7 @@
    "https://harolandscapeca.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-383",
@@ -18662,7 +18680,7 @@
    "https://www.superpages.com/lynn-ma/taxis"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-412",
@@ -18762,7 +18780,7 @@
    "http://apexremodeling.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-739",
@@ -18785,7 +18803,7 @@
    "https://www.facebook.com/people/Halcon-carpentry-Inc/61571827096230/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-744",
@@ -18810,7 +18828,7 @@
    "https://www.mass.gov/files/documents/2018/01/08/Licensed-Public-Insurance-Adjusters-Individuals.pdf"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-813",
@@ -18836,7 +18854,7 @@
    "https://www.mapquest.com/us/massachusetts/twiceasnice-photography-270489939"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-843",
@@ -18885,7 +18903,7 @@
    "https://data.somervillema.gov/api/v3/views/nneb-s3f7/export.csv?accessType=DOWNLOAD"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-857",
@@ -18934,7 +18952,7 @@
    "https://www.atly.com/location/NinaCelesteBeauty"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-867",
@@ -18960,7 +18978,7 @@
    "https://rdap.verisign.com/net/v1/domain/smarthomesrealty.net"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-907",
@@ -18984,7 +19002,7 @@
    "https://match.angi.com/rated.ADAMSconstruccin.94138521.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-926",
@@ -19010,7 +19028,7 @@
    "https://www.facebook.com/CasellaAutomotive"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-946",
@@ -19036,7 +19054,7 @@
    "https://superpages.com/saugus-ma/air-conditioning-contractors-systems"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-968",
@@ -19060,7 +19078,7 @@
    "https://reviews.birdeye.com/bare-by-tal-171698863326841"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-983",
@@ -19086,7 +19104,7 @@
    "https://lovejoynails.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-993",
@@ -19111,7 +19129,7 @@
    "https://www.zoominfo.com/c/aa-fire-protection/445695762"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-996",
@@ -19138,7 +19156,7 @@
    "https://www.bbb.org/us/ma/saugus/category/auto-repair"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-997",
@@ -19164,7 +19182,7 @@
    "https://www.checkbook.org/ma/saugus/car-washes/ratings"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-1022",
@@ -19285,7 +19303,7 @@
    "https://www.mkjccarpentry.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sau-1259",
@@ -19386,7 +19404,7 @@
    "https://www.shethhorsleyeyecenter.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sto-145",
@@ -19413,7 +19431,7 @@
    "https://globodental.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sto-165",
@@ -19540,7 +19558,7 @@
    "https://doximity.com/pub/robert-commito-md-0b5fa862"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sto-232",
@@ -19569,7 +19587,7 @@
    "https://www.imaroofing.net"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sto-375",
@@ -19594,7 +19612,7 @@
    "https://npifinder.com/1457532194/f-khajavi-md-facp-inc"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sto-413",
@@ -19618,7 +19636,7 @@
    "https://weddingwire.com/biz/studio-deux/bd6b5e936dfb90f7.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sto-488",
@@ -19669,7 +19687,7 @@
    "https://adamskitchens.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sto-558",
@@ -19720,7 +19738,7 @@
    "https://local.newpatientsinc.com/dental/rongjang-wu-dmd-stoneham-ma"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sto-612",
@@ -19795,7 +19813,7 @@
    "https://www.pr.com/press-release/210399"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sto-651",
@@ -19938,7 +19956,7 @@
    "https://www.loc8nearme.com/massachusetts/stoneham/walt-curran-automotive/5358259/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sto-821",
@@ -20011,7 +20029,7 @@
    "https://www.agingcare.com/local/care-connect-services-inc-of-stoneham-ma-stoneham-in-home-care-ma"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sto-861",
@@ -20059,7 +20077,7 @@
    "https://www.buildzoom.com/contractor/austin-service-sales-co"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Sto-1141",
@@ -20155,7 +20173,7 @@
    "https://www.checkbook.org/ma/wakefield/auto-repair-shops/foundry-street-garage/syo0r"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-6",
@@ -20207,7 +20225,7 @@
    "https://caffeitaliarestaurant.com/wakefield/menu.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-10",
@@ -20232,7 +20250,7 @@
    "https://www.wakefieldroastbeefandseafood.com/lander"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-11",
@@ -20256,7 +20274,7 @@
    "http://catchthefunk.com/contact_info.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-12",
@@ -20306,7 +20324,7 @@
    "https://www.taylormoving.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-15",
@@ -20406,7 +20424,7 @@
    "https://www.automatedstereos.com/Contact.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-21",
@@ -20432,7 +20450,7 @@
    "https://www.facebook.com/people/New-beginnings-laser-tattoo-removal/100057496597628/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-22",
@@ -20532,7 +20550,7 @@
    "https://www.mapquest.com/us/massachusetts/wakefield-bowladrome-115849"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-31",
@@ -20607,7 +20625,7 @@
    "https://www.stylishten.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-36",
@@ -20632,7 +20650,7 @@
    "https://www.instagram.com/christinagange/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-37",
@@ -20659,7 +20677,7 @@
    "https://howestowingservice.localsearch.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-39",
@@ -20686,7 +20704,7 @@
    "https://www.superpages.com/wakefield-ma/beauty-salons"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-40",
@@ -20711,7 +20729,7 @@
    "https://www.fresha.com/lp/en/bt/spas/in/us-boston/wakefield"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-42",
@@ -20736,7 +20754,7 @@
    "https://www.fresha.com/lp/en/tt/men%27s-haircuts/in/us-boston/wakefield"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-52",
@@ -20761,7 +20779,7 @@
    "https://www.fresha.com/lp/en/tt/men%27s-haircuts/in/us-boston/wakefield"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-60",
@@ -20788,7 +20806,7 @@
    "https://www.yellowpages.com/wakefield-ma/architects"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-63",
@@ -20814,7 +20832,7 @@
    "https://www.martindale.com/general-practice-lawyers/wakefield/massachusetts/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-69",
@@ -20840,7 +20858,7 @@
    "https://bbb.org/us/ma/wakefield/category/insurance-agent"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-84",
@@ -20865,7 +20883,7 @@
    "https://www.visitingnewengland.com/freds-franks-wakefield.html"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-90",
@@ -20966,7 +20984,7 @@
    "https://www.fresha.com/lp/en/bt/nail-salons/in/us-boston/wakefield"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-114",
@@ -20994,7 +21012,7 @@
    "https://www.yellowpages.com/stoneham-ma/barbers"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-123",
@@ -21021,7 +21039,7 @@
    "http://gigliottiautobody.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-125",
@@ -21073,7 +21091,7 @@
    "https://www.yellowpages.com/search?geo_location_terms=Wakefield%2C+MA&search_terms=health+home+care+training+center"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-131",
@@ -21101,7 +21119,7 @@
    "https://www.atly.com/location/SkinGlowEsthetics1"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-136",
@@ -21126,7 +21144,7 @@
    "https://www.loc8nearme.com/massachusetts/wakefield/pet-facilities/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-140",
@@ -21149,7 +21167,7 @@
    "https://angelasbeautylounge.glossgenius.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-149",
@@ -21199,7 +21217,7 @@
    "https://www.loc8nearme.com/massachusetts/wakefield/pet-facilities/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-156",
@@ -21227,7 +21245,7 @@
    "https://www.superpages.com/wakefield-ma/auto-body-shops"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-159",
@@ -21252,7 +21270,7 @@
    "https://mysite.vagaro.com/laurashairdreams"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-164",
@@ -21300,7 +21318,7 @@
    "https://www.atly.com/location/IzumiYukiMassageTherapy"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-170",
@@ -21375,7 +21393,7 @@
    "https://www.yellowpages.com/stoneham-ma/barbers"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-182",
@@ -21404,7 +21422,7 @@
    "https://startpage.mapquest.com/us/massachusetts/pl-automotive-collision-experts-116380"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-183",
@@ -21433,7 +21451,7 @@
    "https://www.superpages.com/wakefield-ma/auto-body-shops"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-184",
@@ -21485,7 +21503,7 @@
    "https://www.superpages.com/wakefield-ma/auto-repair-service"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-186",
@@ -21510,7 +21528,7 @@
    "https://startpage.mapquest.com/us/massachusetts/woodmaster-tree-service-290961378"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-187",
@@ -21534,7 +21552,7 @@
    "https://www.fresha.com/lp/en/tt/men%27s-haircuts/in/us-boston/wakefield"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-198",
@@ -21630,7 +21648,7 @@
    "https://www.yellowpages.com/search?search_terms=am+detail&geo_location_terms=Wakefield%2C+MA"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-281",
@@ -21654,7 +21672,7 @@
    "https://www.instagram.com/glowtheory.eg/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-308",
@@ -21728,7 +21746,7 @@
    "https://startpage.mapquest.com/us/massachusetts/johns-foreign-car-service-115599"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-328",
@@ -21978,7 +21996,7 @@
    "https://checkbook.org/ma/wakefield/pet-sitters/the-cat-s-pajamas-inn/48b6e"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-354",
@@ -22005,7 +22023,7 @@
    "https://www.yellowpages.com/stoneham-ma/barbers"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-358",
@@ -22101,7 +22119,7 @@
    "https://www.fresha.com/lvp/felinos-barbershop-main-street-wakefield-LkZKAP"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-380",
@@ -22127,7 +22145,7 @@
    "http://www.tinasnailsandspa.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-422",
@@ -22151,7 +22169,7 @@
    "https://www.mass.gov/doc/licensed-private-lead-inspector-list/download"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-425",
@@ -22203,7 +22221,7 @@
    "https://www.yellowpages.com/search?geo_location_terms=Wakefield%2C+MA&search_terms=eurosport+performance"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-441",
@@ -22249,7 +22267,7 @@
    "https://www.houzz.com/professionals/paint-and-wall-covering-dealers/davis-painting-company-pfvwus-pf~25619703"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-474",
@@ -22324,7 +22342,7 @@
    "https://prod.bbb.org/us/ma/wakefield/profile/event-planner/camelot-special-event-0021-31178"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-603",
@@ -22372,7 +22390,7 @@
    "https://bbb.org/us/ma/wakefield/category/mason-contractors"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-856",
@@ -22472,7 +22490,7 @@
    "http://www.gregsprinting.com/specials.php"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-988",
@@ -22572,7 +22590,7 @@
    "https://www.superpages.com/wakefield-ma/nail-salons"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-1480",
@@ -22597,7 +22615,7 @@
    "https://www.superpages.com/wakefield-ma/nail-salons"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-1493",
@@ -22648,7 +22666,7 @@
    "http://www.theclassichairdesign.biz/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-1503",
@@ -22675,7 +22693,7 @@
    "https://lovelynails472632490.localsearch.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-1504",
@@ -22702,7 +22720,7 @@
    "https://www.leonesbarbershop.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wak-1775",
@@ -22929,7 +22947,7 @@
    "https://reviews.birdeye.com/d/body-shops/woburn-ma/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-259",
@@ -23027,7 +23045,7 @@
    "https://www.checkbook.org/ma/woburn/auto-glass-repair/woburn-glass/3b331"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-356",
@@ -23054,7 +23072,7 @@
    "https://bbb.org/us/ma/woburn/category/nail-salon"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-440",
@@ -23105,7 +23123,7 @@
    "https://phoenix.aws.mapquest.com/us/massachusetts/callahans-auto-service-91154"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-480",
@@ -23279,7 +23297,7 @@
    "https://reviews.birdeye.com/d/health-medical/woburn-ma"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-713",
@@ -23525,7 +23543,7 @@
    "https://www.lawtonandlawton.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-888",
@@ -23552,7 +23570,7 @@
    "https://agapedentist.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-900",
@@ -23796,7 +23814,7 @@
    "https://lawyers.justia.com/lawyer/christopher-deagazio-1334609"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1050",
@@ -23968,7 +23986,7 @@
    "https://reviews.birdeye.com/adams-animal-clinic-155778604913726"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1329",
@@ -24094,7 +24112,7 @@
    "https://www.checkbook.org/ma/woburn/massage-therapists/zen-muscular-therapy/t53hd"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1403",
@@ -24143,7 +24161,7 @@
    "https://astro-search.pages.dev/nursing-homes/tidd-home-inc-38839"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1414",
@@ -24241,7 +24259,7 @@
    "http://www.nettstringsco.com"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1490",
@@ -24292,7 +24310,7 @@
    "https://lawyers.oyez.org/lawyer/lillian-j-larosa-1499577"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1537",
@@ -24319,7 +24337,7 @@
    "https://angi.com/companylist/us/ma/woburn/john-novello-electrician-reviews-1.htm"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1566",
@@ -24421,7 +24439,7 @@
    "https://www.mapquest.com/us/massachusetts/a-pets-choice-42955243"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1592",
@@ -24447,7 +24465,7 @@
    "https://data.somervillema.gov/api/v3/views/nneb-s3f7/export.csv?accessType=DOWNLOAD"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1595",
@@ -24472,7 +24490,7 @@
    "https://www.echovita.com/us/obituaries/ma/woburn/paul-haley-20885190"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1618",
@@ -24595,7 +24613,7 @@
    "https://reviews.birdeye.com/doughty-sons-inc-166844127615067"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1722",
@@ -24767,7 +24785,7 @@
    "https://naicslist.com/company-profile/georges-auto-body-of-woburn-inc-woburn-ma-01801"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1808",
@@ -24816,7 +24834,7 @@
    "https://www.bbb.org/us/ma/woburn/profile/general-contractor/north-shore-residential-development-inc-0021-73850"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-1848",
@@ -24966,7 +24984,7 @@
    "https://govconinabox.com/explore/contractors/profile/chiller-technology-inc-njf9jf"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-2015",
@@ -25336,7 +25354,7 @@
    "https://www.zoominfo.com/c/just-dancin/478996384"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-2397",
@@ -25385,7 +25403,7 @@
    "https://bbb.org/us/ma/woburn/category/printing-broker"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-2433",
@@ -26167,7 +26185,7 @@
    "https://bbb.org/us/ma/woburn/category/driving-lessons"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-4058",
@@ -26291,7 +26309,7 @@
    "https://protradesacademy.com/"
   ],
   "date": "2026-12-24",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wob-4123",
