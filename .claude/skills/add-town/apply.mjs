@@ -1,0 +1,37 @@
+// Puts what's in work/leads/ into private/: the new towns, then everything the one by one lookups found. Then scores it all again.
+//   node tools/site.mjs open && node .claude/skills/add-town/apply.mjs && python3 tools/sheet.py && node tools/site.mjs build
+// Safe to run again. work/leads/towns.json has the new towns, work/leads/<town>/town.json their businesses, work/leads/fixes.json the lookups.
+import { readFileSync as rd, writeFileSync as wr, existsSync as has } from 'node:fs';
+import { join } from 'node:path';
+import { execFileSync as run } from 'node:child_process';
+const R = join(import.meta.dirname, '..', '..', '..'), P = f => join(R, 'private', f), W = f => join(R, 'work', 'leads', f), J = f => JSON.parse(rd(f, 'utf8')), put = (f, x) => wr(P(f), JSON.stringify(x, null, 1)), cols = (...a) => run('node', [join(R, 'tools', 'columns.mjs'), ...a], { stdio: ['ignore', 'pipe', 'inherit'] });
+const code = t => t.replace(/ /g, '').slice(0, 3);
+
+// 1. New towns go on the end, so nobody's ID changes.
+for (const t of has(W('towns.json')) ? J(W('towns.json')) : []) {
+  const f = W(t.dir + '/town.json'); if (!has(f)) { console.log(t.n, 'has no town.json yet, skipped'); continue; }
+  const T = J(P('towns.json')), i = T.findIndex(x => x.n == t.n), row = { n: t.n, busy: t.busy, ...(t.park ? { park: t.park } : {}) };
+  if (i < 0) T.push(row); else T[i] = row; wr(P('towns.json'), JSON.stringify(T, null, 1));
+  if (new Set(T.map(x => code(x.n))).size < T.length) throw new Error(t.n + ' starts with the same three letters as another town, so their IDs would clash. Fix CODE in tools/sheet.py first.');
+  if (i < 0) cols('add', f); // a town that's already in keeps its rows
+}
+
+// 2. The lookups.
+const A = J(P('all.json')), F = J(P('facts.json')), T = J(P('towns.json')), C = J(P('calls.json')), X = has(W('fixes.json')) ? J(W('fixes.json')) : [];
+const id = new Map(), n = T.map(() => 0); A.forEach((a, i) => { const t = a.tn || 0; id.set(`${code(T[t].n)}-${++n[t]}`, i); });
+const card = new Map(C.days.flatMap(d => d.l.map(b => [b.i, b]))), look = [], gone = new Set(); let done = 0;
+const day = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+for (const x of X) {
+  const i = id.get(x.id); if (i === undefined) { console.log('No business has the ID', x.id); continue; } if (x.name && x.name != A[i].n) throw new Error(`${x.id} is ${A[i].n} here but ${x.name} in fixes.json. The list moved, so nothing was changed.`);
+  const a = A[i], b = card.get(i), skip = x.skip || '';
+  if (b) { // It has a card in Leads. The card's own words win there, so only drop a card when there is no front page behind it.
+    const bad = ['no', 'moved'].includes(x.open) || x.site == 'fine' || skip; if (bad && !b.fp) gone.add(i); else { if (bad) look.push(`${b.n}: ${x.note}`); if (x.phone && x.phone_ok != 'no' && x.phone.replace(/\D/g, '') != (b.p || '').replace(/\D/g, '')) look.push(`${b.n}: we have ${b.p || 'no phone'}, the lookup says ${x.phone}`); if (!bad) continue; }
+  }
+  a.vo = x.open; a.k = x.open == 'no' ? 'Yes, closed' : x.open == 'moved' ? 'Yes, moved' : `Yes, looked up ${day(x.date)}`; a.p = x.phone_ok == 'no' && !x.phone ? a.p : x.phone; a.ph = { site: 0, listed: 1, no: 2 }[x.phone_ok] ?? 2; a.q = x.site; if (x.website || ['none', 'page'].includes(x.site)) a.u = x.website || '';
+  if (x.site == 'fine') a.c = 'RED'; else if (a.c == 'RED' && !skip) a.c = 'GREEN';
+  a.w = [x.note, x.stars && !/stars/i.test(x.note) ? x.stars.replace(/^(\d(?:\.\d)?) \((\d+)\)$/, (m, s, c) => `${(+s).toFixed(1)} stars, ${c} reviews.`) : ''].filter(Boolean).join(' ') + (/^chain/.test(skip) ? '; chain' : /^part of/.test(skip) ? '; part of a larger company' : /^(not a business|sells only)/.test(skip) ? '; not a website buyer' : '');
+  if (/^same as/.test(skip)) F[i].d = 1; if (x.page) F[i].s = x.page; done++;
+}
+for (const d of C.days) d.l = d.l.filter(b => !gone.has(b.i));
+put('all.json', A); put('calls.json', C); wr(P('facts.json'), JSON.stringify(F)); console.log(String(cols()).trim());
+console.log(done, 'businesses updated from', X.length, 'lookups.', gone.size, 'cards without a front page taken out of Leads.'); if (look.length) console.log('These have a front page, so look at their card by hand:\n  ' + look.join('\n  '));
