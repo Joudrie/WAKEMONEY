@@ -16,13 +16,13 @@ Branch: `claude/chat-8-team-site`. Started December 24, 2026.
 - **How to put it online and go back:** `work/team-site/PUT-ONLINE.md`. Practiced in a copy.
 
 ## Tested
-`node tools/team/site.test.js <built> <old docs>`: 496 checks, 0 bad. Marks made on today's site show up on the new one, and go back again. Every page and guide opens on a small phone. Home shows in 0.4 seconds on a slow signal, everything works after 1.9.
+`node tools/team/site.test.js <built> <old docs>`: 498 checks, 0 bad. Marks made on today's site show up on the new one, and go back again. Every page and guide opens on a small phone. Home shows in 0.4 seconds on a slow signal, everything works after 1.9.
 A fresh reader who knew nothing got to a first call in 3 to 4 minutes. They found 9 problems. 7 are fixed. One was chat 4's agreement form, fixed in their new app. One was that nothing says what a caller gets paid, and that stays off on purpose.
 
 ## Left
-1. Tell the command chat when the full rehearsal passes (`work/team-site/PUT-ONLINE.md`, run from a fresh copy)
-2. Sean's changes
-3. One more fresh reader for Close it, now that chat 4's agreement is in
+- **`9689e5d` is the final build.** The whole list in `PUT-ONLINE.md` ran start to finish in a separate copy: 498 site checks and 8 list checks, 0 bad. The command chat puts it online after Sean says yes
+- Sean's changes
+- One more fresh reader for Close it
 
 ## The lists
 - `gather.mjs` cleans every town by chat 6's rules before anything is public. The command chat has the details.
