@@ -1,7 +1,7 @@
 # Put the new team site online
 For the command chat, after Sean says yes. About 15 minutes. Chat 8 changed nothing in `docs/`.
 
-**Don't merge chat 2's or chat 6's branch.** Both carry chat 6's old lists in their history, with addresses that are often somebody's home. Step 1 copies the files that are safe. Step 2 reads the lists from a temporary folder, cleans them, and only then puts them on the site.
+**Copy from chats 2 and 6, don't merge them.** Step 1 does it right. Step 2 cleans the lists before they go on the site.
 
 ## 1. Bring everybody's work in
 On the branch the site is served from. Chats 4, 9 and 8 get merged. Chats 2 and 6 get copied.
@@ -29,7 +29,7 @@ cp work/after/files/*.pdf private/files/
 cp work/after/lists/prices.json private/prices.json
 cp work/after/app/app.css work/after/app/app.js work/after/app/maker.js private/app/
 node work/after/lists/one-price.mjs private
-# chats 2 and 6: every town and lookup, from a temporary folder. Takes out home addresses, personal emails and what's about pay
+# chats 2 and 6: every town and lookup, from a temporary folder. Cleaned on the way in
 SRC=$(mktemp -d)
 git archive origin/claude/sleepy-dijkstra-w91v8v work/leads .claude/skills/add-town | tar x -C "$SRC"
 git archive origin/claude/chat-6-north-shore work/towns | tar x -C "$SRC"

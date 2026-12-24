@@ -6,20 +6,27 @@ Branch: `claude/chat-8-team-site`. Started December 24, 2026.
 - `node tools/team/build.mjs [out] [private]` builds it. It sits on chat 4's app: the cards, board, script maker, agreement and receipt are theirs. `engine.mjs` hooks them up and stops if their code moved.
 - **Start here:** Book it or Close it, name and number, one town, what to say, what to do on a yes. Then cards for only that town. **Interested** writes the text to Sean and the one to the owner, and puts it on the board.
 - 19 guides, one step at a time. Five pictures to text or remember. The map. Search over everything. Move to a new phone. Dark switch.
-- 26 towns tested: our 7, chat 2's 3 and chat 6's 16. `node tools/team/gather.mjs` puts them in with every lookup. A town loads when it's opened.
-- **Ready to call** is its own number, with a ✓ in the lists: somebody looked them up, they're open, no good website, and the phone checked out. Same rule as chat 6's table. Callers get those first, and a warning on the rest.
+- **All 30 lists:** our 7, chat 2's 3 and chat 6's 20. `gather.mjs` puts them in with every lookup. Places and ready to call match chat 6's table exactly.
+- **The call plan by date.** Before January 5 it shows day 1, on a day off the next call day. It's read from `work/leads/call-plan.json`.
+- Chat 4's new app is in: the new agreement, and the board with one town each. Sharing is off.
+- A town loads when it's opened.
+- **Ready to call** is its own number, with a ★ in the lists: somebody looked them up, they're open, no good website, and the phone checked out. Same rule as chat 6's table. Callers get those first, and a warning on the rest.
 - **Nothing about pay.** The build stops if a page brings it up. The helper agreement stays off the site.
 - The binder shows up under Papers by itself once chat 9's files are in `docs/binder/`.
 - **How to put it online and go back:** `work/team-site/PUT-ONLINE.md`. Practiced in a copy.
 
 ## Tested
-`node tools/team/site.test.js <built> <old docs>`: 264 checks, 0 bad. Marks made on today's site show up on the new one, and go back again. Every page and guide opens on a small phone. Home shows in 0.4 seconds on a slow signal, everything works after 1.9.
-A fresh reader who knew nothing got to a first call in 3 to 4 minutes. They found 9 problems. 7 are fixed. One is chat 4's: the agreement form has the old plans and prices. One was that nothing says what a caller gets paid, and that stays off on purpose.
+`node tools/team/site.test.js <built> <old docs>`: 496 checks, 0 bad. Marks made on today's site show up on the new one, and go back again. Every page and guide opens on a small phone. Home shows in 0.4 seconds on a slow signal, everything works after 1.9.
+A fresh reader who knew nothing got to a first call in 3 to 4 minutes. They found 9 problems. 7 are fixed. One was chat 4's agreement form, fixed in their new app. One was that nothing says what a caller gets paid, and that stays off on purpose.
 
 ## Left
-1. **Wait for chat 4's new app** (the board for more people, the new agreement). Then build, run the tests, look at the board and the agreement again
-2. After that, one more fresh reader for Close it
-3. Sean's changes
+1. Tell the command chat when the full rehearsal passes (`work/team-site/PUT-ONLINE.md`, run from a fresh copy)
+2. Sean's changes
+3. One more fresh reader for Close it, now that chat 4's agreement is in
+
+## The lists
+- `gather.mjs` cleans every town by chat 6's rules before anything is public. The command chat has the details.
+- Copy files from chats 2 and 6, never merge them.
 
 ## Not checked
 - A real iPhone or Android: the text buttons, sharing a picture, two fingers on the map
