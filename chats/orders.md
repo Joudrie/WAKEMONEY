@@ -2,6 +2,36 @@
 Newest first. Sean decided these in the command chat.
 
 ## Dec 24, 2026
+**One way to say the price (chats 1, 4, 7 and 8).** Same numbers Sean approved, so nobody sees $800 and $700 for the same thing:
+1. **Website and photos, $800.** Say this one first.
+2. **Just the website, $700.** If $800 is too much, take the photos off. That's a real reason for the lower price.
+3. **The works, $950.** Website, photos, animation, the year-round plan and the post plan.
+More than one location starts at $1,000. Packages are for one location. No photos of ours when it's too far to drive: they send theirs.
+Never write "first month free" about a plan. Say "it starts 30 days after your site goes live".
+
+**A new person can start in 5 minutes (chats 8, 4 and 7).** Sean wants to grow past Massachusetts to all of New England, with friends of friends calling for commission. Somebody new opens the team site and within 5 minutes knows what we do, who to call, what to say and what happens next. They make real calls that same day without being confused.
+
+**Two jobs, and the site asks which one you're doing:**
+1. **Book it.** Call, get them interested, set up a call with Sean (later Cam too). Nothing else to learn.
+2. **Close it.** For somebody ambitious when Sean is busy: the whole sale, step by step. Questions, price, quote, agreement, first half paid, hand it to Sean to build.
+
+**Chat 8, on the team site:**
+- **A "Start here" button** on top until they've done it. Five short screens: what we do, what the owner gets, who to call, what to say, what to do when they say yes. Then "Make your first call".
+- They type their name once and every script uses it.
+- **One caller, one town,** so nobody calls the same place twice. They only see their town until they ask for more.
+- **An "Interested" button** on every business. It writes a text to Sean's work number with the business, the owner's name, the phone and the day and time they agreed on. The caller just taps send.
+- **Pictures that explain:** what's in a website, how it goes from call to live, what each plan covers, what to say at each price. Easy to remember and easy to text to an owner. No animations on the team site.
+- Test it with a fresh reader who knows nothing: 5 minutes, then a pretend call.
+
+**Chat 4, the words:**
+- The call, in Sean's words: "Hey, I saw you guys don't have a website. I design websites. I'd love to work with you, and we can work with your budget. Can I send you a link to our work?" Then answer questions, then set up the call with Sean. Say only what our list knows is true: no website, or the site is down. Say your own name and that you work with Sean.
+- The Close it walk-through: every price, how to give a quote, what to say when it's too much, how to send the agreement, how to take the first half.
+- **The agreement counts once Sean signs it.** A caller fills it in and sends it, the owner signs, Sean signs last.
+- **The lowest price never goes on the team site,** because anybody can open it, owners too. The site says "can't do that? text Sean, we almost never say no". People who close get the lowest price from Sean, privately.
+- A one-page agreement for helpers with the pay left blank until Sean decides.
+
+**Chat 7:** callers text owners two links, our work and common questions. Give common questions its own link.
+
 **Front pages in the new styles (chats 3 and 5).** Sean said yes: redo the front pages in Chat 5's styles, with everything already on the list for each business. When all 80 are done and the command chat has checked them, they go online.
 1. Use Chat 5's styles and Chat 1's engine and `site.json`, not a layout of our own. Then the sample an owner sees is already the start of the real website.
 2. Pick the style that fits each business, and use all five. Two barbershops in a row shouldn't look the same.
