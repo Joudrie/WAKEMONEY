@@ -33,7 +33,7 @@
  "do": ["is-it-ready", "open-right-now", "services", "before-after", "reviews", "directions"],
  "actions": {
   "quote": { "label": "Fix my shoes", "short": "Ask", "icon": "camera" },
-  "services": { "label": "What we fix" },
+  "services": { "label": "Repairs" },
   "is-it-ready": { "label": "Is it ready?", "icon": "bell", "soon": "People will get a text when it’s done, so nobody walks over for nothing." },
   "open-right-now": { "label": "Open right now?", "icon": "clock", "soon": "It will show if you’re in. Out on business? You flip it from your phone." },
   "before-after": { "label": "Before & after", "icon": "footprints", "soon": "Photos of the shoes you saved will go here." },
@@ -59,7 +59,7 @@
   ]
  },
  "pages": [
-  { "id": "services", "nav": "What we fix", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Don’t throw it out yet" }]] },
+  { "id": "services", "nav": "Repairs", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Don’t throw it out yet" }]] },
   { "id": "quote", "nav": "Ask", "head": ["What’s broken?"], "parts": [["quote", {}]] },
   { "id": "about", "nav": "About", "head": ["About the shop"], "parts": [["about", {}]] },
   { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]] }

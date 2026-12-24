@@ -26,7 +26,7 @@
  "do": ["faq", "which-test", "price-it", "my-report", "where-we-work", "reviews"],
  "actions": {
   "book": { "label": "Book a test", "short": "Book" },
-  "faq": { "label": "Kids under 6?", "icon": "baby" },
+  "faq": { "label": "Kids under 6?", "icon": "baby" },
   "which-test": { "label": "Which test?", "icon": "circle-help", "soon": "Buying, renting or fixing up. It will point people to the right one." },
   "price-it": { "label": "Get a price", "icon": "tag", "soon": "People will say how many rooms, and you send a price." },
   "my-report": { "label": "My report", "icon": "file-text", "soon": "People will open their results here, any time." },

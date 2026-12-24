@@ -20,3 +20,5 @@ Checked Dec 24, 2026.
 | Doucet Remodeling | Stoneham | Nothing dated 2026, newest permit is 2022. Call first (Sto-628) | |
 | Law Office of William F. Crowley | Reading | No proof from 2026, no logo or photo anywhere (Rea-473) | |
 | Bello Corpo Med Spa | Woburn | Open, and the website seems alive after all: bellocorpomedspa.com. If it looks bad on a phone, this one comes back | Our list says broken (Wob-64) |
+| All That Jazz Grooming | Stoneham | Nothing dated after November 2023, and a good website covers the same place (The Dirty Doodle) | (Sto-612) |
+| A Pet’s Choice | Woburn | No sign of life since October 2025. Call first | (Wob-1571) |

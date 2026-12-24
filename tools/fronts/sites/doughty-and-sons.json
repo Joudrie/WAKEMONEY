@@ -29,7 +29,7 @@
   "say": "Plumbing, heating, cooling and remodeling in Woburn. A second generation of master plumbers, since 1980.",
   "parts": [
    "do",
-   ["photos", { "head": ["Our work"], "max": 5 }],
+   ["photos", { "head": ["Our work"], "only": ["boiler", "copper", "silver", "room", "tank"] }],
    ["list", { "head": ["What we do"] }],
    ["about", { "head": ["Who shows up at your door"] }],
    ["faq", { "head": ["Good to know"] }],
@@ -88,6 +88,7 @@
   { "file": "copper", "alt": "Rows of copper pipe with red pumps on a plywood wall" },
   { "file": "silver", "alt": "A silver boiler with a row of red controls behind it" },
   { "file": "room", "alt": "A finished boiler room: a tall steel water tank, copper pipes and a wall boiler" },
+  { "file": "tank", "alt": "A tall steel water tank next to neat rows of copper pipe" },
   { "file": "truck", "alt": "The white Doughty & Sons truck" }
  ],
  "about": {

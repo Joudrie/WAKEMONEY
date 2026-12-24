@@ -51,7 +51,7 @@
    "items": [
     { "name": "The ball", "note": "It’s small and fits in your hand, so kids can throw it too" },
     { "name": "Your turn", "note": "You get three balls to knock down all ten pins" },
-    { "name": "The wood", "note": "Pins that fall stay where they are. Use them" },
+    { "name": "The wood", "note": "Pins that fall stay put. Use them" },
     { "name": "The score", "note": "You keep it by hand, with paper and pencil" }
    ]
   }
@@ -61,7 +61,7 @@
    "Wakefield Bowladrome is a candlepin alley at 92 Water St in Wakefield, and it’s been here since the 1950s.",
    "We’re open Friday to Sunday. Bring cash."
   ],
-  "photo": "logo"
+  "photo": "sign"
  },
  "pages": [
   { "id": "services", "nav": "How to play", "head": ["How to play"], "parts": [["list", {}], ["note", { "line": "Got a birthday coming up?" }]] },

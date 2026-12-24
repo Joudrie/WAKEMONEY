@@ -92,5 +92,42 @@
    "Party of 200: Company events, backyard barbecues and Sunday brunch."
   ],
   "src": "The logo, photos and services came from your own website, just to show you how it could look."
- }
+ },
+ "pages": [
+  {
+   "id": "menu",
+   "nav": "Menu",
+   "head": ["What we make"],
+   "parts": [
+    ["list", { "say": "Before placing your order, please inform your server if a person in your party has a food allergy." }],
+    ["note", { "line": "What’s the occasion?" }]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": ["Our food"],
+   "parts": [
+    ["photos", { "head": [] }],
+    ["note", { "line": "What’s the occasion?" }]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Dates",
+   "head": ["What’s the", "occasion?"],
+   "say": "Tell us the day, the place and how many people.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": ["Small dinners,", "big parties"],
+   "parts": [
+    ["about", { "head": [] }]
+   ]
+  }
+ ]
 }

@@ -20,7 +20,7 @@
    "do",
    ["list", { "head": ["What it costs"], "only": ["Tables, chairs & glasses"], "more": "The whole price list" }],
    ["about", { "head": ["For 2 or 50,000"], "photo": "ramp" }],
-   ["hours", { "head": ["Find us"], "photo": 0 }],
+   ["hours", { "head": ["Find us"], "photo": "drape" }],
    ["note", { "line": "Planning a party?" }]
   ]
  },
@@ -69,7 +69,8 @@
   { "file": "gym", "alt": "A gym dressed up with blue and white drape, round tables and wood chairs" },
   { "file": "floor", "alt": "A big wood dance floor shining under the lights" },
   { "file": "glass", "alt": "Wine, champagne and martini glasses on a blue tablecloth" },
-  { "file": "ramp", "alt": "A black stage with a wheelchair ramp and railings" }
+  { "file": "ramp", "alt": "A black stage with a wheelchair ramp and railings" },
+  { "file": "drape", "alt": "Blue and white drape across a gym ceiling", "hide": 1 }
  ],
  "book": { "url": "https://www.camelotspecialevents.com/ai/Quick%20Quote.htm" },
  "about": {
@@ -83,7 +84,7 @@
   { "id": "services", "nav": "Prices", "head": ["What it costs"], "parts": [["list", {}], ["note", { "line": "Planning a party?" }]] },
   { "id": "photos", "nav": "Photos", "head": ["All set up"], "parts": [["photos", {}], ["note", { "line": "Planning a party?" }]] },
   { "id": "about", "nav": "About", "head": ["For 2 or 50,000"], "parts": [["about", {}]] },
-  { "id": "contact", "nav": "Contact", "head": ["Find us"], "parts": [["hours", {}]] }
+  { "id": "contact", "nav": "Contact", "head": ["Find us"], "parts": [["hours", { "photo": "drape" }]] }
  ],
  "notes": {
   "beats": [

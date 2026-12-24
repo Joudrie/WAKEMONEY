@@ -54,7 +54,7 @@
  "photos": [
   { "file": "room", "alt": "The whole Planet X course glowing under black light, with painted space walls and neon lanes" },
   { "file": "sun", "alt": "A painted solar system glowing over the course" },
-  { "file": "desert", "alt": "An astronaut swinging a golf club, painted on a glowing wall" },
+  { "file": "desert", "alt": "An astronaut swinging a golf club, painted on a glowing wall", "focus": "100% 60%" },
   { "file": "cave", "alt": "A yellow slot machine hole, a purple car and an astronaut painted on the wall" },
   { "file": "putters", "alt": "Putters on the rack, next to an orange lane" },
   { "file": "bowl", "alt": "A giant golf ball full of neon balls on the front desk" }

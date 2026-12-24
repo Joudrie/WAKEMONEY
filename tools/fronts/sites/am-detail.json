@@ -66,7 +66,7 @@
   { "file": "inside", "alt": "The same car inside the shop" }
  ],
  "book": { "what": ["A dent", "Collision damage", "Rust", "A bumper", "Something else"] },
- "quote": { "ask": ["Year, make and model?", "What happened?", "Is it going through insurance?"] },
+ "quote": { "ask": ["Year, make and model?", "What happened?"] },
  "about": {
   "text": [
    "The name says detail, but we’re an auto body shop. We fix dents, collision damage, rust and bumpers.",

@@ -50,7 +50,7 @@
   "photo": "sign",
   "parts": [
    "do",
-   ["photos", { "head": ["The rooms and the yard"], "max": 5 }],
+   ["photos", { "head": ["The rooms and the yard"], "only": ["blue", "sun", "yard", "red", "yellow"] }],
    ["list", { "head": ["Five rooms, and what it costs"], "max": 12 }],
    ["about", { "head": ["A morning here"] }],
    ["facts", { "head": ["How to sign up"], "steps": 1, "items": [
@@ -105,7 +105,8 @@
   { "file": "sun", "alt": "A big room with long tables and a paper sun on the wall" },
   { "file": "yard", "alt": "Three wooden play kitchens on the grass in the school’s yard" },
   { "file": "red", "alt": "The play corner by a window with striped curtains" },
-  { "file": "yellow", "alt": "A yellow room with shelves of books and a doll house" }
+  { "file": "yellow", "alt": "A yellow room with shelves of books and a doll house" },
+  { "file": "signclose", "alt": "The school’s sign up close: Purpose School, established 1943", "hide": 1 }
  ],
  "about": {
   "text": [
@@ -113,7 +114,7 @@
    "Outside there’s a fenced classroom with three play kitchens and a sandbox. On rainy days we use the big hall.",
    "The school opened in September 1943. All of our staff are trained in CPR, First Aid and EpiPen."
   ],
-  "photo": "yard"
+  "photo": "signclose"
  },
  "docs": [
   { "name": "Enrollment form", "url": "https://www.purposeschool.com/_files/ugd/eb0de8_fc817325675d4a448123f8a4abc54068.pdf" },

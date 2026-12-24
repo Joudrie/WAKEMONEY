@@ -19,7 +19,7 @@
   "parts": [
    "do",
    ["list", { "head": ["What’s for rent"], "max": 0 }],
-   ["photos", { "head": ["More we do"] }],
+   ["photos", { "head": ["More we do"], "only": ["office", "nature", "seeking"] }],
    ["about", { "head": ["Made in Wakefield"] }],
    ["hours", { "head": ["Find us"] }],
    ["note", { "line": "Got a date in mind?" }]
@@ -77,6 +77,6 @@
    "Wedding arches: Flower pedestals and wine barrels too.",
    "Tables and a bar: Tables, benches and a portable bar."
   ],
-  "src": ""
+  "src": "The logo and pictures are your own, just to show you how it could look."
  }
 }

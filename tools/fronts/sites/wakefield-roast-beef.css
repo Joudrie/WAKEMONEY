@@ -1,2 +1,3 @@
 /* a menu without prices: lines between the dishes instead of air */
 .quick .item{min-height:48px;border-bottom:1px solid var(--line)}.lists .item{min-height:52px;border-bottom:1px solid var(--line)}
+.top .name span{text-wrap:balance}

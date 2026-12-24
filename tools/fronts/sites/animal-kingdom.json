@@ -67,12 +67,12 @@
  ],
  "photos": [
   { "file": "front", "alt": "The Animal Kingdom awning and painted window on Main Street", "focus": "0% 12%" },
-  { "file": "golden", "alt": "A golden retriever in a big red bow" },
-  { "file": "tongue", "alt": "A fluffy black dog with its tongue out" },
-  { "file": "pup", "alt": "A gray and white puppy in a plaid bow" },
-  { "file": "black", "alt": "A curly black puppy in a plaid bow" },
-  { "file": "schnauzer", "alt": "A freshly clipped schnauzer" },
-  { "file": "doodle", "alt": "A curly black dog in a red bow, lying down" }
+  { "file": "golden", "alt": "A golden retriever in a big red bow", "focus": "50% 20%" },
+  { "file": "tongue", "alt": "A fluffy black dog with its tongue out", "focus": "50% 45%" },
+  { "file": "pup", "alt": "A gray and white puppy in a plaid bow", "focus": "50% 18%" },
+  { "file": "black", "alt": "A curly black puppy in a plaid bow", "focus": "60% 45%" },
+  { "file": "schnauzer", "alt": "A freshly clipped schnauzer", "focus": "82% 28%" },
+  { "file": "doodle", "alt": "A curly black dog in a red bow, lying down", "focus": "42% 30%" }
  ],
  "about": {
   "text": [

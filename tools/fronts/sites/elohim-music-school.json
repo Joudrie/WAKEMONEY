@@ -25,8 +25,8 @@
   "photo": "letters",
   "parts": [
    "do",
-   ["list", { "head": ["Pick one"] }],
-   ["photos", { "head": ["In a lesson"] }],
+   ["list", { "head": ["Pick one"], "max": 5 }],
+   ["photos", { "head": ["In a lesson"], "only": ["guitar", "piano", "drums", "bass"] }],
    ["about", { "head": ["¡Únete!", "Join us"] }],
    ["hours", { "head": ["Find us"] }],
    ["faq", { "head": ["Before the", "first lesson"] }],
@@ -58,11 +58,11 @@
  ],
  "photos": [
   { "file": "letters", "alt": "Tall white letters full of light bulbs on a purple stage, with a guitar beside them", "focus": "50% 45%" },
-  { "file": "notes", "alt": "A hand pointing at a page of notes over a keyboard" },
   { "file": "guitar", "alt": "Hands on a green electric guitar" },
-  { "file": "bass", "alt": "A hand on the neck of a bass" },
   { "file": "piano", "alt": "Two hands on piano keys" },
-  { "file": "drums", "alt": "Cymbals on a drum set" }
+  { "file": "drums", "alt": "Cymbals on a drum set" },
+  { "file": "bass", "alt": "A hand on the neck of a bass" },
+  { "file": "notes", "alt": "A hand pointing at a page of notes over a keyboard" }
  ],
  "about": {
   "text": [
@@ -76,6 +76,5 @@
   ["How old do you have to be?", "Lessons are for all ages."],
   ["¿Hablan español?", "Sí. Damos clases en español y en inglés."],
   ["When are lessons?", "Call (617) 388-8603 and ask what’s open."]
- ],
- "ok": {}
+ ]
 }

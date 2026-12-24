@@ -6,7 +6,7 @@
   "moving": 1
  },
  "name": "George’s Auto Body",
- "at": "19 Jefferson Ave, Unit C",
+ "at": "19 Jefferson Ave, Unit C",
  "town": "Woburn",
  "state": "MA",
  "zip": "01801",
@@ -34,7 +34,7 @@
   "say": "Collision repair, body work and paint on Jefferson Avenue in Woburn. Open weekdays, 8 to 5.",
   "parts": [
    "do",
-   ["list", { "head": ["What we fix"] }],
+   ["list", { "head": ["What we fix"], "max": 7 }],
    ["facts", { "head": ["Got Plymouth Rock insurance?"], "steps": 1, "items": [
     { "name": "They get the car", "say": "It’s picked up and brought to our shop." },
     { "name": "You get a rental", "say": "It’s arranged for you." },

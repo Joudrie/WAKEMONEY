@@ -1,0 +1,2 @@
+/* no opening time known: the sign in the window says what we do know */
+.hang small{font-size:0}.hang small::after{content:"Weekdays until 6";font-size:1rem}

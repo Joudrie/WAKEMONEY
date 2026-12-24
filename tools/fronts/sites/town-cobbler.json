@@ -63,7 +63,7 @@
   "photo": "sign"
  },
  "pages": [
-  { "id": "services", "nav": "What we fix", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Don’t throw it out yet" }]] },
+  { "id": "services", "nav": "Repairs", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Don’t throw it out yet" }]] },
   { "id": "photos", "nav": "Photos", "head": ["Before and after"], "parts": [["photos", {}], ["note", { "line": "Don’t throw it out yet" }]] },
   { "id": "quote", "nav": "Price", "head": ["What’s broken?"], "parts": [["quote", {}]] },
   { "id": "about", "nav": "About", "head": ["Since 1981"], "parts": [["about", {}]] },

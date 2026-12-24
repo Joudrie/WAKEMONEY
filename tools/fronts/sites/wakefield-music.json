@@ -49,7 +49,7 @@
  },
  "list": [
   {
-   "name": "Lessons",
+   "name": "Strings and piano",
    "items": [
     { "name": "First lesson", "note": "Every new student gets one", "price": "Free" },
     { "name": "Private lessons", "note": "Violin, viola or piano. 30, 45 or 60 minutes" },
@@ -57,7 +57,7 @@
    ]
   },
   {
-   "name": "The year",
+   "name": "Through the year",
    "items": [
     { "name": "Two semesters", "note": "17 weeks each, plus a summer program" },
     { "name": "Workshops, rehearsals and recitals" },
