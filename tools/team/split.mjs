@@ -15,7 +15,7 @@ rmSync(join(O, 'towns'), { recursive: true, force: true }); mkdirSync(join(O, 't
 const sizes = [], put = (f, o) => { const s = JSON.stringify(o); wr(join(O, f), s); sizes.push([f, s.length, gzipSync(s).length]); };
 
 // A place that was checked by hand has better words in batch.json. The app used to mix them in every time.
-const full = all.map(({ b, ...a }) => { if (b == null) return a; const h = Object.fromEntries(Object.entries(batch[b]).filter(([k]) => !OLD.includes(k))); return { ...a, ...h, q: a.q, i: a.i }; });
+const full = all.map(({ b, hk, ...a }) => { if (b == null) return a; const h = Object.fromEntries(Object.entries(batch[b]).filter(([k]) => !OLD.includes(k))); return { ...a, ...h, q: a.q, i: a.i }; });
 const lead = new Map(calls.days.flatMap(d => d.l).map(x => [x.i, x.id])), keys = keysFor(all, lead);
 const names = [], count = [];
 cols.towns.forEach((n, t) => {

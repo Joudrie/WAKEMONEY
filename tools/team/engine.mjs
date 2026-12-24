@@ -15,7 +15,7 @@ export const hook = (maker, app) => {
   swap('ready mark', "c(b.n,'s-n');", "c((WX.ready(b)==2?'★ ':'')+b.n,'s-n');");
   swap('ready words', "are'} green. Gray means a guess.`", "are'} green, ${num(SR.filter(b=>WX.ready(b)==2).length)} ready to call (★). Gray means a guess.`");
   // The day's 20 from the call plan come first, in its order. Then whoever got missed on the days before.
-  swap('order of the cards', "||dueNow(b,M,N)).sort((a,b)=>at(a)-at(b)||dueNow(b,M,N)-dueNow(a,M,N)||!!b.fp-!!a.fp||pts(b)-pts(a)||a.j-b.j)", "||dueNow(b,M,N)).filter(b=>WX.turn(b)<9||dueNow(b,M,N)).sort((a,b)=>at(a)-at(b)||dueNow(b,M,N)-dueNow(a,M,N)||WX.turn(a)-WX.turn(b)||a.j-b.j)");
+  swap('order of the cards', "||dueNow(b,M,N))).sort((a,b)=>at(a)-at(b)||dueNow(b,M,N)-dueNow(a,M,N)||!!b.fp-!!a.fp||pts(b)-pts(a)||a.j-b.j)", "||dueNow(b,M,N))).filter(b=>WX.turn(b)<9||dueNow(b,M,N)).sort((a,b)=>at(a)-at(b)||dueNow(b,M,N)-dueNow(a,M,N)||WX.turn(a)-WX.turn(b)||a.j-b.j)");
   swap('offer on the card', "kv('What we found',b.w),", "kv('What we found',b.w),kv('Ask for',b.o)||'',kv('Offer',b.of)||'',");
   swap('offer day by day', "ln('Open',b.hr);", "ln('Ask for',b.o);ln('Offer',b.of);ln('When to call',b.hr);ln('Front page made',b.fp&&link(b.fp,'Open it'));");
   swap('proof day by day', "el('i','',again?'':b.h),el('b','',b.n)", "el('i','',again?'':b.h),el('b','',(b.c?'✓ ':'')+b.n)");
