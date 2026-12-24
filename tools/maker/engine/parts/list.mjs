@@ -1,5 +1,5 @@
 // Menu, prices or services, from site.list. only: ['Brakes'] makes a short one with a button to the rest, or only: { Pizza: 6, Subs: ['Italian'] }. max: 6 = six of each group. more: 'words on that button'. index: 1 = only the names of the groups, each one a link to its own spot on the page with the list. Script: client/list.js.
-import { groups, guess, whole, spots, lines } from './lib.mjs';
+import { groups, guess, whole, spots, lines, onlys, withOnly } from './lib.mjs';
 // How wide a column has to be, so the sizes sit right over their prices
 const wide = g => (Math.max(...[...g.cols, ...g.items.flatMap(x => x.p.length > 1 ? x.p : [])].map(s => String(s).length)) * .6 + .1).toFixed(1);
 // The front page never repeats a list that has its own page: without prices or pictures it's the groups, with prices about half of it. A style that draws its own list doesn't know index, so then ours is used
@@ -20,7 +20,7 @@ const under = (site, o, h, behind) => {
 };
 export default { js: 1,
   // A style that draws its own list gets only the things that go on this page. The empty group makes it say there is more
-  prep(site, o, h) { seen.set(h, { n: (seen.get(h)?.n || 0) + 1 }); if (SAY.test(o.say || '') && allergy(site, h)) delete o.say; brief(site, o, h); if (o.index || !(o.max || o.only) || !site.list) return site; const L = groups(site, o); if (count(L) == count(groups(site))) { delete o.max; delete o.only; return site; } delete o.max; o.cut = 1; o.only = L.map(g => g.name); return { ...site, list: [...L, { name: '', items: [{ name: '' }] }] }; },
+  prep(site, o, h) { seen.set(h, { n: (seen.get(h)?.n || 0) + 1 }); if (SAY.test(o.say || '') && allergy(site, h)) delete o.say; brief(site, o, h); if (onlys(site).length && site.list) site = { ...site, list: site.list.map(g => ({ ...g, items: (g.items || []).map(withOnly) })) }; if (o.index || !(o.max || o.only) || !site.list) return site; const L = groups(site, o); if (count(L) == count(groups(site))) { delete o.max; delete o.only; return site; } delete o.max; o.cut = 1; o.only = L.map(g => g.name); return { ...site, list: [...L, { name: '', items: [{ name: '' }] }] }; },
   mine: (site, o, h) => { brief(site, o, h); return !!o.index; }, after: (site, o, h) => under(site, o, h, 1), html(site, o, h) {
   if (o.index) { const G = groups(site).filter(g => g.name && (!o.only || o.only.includes(g.name))); return G.length ? lines(site, h, G.map(g => ({ name: g.name, say: g.note || (g.items.length > 1 || g.items[0]?.name != g.name ? g.items.slice(0, 3).map(x => x.name).join(', ') + (g.items.length > 3 ? ` and ${g.items.length - 3} more` : '') : ''), to: g.name }))) : ''; }
   const kind = h.kind?.list || 'services', all = groups(site), short = o.cut || (o.only || o.max) && count(groups(site, o)) < count(all), more = short ? whole(h, kind, o.more || `The whole ${kind == 'menu' ? 'menu' : 'list'}`) : '';

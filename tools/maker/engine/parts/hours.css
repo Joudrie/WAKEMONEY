@@ -17,3 +17,10 @@
 [data-style=warm] .v-hours .holiday.today{background:var(--plate);color:var(--onplate)}
 /* two spans on one day ('4:30 to 5:15, 6 to 8:30') don't fit next to the day on a small phone */
 @media (max-width:899px){[data-style=warm] .v-hours td{white-space:normal;text-wrap:balance}}
+/* the dot stays with the first word when the line is two lines, not alone on the left */
+[data-style=classic] .visit .now{display:block;min-height:0;text-wrap:balance}
+[data-style=classic] .visit .now .dot{display:inline-block;margin-right:.5em}
+/* bold draws its own big words, and those only know open and closed. For a break or the kitchen it's our line, big */
+[data-style=bold][data-word] .v-hours .state{display:none}
+[data-style=bold][data-word] .v-hours .now.sr{position:static;width:auto;height:auto;margin:0 0 28px;clip:auto;clip-path:none;overflow:visible;white-space:normal;grid-column:1/-1;font:800 clamp(2.6rem,7vw,5.4rem)/1 var(--face);font-stretch:75%;text-transform:uppercase;text-wrap:balance;color:var(--signk)}
+[data-style=bold][data-word] .v-hours .now.sr .dot{display:none}

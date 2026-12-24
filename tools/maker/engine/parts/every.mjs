@@ -2,7 +2,11 @@
 import { yearly, add, dates, text, dayHours } from '../client/when.js';
 // Which one shows is worked out by the few lines of script inside it, before anything is painted, so the page never jumps
 const PICK = `(function(b){var d=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(new Date()),k='';[].some.call(b.querySelectorAll('[data-from]'),function(p){var a=p.dataset;if(d>=a.from&&d<=a.until){p.hidden=false;k=p.textContent}return k});try{if(localStorage.getItem('notice')==k)k=''}catch(e){}b.hidden=!k})(document.currentScript.parentNode)`;
-export const strip = (site, h) => {
+// Sections, lines and buttons with from and until (marks in lib.mjs) come in hidden, and the ones it's time for show before anything is painted
+const TIMED = `(function(){var d=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(new Date());function on(x){var p=x.split('|'),a=p[0],b=p[1],m=d.slice(5),k=a.slice(-5),l=b.slice(-5);return a.length==5||b.length==5?k&&l&&k>l?m>=k||m<=l:(!k||m>=k)&&(!l||m<=l):(!a||d>=a)&&(!b||d<=b)}function see(){[].forEach.call(document.querySelectorAll('[data-timed]'),function(e){if(on(e.getAttribute('data-timed'))){e.removeAttribute('data-timed');e.hidden=false}})}var o=new MutationObserver(see);o.observe(document.documentElement,{childList:true,subtree:true});addEventListener('load',function(){see();o.disconnect()})})()`;
+const timed = site => /"(from|until)":"/.test(JSON.stringify([site.home, site.pages, site.actions])) ? `<script>${TIMED}</script>` : '';
+export const strip = (site, h) => timed(site) + notice(site, h);
+const notice = (site, h) => {
   const line = (say, from, until, u, live) => `<${u ? `a href="${h.esc(u)}"` : 'span'} class="n-say" data-from="${h.esc(from)}" data-until="${h.esc(until)}"${live ? ' data-live' : ''} hidden>${h.esc(say)}</${u ? 'a' : 'span'}>`;
   const N = [].concat(site.notice || []).filter(n => n.say).map(n => line(n.say, n.from || '2000-01-01', n.until || '2999-12-31', n.to && (h.href(n.to) || h.page(n.to) || (/^https?:/.test(n.to) ? n.to : ''))));
   const day = s => s.replace(/ (\d)/g, '\u00a0$1'), D = yearly(site.holidays).filter(x => x?.on && x.hours).sort((a, b) => a.on < b.on ? -1 : 1).map(x => { const s = dayHours(site, x.on).spans, n = x.name || 'the holiday'; return line(s.length ? `${n}, ${day(dates(x.on, x.until))}: open ${text(s).replace(/^Open /, '').replace(/^Noon/, 'noon')}` : `Closed ${day(dates(x.on, x.until))}, for ${n}`, add(x.on, -7), x.until || x.on, h.href('hours'), 1); });

@@ -62,6 +62,15 @@ a.n-say:hover{text-decoration:underline;text-underline-offset:.25em}
 .s-to span{flex-basis:100%}
 .s-to b{font-size:1.45rem;line-height:1.2;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
 .sendit textarea.field{resize:vertical}
+/* on a low screen the words give way, never a button */
+.sendit[open]{display:flex;flex-direction:column;max-height:calc(100dvh - 24px);overflow:auto}
+.sendit>*{flex:none}
+.sendit>textarea.field{flex:0 1 auto;min-height:5.6rem}
+[data-while]:not(.is-set){visibility:hidden}
+.b-only{font-weight:600}
+.b-only:not(:empty){margin-top:10px;flex-basis:100%;grid-column:1/-1}
+/* the page already ends with the whole week, so the footer doesn't say it again */
+main:has(>.p-hours:last-child)~.foot .week{display:none}
 .sendit .b-told:not(:empty){margin-top:14px}
 @media (min-width:900px){.days,.times{flex-wrap:wrap}}
 @media (scripting:none){.b-day,.b-time,.book [type=submit],.quote [type=submit],.order [type=submit],.b-ways button,.count{display:none!important}}

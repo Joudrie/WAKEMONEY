@@ -1,5 +1,5 @@
 // Asking for a price, or to be called back: writes the message from the answers. A price form keeps them if somebody comes back later, a plain one keeps nothing.
-import { finish, keep, realPhone, realMail } from './send.js';
+import { finish, keep, carry, realPhone, realMail } from './send.js';
 import { now, add, date, dayHours } from './when.js';
 import trial from './try.js';
 export const words = v => [`Hi${v.name ? `, this is ${v.name}` : ''}. ${v.first || v.price || 'Can I get a price?'}`, v.what && `${v.first ? 'It’s about' : 'For'}: ${v.what}`, ...v.a.filter(([, a]) => a).map(([q, a]) => `${q} ${a}`), v.phone && `My number: ${v.phone}`, v.reach && `My ${/@/.test(v.reach) ? 'email' : 'number'}: ${v.reach}`, v.note && `Message: ${v.note}`, v.photos && 'Photos are with this message.'].filter(Boolean).join('\n');
@@ -13,7 +13,8 @@ export default (el, _, t) => {
   const first = f.dataset.first || '', mem = first ? none : keep('quote'), again = $('.q-again', f), box = $('[name=photos]', f), Q = $$('[data-q]', f), F = $$('.field', f), R = $$('input[type=radio]', f), key = x => x.name.replace(/u\d+$/, ''), kinds = $('.b-what:not(.q-one)', f), no = $('.q-no', f);
   const val = x => x.matches('fieldset') ? $('input:checked', x)?.value || '' : x.type == 'date' ? x.value && date(x.value) : x.value.trim(), one = n => $(`.field[name=${n}]`, f), got = n => one(n)?.value.trim() || '', what = () => kinds && $('input:checked', kinds), v = () => ({ first, price: f.dataset.price, name: got('name'), phone: got('phone'), reach: got('reach'), note: got('note'), what: what()?.value, a: Q.map(x => [x.dataset.q, val(x)]), photos: box?.checked });
   const start = R.filter(r => r.defaultChecked);
-  const old = mem.get(); if (old) { let any = 0; F.forEach(x => { if (old[key(x)]) { x.value = old[key(x)]; any = 1; } }); R.forEach(r => { if (old[key(r)] == r.value) r.checked = true; }); if (box) box.checked = !!old.photos; again.hidden = !any; }
+  const old = mem.get(); if (old) { let any = 0; F.forEach(x => { if (old[key(x)]) { x.value = old[key(x)]; any = 1; } }); if (any) R.forEach(r => { if (old[key(r)] == r.value) r.checked = true; }); if (box) box.checked = !!old.photos; again.hidden = !any; }
+  carry(kinds);
   // something they don't take: say so and stop, there's nothing left to fill in or send
   const stop = () => { const r = what(), off = !!r?.hasAttribute('data-no'), was = off ? r.value : ''; if (no.dataset.was === was) return; no.dataset.was = was; no.textContent = ''; if (off) { const b = document.createElement('b'); b.textContent = no.dataset.sorry; no.append(b, r.dataset.no || no.dataset.say); } for (const c of f.children) if (c != kinds && c != again) c.hidden = off; };
   if (no) { f.addEventListener('change', stop); stop(); }
@@ -23,7 +24,7 @@ export default (el, _, t) => {
   const missing = () => {
     const l = D.find(x => x.value && late(x)); if (l) { soonAt(l).textContent = ''; return [l.closest('p'), late(l)]; }
     const x = Q.find(x => x.matches('.field')) || Q[0], n = one('name'), r = one('reach'), m = one('note');
-    if (first && kinds && !what()) return [kinds, 'Pick one first.']; if (x && !val(x)) return [x.matches('fieldset') ? x : x.closest('p'), 'Fill this in first.'];
+    if (kinds && !what()) return [kinds, 'Pick one first.']; if (x && !val(x)) return [x.matches('fieldset') ? x : x.closest('p'), 'Fill this in first.'];
     if (n.getClientRects().length && !n.value.trim()) return [n.closest('p'), 'What’s your name?']; if (r && !real(r.value)) return [r.closest('p'), 'Put in your phone number with the area code, or your email.']; const ph = one('phone'); if (ph?.value.trim() && !realPhone(ph.value)) return [ph.closest('p'), 'Put in the whole phone number, with the area code.'];
     return first && !kinds && m && !m.value.trim() ? [m.closest('p'), 'Say what it’s about.'] : null;
   };

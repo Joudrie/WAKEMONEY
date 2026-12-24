@@ -1,12 +1,12 @@
 // Shared by the parts while the site is built: prices, the list cleaned up, and what the scripts need to know.
-import { DAY, NAME, dayHours } from '../client/when.js';
+import { DAY, NAME, dayHours, WHEN } from '../client/when.js';
 // A price as the owner wrote it → a list of prices. A bare number gets a dollar sign
 export const prices = p => (Array.isArray(p) ? p : p == null || p === '' ? [] : [p]).map(x => typeof x == 'number' ? '$' + (x % 1 ? x.toFixed(2) : x) : String(x));
 // '$1,250.50' → 1250.5, anything that isn’t one plain number → null
 export const plain = p => { const m = /^\s*\$?\s*(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?\s*$/.exec(p); return m ? +(m[1].replace(/,/g, '') + (m[2] || '')) : null; };
 // The list with every shortcut filled in. An item can be just a name. only = names of groups, or { Pizza: 6, Subs: ['Italian', 'Meatball'] }. max = how many of each group. Without only it stops after the groups that make about two times max
 export const groups = (site, { only, max } = {}) => {
-  const by = only && !Array.isArray(only) ? only : null, names = by ? Object.keys(by) : only, L = (site.list || []).map(g => ({ ...g, name: g.name || '', cols: g.cols?.length ? g.cols : null, items: (g.items || []).map(x => typeof x == 'string' ? { name: x } : x).filter(x => x?.name).map(x => ({ ...x, p: prices(x.price) })) }));
+  const by = only && !Array.isArray(only) ? only : null, names = by ? Object.keys(by) : only, L = (site.list || []).map(g => ({ ...g, name: g.name || '', cols: g.cols?.length ? g.cols : null, items: (g.items || []).map(x => typeof x == 'string' ? { name: x } : x).filter(x => x?.name).map(x => ({ ...withOnly(x), p: prices(x.price) })) }));
   if (names) for (const n of names) if (!L.some(g => g.name == n)) throw Error(`list: there is no group called “${n}”. There is: ${L.map(g => g.name).join(', ')}.`);
   const some = g => { const w = by?.[g.name]; return !Array.isArray(w) ? g.items.slice(0, +w || max || 1e9) : w.map(n => { const x = g.items.find(x => x.name == n); if (!x) throw Error(`list: there is no “${n}” in ${g.name}. There is: ${g.items.map(x => x.name).join(', ')}.`); return x; }); };
   const R = L.filter(g => (!names || names.includes(g.name)) && (g.items.length || g.note)).map(g => { const items = some(g); return { ...g, items, cut: g.items.length - items.length }; }).filter(g => g.items.length || (!max && g.note)); if (names || !max) return R;
@@ -42,7 +42,18 @@ export const me = (site, s) => site?.voice != 'I' ? s : s.replace(/\b[Ww]e’re\
 const ONE = { pizzas: 'pizza', calzones: 'calzone', subs: 'sub', sandwiches: 'sandwich', salads: 'salad', wraps: 'wrap', burgers: 'burger', soups: 'soup', bowls: 'bowl', platters: 'platter', plates: 'plate' };
 export const fullName = (g, x) => { const size = Array.isArray(x.price) && x.price.length > 1 && g.cols?.[0], k = slug(g.name), one = ONE[k] || (Object.values(ONE).includes(k) ? k : ''); return !size ? x.name : `${x.name}${one && !slug(x.name).split('-').some(w => w == one || ONE[w] == one) ? ` ${one}` : ''}, ${size.toLowerCase()}`; };
 // The same site for a first screen that shows a few prices by themselves: every price is one price, and its name says the size
-export const onePrice = site => !site.list ? site : { ...site, list: site.list.map(g => ({ ...g, items: g.items.map(x => Array.isArray(x.price) && x.price.length > 1 ? { ...x, name: fullName(g, x), price: x.price.find(p => p !== '' && p != null) } : x) })) };
+// 'from $45' is only true with its note: 'Mowing, that’s a small yard'. sizes = 1 for a style that shows every size itself (clean)
+export const fromNote = (x, price = x?.price) => /^\s*(from|starting|about|up from)\b/i.test([].concat(price ?? '')[0]) && x?.note ? String(x.note).split(/[.!?](?:\s|$)/)[0].replace(/^(That|It|This|A|An|The|For|Up|Most|Small|If|When|Depends|Per|With)(?=[\s’])/, w => w.toLowerCase()) : '';
+export const onePrice = (site, sizes) => !site.list ? site : { ...site, list: site.list.map(g => ({ ...g, items: g.items.map(x => { const n = typeof x == 'object' && fromNote(x); return n ? { ...x, name: `${x.name}, ${n}` } : !sizes && Array.isArray(x.price) && x.price.length > 1 ? { ...x, name: fullName(g, x), price: x.price.find(p => p !== '' && p != null) } : x; }) })) };
+// Things they only do in some places, or for some people: only: 'North Reading only' on an item of the list or on a choice of a form. [[name, only]]
+export const onlys = site => { const R = new Map(); for (const x of [...(site.list || []).flatMap(g => g.items || []), ...[site.quote?.what, site.book?.what].flatMap(w => [].concat(w || []))]) if (x?.name && x.only) R.set(x.name, x.only); return [...R]; };
+export const onlyOf = (site, w) => w?.only || onlys(site).find(([n]) => n == (Array.isArray(w) ? w[0] : w?.name || w))?.[1] || '';
+export const withOnly = x => x?.only ? { ...x, note: [String(x.note || '').replace(/\.$/, ''), x.only].filter(Boolean).join('. ') } : x;
+// What a section, a row or a button only says some of the time. from, until = dates ('12-01' = every year), when = 'open' or 'before 10:00', else = what a line says the rest of the time, for = what it's about, for the form it goes to. Goes on the tag, parts/every.mjs and client/every.js do the rest
+export const marks = (h, x) => {
+  if (!x || typeof x != 'object' || Array.isArray(x)) return ''; const bad = s => { throw Object.assign(Error(s), { known: 1 }); }, D = /^(\d{4}-)?\d\d-\d\d$/; for (const k of ['from', 'until']) if (x[k] && !D.test(x[k])) bad(`${k}: “${x[k]}” has to look like 2026-12-01, or 12-01 for every year.`); if (x.when && !WHEN.test(x.when)) bad(`when: “${x.when}” has to be "open" or like "before 10:00".`);
+  return `${x.from || x.until ? ` data-timed="${x.from || ''}|${x.until || ''}" hidden` : ''}${x.when ? ` data-while="${x.when}"${x.else ? ` data-else="${h.esc(x.else)}"` : ''}` : ''}${x.for ? ` data-for="${h.esc(x.for)}"` : ''}`;
+};
 // When the kitchen stops, from site.kitchen or read from the note under the hours
 export const kitchen = site => { if (site.kitchen != null) return site.kitchen; const m = /kitchen[^.]*?(\d+) ?min/i.exec(site.hoursNote || ''); return m ? +m[1] : undefined; };
 // A sentence of the owner with links in it: 'Order online, or call the store'

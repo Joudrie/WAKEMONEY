@@ -29,6 +29,13 @@ export const yearly = (L, from = now().iso) => [].concat(L || []).flatMap(x => {
 const said = (site, iso) => (site.holidays || []).find(x => every(x.on) ? x.on == iso.slice(5) : x.on <= iso && iso <= (x.until || x.on));
 // When the kitchen stops, in minutes since midnight of that day. site.kitchen: 15 = that many minutes before closing, '21:45', or { fri: '21:45' }
 const stops = (site, iso, [a, b]) => { const K = site.kitchen, k = K && typeof K == 'object' ? K[DAY[weekday(iso)]] : K; if (k == null || k === '') return null; const m = typeof k == 'number' ? b - k : mins(k), e = m < a ? m + 1440 : m; return e > a && e < b ? e : null; };
+// The phones are off for a while, though they're open. site.break: '12:00-13:00', or { mon: '12:00-13:00' }. When they're back, in minutes, or null
+const quiet = (site, iso, min) => { const B = site.break, b = B && typeof B == 'object' && !Array.isArray(B) ? B[DAY[weekday(iso)]] : B; return [].concat(b || []).map(span).find(([a, e]) => min >= a && min < e)?.[1] ?? null; };
+// from and until of a section, a line or a button: '2026-12-01', or '12-01' for every year (then it may go over New Year)
+export const inTime = ({ from = '', until = '' }, iso) => { const y = s => /^\d\d-\d\d$/.test(s), a = from.slice(-5), b = until.slice(-5), d = iso.slice(5); return y(from) || y(until) ? a && b && a > b ? d >= a || d <= b : (!a || d >= a) && (!b || d <= b) : (!from || iso >= from) && (!until || iso <= until); };
+// when: 'open' = they're open and somebody picks up the phone. 'before 10:00' = that, and it's not 10 yet
+export const WHEN = /^(open|before (\d{1,2}:\d\d))$/;
+export const isNow = (site, when, at = now()) => { const o = open(site, at), b = WHEN.exec(when)?.[2]; return o.on && !o.quiet && (!b || at.min < mins(b)); };
 const easter = y => { const a = y % 19, b = Math.floor(y / 100), c = y % 100, h = (19 * a + b - (b >> 2) - Math.floor((b - Math.floor((b + 8) / 25) + 1) / 3) + 15) % 30, l = (32 + 2 * (b % 4) + 2 * (c >> 2) - h - c % 4) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451), n = h + l - 7 * m + 114; return `${y}-0${Math.floor(n / 31)}-${String(n % 31 + 1).padStart(2, '0')}`; };
 // The five days most places close. 'Christmas Day' when the owner never said what they do that day and they'd be open by the usual hours, else ''. Nothing on the site says open or closed then
 export const unsure = (site, iso) => { const [y, m, d] = iso.split('-').map(Number), w = weekday(iso), H = site.hours?.[DAY[w]], name = m == 1 && d == 1 ? 'New Year’s Day' : m == 7 && d == 4 ? 'July 4' : m == 11 && w == 4 && d > 21 && d < 29 ? 'Thanksgiving' : m == 12 && d == 25 ? 'Christmas Day' : (m == 3 || m == 4) && iso == easter(y) ? 'Easter Sunday' : ''; return name && H?.length && !appt(H) && !said(site, iso) ? name : ''; };
@@ -47,7 +54,8 @@ export const open = (site, at = now()) => {
   if (cur) { // runs on over midnight into the next day's hours, for places that never close
     let end = cur[1], iso = at.iso, n = 0; while (end >= 1440 && n < 8) { iso = add(iso, 1); const j = dayHours(site, iso).spans?.find(([a]) => a <= end - 1440); if (!j) break; end = j[1]; n++; }
     const stop = n ? null : stops(site, late ? add(at.iso, -1) : at.iso, late || cur), food = stop == null ? null : late ? stop - 1440 : stop;
-    if (food != null && at.min >= food - 45) { const say = at.min < food ? `Kitchen open until ${time(food, 1)}` : `Kitchen’s closed, open until ${time(end, 1)}`; return { ...none, known: true, on: true, soon: true, until: time(end, 1), name: T.name, long: say, short: say }; }
+    const back = quiet(site, at.iso, at.min); if (back != null && (n || back < end)) { const say = `Phones are back at ${time(back, 1)}`; return { ...none, known: true, on: true, quiet: true, word: 1, until: time(end, 1), name: T.name, long: say, short: say }; }
+    if (food != null && at.min >= food - 45) { const say = at.min < food ? `Kitchen open until ${time(food, 1)}` : `Kitchen’s closed, open until ${time(end, 1)}`; return { ...none, known: true, on: true, soon: true, word: 1, until: time(end, 1), name: T.name, long: say, short: say }; }
     const all = n > 6 || allDay([cur]), soon = !all && !n && end - at.min <= 45, say = all ? 'Open 24 hours' : `${soon ? 'Closing at' : 'Open until'} ${time(end, 1)}`; return { ...none, known: true, on: true, soon, until: all ? null : time(end, 1), name: T.name, long: say, short: say };
   }
   if (T.unsure) { const say = `Holiday, ${site.phone ? 'call' : 'ask'} first`; return { ...none, name: T.name, long: say, short: say }; } if (!T.spans) return none; if (T.appt) return { ...none, name: T.name, long: 'By appointment today', short: 'By appointment today' };

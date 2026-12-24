@@ -2,3 +2,5 @@
 .towns li:not(:last-child)::after{content:","}
 .towns.is-many{font-size:clamp(1.25rem,3.6vw,1.8rem)}
 .t-ask{margin:18px 0 14px}
+.t-only{margin-top:14px}
+.t-only+.t-only{margin-top:4px}
