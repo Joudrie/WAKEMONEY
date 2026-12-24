@@ -3,8 +3,9 @@
 
 ## Where it stands (Dec 24, 2026, evening)
 - **Done:** the question sheet (online at docs/questions/), the maker with all five of Chat 5’s styles, the check, what each kind of business needs, the Massachusetts rules for what has to be on a website, ready-made 3D things, online ordering and booking pages.
-- **Running now:** 10 pretend owners, each built by a chat that has never seen this, then judged by another one. Times below.
-- **Still being written:** the going-live guide and its practice run, seasonal looks with one switch, the last working parts.
+- **Done:** seasonal looks. Nine of them, one switch, they put themselves back. 100 sites: 2 minutes for one look, 6 for a whole year, and nothing on the sites changed when they went off.
+- **Almost:** the going-live guide (`work/1-going-live.md`). The third first-time reader has it now.
+- **Running now:** round 2. Everybody gets built again from scratch.
 
 ## Test sites, round 1
 Real times, start to finish, from the clock in each folder. The judge plays the owner.
@@ -22,9 +23,16 @@ Real times, start to finish, from the clock in each folder. The judge plays the 
 
 Every fault goes into the maker or the check, so the next site can’t have it. Then everybody gets built again.
 
+## Test sites, round 2 (from scratch again, new builders, after the fixes)
+| Owner | Style | Minutes | Round 1 | Judge | What was wrong |
+|---|---|---|---|---|---|
+| Dog groomer | warm | 5 | – | being judged | |
+| Body shop | bold | 6 | 9 min, 7 of 10 | being judged | |
+| Contractor, lawyer, electrician | | building now | | | |
+
 ## Orders from the command chat (written down in chats/orders.md on the shared branch)
 - The website is the sundae, the moving piece is the cherry: one yes or no at the very end, and the site is finished without it.
-- One price for every website. No lowest price anywhere in this repo.
+- Website and photos $800 first, just the website $700, the works $950, more than one place from $1,000. No lowest price anywhere in this repo.
 - Extras and plans in the sheet as yes or no, the fix-it plan already picked.
 - Seasonal looks: one switch, puts itself back, quick enough for 100 sites in one sitting.
 - Going live is Sean’s biggest worry: `site-live` does all a computer can, the guide is short steps for somebody who has never done it, and there’s a free practice run before January 5.
