@@ -18,7 +18,12 @@ for s in slugs:
             L.insert(i, new)
         wr(R + f, '\n'.join(L))
         if f == 'places.mjs': kind = re.search(r"kind: '(\w+)'", new)[1]
-    shutil.copy(f'{W}src/{kind}.js', f'{R}src/{kind}.js'); m = rd(R + 'src/main.js')
+    todo, done = [kind], set()
+    while todo:  # the piece and any new helper file it brings along
+        x = todo.pop(); done.add(x); old = sp.run(['git', '-C', '@R@', 'cat-file', '-e', open(f'@W@/w/{w}/base').read().strip() + f':tools/fronts/src/{x}.js'], capture_output=True).returncode == 0
+        if old: continue
+        shutil.copy(f'{W}src/{x}.js', f'{R}src/{x}.js'); todo += [y for y in re.findall(r"from '\./(\w+)\.js'", rd(f'{W}src/{x}.js')) if y not in done]
+    m = rd(R + 'src/main.js')
     if f"import('./{kind}.js')" not in m: wr(R + 'src/main.js', re.sub(r"(const KIND = \{.*?)( \}, \$ = )", lambda g: g[1] + f", {kind}: () => import('./{kind}.js')" + g[2], m, count=1))
     if os.path.isdir(f'{W}art/{s}'): shutil.rmtree(f'{R}art/{s}', ignore_errors=True); shutil.copytree(f'{W}art/{s}', f'{R}art/{s}')
     print('in', s, kind)
