@@ -16,7 +16,7 @@ Also fixed so they match: `1-calls`, `2a-meeting`, `3-emails`, `4-pushback`, `2-
 - `4-merge.md`, the note for the command chat.
 
 ## Learned
-- Only 20 of the 34 emails could be proven on a page the business runs. The other 14 say to ask on the phone.
+- 22 of the 34 emails are on a page the business runs. The other 12 say to ask on the phone.
 - The agreement held up. The biggest gap is that "all my rights" would give the first customer the template too. That's a yes or no for Sean.
 - Going offline has to mean deleting the site from Cloudflare. Taking off the web address isn't enough.
 - "Sites by Sean Joudrie" most likely needs a town certificate, $60 for four years.
