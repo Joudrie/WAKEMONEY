@@ -14,7 +14,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Middleton | 1,178 | 22 | 0 | 0 |
 | Marblehead | 1,759 | 37 | 0 | 0 |
 | Swampscott with Nahant | 1,196 | 28 | 0 | 0 |
-| Pelham NH | 718 | 22 | 0 | 0 |
+| Pelham NH | 718 | 22 | 40 | 10 |
 | Salem NH | 3,564 | 60 | 0 | 0 |
 | Hudson NH | 1,581 | 38 | 0 | 0 |
 | Windham NH | 1,163 | 16 | 0 | 0 |
@@ -26,7 +26,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Rowley | not yet | | | |
 | Georgetown | not yet | | | |
 | Small towns | not yet | | | |
-| **All** | **36,798** | **719** | **200** | **54** |
+| **All** | **36,798** | **719** | **240** | **64** |
 
 ## The five best in each town
 
@@ -48,7 +48,7 @@ Best first, only from the ones we looked up.
 
 **Swampscott:** not looked up yet
 
-**Pelham NH:** not looked up yet
+**Pelham NH:** Woody's Auto Repair and Towing, (603) 635-3371; Chippaway Art Glass, (603) 893-2286; The Perfect Place for Children, (603) 635-9207; Bob's Tees, (603) 635-8510; Sunrise Farm, (603) 635-7631
 
 **Salem NH:** not looked up yet
 
