@@ -8,7 +8,7 @@
 - *Offer* is the first thing a new website would do for them.
 - Everybody with a day was looked up twice: open, right phone, no good website.
 
-# Sean: 184 names
+# Sean: 200 names
 
 Monday, January 18 is a holiday, so it's skipped.
 
@@ -30,12 +30,12 @@ Monday, January 18 is a holiday, so it's skipped.
 12. **Howe's Towing**, Wakefield<br>**781-245-2468**. “Your web address, howestowing.com, just sends people to Facebook.” *Offer: a big tap-to-call button for a tow.* [Front page made](https://joudrie.github.io/howes-towing/)
 13. **Wakefield Auto Repair**, Saugus<br>**781-245-9366**. “The web address listed for you, autorepair-wakefield.com, doesn't open.” *Offer: repair services and a call button.*
 14. **Accurate Auto Body** ✓, Woburn<br>**781-935-5010**. “I couldn't find a website for you, only review listings.” *Offer: insurance claim steps and estimate requests.*
-15. **Precision Transmission** ✓, Woburn<br>**781-938-1923**. “I couldn't find a website for you, only review listings.” *Offer: free diagnostics and your transmission warranty.*
-16. **Walt Curran and Sons Automotive** ✓, Stoneham<br>**781-438-8553**. “I couldn't find a website for you, only directory listings.” *Offer: how to reach you and what you fix.*
-17. **Burkes Automotive** ✓, Woburn<br>**781-933-9866**. “I couldn't find a website for you, only review listings.” *Offer: a button to book an inspection.*
-18. **128 Tire Inc**, Reading<br>**781-944-2234**. “I looked you up and 128tire.com just shows an error page.” *Offer: tire services, hours and a call button.*
-19. **Casella Snow Plows**, Saugus<br>**781-231-2224**. “I couldn't find a website for you, only Facebook and dealer listings.” *Offer: plow sales and repair with a call button.*
-20. **MyGlass Co. - Woburn Glass Company**, Woburn<br>**781-935-0022**. “I looked you up and woburnglass.com is for sale.” *Offer: glass services and a photo quote button.*
+15. **Walt Curran and Sons Automotive** ✓, Stoneham<br>**781-438-8553**. “I couldn't find a website for you, only directory listings.” *Offer: how to reach you and what you fix.*
+16. **Burkes Automotive** ✓, Woburn<br>**781-933-9866**. “I couldn't find a website for you, only review listings.” *Offer: a button to book an inspection.*
+17. **128 Tire Inc**, Reading<br>**781-944-2234**. “I looked you up and 128tire.com just shows an error page.” *Offer: tire services, hours and a call button.*
+18. **Casella Snow Plows**, Saugus<br>**781-231-2224**. “I couldn't find a website for you, only Facebook and dealer listings.” *Offer: plow sales and repair with a call button.*
+19. **MyGlass Co. - Woburn Glass Company**, Woburn<br>**781-935-0022**. “I looked you up and woburnglass.com is for sale.” *Offer: glass services and a photo quote button.*
+20. **Super Kleen Auto Detailing**, Saugus<br>**781-231-0399**. “I couldn't find a website for you, just a Facebook page and listings.” *Offer: detail packages and a booking button.*
 
 ## Day 2, Wed Jan 6: Hair, nails, barbers, spas
 
@@ -58,36 +58,11 @@ Monday, January 18 is a holiday, so it's skipped.
 15. **Skin Deep Beauty Bar**, Wakefield<br>**978-230-9185**, Christina. “I couldn't find a website of your own, only your GlossGenius booking page.” *Offer: facial menu with before-and-after photos.* [Front page made](https://joudrie.github.io/skin-deep-beauty-bar/)
 16. **Skin Glow Esthetics**, Wakefield<br>**978-972-9575**. “I couldn't find a website for you, only listing pages.” *Offer: facial menu and a booking request.* [Front page made](https://joudrie.github.io/skin-glow-esthetics/)
 17. **Daniel's barber SHOP**, Wakefield<br>**617-818-6326**. “I couldn't find a website for you, only listing pages.” *Offer: hours, prices and phone number.* [Front page made](https://joudrie.github.io/daniels-barber-shop/)
-18. **Stylish Ten**, Wakefield<br>**781-246-9901**. “I couldn't find a website for you, only listing pages.” *Offer: nail service menu with prices.* [Front page made](https://joudrie.github.io/stylish-ten/)
-19. **Main Street Barbers**, Wakefield<br>**781-587-1589**, Heather. “I tried mainstreetbarberswakefield.com and nothing comes up.” *Offer: your new Princess St address and hours.* [Front page made](https://joudrie.github.io/main-street-barbers/)
-20. **Anna's Nails & Spa** ✓, Melrose<br>**781-665-1383**. “I couldn't find a website for you, only booking pages like Fresha.” *Offer: a menu of services with a booking button.*
+18. **Anna's Nails & Spa** ✓, Melrose<br>**781-665-1383**. “The website on your Yellow Pages listing, annanailsandspa.com, sends people to a gambling site.” *Offer: a menu of services with a booking button.*
+19. **Stylish Ten**, Wakefield<br>**781-246-9901**. “I couldn't find a website for you, only listing pages.” *Offer: nail service menu with prices.* [Front page made](https://joudrie.github.io/stylish-ten/)
+20. **Main Street Barbers**, Wakefield<br>**781-587-1589**, Heather. “I tried mainstreetbarberswakefield.com and nothing comes up.” *Offer: your new Princess St address and hours.* [Front page made](https://joudrie.github.io/main-street-barbers/)
 
-## Day 3, Thu Jan 7: Lawyers, accountants, insurance, design
-
-**Lawyers, accountants, insurance, design.** Call 10 AM to noon. Say: *“People look you up before they trust you with something big.”*
-
-1. **Css Architects**, Wakefield<br>**781-245-8400**, Kaja Martin-Savasta. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: photos of your town and housing projects.* [Front page made](https://joudrie.github.io/css-architects/)
-2. **Singer & Singer Pc**, Wakefield<br>**781-245-4560**, Steve Singer. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: practice areas and a tap-to-call button.* [Front page made](https://joudrie.github.io/singer-and-singer/)
-3. **Principe & Strasnick, P.c.**, Saugus<br>**781-233-9191**, Edward Principe. “The website listed for your firm just says 'Site not found.'” *Offer: practice areas and a consultation request.*
-4. **LaRosa Toland Law Offices**, Woburn<br>**781-933-1726**. “I tried larosatolandlaw.com and couldn't get to your website.” *Offer: practice areas and a call button.*
-5. **Law Office of William F Crowley**, Reading<br>**781-942-2233**, William Crowley. “I couldn't find a website for your office, only directory listings.” *Offer: elder law services and a consultation button.*
-6. **Keating Law Office** ✓, Reading<br>**781-942-3663**. “Your site doesn't fit a phone screen: the words are tiny and the logo doesn't load.” *Offer: real estate closing help and a call button.*
-7. **Law Offices of Joshua N. Garick** ✓, Reading<br>**617-600-7520**, Joshua Garick. “Your site is tiny on a phone, and the bottom still says 2019.” *Offer: practice areas and a consultation button.*
-8. **Less Tax More Refund**, Saugus<br>**781-417-0829**. “The free Google web page listed for you now just shows an error.” *Offer: a button to book a tax appointment.*
-9. **Joseph Pinto Insurance Agency**, Wakefield<br>**781-224-0503**, Josephine Redford. “I couldn't find a website for you, only listing pages.” *Offer: a quote request form and phone number.* [Front page made](https://joudrie.github.io/joseph-pinto-insurance/)
-10. **Kimball & Kimball**, Lynnfield<br>**781-334-3200**. “I couldn't find a website for your firm, only lawyer directory listings.” *Offer: what you handle and how to book.*
-11. **Baker Law Office**, Lynnfield<br>**617-330-1330**. “I looked you up and bakerlawoffice.com is for sale.” *Offer: your injury cases and a free-consult button.*
-12. **Law Offices Of Susan Dematteo**, Reading<br>**781-942-2800**. “I looked you up and dematteofamilylaw.com doesn't load at all.” *Offer: family law, mediation and a consultation button.*
-13. **Parr & Parenteau, P.c.**, Woburn<br>**781-939-0901**. “parrparenteau.com, the website FindLaw lists for you, doesn't load.” *Offer: practice areas and a contact button.*
-14. **Mcavoy & Mcavoy Llp**, Melrose<br>**781-662-7900**. “I couldn't find a website for your firm, only lawyer directory listings.” *Offer: your practice areas and a call button.*
-15. **Law Offices of William J. Griset, Jr.**, Lynnfield<br>**781-246-3232**, William J. Griset. “Open your website on your phone: the logo at the top doesn't load, it's just a broken picture.” *Offer: injury and family law, free consultation button.*
-16. **Lawton & Lawton**, Woburn<br>**781-933-5070**. “I couldn't find a website for you, only directory listings.” *Offer: your lawyers, practice areas and directions.*
-17. **Latham Law Offices, Llc**, Reading<br>**781-942-4400**. “Your site is tiny on a phone: dark red words on dark brown, and the menu pictures are broken.” *Offer: estate and real estate help, easy to read.*
-18. **Law Office of Michelle Alberti Azzari**, Saugus<br>**781-233-1055**. “I couldn't find a website for your office, only lawyer directory listings.” *Offer: family law services and contact form.*
-19. **J Daniel Silverman Law Office**, Wakefield<br>**781-245-9019**, Jan Daniel Silverman. “I couldn't find a website for your office, only directory listings.” *Offer: your practice areas and a call button.*
-20. **Bell & Izzi**, Melrose<br>**781-665-3360**, Louis P. Izzi. “Your website runs off the side of my phone, and with https in front it won't open.” *Offer: real estate and estate planning services.*
-
-## Day 4, Fri Jan 8: Dentists, doctors, health
+## Day 3, Thu Jan 7: Dentists, doctors, health
 
 **Dentists, doctors, health.** Call 10 AM to noon. Ask for the office manager. Say: *“New patients look you up before they call.”*
 
@@ -112,23 +87,48 @@ Monday, January 18 is a holiday, so it's skipped.
 19. **Carlo Cecchetti, M.d., P.c**, Melrose<br>**781-665-2058**. “I couldn't find a website for your office, only doctor directory listings.” *Offer: procedure prep instructions and office directions.*
 20. **Melrose Center For Oral Health, Pc**, Melrose<br>**781-662-3335**. “I couldn't find a website for your office, only directory listings.” *Offer: a new patient form and office hours.*
 
+## Day 4, Fri Jan 8: Lawyers, accountants, insurance, design
+
+**Lawyers, accountants, insurance, design.** Call 10 AM to noon. Say: *“People look you up before they trust you with something big.”*
+
+1. **Css Architects**, Wakefield<br>**781-245-8400**, Kaja Martin-Savasta. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: photos of your town and housing projects.* [Front page made](https://joudrie.github.io/css-architects/)
+2. **Singer & Singer Pc**, Wakefield<br>**781-245-4560**, Steve Singer. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: practice areas and a tap-to-call button.* [Front page made](https://joudrie.github.io/singer-and-singer/)
+3. **Principe & Strasnick, P.c.**, Saugus<br>**781-233-9191**, Edward Principe. “The website listed for your firm just says 'Site not found.'” *Offer: practice areas and a consultation request.*
+4. **LaRosa Toland Law Offices**, Woburn<br>**781-933-1726**. “I tried larosatolandlaw.com and couldn't get to your website.” *Offer: practice areas and a call button.*
+5. **Law Office of William F Crowley**, Reading<br>**781-942-2233**, William Crowley. “I couldn't find a website for your office, only directory listings.” *Offer: elder law services and a consultation button.*
+6. **Keating Law Office** ✓, Reading<br>**781-942-3663**. “Your site doesn't fit a phone screen: the words are tiny and the logo doesn't load.” *Offer: real estate closing help and a call button.*
+7. **Law Offices of Joshua N. Garick** ✓, Reading<br>**617-600-7520**, Joshua Garick. “Your site is tiny on a phone, and the bottom still says 2019.” *Offer: practice areas and a consultation button.*
+8. **Less Tax More Refund**, Saugus<br>**781-417-0829**. “The free Google web page listed for you now just shows an error.” *Offer: a button to book a tax appointment.*
+9. **Joseph Pinto Insurance Agency**, Wakefield<br>**781-224-0503**, Josephine Redford. “I couldn't find a website for you, only listing pages.” *Offer: a quote request form and phone number.* [Front page made](https://joudrie.github.io/joseph-pinto-insurance/)
+10. **Kimball & Kimball**, Lynnfield<br>**781-334-3200**. “I couldn't find a website for your firm, only lawyer directory listings.” *Offer: what you handle and how to book.*
+11. **Baker Law Office**, Lynnfield<br>**617-330-1330**. “I looked you up and bakerlawoffice.com is for sale.” *Offer: your injury cases and a free-consult button.*
+12. **Law Offices Of Susan Dematteo**, Reading<br>**781-942-2800**. “I looked you up and dematteofamilylaw.com doesn't load at all.” *Offer: family law, mediation and a consultation button.*
+13. **Mcavoy & Mcavoy Llp**, Melrose<br>**781-662-7900**. “I couldn't find a website for your firm, only lawyer directory listings.” *Offer: your practice areas and a call button.*
+14. **Law Offices of William J. Griset, Jr.**, Lynnfield<br>**781-246-3232**, William J. Griset. “Open your website on your phone: the logo at the top doesn't load, it's just a broken picture.” *Offer: injury and family law, free consultation button.*
+15. **Lawton & Lawton**, Woburn<br>**781-933-5070**. “I couldn't find a website for you, only directory listings.” *Offer: your lawyers, practice areas and directions.*
+16. **Latham Law Offices, Llc**, Reading<br>**781-942-4400**. “Your site is tiny on a phone: dark red words on dark brown, and the menu pictures are broken.” *Offer: estate and real estate help, easy to read.*
+17. **Law Office of Michelle Alberti Azzari**, Saugus<br>**781-233-1055**. “I couldn't find a website for your office, only lawyer directory listings.” *Offer: family law services and contact form.*
+18. **J Daniel Silverman Law Office**, Wakefield<br>**781-245-9019**, Jan Daniel Silverman. “I couldn't find a website for your office, only directory listings.” *Offer: your practice areas and a call button.*
+19. **Bell & Izzi**, Melrose<br>**781-665-3360**, Louis P. Izzi. “Your website runs off the side of my phone, and with https in front it won't open.” *Offer: real estate and estate planning services.*
+20. **Ball Bros Adjustment Co.**, Saugus<br>**781-231-2380**. “I couldn't find a website for you, only directory listings.” *Offer: how to get help with a claim.*
+
 ## Day 5, Mon Jan 11: Builders and remodelers + Heating
 
 **Heating, plumbing, electric, roofs.** Call 8 to 10 AM, before the day gets busy. Say: *“When something breaks at home, people call the first company that looks real.”*
 
 1. **North Shore Plumbing and Heating**, Saugus<br>**781-953-7255**. “Your MapQuest listing's website button sends people to a plumber in British Columbia.” *Offer: your own phone number and services.*
-2. **A.J. Black**, Woburn<br>**781-935-1144**. “I couldn't find a website for you, only listings like Checkbook.” *Offer: a tap-to-call button for plumbing calls.*
-3. **Richard L Black Plumbing**, Woburn<br>**781-935-8129**. “I typed in richardblackplumbing.com and it sends your customers to a different phone number.” *Offer: your own number, big and tappable.*
-4. **Austin Service & Sales** ✓, Stoneham<br>**781-245-3838**. “Your website is tiny on a phone, I had to pinch to read it.” *Offer: a service call button for building managers.*
-5. **Doucet Roofing and Remodeling**, Woburn<br>**781-608-4816**. “I couldn't find a website for you, only directory listings.” *Offer: photos of your roofs and free estimates.*
 
 **Builders and remodelers.** Call 8 to 10 AM, before the day gets busy. Say: *“People want to see your work before they call.”*
 
-6. **MKJC Carpentry** ✓, Saugus<br>**857-236-6817**. “I tried mkjccarpentry.com and it doesn't open.” *Offer: photos of your decks and additions.*
-7. **Doucet Remodeling And Design Inc.**, Stoneham<br>**781-438-6225**, Stephen. “I looked you up and doucetremodeling.com shows an error page.” *Offer: photos of your kitchens and baths.*
-8. **Venice Construction, LLC**, Saugus<br>**617-429-0981**. “I looked you up and venice-construction.com is just an empty GoDaddy page.” *Offer: photos of your finished renovations.*
-9. **Halcon carpentry Inc** ✓, Saugus<br>**617-820-1784**. “I couldn't find a website for you, only your Facebook page.” *Offer: photos of your siding and deck jobs.*
-10. **Apex Remodeling Inc** ✓, Saugus<br>**617-501-3943**. “I couldn't find a website for you, only review listings.” *Offer: your great reviews next to job photos.*
+2. **MKJC Carpentry** ✓, Saugus<br>**857-236-6817**. “I tried mkjccarpentry.com and it doesn't open.” *Offer: photos of your decks and additions.*
+3. **Doucet Remodeling And Design Inc.**, Stoneham<br>**781-438-6225**, Stephen. “I looked you up and doucetremodeling.com shows an error page.” *Offer: photos of your kitchens and baths.*
+4. **Venice Construction, LLC**, Saugus<br>**617-429-0981**. “I looked you up and venice-construction.com is just an empty GoDaddy page.” *Offer: photos of your finished renovations.*
+5. **Boston Chimney & Tower Company, LLC**, Peabody<br>**978-531-6006**. “Your web address, bostonchimney.com, now goes to a GoDaddy domain-sale page.” *Offer: photos of your chimney and tower jobs.*
+6. **Halcon carpentry Inc** ✓, Saugus<br>**617-820-1784**. “I couldn't find a website for you, only your Facebook page.” *Offer: photos of your siding and deck jobs.*
+7. **Peabody Redemption Center Company** ✓, Peabody<br>**978-532-4110**. “I couldn't find a website for you, only directory listings.” *Offer: your hours and what you take back.*
+8. **Apex Remodeling Inc** ✓, Saugus<br>**617-501-3943**. “I couldn't find a website for you, only review listings.” *Offer: your great reviews next to job photos.*
+9. **Boston Black Top**, Peabody<br>**781-324-1555**. “I typed in bostonblacktop.net, the address on your Yellow Pages listing, and nothing loads.” *Offer: photos of driveways and lots you've paved.*
+10. **De Nisco Bros Masonry**, Peabody<br>**978-532-2299**. “Your web address, deniscobro.com, jumps to an error page written in Chinese.” *Offer: photos of your masonry and concrete work.*
 11. **Greenwood & Sons**, Melrose<br>**781-665-1848**, Barry Greenwood. “Your old web address now goes to a VistaPrint page saying Webs.com has been shut down.” *Offer: photos of your excavation and driveway jobs.*
 12. **Action Lead Paint Testing** ✓, Wakefield<br>**978-503-1765**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: a button to book a lead inspection.* [Front page made](https://joudrie.github.io/action-lead-paint-testing/)
 13. **IMA Construction Corp**, Stoneham<br>**857-540-6399**. “I looked you up and imaroofing.net says site not found.” *Offer: roofing job photos and a free estimate button.*
@@ -140,48 +140,101 @@ Monday, January 18 is a holiday, so it's skipped.
 19. **Windham Wood Interiors**, Woburn<br>**781-932-8572**. “I looked you up and only found a page with your address and phone, nothing showing your work.” *Offer: photos of your millwork.*
 20. **AA Fire Protection**, Saugus<br>**781-520-1718**. “Your site still says copyright 2012, and it looks that old.” *Offer: a clear button for 24-hour emergency calls.*
 
-## Day 6, Tue Jan 12: Shops + Garages + more
+## Day 6, Tue Jan 12: Garages + Shops + more
 
 **Garages, body shops, car places.** Call 9 to 11 AM. Say: *“When a car breaks down, people call the first place they can find.”*
 
-1. **Super Kleen Auto Detailing**, Saugus<br>**781-231-0399**. “I couldn't find a website for you, just a Facebook page and listings.” *Offer: detail packages and a booking button.*
-2. **George's Auto Body**, Woburn<br>**781-933-8544**. “I couldn't find a website for you, only review listings.” *Offer: photos of your work and estimate requests.*
-3. **Callahan Auto Service**, Woburn<br>**781-933-3303**. “I couldn't find a website for you, only review listings.” *Offer: what you fix and a call button.*
-4. **Nett Strings Co.**, Woburn<br>**781-935-0726**. “I looked you up and nettstringsco.com shows an error page.” *Offer: stringing prices and drop-off times.*
-5. **Holton Street Garage Inc** ✓, Woburn<br>**781-938-6614**. “I couldn't find a website for you, only listings like Checkbook and MapQuest.” *Offer: show your reviews and a call button.*
-6. **Auto Image Detailing**, Melrose<br>**978-502-8300**. “I couldn't find a website for you, only directory listings like Checkbook.” *Offer: photos of cars you've detailed.*
-7. **Automated Stereos**, Wakefield<br>**781-246-0045**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: remote starters and cameras, tap to call.* [Front page made](https://joudrie.github.io/auto-mated-stereos/)
-8. **Woburn Brake & Alignment** ✓, Woburn<br>**781-933-9844**. “I looked you up and only found a one-screen directory page with your address and hours.” *Offer: brake and alignment services with a call button.*
+1. **Jendriel Auto Body** ✓, Peabody<br>**978-826-5081**. “I looked you up and jendrielautobody.com doesn't load anymore.” *Offer: collision estimates and insurance claim help.*
+2. **Mike's Custom Auto Body** ✓, Peabody<br>**978-228-3205**. “I looked you up and mikescustomautobody.com just says 'Site not found'.” *Offer: photos of body work and estimate requests.*
+3. **Inline Autobody** ✓, Peabody<br>**978-531-6762**. “I looked you up and couldn't find a website for you, only directory listings.” *Offer: photos of repairs and an estimate request.*
+4. **Lofa Auto Body** ✓, Peabody<br>**781-244-7691**. “I looked you up and couldn't find a website for you, only directory listings.” *Offer: photos of body work and an estimate request.*
+5. **George's Auto Body**, Woburn<br>**781-933-8544**. “I couldn't find a website for you, only review listings.” *Offer: photos of your work and estimate requests.*
+6. **Callahan Auto Service**, Woburn<br>**781-933-3303**. “I couldn't find a website for you, only review listings.” *Offer: what you fix and a call button.*
+7. **Nett Strings Co.**, Woburn<br>**781-935-0726**. “I looked you up and nettstringsco.com shows an error page.” *Offer: stringing prices and drop-off times.*
+8. **Holton Street Garage Inc** ✓, Woburn<br>**781-938-6614**. “I couldn't find a website for you, only listings like Checkbook and MapQuest.” *Offer: show your reviews and a call button.*
+9. **Auto Image Detailing**, Melrose<br>**978-502-8300**. “I couldn't find a website for you, only directory listings like Checkbook.” *Offer: photos of cars you've detailed.*
+10. **Automated Stereos**, Wakefield<br>**781-246-0045**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: remote starters and cameras, tap to call.* [Front page made](https://joudrie.github.io/auto-mated-stereos/)
+11. **Woburn Brake & Alignment** ✓, Woburn<br>**781-933-9844**. “I looked you up and only found a one-screen directory page with your address and hours.” *Offer: brake and alignment services with a call button.*
 
-**Real estate.** Call 9 to 11 AM. Say: *“People look you up before they list with you.”*
+**Dentists, doctors, health.** Call 10 AM to noon. Ask for the office manager. Say: *“New patients look you up before they call.”*
 
-9. **Pat DeWolfe**, Reading<br>**781-258-0115**, Patricia DeWolfe. “PatDeWolfe.com doesn't load; I only found your page on the Leading Edge site.” *Offer: your own listings, reviews and contact button.*
-10. **Hixon + Bevilacqua Home Group** ✓, Lynnfield<br>**781-367-8584**, Christina Hixon. “I couldn't find a website for your team, only Christina's Coldwell Banker page.” *Offer: your team, sold homes and reviews.*
+12. **Robert F. Commito Md, Pc**, Stoneham<br>**781-662-8100**. “I couldn't find a website for your office, only directory listings.” *Offer: office hours and how to reach you.*
 
 **Shops, pets, everybody else.** Call 10 AM to noon. Say: *“People check your hours on their phone before they come.”*
 
-11. **Animal Kingdom**, Wakefield<br>**781-246-3313**. “I couldn't find a website for you, only a Facebook page.” *Offer: a button to book a dog groom.* [Front page made](https://joudrie.github.io/animal-kingdom/)
-12. **The Cat's Pajamas Inn**, Wakefield<br>**781-587-1298**, Patty McNamara. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: rates and a cat boarding reservation request.* [Front page made](https://joudrie.github.io/cats-pajamas-inn/)
-13. **Camelot Special Events & Tents, Inc.** ✓, Wakefield<br>**781-246-0101**, Mark Saponaro. “On my phone your home page runs off the side and leaves a blank strip.” *Offer: tent photos and a quick quote button.* [Front page made](https://joudrie.github.io/camelot-tents/)
-14. **A Better Companion**, Melrose<br>**781-662-4597**. “I tried your website, abettercompanion.net, and it doesn't open.” *Offer: daycare, grooming and training sign-up.*
-15. **Adams Animal Clinic**, Woburn<br>**781-933-3369**. “The web address listed for you, adamsanimalclinic1.placeweb.site, now shows a news site.” *Offer: hours, services and how to book.*
+13. **Elegant Paws**, Peabody<br>**978-535-9777**. “The website listed for you, valleylane.com, shows a for-sale page.” *Offer: grooming services and how to book.*
+14. **Adams Animal Clinic**, Woburn<br>**781-933-3369**. “The web address listed for you, adamsanimalclinic1.placeweb.site, now shows a news site.” *Offer: hours, services and how to book.*
+15. **Doggone Purr-Fect**, Peabody<br>**978-535-2956**. “The website listed for you, doggonepurrfect1.com, doesn't load.” *Offer: grooming for nervous or difficult dogs.*
 16. **A Pet's Choice**, Woburn<br>**781-933-1788**. “I looked you up and apetschoice.com is for sale.” *Offer: grooming, day care and how to book.*
 17. **McLaughlin Dello Russo Funeral Home** ✓, Woburn<br>**781-933-0083**. “Your website is tiny on a phone, and it still says 2009 at the bottom.” *Offer: obituaries and service times for families.*
 18. **TwiceAsNice Photography**, Saugus<br>**781-558-2001**. “Your website still says 2015 at the bottom and has a Google Plus button, which shut down years ago.” *Offer: newborn photos and a session request form.*
 19. **Wholesale Printing**, Woburn<br>**781-937-3357**. “Your website is tiny on a phone, and it still says 2008 at the bottom.” *Offer: a button to send a print file.*
 20. **Gregorys Graphics - Screen Printing, Embroidery and Signs**, Wakefield<br>**978-308-2115**. “Your website is tiny on my phone, I had to pinch to read it.” *Offer: photos of your custom printing and embroidery.* [Front page made](https://joudrie.github.io/gregorys-graphics/)
 
-## Day 7, Wed Jan 13: Gyms + Food + more
+## Day 7, Wed Jan 13: Heating + Painters
+
+**Heating, plumbing, electric, roofs.** Call 8 to 10 AM, before the day gets busy. Say: *“When something breaks at home, people call the first company that looks real.”*
+
+1. **Doroci Electrical Services**, Peabody<br>**978-531-0000**. “Your website, dorocielectric.com, says 'Site not found'.” *Offer: a tap-to-call button for electrical work.*
+2. **Steven C Papuchis Lic. Electrician**, Peabody<br>**978-815-4625**, Steven Papuchis. “Your web address, scpelectrician.com, says 'Site not found'.” *Offer: your electrical services and a call button.*
+3. **A.J. Black**, Woburn<br>**781-935-1144**. “I couldn't find a website for you, only listings like Checkbook.” *Offer: a tap-to-call button for plumbing calls.*
+4. **Richard L Black Plumbing**, Woburn<br>**781-935-8129**. “I typed in richardblackplumbing.com and it sends your customers to a different phone number.” *Offer: your own number, big and tappable.*
+5. **Austin Service & Sales** ✓, Stoneham<br>**781-245-3838**. “Your website is tiny on a phone, I had to pinch to read it.” *Offer: a service call button for building managers.*
+6. **Doucet Roofing and Remodeling**, Woburn<br>**781-608-4816**. “The website on your Yellow Pages listing, doucetroofingandremodeling.com, doesn't load.” *Offer: photos of your roofs and free estimates.*
+7. **Hinchey Brothers Plumbing Inc**, Melrose<br>**781-665-3919**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: a tap-to-call button for service.*
+8. **Platinum Plumbing Heating & Drain Cleaning**, Saugus<br>**866-840-6100**. “Your website is tiny on a phone, I had to pinch to read it.” *Offer: big tap-to-call button for emergencies.*
+9. **Doughty & Sons, Inc.**, Woburn<br>**781-932-3291**. “Your website is tiny on a phone, I had to pinch to read it.” *Offer: a tap-to-call button for heating service.*
+10. **John Novello- Electrician**, Woburn<br>**978-283-7348**, John Novello. “Your website is tiny on a phone, I had to pinch to read it.” *Offer: a tap-to-call button for electrical jobs.*
+11. **W-electrical Services Corporation**, Woburn<br>**781-281-2229**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: commercial project photos and a bid request.*
+12. **Chiller Technology**, Woburn<br>**781-491-0910**. “At the bottom of your website there are links that aren't yours. It looks like somebody hacked it.” *Offer: a clean, safe page for service calls.*
+13. **R Collins Electric**, Wakefield<br>**781-245-6599**. “I couldn't find a website for you, only listings like Houzz.” *Offer: electrical services you do and a call button.*
+
+**Painters, yards, cleaning, movers.** Call 8 to 10 AM, before the day gets busy. Say: *“People want to see your work before they call.”*
+
+14. **Woodmaster Tree Service** ✓, Wakefield<br>**781-246-8733**. “Yellow Pages sends people to woodmastertrees.com, and that page gives them somebody else's number.” *Offer: a call button for tree work estimates.* [Front page made](https://joudrie.github.io/woodmaster-tree/)
+15. **Davis Custom Painting** ✓, Wakefield<br>**508-395-8350**, Gary Davis. “Your web address just drops people on your Houzz page.” *Offer: photos of your interior painting and cabinets.* [Front page made](https://joudrie.github.io/davis-painting/)
+16. **Adam's Complete Landscaping Masonry Tree Service** ✓, Saugus<br>**781-346-4826**, Rony. “I couldn't find a website of your own, only Thumbtack and Facebook.” *Offer: photos of your tree and stone work.*
+17. **Safari Landscaping** ✓, Melrose<br>**781-710-9632**. “I couldn't find a website for you, only listings like Checkbook.” *Offer: photos of your landscaping jobs.*
+18. **Paul W Taylor Co**, Wakefield<br>**781-245-7080**. “Your website still says 2008 at the bottom.” *Offer: a form for a free moving estimate.* [Front page made](https://joudrie.github.io/taylor-moving/)
+19. **Saugus Center Taxi**, Saugus<br>**781-231-0010**. “I couldn't find a website for you, only directory listings.” *Offer: tap-to-call button for booking a ride.*
+20. **Acme Building Services, Inc.**, Wakefield<br>**781-245-1552**. “Your website shows up tiny on a phone; I had to pinch to read it.” *Offer: a quote request for commercial cleaning.*
+
+## Day 8, Thu Jan 14: Hair + Shops
 
 **Hair, nails, barbers, spas.** Call 10 to 11:30 AM, not Mondays. Say: *“People want your prices and a way to book from their phone.”*
 
-1. **Expertease Studio** ✓, Reading<br>**339-440-6942**. “I couldn't find a website of your own, only your GlossGenius booking page.” *Offer: hair color photos and a book button.*
+1. **Color Plus by Idania** ✓, Peabody<br>**978-532-2284**. “colorplus.us, listed as your website, now goes to a page selling the domain name.” *Offer: blowouts, extensions and bridal hair with booking.*
+2. **Expertease Studio** ✓, Reading<br>**339-440-6942**. “I couldn't find a website of your own, only your GlossGenius booking page.” *Offer: hair color photos and a book button.*
+3. **The Beauty Bar** ✓, Reading<br>**781-588-0050**, Katie Labriola. “I couldn't find a website of your own, only your GlossGenius booking page.” *Offer: facials, waxing and a book button.*
+4. **Gina's Paradise Esthetics** ✓, Reading<br>**508-631-2920**, Gina Connors. “I couldn't find a website of your own, only your GlossGenius booking page.” *Offer: waxing prices and a book button.*
+5. **Hair By Meredith** ✓, Reading<br>**617-221-6474**, Meredith Arsenault. “I couldn't find a website of your own, only your GlossGenius booking page.” *Offer: hair color photos and a book button.*
+6. **Bare By Tal** ✓, Saugus<br>**617-394-8711**. “I looked for barebytal.com and it doesn't open. I only found your GlossGenius booking page.” *Offer: waxing menu with prices and booking.*
+7. **Mirrored Image Hair Design Salon Spa Wakefield, MA**, Wakefield<br>**781-224-0123**. “When I open your website, my phone says it isn't secure.” *Offer: a secure site with services and phone.* [Front page made](https://joudrie.github.io/mirrored-image/)
+8. **Tina's Nails and Spa**, Wakefield<br>**781-245-0070**. “The bottom of your website still says 2016.” *Offer: nail menu with prices and photos.* [Front page made](https://joudrie.github.io/tinas-nails/)
+9. **Route 38 Barbershop** ✓, Woburn<br>**781-281-0268**. “I couldn't find a website for you, only your Booksy page.” *Offer: a button to book a cut.*
+10. **Love Joy Nails**, Saugus<br>**781-666-3959**. “I couldn't find a website for you, and lovejoynails.com is a salon in another state.” *Offer: nail prices and a button to book.*
+11. **Studio Deux** ✓, Stoneham<br>**617-777-2314**. “I couldn't find a website for you, only booking and wedding listing pages.” *Offer: wedding hair photos and a booking button.*
+12. **Elite Nails and Spa**, Woburn<br>**781-281-0254**. “I couldn't find a website for you, only a Fresha booking listing.” *Offer: nail services, prices and booking.*
+13. **Nina Celeste Beauty** ✓, Saugus<br>**617-671-8507**. “I couldn't find a website for you, only your GlossGenius booking page.” *Offer: treatments, photos and a booking button.*
+14. **BEX beauty studio**, Woburn<br>**603-986-0210**. “I couldn't find a website for you, only your GlossGenius booking page.” *Offer: service menu and prices with booking button.*
+15. **Just Nails**, Woburn<br>**781-935-4694**. “I couldn't find a website for you, only directory listings like Fresha.” *Offer: services, prices and hours on one page.*
+
+**Shops, pets, everybody else.** Call 10 AM to noon. Say: *“People check your hours on their phone before they come.”*
+
+16. **Animal Attraction**, Wakefield<br>**781-246-2212**. “I couldn't find a website for you, only a Facebook page.” *Offer: a button to book a grooming visit.* [Front page made](https://joudrie.github.io/animal-attraction/)
+17. **Animal Kingdom**, Wakefield<br>**781-246-3313**. “I couldn't find a website for you, only a Facebook page.” *Offer: a button to book a dog groom.* [Front page made](https://joudrie.github.io/animal-kingdom/)
+18. **The Cat's Pajamas Inn**, Wakefield<br>**781-587-1298**, Patty McNamara. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: rates and a cat boarding reservation request.* [Front page made](https://joudrie.github.io/cats-pajamas-inn/)
+19. **Camelot Special Events & Tents, Inc.** ✓, Wakefield<br>**781-246-0101**, Mark Saponaro. “On my phone your home page runs off the side and leaves a blank strip.” *Offer: tent photos and a quick quote button.* [Front page made](https://joudrie.github.io/camelot-tents/)
+20. **A Better Companion**, Melrose<br>**781-662-4597**. “I tried your website, abettercompanion.net, and it doesn't open.” *Offer: daycare, grooming and training sign-up.*
+
+## Day 9, Fri Jan 15: Gyms + Food
 
 **Gyms, classes, daycares.** Call 12:30 to 2:30 PM, before classes and at nap time. Say: *“Parents and new members look up the schedule before they call.”*
 
-2. **Ultraflex Gym** ✓, Saugus<br>**781-327-6659**. “Your web address, ultraflexusa.com, sends people to an Indonesian gambling site.” *Offer: membership info and hours.*
-3. **Catch the FUNk** ✓, Wakefield<br>**781-258-6807**, Sharon Wyatt. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: online class sign-up and schedule.* [Front page made](https://joudrie.github.io/catch-the-funk/)
-4. **Wakefield Bowladrome**, Wakefield<br>**781-245-7062**. “I couldn't find a website for you, only listings and a Facebook page.” *Offer: open hours, lane prices and parties.* [Front page made](https://joudrie.github.io/wakefield-bowladrome/)
+1. **Ultraflex Gym** ✓, Saugus<br>**781-327-6659**. “Your web address, ultraflexusa.com, sends people to an Indonesian gambling site.” *Offer: membership info and hours.*
+2. **Catch the FUNk** ✓, Wakefield<br>**781-258-6807**, Sharon Wyatt. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: online class sign-up and schedule.* [Front page made](https://joudrie.github.io/catch-the-funk/)
+3. **Wakefield Bowladrome**, Wakefield<br>**781-245-7062**. “I couldn't find a website for you, only listings and a Facebook page.” *Offer: open hours, lane prices and parties.* [Front page made](https://joudrie.github.io/wakefield-bowladrome/)
+4. **North Shore Childcare**, Peabody<br>**978-717-5178**. “The website on your Yellow Pages listing, nschildcare.com, doesn't load.” *Offer: your classrooms, hours and a tour request.*
 5. **Health & Home Care Training Center**, Wakefield<br>**781-222-5500**. “Your website, homecaretrainingcenter.com, shows an error page.” *Offer: CNA class dates and how to enroll.*
 6. **Porter Driving School**, Woburn<br>**781-281-1110**. “I looked you up and porterdrivingschool.com doesn't load at all.” *Offer: class dates and a sign-up button.*
 7. **Beyond Self Defense**, Wakefield<br>**781-246-0152**. “A kids' activity site lists beyondselfdefense.org as your website, and it doesn't load.” *Offer: your class schedule for kids and adults.*
@@ -202,123 +255,79 @@ Monday, January 18 is a holiday, so it's skipped.
 19. **Fred's Franks (Hot Dog Truck)** ✓, Wakefield<br>**978-818-0861**, Carl. “I went to fredsfranks.com and it says the account is suspended.” *Offer: today's hours, the truck's spot and menu.* [Front page made](https://joudrie.github.io/freds-franks/)
 20. **Caffe Italia**, Wakefield<br>**781-245-2245**. “Your website has a big 'Website Under Construction' banner across the top of the pages.” *Offer: your menu and hours, with no banner.* [Front page made](https://joudrie.github.io/caffe-italia/)
 
-## Day 8, Thu Jan 14: Heating + Painters + more
-
-**Heating, plumbing, electric, roofs.** Call 8 to 10 AM, before the day gets busy. Say: *“When something breaks at home, people call the first company that looks real.”*
-
-1. **Hinchey Brothers Plumbing Inc**, Melrose<br>**781-665-3919**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: a tap-to-call button for service.*
-2. **Platinum Plumbing Heating & Drain Cleaning**, Saugus<br>**866-840-6100**. “Your website is tiny on a phone, I had to pinch to read it.” *Offer: big tap-to-call button for emergencies.*
-3. **Doughty & Sons, Inc.**, Woburn<br>**781-932-3291**. “Your website is tiny on a phone, I had to pinch to read it.” *Offer: a tap-to-call button for heating service.*
-4. **John Novello- Electrician**, Woburn<br>**978-283-7348**, John Novello. “Your website is tiny on a phone, I had to pinch to read it.” *Offer: a tap-to-call button for electrical jobs.*
-5. **W-electrical Services Corporation**, Woburn<br>**781-281-2229**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: commercial project photos and a bid request.*
-6. **Chiller Technology**, Woburn<br>**781-491-0910**. “At the bottom of your website there are links that aren't yours. It looks like somebody hacked it.” *Offer: a clean, safe page for service calls.*
-7. **R Collins Electric**, Wakefield<br>**781-245-6599**. “I couldn't find a website for you, only listings like Houzz.” *Offer: electrical services you do and a call button.*
-
-**Painters, yards, cleaning, movers.** Call 8 to 10 AM, before the day gets busy. Say: *“People want to see your work before they call.”*
-
-8. **Woodmaster Tree Service** ✓, Wakefield<br>**781-246-8733**. “Yellow Pages sends people to woodmastertrees.com, and that page gives them somebody else's number.” *Offer: a call button for tree work estimates.* [Front page made](https://joudrie.github.io/woodmaster-tree/)
-9. **Davis Custom Painting** ✓, Wakefield<br>**508-395-8350**, Gary Davis. “Your web address just drops people on your Houzz page.” *Offer: photos of your interior painting and cabinets.* [Front page made](https://joudrie.github.io/davis-painting/)
-10. **Adam's Complete Landscaping Masonry Tree Service** ✓, Saugus<br>**781-346-4826**, Rony. “I couldn't find a website of your own, only Thumbtack and Facebook.” *Offer: photos of your tree and stone work.*
-11. **Safari Landscaping** ✓, Melrose<br>**781-710-9632**. “I couldn't find a website for you, only listings like Checkbook.” *Offer: photos of your landscaping jobs.*
-12. **Paul W Taylor Co**, Wakefield<br>**781-245-7080**. “Your website still says 2008 at the bottom.” *Offer: a form for a free moving estimate.* [Front page made](https://joudrie.github.io/taylor-moving/)
-13. **Saugus Center Taxi**, Saugus<br>**781-231-0010**. “I couldn't find a website for you, only directory listings.” *Offer: tap-to-call button for booking a ride.*
-14. **Acme Building Services, Inc.**, Wakefield<br>**781-245-1552**. “Your website shows up tiny on a phone; I had to pinch to read it.” *Offer: a quote request for commercial cleaning.*
-
-**Dentists, doctors, health.** Call 10 AM to noon. Ask for the office manager. Say: *“New patients look you up before they call.”*
-
-15. **Robert F. Commito Md, Pc**, Stoneham<br>**781-662-8100**. “I couldn't find a website for your office, only directory listings.” *Offer: office hours and how to reach you.*
-16. **Melrose Family Chiropractic and Sports Injury Centre**, Melrose<br>**781-665-1497**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: a button to request an appointment.*
-17. **Wu Rong-Jang DMD**, Stoneham<br>**781-438-6520**, Rong-Jang Wu. “Your site is tiny on a phone; I had to pinch to read it.” *Offer: office hours and a tap-to-call button.*
-18. **Woburn Smiles**, Woburn<br>**781-726-7788**. “I couldn't find a website for you, only listings like Zocdoc.” *Offer: a new patient form and appointment requests.*
-19. **Ideal EyeCare**, Reading<br>**781-942-9400**, John McHale. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: a button to call for an eye exam.*
-20. **Fischer Neurology Associates**, Melrose<br>**781-979-9009**. “fischerneurology.com just says Under Construction.” *Offer: office hours, referrals and patient forms.*
-
-## Day 9, Fri Jan 15: Hair + Lawyers + more
-
-**Hair, nails, barbers, spas.** Call 10 to 11:30 AM, not Mondays. Say: *“People want your prices and a way to book from their phone.”*
-
-1. **The Beauty Bar** ✓, Reading<br>**781-588-0050**, Katie Labriola. “I couldn't find a website of your own, only your GlossGenius booking page.” *Offer: facials, waxing and a book button.*
-2. **Gina's Paradise Esthetics** ✓, Reading<br>**508-631-2920**, Gina Connors. “I couldn't find a website of your own, only your GlossGenius booking page.” *Offer: waxing prices and a book button.*
-3. **Hair By Meredith** ✓, Reading<br>**617-221-6474**, Meredith Arsenault. “I couldn't find a website of your own, only your GlossGenius booking page.” *Offer: hair color photos and a book button.*
-4. **Bare By Tal** ✓, Saugus<br>**617-394-8711**. “I looked for barebytal.com and it doesn't open. I only found your GlossGenius booking page.” *Offer: waxing menu with prices and booking.*
-5. **Mirrored Image Hair Design Salon Spa Wakefield, MA**, Wakefield<br>**781-224-0123**. “When I open your website, my phone says it isn't secure.” *Offer: a secure site with services and phone.* [Front page made](https://joudrie.github.io/mirrored-image/)
-6. **Tina's Nails and Spa**, Wakefield<br>**781-245-0070**. “The bottom of your website still says 2016.” *Offer: nail menu with prices and photos.* [Front page made](https://joudrie.github.io/tinas-nails/)
-7. **Route 38 Barbershop** ✓, Woburn<br>**781-281-0268**. “I couldn't find a website for you, only your Booksy page.” *Offer: a button to book a cut.*
-8. **Love Joy Nails**, Saugus<br>**781-666-3959**. “I couldn't find a website for you, and lovejoynails.com is a salon in another state.” *Offer: nail prices and a button to book.*
-9. **Studio Deux** ✓, Stoneham<br>**617-777-2314**. “I couldn't find a website for you, only booking and wedding listing pages.” *Offer: wedding hair photos and a booking button.*
-10. **Elite Nails and Spa**, Woburn<br>**781-281-0254**. “I couldn't find a website for you, only a Fresha booking listing.” *Offer: nail services, prices and booking.*
-11. **Nina Celeste Beauty** ✓, Saugus<br>**617-671-8507**. “I couldn't find a website for you, only your GlossGenius booking page.” *Offer: treatments, photos and a booking button.*
-12. **BEX beauty studio**, Woburn<br>**603-986-0210**. “I couldn't find a website for you, only your GlossGenius booking page.” *Offer: service menu and prices with booking button.*
-13. **Just Nails**, Woburn<br>**781-935-4694**. “I couldn't find a website for you, only directory listings like Fresha.” *Offer: services, prices and hours on one page.*
-
-**Lawyers, accountants, insurance, design.** Call 10 AM to noon. Say: *“People look you up before they trust you with something big.”*
-
-14. **Ball Bros Adjustment Co.**, Saugus<br>**781-231-2380**. “I couldn't find a website for you, only directory listings.” *Offer: how to get help with a claim.*
-15. **Levenson Goldberg & Co** ✓, Woburn<br>**781-932-0220**. “Your website shows up tiny on a phone; I had to pinch to read it.” *Offer: what you do and a client login.*
-16. **Peter A. Belmonte Attorney At Law**, Melrose<br>**781-662-5755**, Peter A. Belmonte. “Your home page shows website setup instructions where your firm's information should be.” *Offer: divorce mediation and estate planning services.*
-17. **Law Offices Of Christopher R. Deagazio, Pc**, Woburn<br>**781-569-2170**, Christopher DeAgazio. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: real estate and business law, tap to call.*
-18. **Pioneer International Corp.**, Wakefield<br>**781-213-9450**. “I opened pioneerbos.com on a phone and got a blank grey screen.” *Offer: what you ship and a quote request.*
-19. **Kutchin & Sheehan, Llc**, Woburn<br>**781-281-8960**. “I opened kutchinlawgroup.com and all it says is 'Hello world! Welcome to WordPress.'” *Offer: who you are, what cases you take and a call button.*
-
-**Shops, pets, everybody else.** Call 10 AM to noon. Say: *“People check your hours on their phone before they come.”*
-
-20. **Animal Attraction**, Wakefield<br>**781-246-2212**. “I couldn't find a website for you, only a Facebook page.” *Offer: a button to book a grooming visit.* [Front page made](https://joudrie.github.io/animal-attraction/)
-
-## Day 10, Tue Jan 19: Real estate
+## Day 10, Tue Jan 19: Dentists + Lawyers + more
 
 **Real estate.** Call 9 to 11 AM. Say: *“People look you up before they list with you.”*
 
-1. **EXIT Realty Beatrice Assoc.**, Saugus<br>**617-764-5601**. “Your old web address, exitba.com, now opens a Thai site selling social media accounts.” *Offer: your agents and current listings.*
-2. **Real Estate with Emma**, Lynnfield<br>**617-240-0273**. “I couldn't find a website for you.” *Offer: your listings and a home value request.*
-3. **Angela DiRusso William Raveis Real Estate**, Lynnfield<br>**781-316-6930**. “I looked you up and found your William Raveis page, but no website of your own.” *Offer: your sold homes and client reviews.*
-4. **SmartHomes Realty**, Saugus<br>**781-710-4236**, Kevin Kelleher. “On smarthomesrealty.net, tap your phone number at the bottom: it dials 617-555-0100, not you.” *Offer: your real listings and a working phone link.*
+1. **Pat DeWolfe**, Reading<br>**781-258-0115**, Patricia DeWolfe. “PatDeWolfe.com doesn't load; I only found your page on the Leading Edge site.” *Offer: your own listings, reviews and contact button.*
+2. **Hixon + Bevilacqua Home Group** ✓, Lynnfield<br>**781-367-8584**, Christina Hixon. “I couldn't find a website for your team, only Christina's Coldwell Banker page.” *Offer: your team, sold homes and reviews.*
+3. **EXIT Realty Beatrice Assoc.**, Saugus<br>**617-764-5601**. “Your old web address, exitba.com, now opens a Thai site selling social media accounts.” *Offer: your agents and current listings.*
+4. **Real Estate with Emma**, Lynnfield<br>**617-240-0273**. “I couldn't find a website for you.” *Offer: your listings and a home value request.*
+5. **Angela DiRusso William Raveis Real Estate**, Lynnfield<br>**781-316-6930**. “I looked you up and found your William Raveis page, but no website of your own.” *Offer: your sold homes and client reviews.*
+6. **SmartHomes Realty**, Saugus<br>**781-710-4236**, Kevin Kelleher. “On smarthomesrealty.net, tap your phone number at the bottom: it dials 617-555-0100, not you.” *Offer: your real listings and a working phone link.*
 
-# Next: 153 more
+**Dentists, doctors, health.** Call 10 AM to noon. Ask for the office manager. Say: *“New patients look you up before they call.”*
+
+7. **Atlantic Dental Clinic** ✓, Peabody<br>**978-587-3330**. “When I tried www.atlanticdentalclinic.com it sent me to a page on a deli's website marked 'Unofficial Website'.” *Offer: a new patient form and office hours.*
+8. **Allied Homecare Services**, Peabody<br>**978-419-6582**. “The website on your Care.com listing, alliedcareservice.com, doesn't load.” *Offer: the home care services you provide.*
+9. **Melrose Family Chiropractic and Sports Injury Centre**, Melrose<br>**781-665-1497**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: a button to request an appointment.*
+10. **Wu Rong-Jang DMD**, Stoneham<br>**781-438-6520**, Rong-Jang Wu. “Your site is tiny on a phone; I had to pinch to read it.” *Offer: office hours and a tap-to-call button.*
+11. **Woburn Smiles**, Woburn<br>**781-726-7788**. “I couldn't find a website for you, only listings like Zocdoc.” *Offer: a new patient form and appointment requests.*
+12. **Ideal EyeCare**, Reading<br>**781-942-9400**, John McHale. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: a button to call for an eye exam.*
+13. **Fischer Neurology Associates**, Melrose<br>**781-979-9009**. “fischerneurology.com just says Under Construction.” *Offer: office hours, referrals and patient forms.*
+
+**Lawyers, accountants, insurance, design.** Call 10 AM to noon. Say: *“People look you up before they trust you with something big.”*
+
+14. **Arvanites Law Group**, Peabody<br>**978-777-5100**. “Your Birdeye listing links to www.scalawyers.com, and that address doesn't load.” *Offer: your practice areas and a consultation button.*
+15. **Melo's Construction**, Peabody<br>**978-375-1958**. “I tried melosconstruction.com, the website on your Yellow Pages listing, and it doesn't load.” *Offer: photos of your roofing and siding jobs.*
+16. **Levenson Goldberg & Co** ✓, Woburn<br>**781-932-0220**. “Your website shows up tiny on a phone; I had to pinch to read it.” *Offer: what you do and a client login.*
+17. **Peter A. Belmonte Attorney At Law**, Melrose<br>**781-662-5755**, Peter A. Belmonte. “Your home page shows website setup instructions where your firm's information should be.” *Offer: divorce mediation and estate planning services.*
+18. **Law Offices Of Christopher R. Deagazio, Pc**, Woburn<br>**781-569-2170**, Christopher DeAgazio. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: real estate and business law, tap to call.*
+19. **Pioneer International Corp.**, Wakefield<br>**781-213-9450**. “I opened pioneerbos.com on a phone and got a blank grey screen.” *Offer: what you ship and a quote request.*
+20. **Kutchin & Sheehan, Llc**, Woburn<br>**781-281-8960**. “I opened kutchinlawgroup.com and all it says is 'Hello world! Welcome to WordPress.'” *Offer: who you are, what cases you take and a call button.*
+
+# Next: 138 more
 
 Ready when the first 200 are done. These were looked up once, so check their website on your phone before you dial.
 
 **Heating, plumbing, electric, roofs.** Call 8 to 10 AM, before the day gets busy. Say: *“When something breaks at home, people call the first company that looks real.”*
 
-1. **Doroci Electrical Services**, Peabody<br>**978-531-0000**. “I looked you up and dorocielectric.com shows a Site Not Found page.” *Offer: services list and a request-a-quote button.*
-2. **Steven C Papuchis Lic. Electrician**, Peabody<br>**978-815-4625**, Steven Papuchis. “I looked you up and scpelectrician.com just says 'Site not found'.” *Offer: photos of your panel and repair work.*
-3. **Greg Hale Plumbing and Heating**, Medford<br>**617-628-3505**. “gregtheplumber.com shows a security warning because its certificate ran out in November.” *Offer: a click-to-call button for plumbing and heating.*
-4. **John Cacciatore Plumbing & Heating Inc**, Malden<br>**781-480-3267**. “Your web address, jcplg.com, doesn't load at all.” *Offer: a button to call for plumbing or heating.*
-5. **Peter Needham Electrical & HVAC**, Medford<br>**781-396-4800**. “peterneedhamelectrical.net shows a GoDaddy parked page, not your business.” *Offer: a button to call for electrical or HVAC.*
-6. **Inter-City Oil Heating**, Malden<br>**781-321-0565**. “I couldn't find a website for you, only directory listings.” *Offer: a button to request oil or heating service.*
-7. **Meford Plumbing Heating and Cooling**, Medford<br>**781-658-3097**. “I couldn't find a website for you, only directory listings.” *Offer: a button to call for heating repair.*
-8. **White's Plumbing & Heating**, Medford<br>**781-396-8877**. “Your website is tiny on a phone; I had to pinch to read it.” *Offer: an oil-to-gas conversion quote request.*
-9. **The Electricians And Company Inc.**, Malden<br>**800-479-0046**. “Your site is tiny on a phone and the bottom still says 2013.” *Offer: a tap-to-call button for electrical repairs.*
-10. **Waterworks Mechanical Inc.** ✓, Medford<br>**617-943-9897**, Peter McIlroy. “I looked you up and your website still says 'New website coming soon'.” *Offer: a call button for plumbing and drain repairs.*
-11. **M W Burns Electrical Contractors**, Medford<br>**781-396-0397**. “The pictures on your website don't load; there are blank spots on my phone.” *Offer: a button to request an electrical estimate.*
+1. **Greg Hale Plumbing and Heating**, Medford<br>**617-628-3505**. “gregtheplumber.com shows a security warning because its certificate ran out in November.” *Offer: a click-to-call button for plumbing and heating.*
+2. **John Cacciatore Plumbing & Heating Inc**, Malden<br>**781-480-3267**. “Your web address, jcplg.com, doesn't load at all.” *Offer: a button to call for plumbing or heating.*
+3. **Peter Needham Electrical & HVAC**, Medford<br>**781-396-4800**. “peterneedhamelectrical.net shows a GoDaddy parked page, not your business.” *Offer: a button to call for electrical or HVAC.*
+4. **Inter-City Oil Heating**, Malden<br>**781-321-0565**. “I couldn't find a website for you, only directory listings.” *Offer: a button to request oil or heating service.*
+5. **Meford Plumbing Heating and Cooling**, Medford<br>**781-658-3097**. “I couldn't find a website for you, only directory listings.” *Offer: a button to call for heating repair.*
+6. **White's Plumbing & Heating**, Medford<br>**781-396-8877**. “Your website is tiny on a phone; I had to pinch to read it.” *Offer: an oil-to-gas conversion quote request.*
+7. **The Electricians And Company Inc.**, Malden<br>**800-479-0046**. “Your site is tiny on a phone and the bottom still says 2013.” *Offer: a tap-to-call button for electrical repairs.*
+8. **Waterworks Mechanical Inc.** ✓, Medford<br>**617-943-9897**, Peter McIlroy. “I looked you up and your website still says 'New website coming soon'.” *Offer: a call button for plumbing and drain repairs.*
+9. **M W Burns Electrical Contractors**, Medford<br>**781-396-0397**. “The pictures on your website don't load; there are blank spots on my phone.” *Offer: a button to request an electrical estimate.*
 
 **Builders and remodelers.** Call 8 to 10 AM, before the day gets busy. Say: *“People want to see your work before they call.”*
 
-1. **Boston Chimney & Tower Company, LLC**, Peabody<br>**978-531-6006**. “I looked you up and bostonchimney.com goes to a page selling the web address.” *Offer: photos of your chimney and tower jobs.*
-2. **Peabody Redemption Center Company** ✓, Peabody<br>**978-532-4110**. “I couldn't find a website for you, only directory listings.” *Offer: your hours and which cans you take.*
-3. **E A Colangeli Construction**, Malden<br>**781-324-9093**. “Your website, eacolangeli.com, gives a security warning instead of loading.” *Offer: photos of your building projects.*
-4. **The Gutter Giants**, Medford<br>**857-829-9852**. “theguttergiants.com shows a "Site not found" page.” *Offer: a free estimate button for gutter work.*
-5. **Boston Black Top**, Peabody<br>**781-324-1555**. “I looked you up and bostonblacktop.net, the website on your Yellow Pages listing, doesn't load.” *Offer: driveway photos and a free estimate button.*
-6. **De Nisco Bros Masonry**, Peabody<br>**978-532-2299**. “Your Superpages listing links to deniscobro.com, and that opens an error page in Chinese.” *Offer: photos of your masonry and concrete work.*
-7. **CC Cruz Carpentry Corp.**, Malden<br>**617-460-3961**. “Your Yellow Pages listing links to gosafeh20.com, and that address doesn't load.” *Offer: photos of your carpentry jobs.*
-8. **Iccom Services Inc**, Medford<br>**781-393-0334**. “I couldn't find a website for you, only directory listings.” *Offer: a list of your cleaning services.*
-9. **Delta Design & Construction**, Medford<br>**781-395-0600**. “Your web address, deltaconstruct.com, now goes to a page offering it for sale.” *Offer: photos of your design-build projects.*
-10. **American Chimney Sweeps, Inc** ✓, Peabody<br>**978-532-9200**. “Your website doesn't resize for a phone; you have to pinch to read it.” *Offer: a button to book a chimney cleaning.*
-11. **Leblanc's Overhead Doors**, Peabody<br>**781-233-4646**. “Your website, leblancoverheaddoors.com, just says 'Site Offline'.” *Offer: a garage door repair request button.*
-12. **The Chimney Guys Peabody MA**, Peabody<br>**978-977-9900**. “Your web address, thechimneyguys1ma.com, now just shows a GoDaddy parking page.” *Offer: a button to book a chimney inspection.*
-13. **Coelho Contracting**, Medford<br>**781-391-0989**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: photos of your kitchen and bathroom jobs.*
-14. **Creative Kids Inc**, Peabody<br>**978-535-3383**. “I couldn't find a website for you, only child care directory listings.” *Offer: ages, hours and a tour request form.*
-15. **North Shore Chimneys**, Peabody<br>**978-531-9205**. “I couldn't find a website for you. Your Yellow Pages listing just sends people to Yelp.” *Offer: a button to book a chimney sweep.*
-16. **Essex Seamless Gutters INC.**, Peabody<br>**978-531-5064**. “Your website still says 2015 at the bottom and has a Google Plus button, which shut down years ago.” *Offer: photos of your gutter and leaf guard jobs.*
-17. **Artistic Stoneworks**, Malden<br>**781-307-8916**. “I couldn't find a website for you, only directory listings.” *Offer: photos of your patios and stone walls.*
-18. **Highland Development**, Medford<br>**781-393-0006**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: photos of your finished building projects.*
-19. **The Fireplace Guys LLC**, Malden<br>**617-455-5086**. “Your website still has the COVID-19 safety notice on it, and the bottom says 2021.” *Offer: a button to book fireplace service or repair.*
-20. **Boston Masonry Restoration**, Malden<br>**617-417-8517**. “I couldn't find a website of your own, only a directory page on localsearch.com.” *Offer: photos of your brick and stone work.*
-21. **J P Pino General Contracting**, Medford<br>**781-395-3948**. “I couldn't find a website for you, only directory listings.” *Offer: job photos and a call button.*
-22. **Medford Properties**, Medford<br>**781-395-1600**. “I couldn't find a website for you, only directory listings.” *Offer: photos of your design and building work.*
-23. **Healey Bros**, Medford<br>**781-316-6133**. “I couldn't find a website for you, only directory listings.” *Offer: window photos and a free estimate button.*
-24. **Omjoza Construction Inc**, Medford<br>**781-395-1444**. “I couldn't find a website for you, only directory listings.” *Offer: project photos and a call button.*
-25. **Boston Foam Insulators Llc**, Peabody<br>**978-663-4362**. “I couldn't find a website for you, only directory listings.” *Offer: photos of foam jobs and a quote button.*
-26. **Le Grand Chic**, Medford<br>**781-395-9622**. “I looked you up and legrandchic.net only says 'We'll Be Right Back.'” *Offer: your alteration services and a call button.*
+1. **E A Colangeli Construction**, Malden<br>**781-324-9093**. “Your website, eacolangeli.com, gives a security warning instead of loading.” *Offer: photos of your building projects.*
+2. **H K Tailoring** ✓, Medford<br>**781-483-3340**. “I couldn't find a website for your shop, only directory listings like MapQuest.” *Offer: your alterations list and shop hours.*
+3. **The Gutter Giants**, Medford<br>**857-829-9852**. “theguttergiants.com shows a "Site not found" page.” *Offer: a free estimate button for gutter work.*
+4. **Nunzio's Upholstering**, Medford<br>**781-396-7224**. “I looked you up and couldn't find a website for you, only listings like Birdeye.” *Offer: before and after photos of your reupholstery.*
+5. **CC Cruz Carpentry Corp.**, Malden<br>**617-460-3961**. “Your Yellow Pages listing links to gosafeh20.com, and that address doesn't load.” *Offer: photos of your carpentry jobs.*
+6. **Iccom Services Inc**, Medford<br>**781-393-0334**. “I couldn't find a website for you, only directory listings.” *Offer: a list of your cleaning services.*
+7. **Delta Design & Construction**, Medford<br>**781-395-0600**. “Your web address, deltaconstruct.com, now goes to a page offering it for sale.” *Offer: photos of your design-build projects.*
+8. **American Chimney Sweeps, Inc** ✓, Peabody<br>**978-532-9200**. “Your site is tiny on a phone; I had to pinch to read it.” *Offer: your stove shop and a sweep request.*
+9. **Leblanc's Overhead Doors**, Peabody<br>**781-233-4646**. “Your website, leblancoverheaddoors.com, just says 'Site Offline'.” *Offer: a button to request garage door service.*
+10. **The Chimney Guys Peabody MA**, Peabody<br>**978-977-9900**. “Your old address, thechimneyguys1ma.com, shows a GoDaddy parking page.” *Offer: a button to book a chimney cleaning.*
+11. **Coelho Contracting**, Medford<br>**781-391-0989**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: photos of your kitchen and bathroom jobs.*
+12. **Creative Kids Inc**, Peabody<br>**978-535-3383**. “I couldn't find a website for you, only directory listings.” *Offer: programs, hours and an enrollment inquiry form.*
+13. **North Shore Chimneys**, Peabody<br>**978-531-9205**. “I couldn't find a website for you, only Yelp and directory listings.” *Offer: chimney cleaning requests and your stove installs.*
+14. **Essex Seamless Gutters INC.**, Peabody<br>**978-531-5064**. “Your site still has a Google Plus button, and Google Plus shut down in 2019.” *Offer: photos of recent gutter jobs up front.*
+15. **Artistic Stoneworks**, Malden<br>**781-307-8916**. “I couldn't find a website for you, only directory listings.” *Offer: photos of your patios and stone walls.*
+16. **Highland Development**, Medford<br>**781-393-0006**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: photos of your finished building projects.*
+17. **The Fireplace Guys LLC**, Malden<br>**617-455-5086**. “Your website still has the COVID-19 safety notice on it, and the bottom says 2021.” *Offer: a button to book fireplace service or repair.*
+18. **Boston Masonry Restoration**, Malden<br>**617-417-8517**. “I couldn't find a website of your own, only a directory page on localsearch.com.” *Offer: photos of your brick and stone work.*
+19. **J P Pino General Contracting**, Medford<br>**781-395-3948**. “I couldn't find a website for you, only directory listings.” *Offer: job photos and a call button.*
+20. **Medford Properties**, Medford<br>**781-395-1600**. “I couldn't find a website for you, only directory listings.” *Offer: photos of your design and building work.*
+21. **Healey Bros**, Medford<br>**781-316-6133**. “I couldn't find a website for you, only directory listings.” *Offer: window photos and a free estimate button.*
+22. **Omjoza Construction Inc**, Medford<br>**781-395-1444**. “I couldn't find a website for you, only directory listings.” *Offer: project photos and a call button.*
+23. **Boston Foam Insulators Llc**, Peabody<br>**978-663-4362**. “I couldn't find a website for you, only directory pages.” *Offer: a free insulation estimate request form.*
+24. **Le Grand Chic**, Medford<br>**781-395-9622**. “I looked you up and legrandchic.net only says 'We'll Be Right Back.'” *Offer: your alteration services and a call button.*
 
 **Painters, yards, cleaning, movers.** Call 8 to 10 AM, before the day gets busy. Say: *“People want to see your work before they call.”*
 
@@ -327,69 +336,66 @@ Ready when the first 200 are done. These were looked up once, so check their web
 3. **Evergreen Tree & Landscape Company**, Medford<br>**781-393-9808**. “The website on your listing, masstreeandlandscape.com, doesn't open.” *Offer: photos of your tree and landscaping work.*
 4. **perezlandscape and construction**, Medford<br>**617-767-2972**. “Your web address, perezlandscapeandconstruction.net, doesn't open at all.” *Offer: photos of your landscaping and construction jobs.*
 5. **Junk Removal Hayoo Corp** ✓, Malden<br>**617-634-2444**. “hayoo.site is just a contact card: no services or photos of your work.” *Offer: photos of junk jobs and a quote request.*
-6. **Mallias towing**, Peabody<br>**978-531-9832**. “I couldn't find a website for you, only directory listings, and they don't agree on your address.” *Offer: a tap-to-call button for towing.*
+6. **Mallias towing**, Peabody<br>**978-531-9832**. “I couldn't find a website for you, only directory listings.” *Offer: a tap-to-call button for towing.*
 7. **Mas Painting**, Medford<br>**781-526-9856**. “The web address on your Yellow Pages listing, maspainting.com, goes to a domain sales page.” *Offer: photos of your painting jobs.*
 8. **Comak Brothers Landscaping**, Peabody<br>**978-535-1227**, Bruce or Barry Comak. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: photos of your patios and stonework.*
 9. **Malden Sewer Cleaning**, Malden<br>**781-480-7327**. “I couldn't find a website for you, only directory listings.” *Offer: a tap-to-call button for sewer emergencies.*
 
 **Garages, body shops, car places.** Call 9 to 11 AM. Say: *“When a car breaks down, people call the first place they can find.”*
 
-1. **Jendriel Auto Body** ✓, Peabody<br>**978-826-5081**. “I looked you up and jendrielautobody.com doesn't load anymore.” *Offer: collision estimates and insurance claim help.*
-2. **Mike's Custom Auto Body** ✓, Peabody<br>**978-228-3205**. “I looked you up and mikescustomautobody.com just says 'Site not found'.” *Offer: photos of body work and estimate requests.*
-3. **A & F Autobody Repair**, Peabody<br>**978-531-0304**. “I looked you up and anfautobody.com just says the page cannot be displayed.” *Offer: collision repair details and estimate requests.*
-4. **Inline Autobody** ✓, Peabody<br>**978-531-6762**. “I looked you up and couldn't find a website for you, only directory listings.” *Offer: photos of repairs and an estimate request.*
-5. **Finest Auto Body**, Medford<br>**781-219-3038**. “Your web address, finestautobodyinc.com, doesn't load at all.” *Offer: before and after photos, free estimate button.*
-6. **Johnson's Transmission**, Medford<br>**781-396-8484**. “Your web address, johnsontransmissionsmedford.com, doesn't load.” *Offer: your transmission services and a call button.*
-7. **Alex's Auto Repair**, Medford<br>**781-396-6100**. “The web address I have for you, alexautoglass.com, sends people to an unrelated news page.” *Offer: your repair list and a booking button.*
-8. **Lofa Auto Body** ✓, Peabody<br>**781-244-7691**. “I looked you up and couldn't find a website for you, only directory listings.” *Offer: photos of body work and an estimate request.*
-9. **National Collision Center of Malden, LLC**, Malden<br>**781-480-4228**. “I looked you up and nationalcollisionma.com doesn't load.” *Offer: collision repair photos and an estimate request.*
-10. **Automotive Services of Boston**, Medford<br>**781-395-1330**. “Your old web address, medfordautomotive.com, now goes to a page offering it for sale.” *Offer: a button to book a repair visit.*
-11. **Pasquale Autobody**, Medford<br>**781-391-3663**. “pasqualeautobody.com, the web address on your Yellow Pages listing, doesn't load.” *Offer: photos of your body work and an estimate button.*
-12. **Turn Key Auto Repair**, Peabody<br>**978-880-1919**. “I looked you up and turnkeyauto.repair says the site has been deleted.” *Offer: services list and a button to book repairs.*
-13. **PK Motor Cars**, Peabody<br>**978-826-7403**. “I couldn't find a website for you, only directory pages.” *Offer: your cars for sale, with photos and prices.*
-14. **Bodyworks Unlimited Inc.**, Malden<br>**781-322-1606**. “I looked you up and bodyworksunlimitedinc.com doesn't load.” *Offer: collision repair photos and an estimate request.*
-15. **Luis Auto Body**, Peabody<br>**978-532-2382**. “I looked you up and luisautobody.com shows an error page.” *Offer: collision repair services and an estimate request.*
-16. **Eurasia Collision and Service Center**, Malden<br>**781-324-4466**. “I looked you up and eurasiaautocollision.com doesn't load.” *Offer: collision repair photos and an estimate request.*
-17. **Overlander**, Malden<br>**781-397-2900**. “The web address listed for you, overlanderboston.com, doesn't open.” *Offer: a button to book European car service.*
-18. **Elite Collision And Repair**, Malden<br>**781-480-4531**. “The web address listed for you, impactcollisionmalden.com, doesn't open.” *Offer: a button to ask for a collision estimate.*
-19. **Exclusive Auto Design**, Malden<br>**781-480-4442**. “The web address listed for you, exclusiveautodesign.com, doesn't open.” *Offer: before and after photos of body work.*
-20. **Malden Machine**, Malden<br>**781-322-3246**. “I couldn't find a website for you, only directory listings.” *Offer: your machine shop and repair services listed.*
-21. **Foreign & Domestic Auto Service**, Medford<br>**781-391-0808**. “I couldn't find a website for you, only a Yelp page and directory listings.” *Offer: your repair services and a call button.*
-22. **Sams Auto Care**, Medford<br>**339-674-9283**. “I couldn't find a website for you, only directory listings.” *Offer: your repair services and a call button.*
-23. **Tanner City Auto Body Repair**, Peabody<br>**978-532-3212**. “On my phone your site is just one photo and a call button; it doesn't say what work you do.” *Offer: your collision services and night drop-off.*
-24. **Finishline Auto Body and Repair**, Malden<br>**781-605-2281**. “I couldn't find a website for you, only directory listings.” *Offer: photos of collision repairs, before and after.*
-25. **Al's Auto Center**, Malden<br>**617-455-8087**. “I couldn't find a website for you, only directory listings.” *Offer: a button to request a repair appointment.*
-26. **Masters Auto Collision**, Malden<br>**781-605-0499**. “I couldn't find a website for you, only directory listings.” *Offer: collision repair photos and an estimate button.*
-27. **Peterson's Automotive**, Peabody<br>**978-535-0741**. “I couldn't find your own website, just a listing page that files you under used car dealers.” *Offer: collision repair work and estimate requests.*
-28. **Chicken and Shakes Automotive**, Medford<br>**617-628-6622**. “I couldn't find a website for you, only directory listings.” *Offer: your repair services and a call button.*
-29. **J.K.A Auto & Truck Center**, Malden<br>**781-324-9741**. “I couldn't find a website for you, only directory listings.” *Offer: a clear list of your auto services.*
-30. **GP Motorcycles**, Malden<br>**781-321-8877**. “I couldn't find a website for you, only listings and a Facebook link.” *Offer: your repair services and shop hours.*
-31. **R.N.B. Auto Works**, Peabody<br>**978-778-8505**. “I couldn't find a website of your own, only directory listings.” *Offer: your repair services and a call button.*
-32. **Unlimited Auto and Truck Repair**, Peabody<br>**978-977-0199**. “I couldn't find a website of your own, only directory listings.” *Offer: your truck and auto repair services.*
-33. **Hillside Machine Inc**, Malden<br>**781-321-9625**, Paul Renzella. “Your website is tiny on a phone, I had to pinch to read it, and the bottom still says 2010.” *Offer: your diesel engine rebuilding services, readable on phones.*
-34. **Boston Auto Works**, Malden<br>**781-500-0553**. “Your website, bostonautoworks.com, still has Latin filler text where your reviews should be.” *Offer: your auto services and a quote request.*
-35. **United Auto & Truck Services**, Malden<br>**781-322-0606**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: a button to schedule a state inspection.*
-36. **Middlesex Collision Inc**, Malden<br>**781-322-0700**. “I couldn't find a website for you, only directory listings.” *Offer: a button to ask for a tow or estimate.*
-37. **Exchange Brake & Alignment Inc**, Malden<br>**781-322-2900**. “I couldn't find a website for you, only directory listings.” *Offer: a button to call about brake work.*
+1. **Autos Bazaar**, Malden<br>**781-786-2922**. “I went to autosbazaar.com and it says the domain is no longer active.” *Offer: your cars for sale with photos and prices.*
+2. **T&J Auto Service, Inc.**, Malden<br>**781-397-0801**. “I typed in tjautoservice.com, the web address listed for you, and got an auto shop in Arlington, Virginia.” *Offer: your repair and auto glass services.*
+3. **Finest Auto Body**, Medford<br>**781-219-3038**. “Your web address, finestautobodyinc.com, doesn't load at all.” *Offer: before and after photos, free estimate button.*
+4. **Johnson's Transmission**, Medford<br>**781-396-8484**. “Your web address, johnsontransmissionsmedford.com, doesn't load.” *Offer: your transmission services and a call button.*
+5. **Alex's Auto Repair**, Medford<br>**781-396-6100**. “The web address I have for you, alexautoglass.com, sends people to an unrelated news page.” *Offer: your repair list and a booking button.*
+6. **Tire Center William**, Malden<br>**857-266-2701**. “I looked you up and couldn't find a website for you, only review listings.” *Offer: call button for tires, with directions.*
+7. **National Collision Center of Malden, LLC**, Malden<br>**781-480-4228**. “I looked you up and nationalcollisionma.com doesn't load.” *Offer: collision repair photos and an estimate request.*
+8. **Automotive Services of Boston**, Medford<br>**781-395-1330**. “Your old web address, medfordautomotive.com, now goes to a page offering it for sale.” *Offer: a button to book a repair visit.*
+9. **Pasquale Autobody**, Medford<br>**781-391-3663**. “pasqualeautobody.com, the web address on your Yellow Pages listing, doesn't load.” *Offer: photos of your body work and an estimate button.*
+10. **Turn Key Auto Repair**, Peabody<br>**978-880-1919**. “I looked you up and turnkeyauto.repair just says 'No such website'.” *Offer: services list and a button to book repairs.*
+11. **PK Motor Cars**, Peabody<br>**978-826-7403**. “I couldn't find a website for you, only directory pages, and they disagree on whether you're open Saturdays.” *Offer: your cars for sale and correct hours.*
+12. **Bodyworks Unlimited Inc.**, Malden<br>**781-322-1606**. “I looked you up and bodyworksunlimitedinc.com doesn't load.” *Offer: collision repair photos and an estimate request.*
+13. **Luis Auto Body**, Peabody<br>**978-532-2382**. “I looked you up and luisautobody.com doesn't work: a security warning, or a 'no site found' page in Chinese.” *Offer: collision repair services and an estimate request.*
+14. **Eurasia Collision and Service Center**, Malden<br>**781-324-4466**. “I looked you up and eurasiaautocollision.com doesn't load.” *Offer: collision repair photos and an estimate request.*
+15. **Overlander**, Malden<br>**781-397-2900**. “The web address listed for you, overlanderboston.com, doesn't open.” *Offer: a button to book European car service.*
+16. **Elite Collision And Repair**, Malden<br>**781-480-4531**. “The web address listed for you, impactcollisionmalden.com, doesn't open.” *Offer: a button to ask for a collision estimate.*
+17. **Exclusive Auto Design**, Malden<br>**781-480-4442**. “The web address listed for you, exclusiveautodesign.com, doesn't open.” *Offer: before and after photos of body work.*
+18. **Malden Machine**, Malden<br>**781-322-3246**. “I couldn't find a website for you, only directory listings.” *Offer: your machine shop and repair services listed.*
+19. **Foreign & Domestic Auto Service**, Medford<br>**781-391-0808**. “I couldn't find a website for you, only a Yelp page and directory listings.” *Offer: your repair services and a call button.*
+20. **Sams Auto Care**, Medford<br>**339-674-9283**. “I couldn't find a website for you, only directory listings.” *Offer: your repair services and a call button.*
+21. **Tanner City Auto Body Repair**, Peabody<br>**978-532-3212**, Rogerio or Tony. “On a phone your site is one photo and a call button; the Services page you have on a computer isn't there.” *Offer: your collision services and night drop-off.*
+22. **Finishline Auto Body and Repair**, Malden<br>**781-605-2281**. “I couldn't find a website for you, only directory listings.” *Offer: photos of collision repairs, before and after.*
+23. **Al's Auto Center**, Malden<br>**617-455-8087**. “I couldn't find a website for you, only directory listings.” *Offer: a button to request a repair appointment.*
+24. **Masters Auto Collision**, Malden<br>**781-605-0499**. “I couldn't find a website for you, only directory listings.” *Offer: collision repair photos and an estimate button.*
+25. **Peterson's Automotive**, Peabody<br>**978-535-0741**. “I couldn't find your own website, just a listing page that files you under used car dealers.” *Offer: collision repair work and estimate requests.*
+26. **Chicken and Shakes Automotive**, Medford<br>**617-628-6622**. “I couldn't find a website for you, only directory listings.” *Offer: your repair services and a call button.*
+27. **J.K.A Auto & Truck Center**, Malden<br>**781-324-9741**. “I couldn't find a website for you, only directory listings.” *Offer: a clear list of your auto services.*
+28. **GP Motorcycles**, Malden<br>**781-321-8877**. “I couldn't find a website for you, only listings and a Facebook link.” *Offer: your repair services and shop hours.*
+29. **R.N.B. Auto Works**, Peabody<br>**978-778-8505**. “I couldn't find a website of your own, only directory listings.” *Offer: your repair services and a call button.*
+30. **Unlimited Auto and Truck Repair**, Peabody<br>**978-977-0199**. “I couldn't find a website of your own, only directory listings.” *Offer: your truck and auto repair services.*
+31. **Hillside Machine Inc**, Malden<br>**781-321-9625**, Paul Renzella. “Your website is tiny on a phone, I had to pinch to read it, and the bottom still says 2010.” *Offer: your diesel engine rebuilding services, readable on phones.*
+32. **Boston Auto Works**, Malden<br>**781-500-0553**. “Your website, bostonautoworks.com, still has Latin filler text where your reviews should be.” *Offer: your auto services and a quote request.*
+33. **United Auto & Truck Services**, Malden<br>**781-322-0606**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: a button to schedule a state inspection.*
+34. **Middlesex Collision Inc**, Malden<br>**781-322-0700**. “I couldn't find a website for you, only directory listings.” *Offer: a button to ask for a tow or estimate.*
+35. **Exchange Brake & Alignment Inc**, Malden<br>**781-322-2900**. “I couldn't find a website for you, only directory listings.” *Offer: a button to call about brake work.*
 
 **Hair, nails, barbers, spas.** Call 10 to 11:30 AM, not Mondays. Say: *“People want your prices and a way to book from their phone.”*
 
 1. **The Men's Room** ✓, Medford<br>**781-393-0010**, Mike Novia. “Your Booksy page links to mensroommedford.com, and that website doesn't load.” *Offer: prices, hours and a button to book.*
-2. **Color Plus by Idania** ✓, Peabody<br>**978-532-2284**. “Your old web address, colorplus.us, now goes to a page selling the name.” *Offer: blowouts, extensions and bridal hair with booking.*
-3. **Maurizio Salon & Day Spa**, Peabody<br>**978-535-9988**. “I couldn't find a website for you, only directory listings.” *Offer: a service menu with prices and booking.*
-4. **Fernandez Style Barber Shop** ✓, Malden<br>**781-480-4097**. “I couldn't find a website for you, only your Booksy page and directory listings.” *Offer: your barbers, photos and a booking button.*
-5. **Hairspace Salon & Spa** ✓, Medford<br>**781-888-4725**. “I couldn't find a website for you, only your Vagaro booking page.” *Offer: your hair, skin and lash services with booking.*
-6. **Like a Boss Barber Shop** ✓, Medford<br>**617-294-4170**. “I couldn't find a website for you, only your Booksy booking page.” *Offer: haircut and beard prices with a booking button.*
-7. **Luxe Beauty Spa** ✓, Peabody<br>**978-438-0944**. “I couldn't find a website for you, only a Vagaro booking page.” *Offer: lash and brow photos with booking.*
-8. **BatCave** ✓, Malden<br>**617-949-1184**, Bethany Terrill. “I couldn't find a website of your own, only a Linktree and a booking page.” *Offer: your haircut menu and a booking button.*
-9. **The Foil Lounge**, Peabody<br>**978-766-3177**. “I couldn't find a website for you, only a Vagaro booking page.” *Offer: photos of your color work and booking.*
-10. **Teased Hair Studio**, Peabody<br>**978-871-2401**. “Your booking page sends people to Facebook for a website.” *Offer: hair photos, prices and a booking button.*
-11. **KSH&CO Beauty**, Peabody<br>**978-717-5917**. “Your kshcobeauty.com just forwards to a Vagaro booking page.” *Offer: photos of your hair work and booking.*
-12. **Expert Eyebrow Threading**, Malden<br>**781-333-1459**. “I couldn't find a website for you, only directory listings.” *Offer: your services, prices and hours.*
-13. **E&C Barber Shop**, Malden<br>**781-397-7740**. “I couldn't find a website for you, only directory listings.” *Offer: your hours, prices and a call button.*
-14. **Eyebrows Threading Houses**, Medford<br>**617-599-5006**. “I couldn't find a website for you, only directory listings.” *Offer: threading and makeup prices with your hours.*
-15. **The Glam Den**, Medford<br>**508-816-4028**, Taylor Hancock. “I couldn't find a website for you, only your GlossGenius booking page.” *Offer: photos of your color work, book a consultation.*
-16. **Hair Ties**, Medford<br>**617-470-1622**, Melissa Kraus. “I couldn't find a website for you, only your GlossGenius booking page.” *Offer: your cut and color prices with booking.*
+2. **Maurizio Salon & Day Spa**, Peabody<br>**978-535-9988**. “Your Yellow Pages listing links to diamonds-magic.myshopify.com, and that page says the store is unavailable.” *Offer: your salon and spa services with prices.*
+3. **Fernandez Style Barber Shop** ✓, Malden<br>**781-480-4097**. “I couldn't find a website for you, only your Booksy page and directory listings.” *Offer: your barbers, photos and a booking button.*
+4. **Hairspace Salon & Spa** ✓, Medford<br>**781-888-4725**. “I couldn't find a website for you, only your Vagaro booking page.” *Offer: your hair, skin and lash services with booking.*
+5. **Like a Boss Barber Shop** ✓, Medford<br>**617-294-4170**. “I couldn't find a website for you, only your Booksy booking page.” *Offer: haircut and beard prices with a booking button.*
+6. **Luxe Beauty Spa** ✓, Peabody<br>**978-438-0944**. “I couldn't find a website for you, only your Vagaro booking page.” *Offer: photos of your lash and brow work.*
+7. **BatCave** ✓, Malden<br>**617-949-1184**, Bethany Terrill. “I couldn't find a website of your own, only a Linktree and a booking page.” *Offer: your haircut menu and a booking button.*
+8. **The Foil Lounge**, Peabody<br>**978-766-3177**. “I couldn't find a website for you, only your Vagaro booking page.” *Offer: photos of your color and bridal styling.*
+9. **Teased Hair Studio**, Peabody<br>**978-871-2401**. “I couldn't find a website for you, only your Vagaro booking page and Facebook link.” *Offer: a button to book a haircut.*
+10. **KSH&CO Beauty**, Peabody<br>**978-717-5917**. “Your web address, kshcobeauty.com, just sends me to a Vagaro booking page.” *Offer: your hair, waxing and bridal services.*
+11. **Expert Eyebrow Threading**, Malden<br>**781-333-1459**. “I couldn't find a website for you, only directory listings.” *Offer: your services, prices and hours.*
+12. **E&C Barber Shop**, Malden<br>**781-397-7740**. “I couldn't find a website for you, only directory listings.” *Offer: your hours, prices and a call button.*
+13. **Eyebrows Threading Houses**, Medford<br>**617-599-5006**. “I couldn't find a website for you, only directory listings.” *Offer: threading and makeup prices with your hours.*
+14. **The Glam Den**, Medford<br>**508-816-4028**, Taylor Hancock. “I couldn't find a website for you, only your GlossGenius booking page.” *Offer: photos of your color work, book a consultation.*
+15. **Hair Ties**, Medford<br>**617-470-1622**, Melissa Kraus. “I couldn't find a website for you, only your GlossGenius booking page.” *Offer: your cut and color prices with booking.*
 
 **Real estate.** Call 9 to 11 AM. Say: *“People look you up before they list with you.”*
 
@@ -400,48 +406,42 @@ Ready when the first 200 are done. These were looked up once, so check their web
 
 **Dentists, doctors, health.** Call 10 AM to noon. Ask for the office manager. Say: *“New patients look you up before they call.”*
 
-1. **Atlantic Dental Clinic** ✓, Peabody<br>**978-587-3330**. “atlanticdentalclinic.com sends people to a page on a deli's website that says 'Unofficial Website'.” *Offer: your real hours and an appointment request button.*
-2. **Allied Homecare Services**, Peabody<br>**978-419-6582**. “Your web address, alliedcareservice.com, doesn't load.” *Offer: services you offer and a care inquiry form.*
-3. **John A. Pavlo Dmd Pc**, Peabody<br>**978-535-5353**. “The web address listed for you, pavloorthodontics.com, only shows a GoDaddy parked page.” *Offer: braces and Invisalign, with a consult request.*
-4. **F A Carmichael Dentistry Inc**, Malden<br>**781-324-5210**. “I looked you up and carmichaeldmd.com only shows a GoDaddy parked page.” *Offer: a new patient appointment request button.*
-5. **Mind to Muscle Massage Therapy** ✓, Peabody<br>**978-327-8639**. “I couldn't find a website for you, only your Vagaro booking page and directory listings.” *Offer: a button to book a massage.*
-6. **Mark A Caddell and Associates**, Malden<br>**781-324-6200**. “I looked you up and maldenfamilydental.com goes to a page selling the domain.” *Offer: a new patient appointment request button.*
-7. **Murano J R DPM**, Medford<br>**781-396-0120**. “I couldn't find a website for your podiatry office, only directory listings.” *Offer: new patient information and how to book.*
-8. **Arthritis Associates, Inc.**, Peabody<br>**978-532-4077**. “I couldn't find a website for your practice, only medical directory listings.” *Offer: new patient forms and office information.*
-9. **Lender Maplewood Llc**, Malden<br>**781-321-2311**. “I couldn't find a website for you, only directory listings.” *Offer: a new patient appointment request button.*
-10. **Degre Chiropractic, Llc**, Medford<br>**781-391-1072**. “I looked you up and couldn't find a website, only directory listings.” *Offer: new patient information and appointment requests.*
-11. **Ali Mashayekhi Family Dentistry**, Medford<br>**781-350-5578**. “I couldn't find a website for your office, only directory listings.” *Offer: services and how to book a visit.*
-12. **Peabody Dental Group**, Peabody<br>**978-535-3443**. “I couldn't find a website for your office, only directory listings.” *Offer: a new patient page with your hours.*
-13. **Szczechowicz Karen P MD**, Peabody<br>**978-538-3131**. “I looked you up and couldn't find a website for your practice, only directory listings.” *Offer: office hours and new patient information.*
-14. **Smart Dental**, Malden<br>**781-322-4914**. “The secure https version of smartdentalma.com gives a security error, and the footer still says 2016.” *Offer: a secure new patient appointment request.*
-15. **Ace of Wands**, Medford<br>**781-307-6516**. “I couldn't find a website for you, only your GlossGenius booking page.” *Offer: explain your healing haircut and book it.*
+1. **F A Carmichael Dentistry Inc**, Malden<br>**781-324-5210**. “I looked you up and carmichaeldmd.com only shows a GoDaddy parked page.” *Offer: a new patient appointment request button.*
+2. **Mind to Muscle Massage Therapy** ✓, Peabody<br>**978-327-8639**. “I couldn't find a website of your own, just your Vagaro booking page and directory listings.” *Offer: your massage services and a booking button.*
+3. **Mark A Caddell and Associates**, Malden<br>**781-324-6200**. “I looked you up and maldenfamilydental.com goes to a page selling the domain.” *Offer: a new patient appointment request button.*
+4. **Murano J R DPM**, Medford<br>**781-396-0120**. “I couldn't find a website for your podiatry office, only directory listings.” *Offer: new patient information and how to book.*
+5. **Paul F. Levy, D.d.s., Pc**, Medford<br>**781-395-2000**. “I couldn't find a website for your office, only directory listings.” *Offer: a new patient and referral page.*
+6. **Arthritis Associates, Inc.**, Peabody<br>**978-532-4077**. “I couldn't find a website for your practice, only medical directory listings.” *Offer: new patient and referral information.*
+7. **Lender Maplewood Llc**, Malden<br>**781-321-2311**. “I couldn't find a website for you, only directory listings.” *Offer: a new patient appointment request button.*
+8. **Degre Chiropractic, Llc**, Medford<br>**781-391-1072**. “I looked you up and couldn't find a website, only directory listings.” *Offer: new patient information and appointment requests.*
+9. **Ali Mashayekhi Family Dentistry**, Medford<br>**781-350-5578**. “I couldn't find a website for your office, only directory listings.” *Offer: services and how to book a visit.*
+10. **Peabody Dental Group**, Peabody<br>**978-535-3443**. “I couldn't find a website for your office, and peabodydentalgroup.com doesn't open.” *Offer: a new patient page with your hours.*
+11. **Szczechowicz Karen P MD**, Peabody<br>**978-538-3131**. “I looked you up and couldn't find a website for your practice, only directory listings.” *Offer: office hours and new patient information.*
+12. **Smart Dental**, Malden<br>**781-322-4914**. “The secure https version of smartdentalma.com gives a security error, and the footer still says 2016.” *Offer: a secure new patient appointment request.*
+13. **Ace of Wands**, Medford<br>**781-307-6516**. “I couldn't find a website for you, only your GlossGenius booking page.” *Offer: explain your healing haircut and book it.*
 
 **Lawyers, accountants, insurance, design.** Call 10 AM to noon. Say: *“People look you up before they trust you with something big.”*
 
-1. **Melo's Construction**, Peabody<br>**978-375-1958**. “Your listing points to melosconstruction.com, and that address doesn't load.” *Offer: photos of your roofing jobs.*
-2. **Law Offices of Lisa A. Cheney**, Malden<br>**617-512-0115**. “I looked you up and lisacheneylaw.com doesn't load at all.” *Offer: bankruptcy help and a consultation request.*
-3. **Birenbaum & Goldberg**, Malden<br>**781-388-3700**. “I looked you up and birengoldlaw.com only shows a GoDaddy parked page.” *Offer: a free consultation request for injury cases.*
-4. **Arvanites Law Group**, Peabody<br>**978-777-5100**. “I couldn't find a website for you, only directory and review pages.” *Offer: your real estate and estate services.*
+1. **Law Offices of Lisa A. Cheney**, Malden<br>**617-512-0115**. “I looked you up and lisacheneylaw.com doesn't load at all.” *Offer: bankruptcy help and a consultation request.*
+2. **Birenbaum & Goldberg**, Malden<br>**781-388-3700**. “I looked you up and birengoldlaw.com only shows a GoDaddy parked page.” *Offer: a free consultation request for injury cases.*
+3. **Ronald A Pressman**, Malden<br>**781-324-1111**. “I looked you up and couldn't find a website for your practice, only lawyer directory listings.” *Offer: what injury cases you take, call button.*
+4. **Riverside Engineering**, Peabody<br>**978-531-1556**. “Your Yellow Pages listing links to riverside-engineering.org, and that is now an engineering company in England.” *Offer: your machining work and a quote request.*
 5. **Federal Bookkeeping and Tax Services**, Malden<br>**781-324-6195**. “I looked you up and taxserviceinc.com is up for sale.” *Offer: your tax services and a call button.*
 6. **Edwin C Lucey Insurance**, Malden<br>**781-324-8050**. “I looked you up and luceyins.com only shows a blank server setup page, not your agency.” *Offer: a button to ask for a quote.*
-7. **Eastern Land Survey Associates Inc**, Peabody<br>**978-531-8121**. “I couldn't find a website for you, only directory listings.” *Offer: a form to request a property survey.*
+7. **Eastern Land Survey Associates Inc**, Peabody<br>**978-531-8121**. “I couldn't find a website for your survey company, only directory listings.” *Offer: what you survey and how to get a quote.*
 8. **Law Office Of Debra A. Bergin**, Malden<br>**781-324-2700**. “I couldn't find a website for you, only directory listings.” *Offer: your practice areas and how to reach you.*
 9. **Bookman & Al-Marayati, Attorneys**, Malden<br>**781-712-0007**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: a tap-to-call free consultation button.*
-10. **Riverside Engineering**, Peabody<br>**978-531-1556**. “I couldn't find a website for you, only business directory listings.” *Offer: photos of the parts you can machine.*
-11. **North Shore Travel & Insurance Inc**, Peabody<br>**978-531-2755**. “I couldn't find a website for you, only directory listings.” *Offer: a form to ask for a quote.*
-12. **Falbo Solari & Goldberg Pc**, Peabody<br>**978-532-8891**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: your practice areas, readable on a phone.*
-13. **Daniel N. O'Rourke Insurance**, Medford<br>**781-396-8244**. “Your website is tiny on a phone, I had to pinch to read it, and the bottom still says 2016.” *Offer: buttons for quotes, claims and certificates.*
+10. **Falbo Solari & Goldberg Pc**, Peabody<br>**978-532-8891**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: your practice areas and tap-to-call.*
+11. **Daniel N. O'Rourke Insurance**, Medford<br>**781-396-8244**. “Your website is tiny on a phone, I had to pinch to read it, and the bottom still says 2016.” *Offer: buttons for quotes, claims and certificates.*
 
 **Shops, pets, everybody else.** Call 10 AM to noon. Say: *“People check your hours on their phone before they come.”*
 
-1. **Elegant Paws**, Peabody<br>**978-535-9777**. “The web address listed for you, valleylane.com, shows a for-sale page.” *Offer: grooming services and how to book.*
-2. **Doggone Purr-Fect**, Peabody<br>**978-535-2956**. “I couldn't find a working website for you. doggonepurrfect1.com doesn't load.” *Offer: how you handle nervous or difficult dogs.*
-3. **Poodles N' Pals Stylist**, Peabody<br>**978-531-0036**. “I couldn't find a website for you, only directory listings.” *Offer: grooming services, hours and how to book.*
-4. **Four Seasons Pet Resorts**, Peabody<br>**978-531-7213**. “Your web address, fourseasonpets.com, says the domain has expired.” *Offer: boarding details and a reservation request.*
-5. **Dello Russo Funeral Service** ✓, Medford<br>**781-396-9200**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: service times and obituaries easy on phones.*
-6. **Uni Auto Rental**, Malden<br>**781-605-0345**. “I couldn't find a website for you, only directory listings.” *Offer: your rental cars and how to reserve one.*
-7. **customtees.biz**, Medford<br>**781-910-0736**. “Your website is tiny on a phone and still says 2003 at the bottom.” *Offer: a quote request for printed shirts.*
-8. **Mystic Valley Travel**, Medford<br>**781-396-0710**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: your upcoming tours and a call button.*
+1. **Poodles N' Pals Stylist**, Peabody<br>**978-531-0036**. “I couldn't find a website for you, only directory listings.” *Offer: grooming services, hours and your phone.*
+2. **Four Seasons Pet Resorts**, Peabody<br>**978-531-7213**. “I went to fourseasonpets.com and it says the domain has expired.” *Offer: pet boarding details and a booking request.*
+3. **Dello Russo Funeral Service** ✓, Medford<br>**781-396-9200**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: service times and obituaries easy on phones.*
+4. **Uni Auto Rental**, Malden<br>**781-605-0345**. “I couldn't find a website for you, only directory listings.” *Offer: your rental cars and how to reserve one.*
+5. **customtees.biz**, Medford<br>**781-910-0736**. “Your website is tiny on a phone and still says 2003 at the bottom.” *Offer: a quote request for printed shirts.*
+6. **Mystic Valley Travel**, Medford<br>**781-396-0710**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: your upcoming tours and a call button.*
 
 **Gyms, classes, daycares.** Call 12:30 to 2:30 PM, before classes and at nap time. Say: *“Parents and new members look up the schedule before they call.”*
 
@@ -451,11 +451,9 @@ Ready when the first 200 are done. These were looked up once, so check their web
 4. **E E Burns and Son**, Malden<br>**781-322-0194**. “I looked you up and burnsfuneralhomemalden.com doesn't load.” *Offer: service notices and how to reach you.*
 5. **Little People's Child Care & Preschool**, Medford<br>**781-395-2771**. “The web address listed for you, littlepeopleschildcaremedford.com, doesn't open.” *Offer: your programs and how to ask about openings.*
 6. **Play Academy** ✓, Medford<br>**781-393-0022**. “Your website is tiny on a phone, I had to pinch to read it.” *Offer: programs by age and calendar, readable on phones.*
-7. **North Shore Childcare**, Peabody<br>**978-717-5178**. “I couldn't find a website for you, only directory listings.” *Offer: classrooms by age and a book-a-tour button.*
-8. **Miss Diane's Family Day Care**, Peabody<br>**978-538-0154**. “I couldn't find a website for your daycare, only directory listings.” *Offer: ages, hours and openings for parents.*
-9. **Marcela Vitor Learning Center**, Peabody<br>**781-521-8686**. “I couldn't find a website for you, only listings like Care.com.” *Offer: bilingual program and a book-a-tour button.*
-10. **St. Ann's Preschool**, Peabody<br>**978-532-3329**. “I couldn't find a website for the preschool, only directory listings.” *Offer: ages, hours and how to enroll.*
-11. **Metro North Childrens Learning**, Malden<br>**781-324-2028**. “I couldn't find a website for you, only directory listings.” *Offer: your programs, hours and how to enroll.*
-12. **DJ's Martial Arts Center**, Malden<br>**857-266-2787**. “I couldn't find a website for you, only directory listings.” *Offer: your martial arts class schedule.*
-13. **Karen's Ballroom Dancing & Fitness** ✓, Peabody<br>**781-502-1642**. “I looked you up, and karenbdancing.com just says a new website is coming.” *Offer: class schedule and monthly dance reservations.*
-14. **Mind In Motion**, Medford<br>**781-391-8883**, Li Ma-Scholz. “I typed www.mimpilates.com and got a domain company's page, not your studio.” *Offer: a working waiting list and class pricing.*
+7. **St. Ann's Preschool**, Peabody<br>**978-532-3329**, Leanne Amirault. “I couldn't find a website for your preschool; the parish site just names your pre-school director.” *Offer: your programs, hours and how to enroll.*
+8. **Metro North Childrens Learning**, Malden<br>**781-324-2028**. “I couldn't find a website for you, only directory listings.” *Offer: your programs, hours and how to enroll.*
+9. **DJ's Martial Arts Center**, Malden<br>**857-266-2787**. “I couldn't find a website for you, only directory listings.” *Offer: your martial arts class schedule.*
+10. **Karen's Ballroom Dancing & Fitness** ✓, Peabody<br>**781-502-1642**. “karenbdancing.com only says a new website is coming.” *Offer: your dance schedule and upcoming events.*
+11. **Mind In Motion**, Medford<br>**781-391-8883**, Li Ma-Scholz. “I typed www.mimpilates.com and got a domain company's page, not your studio.” *Offer: a working waiting list and class pricing.*
+12. **Miss Diane's Family Day Care**, Peabody<br>**978-538-0154**. “Your Wix website still says 2014 at the bottom and has a Wix ad across the top.” *Offer: current openings, ages and a call button.*

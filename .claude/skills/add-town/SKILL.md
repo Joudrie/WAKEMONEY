@@ -66,13 +66,13 @@ python3 -I $S/cut.py ~/leads/in/danvers2.json ~/leads/in/danvers-probe.json ~/le
 ```
 If a few searches come back while you're still working, use them on the names in `danvers-later.json` with `one.md`, one search each. What's still left goes in your status file. Agents write “unsure” when they just couldn't search. Take those out before you merge, or nobody ever looks again.
 
-Then `python3 -I $S/merge.py ~/leads/in/danvers.json ~/leads/out/dan*.json`. It checks what they handed in. **Look at every line it flags.** Merge each file once. A name nobody could look up stays out of the file, so `greens.py` lists it again next time.
+Then `python3 -I $S/merge.py ~/leads/in/danvers.json ~/leads/out/dan*.json`. It checks what they handed in. **Look at every line it flags.** A name nobody could look up stays out of the file, so `greens.py` lists it again next time.
 
 **Second look.** Only for names that go on a dated day of the call plan.
 ```
 python3 -I $S/greens.py --again Danvers ~/leads/in/danvers2.json      # the ones that passed
 ```
-Run `listings.py` on that list too, then pile it the same way (prefix `danb`). New agents: "Read /root/leads/lookup.md, then /root/leads/check.md, and do what check.md says. Today is [date]. Input ..., output ..., scratch folder ...". Without searches: "Read /root/leads/again.md and do what it says. Your pile is danb01." They try to prove the first look wrong. About one in six fails here, so don't skip it.
+Run `listings.py` on that list too, then pile it the same way (prefix `danb`). New agents: "Read /root/leads/lookup.md, then /root/leads/check.md, and do what check.md says. Today is [date]. Input ..., output ..., scratch folder ...". Without searches: "Read /root/leads/again.md and do what it says. Your pile is danb01." They try to prove the first look wrong. About one in six fails here, so don't skip it. Merge with `merge.py --again`.
 
 ## 6. Check it yourself
 ```

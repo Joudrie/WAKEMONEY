@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Joins what the lookup agents handed in, checks it, and keeps it in work/leads/fixes.json. Run it from the repo.
   python3 -I .claude/skills/add-town/merge.py <list of businesses.json> <hand-in.json> [more hand-ins, newest last]
-The list is what the agents were given (ID, Business, Phone...), so every entry can be tied to a name. A later hand-in wins over an earlier one, but keeps its sources."""
-import json,re,sys,os,collections
+The list is what the agents were given (ID, Business, Phone...), so every entry can be tied to a name. A later hand-in wins over an earlier one, but keeps its sources.
+Add --again for the second look: only names with two looks go on a day of the call plan."""
+import json,re,sys,os,collections,datetime
+AGAIN='--again' in sys.argv; sys.argv=[a for a in sys.argv if a!='--again']
 OUT='work/leads/fixes.json'; N={}
 for f in sys.argv[1].split(','):
     for d in json.load(open(os.path.expanduser(f))): N[d['ID']]=d
@@ -25,10 +27,11 @@ for f in sys.argv[2:]:
         if MAIL.search(json.dumps(x)): e.append('personal email')
         if e: bad.append(f"{f}: {i} {N[i]['Business']}: "+', '.join(e))
         if any('=' in y for y in e): continue
-        x['phone']=f'({p[:3]}) {p[3:6]}-{p[6:]}' if len(p)==10 else ''; o=X.get(i); x['name']=N[i]['Business']; x['date']=x.get('date') or '2026-12-24'
-        x['looks']=(o or {}).get('looks',0)+(0 if o and o.get('note')==x.get('note') and o.get('why')==x.get('why') else 1)
+        x['phone']=f'({p[:3]}) {p[3:6]}-{p[6:]}' if len(p)==10 else ''; o=X.get(i); x['name']=N[i]['Business']; x['date']=x.get('date') or str(datetime.date.today())
+        x['looks']=max(2 if AGAIN else 1,(o or {}).get('looks',0))
         if o: s=list(dict.fromkeys(s+[u for u in o.get('source',[])]))
         for k in('ask_for','stars','page','hours','wrong','offer'): x[k]=x.get(k) or (o or {}).get(k) or ''
+        if x['open'] not in('yes','probably') or x['site'] in('fine','ask') or x['phone_ok']=='no': x['wrong']=x['offer']=''   # nothing to say to somebody we don't call
         x['source']=s[:8]; X[i]={k:x.get(k,'') for k in KEEP}
 L=sorted(X.values(),key=lambda x:(x['id'].split('-')[0],int(x['id'].split('-')[1]))); os.makedirs('work/leads',exist_ok=True)
 json.dump(L,open(OUT,'w'),indent=1,ensure_ascii=False); C=collections.Counter
