@@ -1,0 +1,15 @@
+[
+ {
+  "n": "Lynn",
+  "busy": "western ave|lynnway|boston st|union st|washington st|essex st|chestnut st|broadway|lynnfield st|market st|exchange st|lewis st|broad st|summer st|munroe st|central ave|eastern ave|state st",
+  "dir": "lynn",
+  "code": "Lnn"
+ },
+ {
+  "n": "Salem",
+  "busy": "highland ave|essex st|washington st|congress st|lafayette st|derby st|loring ave|canal st|bridge st|boston st|north st|jefferson ave|wharf st|federal st|front st|church st|mason st",
+  "park": "technology way|swampscott rd|jefferson ave park",
+  "dir": "salem",
+  "code": "Sal"
+ }
+]

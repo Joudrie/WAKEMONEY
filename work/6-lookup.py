@@ -9,7 +9,7 @@ R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'; W=R+'work/tow
 CODE={'lynn':'Lnn','salem-nh':'SNH','salisbury':'Slb','small':'Sml'}   # these would clash with Lynnfield and Salem
 code=lambda s:CODE.get(s) or J(W+s+'/town.json')['town'].replace(' ','')[:3]; good=lambda x:x['open'] in('yes','probably') and x['website_state'] not in('fine','ask') and not x['skip'] and x['phone'] and x['phone_ok']!='no'
 def rows(s):
-    d=J(W+s+'/town.json'); return d,[(f'{code(s)}-{i+1}',a,f) for i,(a,f) in enumerate(zip(d['all'],d['facts']))]
+    d=J(W+s+'/town.json'); c=code(s); return d,[(f'{c}-{i+1}',a,f) for i,(a,f) in enumerate(zip(d['all'],d['facts']))]
 cmd=sys.argv[1]
 if cmd=='give':
     s=sys.argv[2]; n=int((sys.argv[3:] or [40])[0]); d,L=rows(s); X={x['id'] for x in J(W+s+'/fixes.json')} if os.path.exists(W+s+'/fixes.json') else set()

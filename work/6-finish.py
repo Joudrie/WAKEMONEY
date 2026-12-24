@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One town, from raw records to a scored list.   python3 work/6-finish.py <slug> [prep|web|save]
+"""One town, from raw records to a scored list.   python3 work/6-finish.py <slug> [prep|web|phone|save|redo]
 prep  = town.py twice with tools/look.js in between. web = tools/recheck.py on this town only. save = clean, score, write work/towns/<slug>/town.json.
 Raw records stay in ~/towns/<slug>. Scoring happens in private/, which is never committed."""
 import json,re,sys,os,subprocess,collections,fcntl,glob
@@ -20,7 +20,7 @@ def score(rows,facts,keep=None):
     """puts the town into private/, scores it, gives back its rows"""
     with open(H+'lock','w') as l:
         fcntl.flock(l,fcntl.LOCK_EX); TT=J(PV+'towns.json'); c=collections.Counter(st(a['a']) for a,f in zip(rows,facts) if f.get('o') and a['a']); n=sum(c.values())
-        busy=[k for k,v in c.most_common(18) if v>=max(5,n*.012) and k and not re.fullmatch(PARK.get(S) or 'x^',k)]; e=dict(n=T,busy='|'.join(map(re.escape,busy)) or 'main st')
+        busy=[k for k,v in c.most_common(18) if v>=max(5,n*.012) and k and not re.fullmatch(PARK.get(S) or 'x^',k)]; e=dict(n=T,busy='|'.join(k.replace('.','') for k in busy) or 'main st')
         if PARK.get(S): e['park']=PARK[S]
         TT=[e if t['n']==T else t for t in TT] if any(t['n']==T for t in TT) else TT+[e]; json.dump(TT,open(PV+'towns.json','w'),indent=1)
         json.dump(dict(town=T,all=rows,facts=facts),open(D+'/clean.json','w')); p=subprocess.run(['node',R+'/tools/columns.mjs','add',D+'/clean.json'],capture_output=True,text=True)
@@ -31,6 +31,9 @@ def own(e,n):   # a free mail address stays only if it carries the business's ow
     if not e or not FREE.search(e): return e
     l=re.sub(r'[^a-z]','',e.split('@')[0].lower()); w=[x for x in re.findall('[a-z]{4,}',n.lower())]; j=re.sub('[^a-z]','',n.lower())
     return e if any(x[:5] in l for x in w) or len(l)>4 and l[:6] in j else ''
+def same(n,u):   # the web address carries the business's name
+    h=re.sub('[^a-z]','',re.sub(r'^https?://(www\.)?','',u.lower()).split('/')[0].rsplit('.',1)[0]); g=set(T.lower().split())|{'north','shore','auto','home','services','service','construction','center','salon','company','care'}
+    w=[x for x in re.findall('[a-z]{4,}',re.sub("['’]",'',n.lower())) if x not in g]; return any(x[:6] in h for x in w) or not w
 def clean():
     d=J(D+'/town.json')
     for a,f in zip(d['all'],d['facts']):
@@ -45,22 +48,30 @@ def clean():
         if not w or w['code']!='200' or w['parked']: 
             if a['p']: a['ph']=2
             continue
+        z=w['title']+' '+w['head'][:200]; wall=re.search(r'one moment, please|request is being verified|just a moment|verify(ing)? (you|your)|are you (a )?(human|robot)|checking your browser|access denied',z,re.I)
+        if wall:
+            if a['q']=='old' and re.search('almost no text|page title',a['w']): a['w']='blocked the automatic check'; a['c']='CHECK'; a['q']='ask'; C['blocked us after all']+=1
+        elif re.search(r'parked domain|buy it here|domain (is|may be) for sale',z,re.I) and a['q']!='down': a['w']='parked / placeholder page'; a['c']='GREEN' if a['r'] in 'AB' else a['c']; a['q']='down'; C['parked after all']+=1; a['ph']=2; continue
+        elif a['q']=='ask' and w['text']>600 and 'DNS resolution' not in z:
+            if w['viewport']: a['w']='looks modern'; a['c']='RED'; a['q']='fine'; C['opened the second time']+=1
+            else: a['w']='not mobile friendly'; a['c']='YELLOW'; a['q']='old'; C['opened the second time, old']+=1
         here=bool(Z&set(w['zips']))
         if p and p in w['phones']: a['ph']=0; C['phone on site']+=1
-        elif w['phones'] and here and len(w['phones'])==1 and len(w['zips'])<4: x=w['phones'][0]; odd.append((a['n'],a['p'],x,a['u'])); a['p']=f'({x[:3]}) {x[3:6]}-{x[6:]}'; a['ph']=0; C['phone taken from site']+=1
+        elif w['phones'] and here and len(w['phones'])==1 and len(w['zips'])<4 and w['phones'][0][:3] not in('800','833','844','855','866','877','888') and same(a['n'],w['final']): x=w['phones'][0]; odd.append((a['n'],a['p'],x,a['u'])); a['p']=f'({x[:3]}) {x[3:6]}-{x[6:]}'; a['ph']=0; C['phone taken from site']+=1
         elif a['p']: a['ph']=2; C['phone not on site']+=1
         if w['closed']: C['closing words']+=1; odd.append((a['n'],'CLOSED?',w['closed'],a['u']))
         if a['q']=='old' and 'not mobile friendly' in a['w'] and w['viewport'] and w['text']>400: a['w']=a['w'].replace('not mobile friendly','works on phones'); a['c']='RED'; a['q']='fine'; C['fits phones after all']+=1
     json.dump(odd,open(D+'/odd.json','w'),indent=0); return d,C
 if STEP in('all','prep'):
     print(S,loop(town,lambda o:'more to do' in o)[-600:]); node=lambda:subprocess.run(['node',R+'/tools/look.js',D],capture_output=True,text=True,env={**os.environ}); loop(lambda:node().stdout,lambda o:' left' in o or not o); print(S,loop(town,lambda o:'more to do' in o)[-300:])
+if STEP=='redo': loop(town,lambda o:'more to do' in o)   # sorts it out again after a change in tools/town.py, then saves
 if STEP in('all','web'):
     d,_=clean(); rows,_=score(d['all'],d['facts']); [r.update(tn=1) for r in rows]; json.dump(rows,open(D+'/scored.json','w'))
     for ex in([],['again'],['again']): loop(lambda:subprocess.run([sys.executable,'-I',R+'/tools/recheck.py',D+'/scored.json',D,*ex],capture_output=True,text=True).stdout,lambda o:'more to do' in o)
 if STEP in('all','web','phone'):
     d,_=clean(); rows,_=score(d['all'],d['facts']); L=sorted({a['u'] for a in rows if a['u'].startswith('http') and a['q'] in('old','ask') and (a['S']['t']>=55 or a['q']=='ask' and a['S']['t']>=40)}); json.dump(L,open(D+'/phone-list.json','w'))
     print(S,'iPhone check',len(L),subprocess.run(['node',R+'/tools/phone.js',D+'/phone-list.json',D+'/phone.json','6'],capture_output=True,text=True).stdout[-150:])
-if STEP in('all','web','phone','save'):
+if STEP in('all','web','phone','save','redo'):
     d,C=clean(); fx=OUT+'fixes.json'
     rows,e=score(d['all'],d['facts']); os.makedirs(OUT,exist_ok=True); [r.pop('tn',0) for r in rows]; [(r['S'].pop('m',0)) for r in rows]
     json.dump(dict(town=T,made='2026-12-24',busy=e['busy'],park=e.get('park',''),all=rows,facts=d['facts']),open(OUT+'town.json','w'),separators=(',',':'),ensure_ascii=False)
