@@ -43,7 +43,7 @@ node engine/build.mjs && node engine/check.mjs       # 0 bad
 node engine/look.mjs <the page that changed>         # look at it yourself
 git add -A && git commit -m "Friday closes at 5" && git push
 ```
-Then the skill `site-live` puts it online if the site is live. A price, a phone number or an address: send Sean the picture and let him say yes before it goes live.
+Then the skill `site-live` puts it online if the site is live. A price, a phone number or an address: send Sean the picture and wait for a yes before it goes live.
 
 ## 4. Tell Sean
 One or two lines: what changed, where, that it's checked, and whether it's online yet. Something you noticed on the way (a holiday that's over, a web address about to run out) in one more line.
