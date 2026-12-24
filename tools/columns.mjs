@@ -9,9 +9,12 @@ let A = J('all.json'), F = J('facts.json'); const C = J('calls.json'), L = C.day
 if (process.argv[2] == 'add') {
   const D = JSON.parse(rd(process.argv[3], 'utf8')), T = TOWNS.findIndex(t => t.n == D.town); if (T < 1) throw new Error('Put ' + D.town + ' in private/towns.json first.');
   const keep = A.map((a, i) => (a.tn || 0) == T ? -1 : i).filter(i => i >= 0), to = new Map(keep.map((i, j) => [i, j])), n = keep.length, key = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-  F = keep.map(i => { const f = { ...F[i] }; if (f.t) { f.t = f.t.filter(j => to.has(j)).map(j => to.get(j)); if (!f.t.length) delete f.t; } return f; }); A = keep.map(i => A[i]); for (const b of L) b.i = to.get(b.i);
+  // What was checked by hand, and the cards in Leads, carry over to the new rows by name.
+  const HAND = ['k', 'w', 'u', 'q', 'p', 'a', 'e', 'i', 't', 'c', 'r'], was = new Map(A.filter(a => (a.tn || 0) == T && /^Yes/.test(a.k)).map(a => [key(a.n), a])), cards = L.filter(b => A[b.i].tn == T).map(b => [b, key(A[b.i].n)]);
+  F = keep.map(i => { const f = { ...F[i] }; if (f.t) { f.t = f.t.filter(j => to.has(j)).map(j => to.get(j)); if (!f.t.length) delete f.t; } return f; }); A = keep.map(i => A[i]); for (const b of L) b.i = to.get(b.i) ?? -1;
   const at = {}; A.forEach((a, i) => (at[key(a.n)] ||= []).push(i));
-  D.all.forEach((a, i) => { const f = D.facts[i], t = (f.t || []).map(j => j + n), same = at[key(a.n)] || []; a.tn = T; if (same.length && !/chain|not a website/.test(a.w)) { t.push(...same); if (same.some(j => a.p && A[j].p == a.p)) f.d = 1; } if (t.length) f.t = t; A.push(a); F.push(f); });
+  D.all.forEach((a, i) => { const f = D.facts[i], t = (f.t || []).map(j => j + n), same = at[key(a.n)] || []; a.tn = T; if (same.length && !/chain|not a website/.test(a.w)) { t.push(...same); if (same.some(j => a.p && A[j].p == a.p)) f.d = 1; } if (t.length) f.t = t; const h = was.get(key(a.n)); if (h) for (const c of HAND) a[c] = h[c]; A.push(a); F.push(f); });
+  for (const [b, k] of cards) { b.i = A.findIndex(a => a.tn == T && key(a.n) == k); if (b.i < 0) throw new Error(b.n + ' has a card in Leads but is not in the new list.'); }
   wr(join(P, 'facts.json'), JSON.stringify(F));
 }
 const LEAD = new Map(L.map(b => [b.i, b])), BUSY = TOWNS.map(t => new RegExp(`^(${t.busy})$`)), PARKS = TOWNS.map(t => t.park ? new RegExp(`^(${t.park})$`) : null);

@@ -65,6 +65,13 @@ for x in p.iter_rows(min_row=2):
     for i in (4, 5, 8): x[i].number_format = '0%'
 if 'Call list' in W:
     j = {b['n']: b['j'] for b in D}; c = W['Call list']; h = [x.value for x in c[1]]
+    # Leads that aren't on this sheet yet, like the ones from the next towns
+    have = {x[h.index('Business')].value for x in c.iter_rows(min_row=2)}; day = {b['id']: d['n'] for d in K['days'] for b in d['l']}
+    for b in D:
+        if b['n'] in have: continue
+        v = {'Day': day[b['id']], 'Time': b['h'], 'Business': b['n'], 'Phone': b['p'], 'Ask for': b['ask'], 'What’s wrong': b['w'], 'What to say': b['k'], 'Open now?': b['f'], 'Type': b['t'], 'Say first $': b['x'], 'Likely pays $': b['m'], 'Hours': b['hr'], 'Email (ask if right)': b['e'], 'Address': b['a'] + (', ' + TOWN[tn(A[b['i']])] if tn(A[b['i']]) else '')}
+        c.append([v.get(n) or None for n in h])
+        for x, y in zip(c[c.max_row], c[2]): x.font = body; x.alignment = Alignment(vertical='top', wrap_text=y.alignment.wrap_text)
     for x in c.iter_rows(min_row=2):
         if x[h.index('Business')].value in j: x[h.index('Rank')].value = j[x[h.index('Business')].value]
 if 'Key' in W:
