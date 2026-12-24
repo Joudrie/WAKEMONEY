@@ -132,6 +132,10 @@ OWN=_or(OWN,r"alamo roast|easy clean carpet|allstate power|michaels limo|precisi
 MALL=_or(MALL,r"^bmw$|colonial volkswagen|york kia|grava mitsu|iloveki?c?kboxing|thrive pet health|biological specialty|\bmini of |lamborghini|harvard vanguard|\bdialysis\b|at nordstrom|\bmr\.? handyman|ryan family amusements")
 PUB=_or(PUB,r"\bat tufts|steve tisch|^jackson gym$|haskell hall|^richardson house$|institute for global lead|after school program|instructional rounds|law enforcement action|ames and lunder|division on addiction|^my ombudsman|hibernian club|neagle apartments|^commerce place$|bryant terrace|ledgewood estates|malden emergency center|^emerge$")
 
+# From the ten new towns: Winchester, Burlington, Andover, North Andover, Methuen, Dracut, Billerica, Waltham, Lexington, Tewksbury.
+MALL=_or(MALL,r"^porsche\b|cold stone cream|relax the back|everything but water|extended stay|\[?solidcore|eileen fisher|^h mart\b|marc jacobs|aritaum|harris miller miller|keystone dental|medspa ?810|archadeck|l'?occitane|lacrosse unlimited|cvca cardiac|^lovisa\b|\bstantec\b|^showcase$|alex (&|and) ani\b|leggings place|lxrandco|just cozy|j\.? ?mclaughlin|sni companies|the drip bar|john galt staffing|\bentegee|ips integrated|eggholic|a\.? ?w\.? chesterton|\bblimpie\b|smyly buick")
+PUB=_or(PUB,r"winchester housing corp|^main st$|^home$|^48 mt vernon")
+
 def site(b):
     best=None
     for u in b['sites'][:2]:
