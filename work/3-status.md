@@ -1,13 +1,17 @@
-# Chat 3 status: front pages for the other towns
-Updated as work lands. Next step is always at the top.
+# Chat 3: front pages
 
-**Do not rebuild Sean's site from tools/fronts/ yet.** The layout is new and Sean has to say yes first. What's online stays as it is.
+**Doing now:** every front page over again in Chat 5's five styles, on Chat 1's engine. Ten agents at once: seven go through the 80 and the first new towns, three write the rest of the new towns.
 
-## Next
-1. The 80 existing pages on the new layout (words with the town in them, a short About, own photos), each one looked at.
-2. The new towns' pages, then the "do these last" eight, then the next best greens.
-3. The `front-page` skill, checked with a fresh helper.
+| | |
+|---|---|
+| First five, one in each style | done, `work/fronts/five-styles.jpg` |
+| 80 Wakefield pages in the new styles | all built, being polished one by one |
+| New towns, 11 first | built, being polished |
+| New towns, 21 more | being written |
+| Somebody else looks as the owner | next |
+| Pictures and 10 second clips, `cards.json` | next |
+| The `front-page` skill | rewritten for the new way, still has to be tried |
 
-## Done
-- Dec 24: facts and pictures gathered for all 27 (see `work/fronts/skipped.md` for the ones left out).
-- Dec 24: new shared layout, a real home page first: bar with menu and Call, what they do and the town, the two main buttons, today's hours, six more buttons, menu or prices, photos, About, hours and address, social. The moving piece is a small extra. Tried on a restaurant, a barber and a garage: `work/fronts/new-layout.jpg` shows before and after.
+**How:** one file per place, `tools/fronts/sites/<slug>.json`. Guide: `tools/shop/BUILD.md`.
+**Skipped and why:** `work/fronts/skipped.md`
+**Nothing is online yet.** The command chat checks all of them first.

@@ -2,7 +2,7 @@
 # Makes a work folder outside the repo (default ~/shop, or set WORK=/some/folder). Safe to run again.
 set -e
 R=$(cd "$(dirname "$0")/../.." && pwd); W=${WORK:-$HOME/shop}; S=${SITE:-$(dirname "$R")/joudrie.github.io}; mkdir -p "$W/shots" "$W/out" "$W/w" "$W/slots" "$W/facts" "$W/media" "$W/front/demo"; W=$(cd "$W" && pwd)
-[ -d "$W/node_modules/three" ] || (cd "$W" && npm init -y >/dev/null && npm i --silent --no-fund --no-audit esbuild@0.28 three@0.188 lucide-static@1.96)
+[ -d "$W/node_modules/three" ] || (cd "$W" && npm init -y >/dev/null && npm i --silent --no-fund --no-audit esbuild@0.28 three@0.188 lucide-static@1.96 axe-core@4)
 for f in "$R"/tools/shop/kit/* "$R"/tools/shop/tests/*; do n=$(basename "$f"); case $n in *.jpg) cp "$f" "$W/";; *) sed -e "s#@W@#$W#g" -e "s#@R@#$R#g" -e "s#@S@#$S#g" "$f" > "$W/$n";; esac; done
 ln -sfn "$R/docs/demo/fonts" "$W/front/demo/fonts"
 # pictures of the pages that exist already, so the tests of all pages have them (needs Sean's site repo next to this one)

@@ -1,5 +1,6 @@
-# bash tools/fronts/engine.sh   puts chat 1's engine with chat 5's newest styles in ~/fronts/engine. Run it again to get the newest of both
-set -e; cd "$(dirname "$0")/../.."; W=${FRONTS:-$HOME/fronts}; mkdir -p "$W/w" "$W/src"; get() { rm -rf "$W/src/$2"; mkdir -p "$W/src/$2"; if [ -d "$3" ] && [ -z "$FRESH" ]; then mkdir -p "$W/src/$2/$3"; cp -r "$3/." "$W/src/$2/$3/"; else git fetch -q origin "$1"; git archive "origin/$1" "$3" | tar -x -C "$W/src/$2"; git rev-parse --short "origin/$1" > "$W/src/$2/at"; fi; }
+# bash tools/fronts/engine.sh   puts chat 1's engine with chat 5's styles in ~/fronts/engine, in the versions engine.txt names (the ones every page was checked with). FRESH=1 takes the newest of both and writes them down there
+set -e; cd "$(dirname "$0")/../.."; W=${FRONTS:-$HOME/fronts}; mkdir -p "$W/w" "$W/src"; T0=$PWD/tools/fronts/engine.txt
+get() { local c; if [ -n "$FRESH" ] || ! grep -q "^$2 " "$T0" 2>/dev/null; then git fetch -q origin "$1"; c=$(git rev-parse "origin/$1"); { grep -v "^$2 " "$T0" 2>/dev/null; echo "$2 $c"; } > "$T0.new"; mv "$T0.new" "$T0"; else c=$(sed -n "s/^$2 //p" "$T0"); git cat-file -e "$c" 2>/dev/null || git fetch -q origin "$c"; fi; rm -rf "$W/src/$2"; mkdir -p "$W/src/$2"; git archive "$c" "$3" | tar -x -C "$W/src/$2"; echo "${c:0:7}" > "$W/src/$2/at"; }
 get claude/upbeat-goodall-63s6mj maker tools/maker; get claude/chat-5-templates tpl tools/templates
 rm -rf "$W/new"; cp -r "$W/src/maker/tools/maker/engine" "$W/new"; cp "$W/src/maker/tools/maker/slot.sh" "$W/new/"
 # chat 5's styles and what they stand on, the way tools/maker/styles.sh does it

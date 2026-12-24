@@ -1,79 +1,49 @@
-# Build guide: a sample front page for a local shop
+# How a front page is made
+You make a sample website for a small business near Boston. Sean Joudrie shows it to the owner on a phone: "I already made your front page". **The website is the sundae, the moving piece is the cherry.** An owner cares about customers seeing the menu or prices, booking, calling, finding the hours. In five seconds it has to say "that's my place, and it looks expensive".
 
-You build the home page of a real website for a small business in Massachusetts. Sean Joudrie shows it to the owner on a phone: "I already made your front page". **The website is the sundae. The moving piece is the cherry.** An owner cares about customers seeing the menu or prices, booking, calling, finding the hours. So the page has to work like the best website in that trade: clear, quick, good looking, true. Then the small moving piece makes them smile.
+It's made with the same engine and the same five styles as the real websites (`tools/maker`, `tools/templates`). So when the owner says yes, the sample is already the start.
 
-Most of your effort goes, in this order, into: what the page says, the photos, the buttons, how it's laid out on a phone, how it looks on a computer, and only then the piece.
+LOOK FIRST at `work/fronts/five-styles.jpg`. That is the bar.
 
-LOOK FIRST at `work/fronts/new-layout.jpg` in the repo (the "After" side). That is the bar.
+## Get ready, once per computer
+`bash tools/shop/setup.sh && bash tools/fronts/engine.sh`. The first makes `~/shop` (tools, facts, pictures), the second `~/fronts` (engine, styles, finished pages). `engine.sh` uses the versions named in `tools/fronts/engine.txt`, so every page keeps looking the way it was checked. `FRESH=1 bash tools/fronts/engine.sh` gets the newest; then look at all pages again.
 
-## Your workshop
-Once per computer: `bash tools/shop/setup.sh` makes the work folder `~/shop`. Then `bash ~/shop/new.sh <name>` makes `~/shop/w/<name>`, one for each builder. `cd` into it and work only there, never in the repo itself. When it's finished, `python3 ~/shop/merge.py <name>` brings it into the repo.
-- `bash look.sh <slug> [<slug>]` builds, then takes the whole page: `shots/P_<slug>.png` (phone, read it left to right in columns) and `shots/D_<slug>.png` (computer). About 25 seconds. `SIZE=tiny bash look.sh <slug>` takes only the first screen on a small phone (also `se`, `side`, `tab`, `big`).
-- `bash check.sh <slug> [<slug>]` makes the pictures again and runs the real test. It must end with `bad 0`. Up to a minute a page, so give it a long timeout, two or three pages at a time.
-- `node icon.mjs <name>` copies an icon from the Lucide set (names are the files in `~/shop/node_modules/lucide-static/icons/`) into your icons.mjs.
-- `node ~/shop/used.mjs` lists the pieces, letterings and top colors that are taken.
-The computer is shared and slow at 3D. One or two pages at a time. Always look at the pictures yourself with the Read tool.
+## One place is one file: `tools/fronts/sites/<slug>.json`
+All the fields are explained in `~/fronts/src/maker/tools/maker/SITE.md`. Copy the shape of two finished ones: `primp-salon.json` and `howes-towing.json`. Photos and the logo go in `tools/fronts/art/<slug>/` (webp, 1200 to 1600 wide for the big one, under 250 KB each). What only samples have:
+- `actions.<id>` with `"soon": "one short sentence"`: a button that isn't built yet. A tap shows the sentence ("People will pick a time here"). Buttons that can really work (call, directions, their own booking page) do.
+- `piece.on: 1`, by itself when there's a home photo: their photo big, the moving piece small on it in a circle. `piece.on: 0`: the piece is the picture. Right when no photo is good.
+- `notes`: ours. `notes.src` = one sentence at the bottom about where something came from ("The logo is redrawn from your sign").
+- `sites/<slug>.css`: a few lines for this place only. Last resort.
 
-## What's on the page, top to bottom
-The builder lays all of this out by itself from your entries. You choose what goes in.
-1. **Bar**, always there: logo or name, menu, main button, Call.
-2. **First screen**: the name big, one plain line that says what they do and which town, today's hours, the two buttons customers need most, their own photo if there's a good one, and the moving piece. The piece is never more than about a third of the screen and never pushes a button off.
-3. **Six more buttons** that kind of owner asks about.
-4. **Menu, services or prices.** Prices only if the business published them.
-5. **Three things they're known for** (`beats`), each on its own color with a still of the piece. Shows by itself when there are fewer than three photos. `known: 1` or `known: 0` on the place forces it.
-6. **Photos**, a gallery that opens big.
-7. **About**, two or three true sentences, with their logo big.
-8. **Hours, address, phone.** Then social links.
+## The commands (from `tools/fronts`)
+| | |
+|---|---|
+| `node page.mjs <slug> …` | builds it into `~/fronts/out/<slug>/` |
+| `bash ~/fronts/engine/slot.sh node see.js x.png <slug> …` | the first phone screens. `--full` the whole page, `--desk` a computer, `--k 1` with the piece moving, `<slug>/menu` another page |
+| `bash check.sh <slug> …` | phone and computer, every tap, every fact. Must end with `0 bad` |
+| `bash ~/fronts/engine/slot.sh node show.js <slug> …` | the texted picture, the piece by itself and the 10 second clip, in `work/fronts/<slug>/`. About 40 seconds each |
 
-## The entries
-One entry in each file. Copy the style of the entries that are there (one line each).
-- **places.mjs**
-  - `slug`, `id` (given to you), `name`, `full` (exact full name if different), `short2` (a shorter name for the bar and headings, if the name is long), `phone`, `at` (street address; **leave it out if it's a home, or if you're not sure**), `spot` (such as "Next to the CVS"), `town` (such as `'Saugus, MA 01906'`; leave out for Wakefield).
-  - `say`: the one plain line. What they do and the town, under 95 letters. "Breakfast all day and lunch on North Avenue in Wakefield."
-  - `about`: `['…', '…']`, one or two short paragraphs, two or three sentences in all. Only things you know are true. `ahead` changes the heading ("About …").
-  - `lines`: the name in 1 to 3 short lines for the phone. All lines get the same size, so the longest one decides how big it can be. On a computer it runs on one line.
-  - `fonts` [headline, text], `w` weight, `st` stretch (Archivo only), `ls` letter spacing, `lh`, `rad` (how round the corners are, 10 if you leave it out; 0 to 4 for a formal place, 16 or more for a soft one).
-  - `bg`: four colors. The first is the page's own color (bar, first screen, About). The other three go behind the three things. `ink` is the lettering on them, `on` the lettering on an ink-colored button, `inks` an own [ink, on] for a color where the usual ink can't be read.
-  - `kind` the piece, `hint` (1 to 3 words telling them to tap it: "Honk", "Squash it"), `opt` (settings for the piece), `beats` (three of `[[headline words], 'one or two short sentences']`: real services or facts a customer cares about, not steps of an animation).
-  - `list`: what their list is called (Menu, Services, Prices, Classes). `hours`: `[['Mon Tue Wed', 'Monday to Wednesday', '9 to 5'], …]`, left out if nobody agrees on them. For places open early or late write AM and PM. `book: [button words, address, bar word]` only if they really have a booking page.
-- **needs.mjs**: the buttons this owner asks about first. `h` headline over them, `main` the big one, `bar` its one short word for the bar, `do` exactly SIX more, `on` social icons. Buttons that aren't built show a short note, so write it for the owner: "They snap a picture of it and send it to you." Read the list B at the top and a few entries of similar shops. What makes THIS owner's phone ring? That goes first. Never two that do the same thing.
-- **art.mjs**: their own things.
-  - `logo: 1` (see-through background) or `'plate'` (a rectangle), file `art/<slug>/logo.webp`. It has to be readable at 40 px high in the bar. `art` + `says` shows another picture, such as their sign, in About.
-  - `hero: ['file', 'what it shows', '50% 40%']`: their best wide photo on the first screen, with the piece in front of it. The last part says which spot must stay in view. Only a really good, sharp photo. No photo is better than a poor one.
-  - `ring` and `stills`: the gallery photos, `[['file', 'what it shows'], …]`. Best first. Nothing gets cropped.
-  - `menu` = `[[name, small note, price, photo number in ring], …]`, 4 to 10 rows. With three or more photos the rows become picture cards. `sections` for a whole menu in parts. `mhead` = its headline. `mine: 1` when the list is our sensible guess.
-  - `front` = a photo of the place, next to the hours. `src` = one sentence that says where the logo and photos came from, if the automatic one would be wrong.
-
-## Photos
-Good photos do more for the page than anything else. Look at every one before you use it. Straighten, crop, and gently fix light and color; nothing more. Only pictures the business itself put out, listed as fine in the fact file. No recognizable faces, no kids, no readable plates, no reviewers' photos. Save as webp with PIL at quality 84, longest side at most 1400 for `hero`, 1100 for the rest, no metadata.
-If only a tiny or blurry logo exists, redraw it cleanly with the same words, colors, shapes and lettering (SVG or canvas at 2x in the browser, then webp) and say "redrawn" in `src`. Don't invent a logo for a place that has none: the bar shows the name.
+## What makes it good
+1. **First phone screen**: name big and breaking well, what they do and the town, their best photo not cropped badly, open now or the hours, the phone, and the button this owner's customers need most. No empty box, nothing touching or covered.
+2. **`what`** is the plain word for the place: "Italian restaurant", "Concrete cutting", "Bowling alley".
+3. **Six quick buttons** (`do`): what customers of this place ask for. No doubles. Labels fit in two lines.
+4. **Read every line on every page.** The engine fills in lines for the kind of business ("Who's cooking"). Change or remove what isn't true here.
+5. **Style**: `classic` formal and quiet, `clean` the job right on the first screen, `bold` like the side of a truck, `warm` a shopfront with an OPEN sign, `photo` a wall of pictures (six good ones or more). Two of the same trade in the same town never look alike.
+6. **Colors** from their logo, sign or shop.
+7. **Photos** do more than anything else. Best first, straight, sharp. Only ones the business itself put out. No faces, no kids, no readable plates, no reviewers' photos. No good photo is better than a poor one: then the piece is the picture.
+8. **Logo**: readable, never stretched, never invented. Tiny or blurry: redraw it with the same words, colors and shapes, and say so in `notes.src`.
 
 ## Words
-Plain, short, like a person talking. No "elevate", "seamless", "crafted", "passion", "experience", "your trusted". No exclamation marks unless it is their own slogan. Use ’ for apostrophes. No long dashes.
-**True only.** Everything about the business must be in its fact file. No made-up prices, years, reviews, awards, staff, hours, results or claims such as "licensed", "best", "free". If the list of services is a sensible guess for that trade, set `mine: 1`. Obey the "must not say" part of the fact file. No star ratings.
-
-## Colors and lettering
-Colors come from their sign, logo or trade. Flat and clean, no gradients. Words need contrast 4.5 to 1 on every color (check.sh tells you). A lawyer or a dentist can be calm and formal; a pizza place can shout. Pick a headline lettering that fits the trade and isn't used by a page in the same line of work in the same town. Text fonts: Barlow, Karla, Archivo, Jost, Hanken Grotesk, Bricolage Grotesque, Rubik, Onest.
+Plain, short, like a person talking. No exclamation marks, no long dashes, no "elevate", "nestled", "passion". `home.say` is one or two plain sentences with the town.
+**True only.** Everything comes from the fact file. No made-up price, year, review, award, staff, hours or claim such as "licensed", "best", "free", "family owned". Prices only if they published them.
+A home address, or one you're not sure about, stays off: leave `at` out and give `area`.
 
 ## The piece
-**First look for one that exists** and fits (`used.mjs`), and recolor or reletter it with `opt`. Two places of the same kind in the same town never share one. Only build a new one when nothing fits, or when the business has something so much its own that everyone would remember it.
-- `src/<kind>.js`: `export default (S, D) => { …build… return (dt, t, k) => { …every frame… } }`. Live, `k` is always 0: the piece sits there, moves a little by itself, and does ONE clear, fun thing when it's tapped. `k` = 1, 2, 3 are only for the three stills: three things worth seeing, one for each of `beats`. Add a new piece to KIND in main.js.
-- Read `src/beef.js`, `src/mascot.js` and `src/kit.js` first. Chunky, detailed, readable at a glance at 200 px high.
-- Put things in `S.R` (turns when dragged) or `S.T` (doesn't). `S.size` = how much must fit across, so a bigger number = a smaller piece. `S.tall` = height over width. `S.sway` = gentle rocking instead of full turns (good when it has a front), `S.idle` = turning speed, `S.tilt`. `S.tap = hit => {…}` answers the tap.
-- `lit(S, …)` turns off tone mapping so colors stay bright. Real materials: `shiny`, `chrome`, `M`, painted textures with `paint`. Round the edges. A soft shadow with `blob`.
-- `still` is true for people who turned motion off: everything must look finished then. Under about 150 draw calls and 250k triangles.
+`piece: { "use": "<kind>", "hint": "Two words", "what": "what it shows", "opt": {…} }`. The kinds are the files in `tools/fronts/src/`. Open the file to see which `opt` it reads, recolor it, put their name on it. If it can't, teach it an `opt` with the old look as the default. Two places of the same kind in the same town never share one. A new one only when nothing fits: read `src/beef.js` and `src/kit.js` first; `S.tap` answers a tap, `S.size` how much fits across, `S.tall` height over width, everything looks finished when nothing moves. Nothing fits and there's no time: leave it out. The page has to stand without it.
 
-## Work order
-1. Read the fact file and look at every picture in it.
-2. Decide what a customer of this place wants in the first five seconds. Write `say`, the two main buttons, the six, the list and `about`.
-3. Prepare the photos and the logo.
-4. Pick the piece.
-5. `bash look.sh <slug>`. Read the phone picture top to bottom as the owner would, then the computer one. Fix. Look again until you'd be proud to hand it over. What looks cheap? What's missing? Is anything untrue?
-6. `bash check.sh <slug>` until `bad 0`.
-7. Final message, for each page: what the main buttons are, which photos, which piece and what a tap does, and anything Sean should know or check. Plus any change to shared files (avoid it; if you must, only add).
-
-## Getting finished pages in
-1. `python3 ~/shop/merge.py <name>` for each workshop, one at a time. Read the lines that start with `!!`.
-2. `bash ~/shop/finish.sh <slug> [<slug> <slug>]` builds, makes the pictures, runs the test, films the clip, and puts it all in `work/fronts/<slug>/`. `bad 0`.
-3. Add the place to `work/fronts/cards.json`.
-4. **Nothing goes online until Sean says yes.** The command chat publishes: it copies the pictures and the clip into Sean's site repo `joudrie.github.io` (`<slug>/`), runs `node tools/fronts/build.mjs $S`, and pushes `main`.
+## Getting it online
+**Nothing goes online until Sean says yes.** Then, with Sean's site repo `joudrie.github.io` next to this one and nobody else publishing:
+1. `bash tools/fronts/engine.sh`
+2. `node tools/fronts/page.mjs <slug …|all> --out ../joudrie.github.io`. Same web address as before, `joudrie.github.io/<slug>/`. It replaces the folder.
+3. Copy `work/fronts/<slug>/` (preview.jpg, look.webp, clip.mp4) into `joudrie.github.io/<slug>/`.
+4. Look at a few, then commit and push that repo. Open one real address on a phone.
