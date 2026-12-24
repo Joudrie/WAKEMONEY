@@ -62,8 +62,8 @@ M=[S['top'].strip(),'']; save=lambda p,**k:OUT.append(dict(**k,time=G[p['g']][2]
 for who in S['who']:
     home=[p for p in P if p['twice'] and p['town'] in who['towns'] and p['id'] not in used]; more=[p for p in P if p['twice'] and p['town'] in who.get('fill',[]) and p['id'] not in used]; L=(home+more)[:who['max']]; used|={p['id'] for p in L}
     # Days already handed out stay as they are. Whoever dropped out is replaced by the best name of the same kind, and new names get new days after the last one.
-    # "late" in plan.json: the newest sign of life is old, so they get the very last days.
-    LATE=[p for p in L if p['id'] in S.get('late',{})]; by={p['id']:p for p in L if p not in LATE}; old=collections.defaultdict(list); [old[o['date']].append(o) for o in OLD if o['who']==who['name'] and o['date']]; old={d:q for d,q in old.items() if not all(o['id'] in S.get('late',{}) for o in q)}
+    # "late" in plan.json: the newest sign of life is old, so they get the very last days. "locked": up to that date nobody moves, late or not. Only gaps get filled.
+    lock={o['id'] for o in OLD if o['who']==who['name'] and '0'<o['date']<=S.get('locked','')}; LATE=[p for p in L if p['id'] in S.get('late',{}) and p['id'] not in lock]; by={p['id']:p for p in L if p not in LATE}; old=collections.defaultdict(list); [old[o['date']].append(o) for o in OLD if o['who']==who['name'] and o['date']]; old={d:q for d,q in old.items() if d<=S.get('locked','') or not all(o['id'] in S.get('late',{}) for o in q)}
     kept={o['id'] for q in old.values() for o in q if o['id'] in by}; pool=[p for p in by.values() if p['id'] not in kept]; D=[]; per=who['per_day']; near=lambda p,w:min(G[p['g']][1],4)==min(w,4)
     ds=sorted(old); cur={d:[by[o['id']] for o in old[d] if o['id'] in by] for d in ds}; hair=lambda p,d:p['g']==4 and dt.date.fromisoformat(d).weekday()==0
     def take(d,g):
@@ -78,7 +78,7 @@ for who in S['who']:
             if o['id'] in by or d==ds[-1] and o['id'] in S.get('late',{}): continue
             new=take(d,gi(o['kind'])); print(d,o['id'],o['name'],'is out,',(new['id']+' '+new['name']+' takes the place') if new else 'nobody left for the place')
             if new: q.append(new)
-        while 0<len(q)<per and d!=ds[-1]:
+        while 0<len(q)<per and (pool or d!=ds[-1]):
             new=next(filter(None,(take(d,g) for g,_ in collections.Counter(p['g'] for p in q).most_common())),None)
             if not new: break
             q.append(new)
