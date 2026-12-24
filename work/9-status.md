@@ -1,11 +1,22 @@
 # Chat 9 status: the binder
 ## Done
-- Every page rough, plus three logos: `binder/pages.jpg`. Logos on their own: `binder/logos/`.
+- `binder/pages.jpg`: every page and three logos in one picture. Logos on their own in `binder/logos/`.
+- `binder/Binder.pdf`: the print file, 14 pages, and `binder/one/`: each page on its own.
+- `binder/screen/`: the screen version. One page, works with no signal after it's opened once. Needs `index.html` and `sw.js` together in one folder on the site.
+- `binder/talk.md`: what Sean says on each page. Matches chat 4's walk-in.
+- `binder/Back-pocket.pdf`: chat 4's agreement, receipt and talk sheet as they are on `claude/gifted-cannon-0ojdtk`. Make it again if chat 4 changes them.
+- Checked: everything fits, every page still reads in black and white, turning and tapping on two phone sizes and a computer. Not checked: a real printer, a real iPhone, a real FaceTime call.
 ## Waiting on Sean
 - What to change on the pages, and logo 1, 2 or 3. The cover uses 1 until then.
+- A photo of Sean for the cover. The spot is blank and a real photo can be taped in.
+- "Done in a few days" (this binder, from the plan) and "one to two weeks" (chat 4's agreement) don't match. An owner reads both the same day.
 ## Left
-- `binder/Binder.pdf` and each page on its own, black and white test, screen version, the talk, back pocket. Then Spanish and Portuguese, after the English is approved.
+- Sean's changes. After the English is approved: Spanish and Portuguese, checked by a second reader.
+## Printing
+- Letter, color, "actual size" or 100%. Every page has a white edge on purpose, so no printer cuts anything off. Words stay clear of the holes.
+- Laminate it, and use only a dry-erase marker. Page 9 has a line to write their web address on, page 11 is the wipe-off page.
+- Page 6 is four pages. Keep the right one in front and the other three in back.
 ## Good to know
-- How to make it: `tools/binder/shots.mjs` (pictures of chat 5's samples), `img.py`, `build.mjs`, `overview.mjs`. Words are in `pages.mjs`, styles and colors in `sets.mjs`.
-- The color stops 0.3 inch from every edge on purpose, so no printer cuts it. Words stay clear of the holes.
+- How to make it: `tools/binder/README.md`.
 - What's in The works comes from chat 4's words: the first year of Year-round, one photo moving, a month of posts.
+- Page 9 says the plan renews by itself, because the agreement does.
