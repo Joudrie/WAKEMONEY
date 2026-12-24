@@ -22,7 +22,7 @@
  "lacquer": {"says":"A heart-shaped bottle of polish that sloshes","kinds":["nails"],"hint":"Next color","what":"A heart-shaped bottle of nail polish","swap":[["put('Lovely'","put(D.name"]],"fit":[1.01,-1.26,1.29]},
  "faces": {"says":"Nails with faces that wink and laugh","kinds":["nails"],"hint":"Surprise them","what":"Painted nails with little faces","fit":[1.29,-1.63,1.5]},
  "bloom": {"says":"A peony that opens and closes","kinds":["salon","nails"],"hint":"Make it bloom","what":"A pink peony","fit":[1.45,-1.4,1.24]},
- "wheel": {"says":"A car wheel with the name on the tire. It comes apart","kinds":["garage"],"hint":"Spin it","what":"A car wheel","opt":{"pop":"#e5341d"},"fit":[1.17,-1.19,1.17]},
+ "wheel": {"says":"A car wheel with the name on the tire. It comes apart","kinds":["garage"],"hint":"Spin it","what":"A car wheel","opt":{"pop":"#e5341d"},"swap":[["g.fillText(n.toUpperCase(), 0, 0)","g.fillText(n.toUpperCase(), 0, 0, 1230)"]],"fit":[1.17,-1.19,1.17]},
  "engine": {"says":"A straight six that comes apart and goes back together","kinds":["garage"],"hint":"Rev it","what":"A car engine","opt":{"weight":800},"swap":[["D.badge || 'STRAIGHT SIX'","D.name.toUpperCase()"]],"fit":[1.52,-1.5,1.26]},
  "gauge": {"says":"A dashboard gauge whose needle climbs","kinds":["garage"],"hint":"Rev it","what":"A dashboard gauge","fit":[1.38,-1.38,1.4]},
  "shifter": {"says":"A gated shifter that goes up through the gears","kinds":["garage"],"hint":"Shift","what":"A gear shifter","opt":{"pop":"#e0141e"},"fit":[1.54,-1.61,1.43]},
