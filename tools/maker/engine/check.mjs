@@ -52,6 +52,7 @@ const facts = (n, text) => {
   for (const m of t.matchAll(CLAIMS)) { if (Astem.includes(stem(m[0])) || okay(m[0])) continue; no(n, `“${m[0]}” is a claim the owner didn’t make (“${t.slice(Math.max(0, m.index - 30), m.index + 40).trim()}”)`); }
 };
 for (const x of [].concat(site.season || [])) if (x.say) facts(`the line for the ${x.look} look`, String(x.say));
+for (const x of [].concat(site.season || [])) if (x.look == 'sale' && x.say && !A.includes(flat(String(x.say)).replace(/[.!]+$/, ''))) no('the line for the sale look', `“${x.say}” isn’t in answers.txt word for word. Add what the owner said there first`);
 // what the owner said that never made it onto the site
 const said = all => {
   const S = flat(all + ' ' + (site.ask || []).join(' ') + ' ' + Object.keys(left).join(' ') + ' ' + Object.keys(ok).join(' ')), sp = new Set((S.match(phoneRe) || []).map(p => digits(p).slice(-10))), sn = new Set(nums(S)), src = answers.split('\n').filter(l => !/pretend owner/i.test(l)).join('\n');
