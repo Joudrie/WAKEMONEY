@@ -2,6 +2,8 @@
 Newest first. Sean decided these in the command chat.
 
 ## Dec 24, 2026
+**Chat 6, North Shore:** new. Lists for every other North Shore town, then Pelham and the towns around it. No Boston, no Worcester for now. The plan is `chats/6-north-shore.md`. Chat 2 keeps Peabody, Medford and Malden.
+
 **Chat 1, website maker**
 1. Practical and premium first. A moving 3D piece is one accent an owner can say yes or no to, not the base of the page. A plain, formal site has to be just as good.
 2. Sites can look related. "No two may look alike" is off.
