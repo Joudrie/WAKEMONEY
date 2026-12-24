@@ -57,7 +57,7 @@ These only make it clearer. The deal is the same.
 
 ## "I never agreed to that"
 - **"That's not my signature."** Their own words with the price in them are your best proof. Email them the agreement, then text this:
-> Hey [owner's name], I just emailed you our agreement. It's [price] total, [today] today and [left] the day it's live. Can you text back "I agree to [price], and it's OK to sign by text" and your full name, so we both have it?
+> Hey [owner's name], I just emailed you our agreement. It's [price] total, [due today] today. If it looks right, can you text back the last sentence on it, the one that starts with "I agree," and your full name?
 Then text back "Agreed. Sean Joudrie" and take a picture of the whole chat.
 - **"He just started without a paper."** Never start until it's **signed and paid**. Both.
 - **"Your copy says something different."** Take a picture of both sides of both copies before you leave.
@@ -123,7 +123,7 @@ An hour is plenty. In this order:
 2. **When it becomes theirs** (12). Is your signed receipt enough? Can you still show it and reuse your layouts?
 3. **"The most I could owe you is what you paid"** (17). You don't have a company, so it's your own money. Should they cover you if a photo they gave you wasn't theirs?
 4. **14 quiet days counts as a yes, and then no refunds** (6 and 11). Fair enough to hold up?
-5. **Who owes you if it's an LLC, or the place is sold** (18).
+5. **Who owes you if it's an LLC, or the place is sold** (18 and 12).
 6. **The plan that renews by itself** (14 and the front). Is it clear enough?
 
 **Where to go**
@@ -136,7 +136,7 @@ The agreement already covers them.
 - They change their mind the night before you start. They get everything back.
 - They pay $20 here and there. It has to be a day and an amount you both agreed to.
 - "It didn't bring me any customers." You never promised that.
-- They break it themselves. It's $25, unless they have a plan.
+- They break it themselves. A small fix is $25, unless they have a plan.
 - They say you promised more out loud. Only what's written counts.
 - They leave a bad review. Don't try to stop it with a rule. [That's not allowed.](https://www.law.cornell.edu/uscode/text/15/45b)
 

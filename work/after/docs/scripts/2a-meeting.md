@@ -36,8 +36,13 @@ Tell them, so it isn't a shock later.
 **Always say "the sample is free."** Don't say "you don't pay if you don't like it" about the whole website. After they sign and you start building, that isn't true.
 
 ## 5. Say the price
-**Every website is $800,** no matter what kind of business it is.
+**A website is $800,** no matter what kind of business it is. **More than one location is $1,000.** Not sure? Ask first.
+> Is it just this place, or do you have another one?
+
 > When I looked it up online, a website like this was $1,000 to $5,000. I live here and I'm just getting started, so it's $800. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today. So you could have it for $750.
+
+**Two places or more?**
+> For both places it's $1,000. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today. So you could have it for $950. The plan is $70 a year.
 
 Then stop talking. Let them go first.
 
@@ -50,17 +55,21 @@ The $1,000 to $5,000 is for a simple restaurant website from a freelancer, [from
 
 If it's the price, go in this order:
 1. **Throw something in.** Pick two or three that fit them from **What to throw in**.
-> Tell you what. If we do it today, I'll also [make you a sign with a scan code for the counter] and [write your About page], no charge.
+> Tell you what. I'll also [make you a sign with a scan code for the counter] and [write your About page], no charge.
 2. **Give them the photos.** Same $800.
 > I'll do the photos too, same price.
 3. **Just the website.**
 > If you've got good photos already, just the website is $700.
 4. **Split it up.**
-> Or we do $300 today, and $250 a month for two months. It goes live after the second one.
+> Or we do $300 today, and $250 a month for two months. It goes live once the first $250 is in.
+
+At $700, it's $300 today and $200 a month for two months.
 5. **Make it smaller.**
 > Or we start with one page, with your hours, menu and a call button. That costs less, and we can add the rest later.
 6. **Ask them.** A small yes beats no yes.
 > What would you feel good paying? Tell me, and I'll tell you what I can do for it.
+
+On a smaller price, the two discounts are smaller too. **Make an agreement** tells you how much.
 
 Went low to get the yes? Ask for the plan with it. A small website that pays $50 every year is still a good one.
 
@@ -76,7 +85,12 @@ Get the yes on the website first. Then bring this up **every single time.** It's
 
 **They say no?** That's fine. Pick **No plan** and move on.
 
-Then offer the photos, if you haven't thrown them in. **They like everything? The works is $950:** the website, photos, an animation, a year of Year-round and a month of posts.
+**Did they say yes at $800? The photos come with it.** It's the website and photos package, so don't charge for them.
+> And I'll take the photos too. That's in the $800. What morning works?
+
+**They took just the website for $700?** Photos are $100. Offer them if theirs aren't good.
+
+**They like everything? The works is $950:** the website, photos, an animation, the first year of Year-round and a month of posts. Tell them it's $100 a year after that, and they can stop any time.
 
 ## 8. If they want something huge
 > I can do that. Let's get your main website up first, so you're not waiting on it. Then we'll add the fancy stuff after. Making your photos move is $100.
@@ -87,7 +101,7 @@ If they want the **whole** website in 3D:
 Never guess a number for that one on the spot. Look it over at home first.
 
 ## 9. Sign it and get paid
-1. Fill in the agreement, or use **Make an agreement** on your phone. You both sign.
+1. Fill in the agreement, or use **Make an agreement** on your phone. You both sign. It's the manager signing? Text the owner first. The words are in **When they say yes**, number 1.
 2. Take the money. Checks go to **Sean Joudrie**.
 3. Give them a receipt. **Make a receipt** fills itself in from the agreement. Then tap **Put it on the board,** and it tells you what's next and when.
 4. Ask for the logo, photos and menu, and see if they can log in to their web address right now. They log in, not you. The list is in **Instructions**, under **When they say yes**.

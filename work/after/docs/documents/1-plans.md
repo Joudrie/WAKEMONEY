@@ -17,7 +17,7 @@ The website is one price. **The big goal is a plan on every website,** because t
 
 **Free with every website:** a Facebook page, if they want one. Start it from **their** login, then hand it over.
 
-**Two discounts, for everybody, on the website price:** $25 off for cash or check, and $25 off for paying it all today.
+**Two discounts, for everybody, on the website or package price:** $25 off for cash or check, and $25 off for paying it all today.
 
 **The one-location price is a real price.** Bigger places really do pay the other one. Never charge a big place the small price and still call it a discount.
 
@@ -26,12 +26,14 @@ The website is one price. **The big goal is a plan on every website,** because t
 2. **Website and photos: $800**
 3. **The works: $950.** The website, photos, an animation, the first year of Year-round, and a month of the post plan. One at a time that's $1,040
 
-**Start with $800 for the website.** If they stop at the price, the photos go in for the same $800. Then it's $700 for just the website. The whole order is in **When they push back**.
+These are for one location. More than one? Add it up from the list.
+
+**Start with $800.** If they say yes, the photos come with it. If they stop at the price, say the photos are in the $800. Then it's $700 for just the website. The whole order is in **When they push back**.
 
 > It's $800 for the website. Tell you what, I'll do the photos too, same price.
 
 **They like everything?**
-> The works is $950. That's the website, photos, one of them moving, a month of posts, and I look after it all year with four new looks.
+> The works is $950. That's the website, photos, one of them moving, a month of posts, and I look after it for the first year, with four new looks. After that it's $100 a year, and you can stop any time.
 
 ## The plans
 **Fix-it: $50 a year, or $5 a month**
@@ -44,7 +46,7 @@ The website is one price. **The big goal is a plan on every website,** because t
 - Four looks one at a time is $100 already, so the fixes are free
 
 **How they work**
-- They start the day the website is live, and the first payment is due that day
+- They start the day the website is live, and the first payment is due that day. With the works, the first year is in the price, so the first payment is a year later
 - They renew by themselves until the owner stops them. A text is enough
 - We send a written reminder before a year renews. **The board** tells you when
 - After the first year, $5 a month can go to $5.99. Tell them in writing at least 30 days before
@@ -59,18 +61,20 @@ A plan goes on every agreement, already picked, right next to the price. They ca
 > Then there's the plan. It's $50 a year, starting the day it's live. If anything breaks, even if you break it, I fix it. For $100 I also dress it up four times a year, for a holiday or a sale.
 
 **They say no**
-> Totally OK. A fix is $25 whenever you need one. You can add it later.
+> Totally OK. A small fix is $25 whenever you need one. You can add it later.
 
 **The day it's live,** if they still don't have one
 > Want me to look after it? It's $50 for the whole year.
 
 **When they ask for a fix and have no plan**
-> Sure. One fix is $25, or it's $50 for the year and this one's covered.
+> Sure. A small fix is $25, or it's $50 for the year and this one's covered.
+
+**A yes later on has to be in writing too.** Send the text in **Reminders**, under **Offer a plan**.
 
 **Say this part out loud before they sign:** it renews by itself, and they can stop any time with a text. It's on the front of the agreement too, and they put their initials next to it.
 
 ## Photos
-$100 with a website, up to 10 photos, about an hour. They pay the day of the shoot. The photos are theirs to use anywhere: Google, DoorDash, Instagram, menus.
+They're in the $800 package. With the $700 website they're $100, paid the day of the shoot. Up to 10 photos, about an hour. The photos are theirs to use anywhere: Google, DoorDash, Instagram, menus.
 
 **Photos that move need**
 - Shot from straight above. The plate should look like a circle, not an oval
@@ -80,7 +84,7 @@ $100 with a website, up to 10 photos, about an hour. They pay the day of the sho
 - At least 2,000 pixels wide. Most newer phones can do that
 - The original file, by email or a shared album. Texting can shrink photos
 
-> See how the pizza turns? That starts with one sharp photo from straight above. You can send me yours, or I'll come take them. It's $100 with the website, and $100 to make them move.
+> See how the pizza turns? That starts with one sharp photo from straight above. You can send me yours, or I'll come take them. Making them move is $100.
 
 **If their photos aren't good enough,** say so before you build:
 > These will look good on the page, but they're too soft to spin. Want me to come take new ones, or keep them still?
@@ -104,11 +108,13 @@ Almost every website is the same price. When somebody wants something special:
 
 ## Send a friend
 When a friend they sent has **paid for a website in full,** they get a free year of Fix-it.
-- **Already on Fix-it:** next year is free
+- **Already on Fix-it:** next year is free. By the month, 12 months are free
 - **On Year-round:** $50 off next year
 - **No plan:** a free year that ends by itself. It never turns into a bill
 
-> Know anybody else who needs a website? If they get one, your next year's on me.
+> Know anybody else who needs a website? Once they've paid for theirs, you get a free year of Fix-it.
+
+On Year-round? Say "your next year is $50 off."
 
 It's for sending a friend, never for a review.
 
@@ -120,7 +126,7 @@ It's for sending a friend, never for a review.
 
 ## How to collect it
 - **A year:** cash, check, Venmo or a PayPal invoice
-- **Every month:** a PayPal invoice that repeats. Put this in the note on it, because the law wants it on every monthly bill:
+- **Every month:** a PayPal invoice that repeats. Put this in the note on it, because our agreement says every monthly bill has it:
 > This is your Fix-it plan, $5 a month. It renews every month. Want to stop? Text (781) 281-9615 or email sitesbyseanj@gmail.com any time.
 
 ## Keep it fair

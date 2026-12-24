@@ -6,7 +6,7 @@ Email by itself won't get many yeses. The call is what gets them.
 ## Before you send any
 The law covers email to businesses too, [per the FTC](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). Each one needs:
 - Your real name and email, and a subject line that's true.
-- A mailing address. Yours is filled in below
+- A mailing address. Type yours once under **Who's calling** on the call list, and it fills in below
 - A way to say stop, and we have to honor it within 10 business days.
 
 Put this at the bottom of every one:
@@ -102,7 +102,7 @@ If they ask how many sites you've made, tell them you're just getting started an
 >
 > The full site is $800, one time. That covers [list the parts]. It's half to start and half when it's live. Take $25 off for cash or check, and $25 off if you pay it all up front. Paid in full goes to the front of the line. I can have something to show you around [day].
 >
-> If you want me looking after it once it's live, that's $50 a year. If anything breaks, I fix it.
+> If you want me looking after it once it's live, that's $50 a year. If anything breaks, I fix it. It renews by itself each year, and you can stop any time.
 >
 > Want me to go ahead?
 >

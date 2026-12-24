@@ -1,9 +1,9 @@
 # When they push back
-Listen all the way through. Say it back to them. Then answer. Two tries, then thank them and go.
+Listen all the way through. Say it back to them. Then answer. On price, go one step down the list each time they push. On anything else, two tries. If it's a no, thank them and go.
 
 ## "How much is it?"
 This is for when you're sitting with them. Before that, use **What to write back**.
-> It's $800, one time. That's the menu, the photos, [the other part], and I set it all up. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today.
+> It's $800, one time. That's your menu, your hours, [the other part], and I set it all up. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today.
 
 Say it and stop. Don't explain the number unless they ask.
 
@@ -17,11 +17,14 @@ If it's the money, throw something in first. Pick from **What to throw in**. The
 **Still too much?** Take something out, so the lower price makes sense.
 > If you've got good photos already, just the website is $700.
 
+If they want the whole thing but not all at once, split it up:
+> We can split it up. $300 today, then $250 a month for two months. It goes live once the first $250 is in.
+
+- **Just the website for $700?** It's $300 today, then $200 a month for two months
+- **The works?** It's $350 today, then $300 a month for two months
+
 Still too much? Make it smaller. **Don't keep cutting the price on the same website.**
 > Then let's do less. One page with your menu, hours, and a call button. That costs less, and we can add the rest later.
-
-If they want the whole thing but not all at once:
-> We can split it up. $300 today, then $250 a month for two months. It goes live after the second one. If that's too much, tell me what works and we'll figure it out.
 
 Last step. A small yes beats no yes.
 > What would you feel good paying? Tell me, and I'll tell you what I can do for it.
@@ -54,7 +57,7 @@ If yes, wish them luck. If they say the person disappeared, that's your opening.
 > Because once you've paid, I set the time aside and start building. If you change your mind before I start, you get it all back. The other half is due the day it's live, and you get two rounds of changes before that.
 
 ## "What if it breaks later?"
-> The first week, anything I built that isn't working right, I fix. After that it's yours. You can call me and a fix is $25, or it's $50 for the whole year and I fix whatever breaks, no matter who broke it.
+> The first week, anything I built that isn't working right, I fix. After that it's yours. You can call me and a small fix is $25, or it's $50 for the whole year and I fix whatever breaks, no matter who broke it.
 
 ## "We're busy enough"
 > That's a good problem. Then it's about your phone. How many calls a day are people asking your hours or what's on the menu? The site answers those.

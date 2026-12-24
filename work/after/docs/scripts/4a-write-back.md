@@ -36,10 +36,10 @@ Call the next day.
 
 ## They ask about money
 ### "How much is it?"
-> It depends what you want on it, and whatever your budget is, we can make something work. Could I stop by for five minutes and show you first? What day's good?
+> Whatever your budget is, we can make something work. Could I stop by for five minutes and show you first? What day's good?
 
 **They ask again**
-> The whole website is $800, one time. Half to start, half when it's live. It's $25 off for cash or check, and $25 off if you pay it all at once. If that's more than you want to spend, tell me what works and we'll figure it out.
+> The whole website is $800, one time. With more than one location it's $1,000. Half to start, half when it's live. It's $25 off for cash or check, and $25 off if you pay it all at once. If that's more than you want to spend, tell me what works and we'll figure it out.
 
 ### "That's too much"
 > I hear you. Is it more than you want to spend, or more than you think it's worth? If it's the money, we can split it up or start with something smaller.
@@ -116,6 +116,26 @@ Only name the place you really found it.
 ## They saw the front page
 ### "Looks good, what's next?"
 > Glad you like it! Next I come by for about ten minutes and you tell me what you want on the rest. Then I give you one price, we put it in writing, and I start once half is paid. What day works, before 2:30?
+
+### "OK, let's do it"
+**You can meet**
+> Awesome! I'll bring the agreement. It takes about ten minutes. What day works, before 2:30?
+
+**They'd rather do it all by email**
+> Awesome! We can do the whole thing by email.
+>
+> It's $800, one time. That's [list the parts]. Half now, half the day it's live. It's $25 off for cash or check, and $25 off if you pay it all today.
+>
+> There's also a plan if you want one. It's $50 a year, starting the day it's live, and if anything breaks, I fix it. It renews by itself every year, I remind you first, and you can stop any time.
+>
+> Send me these and I'll send the agreement:
+> 1. The full name of whoever's signing
+> 2. The business's legal name and address
+> 3. How you want to pay
+> 4. Yes or no on the plan. If it's yes, do you want the reminder by text or email?
+
+**Then send the agreement.** Fill in **Make an agreement**, tap copy, and put this on top:
+> Here's the agreement. The price and your plan are near the top. If it looks right, reply with the last sentence on it and your full name. That's your signature. I'll send the bill for [amount] right after.
 
 ### "I don't like it"
 > Totally OK, that's why I show it first. What's off: the colors, the pictures, or the whole thing? I can change it and show you again. And if it's just not for you, that's fine too.

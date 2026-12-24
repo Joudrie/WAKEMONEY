@@ -9,7 +9,7 @@ The call has one job: get a yes to a **free sample homepage** or five minutes in
 - Pick **one** thing that's wrong. Not five.
 
 ## When to call
-- **Restaurants:** 2 to 4 in the afternoon. Never at lunch or dinner.
+- **Restaurants:** right at 2:00. Never at lunch or dinner.
 - **Breakfast places:** after the lunch rush.
 - **Heating, plumbing, builders:** 7 to 8 in the morning, before the first job.
 - **Auto shops:** 9 to 11.
@@ -61,8 +61,8 @@ Keep it to 20 or 30 seconds. Most won't call back, so call again.
 ## They ask the price on the phone
 > Whatever your budget is, we can make something work. It's easier once you've seen it. The sample's free either way.
 
-If they ask again, tell them. Every website is the same price.
-> The whole thing is $800, one time. Half to start, half when it's live.
+If they ask again, tell them. Every website is the same price. With more than one location it's $1,000.
+> The whole thing is $800, one time. Half to start, half when it's live. It's $25 off for cash or check, and $25 off if you pay it all at once.
 
 ## They say yes
 > Great. Can you text me your logo and three or four photos you like? And what's the one thing you want people to do on the site: call, order or book? I'll be there at [day and time].

@@ -21,8 +21,12 @@ Don't put client websites on GitHub's free hosting. [GitHub doesn't allow it](ht
 ## 1. Get it signed and take half
 Tap **Documents**, then **Make an agreement**. Fill it in once and pick how they sign:
 - **In person:** they sign on your phone with a finger, or you print it. Save it as a PDF and email them a copy.
-- **On the phone:** copy it, then email it to them. They write back "I agree to [price], and it's OK to sign by text" with their full name, and you write back "Agreed. Sean Joudrie." [That counts in Massachusetts](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter110G/Section7). Take a picture of the whole chat.
+- **On the phone:** copy it, then email it to them. They write back the last sentence on it, the one that starts with "I agree," and their full name. That sentence has the price **and** the plan in it. You write back "Agreed. Sean Joudrie." [That counts in Massachusetts](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter110G/Section7). Take a picture of the whole chat.
+> Hey [owner's name], I just emailed you our agreement. It's [price] total, [due today] today. If it looks right, can you text back the last sentence on it, the one that starts with "I agree," and your full name?
 - **A bigger job:** save the PDF and send it with [SignWell](https://www.signwell.com/pricing/). It's free for three a month and keeps a record of who signed and when.
+
+**Somebody besides the owner is signing?** Text the owner first, and wait for the answer. Then put the signer's name and job in the **Owner** box.
+> Hey [owner's name], it's Sean Joudrie. [Name] wants to go ahead with the website. It's [price]. Can you text me back "[Name] can sign the website agreement for us"?
 
 It's one sheet, front and back. The front is the price and a short version. The back is the full agreement. Give them a copy and keep one in your folder. On paper, take a picture of both sides of both copies.
 
@@ -31,10 +35,13 @@ Take the money the same day and give them a receipt. Tap **Documents**, then **M
 **When they pay:**
 > Got it, thanks [owner's name]! That's [half] for the first half of your website. I'll text you the day I start.
 
+Paid it all, or on a payment plan? Those words are in **Reminders**, under **The day you start**.
+
 **The day you really start.** Refunds change that day:
 > Hey [owner's name], I'm starting on your website today. I'll have something to show you around [day].
 
 ## 2. Get these the same day
+Not sitting with them? The message that asks for all of it is in **Reminders**, under **The day you start**.
 - **Who has the web address, and can they log in right now?** Ask this first. It's the thing most likely to hold you up
 - Do they have email that ends in their web address, like info@theirname.com?
 - Logo, or a photo of their sign
@@ -46,6 +53,10 @@ Take the money the same day and give them a receipt. Tap **Documents**, then **M
 - What they already use: Toast, Square, OpenTable, Vagaro
 - The one thing they want people to do: call, order or book
 - A site they like, any site
+- **Photos in the deal?** Pick the day now. Mornings work, and it takes about an hour
+- **Do they want the free Facebook page?** Do it on their login the day you go live
+- **The works?** They get a month of posts the week it's live. Put it in your calendar
+- **A dentist, doctor or therapist?** Don't make a form that asks about health. Link to the one they already use
 
 ## 3. Their web address
 Only one thing: the account where their web address is registered, like GoDaddy. You don't need their old website, their server or a GitHub account.
@@ -66,7 +77,7 @@ No payment ever goes through a website we build. We never see or store a card nu
 - **A plan by the month:** a PayPal invoice that repeats every month. The words for the note are in **Reminders**, under **Start their plan**
 
 ## What to say about the price
-In **Make an agreement**, put the price you said out loud in the box called **Price you said**. It takes the discounts off and tells you what to say. **For most people that's 800.** Just the website? Put in 700.
+In **Make an agreement**, put the price you said out loud in the box called **Price you said**. It takes the discounts off and tells you what to say. **For most people that's 800.** Just the website? Put in 700. The works? 950, and pick the plan that says the first year is in the price. **More than one location? 1,000.**
 > It's $800, half now and half when it's live. Take $25 off for cash or check, and $25 off if you pay it all today.
 
 | How they pay | On $800 |
@@ -85,7 +96,7 @@ In **Make an agreement**, put the price you said out loud in the box called **Pr
 **The plan goes on every agreement.** It's already picked when you open the form. Say what it is, say it renews by itself, ask if they want reminders by text or email, and have them put their initials next to it. No means **No plan**.
 
 **Their bills**
-- The web address is on **their** card, in **their** account, with automatic renewal turned on. About $12 a year
+- The web address is on **their** card, in **their** account, with automatic renewal turned on. About $10 to $20 a year
 - Where the site lives is free. It's in your account until they've paid, then in theirs
 - Never put a client's bill on your card, even if they'd pay you back
 
@@ -107,11 +118,19 @@ If somebody asks us to build our own checkout, say no.
 > Here's your finished website: [link]. Everything on our list is there and working. Take a good look at the prices, hours and phone number. If it's all good, text me back "good to go" and I'll put it live.
 
 ## 5. Put it live
+**On a payment plan? Half has to be paid before it goes live.** The words for that are in **Reminders**, under **The day it goes live**.
+
 **Pick the day as soon as they say "good to go":**
 > Awesome. What day can I come by for half an hour to put it live? You'll need to log in to your web address, so have that handy.
 
 **Text them the day before:**
 > Hey [owner's name], tomorrow at [time] we put it live! Have your web address login handy. The other [half] is due then, cash or check.
+
+Paid it all, or got more time? Leave out the last part.
+
+**They picked a plan?** The first payment is due that day too. Tell them the day before, and put it in the plan box on the receipt.
+
+**You two can't meet?** Send the pay link that morning. Then get on the phone, or have them add you as a helper (number 3), and do the same six steps. When they've paid in full, get on the phone once more to hand it over.
 
 Sit with them. Plan on half an hour. Have them pay while you're at the table, then switch it over. If they can't, put it live anyway and get a day and an amount by text.
 1. In **your** Cloudflare account, add their web address to the site.
@@ -132,14 +151,16 @@ It's due the day it's live, unless you agreed on more time. Get it at the table 
 
 **If they haven't paid,** remind them at least twice. You promised that in number 9, so don't skip one. The board tells you when. **Gave them more time or a new day? Put that day on the board,** because the reminders count from it.
 
-> Hey [owner's name], hope the site's treating you well. Just a reminder that the other [half] is due [day]. Here's the link: [link]
+> Hey [owner's name], the other [half] was due [day]: [link]. If money's tight, tell me a day and an amount that works.
 
-> Hey [owner's name], the other [half] for the website is due tomorrow. If money's tight, call me before then and we'll pick a new day.
+> Hey [owner's name], I still need the other [half] for the website. If we don't set a new day by [30 days after it went live], I'll have to take it offline, and I really don't want to. Call me and we'll work something out.
+
+You gave them more time? The two to send before it's due are in **Reminders**, under **Second half due**.
 
 **If they say "I'll pay you later,"** get a day and an amount. That's the only thing that counts.
 > No problem at all. What day works, and how much? Text it to me and I'll write it down.
 
-**If it's been 30 days since it went live,** it isn't paid and there's no later day you both agreed to, take it offline. Send them a picture of number 9 in the agreement with it.
+**If it's been 30 days since it went live,** it isn't paid and there's no later day you both agreed to, take it offline. On a payment plan, it's 30 days after any payment was due. Send them a picture of number 9 in the agreement with it.
 1. Take a picture of the site and the date, and save your messages.
 2. Save the whole website folder. Then in your Cloudflare account, remove their web address and delete the site. If you only remove the address, it still opens at theirname.pages.dev.
 3. Check both links on your phone.
@@ -148,11 +169,20 @@ It's due the day it's live, unless you agreed on more time. Get it at the table 
 
 > Hey [owner's name], I took the website offline today. It's been 30 days since it went live, the other [half] isn't paid, and we didn't set a new day. That's number 9 in our agreement. Nothing's deleted. Once you're caught up, plus the $25 restart fee, I'll have it back up within 3 days. Call me and we'll sort it out.
 
+**They paid? Put it back within 3 days.**
+1. Get what's owed plus $25. Put the $25 in the extras box on the receipt.
+2. Upload the folder you saved to Cloudflare, with the same name as before.
+3. Add their web address back.
+4. If Cloudflare gives it a new name, **www** has to point at the new one. They have to log in for that part.
+5. Check it on your phone, then text them. Paid in full? Go to number 7.
+
 Say the $25 covers your time. Don't say it's out of your control, because you're the one who turned it off. Keep a copy for 6 months. They still owe you for the work. **Only do this over the price of the website.** Never over a $25 fix or a plan. If it comes to it, [small claims court](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleI/Chapter218/Section21) covers up to $7,000.
 
 **Paid in full?** Open **Make a receipt**, check the name on top, and tap **Next payment**. It'll say the website is paid in full and that it's theirs now. **Sign it.** By law [that has to be in writing](https://www.law.cornell.edu/uscode/text/17/204). Give them that one before you hand anything over.
 
 ## 7. Hand it over
+**Did somebody send them?** Check the note on the board. If so, open the one who sent them and tap **A friend they sent paid.**
+
 Only after it's paid in full. A check has to clear first. About 20 minutes together.
 1. Open a free Cloudflare account with **their** email. They pick the password.
 2. Upload the finished site there. Take their web address off your copy, add it to theirs, and point **www** at the new one. It may be down for a few minutes.
@@ -164,7 +194,7 @@ Only after it's paid in full. A check has to clear first. About 20 minutes toget
 > It's all yours! The website, the files, the web address and the account are in your name. You're on [plan], so if anything breaks, just text me.
 
 **No plan**
-> It's all yours! The website, the files, the web address and the account are in your name. If something I built isn't working right before [7 days after it went live], tell me and I'll fix it. After that a fix is $25, or it's $50 for the whole year and I fix whatever breaks, no matter who broke it.
+> It's all yours! The website, the files, the web address and the account are in your name. If something I built isn't working right before [7 days after it went live], tell me and I'll fix it. After that a small fix is $25, or it's $50 for the whole year and I fix whatever breaks, no matter who broke it.
 
 **Then ask for a review, by text.** A few days later, ask for a name. Both are in **Reminders**. Don't ask for them together, and ask everybody, not only the happy ones.
 
@@ -173,9 +203,11 @@ We haven't done a handover yet. Practice it once with a pretend client first.
 ## If they call months later
 Look up whether they're on a plan.
 - **On a plan:** fix it.
-- **Not on a plan:** be nice, and give a price first.
+- **Not on a plan:** be nice, and give a price first. For more than one location, the year is $70.
 
 > Sorry that happened! I still have a copy from the day I gave it to you. I can put that back for $25. Or it's $50 for the year, and this one's covered.
+
+**With no plan, you're not in their account.** Once they say yes to the price, have them add you as a member (number 7, step 3), or sit with them. Then upload your copy and check it on your phone. They took the plan? Send the words under **Offer a plan** in **Reminders**.
 
 If it's more than a small fix, give them a price first.
 

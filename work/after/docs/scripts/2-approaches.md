@@ -8,7 +8,7 @@ Different owners need different first moves. Pick one per business.
 - **Places you already go to:** talk to them as a customer.
 
 ## 1. Build it first, then walk in
-Best for the first 6 on the list of 16. Make the homepage before they know you, then hand them your phone.
+Best for the places that already have a front page. Hand them your phone.
 
 **Good:** they see their own name on a nice site. [One seller](https://vibecodewithamber.substack.com/p/how-i-made-5000-in-a-week-selling) says 5 of 11 local businesses bought this way in a week.
 **Bad:** you do work for people who may say no.

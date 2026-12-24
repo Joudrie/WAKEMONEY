@@ -1,7 +1,7 @@
 # Share the board
 You do this once, on a laptop. About 5 minutes, free, no card. Until then the board works fine, but only on the phone you're holding.
 
-It makes a free place at Google where both phones keep the board. **Names and stages are all that goes there.** Notes, meeting times, phone numbers and money stay on your phone.
+It makes a free place at Google where both phones keep the board. **Only names, stages, what kind of place it is, the day, and who marked it go there.** Notes, meeting times, phone numbers and money stay on your phone.
 
 We read Google's own directions on December 24, but we couldn't open the screens without your login. The steps that say **should look like this** might be worded a little different.
 
@@ -18,7 +18,7 @@ We read Google's own directions on December 24, but we couldn't open the screens
 
 Open this page on the laptop too, so you can copy and paste.
 
-**Then paste this in a Claude chat, with your address on the end:**
+**Then paste this in a Claude chat, with the web address from step 9 on the end:**
 > switch on the board:
 
 ## Try it with Cam

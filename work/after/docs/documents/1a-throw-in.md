@@ -5,10 +5,10 @@ Small extras that are quick for us and feel big to them. The point is to make th
 
 ## When to offer them
 1. **They want custom things.** The first two cost extra, at the prices in **Plans and extras**. After that, start throwing the small ones in.
-> Those two I'd have to charge for. The rest, I'll just throw in.
+> Those two I'd have to charge for. The small stuff, I'll just throw in.
 2. **They're stuck on the price.** Do this before you take any money off. Pick two or three that fit them.
-> Tell you what. If we do it today, I'll also [make you a sign with a scan code for the counter] and [write your About page], no charge.
-3. **The day it goes live.** Save one and don't mention it before. It's a nice surprise, right before you ask for a review.
+> Tell you what. I'll also [make you a sign with a scan code for the counter] and [write your About page], no charge.
+3. **The day it goes live.** Save one and don't mention it before. It's a nice surprise. Don't mention a review when you give it.
 > I also made you [the extra]. No charge, I thought you'd like it.
 
 **Write what you promised** in the agreement, under "What I'm making." If it isn't in there, they can't be sure they'll get it, and you might forget.
@@ -17,8 +17,8 @@ Small extras that are quick for us and feel big to them. The point is to make th
 Pick **one** of these when they're almost there. They have a real price, so say it.
 - **Fix up their Google listing.** It's $50 on its own. Hours, photos, the website button, a few words about them. Do it together on their phone, because it's their login. [Google says](https://support.google.com/business/answer/10515606) people are 70% more likely to visit a place with a complete one
 - **One seasonal look.** It's $25 on its own
-- **The photos.** That's the $800 package, website and photos
-> If we do it today, I'll fix up your Google listing too. That's $50 on its own.
+- **The photos.** That's the $800 package, website and photos. They're in it already if the price is $800, so say so
+> I'll fix up your Google listing too. That's $50 on its own.
 
 ## Good for anybody
 - **A sign with a scan code** for the counter, the door or the truck. It opens their website. You make it, they print it

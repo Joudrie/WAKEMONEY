@@ -69,7 +69,7 @@ Best leads have most of these:
 A dead website can also mean the business is gone. I looked up 60 of them, and about 15 had closed, moved or joined another company. Most of the rest I couldn't confirm. So call first and see who picks up.
 
 ## How we get to $1,000
-- Every website is $800. Paid in full with both discounts is $750. Half down in cash is $388.
+- A website is $800, or $1,000 with more than one location. Paid in full with both discounts is $750. Half down in cash is $388.
 - **One paid in full plus one half down is $1,138.** Three yeses with half down is $1,164.
 - Just the website for $700 is $338 half down in cash.
 - **A plan on every one adds up.** 100 websites on $5 a month is $500 a month, every month.
@@ -80,6 +80,6 @@ A dead website can also mean the business is gone. I looked up 60 of them, and a
 - Lead with something useful: "the website I found isn't loading, do you have a newer one?"
 - Tell them the price early. When they say yes to the free sample, add: "If you like it, the full site is $800, one time." Then nobody's surprised, and you don't build samples for people who were never going to buy.
 - Say the price once and stop talking.
-- One visit or call, then one follow-up on a day **they** picked.
+- Follow up on the days in **What to write back,** then stop. If they picked a day, use theirs.
 - If it's a no:
 > No problem at all. If you ever need one, I'm right here in town.
