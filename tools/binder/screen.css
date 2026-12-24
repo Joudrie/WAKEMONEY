@@ -31,3 +31,4 @@ input{font:800 32px Mona,sans-serif;border:0;border-bottom:4px solid #141414;bor
 .dots{display:none}.m~.dots,.m .dots{display:flex}
 /* the last page on a phone: the day and the price go under the picture, so they fit on a small phone */
 .m .build{position:relative}.m .line{position:absolute;left:0;width:200px;top:446px;margin:0!important}.m .line+.line{top:500px}.m .line input{font-size:24px}
+.m .cover .fan{gap:12px;margin-top:24px}.m .cover .fan .ph{height:calc(var(--h)*.27)}.m .cover .foot .big{font-size:44px}.m .cover .foot .num{font-size:47px}

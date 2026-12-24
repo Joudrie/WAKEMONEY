@@ -4,14 +4,13 @@
 - `binder/Binder.pdf`: the print file, 15 pages with chat 4's agreement (2 sheets) behind page 11, and `binder/one/`: each page on its own.
 - `binder/screen/`: the screen version. One page, works with no signal after it's opened once. Needs `index.html` and `sw.js` together in one folder on the site.
 - `binder/talk.md`: what Sean says on each page. Matches chat 4's walk-in.
-- `binder/Back-pocket.pdf`: chat 4's agreement, receipt and talk sheet as they are on `claude/gifted-cannon-0ojdtk`. Make it again if chat 4 changes them.
+- `binder/Back-pocket.pdf`: chat 4's agreement, receipt and talk sheet from fa75608 on `claude/gifted-cannon-0ojdtk` ("a few days", the same as the binder). Make it again if chat 4 changes them.
 - Colors and style names are chat 5's, in chat 5's order. Page 5 is two pages, four colors each.
 - Checked at real size: smallest words 15 point (words inside the website pictures are smaller), nothing within 0.9 inch of the hole side or 0.5 of the other edges.
 - Checked: everything fits, every page still reads in black and white, turning and tapping on two phone sizes and a computer. Not checked: a real printer, a real iPhone, a real FaceTime call.
 ## Waiting on Sean
 - What to change on the pages, and logo 1, 2 or 3. The cover uses 1 until then.
-- A photo of Sean for the cover. The spot is blank and a real photo can be taped in.
-- "Done in a few days" (this binder, from the plan) and "one to two weeks" (chat 4's agreement) don't match. An owner reads both the same day.
+- A photo of Sean for the cover, later. Until then three samples fill its spot.
 ## Left
 - New pictures when chat 5 says the Photo and Bold fixes are in: get their branch again, run `shots.mjs` and the rest. The ones now are from 5698c16.
 - Sean's changes. After the English is approved: Spanish and Portuguese, checked by a second reader.
