@@ -1,81 +1,69 @@
-# Put the new team site online
-For the command chat, after Sean says yes. About 15 minutes. Chat 8 changed nothing in `docs/`.
+# Put a new version of the team site online
+For the command chat. The new site went live December 24, 2026 (`324107a`). This is every update after that: a new call plan, new pages or an app from chat 4, new towns, a new price. About 8 minutes.
 
 **Copy from chats 2 and 6, don't merge them.** Step 1 does it right. Step 2 cleans the lists before they go on the site.
 
-## 1. Bring everybody's work in
-On the branch the site is served from. Chats 4, 9 and 8 get merged. Chats 2 and 6 get copied.
+## 1. Bring the work in
+On the branch the site is served from.
 ```
 set -e
 git fetch origin
 git merge --no-edit origin/claude/gifted-cannon-0ojdtk
-git merge --no-edit origin/claude/chat-9-binder
 git merge --no-edit origin/claude/chat-8-team-site
-TWO=origin/claude/sleepy-dijkstra-w91v8v; SIX=origin/claude/chat-6-north-shore
-git checkout $TWO -- .claude/skills/add-town tools/town.py tools/shop/town.sh work/2-status.md work/leads/call-plan.md work/leads/call-plan.json work/leads/plan.json work/leads/towns.json work/leads/fixes.json
-git checkout $SIX -- work/6-status.md work/towns/README.md work/towns/towns.json
-git commit -m "Chat 2's call plan and chat 6's town notes, copied without their history"
+TWO=origin/claude/sleepy-dijkstra-w91v8v
+git checkout $TWO -- .claude/skills/add-town work/2-status.md work/leads/call-plan.md work/leads/call-plan.json work/leads/plan.json work/leads/towns.json work/leads/fixes.json
+git diff --cached --quiet || git commit -m "Chat 2's newest call plan and lookups, copied without their history"
 ```
 
 ## 2. Build
-From the repo's folder, top to bottom. About 5 minutes. It stops at the first thing that's wrong.
+From the repo's folder, top to bottom. It stops at the first thing that's wrong.
 ```
 set -e
-echo "The old site is $(git rev-parse --short HEAD). Write it down."
-node tools/site.mjs open
-# chat 4: pages, printed sheets, app, prices
+echo "The version online now is $(git rev-parse --short HEAD). Write it down."
+rm -rf /tmp/live && mkdir /tmp/live && git archive HEAD docs | tar x -C /tmp/live      # today's site, to test against
+rm -rf private && node tools/site.mjs open
+# chat 4: pages, printed sheets, app, prices. Not one-price.mjs or old-pages.mjs, those are in already
 cp -r work/after/docs/* private/docs/
 cp work/after/files/*.pdf private/files/
 cp work/after/lists/prices.json private/prices.json
 cp work/after/app/app.css work/after/app/app.js work/after/app/maker.js private/app/
-node work/after/lists/one-price.mjs private
-node work/after/lists/old-pages.mjs private      # three older pages, brought up to date
-# chats 2 and 6: every town and lookup, from a temporary folder. Cleaned on the way in
+# chats 2 and 6: new towns, every lookup. Cleaned on the way in. Everybody online now keeps the name their marks are saved under
 SRC=$(mktemp -d)
 git archive origin/claude/sleepy-dijkstra-w91v8v work/leads .claude/skills/add-town | tar x -C "$SRC"
 git archive origin/claude/chat-6-north-shore work/towns | tar x -C "$SRC"
 node tools/team/gather.mjs "$SRC"
 rm -rf "$SRC"
-# the spreadsheet, for Sean's seven towns. All 30 lists don't fit in one that opens on a phone. Takes 3 minutes
+# the spreadsheet, for Sean's seven towns. Takes 3 minutes
 node tools/team/sheet.mjs
 node tools/site.mjs build
-# chat 9: the binder. Papers links to it by itself
-mkdir -p docs/binder
-cp work/binder/screen/* work/binder/Binder.pdf docs/binder/
-# chat 5: the flip-through page. If its files are in docs/templates/ by now, Papers and the search link to it by themselves
-# chat 8: the new site
+# the new site. It reads work/leads/call-plan.json, and links to docs/binder/ and docs/templates/ when they're there
 node tools/team/build.mjs docs
 ```
-`gather.mjs` prints the front pages whose card needs a look by hand. If `build.mjs` stops, it says why: a page with no home gets a line in `tools/team/where.json`, and a hook that lost its spot is fixed in `tools/team/engine.mjs`.
+**It stopped?** It says why.
+- **"No home":** a new page or file needs a line in `tools/team/where.json`.
+- **"Hook found 0 spots":** chat 4's app changed there. Fix it in `tools/team/engine.mjs`.
+- **"The call plan says..." or "The list moved":** the plan and the list don't mean the same business. A new name is fine when chat 2 has it in `plan.json` under `name`, and looked up that same ID under the old name. Anything else is a real mix-up, so ask chat 2.
+
+Only something small changed, like a price in `tools/team/prices.json`, a guide, or who has a town? Then it's only `rm -rf private && node tools/site.mjs open && node tools/team/build.mjs docs`, and step 3.
 
 ## 3. Test
 ```
-rm -rf /tmp/old && git worktree prune && git worktree add --detach /tmp/old origin/main
-OLD=/tmp/old/docs/data.json node --test tools/team/split.test.mjs     # 8 pass, 0 fail
-for g in start,carry plan links; do node tools/team/site.test.js docs /tmp/old/docs $g & done; wait
-node tools/team/site.test.js docs /tmp/old/docs find,move,speed
+OLD=/tmp/live/docs/data.json node --test tools/team/split.test.mjs
+for g in update,start,find plan links; do node tools/team/site.test.js docs /tmp/live/docs $g & done; wait
+node tools/team/site.test.js docs /tmp/live/docs move,speed
 ```
-Every one has to end in `0 bad`. Then push, wait two minutes, and open it on a phone.
+The first one has to say `fail 0`, the others `0 bad`. **update** marks places on today's site and looks for them on the new one, also the ones with a new name. Then push, wait two minutes, and open it on a phone.
 
-## 4. Check on Sean's phone
-1. **The board** has the same businesses as before. If not, go back right away. Nothing is deleted from the phone.
-2. **Leads** says the right next call day.
-3. **Prices**, then a town's list, then one guide.
-
-It's the same address, so an icon on the home screen keeps working.
-
-## Go back
-Put in the number you wrote down:
+## Go back to the version before
+Put in the number you wrote down, then push. Marks stay.
 ```
-git checkout THE-NUMBER -- docs/index.html docs/data.json docs/files docs/photos
-python3 -c "p='docs/index.html'; s=open(p).read(); x=open('tools/team/go-back.html').read(); open(p,'w').write(s.replace('<script type=\"module\">', x+'<script type=\"module\">', 1))"
+git checkout THE-NUMBER -- docs
 ```
-Then push. The second line hands the marks made on the new site back to the old one. Without it the old done pile looks empty. `docs/team/` and `docs/binder/` can stay.
+All the way back to the old site with the four tabs? Then `docs/index.html` also needs the lines in `tools/team/go-back.html`, right before `<script type="module">`, or the old done pile looks empty.
 
-## Later
-- **Who has a town:** one word in `tools/team/who.json`: sean, cam, next, later, or a caller's first name. Then `node tools/team/build.mjs docs`.
+## Good to know
+- **Who has a town:** one word in `tools/team/who.json`: sean, cam, next, later, or a caller's first name.
 - **Cam starts:** `camStarted` to `true` in the same file.
-- **A price changed:** `tools/team/prices.json`, and chat 4's **Plans and extras**.
-- **A new call plan:** it's read from `work/leads/call-plan.json` every time you build. Then step 3 again.
-- **A new town:** make it with the `add-town` skill, then `gather.mjs` with the folder it's in, and everything after it. New towns go at the end of the list. Their place in it is part of the name each mark is saved under.
-- **A guide:** one file in `tools/team/guides/`.
+- **A price:** `tools/team/prices.json`, and chat 4's **Plans and extras**.
+- **A new town** goes at the end of the list. Its place there is part of the name its marks are saved under. It needs a line in `who.json` too, spelled like the Census does.
+- **Keep `docs/data.json`.** Phones don't download it. It's where the working files are kept.
