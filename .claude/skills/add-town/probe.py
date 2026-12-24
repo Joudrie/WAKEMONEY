@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """Guesses web addresses from a business's name and opens them, to catch a good website we don't have on record. Uses no searches.
   python3 -I probe.py <in.json> <out.json>    in: [{ID, Business, Town, Phone, "Website on record"}]    out: {ID: [{url, title, phone, town, text, phonefit, copy}]}
+  python3 -I probe.py --plan <out.json>       every name on the call plan without a working website, with a wider guess: name + trade, like smithpainting.com. 10 minutes
 phone = the page shows this business's own number, town = the page names the town. A hit with neither is probably somebody else, so it is left out."""
 import json,re,sys,subprocess,concurrent.futures as cf
-I,O=sys.argv[1:3]; L=json.load(open(I))
+WIDE=sys.argv[1]=='--plan'; I,O=sys.argv[1:3]
+L=[{'ID':p['id'],'Business':p['name'],'Town':p['town'],'Phone':p['phone'],'Type':p['kind']} for p in json.load(open('work/leads/call-plan.json')) if p['site'] in('none','page','down','uc')] if WIDE else json.load(open(I))
+TRADE={'Garage':'auto autorepair autobody autoservice automotive garage collision motors','Car':'auto autosales motors tire','Hair':'salon hair hairsalon hairstudio spa nails nailspa beauty barbershop barber studio','Remodeler':'construction remodeling contracting contractors builders masonry carpentry homeimprovement design','Plumber':'plumbing plumbingandheating plumbingheating heating hvac electric electrical electrician roofing','Painter':'painting painters landscaping landscape cleaning cleaningservices treeservice','Mover':'moving movers taxi towing','Pet':'grooming petgrooming doggrooming pets dogs','Dentist':'dental dentistry dentist dentalcare smiles','Doctor':'medical md health clinic','Lawyer':'law lawoffice lawoffices lawfirm legal attorney','Accountant':'tax cpa accounting bookkeeping','Insurance':'insurance financial ins','Real':'realestate realty homes properties','Property':'realestate realty homes properties','Daycare':'daycare childcare preschool learning learningcenter','Classes':'gym fitness dance studio karate academy yoga','Chiropractor':'massage chiro chiropractic wellness therapy bodywork','Home care':'homecare care','Counselor':'counseling therapy','Architect':'design engineering architects architecture','Photo':'photography photo','Printing':'printing signs print'}
+FOOD='pizza restaurant cafe kitchen catering grill bakery'; SHOP='shop store gifts jewelers flowers florist'
 UA='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140 Safari/537.36'
 def names(b):
     n=re.sub(r"['’`.]",'',b['Business'].lower()); n=re.split(r'\s[-–|]\s|,|\(',n)[0] or n; w=re.sub(r'[^a-z0-9&]+',' ',n).split()
@@ -14,6 +18,12 @@ def names(b):
         if len(x)<5: continue
         for y in (x,x+'ma',x+t,x+'inc',x+'llc') if x in(amp,no) else (x,): out+=[y+'.com']
         if x==amp: out+=[x+'.net',x+'.org']
+    if WIDE:
+        k=b['Type']; T=next((v for q,v in TRADE.items() if k.startswith(q)),FOOD if re.match('Rest|Take|Food|Cafe|Bak|Bar',k) else SHOP).split(); gen=set(' '.join(TRADE.values()).split()+(FOOD+' '+SHOP).split()+'and the of service services center office offices group associates company repair hair shop'.split())
+        core=''.join(x for x in a if x!='&' and x not in gen); full=''.join(x for x in a if x not in('&','the')); first=a[0] if a and len(a[0])>4 and a[0] not in gen else ''
+        for x in dict.fromkeys(q for q in (core,full,first) if len(q)>2): out+=[x+y+'.com' for y in T if not x.endswith(y)]
+        for x in dict.fromkeys(q for q in (core,full,amp) if len(q)>4): out+=[x+y for y in('.com','.net','.us','.biz','.co','.org')]
+        if len(core)>2: out+=[core+t+'.com',t+core+'.com','the'+full+'.com',core+'boston.com']
     return list(dict.fromkeys(z for z in out if len(z)<64))
 def get(u):
     p=subprocess.run(['curl','-sSL','--compressed','--max-redirs','5','--max-filesize','4000000','-m','12','-A',UA,'-w','\n@@%{http_code} %{url_effective}','https://'+u],capture_output=True)

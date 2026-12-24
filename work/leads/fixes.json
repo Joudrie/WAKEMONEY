@@ -460,6 +460,29 @@
   "looks": 1
  },
  {
+  "id": "Mal-129",
+  "name": "Paul's Foreign Auto Repair",
+  "open": "probably",
+  "why": "Superpages listing agrees on phone and address, 35 years in business. Nothing dated.",
+  "site": "down",
+  "phone": "(781) 397-9020",
+  "phone_ok": "listed",
+  "website": "https://www.paulsforeignautomalden.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Listed as Paul's Foreign Auto, since 1991. Their listed web address is no longer registered. A shop with a similar name in Newton is not shown to be connected.",
+  "skip": "",
+  "wrong": "The web address listed for you, paulsforeignautomalden.com, doesn't open.",
+  "offer": "a button to book a repair",
+  "hours": "",
+  "source": [
+   "https://www.superpages.com/malden-ma/bpp/pauls-foreign-auto-591151"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-163",
   "name": "Masslock Inc",
   "open": "probably",
@@ -559,6 +582,32 @@
   "looks": 1
  },
  {
+  "id": "Mal-250",
+  "name": "The Pooch Room",
+  "open": "probably",
+  "why": "Lantern listings agree on a Malden shop at this address and phone, but they are undated",
+  "site": "none",
+  "phone": "(617) 665-7297",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "4.9 (324)",
+  "page": "",
+  "note": "Dog groomer, seen in the search on a directory called Lantern, which also lists a second shop in Winthrop. Patch wrote in Dec 2019 that it opened at 190 Salem St, so it seems to have moved since. thepoochroom.com only says Launching Soon and may not be theirs, so ask.",
+  "skip": "",
+  "wrong": "I couldn't find a working website for you. thepoochroom.com just says \"Launching Soon\", is that one yours?",
+  "offer": "a button to book a groom",
+  "hours": "",
+  "source": [
+   "https://lantern.llc/b/the-pooch-room-malden/book",
+   "https://lantern.llc/b/the-pooch-room-crest-ave-winthrop",
+   "https://patch.com/massachusetts/malden/dog-groomer-opens-shop-malden",
+   "https://thepoochroom.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-265",
   "name": "Exchange Brake & Alignment Inc",
   "open": "probably",
@@ -632,6 +681,29 @@
   "looks": 1
  },
  {
+  "id": "Mal-336",
+  "name": "Be Limitless Inc",
+  "open": "probably",
+  "why": "Yellow Pages listing agrees with our record on name, phone and address; nothing dated 2026 found",
+  "site": "none",
+  "phone": "(781) 605-8115",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Listed as a gym. Yellow Pages shows it open weekdays 5 am to 8 pm and Saturday 6 am to 2 pm, but that listing has no date.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only a Yellow Pages listing.",
+  "offer": "your gym hours and a way to join",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/malden-ma/mip/be-limitless-inc-547307964"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-346",
   "name": "Boston Auto Works",
   "open": "probably",
@@ -676,6 +748,31 @@
    "https://www.yellowpages.com/malden-ma/mip/malden-auto-body-repair-inc-538494658",
    "https://maldenautobodyrepair.com/lander",
    "https://www.maldenauto.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-348",
+  "name": "Tiger Auto",
+  "open": "probably",
+  "why": "Only undated listings, but they agree on name, phone and hours; newest review found is from 2018",
+  "site": "page",
+  "phone": "(781) 333-3663",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "1.0 (1)",
+  "page": "",
+  "note": "Listed as Tiger Auto Service at 854 Eastern Ave, not 856. The only web page found is a bare directory page with phone and hours. Listings show Mon to Fri 8 to 6, Sat 8 to 3.",
+  "skip": "",
+  "wrong": "I looked you up and couldn't find a website for you, only a bare listing page with your phone and hours.",
+  "offer": "repairs you do, hours, a call button",
+  "hours": "",
+  "source": [
+   "https://tigerautoservicema.localsearch.com/",
+   "https://www.yellowpages.com/malden-ma/mip/tiger-auto-service-7077406",
+   "https://www.superpages.com/malden-ma/bpp/tiger-auto-service-7077406"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -794,6 +891,30 @@
    "https://www.yellowpages.com/malden-ma/mip/hamid-tabriz-dds-535535147",
    "https://www.yellowpages.com/malden-ma/mip/may-dental-care-p-581781976",
    "http://www.tabrizimalden.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-399",
+  "name": "Rigano's Inc",
+  "open": "probably",
+  "why": "Superpages listing agrees on the phone, MapQuest on the address. In business since 1977. Nothing dated.",
+  "site": "ask",
+  "phone": "(781) 322-0303",
+  "phone_ok": "listed",
+  "website": "http://www.massautorepairshops.com/riganos.html",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Listed as Rigano's Towing: towing, salvage and repair. Their listed web page, massautorepairshops.com/riganos.html, showed a bot check, so look at it on a phone before calling.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.superpages.com/nationwide/bpp/riganos-5440002",
+   "https://www.mapquest.com/us/massachusetts/riganos-204458"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -986,6 +1107,33 @@
   "hours": "",
   "source": [
    "https://winnie.com/place/childrens-academy-malden"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-547",
+  "name": "Greater Boston Early Learning Academy",
+  "open": "probably",
+  "why": "ChildcareCenter.us shows an active state license, last checked Oct 2, 2026",
+  "site": "down",
+  "phone": "(781) 853-7509",
+  "phone_ok": "listed",
+  "website": "https://www.greaterbostonearlyacademy.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Goes by Greater Boston Early Academy. The license listing gives (781) 853-7509 and 37 Florence St; our record had (781) 420-0326 and 144 Commercial St, which Care.com also showed. If the first number fails, that other one is not confirmed.",
+  "skip": "",
+  "wrong": "I looked you up and greaterbostonearlyacademy.com only shows an error that says the page can't be displayed.",
+  "offer": "your programs, ages and a tour button",
+  "hours": "",
+  "source": [
+   "https://childcarecenter.us/provider_detail/greater-boston-early-academy-malden-ma",
+   "https://www.carelulu.com/childcare-in-malden-ma-02148/greater-boston-early-academy-malden/648501",
+   "https://www.care.com/b/l/greater-boston-early-academy/malden-ma",
+   "https://www.greaterbostonearlyacademy.com/",
+   "https://rdap.verisign.com/com/v1/domain/greaterbostonearlyacademy.com"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -1230,6 +1378,31 @@
   "looks": 1
  },
  {
+  "id": "Mal-777",
+  "name": "Pet Home",
+  "open": "yes",
+  "why": "Own website is up, says 2026 and takes appointment requests",
+  "site": "fine",
+  "phone": "(781) 321-1144",
+  "phone_ok": "site",
+  "website": "https://pethomegrooming.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Already has a good website that fits a phone. (781) 321-1144 is for calls; the number we had, (781) 520-7056, is their text line.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://pethomegrooming.com/",
+   "https://www.checkbook.org/ma/malden/dog-groomers/ratings/",
+   "https://www.yellowpages.com/malden-ma/mip/pet-house-inc-20041074"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-784",
   "name": "Law Office Of Debra A. Bergin",
   "open": "probably",
@@ -1296,6 +1469,30 @@
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/spectra-painting-contractors-inc-519655600",
    "https://spectrapcinc.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-811",
+  "name": "Rords cleaning",
+  "open": "unsure",
+  "why": "No listing found; a matching web address was updated June 2026 but only says under construction",
+  "site": "uc",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://rordscleaning.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "rordscleaning.com says in Portuguese that it's under construction. It matches the name, but nothing on it proves it's theirs. The phone on record is not confirmed anywhere.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://rordscleaning.com/",
+   "https://rdap.verisign.com/com/v1/domain/rordscleaning.com"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -1368,6 +1565,29 @@
   "hours": "",
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/giovanni-leo-505362656"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-823",
+  "name": "Nivaldo Guedes Imoveis",
+  "open": "unsure",
+  "why": "No listing found, only our own record.",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "One search found no trace of this business in Malden. The Facebook page on record asks for a login, so it was not seen.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.facebook.com/2710841658941600"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -1570,6 +1790,32 @@
   "looks": 1
  },
  {
+  "id": "Mal-983",
+  "name": "Sunrise Early Learning Center",
+  "open": "no",
+  "why": "Another daycare, Sunshine Childcare Center III, holds the active license at this address (issued Nov 2025); Sunrise is not on the Malden list",
+  "site": "page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Looks closed or replaced. The only trace is an undated Care.com page. Sunshine, the daycare there now, has a good website, so it isn't a lead either.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.care.com/b/l/sunrise-early-learning-center/malden-ma-165-mountain-ave",
+   "https://childcarecenter.us/provider_detail/sunshine-childcare-center-iii-malden-ma",
+   "https://childcarecenter.us/massachusetts/malden_ma_childcare",
+   "https://sunshinebilingual.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-996",
   "name": "American Safety",
   "open": "unsure",
@@ -1716,6 +1962,29 @@
   "looks": 1
  },
  {
+  "id": "Mal-1093",
+  "name": "Portillo's Remodeling",
+  "open": "unsure",
+  "why": "No listing or website found, and the Facebook page on record asks for a login",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "One search and the local directory pages showed nothing for this name in Malden. The phone is unconfirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.facebook.com/108134178074825"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-1100",
   "name": "Best Electrical, LLC",
   "open": "probably",
@@ -1740,6 +2009,30 @@
   "looks": 1
  },
  {
+  "id": "Mal-1114",
+  "name": "Lermon Masonry",
+  "open": "yes",
+  "why": "Thumbtack review Nov 12, 2026",
+  "site": "page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "4.8 (112)",
+  "page": "",
+  "note": "Busy masonry crew with a Thumbtack page and no website found. Thumbtack shows no phone, and the Angi and HomeAdvisor pages refused us, so (857) 251-6093 is not confirmed. lermonmasonry.com is registered but opens nothing, and we can't tell whose it is.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.thumbtack.com/ma/malden/masonry-contractors/lermon-masonry/service/397957377667784717",
+   "https://rdap.verisign.com/com/v1/domain/lermonmasonry.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-1133",
   "name": "Mark A Caddell and Associates",
   "open": "probably",
@@ -1759,6 +2052,55 @@
   "source": [
    "https://www.maldenfamilydental.com",
    "https://www.yellowpages.com/malden-ma/mip/mark-a-caddell-dds-887950"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-1135",
+  "name": "Avedikian Suzanne DDS",
+  "open": "probably",
+  "why": "Three listings agree on phone and address. Newest review seen is Mar 2022.",
+  "site": "down",
+  "phone": "(781) 322-2488",
+  "phone_ok": "listed",
+  "website": "http://bestpleasantstdental.com",
+  "ask_for": "",
+  "stars": "5 (37)",
+  "page": "",
+  "note": "Dental office in Suite 202. The listed web address is no longer registered, so the email on record at that address likely fails too. One directory ties the dentist to another dental office in the building, but the phone is different.",
+  "skip": "",
+  "wrong": "The website listed for you, bestpleasantstdental.com, doesn't open.",
+  "offer": "a new patient form",
+  "hours": "",
+  "source": [
+   "https://local.newpatientsinc.com/dental/dr-suzanne-avedikian-dmd-malden-ma",
+   "https://www.patientconnect365.com/Dentists/Massachusetts/Malden/02148/Suzanne_M_Avedikian_DMD",
+   "https://care.healthline.com/find-care/provider/dr-suzanne-avedikian-1851507032"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-1142",
+  "name": "LGR Cleaning Service",
+  "open": "unsure",
+  "why": "No listing found for this name or number in one search",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Couldn't confirm the business or the phone anywhere. The Facebook page on record asks for a login, and the email on record is at a different company's web address.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.facebook.com/1928853724048598",
+   "https://www.yellowpages.com/malden-ma/house-cleaning"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -1935,6 +2277,31 @@
   "looks": 1
  },
  {
+  "id": "Mal-1209",
+  "name": "Neto painting and masonry",
+  "open": "moved",
+  "why": "Own website says it is based in Everett; its pages were last updated Nov 2026",
+  "site": "fine",
+  "phone": "(857) 335-0897",
+  "phone_ok": "site",
+  "website": "https://netomasonry.com/",
+  "ask_for": "Clemente Neto",
+  "stars": "",
+  "page": "",
+  "note": "Same phone, but now based in Everett, not Malden. Already has a good website that fits a phone.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://netomasonry.com/",
+   "https://netomasonry.com/about/",
+   "https://netomasonry.com/sitemap.xml"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-1221",
   "name": "Cambridge Tire",
   "open": "unsure",
@@ -2029,6 +2396,32 @@
   "looks": 1
  },
  {
+  "id": "Mal-1264",
+  "name": "Royal Battery Company",
+  "open": "probably",
+  "why": "Google reviews shown on Birdeye, newest Nov 18, 2025; Yellow Pages, Superpages and Birdeye agree",
+  "site": "down",
+  "phone": "(781) 322-6863",
+  "phone_ok": "listed",
+  "website": "http://carandtruckbatteriesma.com/",
+  "ask_for": "",
+  "stars": "5.0 (30)",
+  "page": "https://www.facebook.com/pages/Royal-Battery/111061202291158",
+  "note": "Battery shop at 705 Rear Eastern Ave, 63 years in business per Yellow Pages. Both listings link carandtruckbatteriesma.com, which shows only a hosting company's default page. Listed hours disagree: Mon to Fri 8 to 4:30, or Mon to Wed 8 to 4.",
+  "skip": "",
+  "wrong": "I looked you up and carandtruckbatteriesma.com says there's no website at that address.",
+  "offer": "battery testing, hours and a call button",
+  "hours": "",
+  "source": [
+   "http://carandtruckbatteriesma.com/",
+   "https://reviews.birdeye.com/royal-battery-co-156037959052200",
+   "https://www.yellowpages.com/malden-ma/mip/royal-battery-co-8668822",
+   "https://www.superpages.com/02148/automobile-parts-supplies"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-1267",
   "name": "The Electricians And Company Inc.",
   "open": "probably",
@@ -2076,6 +2469,29 @@
   "looks": 1
  },
  {
+  "id": "Mal-1274",
+  "name": "Tima’s Learning Corner",
+  "open": "probably",
+  "why": "Upwards listing matches our record and shows state license 9030942. Nothing dated.",
+  "site": "page",
+  "phone": "(781) 346-2827",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Licensed home daycare, also listed as Tima's Child Care, open weekdays 7 to 5.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only your page on Upwards.",
+  "offer": "a button to book a tour",
+  "hours": "",
+  "source": [
+   "https://upwards.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-1305",
   "name": "Rajit Shrestha",
   "open": "unsure",
@@ -2094,6 +2510,30 @@
   "hours": "",
   "source": [
    "https://www.realty.com/office/81572/360_realty_llc"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-1323",
+  "name": "Nadia's Petcare",
+  "open": "probably",
+  "why": "Own site is up with this address and 58 Google reviews on it; nothing dated",
+  "site": "fine",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://nadiaspetcare.com/",
+  "ask_for": "",
+  "stars": "5.0 (58)",
+  "page": "",
+  "note": "Not a lead: nadiaspetcare.com opens a good-looking grooming page that fits a phone, in three languages, with WhatsApp and text buttons. It runs on a page maker called Muse. The number behind the buttons was not visible, so the phone is not confirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://nadiaspetcare.com/",
+   "https://muse.ai/s/nadia-s-petcare-xwxi6xlxxs6xkhxaxy/cEauCSGkvaAWI1wulw0lWGCwRJzImCnYCjCzpkd7Lug"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2119,6 +2559,31 @@
    "https://www.yellowpages.com/malden-ma/mip/overlander-496814908",
    "https://overlanderma.localsearch.com/",
    "http://www.overlanderboston.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-1333",
+  "name": "European Aquatics",
+  "open": "yes",
+  "why": "Own website says 2026 and new shipments every week",
+  "site": "fine",
+  "phone": "(617) 875-9600",
+  "phone_ok": "listed",
+  "website": "https://europeanaquatics.us/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Already has a good online shop at europeanaquatics.us. Only the old address, europeanaquatics.com, shows an error page.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://europeanaquatics.us/",
+   "https://www.atly.com/location/European-Aquatics-Inc",
+   "https://www.europeanaquatics.com/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2167,6 +2632,33 @@
   "source": [
    "http://windsorwoodworking.com/contact-us/",
    "https://www.yellowpages.com/malden-ma/mip/windsor-architectural-woodworking-503214360"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-1349",
+  "name": "Sweet Angels Family Child Care",
+  "open": "probably",
+  "why": "Upwards, Winnie and TrustedCare list a Sweet Angels daycare in Malden; matching web address registered Jan 21, 2026",
+  "site": "down",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://sweetangelsfcc.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Home daycare. sweetangelsfcc.com matches the name in their email and opens a blank page. The phone is not confirmed: we have (339) 241-2581, but the Upwards listing shows (617) 470-1925, which may be Upwards' own line.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://sweetangelsfcc.com/",
+   "https://upwards.com/daycare/sweet-angels",
+   "https://rdap.verisign.com/com/v1/domain/sweetangelsfcc.com",
+   "https://winnie.com/place/sweet-angels-malden",
+   "https://trustedcare.com/ma/malden/daycares/sweet-angels-childcare-services--UF1cP7_LB"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -2579,6 +3071,54 @@
   "looks": 1
  },
  {
+  "id": "Mal-1466",
+  "name": "Senices Enterprises Inc",
+  "open": "unsure",
+  "why": "No listing found under this name, only our own record.",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "No trace of this name. Buckley Brothers plumbing and Feeley Bros Roofing are both listed at the same street address, with other phone numbers.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/malden-ma/mip/buckley-brothers-inc-312170",
+   "https://www.yellowpages.com/malden-ma/mip/feeley-bros-roofing-459122173"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-1467",
+  "name": "Rio Auto Group Corporation",
+  "open": "unsure",
+  "why": "No listing found for this name; another shop, Vivid Touch Auto Body, is listed at this address",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Couldn't confirm the business or the phone. Vivid Touch Auto Body is listed at 77 Broadway with a different number, (781) 324-9988, and whether the two are connected is not known.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/malden-ma/mip/vivid-touch-auto-body-inc-8750346",
+   "https://vividtouchautobodyinc.localsearch.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Mal-1471",
   "name": "F F Motorsports",
   "open": "probably",
@@ -2815,6 +3355,30 @@
   "source": [
    "https://www.yellowpages.com/malden-ma/mip/engineers-design-group-469343823",
    "http://edginc.com"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Mal-2143",
+  "name": "Wentworth Auto Sales",
+  "open": "unsure",
+  "why": "No listing found under this name or address, and its website shows a 404 error",
+  "site": "down",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.wentworthsales.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Website is dead and nothing else shows this dealer in Malden, so it may be closed. The phone is unconfirmed.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://www.wentworthsales.com/",
+   "https://www.yellowpages.com/malden-ma/used-car-dealers"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3480,6 +4044,32 @@
   "looks": 1
  },
  {
+  "id": "Med-331",
+  "name": "M&J Auto Services",
+  "open": "unsure",
+  "why": "No listing found for this name or address in one search",
+  "site": "none",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Couldn't confirm the business or the phone anywhere. The Facebook page on record asks for a login. M&J shops found online are in Attleboro and other states, not this one.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.facebook.com/101602505016377",
+   "https://www.yellowpages.com/medford-ma/auto-repair-service",
+   "https://mjautoservice.com/",
+   "https://mjautoservices.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-339",
   "name": "Icon RPM",
   "open": "probably",
@@ -3547,6 +4137,30 @@
   "source": [
    "https://lashdreamerlounge.com",
    "https://reviews.birdeye.com/lash-dreamer-166953726083364"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-429",
+  "name": "Gummybears Daycare Center",
+  "open": "unsure",
+  "why": "No listing found under this name in Medford, and the Facebook page on record asks for a login",
+  "site": "ask",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Hardly any trace of this daycare. gummybearsdaycare.com exists but would not open for us, and we can't tell if it is theirs.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://gummybearsdaycare.com/",
+   "https://www.facebook.com/543251353259268"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -3843,6 +4457,34 @@
   "looks": 1
  },
  {
+  "id": "Med-818",
+  "name": "Grace Jotika Dmd Pc",
+  "open": "probably",
+  "why": "Google reviews shown on Birdeye, newest Nov 3, 2025; website files dated Dec 20, 2026",
+  "site": "ask",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://www.gracedental.care/",
+  "ask_for": "",
+  "stars": "4.8 (83)",
+  "page": "https://www.instagram.com/grace_dental_care_",
+  "note": "Goes by Grace Dental Care. Their Pinterest page links gracedental.care, which refused our browser, so we can't judge it. A second site, familydentistrymedford.com, has the right dentist and hours but calls itself Oakhaven Pediatrics Practice in Miami. Three phone numbers disagree: (781) 395-5629 in a 2019 federal record, (781) 381-6095 on Birdeye, (781) 374-1780 on the Miami-labelled site.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://reviews.birdeye.com/grace-dental-care-165555162962699",
+   "https://familydentistrymedford.com/",
+   "https://familydentistrymedford.com/meet-the-doctor/",
+   "https://www.pinterest.com/gracedentalcarema/",
+   "https://www.gracedental.care/",
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1558920298"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-839",
   "name": "Medford Properties",
   "open": "probably",
@@ -3885,6 +4527,30 @@
   "hours": "",
   "source": [
    "https://mapquest.com/us/massachusetts/medford-engineering-survey-303906012"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-857",
+  "name": "Law Offices-Monahan and Pdllr",
+  "open": "probably",
+  "why": "Superpages listing agrees on phone and address. Nothing dated.",
+  "site": "page",
+  "phone": "(781) 393-5500",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Law office listed as Monahan & Padellaro. The only web page found is a directory-made one at localsearch.com; it shows weekday hours, 9 to 5.",
+  "skip": "",
+  "wrong": "I couldn't find your own website, just a listing page that files you under Legal Service Plans.",
+  "offer": "the kinds of cases you take",
+  "hours": "",
+  "source": [
+   "https://www.superpages.com/medford-ma/bpp/monahan-padellaro-3697406",
+   "https://monahanpadellaro.localsearch.com/"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -4176,6 +4842,31 @@
   "looks": 1
  },
  {
+  "id": "Med-983",
+  "name": "Platinum Decks Medford",
+  "open": "unsure",
+  "why": "Only one undated listing, The Blue Book, which says listed since 2023",
+  "site": "page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Only a Blue Book contractor listing turned up, with no phone in what the search showed. platinumdecks.com is a parked for-sale address and may never have been theirs. Facebook asks for a login.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://thebluebook.com/iProView/1853863/platinum-decks-medford/subcontractors",
+   "https://platinumdecks.com/",
+   "https://www.facebook.com/103826005840204"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-988",
   "name": "Brooks Law",
   "open": "probably",
@@ -4195,6 +4886,32 @@
   "source": [
    "https://lawyers.uslegal.com/attorney/brooks-law-83722083/",
    "https://lawyers.law.cornell.edu/lawyer/arinda-rae-brooks-1640089"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-991",
+  "name": "Gervais & Davenport Pc",
+  "open": "unsure",
+  "why": "Undated listings agree on the phone but not on the place: 196 Boston Ave and 200 Boston Ave Medford, Elm St Malden, and Woburn",
+  "site": "down",
+  "phone": "(781) 395-2215",
+  "phone_ok": "listed",
+  "website": "https://www.gervais-davenport.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "May have moved: listings put the firm in Medford, Malden and Woburn. The web address in its Yellow Pages listing no longer works.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.yellowpages.com/medford-ma/mip/gervais-davenport-pc-467067",
+   "https://www.yellowpages.com/malden-ma/mip/gervais-davenport-516951025",
+   "https://www.martindale.com/attorney/william-j-davenport-650039/",
+   "https://www.avvo.com/attorneys/02155-ma-marc-gervais-1436268.html"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -4515,6 +5232,32 @@
    "https://mysticvalleytravel.com/",
    "https://mysticvalleytravel.com/contact.php",
    "https://mysticvalleytravel.com/services.html"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1184",
+  "name": "Dental Delights",
+  "open": "probably",
+  "why": "Only undated listings, but Yellow Pages, MapQuest and WebMD agree on the name and phone",
+  "site": "ask",
+  "phone": "(781) 391-2988",
+  "phone_ok": "listed",
+  "website": "https://www.dentaldelights.com/",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Their website shows a bot check, so we can't judge it. Open it on a phone before calling. Listings disagree on the address: 34 Salem St or 84 High St Suite 203, both in Medford with the same phone.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.dentaldelights.com/",
+   "https://www.yellowpages.com/medford-ma/mip/dental-delights-526891330",
+   "https://startpage.mapquest.com/us/massachusetts/dental-delights-417024865",
+   "https://doctor.webmd.com/practice/dental-delights-pc-c466dd02-94b2-4851-b5c9-0fe26f798f0a"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -5096,6 +5839,30 @@
   "looks": 1
  },
  {
+  "id": "Med-1409",
+  "name": "Clean Paws Pet Salon",
+  "open": "probably",
+  "why": "Checkbook and Giftly agree on phone and address. Newest review seen is Oct 2022.",
+  "site": "page",
+  "phone": "(857) 312-4012",
+  "phone_ok": "listed",
+  "website": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Dog groomer. Only directory pages found. Some directories still show Happy Hounds at this address with another number, so check the name when they answer.",
+  "skip": "",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "a button to book a groom",
+  "hours": "",
+  "source": [
+   "https://www.checkbook.org/ma/medford/dog-groomers/clean-paws-pet-salon/l75a3",
+   "https://www.giftly.com/gift-card/clean-paws-pet-salon-medford"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
   "id": "Med-1414",
   "name": "Boston SEO Services Web Design",
   "open": "unsure",
@@ -5280,6 +6047,34 @@
   "source": [
    "https://reviews.birdeye.com/law-offices-of-michael-a-dixon-155661957656167",
    "http://attorneymichaeldixon.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1483",
+  "name": "Armory Dental Implant & Oral Surgery",
+  "open": "unsure",
+  "why": "Listings agree but are undated; newest reviews shown are about 6 years old and both web addresses are dead",
+  "site": "down",
+  "phone": "(781) 306-0001",
+  "phone_ok": "listed",
+  "website": "https://drwoodentalimplant.com/",
+  "ask_for": "",
+  "stars": "4.9 (29)",
+  "page": "",
+  "note": "Superpages, Yellow Pages and the federal provider list all show this phone, but nothing recent shows they still see patients. The search showed WebMD saying no new patients. armoryimplant.com, on Birdeye, is dead too.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://www.superpages.com/medford-ma/bpp/armory-dental-implant-oral-surgery-tony-woo-dds-152473",
+   "https://www.yellowpages.com/medford-ma/dental-implants",
+   "https://reviews.birdeye.com/armory-dental-implant-oral-surgery-148381541158562",
+   "https://npiregistry.cms.hhs.gov/api/?version=2.1&number=1861665390",
+   "https://doctor.webmd.com/practice/armory-dental-implantoral-surgery-30d6fdcb-c92d-4c95-9e51-a7ad72f46c43",
+   "https://rdap.verisign.com/com/v1/domain/drwoodentalimplant.com"
   ],
   "date": "2026-12-24",
   "looks": 1
@@ -5862,6 +6657,57 @@
    "https://www.yellowpages.com/medford-ma/mip/little-peoples-child-care-preschool-26236921",
    "http://littlepeopleschildcarepreschool.localsearch.com",
    "http://www.littlepeopleschildcaremedford.com/"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1861",
+  "name": "Law Office Of Jonathan M. White, P.c.",
+  "open": "moved",
+  "why": "Now Jordan & White, LLC in Danvers, per its own website; its old Medford suite is listed under that name too",
+  "site": "fine",
+  "phone": "(978) 209-0379",
+  "phone_ok": "site",
+  "website": "https://jordanwhitellc.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Not in Medford any more, and the new firm has a good website. The old number, (781) 396-5534, is listed for another law office at 0 Governors Ave.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "https://jordanwhitellc.com",
+   "https://www.avvo.com/attorneys/01970-ma-jonathan-white-1366110.html",
+   "https://www.yellowpages.com/danvers-ma/mip/jordan-white-574754272",
+   "https://www.yellowpages.com/medford-ma/mip/law-office-of-paul-martignetti-john-masciarelli-5551457"
+  ],
+  "date": "2026-12-24",
+  "looks": 1
+ },
+ {
+  "id": "Med-1862",
+  "name": "Law Offices of Lungo-Koehn & Collins",
+  "open": "unsure",
+  "why": "only undated listings",
+  "site": "down",
+  "phone": "(781) 393-1882",
+  "phone_ok": "listed",
+  "website": "http://www.lkclawoffices.com",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "note": "Their web address is no longer registered. The firm may no longer use this name.",
+  "skip": "",
+  "wrong": "",
+  "offer": "",
+  "hours": "",
+  "source": [
+   "http://www.lkclawoffices.com",
+   "https://lawyers.justia.com/lawyer/cathleen-collins-1525391",
+   "https://www.avvo.com/attorneys/02155-ma-breanna-lungokoehn-1778624.html"
   ],
   "date": "2026-12-24",
   "looks": 1

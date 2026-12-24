@@ -53,11 +53,11 @@ Read the names once. Anything that isn't a business to sell to goes back to step
 ## 5. Look up every green
 **Searches run out.** One turn has about 1,000 web searches for you and all your agents together, and a name takes one or two. So one town at a time, best scores first. When they're used up, don't wait and don't get around it: do the rest without searches (below), and tell Sean to type “continue” another day for what's left.
 
-One agent per pile, 10 to 15 at a time, `sonnet`, with this and nothing more:
+One agent per pile, 10 to 15 at a time, on a smaller model if you can pick, with this and nothing more:
 
 > Read /root/leads/first.md and do what it says. Your pile is dan01.
 
-Put today's date in the copies of `first.md`, `direct.md` and `again.md` in `~/leads` first.
+Put today's date in the copies of `first.md`, `direct.md`, `again.md` and `one.md` in `~/leads` first.
 
 **Without searches:** keep only the names that have something to open, and use `direct.md` in that line instead of `first.md`.
 ```
