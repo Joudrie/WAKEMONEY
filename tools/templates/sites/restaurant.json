@@ -437,5 +437,19 @@
     "second": "#f4b92f"
    }
   }
- }
+ },
+ "holidays": [
+  {
+   "name": "Christmas Day",
+   "on": "2026-12-25",
+   "hours": []
+  },
+  {
+   "name": "New Year’s Eve",
+   "on": "2026-12-31",
+   "hours": [
+    "11:00-18:00"
+   ]
+  }
+ ]
 }

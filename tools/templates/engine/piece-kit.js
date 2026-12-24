@@ -21,20 +21,21 @@ export const stage = (box, fit) => {
   return S;
 };
 
-// beats: nothing = stays in its resting pose. 1 or [0, 1, 2] = slowly visits those and comes back. "scroll" = follows how far the hero has scrolled away
-const follow = (beats, box) => {
-  if (!beats) return () => 0; if (beats == 'scroll') { const h = box.closest('.hero') || box; let k = 0; return dt => { const b = h.getBoundingClientRect(); return k += (clamp(-b.top / (b.height * .7)) * 2 - k) * Math.min(1, dt * 6); }; }
-  const up = Array.isArray(beats) ? beats : [0, 1, 2], L = [...up, ...up.slice(1, -1).reverse()], REST = 5, GO = 3.5; let u = 0; return dt => { u += dt; const n = Math.floor(u / (REST + GO)), f = clamp((u - n * (REST + GO) - REST) / GO), a = L[n % L.length], b = L[(n + 1) % L.length]; return a + (b - a) * f * f * (3 - 2 * f); };
+// Where on its own little story the piece is, 0 to 3. Usually it rests in one pose. beats [0, 1, 2] = slowly visits those and comes back; with scroll, it follows how far the hero has scrolled away
+const follow = ({ rest = 0, beats, scroll }, box) => {
+  if (still || !(beats?.length > 1)) return () => beats?.length == 1 ? beats[0] : rest; const ease = f => f * f * (3 - 2 * f);
+  if (scroll) { const h = box.closest('.hero') || box; let k = 0; return dt => { const b = h.getBoundingClientRect(); k += (clamp(-b.top / (b.height * .7)) * (beats.length - 1) - k) * Math.min(1, dt * 6); const n = Math.min(beats.length - 2, Math.floor(k)); return beats[n] + (beats[n + 1] - beats[n]) * (k - n); }; }
+  const L = [...beats, ...beats.slice(1, -1).reverse()], REST = 5, GO = 3.5; let u = 0; return dt => { u += dt; const n = Math.floor(u / (REST + GO)), a = L[n % L.length], b = L[(n + 1) % L.length]; return a + (b - a) * ease(clamp((u - n * (REST + GO) - REST) / GO)); };
 };
 
 export const options = d => { const q = f => `"${f}"`; return { name: '', ink: '#1b1c22', pop: d.main, bg: [d.second, d.main, d.second, d.main], ...d, short: d.short || d.name, ...d.opt, face: q(d.face), text: q(d.text || d.face) }; };
 export const play = async (box, make, d) => {
-  await Promise.all([d.face, d.text].map(f => f && document.fonts.load(`700 40px "${f}"`).catch(() => { }))); const S = stage(box, d.fit), step = make(S, options(d)), c = S.r.domElement, at = follow(!still && d.beats, box); S.fit(); if (d.turn) S.a = d.turn;
+  await Promise.all([d.face, d.text].map(f => f && document.fonts.load(`700 40px "${f}"`).catch(() => { }))); const S = stage(box, d.fit), step = make(S, options(d)), c = S.r.domElement, at = follow(d, box); S.fit(); if (d.turn) S.a = d.turn;
   S.T.rotation.x = S.tilt; let id = 0, on = false, last = 0, age = 0, n = 0, slow = 0, every = 1, f = 0;
   const draw = dt => { age += dt; S.turn(dt, age); step(dt, age, at(dt)); S.T.scale.setScalar(still ? 1 : 1 - .12 * Math.pow(1 - clamp(age / 1.1), 3)); S.r.render(S.scene, S.cam); };
   // slow phone: fewer dots first, then every second or third frame
   const go = now => { id = requestAnimationFrame(go); const real = now - last; last = now; slow += Math.min(real, 200); if (++n == 45) { const pr = S.r.getPixelRatio(); if (slow / n > 24) { if (pr > 1) { S.r.setPixelRatio(Math.max(1, pr - .4)); S.fit(); } else every = Math.min(3, every + 1); } slow = n = 0; } f += real; if (n % every) return; draw(clamp(f / 1000, 0, .05)); f = 0; };
-  for (let i = 0; i < (still ? 90 : 1); i++) { age += .033; S.turn(.033, age); step(.033, age, 0); } if (!still) age = 0;
+  for (let i = 0; i < (still ? 90 : 1); i++) { age += .033; S.turn(.033, age); step(.033, age, at(0)); } if (!still) age = 0;
   if (S.r.extensions.has('KHR_parallel_shader_compile')) await S.r.compileAsync(S.scene, S.cam).catch(() => { }); c.addEventListener('webglcontextlost', () => { cancelAnimationFrame(id); io.disconnect(); box.classList.remove('live'); box.classList.add('flat'); });
   const io = new IntersectionObserver(([e]) => { if (e.isIntersecting == on || still) return; on = !on; cancelAnimationFrame(id); if (on) { last = performance.now(); slow = n = f = 0; id = requestAnimationFrame(go); } });
   S.fresh = () => S.r.render(S.scene, S.cam); box.append(c); new ResizeObserver(S.fit).observe(box); S.fit(); io.observe(box); S.draw = draw; return S;

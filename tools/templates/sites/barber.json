@@ -414,5 +414,17 @@
     "second": "#e0402f"
    }
   }
- }
+ },
+ "holidays": [
+  {
+   "name": "Christmas Day",
+   "on": "2026-12-25",
+   "hours": []
+  },
+  {
+   "name": "Day after Christmas",
+   "on": "2026-12-26",
+   "hours": []
+  }
+ ]
 }

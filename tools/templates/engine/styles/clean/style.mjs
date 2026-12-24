@@ -67,7 +67,7 @@ export default {
     // the whole block is the button
     note(site, o, h) {
       const id = o.act || site.first, u = h.href(id), two = site.second != id ? h.act(site.second, { cls: 'btn' }) : ''; if (!u) return '';
-      return `<a class="end" href="${h.esc(u)}" data-act="${id}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${o.line ? `<span class="big">${h.esc(o.line)}</span>` : ''}<span class="e-do"><span>${h.esc(h.label(id))}</span>${h.icon('arrow-right')}</span></a>${two && id != 'call' && site.phone ? `<p class="e-or">${h.act('call', { cls: 'btn', label: `Or call ${site.phone}` })}</p>` : ''}`;
+      return `<a class="end" href="${h.esc(u)}" data-act="${id}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}><span class="big">${h.esc(o.line || h.label(id))}</span><span class="e-do"><span>${h.esc(id == 'call' ? site.phone : o.line ? h.label(id) : '')}</span>${h.icon('arrow-right')}</span></a>${two && id != 'call' && site.phone ? `<p class="e-or">${h.act('call', { cls: 'btn', label: `Or call ${site.phone}` })}</p>` : ''}`;
     },
   },
 };

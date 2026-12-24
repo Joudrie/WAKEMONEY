@@ -20,10 +20,10 @@ export default {
   fonts: ['Anybody', 'Schibsted Grotesk'], colors: { main: '#1f3fd0', second: '#ffc71f' },
   use: { photos: { tone: 'ink' }, about: { tone: 'tint' }, said: { tone: 'main' }, hours: { tone: 'ink' }, note: { tone: 'tint' }, people: { tone: 'plain' } },
   vars(site, { main, second }, C) {
-    const K = '#101010', near = C.contrast(second, K) < 1.6; if (near) second = C.mix(second, '#ffffff', .2);
+    const K = '#111111', near = C.contrast(second, K) < 1.6; if (near) second = C.mix(second, '#ffffff', .2);
     const on = C.on(main), on2 = C.on(second), far = (a, b, n) => C.contrast(a, b) >= n;
     const stripes = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48"><path fill="${main}" d="M0 0h48v48H0z"/><path fill="${second}" d="M0 48 48 0H24L0 24zM24 48h24V24z"/></svg>`)}")`;
-    return { ...((site.motif || kindOf(site).motif) == 'plain' && { '--motif': stripes }), '--second': second, '--bg': '#ffffff', '--ink': K, '--bar': K, '--on': on, '--on2': on2, '--price': C.read(main, '#ffffff'), '--sign': far(main, second, 3) ? second : on, '--sign2': far(main, second, 3) ? main : on2, '--signk': far(second, K, 4.5) ? second : far(main, K, 4.5) ? main : '#ffffff',
+    return { ...((site.motif || kindOf(site).motif) == 'plain' && { '--motif': stripes }), '--second': second, '--bg': '#ffffff', '--ink': K, '--bar': K, '--on': on, '--on2': on2, '--price': C.read(main, '#ffffff'), '--sign': !near && far(main, second, 3) ? second : on, '--sign2': far(main, second, 3) ? main : on2, '--signk': far(second, K, 4.5) ? second : far(main, K, 4.5) ? main : '#ffffff',
       '--go-bg': near ? '#ffffff' : far(main, second, 1.6) ? second : on, '--go-on': near ? K : far(main, second, 1.6) ? on2 : main, '--slat': C.mix(main, C.lum(main) > .5 ? '#000000' : '#ffffff', .16) };
   },
   header(site, h) { const home = h.here() == 'home', now = h.openNow(home ? 1 : 0); return `<header class="top">${home && now && !site.logo?.file ? now : `<a class="name" href="./">${home && !site.logo?.file ? h.place() || h.name() : h.name()}</a>${now}`}<nav class="nav" id="pages" aria-label="Pages">${h.nav()}</nav>${h.act('call', { cls: 'tel', label: site.phone, icon: 0 })}<button class="burger" type="button" aria-expanded="false" aria-controls="pages" aria-label="All pages"><i></i><i></i></button></header>`; },

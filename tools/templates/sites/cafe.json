@@ -440,5 +440,12 @@
     ]
    ]
   }
+ ],
+ "holidays": [
+  {
+   "name": "New Year’s Day",
+   "on": "2027-01-01",
+   "hours": []
+  }
  ]
 }

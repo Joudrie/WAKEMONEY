@@ -1,2 +1,2 @@
 // One big sentence and one button, to end a page. { say, act }
-export default { html(site, o, h) { const a = h.act(o.act || site.first, { cls: 'btn main' }); return o.line || a ? `${o.line ? `<p class="big">${h.esc(o.line)}</p>` : ''}<div class="row">${a}${site.second && site.second != (o.act || site.first) ? h.act(site.second, { cls: 'btn' }) : ''}</div>` : ''; } };
+export default { html(site, o, h) { const here = x => h.href(x) == h.here() + '.html', first = o.act || (here(site.first) ? site.second : site.first), a = h.act(first, { cls: 'btn main' }); return o.line || a ? `${o.line ? `<p class="big">${h.esc(o.line)}</p>` : ''}<div class="row">${a}${site.second && site.second != first && !here(site.second) ? h.act(site.second, { cls: 'btn' }) : ''}</div>` : ''; } };

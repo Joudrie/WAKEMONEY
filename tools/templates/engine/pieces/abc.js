@@ -1,0 +1,10 @@
+// Three big toy blocks, A, B and C, in a little stack. Tap and they hop, spin and land again.
+import { THREE, shiny, lit, mesh, group, paint, clamp, still, blob } from './kit.js';
+import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
+export default (S, D) => {
+  S.size = 1.5; S.sway = .4; S.idle = 0; S.tilt = .26; lit(S, { env: .62, sun: 1.8, from: [-2.5, 5, 5] }); const G = group(); S.R.add(G); const box = new RoundedBoxGeometry(1, 1, 1, 6, .075), go = still ? 0 : 1;
+  const [a, b, c] = D.blocks || ['#ef3e36', '#ffc21c', '#2b7de0'], pic = (l, bg, ink) => paint(512, 512, g => { g.fillStyle = bg; g.fillRect(0, 0, 512, 512); g.strokeStyle = ink; g.lineWidth = 20; g.lineJoin = 'round'; g.beginPath(); g.roundRect(58, 58, 396, 396, 34); g.stroke(); g.fillStyle = ink; g.textAlign = 'center'; g.font = '800 340px ui-rounded, "Arial Rounded MT Bold", Nunito, Arial, sans-serif'; const m = g.measureText(l); g.fillText(l, 256, 256 + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2); });
+  const L = [['A', a, '#ffffff', -.54, -.72, .22, .2], ['B', b, '#23304d', .56, -.72, -.05, -.24], ['C', c, '#ffffff', -.02, .28, .08, .42]].map(([l, bg, ink, x, y, z, turn], i) => { const o = mesh(box, shiny('#ffffff', { map: pic(l, bg, ink), roughness: .36, clearcoat: .7 }), x, y, z); G.add(o); return Object.assign(o, { x, y, z, turn, i }); });
+  const sh = blob(4, .4, '20,25,50'); sh.position.y = -1.24; S.R.add(sh); let u = 9; S.tap = () => { if (u > 1.2) u = 0; };
+  return (dt, t) => { u += dt; L.forEach((o, i) => { const q = clamp((u - (2 - i) * .07) / .95), h = 4 * q * (1 - q), e = q * q * (3 - 2 * q), land = u - (2 - i) * .07 - .95, sq = land > 0 && land < .4 ? Math.sin(land * 24) * Math.exp(-land * 11) * .1 : 0; o.position.set(o.x * (1 + h * .3), o.y + h * (.5 + i * .2) - sq * .5, o.z); o.rotation.set(0, o.turn + e * Math.PI * (i % 2 ? -1 : 1) + go * Math.sin(t * .8 + i * 2) * .05, 0); o.scale.set(1 + sq * .6, 1 - sq, 1 + sq * .6); }); };
+};
