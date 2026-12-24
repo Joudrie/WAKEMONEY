@@ -1,20 +1,17 @@
 # Chat 7 status: Sean's own website
+**The command chat picked look 1, The wall. The whole site is built and waiting for Sean's yes.** See `our-website/site.jpg`.
 ## Done
-- Study: `our-website/study.md`.
-- Three looks of the whole home page, phone and computer: `our-website/looks.jpg`. The pages are in `our-website/looks/`, open the `.html` files. `node build.mjs` there makes them again. All the words are in `words.mjs`.
-- Checked at 390 and 1280 wide: nothing too wide, menu, questions, shop buttons and the name sign work.
-## Waiting
-- Sean's pick: 1 the wall, 2 the neighbor, 3 the plain one. Mixing is fine.
-## Left, after the pick
-- Common questions gets its own page and link (`/questions/`) that callers can text to an owner. It has to make sense on its own: who Sean is, the questions, a way to the samples, Text and Call. Add who's calling: "you may hear from somebody who works with me".
-- The samples get their own link too, since callers text owners "our work".
-- Samples that open (pictures for now). Use chat 5's, with the typed name put on them. In looks 1 and 3 the name box isn't hooked up yet.
-- Old links: `/front/`, `/demo/`, each business folder, `?for=&kind=`, `privacy.html`, `404.html`.
-- Spot for Sean's photo, preview picture, `PUT-ONLINE.md`, slow phone test.
+- `our-website/site/`: home page, `/work/` (10 kinds of business in 5 styles, opens and flips through), `/questions/` (12 common questions, reads on its own), privacy, 404.
+- Typing a name puts it on the real samples, in the text to Sean and in the link.
+- `our-website/look.md`: colors, type and shapes, for the binder.
+- `our-website/PUT-ONLINE.md`: what to copy and how to undo it.
+- Tests in `our-website/src/test.mjs`: every button, long and short names, links, old `?for=&kind=` links, five screen widths, slow phone.
+## Left
+- Sean's yes, then the command chat puts it online and checks the links there.
+- Sean's photo, whenever it comes.
+- Not tested on a real iPhone, only Chrome set to phone size.
 ## Good to know
-- Orders say we'll grow to all of New England. Look 2's map is only the towns around Wakefield, so if it's picked, the map should be easy to widen.
-- Plan words follow the orders: fix-it is repairs only, year-round adds one small change a month and 4 seasonal looks.
-- Left out "I make your homepage first, for free", which is on the site now. The new plan doesn't say it. Ask Sean before it goes back in.
-- The samples are chat 5's, built with the name "Your Place". Chat 5's bold style needs a real clock to size its letters, so don't freeze the time when taking pictures.
-- The map is from the US Census (TIGERweb), free to use.
-- Lettering: Mona Sans, Overpass, Geologica (Google Fonts, open license).
+- The samples are copies of chat 5's from December 24. If chat 5 changes them, copy again.
+- Orders say we'll grow to all of New England. The site says "from Wakefield" but doesn't limit the area.
+- Plan words follow the orders: fix-it is repairs only, year-round adds one small change a month and 4 seasonal looks. No prices anywhere.
+- `looks/` has the three first looks, in case Sean switches.
