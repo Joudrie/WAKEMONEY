@@ -26,19 +26,21 @@
   "main": "#1c1c26",
   "second": "#ffd6c2"
  },
- "logo": { "file": "logo", "plate": 1 },
+ "logo": { "big": 1, "file": "logo", "plate": 1 },
  "piece": {
   "use": "mirror",
   "hint": "Give it a spin"
  },
  "home": {
   "say": "Cuts, color and updos on Salem Street, right on the Wakefield and Lynnfield line.",
-  "photo": "front"
+  "photo": "front",
+  "parts": ["do", ["list", { "head": ["What we do"] }], "photos", "about", ["hours", { "photo": "chairs" }], ["note", { "line": "See yourself" }]]
  },
  "first": "book",
  "second": "call",
  "do": ["weddings", "photos", "free-color-consult", "meet-the-stylists", "gift-cards", "directions"],
  "actions": {
+  "prices": { "label": "Services" },
   "book": { "label": "Book a time", "short": "Book" },
   "weddings": { "label": "Weddings", "icon": "heart", "soon": "They send the date and how many people need hair or makeup." },
   "free-color-consult": { "label": "Free color consult", "icon": "palette", "soon": "They send a photo of their hair now and what they want." },
@@ -79,8 +81,10 @@
  "photos": [
   { "file": "front", "alt": "The wash bowls and black cabinets inside the salon" },
   { "file": "foils", "alt": "Long hair before and after foil highlights" },
-  { "file": "bob", "alt": "A shiny red bob, from the side and the back" },
   { "file": "fade", "alt": "A men’s cut from the back, short on the sides" },
+  { "file": "bob", "alt": "A shiny red bob, from the side and the back" },
+  { "file": "shine", "alt": "Long, shiny brown hair from behind" },
+  { "file": "before", "alt": "Long brown hair before and after color" },
   { "file": "chairs", "alt": "The styling chairs and mirrors" },
   { "file": "mustache", "alt": "The mirror on the men’s side, with a carved mustache on top" }
  ],
@@ -89,7 +93,7 @@
    "We do cuts for women, men and kids, color and foils, and hair and makeup for weddings. Color consultations are free, just make an appointment.",
    "The guys get their own side of the salon, with a mustache mirror and all."
   ],
-  "photo": "foils"
+  "photo": "mustache"
  },
  "notes": {
   "beats": [

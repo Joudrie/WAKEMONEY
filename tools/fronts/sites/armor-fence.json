@@ -26,7 +26,7 @@
   "main": "#d3161d",
   "second": "#ffd58a"
  },
- "logo": {
+ "logo": { "big": 1,
   "file": "logo",
   "plate": 0
  },
@@ -41,7 +41,7 @@
   "parts": [
    "do",
    ["list", { "head": ["What we put up"], "index": 0 }],
-   ["photos", { "head": ["Fences we’ve built"], "only": ["cedar", "yard", "vinyl", "lattice"] }],
+   ["photos", { "head": ["Fences we’ve built"], "only": ["cedar", "yard", "lattice"] }],
    ["about", { "head": ["Come by the shop"], "more": "" }],
    ["hours", {  }],
    ["note", { "line": "Need a fence?" }]
@@ -68,9 +68,11 @@
   { "file": "cedar", "alt": "A new cedar privacy fence behind a lawn" },
   { "file": "picket", "alt": "A white picket fence running along a green yard" },
   { "file": "yard", "alt": "White pickets in front, a tall white fence down the side" },
-  { "file": "vinyl", "alt": "A tall white vinyl fence around a corner yard" },
   { "file": "lattice", "alt": "White vinyl gates with an open top, next to a blue house" }
  ],
+ "quote": {
+  "ask": ["About how many feet?", "What town are you in?", "What kind, and how tall?"]
+ },
  "about": {
   "text": [
    "We put up wood and vinyl fences and gates, and we fix old ones. The shop is at 116 Foundry St in Wakefield.",

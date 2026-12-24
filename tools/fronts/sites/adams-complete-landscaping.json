@@ -17,8 +17,8 @@
   "main": "#d9673a",
   "second": "#ffdf6b"
  },
- "what": "Landscaping & tree service",
- "logo": {
+ "what": "Landscaping and tree service",
+ "logo": { "big": 1,
   "file": "logo",
   "plate": 1
  },
@@ -29,7 +29,7 @@
  "home": {
   "say": "Trees, stone and yards, by one crew. Se habla español.",
   "google": "Tree work, stone work and yards, out of Saugus. Se habla español.",
-  "photo": "door",
+  "photo": "adams",
   "parts": [
    "do",
    ["list", { "head": ["What we do"], "index": 0 }],
@@ -70,7 +70,7 @@
   }
  ],
  "photos": [
-  { "file": "door", "alt": "The black Adam’s dump truck, with the name on the door" },
+  { "file": "adams", "alt": "The orange chipper and the black Adam’s dump truck, seen from up in the bucket", "focus": "50% 25%" },
   { "file": "steps", "alt": "New granite steps next to a stone wall" },
   { "file": "logs", "alt": "Huge logs from a tree that just came down" },
   { "file": "walk", "alt": "A paver walk with a dark border" },
@@ -78,14 +78,12 @@
   { "file": "tall", "alt": "One very tall tree left standing over the houses at dusk" },
   { "file": "pool", "alt": "A band of pavers along a pool deck" },
   { "file": "drive1", "alt": "A long driveway, freshly paved" },
-  { "file": "trucks", "alt": "The white bucket truck, the orange chipper and the black Adam’s dump truck, seen from up in the bucket" },
   { "file": "close", "alt": "Three granite steps going in, tools still out" },
   { "file": "fence", "alt": "A tall white fence along a lawn" },
-  { "file": "saw", "alt": "A chainsaw resting on a fresh stump" },
   { "file": "picket", "alt": "A white picket fence around a front lawn" },
   { "file": "stump", "alt": "A cut log and a wide stump in the sun" },
+  { "file": "saw", "alt": "A chainsaw resting on a fresh stump" },
   { "file": "bucket", "alt": "Two of the crew on the ground, seen from up in the bucket" },
-  { "file": "drive0", "alt": "Before: a dirt drive full of potholes" },
   { "file": "steps1", "alt": "After: granite steps and a paver landing" }
  ],
  "beforeAfter": [
@@ -100,7 +98,7 @@
    "One crew for trees and stone. We take down the giants, grind the stump, and lay the granite steps, the paver walk or the new driveway.",
    "We show up with a bucket truck, a dump truck and a chipper. Estimates are free, and we take emergency calls. Se habla español."
   ],
-  "photo": "trucks"
+  "photo": "saw"
  },
  "pages": [
   { "id": "photos", "nav": "Photos", "head": ["Jobs we’ve done"], "parts": [["beforeafter", {  }], ["photos", { "head": ["More jobs"] }], ["note", { "line": "Tree, stone or yard?" }]] },

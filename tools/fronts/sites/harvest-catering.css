@@ -1,0 +1,2 @@
+/* a narrow computer: the big line makes room for the two buttons */
+@media(min-width:900px){.p-note .big{font-size:clamp(3.4rem,10vw,9rem)}}

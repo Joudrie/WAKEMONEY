@@ -67,10 +67,10 @@
    "items": [
     { "name": "Dazzle Dry manicure", "note": "Dries hard in 5 minutes, no UV light", "price": "$35" },
     { "name": "Gel manicure", "price": "$40" },
-    { "name": "Gel French", "price": "$50" },
-    { "name": "Builder gel", "price": "$50" },
-    { "name": "Dip powder", "price": "$55" },
-    { "name": "Gel X full set", "price": "$80" },
+    { "name": "Gel French manicure", "price": "$50" },
+    { "name": "Builder gel manicure", "price": "$50" },
+    { "name": "Dip powder manicure", "price": "$55" },
+    { "name": "Gel X nails, full set", "price": "$80" },
     { "name": "Gentlemen’s manicure", "price": "$30" },
     { "name": "Collagen gloves", "note": "Add-on", "price": "$15" }
    ]
@@ -78,8 +78,8 @@
   {
    "name": "Nail art",
    "items": [
-    { "name": "Two designs", "note": "With any service", "price": "Free" },
-    { "name": "All ten fingers", "price": "$30" }
+    { "name": "Two nail art designs", "note": "With any service", "price": "Free" },
+    { "name": "Nail art on all ten fingers", "price": "$30" }
    ]
   },
   {
@@ -93,9 +93,9 @@
   {
    "name": "Waxing",
    "items": [
-    { "name": "Brows", "price": "$15" },
-    { "name": "Lip", "price": "$10" },
-    { "name": "Brows, lip and chin", "price": "$35" }
+    { "name": "Brow wax", "price": "$15" },
+    { "name": "Lip wax", "price": "$10" },
+    { "name": "Brow, lip and chin wax", "price": "$35" }
    ]
   }
  ],

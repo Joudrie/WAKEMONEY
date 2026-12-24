@@ -25,7 +25,7 @@
   "main": "#4a0f22",
   "second": "#ff9f86"
  },
- "logo": { "file": "logo", "plate": 1 },
+ "logo": { "big": 1, "file": "logo", "plate": 1 },
  "piece": {
   "use": "nails",
   "hint": "Tap for a new set"
@@ -45,6 +45,7 @@
  "second": "call",
  "do": ["photos", "prices", "pick-a-color", "gift-cards", "reviews", "directions"],
  "actions": {
+  "prices": { "label": "Services" },
   "book": { "label": "Book a time", "short": "Book" },
   "pick-a-color": { "label": "Pick a color", "icon": "palette", "soon": "Your colors, so they show up already knowing." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
@@ -57,9 +58,9 @@
    "items": [
     { "name": "Regular manicure", "note": "With a sugar scrub" },
     { "name": "Spa manicure", "note": "With a mask and a hot towel" },
-    { "name": "French or American" },
-    { "name": "Shellac", "note": "Plain or French" },
-    { "name": "Polish change and shape" }
+    { "name": "French or American manicure" },
+    { "name": "Shellac manicure", "note": "Plain or French" },
+    { "name": "Nail polish change and shape" }
    ]
   },
   {
@@ -69,17 +70,17 @@
     { "name": "Regular pedicure", "note": "Massage, mask, hot towel, hot stone" },
     { "name": "Spa pedicure", "note": "A full hour, with a special mask" },
     { "name": "Quick pedicure", "note": "No massage" },
-    { "name": "Polish change" }
+    { "name": "Toenail polish change" }
    ]
   },
   {
    "name": "Nails",
    "photo": "leopard",
    "items": [
-    { "name": "Acrylic", "note": "Full set or fill" },
-    { "name": "Gel with powder", "note": "Full set or fill" },
-    { "name": "Liquid gel set" },
-    { "name": "Silk wrap", "note": "Full set or fill" },
+    { "name": "Acrylic nails", "note": "Full set or fill" },
+    { "name": "Gel nails with powder", "note": "Full set or fill" },
+    { "name": "Liquid gel nail set" },
+    { "name": "Silk wrap nails", "note": "Full set or fill" },
     { "name": "Nail art", "note": "One nail or all ten" },
     { "name": "One nail fixed" }
    ]
@@ -87,11 +88,11 @@
   {
    "name": "Waxing",
    "items": [
-    { "name": "Face", "note": "Eyebrows, lip, chin or all of it" },
-    { "name": "Arms", "note": "Half, full or underarms" },
-    { "name": "Legs", "note": "Upper, lower or full" },
-    { "name": "Back" },
-    { "name": "Bikini", "note": "Traditional or Brazilian" }
+    { "name": "Face waxing", "note": "Eyebrows, lip, chin or all of it" },
+    { "name": "Arm waxing", "note": "Half, full or underarms" },
+    { "name": "Leg waxing", "note": "Upper, lower or full" },
+    { "name": "Back waxing" },
+    { "name": "Bikini waxing", "note": "Traditional or Brazilian" }
    ]
   },
   {
@@ -100,11 +101,18 @@
     { "name": "Beauty package one", "note": "Full face wax, spa manicure and pedicure" },
     { "name": "Beauty package two", "note": "Full body wax, spa manicure and pedicure" },
     { "name": "Gift certificates" },
-    { "name": "Groups", "note": "Ask about the discount" }
+    { "name": "Group visits", "note": "Ask about the discount" }
    ]
   }
  ],
  "listAsOf": "Call for today’s prices.",
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": ["list", ["note", { "line": "Time for a new set?" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["Nails and the salon"], "parts": [["photos", {}], ["note", { "line": "Time for a new set?" }]] },
+  { "id": "book", "nav": "Book", "head": ["Pick a time"], "parts": ["book", "hours"] },
+  { "id": "about", "nav": "About", "head": ["About the salon"], "parts": ["about"] },
+  { "id": "contact", "nav": "Contact", "head": ["Get in touch"], "parts": ["hours"] }
+ ],
  "photos": [
   { "file": "polish", "alt": "The salon, with a tall wall of polish and white arches" },
   { "file": "stars", "alt": "Navy stars on short nails, next to a red rose" },
@@ -114,6 +122,7 @@
   { "file": "arches", "alt": "White arches and an orchid in the salon" },
   { "file": "front", "alt": "The front of the salon, with flowers, polish and white arches" }
  ],
+ "book": { "what": ["Manicure", "Pedicure", "Shellac", "Acrylic nails", "Nail art", "Waxing"] },
  "about": {
   "text": [
    "Tina’s is a full nail salon: manicures, pedicures, Shellac, gel, acrylics and nail art. We do waxing too.",

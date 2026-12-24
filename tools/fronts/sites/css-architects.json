@@ -67,7 +67,7 @@
   { "file": "dpw", "alt": "The North Andover Public Works building, red panels and glass under a wide roof", "say": "Public Works, North Andover", "focus": "18% 50%" },
   { "file": "hall", "alt": "Faneuil Hall in Boston, brick with a white bell tower", "say": "Faneuil Hall, Boston" },
   { "file": "tower", "alt": "The bell tower of Faneuil Hall", "say": "Faneuil Hall, Boston" },
-  { "file": "court", "alt": "A brick courthouse in Newburyport with a round window in the gable", "say": "Superior Court, Newburyport" },
+  { "file": "court", "alt": "A brick courthouse in Newburyport with a round window in the gable", "say": "Superior Court, Newburyport", "focus": "23% 0%" },
   { "file": "capen", "alt": "Capen Court, brick and white bay windows under a mansard roof", "say": "Capen Court, Somerville" },
   { "file": "home", "alt": "A large brick home with a slate roof and an arched dormer", "say": "A private home" },
   { "file": "river", "alt": "Clapboard townhouses with small porches and brick steps", "say": "Crane River, Danvers" },
@@ -81,7 +81,7 @@
   "photo": "river"
  },
  "pages": [
-  { "id": "photos", "nav": "Projects", "head": ["Our projects"], "parts": [["photos", {}], ["note", { "line": "Got a project?" }]] },
+  { "id": "photos", "nav": "Projects", "head": ["Our work"], "parts": [["photos", {}], ["note", { "line": "Got a project?" }]] },
   { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Got a project?" }]], "photo": "capen" },
   { "id": "about", "nav": "About", "head": ["Since 1980"], "parts": [["about", {}]], "photo": "hall" },
   { "id": "contact", "nav": "Contact", "head": ["The office"], "parts": [["hours", { "photo": "dps" }]], "photo": "dpw" }

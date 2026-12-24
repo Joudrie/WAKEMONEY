@@ -51,10 +51,10 @@
  },
  "first": "quote",
  "second": "call",
- "do": ["book-a-tune-up", "send-a-photo", "where-we-work", "pay-a-bill", "reviews", "directions"],
+ "do": ["book-a-visit", "send-a-photo", "where-we-work", "pay-a-bill", "reviews", "directions"],
  "actions": {
   "quote": { "label": "Get a quote", "short": "Quote" },
-  "book-a-tune-up": { "label": "Book a tune-up", "icon": "calendar-days", "soon": "People will pick a day and a time here." },
+  "book-a-visit": { "label": "Book a visit", "icon": "calendar-days", "soon": "People will pick a day and a time here." },
   "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the furnace or the leak, so you know what to bring." },
   "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." },
   "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },

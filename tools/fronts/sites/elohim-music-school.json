@@ -13,7 +13,6 @@
  "zip": "01906",
  "phone": "(617) 388-8603",
  "email": "info@elohimmusic.org",
- "hoursNote": "Call for lesson times.",
  "social": { "youtube": "https://www.youtube.com/@ElohimMusicSchool" },
  "colors": {
   "main": "#5a2ca0",
@@ -22,11 +21,11 @@
  "home": {
   "head": ["Your turn", "to play"],
   "say": "Piano, drums, guitar, bass and singing in Saugus. All ages, in English y en español.",
-  "photo": "letters",
+  "photo": "piano",
   "parts": [
    "do",
    ["list", { "head": ["Pick one"], "max": 5 }],
-   ["photos", { "head": ["In a lesson"], "only": ["guitar", "piano", "drums", "bass"] }],
+   ["photos", { "head": ["In a lesson"], "only": ["guitar", "drums", "bass"] }],
    ["about", { "head": ["¡Únete!", "Join us"] }],
    ["hours", { "head": ["Find us"] }],
    ["faq", { "head": ["Before the", "first lesson"] }],
@@ -48,18 +47,17 @@
   {
    "name": "",
    "items": [
-    { "name": "Piano", "note": "Clases de piano para todas las edades" },
-    { "name": "Drums", "note": "Clases de batería" },
-    { "name": "Guitar", "note": "Clases de guitarra" },
-    { "name": "Bass", "note": "Clases de bajo" },
-    { "name": "Singing", "note": "Clases de canto" }
+    { "name": "Piano lessons", "note": "Clases de piano para todas las edades" },
+    { "name": "Drum lessons", "note": "Clases de batería" },
+    { "name": "Guitar lessons", "note": "Clases de guitarra" },
+    { "name": "Bass lessons", "note": "Clases de bajo" },
+    { "name": "Singing lessons", "note": "Clases de canto" }
    ]
   }
  ],
  "photos": [
-  { "file": "letters", "alt": "Tall white letters full of light bulbs on a purple stage, with a guitar beside them", "focus": "50% 45%" },
-  { "file": "guitar", "alt": "Hands on a green electric guitar" },
   { "file": "piano", "alt": "Two hands on piano keys" },
+  { "file": "guitar", "alt": "Hands on a green electric guitar" },
   { "file": "drums", "alt": "Cymbals on a drum set" },
   { "file": "bass", "alt": "A hand on the neck of a bass" },
   { "file": "notes", "alt": "A hand pointing at a page of notes over a keyboard" }
@@ -74,7 +72,6 @@
  "faq": [
   ["What can I learn?", "Piano, drums, guitar, bass or singing."],
   ["How old do you have to be?", "Lessons are for all ages."],
-  ["¿Hablan español?", "Sí. Damos clases en español y en inglés."],
-  ["When are lessons?", "Call (617) 388-8603 and ask what’s open."]
+  ["¿Hablan español?", "Sí. Damos clases en español y en inglés."]
  ]
 }

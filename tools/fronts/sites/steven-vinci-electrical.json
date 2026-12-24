@@ -62,12 +62,12 @@
   {
    "name": "",
    "items": [
-    { "name": "New homes", "guess": 1 },
-    { "name": "Renovations", "guess": 1 },
+    { "name": "Wiring for new homes", "guess": 1 },
+    { "name": "Wiring for renovations", "guess": 1 },
     { "name": "Lighting", "note": "Lutron dimmers and controls", "guess": 1 },
     { "name": "Security alarms", "guess": 1 },
     { "name": "Panels & outlets", "guess": 1 },
-    { "name": "Shops & offices", "guess": 1 }
+    { "name": "Wiring for shops & offices", "guess": 1 }
    ]
   }
  ],

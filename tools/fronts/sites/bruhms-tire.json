@@ -11,9 +11,8 @@
  "zip": "01906",
  "what": "Tires and auto repair",
  "phone": "(781) 233-2223",
- "hoursNote": "Open weekdays",
  "colors": { "main": "#b8232a", "second": "#f3e2b8" },
- "logo": { "file": "logo", "plate": 1 },
+ "logo": { "file": "logo", "plate": 1, "big": 1 },
  "piece": { "use": "wheel", "hint": "Lift the car" },
  "home": {
   "say": "Tires, alignment, brakes and auto repair on Lincoln Avenue in Saugus, since 1958.",
@@ -77,7 +76,7 @@
    "Tires are in the name, but the shop takes care of the rest of the car too, from an oil change to the transmission.",
    "Look for the charcoal building up against the rock ledge, with the garage bays down the left side."
   ],
-  "photo": "sign"
+  "photo": "board"
  },
  "pages": [
   {

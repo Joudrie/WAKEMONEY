@@ -10,7 +10,7 @@
  "state": "MA",
  "zip": "01880",
  "phone": "(781) 245-8937",
- "hoursNote": "Open Tuesday to Saturday. Call for the hours.",
+ "hoursNote": "Open Tuesday to Saturday.",
  "colors": { "main": "#3a1d0c", "second": "#f7b733" },
  "piece": { "use": "boot", "hint": "New color" },
  "home": {
@@ -40,12 +40,12 @@
   {
    "name": "",
    "items": [
-    { "name": "Heels", "note": "While you wait" },
-    { "name": "Soles" },
-    { "name": "Zippers" },
-    { "name": "Handbags" },
-    { "name": "Dyeing", "note": "Fabric shoes and bags" },
-    { "name": "Polish & laces", "note": "For sale at the counter" }
+    { "name": "New heels", "note": "While you wait" },
+    { "name": "New soles" },
+    { "name": "Zipper repair" },
+    { "name": "Handbag repair" },
+    { "name": "Shoe & bag dyeing", "note": "For fabric ones" },
+    { "name": "Shoe polish & laces", "note": "For sale at the counter" }
    ]
   }
  ],

@@ -17,7 +17,7 @@
   "main": "#4d0a5c",
   "second": "#ffcb3d"
  },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": {
   "use": "pajamas",
   "hint": "Say hi"
@@ -50,8 +50,8 @@
   {
    "name": "A day here",
    "items": [
-    { "name": "First cat", "price": "$35" },
-    { "name": "Each extra cat", "price": "$33" },
+    { "name": "First cat, a day", "price": "$35" },
+    { "name": "Each extra cat, a day", "price": "$33" },
     { "name": "Longer stays", "note": "Ask about the discount" }
    ]
   },
@@ -153,5 +153,8 @@
    "Bird TV: Windows on a yard full of birds, and time to play every day."
   ],
   "src": "The logo, photos and prices came from your own website, just to show you how it could look."
+ },
+ "ok": {
+  "discount": "longer stays get a discount, on their own website"
  }
 }

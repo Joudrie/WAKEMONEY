@@ -4,23 +4,23 @@
  "style": "clean",
  "what": "Eye doctor",
  "letters": "large",
- "wants": { "book": 1, "moving": 1, "gallery": 1 },
+ "wants": { "book": 1, "moving": 1, "gallery": 1, "docs": 0 },
  "name": "IDeal EyeCare",
- "at": "315 Main Street, Suite 201",
+ "at": "315 Main Street, Suite 201",
  "town": "Reading",
  "state": "MA",
  "zip": "01867",
  "spot": "Next to Bagel World. There’s a ramp, an elevator and parking off the street.",
  "phone": "(781) 942-9400",
  "email": "info@IDeal-eyecare.com",
- "hours": { "mon": ["9:00-16:00"], "tue": ["11:00-19:00"], "thu": ["11:00-19:00"], "sun": [] },
- "hoursNote": "Short hours Wednesday and Friday, so call first. Some Saturdays 9 to 1.",
+ "hours": { "mon": ["9:00-16:00"], "tue": ["11:00-19:00"], "wed": ["appt"], "thu": ["11:00-19:00"], "fri": ["appt"], "sat": ["appt"], "sun": [] },
+ "hoursNote": "Short hours on Wednesday and Friday, so call first. Open some Saturdays, 9 to 1.",
  "colors": { "main": "#280f0b", "second": "#a9d6ee" },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": {
   "use": "eyes",
   "on": 0,
-  "hint": "Wink",
+  "hint": "",
   "what": "Two eyes behind round glasses that look at your finger",
   "opt": { "glasses": "#280f0b", "lid": "#e2b08c", "brow": "#3a1d14", "lash": 0.35, "kind": 1, "iris": ["#8fd0ee", "#3f8fc4", "#1d4f86", "#0c2140"] }
  },
@@ -30,7 +30,7 @@
    "do",
    ["list", { "head": ["What we do"] }],
    ["photos", { "head": ["Glasses for what you do"] }],
-   ["about", { "head": ["Your eye doctor"] }],
+   ["about", { "head": ["Your eye doctor"], "more": "" }],
    ["hours", { "head": ["When we’re open"] }],
    ["faq", { "head": ["Good to know"] }],
    ["note", { "line": "Time for an eye exam?" }]
@@ -77,14 +77,20 @@
  },
  "about": {
   "text": [
-   "Dr. John McHale is an optometrist with over 30 years of patient care. He takes the time to explain what he sees.",
-   "He also helps with glasses for fishing, golf, shooting, swimming and skiing."
+   "Dr. John McHale is an optometrist with over 30 years of patient care. Dr. McHale takes the time to explain what an exam shows.",
+   "Fishing, golf, shooting, swimming or skiing? There are glasses made for that, and Dr. McHale can help you pick."
   ]
  },
  "faq": [
   ["Can I just come look at frames?", "Yes, you don’t need an appointment for that."],
   ["Which insurance do you take?", "We take VSP, Vision Service Plan. Call us about any other plan."],
   ["Is it easy to get in with a wheelchair?", "Yes. There’s a ramp, an elevator, reserved parking and an exam room with space for a wheelchair."]
+ ],
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["faq", { "head": ["Good to know"] }], ["note", { "line": "Time for an eye exam?" }]] },
+  { "id": "about", "nav": "Doctor", "head": ["Your eye doctor"], "parts": [["about", {}], ["photos", { "head": ["Glasses for what you do"] }], ["note", { "line": "Time for an eye exam?" }]] },
+  { "id": "book", "nav": "Eye exam", "head": ["Ask for an eye exam"], "parts": [["book", {}], ["hours", { "head": ["When we’re open"] }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Find us"], "parts": [["hours", {}]] }
  ],
  "ask": [
   "Is it Suite 201 or 202?",

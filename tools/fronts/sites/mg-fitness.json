@@ -16,7 +16,7 @@
   "main": "#141417",
   "second": "#ff3a2f"
  },
- "logo": { "file": "logo", "plate": 1 },
+ "logo": { "big": 1, "file": "logo", "plate": 1 },
  "piece": {
   "use": "biceps",
   "hint": "Big flex"
@@ -56,11 +56,11 @@
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
  "list": [
-  { "name": "", "items": [{"name": "Free weights"}, {"name": "Cardio machines"}, {"name": "Yoga"}, {"name": "Other classes"}, {"name": "Personal training"}] }
+  { "name": "", "items": [{"name": "Free weights"}, {"name": "Cardio machines"}, {"name": "Yoga"}, {"name": "Classes"}, {"name": "Personal training"}] }
  ],
  "photos": [
   { "file": "rack", "alt": "A row of dumbbells in black and white" },
-  { "file": "ball", "alt": "A big exercise ball and a medicine ball on the gym floor" }
+  { "file": "ball", "alt": "A big exercise ball and a medicine ball on the gym floor", "focus": "100% 50%" }
  ],
  "book": {
   "ask": "What would you like?",

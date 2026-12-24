@@ -31,17 +31,24 @@
  },
  "home": {
   "say": "Braids, locs, cuts and color on Railroad Avenue in Wakefield.",
-  "photo": "waves"
+  "photo": "waves",
+  "parts": ["do", "list", "photos", "about", "hours", ["note", { "line": "Who’s next?" }]]
  },
+ "pages": [
+  { "id": "prices", "nav": "Prices", "head": ["What it costs"], "parts": [["list", {}], ["note", { "line": "Who’s next?" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["Our work"], "parts": [["photos", {}], ["note", { "line": "Who’s next?" }]] },
+  { "id": "about", "nav": "About", "head": ["About the salon"], "parts": [["about", { "head": [] }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]] }
+ ],
  "first": "book",
  "second": "call",
- "do": ["photos", "quote", "before-you-come", "weddings", "gift-cards", "directions"],
+ "do": ["photos", "show-me", "before-you-come", "weddings", "gift-cards", "directions"],
  "actions": {
   "book": { "label": "Book now", "short": "Book" },
   "before-you-come": { "label": "Before you come", "icon": "circle-help", "soon": "Washed, blown out, bring your own hair? They read it here first." },
   "weddings": { "label": "Weddings", "icon": "heart", "soon": "They send the date and how many people need hair or makeup." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
-  "quote": { "label": "Show me the style" }
+  "show-me": { "label": "Show me the style", "icon": "camera", "soon": "They send a picture of the hair they want before they come in." }
  },
  "list": [
   {
@@ -71,7 +78,7 @@
    "Knotless braids, cornrows, sisterlocks, a silk press, a short cut or a whole new color. Pick one, or send a picture of what you want.",
    "Book your own time on Booksy. The studio is in Suite 209 at 4 Railroad Ave."
   ],
-  "photo": "logo"
+  "photo": "card"
  },
  "notes": {
   "beats": [

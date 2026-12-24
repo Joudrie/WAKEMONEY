@@ -49,14 +49,15 @@
     { "name": "Manicures" },
     { "name": "Pedicures" },
     { "name": "Men’s nails", "note": "Hands and feet" },
-    { "name": "Gel" },
-    { "name": "Dip powder" },
-    { "name": "Acrylics" },
-    { "name": "Extensions" },
+    { "name": "Gel nails" },
+    { "name": "Dip powder nails" },
+    { "name": "Acrylic nails" },
+    { "name": "Nail extensions" },
     { "name": "Nail art" }
    ]
   }
  ],
+ "book": { "what": ["Manicure", "Pedicure", "Gel nails", "Dip powder nails", "Acrylic nails", "Nail art"] },
  "about": {
   "text": [
    "A nail salon at 979 Main St, in the Greenwood part of Wakefield. We’re open seven days a week, and until 7 on weeknights.",

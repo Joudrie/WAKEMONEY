@@ -38,7 +38,7 @@
  "actions": {
   "book": { "label": "Book a repair", "short": "Book" },
   "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
-  "early-drop-off": { "label": "Early drop-off", "icon": "key", "soon": "Where to park and where the key goes." },
+  "early-drop-off": { "label": "Drop off early", "icon": "key", "soon": "Where to park and where the key goes." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
   "quote": { "label": "Get a quote" },
   "warning-light-on": {
@@ -54,14 +54,14 @@
     { "name": "Brakes", "note": "Pads, rotors, or just a squeal", "guess": 1 },
     { "name": "Tires", "note": "Flats, swaps and new ones", "guess": 1 },
     { "name": "Engines", "note": "Tune-ups and repairs", "guess": 1 },
-    { "name": "That noise", "note": "Whatever it is, bring it in.", "guess": 1 }
+    { "name": "Strange noises", "note": "Whatever it is, bring it in.", "guess": 1 }
    ]
   }
  ],
  "photos": [
   { "file": "car", "alt": "A silver classic car in the garage, seen from behind" }
  ],
- "book": { "what": ["Brakes", "Tires", "Engine", "A noise", "Something else"] },
+ "book": { "what": ["Brakes", "Tires", "Engines", "Strange noises", "Something else"] },
  "about": {
   "text": [
    "Foundry Street Garage does brakes, tires, engines and general auto repair. If it’s making a noise and you can’t place it, bring it in and we’ll take a look.",
@@ -78,7 +78,7 @@
   },
   {
    "id": "quote",
-   "nav": "Price",
+   "nav": "Quote",
    "head": ["What’s it doing?"],
    "say": "Tell us the car and what’s wrong, and we’ll call you back.",
    "parts": ["quote"]

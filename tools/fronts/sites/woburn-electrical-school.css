@@ -1,2 +1,3 @@
-/* the meter goes to the top corner, where the wheel has no letter */
-@media(max-width:899px){[data-style=classic] .hero .piece.piece.piece.small{inset:14px 14px auto auto}}
+/* the meter goes to the top corner and a bit smaller, where the wheel has no letter */
+[data-style=classic] .hero .piece.piece.piece.piece.small{inset:14px 14px auto auto;--d:90px}
+@media(min-width:900px){[data-style=classic] .hero .piece.piece.piece.piece.small{inset:20px 20px auto auto;--d:148px}}

@@ -25,7 +25,7 @@
   "main": "#c4161f",
   "second": "#1b3aa0"
  },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": {
   "use": "clip",
   "hint": "Grow it back"
@@ -49,8 +49,8 @@
    "name": "",
    "items": [
     { "name": "Regular men’s cut", "note": "20 minutes", "price": "$40" },
-    { "name": "Kids under 12", "note": "20 minutes", "price": "$35" },
-    { "name": "Seniors over 65", "note": "20 minutes", "price": "$35" }
+    { "name": "Kids’ cut, under 12", "note": "20 minutes", "price": "$35" },
+    { "name": "Senior cut, over 65", "note": "20 minutes", "price": "$35" }
    ]
   }
  ],
@@ -74,6 +74,6 @@
    "All ages: Kids under 12 and seniors over 65 pay $35.",
    "Book it: Pick a time online, or call the shop."
   ],
-  "src": "The logo and sign are redrawn from your own. The prices came from your booking page and the photos, from 2016, came from your Google page, just to show you how it could look."
+  "src": "The logo is redrawn from your own. The prices came from your booking page and the photos, from 2016, came from your Google page, just to show you how it could look."
  }
 }

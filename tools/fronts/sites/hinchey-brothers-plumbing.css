@@ -1,0 +1,2 @@
+/* the phone number stays on one line when the two buttons sit next to each other */
+.slab b{white-space:nowrap}

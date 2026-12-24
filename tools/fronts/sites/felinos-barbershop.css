@@ -1,2 +1,4 @@
 /* the lion in the window and the sign on the sidewalk both stay in */
 @media(max-width:899px){.p-about .who img{aspect-ratio:46/66;object-position:50% 60%}}
+/* the lion on the first screen stays off the open signs */
+[data-style=bold] .hero .piece.piece.piece.small{inset:auto auto 14px 14px}

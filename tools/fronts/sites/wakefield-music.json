@@ -53,7 +53,7 @@
    "items": [
     { "name": "First lesson", "note": "Every new student gets one", "price": "Free" },
     { "name": "Private lessons", "note": "Violin, viola or piano. 30, 45 or 60 minutes" },
-    { "name": "Small groups" }
+    { "name": "Small group lessons" }
    ]
   },
   {
@@ -127,5 +127,8 @@
    "Start at five or at fifty: Strings or piano, from the tiniest violin on up."
   ],
   "src": "The photo and the list of lessons came from your own website, just to show you how it could look."
+ },
+ "ok": {
+  "17": "17 weeks a semester, on their own website"
  }
 }

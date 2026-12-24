@@ -23,7 +23,8 @@
  },
  "home": {
   "say": "Lashes, brows, facials and spray tans on Main Street in Wakefield.",
-  "photo": "board"
+  "photo": "board",
+  "parts": ["do", ["list", { "head": ["What we do"], "only": [""] }], "about", "hours", ["note", { "line": "Got a big day coming up?" }]]
  },
  "first": "book",
  "second": "call",

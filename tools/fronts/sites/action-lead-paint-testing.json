@@ -37,7 +37,7 @@
   {
    "name": "",
    "items": [
-    { "name": "Full first inspection", "note": "With a written report and advice on your options" },
+    { "name": "Full lead inspection", "note": "The first one, with a written report and advice on your options" },
     { "name": "Post compliance check", "note": "Also called PCAD" },
     { "name": "Re-occupancy inspection", "note": "Before anyone moves back in" },
     { "name": "Risk assessment", "note": "What needs fixing first" },

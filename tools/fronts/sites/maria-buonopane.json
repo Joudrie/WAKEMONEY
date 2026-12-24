@@ -3,8 +3,8 @@
  "style": "classic",
  "wants": { "quote": 1, "area": 1, "moving": 1 },
  "name": "Maria Buonopane",
- "full": "Maria Buonopane, CENTURY 21 North East",
- "what": "Real estate agent at CENTURY 21 North East",
+ "full": "Maria Buonopane, CENTURY 21 North East",
+ "what": "Real estate agent at CENTURY 21 North East",
  "at": "270 Main Street",
  "town": "Stoneham",
  "state": "MA",
@@ -66,8 +66,8 @@
   ]
  },
  "pages": [
-  { "id": "services", "nav": "How I can help", "head": ["How I can help"], "parts": [["list", {}], ["note", { "line": "Not sure where to start? Call me." , "act": "call" }]] },
-  { "id": "quote", "nav": "Tell me about it", "head": ["Tell me about", "your home"], "say": "A few words, and I’ll call you back.", "parts": [["quote", {}]] },
+  { "id": "services", "nav": "My help", "head": ["How I can help"], "parts": [["list", {}], ["note", { "line": "Not sure where to start? Call me." , "act": "call" }]] },
+  { "id": "quote", "nav": "Ask me", "head": ["Tell me about", "your home"], "say": "A few words, and I’ll call you back.", "parts": [["quote", {}]] },
   { "id": "contact", "nav": "Reach me", "head": ["Reach me"], "say": "Call, text, or come by the office.", "parts": [["find", {}], ["area", { "head": ["Towns I know"] }]] }
  ],
  "notes": { "src": "The house up top is drawn. Your own photos would go there." }

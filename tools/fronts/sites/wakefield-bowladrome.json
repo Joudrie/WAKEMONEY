@@ -19,6 +19,7 @@
   "thu": []
  },
  "colors": { "main": "#3b1d10", "second": "#f4b92f" },
+ "logo": { "big": "card", "file": "logo", "plate": 0 },
  "piece": { "use": "pins", "hint": "Tap to bowl" },
  "home": {
   "say": "Candlepin on Water Street in Wakefield since the 1950s. Bring cash.",
@@ -49,10 +50,10 @@
   {
    "name": "",
    "items": [
-    { "name": "The ball", "note": "It’s small and fits in your hand, so kids can throw it too" },
-    { "name": "Your turn", "note": "You get three balls to knock down all ten pins" },
-    { "name": "The wood", "note": "Pins that fall stay put. Use them" },
-    { "name": "The score", "note": "You keep it by hand, with paper and pencil" }
+    { "name": "A small ball", "note": "It fits in your hand, so kids can throw it too" },
+    { "name": "Three balls a turn", "note": "To knock down all ten pins" },
+    { "name": "Fallen pins stay put", "note": "That’s the wood. Use it" },
+    { "name": "Score by hand", "note": "With paper and pencil" }
    ]
   }
  ],

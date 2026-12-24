@@ -7,6 +7,7 @@
   "moving": 1
  },
  "name": "Skin Glow Esthetics",
+ "what": "Facials and waxing",
  "at": "380 Lowell St",
  "town": "Wakefield",
  "state": "MA",
@@ -32,7 +33,8 @@
   "hint": "Make it blush"
  },
  "home": {
-  "say": "Facials, dermaplaning and lashes on Lowell Street in Wakefield."
+  "say": "Facials, dermaplaning and lashes on Lowell Street in Wakefield.",
+  "parts": ["do", ["list", { "head": ["What we do"] }], "about", "hours", ["note", { "line": "Glow. Happy. Relax." }]]
  },
  "first": "book",
  "second": "call",

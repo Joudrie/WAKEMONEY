@@ -40,7 +40,8 @@
   "the-raw-bar": { "label": "The raw bar", "icon": "shell", "soon": "A page just for Upper Crustaceans, boat and all." },
   "office-events": { "label": "Office events", "icon": "building-2", "soon": "They send the day and the head count. You send a price." },
   "where-we-go": { "label": "Where we go", "icon": "map", "soon": "The towns you cover, on a map." },
-  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "area": { "url": "quote/" }
  },
  "list": [
   {

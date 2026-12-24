@@ -6,7 +6,7 @@
  "wants": { "book": 1, "moving": 1, "gallery": 1 },
  "name": "Gina’s Paradise",
  "full": "Gina’s Paradise Esthetics",
- "at": "36 Woburn St, Suite 4",
+ "at": "36 Woburn St, Suite 4",
  "town": "Reading",
  "state": "MA",
  "zip": "01867",
@@ -16,7 +16,7 @@
  "social": { "instagram": "https://www.instagram.com/_paradiseesthetics" },
  "hours": { "mon": [], "tue": ["17:00-21:00"], "wed": ["17:00-21:00"], "thu": ["17:00-21:00"], "fri": [], "sat": ["8:00-14:30"], "sun": [] },
  "colors": { "main": "#b81f62", "second": "#fcd6e4" },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": {
   "use": "bloom",
   "hint": "Tap to bloom",
@@ -27,7 +27,7 @@
   "say": "Brows, lashes, waxing and facials in Reading, with evening appointments.",
   "parts": [
    "do",
-   ["beforeafter", { "head": ["No two brows are the same"] }],
+   ["beforeafter", { "head": ["Before and after"] }],
    ["list", { "head": ["What it costs"], "max": 8 }],
    ["about", { "head": ["Want some quiet?"] }],
    ["hours", { "head": ["Evenings and Saturdays"] }],
@@ -49,11 +49,11 @@
  "list": [
   { "name": "Brows", "items": [
    { "name": "Brow shaping", "price": "$25" },
-   { "name": "Shaping and tint", "price": "$42" },
+   { "name": "Brow shaping and tint", "price": "$42" },
    { "name": "Brow tint", "price": "$20" },
-   { "name": "Brow and lip", "price": "$35" },
+   { "name": "Brow and lip wax", "price": "$35" },
    { "name": "Brow lamination", "price": "$75+" },
-   { "name": "Lamination and tint", "price": "$100" }
+   { "name": "Brow lamination and tint", "price": "$100" }
   ] },
   { "name": "Lashes", "items": [
    { "name": "Lash lift", "price": "$80" },
@@ -62,19 +62,19 @@
   ] },
   { "name": "Both together", "items": [
    { "name": "Brow + Lash Paradise Combo", "note": "Lash lift and tint, brow lamination, wax and tint", "price": "$160+" },
-   { "name": "Combo 2", "note": "Without the lamination", "price": "$130+" }
+   { "name": "Brow + Lash Combo 2", "note": "Without the lamination", "price": "$130+" }
   ] },
   { "name": "Waxing", "items": [
-   { "name": "Upper lip", "price": "$12" },
-   { "name": "Chin", "price": "$12" },
-   { "name": "Full face", "price": "$50" },
-   { "name": "Underarm", "price": "$25" },
-   { "name": "Full arm", "price": "$45" },
-   { "name": "Half leg", "price": "$40" },
-   { "name": "Full leg", "price": "$75" },
-   { "name": "Full back", "price": "$60" },
-   { "name": "Basic bikini", "price": "$40" },
-   { "name": "Brazilian package", "note": "Three visits", "price": "$150" },
+   { "name": "Upper lip wax", "price": "$12" },
+   { "name": "Chin wax", "price": "$12" },
+   { "name": "Full face wax", "price": "$50" },
+   { "name": "Underarm wax", "price": "$25" },
+   { "name": "Full arm wax", "price": "$45" },
+   { "name": "Half leg wax", "price": "$40" },
+   { "name": "Full leg wax", "price": "$75" },
+   { "name": "Full back wax", "price": "$60" },
+   { "name": "Basic bikini wax", "price": "$40" },
+   { "name": "Brazilian wax package", "note": "Three visits", "price": "$150" },
    { "name": "Paradise Wax Membership", "note": "Every month", "price": "$50" }
   ] },
   { "name": "Facials", "items": [

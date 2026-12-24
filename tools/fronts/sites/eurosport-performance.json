@@ -17,10 +17,9 @@
   "fri": ["8:00-17:00"],
   "sun": []
  },
- "hoursNote": "Saturday: call first.",
  "social": { "facebook": "https://www.facebook.com/EurosportPerfromance/" },
  "colors": { "main": "#c4121d", "second": "#ffd60a" },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "file": "logo", "plate": 0, "big": 1 },
  "piece": { "use": "shifter", "hint": "Tap to shift" },
  "home": {
   "say": "Porsche, Ferrari, Audi and BMW repair on Lowell Street in Wakefield. Oil changes and brakes on any make.",
@@ -29,7 +28,6 @@
    "do",
    ["list", { "head": "What we do" }],
    ["about", { "head": "From oil changes to track prep", "max": 2, "more": "More about us" }],
-   ["photos", { "head": "In the shop", "max": 6}],
    ["hours", { "head": "Find the shop" }],
    ["note", { "line": "Hear something you don’t like?" }]
   ]
@@ -94,7 +92,7 @@
    "Porsches, Ferraris, Audis and BMWs come through the shop at 414 Lowell St in Wakefield, and we do oil changes and brakes on any make.",
    "We also rebuild engines, install turbos and get cars ready for the track."
   ],
-  "photo": "gt3"
+  "photo": "bmw"
  },
  "pages": [
   {
@@ -111,7 +109,7 @@
   },
   {
    "id": "quote",
-   "nav": "Price",
+   "nav": 0,
    "head": ["What does it need?"],
    "say": "Tell us the car and what it’s doing, and we’ll call you back.",
    "parts": ["quote"]

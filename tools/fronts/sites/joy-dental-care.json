@@ -14,13 +14,13 @@
  "hours": {
   "tue": ["8:00-17:00"],
   "thu": ["8:00-17:00"],
-  "fri": "appt"
+  "fri": ["appt"]
  },
  "colors": {
   "main": "#0b3a40",
   "second": "#6fc3c6"
  },
- "logo": { "file": "logo", "plate": 1 },
+ "logo": { "big": 1, "file": "logo", "plate": 1 },
  "piece": {
   "use": "tooth",
   "hint": "Say hi"
@@ -77,6 +77,12 @@
    "New here, or been a while? Call us and we’ll find you a time."
   ]
  },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", {"line": "Tooth hurts? Call first", "act": "call"}]] },
+  { "id": "about", "nav": "About", "head": ["About the office"], "parts": [["about", {"head": []}]] },
+  { "id": "book", "nav": "Book", "head": ["Book a visit"], "parts": [["book", {}], ["hours", {"head": ["The office"]}]] },
+  { "id": "contact", "nav": "Contact", "head": ["The office"], "say": "Please don’t email about your health.", "parts": [["hours", {}]] }
+ ],
  "notes": {
   "beats": [
    "Checkups and cleanings: The visit that keeps the other visits away.",

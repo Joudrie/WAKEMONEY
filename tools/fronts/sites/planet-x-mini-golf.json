@@ -11,7 +11,6 @@
  "zip": "01906",
  "spot": "Inside Square One Mall",
  "phone": "(520) 305-0242",
- "hoursNote": "Call for today’s hours.",
  "colors": { "main": "#3a129c", "second": "#b4ff3a" },
  "piece": { "use": "orbit", "hint": "Putt" },
  "home": {
@@ -20,7 +19,7 @@
   "parts": [
    "do",
    ["list", { "head": ["What you get"], "max": 0 }],
-   ["photos", { "head": ["Take a look"], "only": ["sun", "cave", "putters", "bowl"] }],
+   ["photos", { "head": ["Take a look"], "only": ["sun", "cave", "putters"] }],
    ["about", { "head": ["Golfers in space"] }],
    ["hours", { "head": ["Land here"] }],
    ["note", { "line": "Got a birthday coming up?" }]
@@ -42,12 +41,12 @@
   {
    "name": "",
    "items": [
-    { "name": "18 holes", "note": "All of them glow, all of them are indoors." },
-    { "name": "Three rounds", "note": "They come with your admission." },
-    { "name": "Four space walls", "note": "A solar system, a desert planet, a cave and a spaceship." },
+    { "name": "18 glowing holes", "note": "All of them indoors." },
+    { "name": "Three rounds of golf", "note": "They come with your admission." },
+    { "name": "Four painted space walls", "note": "A solar system, a desert planet, a cave and a spaceship." },
     { "name": "Military discount", "note": "For active military. Just ask." },
     { "name": "Wheelchair access", "note": "At the entrance and in the parking lot." },
-    { "name": "Parking", "note": "Free, in the mall lot or the garage." }
+    { "name": "Mall parking", "note": "Free, in the lot or the garage." }
    ]
   }
  ],
@@ -56,8 +55,7 @@
   { "file": "sun", "alt": "A painted solar system glowing over the course" },
   { "file": "desert", "alt": "An astronaut swinging a golf club, painted on a glowing wall", "focus": "100% 60%" },
   { "file": "cave", "alt": "A yellow slot machine hole, a purple car and an astronaut painted on the wall" },
-  { "file": "putters", "alt": "Putters on the rack, next to an orange lane" },
-  { "file": "bowl", "alt": "A giant golf ball full of neon balls on the front desk" }
+  { "file": "putters", "alt": "Putters on the rack, next to an orange lane" }
  ],
  "about": {
   "text": [
@@ -72,6 +70,7 @@
   { "id": "about", "nav": "About", "head": ["Golfers in space"], "parts": [["about", {}]] },
   { "id": "contact", "nav": "Contact", "head": ["Land here"], "parts": [["hours", {}]] }
  ],
+ "ok": { "Free": "free mall parking, on their Google listing" },
  "notes": {
   "beats": [
    "Three rounds: One admission, three trips around all 18 holes. Plenty of time for a rematch.",

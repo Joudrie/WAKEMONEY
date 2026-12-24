@@ -78,7 +78,7 @@
   },
   {
    "id": "book",
-   "nav": "Book",
+   "nav": "Booking",
    "head": ["Pick a day"],
    "parts": [
     ["book", {}],

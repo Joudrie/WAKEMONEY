@@ -34,8 +34,15 @@
  "home": {
   "say": "Waxing and dermaplaning on Lincoln Avenue in Saugus, one on one. Open Sundays.",
   "photo": "wax",
-  "parts": ["do", ["list", { "only": ["Face", "Arms & legs", "Body"] }], "photos", "about", "hours", ["note", { "line": "Ready for smooth skin?" }]]
+  "parts": ["do", ["list", { "only": ["Face", "Arms & legs"], "max": 12 }], ["photos", { "head": ["What we wax"] }], ["about", { "head": ["About Talia"] }], "hours", ["note", { "line": "Ready for smooth skin?" }]]
  },
+ "pages": [
+  { "id": "prices", "nav": "Prices", "head": ["What it costs"], "parts": [["list", {}], ["note", { "line": "Ready for smooth skin?" }]] },
+  { "id": "photos", "nav": "What we wax", "head": ["What we wax"], "parts": [["photos", {}], ["note", { "line": "Ready for smooth skin?" }]] },
+  { "id": "about", "nav": "About", "head": ["About Talia"], "parts": [["about", { "head": [] }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]] }
+ ],
+ "ok": { "40": "a full leg is 40 minutes on the booking page", "90": "a full body is 1 hr 30 min on the booking page", "$200": "gift cards are $50, $75, $100 and $200 on the booking page" },
  "first": "book",
  "second": "call",
  "do": ["first-time", "wax-wednesdays", "packages", "gift-cards", "reviews", "directions"],
@@ -51,36 +58,36 @@
   {
    "name": "Face",
    "items": [
-    { "name": "Brows", "note": "Wax, trim and tweeze, 15 minutes", "price": "$25" },
-    { "name": "Upper lip", "note": "5 minutes", "price": "$10" },
-    { "name": "Chin", "note": "10 minutes", "price": "$10" },
-    { "name": "Brows, lip and chin", "note": "20 minutes", "price": "$38" },
-    { "name": "Full face", "note": "30 minutes", "price": "$60" },
-    { "name": "Full face and underarms", "note": "25 minutes", "price": "$75" },
+    { "name": "Brow wax", "note": "Wax, trim and tweeze, 15 minutes", "price": "$25" },
+    { "name": "Upper lip wax", "note": "5 minutes", "price": "$10" },
+    { "name": "Chin wax", "note": "10 minutes", "price": "$10" },
+    { "name": "Brow, lip and chin wax", "note": "20 minutes", "price": "$38" },
+    { "name": "Full face wax", "note": "30 minutes", "price": "$60" },
+    { "name": "Full face and underarm wax", "note": "25 minutes", "price": "$75" },
     { "name": "Dermaplaning", "note": "Peach fuzz, gone. 60 minutes", "price": "$100" }
    ]
   },
   {
    "name": "Arms & legs",
    "items": [
-    { "name": "Underarms", "note": "10 minutes", "price": "$25" },
-    { "name": "Half arm", "note": "15 minutes", "price": "$45" },
-    { "name": "Full arm", "note": "20 minutes", "price": "$55" },
-    { "name": "Half leg", "note": "30 minutes", "price": "$70" },
-    { "name": "Full leg", "note": "40 minutes", "price": "$120" }
+    { "name": "Underarm wax", "note": "10 minutes", "price": "$25" },
+    { "name": "Half arm wax", "note": "15 minutes", "price": "$45" },
+    { "name": "Full arm wax", "note": "20 minutes", "price": "$55" },
+    { "name": "Half leg wax", "note": "30 minutes", "price": "$70" },
+    { "name": "Full leg wax", "note": "40 minutes", "price": "$120" }
    ]
   },
   {
    "name": "Body",
    "note": "Men are welcome for chest and back",
    "items": [
-    { "name": "Shoulders", "note": "15 minutes", "price": "$25" },
-    { "name": "Half back", "note": "15 minutes", "price": "$42" },
-    { "name": "Full back", "note": "20 minutes", "price": "$75" },
-    { "name": "Chest", "note": "15 minutes", "price": "$45" },
-    { "name": "Chest and upper back", "note": "20 minutes", "price": "$78" },
-    { "name": "Stomach", "note": "15 minutes", "price": "$45" },
-    { "name": "Full body", "note": "90 minutes, $50 deposit", "price": "$310" }
+    { "name": "Shoulder wax", "note": "15 minutes", "price": "$25" },
+    { "name": "Half back wax", "note": "15 minutes", "price": "$42" },
+    { "name": "Full back wax", "note": "20 minutes", "price": "$75" },
+    { "name": "Chest wax", "note": "15 minutes", "price": "$45" },
+    { "name": "Chest and upper back wax", "note": "20 minutes", "price": "$78" },
+    { "name": "Stomach wax", "note": "15 minutes", "price": "$45" },
+    { "name": "Full body wax", "note": "90 minutes, $50 deposit", "price": "$310" }
    ]
   },
   {
@@ -94,11 +101,11 @@
   {
    "name": "Bikini & Brazilian",
    "items": [
-    { "name": "Bikini line", "note": "10 minutes", "price": "$50" },
-    { "name": "Bikini full", "note": "Women only, 15 minutes", "price": "$65" },
+    { "name": "Bikini line wax", "note": "10 minutes", "price": "$50" },
+    { "name": "Full bikini wax", "note": "Women only, 15 minutes", "price": "$65" },
     { "name": "Brazilian, first visit", "note": "15 minutes", "price": "$63" },
     { "name": "Brazilian", "note": "20 minutes", "price": "$70" },
-    { "name": "Brazilian and underarms", "note": "20 minutes", "price": "$85" },
+    { "name": "Brazilian and underarm wax", "note": "20 minutes", "price": "$85" },
     { "name": "Brazilian with a mask", "note": "30 minutes", "price": "$88" },
     { "name": "Vajacial", "note": "60 minutes", "price": "$120" }
    ]
@@ -114,13 +121,12 @@
  ],
  "listAsOf": "Hard wax only. The times are about how long you’ll be here.",
  "photos": [
-  { "file": "wax", "alt": "A glossy twist of sky-blue wax on a stick, held up by copper glitter nails" },
   { "file": "face", "alt": "Drawing of a face with the brows, upper lip, chin and sideburns marked" },
-  { "file": "brows", "alt": "Drawings of an eyebrow, lip and chin wax" },
   { "file": "dermaplane", "alt": "Drawing of a dermaplaning treatment" },
   { "file": "underarm", "alt": "Drawing of an underarm wax" },
   { "file": "arm", "alt": "Drawing of a full arm wax" },
-  { "file": "legs", "alt": "Drawing of a leg wax" }
+  { "file": "legs", "alt": "Drawing of a leg wax" },
+  { "file": "wax", "alt": "A glossy twist of sky-blue wax on a stick, held up by copper glitter nails" }
  ],
  "book": {
   "url": "https://barebytal.glossgenius.com/book"

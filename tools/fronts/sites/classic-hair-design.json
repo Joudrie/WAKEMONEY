@@ -24,14 +24,14 @@
   "main": "#2f3340",
   "second": "#8bd6ee"
  },
- "logo": { "file": "sign", "plate": 1 },
  "piece": {
   "use": "curls",
   "hint": "Pop the curlers"
  },
  "home": {
   "say": "Cuts, color, perms and updos on Albion Street in Wakefield.",
-  "photo": "front"
+  "photo": "front",
+  "parts": ["do", ["list", { "head": ["What we do"] }], "photos", "about", "hours", ["note", { "line": "Ready for a change?" }]]
  },
  "first": "book",
  "second": "call",
@@ -56,8 +56,8 @@
   }
  ],
  "photos": [
-  { "file": "front", "alt": "The brick shopfront and sign on Albion Street" },
   { "file": "room", "alt": "Styling chairs in a row on a wood floor" },
+  { "file": "front", "alt": "The brick shopfront and sign on Albion Street", "focus": "0% 0%" },
   { "file": "red", "alt": "Short dark hair with red highlights" }
  ],
  "about": {

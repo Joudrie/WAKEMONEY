@@ -43,7 +43,7 @@
   "before-after": { "label": "Before & after", "icon": "images", "soon": "Photos of your jobs, before and after." },
   "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
-  "book": { "label": "Book a drop-off" }
+  "book": { "label": "Drop it off" }
  },
  "list": [
   {

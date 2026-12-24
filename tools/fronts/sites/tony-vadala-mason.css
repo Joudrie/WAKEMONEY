@@ -1,0 +1,2 @@
+/* classic: the piece fills the red under the name, no empty half */
+@media(max-width:899px){.hero .piece:not(.small){max-height:none;height:360px}}

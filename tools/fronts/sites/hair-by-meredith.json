@@ -4,7 +4,7 @@
  "what": "Hair salon",
  "wants": { "book": 1, "moving": 1, "gallery": 1 },
  "name": "Hair By Meredith",
- "at": "56 General Way, Suite 7",
+ "at": "56 General Way, Suite 7",
  "town": "Reading",
  "state": "MA",
  "zip": "01867",
@@ -24,9 +24,9 @@
   "photo": "copper",
   "parts": [
    "do",
-   ["photos", { "head": ["Hair Meredith did"], "max": 6 }],
+   ["photos", { "head": ["Hair Meredith did"], "max": 6, "only": ["lilac", "black", "icy", "honey", "bob", "ribbons", "plum"] }],
    ["list", { "head": ["What it costs"], "max": 8 }],
-   ["about", { "head": ["Your time in the chair"] }],
+   ["about", { "head": ["Your time in the chair"], "more": "More about Meredith" }],
    ["hours", { "head": ["Two days a week"] }],
    ["note", { "line": "Pick your Thursday or Friday" }]
   ]
@@ -38,6 +38,7 @@
   "book": { "label": "Book online", "short": "Book" },
   "bundles": { "label": "Blowout bundles", "icon": "ticket", "soon": "They buy 3, 5 or 10 blowouts here and use them one by one." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "url": "https://hairbymereditharsenault.glossgenius.com/shop/gift-cards" },
+  "photos": { "label": "Photos" },
   "your-time": { "label": "While you sit", "icon": "heart", "soon": "Wi-Fi, water and snacks, and what else to know before a visit." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
@@ -58,8 +59,8 @@
    { "name": "Root color and cut", "price": "$150+" },
    { "name": "Face frame foil", "price": "$95+" },
    { "name": "Face frame foil and cut", "price": "$160+" },
-   { "name": "Full or partial foil", "note": "The price depends on your hair" },
-   { "name": "Glaze", "note": "The price depends on your hair" }
+   { "name": "Foil highlights, full or partial", "note": "The price depends on your hair" },
+   { "name": "Hair glaze", "note": "The price depends on your hair" }
   ] },
   { "name": "Keratin and extensions", "items": [
    { "name": "Express keratin", "price": "$200+" },
@@ -85,7 +86,7 @@
    "Your time in my chair is yours. Bring a book, an iPad or your work. There’s Wi-Fi, water and snacks, and it’s a private suite.",
    "I’m Meredith, the stylist and the owner. I trained at Toni & Guy Academy."
   ],
-  "photo": "honey"
+  "photo": "platinum"
  },
  "ask": [
   "Are Thursday and Friday still your only days?",

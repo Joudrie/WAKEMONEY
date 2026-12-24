@@ -8,6 +8,7 @@
  },
  "name": "Glow Theory",
  "full": "Glow Theory by Emma Grace",
+ "what": "Skin, lashes and brows",
  "at": "64 Albion St",
  "town": "Wakefield",
  "state": "MA",
@@ -27,13 +28,13 @@
   "main": "#ab4149",
   "second": "#ffdcd4"
  },
- "logo": { "file": "logo", "plate": 1 },
  "piece": {
   "use": "glow",
   "hint": "Wake it up"
  },
  "home": {
-  "say": "Facials, lashes, brows and waxing on Albion Street in Wakefield."
+  "say": "Facials, lashes, brows and waxing on Albion Street in Wakefield.",
+  "parts": ["do", "list", "about", "hours", ["note", { "line": "Ready to glow?" }]]
  },
  "first": "book",
  "second": "call",
@@ -50,34 +51,34 @@
   {
    "name": "Facials",
    "items": [
-    { "name": "Express", "note": "45 minutes", "price": "$80" },
-    { "name": "Anti-aging", "note": "60 minutes", "price": "$100" },
-    { "name": "Calming", "note": "75 minutes", "price": "$140" }
+    { "name": "Express facial", "note": "45 minutes", "price": "$80" },
+    { "name": "Anti-aging facial", "note": "60 minutes", "price": "$100" },
+    { "name": "Calming facial", "note": "75 minutes", "price": "$140" }
    ]
   },
   {
    "name": "Lashes",
    "items": [
-    { "name": "Lift", "note": "45 minutes", "price": "$75" },
-    { "name": "Tint", "note": "30 minutes", "price": "$30" },
-    { "name": "Lift and tint", "note": "60 minutes", "price": "$95" }
+    { "name": "Lash lift", "note": "45 minutes", "price": "$75" },
+    { "name": "Lash tint", "note": "30 minutes", "price": "$30" },
+    { "name": "Lash lift and tint", "note": "60 minutes", "price": "$95" }
    ]
   },
   {
    "name": "Brows",
    "items": [
-    { "name": "Lamination", "note": "45 minutes", "price": "$75" },
-    { "name": "Tint", "note": "30 minutes", "price": "$30" },
-    { "name": "Lamination and tint", "note": "60 minutes", "price": "$95" },
-    { "name": "Wax", "note": "15 minutes", "price": "$15" },
-    { "name": "Wax and tint", "note": "45 minutes", "price": "$45" }
+    { "name": "Brow lamination", "note": "45 minutes", "price": "$75" },
+    { "name": "Brow tint", "note": "30 minutes", "price": "$30" },
+    { "name": "Brow lamination and tint", "note": "60 minutes", "price": "$95" },
+    { "name": "Brow wax", "note": "15 minutes", "price": "$15" },
+    { "name": "Brow wax and tint", "note": "45 minutes", "price": "$45" }
    ]
   },
   {
    "name": "Wax",
    "items": [
-    { "name": "Lip", "note": "15 minutes", "price": "$10" },
-    { "name": "Face", "note": "Brows, lip and chin", "price": "$35" }
+    { "name": "Lip wax", "note": "15 minutes", "price": "$10" },
+    { "name": "Face wax", "note": "Brows, lip and chin", "price": "$35" }
    ]
   }
  ],

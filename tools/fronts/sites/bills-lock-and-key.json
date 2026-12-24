@@ -52,7 +52,7 @@
   ]
  },
  "first": "call",
- "second": "services",
+ "second": "directions",
  "do": ["send-a-photo", "copy-a-key", "just-moved-in", "shops-offices", "high-security", "directions"],
  "actions": {
   "call": { "label": "Locked out? Call", "short": "Call" },
@@ -66,13 +66,13 @@
   {
    "name": "",
    "items": [
-    { "name": "Locked out", "note": "Home or business" },
+    { "name": "Locked out? We open it", "note": "Home or business" },
     { "name": "Keys cut" },
     { "name": "New locks" },
     { "name": "Lock repairs", "note": "Sticky deadbolts too" },
     { "name": "Re-keying", "note": "Old keys stop working" },
-    { "name": "Medeco", "note": "High security locks" },
-    { "name": "Shops & offices", "note": "Up to whole office buildings" },
+    { "name": "Medeco locks", "note": "High security" },
+    { "name": "Locks for shops & offices", "note": "Up to whole office buildings" },
     { "name": "Emergency calls", "note": "Outside regular hours" }
    ]
   }
@@ -80,7 +80,7 @@
  "about": {
   "text": [
    "Bill’s Lock & Key has been cutting keys and fixing locks in Wakefield since 1967, for houses, shops and whole office buildings.",
-   "The shop is at 383R Lowell St, Suite 3. Park in back and look for the blue awning."
+   "The shop is at 383R Lowell St, Suite 3. Park in back and look for the blue awning."
   ]
  },
  "pages": [

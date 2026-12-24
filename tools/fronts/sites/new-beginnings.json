@@ -1,26 +1,52 @@
 {
  "kind": "clinic",
  "style": "clean",
- "wants": { "book": 1, "moving": 1 },
- "name": "New Beginnings",
- "full": "New Beginnings Laser Tattoo Removal",
- "at": "607 North Ave #17",
+ "wants": {
+  "book": 1,
+  "moving": 0
+ },
+ "name": "First Class Tattoo Removal",
+ "at": "607 North Ave",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
  "what": "Laser tattoo removal",
- "phone": "(857) 445-3203",
- "colors": { "main": "#1b1a44", "second": "#d59a6f" },
- "piece": { "use": "ink", "hint": "Tap the ink", "on": 0 },
+ "phone": "(339) 999-1200",
+ "hours": {
+  "mon": ["9:30-18:00"],
+  "tue": ["9:30-18:00"],
+  "wed": ["9:30-18:00"],
+  "thu": ["9:30-18:00"],
+  "fri": ["9:30-18:00"],
+  "sat": ["10:00-17:00"],
+  "sun": []
+ },
+ "colors": {
+  "main": "#1b1a44",
+  "second": "#d59a6f"
+ },
+ "motif": "waves",
  "home": {
   "say": "Changed your mind about a tattoo? We take it off with a laser, on North Avenue in Wakefield.",
   "photo": "laser",
   "parts": [
    "do",
-   ["list", { "head": ["How it works"], "index": 0 }],
-   ["about", { "head": ["About us"], "max": 1 }],
-   ["hours", { "head": ["Find us"] }],
-   ["note", { "line": "Ready to let it go?" }]
+   [
+    "list",
+    { "head": ["How it works"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About us"], "max": 1 }
+   ],
+   [
+    "hours",
+    { "head": ["Find us"] }
+   ],
+   [
+    "note",
+    { "line": "Ready to let it go?" }
+   ]
   ]
  },
  "first": "book",
@@ -28,11 +54,7 @@
  "do": ["send-a-photo", "prices", "before-after", "does-it-hurt", "reviews", "directions"],
  "actions": {
   "book": { "label": "Book a visit", "short": "Book" },
-  "send-a-photo": {
-   "label": "Send a photo",
-   "icon": "camera",
-   "soon": "They send a picture of the tattoo and you say what it’ll take."
-  },
+  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They send a picture of the tattoo and you say what it’ll take." },
   "prices": { "label": "Prices", "icon": "tag", "soon": "By size, so nobody has to ask." },
   "before-after": { "label": "Before & after", "icon": "images", "soon": "Tattoos going, going, gone." },
   "does-it-hurt": { "label": "Does it hurt?", "icon": "circle-help", "soon": "The questions everybody asks, answered." },
@@ -43,7 +65,7 @@
    "name": "",
    "items": [
     { "name": "The laser breaks up the ink", "note": "Into bits small enough for your body to clear", "guess": 1 },
-    { "name": "It fades", "note": "Lighter and lighter, over a number of visits", "guess": 1 },
+    { "name": "The tattoo fades", "note": "Lighter and lighter, over a number of visits", "guess": 1 },
     { "name": "Room for something new", "note": "Some people want it gone. Some want the space for a better one.", "guess": 1 }
    ]
   }
@@ -51,35 +73,25 @@
  "photos": [
   { "file": "laser", "alt": "Gloved hands holding a laser over a tattoo" }
  ],
- "book": { "ask": "What is it about?", "what": ["First look", "Laser visit", "Just a question"] },
+ "book": {
+  "ask": "What is it about?",
+  "what": ["First look", "Laser visit", "Just a question"]
+ },
  "about": {
   "text": [
-   "We take off tattoos with a laser, at 607 North Ave, #17, in Wakefield.",
+   "We take off tattoos with a laser, at 607 North Ave in Wakefield.",
    "How many visits it takes depends on the size, the colors and how deep the ink is. Call and tell us about yours."
   ]
  },
  "pages": [
-  {
-   "id": "services",
-   "nav": "How it works",
-   "head": ["How it works"],
-   "parts": [["list", {}], ["note", { "line": "Ready to let it go?" }]]
-  },
-  {
-   "id": "about",
-   "nav": "About",
-   "head": ["About us"],
-   "parts": [["about", {}], ["note", { "line": "Ready to let it go?" }]]
-  },
-  {
-   "id": "book",
-   "nav": "Book",
-   "head": ["Book a visit"],
-   "parts": [["book", {}], ["hours", { "head": ["Find us"] }]]
-  },
+  { "id": "services", "nav": "How it works", "head": ["How it works"], "parts": [["list", {}], ["note", {"line": "Ready to let it go?"}]] },
+  { "id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {}], ["note", {"line": "Ready to let it go?"}]] },
+  { "id": "book", "nav": "Book", "head": ["Book a visit"], "parts": [["book", {}], ["hours", {"head": ["Find us"]}]] },
   { "id": "contact", "nav": "Contact", "head": ["Find us"], "parts": [["hours", {}]] }
  ],
  "notes": {
+  "was": "formerly New Beginnings",
+  "from": "Name, address, phone and hours: their Fresha page, read Dec 24, 2026. It lists no prices and no booking link, only call to book.",
   "beats": [
    "It breaks up the ink: The laser turns it into bits small enough for your body to clear.",
    "It fades: Lighter and lighter, over a number of visits.",

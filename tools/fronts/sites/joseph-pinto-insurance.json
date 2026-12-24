@@ -35,20 +35,20 @@
   "meet-the-team": { "label": "Meet the team", "icon": "users", "soon": "A photo and a few words about each person will go here." }
  },
  "list": [
-  { "name": "Insurance for", "items": [{ "name": "Your car" }, { "name": "Your home" }, { "name": "Your business" }] },
+  { "name": "Insurance", "items": [{ "name": "Car insurance" }, { "name": "Home insurance" }, { "name": "Business insurance" }] },
   {
    "name": "Have this ready for a quote",
    "items": [
-    { "name": "Your policy now", "note": "So you can compare the two side by side", "guess": 1 },
-    { "name": "The car", "note": "Year, model and the VIN on the dash", "guess": 1 },
-    { "name": "The drivers", "note": "License numbers for everyone in the house", "guess": 1 },
-    { "name": "The house", "note": "The address, and how old the roof is", "guess": 1 }
+    { "name": "Your current policy", "note": "So you can compare the two side by side", "guess": 1 },
+    { "name": "Your car’s details", "note": "Year, model and the VIN on the dash", "guess": 1 },
+    { "name": "Everyone’s license numbers", "note": "For all the drivers in the house", "guess": 1 },
+    { "name": "Your home’s details", "note": "The address, and how old the roof is", "guess": 1 }
    ]
   }
  ],
  "about": {
   "text": [
-   "An insurance agency at 7 Lincoln St, Suite 204, just off Main Street in Wakefield.",
+   "An insurance agency at 7 Lincoln St, Suite 204, just off Main Street in Wakefield.",
    "Have your policy handy when you ask for a quote. That way you can compare the two side by side."
   ]
  },

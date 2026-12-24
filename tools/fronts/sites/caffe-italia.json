@@ -26,7 +26,7 @@
   "main": "#a3151d",
   "second": "#17653a"
  },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": {
   "use": "pasta",
   "hint": "Twirl it"

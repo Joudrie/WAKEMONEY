@@ -12,14 +12,13 @@
  "state": "MA",
  "zip": "02180",
  "phone": "(781) 438-5065",
- "hoursNote": "Call for showroom hours.",
  "notice": { "say": "We moved to 440 Main Street in Stoneham. Great discounts on existing displays." },
  "social": { "facebook": "https://www.facebook.com/people/Adams-Kitchens-Inc/100057628232850/" },
  "colors": {
   "main": "#8a2f7c",
   "second": "#b2d234"
  },
- "logo": { "file": "logo", "plate": 1 },
+ "logo": { "big": 1, "file": "logo", "plate": 1 },
  "home": {
   "say": "Kitchens, baths and built-ins in Stoneham since 1970. We plan it with you, order it and can build it.",
   "photo": "doors",
@@ -74,19 +73,19 @@
    "name": "Cabinets",
    "photo": "corner",
    "items": [
-    { "name": "Greenfield" },
-    { "name": "Diamond" },
-    { "name": "Siteline" },
-    { "name": "Versiniti" }
+    { "name": "Greenfield cabinets" },
+    { "name": "Diamond cabinets" },
+    { "name": "Siteline cabinets" },
+    { "name": "Versiniti cabinets" }
    ]
   },
   {
    "name": "Countertops",
    "photo": "wood",
    "items": [
-    { "name": "Granite and engineered stone" },
-    { "name": "Solid surface and laminate" },
-    { "name": "Wood, concrete and glass" }
+    { "name": "Granite and engineered stone counters" },
+    { "name": "Solid surface and laminate counters" },
+    { "name": "Wood, concrete and glass counters" }
    ]
   }
  ],
@@ -113,5 +112,12 @@
   ],
   "photo": "library"
  },
+ "pages": [
+  { "id": "photos", "nav": "Photos", "head": ["Kitchens and baths"], "parts": [["photos", {}], ["note", { "line": "Ready when you are" }]] },
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Ready when you are" }]] },
+  { "id": "quote", "nav": 0, "head": ["Plan your kitchen"], "say": "A few words and a photo or two is plenty.", "parts": [["quote", {}]] },
+  { "id": "about", "nav": "About", "head": ["In Stoneham", "since 1970"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Come see", "the doors"], "parts": [["hours", {}]] }
+ ],
  "quote": { "ask": ["Kitchen, bath or built-ins?", "What town are you in?", "When would you like it done?"], "photos": 1 }
 }

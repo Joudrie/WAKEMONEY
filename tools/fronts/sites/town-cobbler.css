@@ -1,2 +1,2 @@
-/* it says to call for the hours, and the number is right under it */
-.no-hours .row{display:none}
+/* the small boot goes to the left, off the words on the window */
+.hero .piece.piece.piece.small{right:auto;left:20px}

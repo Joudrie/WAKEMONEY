@@ -7,6 +7,7 @@
   "moving": 1
  },
  "name": "Angela’s Beauty Lounge",
+ "what": "Lashes and facials",
  "at": "64 Albion St",
  "town": "Wakefield",
  "state": "MA",
@@ -32,8 +33,10 @@
  },
  "home": {
   "say": "Lashes, brows and facials on Albion Street in Wakefield.",
-  "photo": "full"
+  "photo": "full",
+  "parts": ["do", "list", "photos", "about", "hours", ["note", { "line": "Pick your look" }]]
  },
+ "ok": { "65": "the lash lift is down as 65 minutes in our facts, art.mjs" },
  "first": "book",
  "second": "call",
  "do": ["which-lash-set", "photos", "meet-the-team", "gift-cards", "reviews", "directions"],
@@ -49,10 +52,10 @@
    "name": "Lash sets",
    "cols": ["Angela", "Julia"],
    "items": [
-    { "name": "Classic", "price": ["$165", "$150"] },
-    { "name": "Hybrid", "price": ["$175", "$170"] },
-    { "name": "Volume", "price": ["$220", "$180"] },
-    { "name": "Mega volume", "price": ["$300", "$250"] }
+    { "name": "Classic lash set", "price": ["$165", "$150"] },
+    { "name": "Hybrid lash set", "price": ["$175", "$170"] },
+    { "name": "Volume lash set", "price": ["$220", "$180"] },
+    { "name": "Mega volume lash set", "price": ["$300", "$250"] }
    ]
   },
   {
@@ -60,9 +63,9 @@
    "note": "Julia’s are for two weeks. Three weeks is $10 more.",
    "cols": ["Angela", "Julia"],
    "items": [
-    { "name": "Classic", "price": ["$70", "$60"] },
-    { "name": "Hybrid", "price": ["$75", "$70"] },
-    { "name": "Volume", "price": ["$85", "$80"] }
+    { "name": "Classic lash fill", "price": ["$70", "$60"] },
+    { "name": "Hybrid lash fill", "price": ["$75", "$70"] },
+    { "name": "Volume lash fill", "price": ["$85", "$80"] }
    ]
   },
   {
@@ -79,12 +82,12 @@
   {
    "name": "Facials",
    "items": [
-    { "name": "Signature", "note": "60 minutes", "price": "$90" },
-    { "name": "Dermaplane", "note": "60 minutes", "price": "$100" },
-    { "name": "Deep pore", "note": "60 minutes", "price": "$120" },
-    { "name": "Collagen mask", "note": "75 minutes", "price": "$120" },
-    { "name": "Relaxation", "note": "75 minutes", "price": "$160" },
-    { "name": "Dermaplane and OxyTrio", "note": "60 minutes", "price": "$200" }
+    { "name": "Signature facial", "note": "60 minutes", "price": "$90" },
+    { "name": "Dermaplane facial", "note": "60 minutes", "price": "$100" },
+    { "name": "Deep pore facial", "note": "60 minutes", "price": "$120" },
+    { "name": "Collagen mask facial", "note": "75 minutes", "price": "$120" },
+    { "name": "Relaxation facial", "note": "75 minutes", "price": "$160" },
+    { "name": "Dermaplane and OxyTrio facial", "note": "60 minutes", "price": "$200" }
    ]
   },
   {

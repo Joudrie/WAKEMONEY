@@ -18,7 +18,6 @@
   "main": "#a30d12",
   "second": "#9fd3e6"
  },
- "logo": { "file": "logo", "plate": 1 },
  "piece": {
   "use": "dial",
   "what": "A round thermostat that turns the heat up",
@@ -61,7 +60,7 @@
    "items": [
     { "name": "Boiler and furnace replacement", "note": "Weil-McLain, Burnham, Buderus, Viessmann and Lochinvar" },
     { "name": "Heating repair and yearly service" },
-    { "name": "Whole new systems" },
+    { "name": "Whole new heating systems" },
     { "name": "Steam to radiant heat" },
     { "name": "Heating controls" }
    ]
@@ -83,7 +82,7 @@
   {
    "name": "Condos, apartments and offices",
    "items": [
-    { "name": "Boilers and water heaters" },
+    { "name": "Boilers and water heaters for buildings" },
     { "name": "Backflow devices" },
     { "name": "Sewer and gas lines" },
     { "name": "Sump pumps" }

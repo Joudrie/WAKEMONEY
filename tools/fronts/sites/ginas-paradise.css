@@ -1,0 +1,5 @@
+/* a round logo gets small in the sign, so it may be taller */
+@media(max-width:899px){[data-style=warm] h1.lh .lh-box{--mh:158px}}
+@media(min-width:900px){[data-style=warm] h1.lh .lh-box{--mh:150px}}
+/* one phone button at the top, not two */
+.top .t-call~.ring-us{display:none}

@@ -1,0 +1,2 @@
+/* the button next to the moving piece doesn’t cover the wrist */
+@media(max-width:899px){.hero .spin{inset:0 76px 0 0}}

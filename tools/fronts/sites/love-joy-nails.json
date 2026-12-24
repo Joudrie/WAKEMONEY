@@ -6,7 +6,8 @@
   "book": 1,
   "moving": 1
  },
- "name": "Love Joy Nails",
+ "name": "Love\u00a0Joy Nails",
+ "full": "Love Joy Nails",
  "at": "410 Lincoln Ave",
  "town": "Saugus",
  "state": "MA",
@@ -31,12 +32,20 @@
  },
  "home": {
   "say": "Nails, waxing and eyelash extensions on Lincoln Avenue in Saugus. Walk in or call.",
-  "photo": "fan"
+  "photo": "fan",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["About the shop"] }],
+   ["hours", { "head": ["Come by"], "photo": "bows" }],
+   ["note", { "line": "Time for a new set?" }]
+  ]
  },
  "first": "directions",
  "second": "call",
  "do": ["new-colors", "photos", "book", "lashes-waxing", "gift-cards", "reviews"],
  "actions": {
+  "prices": { "label": "Services" },
   "directions": { "label": "Just walk in", "short": "Directions" },
   "new-colors": { "label": "New colors", "icon": "palette", "soon": "A new collection comes in, you post it here, and everybody sees it." },
   "lashes-waxing": { "label": "Lashes & waxing", "icon": "eye", "soon": "What you do, how long it takes and how to get ready." },
@@ -49,8 +58,8 @@
    "name": "",
    "items": [
     { "name": "Gel polish", "note": "This one is Sangria", "photo": "sangria" },
-    { "name": "Dipping powder", "note": "The Lady in Red colors", "photo": "reds" },
-    { "name": "Hybrid gel", "note": "The Ballerina Collection", "photo": "ballerina" },
+    { "name": "Dipping powder nails", "note": "The Lady in Red colors", "photo": "reds" },
+    { "name": "Hybrid gel nails", "note": "The Ballerina Collection" },
     { "name": "Nail art", "note": "Bows, snowflakes, sparkle", "photo": "bows" },
     { "name": "Manicures" },
     { "name": "Pedicures" },
@@ -59,23 +68,30 @@
    ]
   }
  ],
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": ["list", ["note", { "line": "Time for a new set?" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["Nails we’ve done"], "parts": [["photos", {}], ["note", { "line": "Time for a new set?" }]] },
+  { "id": "book", "nav": "Book", "head": ["Pick a time"], "parts": ["book", "hours"] },
+  { "id": "about", "nav": "About", "head": ["About the shop"], "parts": ["about"] },
+  { "id": "contact", "nav": "Contact", "head": ["Get in touch"], "parts": ["hours"] }
+ ],
  "photos": [
   { "file": "fan", "alt": "A fan of red color sticks with the Love Joy Nails card on a white blanket" },
   { "file": "snow", "alt": "Bright blue nails with white snowflakes, and the Love Joy Nails card" },
-  { "file": "bows", "alt": "Red nails with white bows, silver glitter and stars" },
   { "file": "teal", "alt": "Long teal and white nails next to a bottle of polish" },
+  { "file": "bows", "alt": "Red nails with white bows, silver glitter and stars" },
   { "file": "lines", "alt": "Nude nails with thin black lines" },
   { "file": "sangria", "alt": "Long dark wine nails next to a bottle of Sangria gel polish" },
   { "file": "reds", "alt": "Color sticks from bright red to deep burgundy" },
-  { "file": "ballerina", "alt": "The Ballerina Collection, 24 pinks, nudes and purples" },
   { "file": "fall", "alt": "Color sticks in fall colors: brown, wine, orange and green" }
  ],
+ "book": { "what": ["Manicure", "Pedicure", "Gel polish", "Dipping powder", "Nail art", "Waxing", "Eyelash extensions"] },
  "about": {
   "text": [
    "Love Joy Nails is on Lincoln Avenue in Saugus. Call ahead for a time, or just walk in, Monday to Saturday.",
-   "The LADY IN RED colors come in gel polish and dipping powder, and the Ballerina Collection is a hybrid gel in soft pinks. Ask to see the color sticks."
+   "The Lady in Red colors come in gel polish and dipping powder, and the Ballerina Collection is a hybrid gel in soft pinks. Ask to see the color sticks."
   ],
-  "photo": "lines"
+  "photo": "teal"
  },
  "notes": {
   "beats": [
@@ -83,6 +99,6 @@
    "Nail art: Bows, snowflakes, sparkle. Bring a picture.",
    "Walk right in: Monday to Saturday, 9 to 7. Or call ahead."
   ],
-  "src": "The logo is redrawn from your business card and the photos are ones the salon posted on Yelp, just to show you how it could look."
+  "src": "The photos are ones the salon posted on Yelp, just to show you how it could look."
  }
 }

@@ -87,20 +87,20 @@
    ]
   },
   {
-   "name": "Rates for 2027 to 2028",
-   "note": "Each month, over 10 payments. A second child is 5% off the school session.",
+   "name": "Rates",
+   "note": "For 2027 to 2028. Each month, over 10 payments. A second child is 5% off the school session.",
    "cols": ["To noon", "To 1:00"],
    "items": [
-    { "name": "2 mornings a week", "prices": ["$366", "$461"] },
-    { "name": "3 mornings a week", "prices": ["$526", "$655"] },
-    { "name": "4 mornings a week", "prices": ["$680", "$825"] },
-    { "name": "5 mornings a week", "prices": ["$822", "$970"] },
-    { "name": "Drop in for one day", "prices": ["$45", "$57"] }
+    { "name": "2 mornings a week", "price": ["$366", "$461"] },
+    { "name": "3 mornings a week", "price": ["$526", "$655"] },
+    { "name": "4 mornings a week", "price": ["$680", "$825"] },
+    { "name": "5 mornings a week", "price": ["$822", "$970"] },
+    { "name": "Drop in for one day", "price": ["$45", "$57"] }
    ]
   }
  ],
  "photos": [
-  { "file": "sign", "alt": "The Purpose School sign on the lawn, with two smiling faces on it" },
+  { "file": "sign", "alt": "The Purpose School sign on the lawn, with two smiling faces on it", "focus": "50% 88%" },
   { "file": "blue", "alt": "A sky blue room with a low table, bright chairs and jars of paint" },
   { "file": "sun", "alt": "A big room with long tables and a paper sun on the wall" },
   { "file": "yard", "alt": "Three wooden play kitchens on the grass in the school’s yard" },
@@ -126,8 +126,9 @@
   ["What does the waitlist cost?", "Nothing."],
   ["Who brings lunch?", "You do. Parents send the snack and the lunch."]
  ],
+ "ok": { "2.9": "room ages, their classrooms page", "3.1": "room ages, their classrooms page", "3.6": "room ages, their classrooms page", "4.1": "room ages, their classrooms page", "16": "children in the Rainbow Room, their classrooms page", "24": "children in the Sunroom, their classrooms page" },
  "pages": [
-  { "id": "prices", "nav": "Rooms and rates", "head": ["Rooms and rates"], "say": "Two to five mornings a week.", "parts": [["list", {}], ["note", { "line": "Come see the rooms" }]] },
+  { "id": "prices", "nav": "Rates", "head": ["Rooms and rates"], "say": "Two to five mornings a week.", "parts": [["list", {}], ["note", { "line": "Come see the rooms" }]] },
   { "id": "photos", "nav": "Photos", "head": ["The rooms and the yard"], "parts": [["photos", {}], ["note", { "line": "Come see the rooms" }]] },
   { "id": "docs", "nav": "Forms", "head": ["Signing up"], "say": "Print the form and fill it out.", "parts": [["docs", {}], ["faq", { "head": ["What parents ask"] }]] },
   { "id": "about", "nav": "About", "head": ["A morning here"], "parts": [["about", {}]] },

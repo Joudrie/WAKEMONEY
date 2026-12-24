@@ -41,7 +41,7 @@
    "icon": "bell",
    "soon": "They get a text before it runs out, and come back to you."
   },
-  "early-drop-off": { "label": "Early drop-off", "icon": "key", "soon": "Where to park and where the key goes." },
+  "early-drop-off": { "label": "Drop off early", "icon": "key", "soon": "Where to park and where the key goes." },
   "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
   "quote": { "label": "Get a quote" }
@@ -65,7 +65,7 @@
    "Newcombs Auto Repair is at the corner of Broadway and Foundry Street in Wakefield. The shop does brakes, tune-ups, exhaust and wheel alignment, on foreign and domestic cars.",
    "Coming in for a state inspection? Call before you come, and bring cash for that one."
   ],
-  "photo": "sign"
+  "photo": "board"
  },
  "pages": [
   {
@@ -76,7 +76,7 @@
   },
   {
    "id": "quote",
-   "nav": "Price",
+   "nav": "Quote",
    "head": ["What’s it doing?"],
    "say": "Tell us the car and what’s wrong, and we’ll call you back.",
    "parts": ["quote"]

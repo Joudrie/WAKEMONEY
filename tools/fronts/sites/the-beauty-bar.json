@@ -5,7 +5,7 @@
  "what": "Skin care",
  "wants": { "book": 1, "moving": 1, "gallery": 1 },
  "name": "The Beauty Bar",
- "at": "22 Woburn Street, Suite 23",
+ "at": "22 Woburn Street, Suite 23",
  "town": "Reading",
  "state": "MA",
  "zip": "01867",
@@ -14,7 +14,7 @@
  "social": { "facebook": "https://www.facebook.com/thebeautybar.kml", "instagram": "https://www.instagram.com/tbbesthetics" },
  "hours": { "mon": ["10:00-14:00"], "tue": ["10:00-20:00"], "wed": ["10:00-18:00"], "thu": ["10:00-20:00"], "fri": [], "sat": ["9:00-13:00"], "sun": [] },
  "colors": { "main": "#2c443b", "second": "#e7dfc6" },
- "logo": { "file": "logo", "plate": 1 },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": {
   "use": "glow",
   "hint": "Wake it up",
@@ -23,7 +23,15 @@
  },
  "home": {
   "say": "Facials, brows, lashes, waxing and spray tans in Reading, in a quiet green room, by appointment.",
-  "photo": "room"
+  "photo": "room",
+  "parts": [
+   "do",
+   ["list", { "head": ["What it costs"], "max": 9 }],
+   ["about", { "head": ["Meet Katie"] }],
+   ["hours", { "head": ["Come see us"], "photo": "light" }],
+   ["faq", { "head": ["Your first visit"] }],
+   ["note", { "line": "Time to lie down" }]
+  ]
  },
  "first": "book",
  "second": "call",
@@ -37,37 +45,37 @@
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
  "list": [
-  { "name": "Facials", "items": [
+  { "name": "Facials", "photo": "towel", "items": [
    { "name": "Signature Custom facial", "note": "60, 75 or 90 minutes", "price": "$165+" },
-   { "name": "The Glass Effect", "note": "Korean skin care, 75 minutes", "price": "$175" },
-   { "name": "Lift & Sculpt V-Tox", "note": "75 minutes", "price": "$195" },
+   { "name": "The Glass Effect facial", "note": "Korean skin care, 75 minutes", "price": "$175" },
+   { "name": "Lift & Sculpt V-Tox facial", "note": "75 minutes", "price": "$195" },
    { "name": "Facial massage", "price": "$125" },
    { "name": "Teen facial", "price": "$100" },
-   { "name": "Dermaplane only", "price": "$75" }
+   { "name": "Dermaplaning on its own", "price": "$75" }
   ] },
-  { "name": "Brows and lashes", "items": [
+  { "name": "Brows and lashes", "photo": "brow", "items": [
    { "name": "Brow wax and shaping", "price": "$25+" },
    { "name": "Brow wax with hybrid stain", "price": "$50" },
    { "name": "Brow lamination", "price": "$75+" },
    { "name": "Lash lift and tint", "price": "$80+" },
    { "name": "Lash tint", "price": "$30" }
   ] },
-  { "name": "Peels and microneedling", "items": [
+  { "name": "Peels and microneedling", "photo": "light", "items": [
    { "name": "Microneedling", "price": "$250+" },
    { "name": "TCA peel", "price": "$200" },
    { "name": "KrX chemical peel", "price": "$150" }
   ] },
-  { "name": "Waxing", "items": [
-   { "name": "Lip", "price": "$10" },
-   { "name": "Chin", "price": "$10" },
-   { "name": "Brow, lip and chin", "price": "$40" },
-   { "name": "Full face", "price": "$50" },
-   { "name": "Underarm", "price": "$25" },
-   { "name": "Arms", "price": "$40+" },
-   { "name": "Bikini", "price": "$30" },
-   { "name": "Brazilian", "note": "$65 when you’re back within 6 weeks", "price": "$75" }
+  { "name": "Waxing", "photo": "ferns", "items": [
+   { "name": "Lip wax", "price": "$10" },
+   { "name": "Chin wax", "price": "$10" },
+   { "name": "Brow, lip and chin wax", "price": "$40" },
+   { "name": "Full face wax", "price": "$50" },
+   { "name": "Underarm wax", "price": "$25" },
+   { "name": "Arm wax", "price": "$40+" },
+   { "name": "Bikini wax", "price": "$30" },
+   { "name": "Brazilian wax", "note": "$65 when you’re back within 6 weeks", "price": "$75" }
   ] },
-  { "name": "Tans, makeup and parties", "items": [
+  { "name": "Tans, makeup and parties", "photo": "party", "items": [
    { "name": "Rapid spray tan", "note": "Rinse it off after 1 to 2 hours", "price": "$35+" },
    { "name": "Traditional spray tan", "price": "$30+" },
    { "name": "Makeup", "note": "90 minutes", "price": "$175" },
@@ -88,9 +96,9 @@
  "about": {
   "text": [
    "The Beauty Bar is Katie’s. Katie has been a licensed esthetician since 2018 and opened this studio in 2020.",
-   "Katie works with Glymed+, Circadia, Skin Script and Korean skin care, and has more than 12 certifications."
+   "Katie works with Glymed+, Circadia, Skin Script and Korean skin care, and has more than 12 certifications. There are spa parties and spray tan parties too."
   ],
-  "photo": "ferns"
+  "photo": "party"
  },
  "faq": [
   ["Do you take walk-ins?", "No, it’s by appointment only. There’s a waitlist when it’s full."],
@@ -102,6 +110,6 @@
   "Could you take a photo of your neon sign, with the lights on?",
   "Which facial should a new client book first?"
  ],
- "ok": { "2018": "their own About page", "2020": "their own About page" },
+ "ok": { "60": "minutes, on their booking page", "75": "minutes, on their booking page", "90": "minutes, on their booking page", "65": "the Brazilian within 6 weeks, on their booking page", "2018": "their own About page", "2020": "their own About page" },
  "notes": { "src": "" }
 }

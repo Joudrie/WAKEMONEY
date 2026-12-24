@@ -20,7 +20,6 @@
   "fri": ["10:00-19:00"],
   "sat": ["10:00-19:00"]
  },
- "hoursNote": "On Sunday we open at 10. Call for the closing time.",
  "colors": {
   "main": "#14100c",
   "second": "#ffc233"
@@ -49,7 +48,7 @@
    "name": "",
    "items": [
     { "name": "Haircuts", "note": "Skin fades, tapers, textured crops" },
-    { "name": "Styling" },
+    { "name": "Hair styling" },
     { "name": "Beard trim", "note": "Shaped up and lined" },
     { "name": "Head shave" },
     { "name": "Hot towel shave" }
@@ -57,9 +56,10 @@
   }
  ],
  "photos": [
-  { "file": "front", "alt": "The white Felinos storefront with a barber pole on each side" },
+  { "file": "front", "alt": "The white Felinos storefront with a barber pole on each side", "focus": "50% 0%" },
   { "file": "window", "alt": "The lion painting in the shop window, and the open sign on the sidewalk" }
  ],
+ "book": { "what": ["Haircut", "Beard trim", "Head shave", "Hot towel shave"] },
  "about": {
   "text": [
    "Felinos is a walk-in barbershop on Main Street, open seven days a week. Look for the lion in the window.",
@@ -73,6 +73,6 @@
    "The beard: Shaped up and lined, or shaved off with a hot towel.",
    "10 seconds: Stop the clock at exactly 10 at the shop and your cut is free. Ask us for the rules."
   ],
-  "src": "The logo and photos came from your own pages online, just to show you how it could look."
+  "src": "The photos came from your own pages online, just to show you how it could look."
  }
 }

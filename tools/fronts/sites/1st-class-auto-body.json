@@ -19,7 +19,7 @@
   "sun": []
  },
  "colors": { "main": "#de0f18", "second": "#ffd21f" },
- "logo": { "file": "logo", "plate": 1 },
+ "logo": { "file": "logo", "plate": 1, "big": 1 },
  "piece": { "use": "boxed", "hint": "Shake the box" },
  "home": {
   "say": "Collision repair on Broadway in Wakefield. Can’t get here? We bring you a rental and take your car.",
@@ -70,8 +70,7 @@
   "text": [
    "1st Class is an auto body shop at 71 Broadway in Wakefield. We fix collision damage, put in new windshields and do mechanical work too.",
    "If you can’t get here, we bring you a rental car from our own fleet, take yours, and bring it back fixed."
-  ],
-  "photo": "logo"
+  ]
  },
  "pages": [
   {

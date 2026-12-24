@@ -48,19 +48,19 @@
    "name": "The Shnurble",
    "note": "Carl’s own. A Pearl hot dog and two pieces of chourico on sweet cabbage, with mayo and special sauce.",
    "items": [
-    { "name": "Mini", "price": "$8" },
-    { "name": "Regular", "price": "$11" },
-    { "name": "Jumbo", "price": "$12" },
-    { "name": "Super", "price": "$13" }
+    { "name": "Mini Shnurble", "price": "$8" },
+    { "name": "Regular Shnurble", "price": "$11" },
+    { "name": "Jumbo Shnurble", "price": "$12" },
+    { "name": "Super Shnurble", "price": "$13" }
    ]
   },
   {
    "name": "Hot dogs",
    "note": "Pearl, all beef, natural casing.",
    "items": [
-    { "name": "Regular", "price": "$5" },
-    { "name": "Jumbo", "price": "$8" },
-    { "name": "Monster", "price": "$12" }
+    { "name": "Regular hot dog", "price": "$5" },
+    { "name": "Jumbo hot dog", "price": "$8" },
+    { "name": "Monster hot dog", "price": "$12" }
    ]
   },
   {
@@ -76,7 +76,7 @@
    "name": "Sausages",
    "note": "Peppers and onions are $1 more.",
    "items": [
-    { "name": "Take your pick", "note": "Sweet, hot, Chinese, sweet basil, garlic and cheese, broccoli and cheese, spicy chicken and gorgonzola", "price": "$12" }
+    { "name": "Any sausage", "note": "Sweet, hot, Chinese, sweet basil, garlic and cheese, broccoli and cheese, spicy chicken and gorgonzola", "price": "$12" }
    ]
   },
   {

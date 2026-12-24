@@ -1,2 +1,4 @@
-/* no opening time known: the sign in the window says what we do know */
-.hang small{font-size:0}.hang small::after{content:"Weekdays until 6";font-size:1rem}
+/* no exact hours known: only the words, without "Visits" in front */
+[data-days=visits] th{display:none}[data-days=visits] td{text-align:inherit}
+/* the sign in the window says what we do know */
+.hang small{display:none!important}.hang .card::after{content:"Weekdays to 6";font-size:1rem;white-space:nowrap}

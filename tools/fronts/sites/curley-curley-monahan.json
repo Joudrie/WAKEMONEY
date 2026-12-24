@@ -74,6 +74,12 @@
    "Not sure which one is yours? Call and tell us what’s going on."
   ]
  },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we handle"], "parts": [["list", {}], ["note", {"line": "Not sure if you need a lawyer? Call and ask", "act": "call"}]] },
+  { "id": "about", "nav": "About", "head": ["About the office"], "parts": [["about", {"head": []}]] },
+  { "id": "book", "nav": "Book", "head": ["Ask for a meeting"], "parts": [["book", {}], ["hours", {"head": ["The office"]}]] },
+  { "id": "contact", "nav": "Contact", "head": ["The office"], "say": "Please don’t send private details until we’ve talked. Writing to us doesn’t make us your lawyer.", "parts": [["hours", {}]] }
+ ],
  "notes": {
   "beats": [
    "New address: Buying a house, selling one, or stuck on a deed. We do real estate.",

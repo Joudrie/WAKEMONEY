@@ -56,8 +56,8 @@
   {
    "name": "",
    "items": [
-    { "name": "Homes", "note": "Down the street or across the country", "guess": 1 },
-    { "name": "Offices", "note": "Desks, files and all the chairs", "guess": 1 },
+    { "name": "Moving a home", "note": "Down the street or across the country", "guess": 1 },
+    { "name": "Moving an office", "note": "Desks, files and all the chairs", "guess": 1 },
     { "name": "Packing", "note": "You do it, or we do", "guess": 1 },
     { "name": "Storage", "note": "Heated, indoors, short or long term", "guess": 1 }
    ]

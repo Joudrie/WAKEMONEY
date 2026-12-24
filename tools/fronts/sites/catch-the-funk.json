@@ -114,5 +114,19 @@
    "The big show: There’s a recital, so bring the grandparents."
   ],
   "src": "The recital art came from your own pages online, just to show you how it could look."
+ },
+ "styles": {
+  "bold": {
+   "home": {
+    "parts": [
+     "do",
+     ["list", { "head": ["The classes"], "index": 0, "max": 0 }],
+     ["about", { "head": ["20 years", "of dance"] }],
+     ["faq", { "head": ["Your first class"] }],
+     ["hours", { "head": ["Find us"] }],
+     ["note", { "line": "Come try a class" }]
+    ]
+   }
+  }
  }
 }

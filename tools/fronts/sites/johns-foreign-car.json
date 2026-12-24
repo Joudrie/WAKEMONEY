@@ -70,7 +70,7 @@
   },
   {
    "id": "quote",
-   "nav": "Price",
+   "nav": "Quote",
    "head": ["What’s it doing?"],
    "say": "Tell us the car and what’s wrong, and we’ll call you back.",
    "parts": ["quote"]

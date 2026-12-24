@@ -1,0 +1,2 @@
+/* on the smallest phones the two buttons under the address were 4 px wider than the screen */
+@media(max-width:360px){.v-find .row{flex-wrap:wrap}.v-tel .tel{font-size:1.75rem}}

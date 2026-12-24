@@ -24,7 +24,7 @@
   "main": "#2f1b5e",
   "second": "#ffd936"
  },
- "logo": { "file": "logo", "plate": 1 },
+ "logo": { "big": 1, "file": "logo", "plate": 1 },
  "piece": {
   "use": "flutter",
   "hint": "Make it flap"
@@ -55,6 +55,7 @@
    ]
   }
  ],
+ "book": { "what": ["Manicure", "Gel manicure", "Spa manicure", "Pedicure", "Gel mani & pedi", "Nail art"] },
  "about": {
   "text": [
    "Ten fingers, ten toes, one stop. Come in for your hands, your feet or both, Tuesday to Saturday.",

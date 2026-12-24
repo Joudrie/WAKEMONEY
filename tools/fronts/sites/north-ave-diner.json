@@ -25,7 +25,6 @@
   "main": "#7a0a14",
   "second": "#ffdd7a"
  },
- "logo": { "file": "logo", "plate": 1 },
  "piece": {
   "use": "stack",
   "hint": "Tap to flip"

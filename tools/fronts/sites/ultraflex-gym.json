@@ -11,7 +11,7 @@
  "phone": "(781) 327-6659",
  "text": "(762) 347-9842",
  "colors": { "main": "#0d0d0f", "second": "#e0302c" },
- "logo": { "file": "logo", "plate": 0, "light": 1 },
+ "logo": { "big": 1, "file": "logo", "plate": 0, "light": 1 },
  "piece": {
   "use": "biceps",
   "hint": "Big flex",
@@ -23,8 +23,8 @@
   "photo": "floor",
   "parts": [
    "do",
-   ["photos", { "head": ["The red room"], "only": ["press", "bench", "tower"] }],
-   ["list", { "head": ["What’s inside"] }],
+   ["photos", { "head": ["The red room"], "only": ["press", "bench"] }],
+   ["list", { "head": ["What’s inside"], "max": 6 }],
    ["about", { "head": ["About the gym"] }],
    ["faq", { "head": ["Good to know"] }],
    ["note", { "line": "Come see the place" }]
@@ -69,7 +69,7 @@
   "photo": "tower"
  },
  "faq": [
-  ["When are you open?", "The gym opens before the sun. Call or text for today’s hours."],
+  ["When are you open?", "Call or text us for today’s hours."],
   ["Where’s the door?", "Outside, next to Best Buy. You can’t get in through the mall."],
   ["Got a question about your membership?", "Text (762) 347-9842 any time."]
  ],

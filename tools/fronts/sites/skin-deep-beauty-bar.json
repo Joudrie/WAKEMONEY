@@ -7,6 +7,7 @@
   "moving": 1
  },
  "name": "Skin Deep Beauty Bar",
+ "what": "Skin care and lashes",
  "at": "74 Albion St",
  "town": "Wakefield",
  "state": "MA",
@@ -30,7 +31,8 @@
   "hint": "Tap to bloom"
  },
  "home": {
-  "say": "Facials, peels, lashes and brows on Albion Street in Wakefield."
+  "say": "Facials, peels, lashes and brows on Albion Street in Wakefield.",
+  "parts": ["do", "list", "about", "hours", ["note", { "line": "Treat yourself" }]]
  },
  "first": "book",
  "second": "call",
@@ -38,8 +40,8 @@
  "actions": {
   "book": { "label": "Book online", "short": "Book" },
   "which-facial": { "label": "Which facial?", "icon": "circle-help", "soon": "A few quick questions, and they know what to book." },
-  "free-skin-analysis": { "label": "Free skin analysis", "icon": "sparkles", "soon": "A page that gets new people in the door." },
-  "before-after": { "label": "Before & after", "icon": "images", "soon": "Photos of your jobs, before and after." },
+  "free-skin-analysis": { "label": "Free skin analysis", "icon": "sparkles", "soon": "New people will book their free 15 minutes here." },
+  "before-after": { "label": "Before & after", "icon": "images", "soon": "Photos of your work, before and after." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },

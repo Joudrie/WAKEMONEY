@@ -18,7 +18,7 @@
   "second": "#e9b48a"
  },
  "what": "Carpenter",
- "logo": {
+ "logo": { "big": "dark",
   "file": "logo",
   "plate": 0
  },

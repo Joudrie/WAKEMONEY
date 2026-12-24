@@ -1,0 +1,2 @@
+/* only Tuesdays are known, so the bottom of the page has no table of hours */
+.foot .week{display:none}

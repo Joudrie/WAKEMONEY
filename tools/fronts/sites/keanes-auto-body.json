@@ -20,7 +20,7 @@
   "sun": []
  },
  "colors": { "main": "#6d1d2a", "second": "#f2b04c" },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "file": "logo", "plate": 0, "big": "dark" },
  "piece": { "use": "car", "hint": "Tap the dent" },
  "home": {
   "say": "Collision repair, custom paint and classic cars on Bedford Road in Woburn.",
@@ -70,14 +70,16 @@
   }
  ],
  "photos": [
-  { "file": "store", "alt": "The brick shop on Bedford Road with its maroon and cream awning", "focus": "68% 50%" }
+  { "file": "store", "alt": "The brick shop on Bedford Road with its maroon and cream awning", "focus": "85% 50%" },
+  { "file": "bays", "alt": "The garage side of the shop, with the door up" },
+  { "file": "door", "alt": "The front door with the gold Keane’s Auto Body logo" }
  ],
  "about": {
   "text": [
    "A family-owned body shop at 93 Bedford Rd, in business for over 35 years. We fix every make and model, from antiques to the newest car on the road.",
    "We work with all insurance companies. Our staff is ASE and I-CAR certified, and the work comes with a lifetime warranty."
   ],
-  "photo": "awning"
+  "photo": "name"
  },
  "pages": [
   {

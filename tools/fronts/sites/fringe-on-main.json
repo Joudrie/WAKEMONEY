@@ -14,8 +14,8 @@
   "fri": ["10:00-16:00"],
   "sat": ["10:00-14:00"]
  },
- "hoursNote": "Sunday to Wednesday: call first.",
  "colors": { "main": "#8a1f3d", "second": "#ffd3dc" },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": { "use": "fringe", "hint": "Give it a spin" },
  "home": {
   "say": "Custom gifts and home decor on Main Street in Wakefield.",
@@ -44,9 +44,9 @@
   {
    "name": "",
    "items": [
-    { "name": "Home sweet 01880", "note": "Mugs, pillows and towels with your ZIP code", "photo": "shelf" },
+    { "name": "ZIP code mugs", "note": "Pillows and towels too", "photo": "shelf" },
     { "name": "Soy candles", "note": "Mini $14, large $24", "photo": "candles" },
-    { "name": "Clocks", "note": "Your town, right on the face", "photo": "clock" },
+    { "name": "Town clocks", "note": "With your town right on the face" },
     { "name": "Engraved boards", "photo": "boards" },
     { "name": "Painted clam shells", "note": "Each one done by hand", "photo": "shells" },
     { "name": "Potholders", "photo": "potholders" },
@@ -59,11 +59,9 @@
  "photos": [
   { "file": "shelf", "alt": "Shelves of mugs, candles and glasses with ZIP codes on them" },
   { "file": "candles", "alt": "Soy candles tied with checked ribbon" },
-  { "file": "clock", "alt": "A white clock that says Wakefield" },
   { "file": "boards", "alt": "Wooden boards with lettering burned in" },
   { "file": "shells", "alt": "Hand painted clam shells" },
   { "file": "potholders", "alt": "Pink and blue potholders covered in flip-flops" },
-  { "file": "glass", "alt": "A glass engraved with Melrose Rocks" },
   { "file": "front", "alt": "The little pink shop on Main Street, with the Fringe sign over the window" }
  ],
  "about": {
@@ -74,11 +72,12 @@
   "photo": "front"
  },
  "pages": [
-  { "id": "services", "nav": "Gifts", "head": ["What we make"], "parts": [["list", {}], ["note", { "line": "Need a gift?" }]] },
+  { "id": "services", "nav": "What we make", "head": ["What we make"], "parts": [["list", {}], ["note", { "line": "Need a gift?" }]] },
   { "id": "photos", "nav": "Photos", "head": ["In the shop"], "parts": [["photos", {}], ["note", { "line": "Need a gift?" }]] },
   { "id": "about", "nav": "About", "head": ["The little pink shop"], "parts": [["about", {}]] },
   { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]] }
  ],
+ "ok": { "14": "the same", "24": "the candle prices from their own pages: mini $14, large $24" },
  "notes": {
   "beats": [
    "Gifts: Mugs, candles, pillows, clocks and painted shells.",

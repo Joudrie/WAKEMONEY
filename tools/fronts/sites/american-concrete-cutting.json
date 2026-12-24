@@ -17,10 +17,6 @@
  },
  "motif": "blocks",
  "what": "Concrete cutting",
- "logo": {
-  "file": "shirt",
-  "plate": 1
- },
  "piece": {
   "use": "blade",
   "hint": "Spin it"

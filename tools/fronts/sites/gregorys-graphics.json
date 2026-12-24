@@ -20,7 +20,7 @@
   "sun": []
  },
  "colors": { "main": "#1b120b", "second": "#ffd21f" },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": { "use": "press", "hint": "Spin the press" },
  "home": {
   "say": "Printed shirts, stitched hats, signs and stickers, on Water Street in Wakefield.",
@@ -74,12 +74,13 @@
   "photo": "screen"
  },
  "pages": [
-  { "id": "services", "nav": "What we make", "head": ["What we make"], "parts": [["list", {}], ["note", { "line": "Got an idea?" }]] },
+  { "id": "services", "nav": "Services", "head": ["What we make"], "parts": [["list", {}], ["note", { "line": "Got an idea?" }]] },
   { "id": "photos", "nav": "Photos", "head": ["In the shop"], "parts": [["photos", {}], ["note", { "line": "Got an idea?" }]] },
   { "id": "quote", "nav": "Quote", "head": ["Get a quote"], "parts": [["quote", {}]] },
   { "id": "about", "nav": "About", "head": ["About the shop"], "parts": [["about", {}]] },
   { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]] }
  ],
+ "ok": { "12": "their own website: screen printing up to 12 colors" },
  "notes": {
   "beats": [
    "Printed shirts: Up to 12 colors, on kids’ sizes to extra big.",

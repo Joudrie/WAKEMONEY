@@ -48,8 +48,8 @@
    "name": "",
    "items": [
     { "name": "Traditional barber’s haircut", "note": "Any style you like" },
-    { "name": "Hot lather", "note": "Around the neck and ears, with every haircut" },
-    { "name": "Hot towel", "note": "With every haircut" }
+    { "name": "Hot lather around the neck and ears", "note": "With every haircut" },
+    { "name": "Hot towel to finish", "note": "With every haircut" }
    ]
   }
  ],

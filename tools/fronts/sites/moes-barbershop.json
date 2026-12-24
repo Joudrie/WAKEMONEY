@@ -32,7 +32,14 @@
  },
  "home": {
   "say": "Haircuts and hot towel shaves on Main Street in Wakefield. Walk in or call.",
-  "photo": "chairs"
+  "photo": "chairs",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["About the shop"] }],
+   ["hours", { "head": ["Come by"], "photo": "room" }],
+   ["note", { "line": "Need a cut this week?" }]
+  ]
  },
  "first": "book",
  "second": "call",
@@ -60,6 +67,7 @@
   { "file": "window", "alt": "The bearded man logo on the shop window" },
   { "file": "room", "alt": "The whole shop from above" }
  ],
+ "book": { "what": ["Haircut", "Hot towel shave", "Beard trim", "Head shave"] },
  "about": {
   "text": [
    "A barbershop at 642 Main St in Wakefield, with three blue barber chairs in a row and seats by the window while you wait.",

@@ -17,7 +17,7 @@
   "sat": ["9:30-14:30"]
  },
  "colors": { "main": "#0b3a22", "second": "#ffb072" },
- "piece": { "use": "cobbler", "hint": "Wind him up" },
+ "piece": { "use": "cobbler", "hint": "Wind it up" },
  "home": {
   "say": "New heels, new soles, zippers and stretching, on Main Street in Wakefield.",
   "parts": [
@@ -43,12 +43,12 @@
   {
    "name": "",
    "items": [
-    { "name": "Heels" },
-    { "name": "Soles", "note": "Rubber half soles too" },
-    { "name": "Zippers" },
-    { "name": "Stretching" },
-    { "name": "Restoration", "note": "Shoes, boots and handbags" },
-    { "name": "Belts & leather goods" }
+    { "name": "New heels" },
+    { "name": "New soles", "note": "Rubber half soles too" },
+    { "name": "Zipper repair" },
+    { "name": "Shoe stretching" },
+    { "name": "Shoe & bag restoration", "note": "Boots too" },
+    { "name": "Belt & leather repair" }
    ]
   }
  ],
@@ -60,7 +60,7 @@
  },
  "pages": [
   { "id": "services", "nav": "Repairs", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Don’t throw it out yet" }]] },
-  { "id": "quote", "nav": "Ask", "head": ["What’s broken?"], "parts": [["quote", {}]] },
+  { "id": "quote", "nav": "Quote", "head": ["What’s broken?"], "parts": [["quote", {}]] },
   { "id": "about", "nav": "About", "head": ["About the shop"], "parts": [["about", {}]] },
   { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]] }
  ],

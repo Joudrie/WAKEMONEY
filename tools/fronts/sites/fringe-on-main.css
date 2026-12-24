@@ -1,2 +1,4 @@
 /* no price on a line: no dots that lead to nothing */
 .item:not(:has(.i-price)) .i-dots{visibility:hidden}
+/* the smallest phones: the hours in the window pushed the page 10px too wide */
+@media(max-width:359px){.v-hours{padding-inline:6px;border-inline-width:10px}}

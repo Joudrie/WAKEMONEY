@@ -1,2 +1,4 @@
-/* on a phone their logo goes at the top, where the name was, not over the tooth */
-@media(max-width:899px){.home .m-pic{display:none}.home .top .name .m-top{display:inline-flex;height:52px;max-width:230px}.home .top .name>span:last-child{position:absolute;clip-path:inset(50%)}}
+/* clean: a phone button among the six doesn't push the others narrow */
+.tiles.tiles .tile>span{white-space:normal}
+/* six short names in two columns */
+@media(max-width:899px){.home .p-list .items{grid:none/1fr 1fr;gap:4px 16px}}

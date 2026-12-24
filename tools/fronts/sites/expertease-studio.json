@@ -4,7 +4,7 @@
  "what": "Hair salon",
  "wants": { "book": 0, "moving": 1, "gallery": 1 },
  "name": "Expertease Studio",
- "at": "56 General Way, Suite 10",
+ "at": "56 General Way, Suite 10",
  "town": "Reading",
  "state": "MA",
  "zip": "01867",
@@ -21,11 +21,11 @@
  "home": {
   "say": "Curls, bold color and wedding hair in Reading. Two stylists, one small studio.",
   "photo": "copper",
-  "rows": [["Jaselyn’s phone", "(917) 327-5685"]],
+  "rows": [["Jaselyn’s number", "(917) 327-5685"]],
   "parts": [
    "do",
    ["people", { "head": ["Pick your stylist"] }],
-   ["photos", { "head": ["Color, curls and updos"], "max": 7 }],
+   ["photos", { "head": ["Color, curls and updos"], "max": 7, "only": ["violet", "magenta", "updo", "wine", "blue", "crystals", "ash"] }],
    ["list", { "head": ["What it costs"], "max": 8 }],
    ["about", { "head": ["About the studio"] }],
    ["note", { "line": "Who’s doing your hair?" }]
@@ -42,8 +42,8 @@
   "color": { "label": "Bold color", "icon": "palette", "soon": "They send a photo of the color they want, and one of their hair now." }
  },
  "people": [
-  { "name": "Kaisha", "job": "Curls and cuts", "say": "Custom curly cuts, cuts for men and kids, balayage and foils. (339) 440-6942" },
-  { "name": "Jaselyn", "job": "Bold color and weddings", "say": "19 years in the business, with work at New York Fashion Week. (917) 327-5685" }
+  { "name": "Kaisha", "job": "Curls and cuts", "say": "Custom curly cuts, cuts for men and kids, balayage and foils." },
+  { "name": "Jaselyn", "job": "Bold color and weddings", "say": "19 years in the business, with work at New York Fashion Week." }
  ],
  "list": [
   { "name": "Both stylists", "cols": ["Kaisha", "Jaselyn"], "items": [
@@ -51,7 +51,7 @@
    { "name": "Curly cut", "price": ["$80+", "$79"] },
    { "name": "Blowout", "price": ["$69", "$69"] },
    { "name": "Root color", "price": ["$72+", "$86"] },
-   { "name": "Full foil", "price": ["$217+", "$267+"] },
+   { "name": "Full foil highlights", "price": ["$217+", "$267+"] },
    { "name": "Balayage", "price": ["$247+", "$358+"] },
    { "name": "Updo", "price": ["$110+", "$110+"] }
   ] },
@@ -61,7 +61,7 @@
   ] },
   { "name": "Only with Jaselyn", "items": [
    { "name": "Makeup", "price": "$115" },
-   { "name": "Bride, in the studio", "price": "$250+" }
+   { "name": "Bridal styling, in the studio", "price": "$250+" }
   ] }
  ],
  "listAsOf": "Prices from their booking pages, December 2026",
@@ -71,7 +71,7 @@
   { "file": "violet", "alt": "Curls in blonde and violet" },
   { "file": "updo", "alt": "A curled updo with a gold hairpiece" },
   { "file": "wine", "alt": "Long wine red hair" },
-  { "file": "curls", "alt": "Short, dark natural curls" },
+  { "file": "blue", "alt": "Violet and blue hair, held up to the light" },
   { "file": "ash", "alt": "Long, straight ash blonde hair" },
   { "file": "crystals", "alt": "A bridal updo with a crystal vine" }
  ],
@@ -79,8 +79,7 @@
   "text": [
    "Two stylists share this studio at 56 General Way in Reading. Kaisha is the one for curls and cuts. Jaselyn is the one for bold color and brides.",
    "Each keeps their own calendar, so you book with the one you want."
-  ],
-  "photo": "magenta"
+  ]
  },
  "ask": [
   "Which days are each of you in? Your two booking pages and Facebook say different things.",

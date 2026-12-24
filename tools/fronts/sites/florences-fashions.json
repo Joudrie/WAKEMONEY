@@ -19,6 +19,7 @@
   "mon": []
  },
  "colors": { "main": "#0f5236", "second": "#f6c5bd" },
+ "logo": { "big": 1, "file": "sign", "plate": 0 },
  "piece": { "use": "dress", "hint": "Next dress" },
  "home": {
   "say": "Dresses, hats, bags and bra fittings on Albion Street in Wakefield.",

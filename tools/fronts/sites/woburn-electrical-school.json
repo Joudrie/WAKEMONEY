@@ -4,7 +4,7 @@
  "style": "classic",
  "what": "Classes for electricians",
  "wants": {
-  "classes": 1,
+  "classes": 0,
   "gallery": 1,
   "docs": 1,
   "about": 1,
@@ -19,7 +19,7 @@
  "phone": "(781) 223-1924",
  "email": "woburnelectrical@comcast.net",
  "hoursNote": "Tuesday and Thursday, 6 to 9 PM. Classes start again January 5 and 7, 2027.",
- "notice": { "say": "All classes start again January 5 and 7, 2027.", "until": "2027-01-07", "to": "classes" },
+ "notice": { "say": "All classes start again January 5 and 7, 2027.", "until": "2027-01-07", "to": "prices" },
  "colors": {
   "main": "#8c1414",
   "second": "#ffb285"
@@ -35,8 +35,7 @@
   "photo": "wheel",
   "parts": [
    "do",
-   ["list", { "head": ["Classes and prices"], "max": 12 }],
-   ["classes", { "head": ["Tuesday and Thursday nights"] }],
+   ["list", { "head": ["Classes and prices"], "max": 20 }],
    ["facts", { "head": ["How it works"], "steps": 1, "items": [
     { "name": "Pick your class", "say": "Tuesday for A and B licenses, Thursday for C and D." },
     { "name": "Sign up and pay", "say": "Before the first night. Cash, check or PayPal." },
@@ -50,44 +49,51 @@
  },
  "first": "register",
  "second": "call",
- "do": ["prices", "classes", "docs", "payment-plan", "at-your-place", "email"],
+ "do": ["prices", "which-class", "docs", "payment-plan", "at-your-place", "email"],
  "actions": {
   "register": { "label": "Sign up", "icon": "file-pen", "url": "https://woburnelectrical.wixsite.com/woburnelectricalschool/price-list" },
   "prices": { "label": "Classes and prices", "short": "Prices" },
-  "classes": { "label": "Class nights", "short": "Nights" },
+  "which-class": { "label": "Which class do I need?", "icon": "circle-question-mark", "soon": "People will tap the license they have and see the right class." },
   "docs": { "label": "Forms", "short": "Forms" },
   "payment-plan": { "label": "Payment plan", "icon": "wallet", "soon": "People will set up $200 down and $200 a month." },
   "at-your-place": { "label": "Class at your shop", "icon": "building-2", "soon": "Companies will ask for a 15 or 6 hour class at their own place." }
  },
  "list": [
   {
-   "name": "Keep your license",
-   "note": "Tuesday for A and B licenses, Thursday for C and D",
+   "name": "Tuesday, 6 to 9 PM",
+   "note": "Continuing education for A and B licenses",
    "items": [
-    { "name": "15 Hour", "note": "5 nights", "price": "$200" },
-    { "name": "21 Hour", "note": "7 nights", "price": "$300" },
-    { "name": "Most 6 Hour classes", "price": "$100" }
+    { "name": "15 Hour class", "note": "5 nights", "price": "$200" },
+    { "name": "21 Hour class", "note": "7 nights", "price": "$300" }
+   ]
+  },
+  {
+   "name": "Thursday, 6 to 9 PM",
+   "note": "Continuing education for C and D licenses",
+   "items": [
+    { "name": "15 Hour class", "note": "5 nights", "price": "$200" },
+    { "name": "21 Hour class", "note": "7 nights", "price": "$300" }
    ]
   },
   {
    "name": "Get your license",
    "items": [
-    { "name": "Journeyman", "note": "150 hours, part of a 600 hour program over several years", "price": "$1,500" },
-    { "name": "Master", "note": "150 hours", "price": "$1,600" },
+    { "name": "Journeyman electrician", "note": "150 hours, part of a 600 hour program over several years", "price": "$1,500" },
+    { "name": "Master electrician", "note": "150 hours", "price": "$1,600" },
     { "name": "Systems Contractor, C license", "note": "75 hours", "price": "$850" },
-    { "name": "Systems Technician, D license", "note": "150 hours, out of 300 you need", "price": "$1,500" },
-    { "name": "Exam Prep", "note": "75 hours", "price": "$900" },
-    { "name": "Fire Alarm Control", "note": "75 hours. Call for the price" }
+    { "name": "Systems Technician, D license", "note": "150 hours, out of 300 you need", "price": "$1,500" }
+   ]
+  },
+  {
+   "name": "More classes",
+   "items": [
+    { "name": "Exam Prep class", "note": "75 hours", "price": "$900" },
+    { "name": "Most 6 Hour classes", "price": "$100" },
+    { "name": "Fire Alarm Control class", "note": "75 hours. Call for the price" }
    ]
   }
  ],
- "classes": [
-  { "name": "15 Hour, A and B licenses", "day": "tue", "from": "18:00", "to": "21:00", "price": "$200" },
-  { "name": "21 Hour, A and B licenses", "day": "tue", "from": "18:00", "to": "21:00", "price": "$300" },
-  { "name": "15 Hour, C and D licenses", "day": "thu", "from": "18:00", "to": "21:00", "price": "$200" },
-  { "name": "21 Hour, C and D licenses", "day": "thu", "from": "18:00", "to": "21:00", "price": "$300" }
- ],
- "classesUrl": "https://woburnelectrical.wixsite.com/woburnelectricalschool/price-list",
+ "ok": { "150": "hours, on their registration page", "600": "hours, on their registration page", "75": "hours, on their registration page", "years": "their program runs over several years, on their registration page" },
  "photos": [
   { "file": "wheel", "alt": "The Ohm’s law wheel drawn on a whiteboard: E on top, I and R below" },
   { "file": "point", "alt": "A teacher’s hand pointing at the wheel on the whiteboard" }
@@ -112,7 +118,6 @@
  ],
  "pages": [
   { "id": "prices", "nav": "Prices", "head": ["Classes and prices"], "say": "Sign up and pay before the first night. Books are not included.", "parts": [["list", {}], ["note", { "line": "Not sure which class you need?" }]] },
-  { "id": "classes", "nav": "Nights", "head": ["Tuesday and", "Thursday nights"], "say": "6 to 9 PM. Classes start again January 5 and 7, 2027.", "parts": [["classes", {}], ["note", { "line": "Not sure which class you need?" }]] },
   { "id": "docs", "nav": "Forms", "head": ["Forms"], "say": "Print the one you need and fill it out.", "parts": [["docs", {}], ["faq", { "head": ["Good to know"] }]] },
   { "id": "about", "nav": "About", "head": ["Teaching electricians", "since 1980"], "parts": [["about", {}], ["photos", { "head": ["On the whiteboard"] }]] },
   { "id": "contact", "nav": "Contact", "head": ["Call or write"], "parts": [["hours", {}]] }

@@ -11,6 +11,7 @@ LOOK FIRST at `work/fronts/five-styles.jpg`. That is the bar.
 ## One place is one file: `tools/fronts/sites/<slug>.json`
 All the fields are explained in `~/fronts/src/maker/tools/maker/SITE.md`. Copy the shape of two finished ones: `primp-salon.json` and `howes-towing.json`. Photos and the logo go in `tools/fronts/art/<slug>/` (webp, 1200 to 1600 wide for the big one, under 250 KB each). What only samples have:
 - `actions.<id>` with `"soon": "one short sentence"`: a button that isn't built yet. A tap shows the sentence ("People will pick a time here"). Buttons that can really work (call, directions, their own booking page) do.
+- `"logo": { "file": "logo", "big": 1 }`: the logo says the name, so it is the headline and the name isn't written again. `"card"` puts it on a white card, `"dark"` on their main color. Use it whenever the logo is sharp and says the name.
 - `piece.on: 1`, by itself when there's a home photo: their photo big, the moving piece small on it in a circle. `piece.on: 0`: the piece is the picture. Right when no photo is good.
 - `notes`: ours. `notes.src` = one sentence at the bottom about where something came from ("The logo is redrawn from your sign").
 - `sites/<slug>.css`: a few lines for this place only. Last resort.
@@ -30,12 +31,12 @@ All the fields are explained in `~/fronts/src/maker/tools/maker/SITE.md`. Copy t
 4. **Read every line on every page.** The engine fills in lines for the kind of business ("Who's cooking"). Change or remove what isn't true here.
 5. **Style**: `classic` formal and quiet, `clean` the job right on the first screen, `bold` like the side of a truck, `warm` a shopfront with an OPEN sign, `photo` a wall of pictures (six good ones or more). Two of the same trade in the same town never look alike.
 6. **Colors** from their logo, sign or shop.
-7. **Photos** do more than anything else. Best first, straight, sharp. Only ones the business itself put out. No faces, no kids, no readable plates, no reviewers' photos. No good photo is better than a poor one: then the piece is the picture.
+7. **Photos** do more than anything else. Best first, straight, sharp. Only ones the business itself put out. No faces, no kids, no readable plates, no reviewers' photos. Crop so the shop or its sign can be read (`"focus": "50% 40%"`), and keep the moving piece off signs, faces and words. No good photo is better than a poor one: then the piece is the picture.
 8. **Logo**: readable, never stretched, never invented. Tiny or blurry: redraw it with the same words, colors and shapes, and say so in `notes.src`.
 
 ## Words
 Plain, short, like a person talking. No exclamation marks, no long dashes, no "elevate", "nestled", "passion". `home.say` is one or two plain sentences with the town.
-**True only.** Everything comes from the fact file. No made-up price, year, review, award, staff, hours or claim such as "licensed", "best", "free", "family owned". Prices only if they published them.
+**True only.** Everything comes from the fact file. No made-up price, year, review, award, staff, hours or claim such as "licensed", "best", "free", "family owned". Prices only if they published them, and every line in a list makes sense alone ("Full highlights, with a cut").
 A home address, or one you're not sure about, stays off: leave `at` out and give `area`.
 
 ## The piece

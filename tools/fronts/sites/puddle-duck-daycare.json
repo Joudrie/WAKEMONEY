@@ -25,7 +25,7 @@
   "main": "#9b0b63",
   "second": "#8ceed9"
  },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": {
   "use": "duck",
   "hint": "Splash"
@@ -84,7 +84,7 @@
  "pages": [
   {
    "id": "services",
-   "nav": "Ages",
+   "nav": "Rooms",
    "head": ["A room for", "every age"],
    "parts": [
     ["list", {}],
@@ -111,7 +111,7 @@
   },
   {
    "id": "contact",
-   "nav": "Find us",
+   "nav": "Visit",
    "head": ["Find us"],
    "parts": [
     ["hours", {}]
@@ -131,5 +131,10 @@
    "Here comes the parade: Music with Ms. Dara. The older rooms end it with a parade around the building."
   ],
   "src": "The duck, the photos and the list of classrooms came from your own website, just to show you how it could look."
+ },
+ "ok": {
+  "15": "months, the ages of the infant and toddler rooms, on their own website",
+  "14": "children in the kindergarten room, on their own website",
+  "years": "the ages of the rooms, on their own website"
  }
 }

@@ -16,7 +16,7 @@
   "sun": [],
   "mon": []
  },
- "hoursNote": "Tuesday, Thursday: open until 7. Wednesday, Friday, Saturday: call for hours.",
+ "hoursNote": "Open until 7 on Tuesdays and Thursdays.",
  "colors": {
   "main": "#2a1210",
   "second": "#ffb27d"
@@ -27,8 +27,15 @@
  },
  "home": {
   "say": "Cuts, color and updos in Greenwood, Wakefield.",
-  "photo": "bob"
+  "photo": "bob",
+  "parts": ["do", ["list", { "head": ["What we do"] }], ["photos", { "max": 3 }], "about", "hours", ["note", { "line": "Time for a change?" }]]
  },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Time for a change?" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["Our work"], "parts": [["photos", {}], ["note", { "line": "Time for a change?" }]] },
+  { "id": "about", "nav": "About", "head": ["About the salon"], "parts": [["about", { "head": [] }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]] }
+ ],
  "first": "book",
  "second": "call",
  "do": ["prices", "photos", "meet-the-stylists", "gift-cards", "reviews", "directions"],
@@ -43,19 +50,19 @@
    "name": "",
    "items": [
     { "name": "Cuts" },
-    { "name": "Color and highlights", "photo": "blonde" },
+    { "name": "Color and highlights" },
     { "name": "Corrective color", "note": "When the last one went wrong" },
-    { "name": "Updos and styling", "note": "Weddings, proms, any night out", "photo": "updo" },
+    { "name": "Updos and styling", "note": "Weddings, proms, any night out" },
     { "name": "Perms" },
     { "name": "Keratin treatments" }
    ]
   }
  ],
  "photos": [
-  { "file": "bob", "alt": "A layered auburn bob, done at the salon" },
-  { "file": "blonde", "alt": "A curled ponytail with blonde ends" },
+  { "file": "violet", "alt": "Long, dark violet hair from behind" },
   { "file": "updo", "alt": "A soft curled updo" },
-  { "file": "violet", "alt": "Long, dark violet hair from behind" }
+  { "file": "bob", "alt": "A layered auburn bob, done at the salon" },
+  { "file": "blonde", "alt": "A curled ponytail with blonde ends" }
  ],
  "book": {
   "url": "https://www.vagaro.com/salon941"
@@ -65,7 +72,7 @@
    "The name is the address: 941 Main St, in the Greenwood part of Wakefield.",
    "We’re open until 7 on Tuesdays and Thursdays, so you can come in after work. Book any time on Vagaro, or call the salon."
   ],
-  "photo": "blonde"
+  "photo": "bob"
  },
  "notes": {
   "beats": [

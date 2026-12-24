@@ -19,7 +19,7 @@
   "main": "#2e4186",
   "second": "#e9a26b"
  },
- "logo": { "file": "logo", "light": 1 },
+ "logo": { "big": 1, "file": "logo", "light": 1 },
  "piece": {
   "use": "pipes",
   "what": "Copper pipes with a red valve you can turn",
@@ -29,7 +29,7 @@
   "say": "Plumbing, heating, cooling and remodeling in Woburn. A second generation of master plumbers, since 1980.",
   "parts": [
    "do",
-   ["photos", { "head": ["Our work"], "only": ["boiler", "copper", "silver", "room", "tank"] }],
+   ["photos", { "head": ["Our work"], "only": ["boiler", "copper", "silver", "tank"] }],
    ["list", { "head": ["What we do"] }],
    ["about", { "head": ["Who shows up at your door"] }],
    ["faq", { "head": ["Good to know"] }],
@@ -55,13 +55,13 @@
     { "name": "Radiant floor heat" },
     { "name": "Steam or warm air to hot water heat" },
     { "name": "Oil to gas, or gas to oil" },
-    { "name": "Repair and service" }
+    { "name": "Heating repair and service" }
    ]
   },
   {
    "name": "Plumbing",
    "items": [
-    { "name": "Small repairs, up to a whole new set of pipes" },
+    { "name": "Pipe repairs", "note": "From small repairs to new pipes in the whole house" },
     { "name": "Gas and electric water heaters" },
     { "name": "Faucets, sinks, toilets and tubs" },
     { "name": "Garbage disposals" },
@@ -71,8 +71,8 @@
   {
    "name": "Remodeling",
    "items": [
-    { "name": "Kitchens and bathrooms" },
-    { "name": "Additions" }
+    { "name": "Kitchen and bathroom remodeling" },
+    { "name": "Plumbing for additions" }
    ]
   },
   {
@@ -88,15 +88,14 @@
   { "file": "copper", "alt": "Rows of copper pipe with red pumps on a plywood wall" },
   { "file": "silver", "alt": "A silver boiler with a row of red controls behind it" },
   { "file": "room", "alt": "A finished boiler room: a tall steel water tank, copper pipes and a wall boiler" },
-  { "file": "tank", "alt": "A tall steel water tank next to neat rows of copper pipe" },
-  { "file": "truck", "alt": "The white Doughty & Sons truck" }
+  { "file": "tank", "alt": "A tall steel water tank next to neat rows of copper pipe" }
  ],
  "about": {
   "text": [
    "Doughty & Sons started in 1980. Today it’s run by the second generation, and they’re master plumbers too.",
    "We work in homes and businesses. If it has to do with your plumbing system, we can do it."
   ],
-  "photo": "truck"
+  "photo": "room"
  },
  "faq": [
   ["What if nobody picks up?", "Our answering service takes the call when we’re out on a job."],

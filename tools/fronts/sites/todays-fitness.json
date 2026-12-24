@@ -15,7 +15,7 @@
   "fri": ["5:00-20:00"], "sat": ["7:00-16:00"], "sun": ["8:00-15:00"]
  },
  "colors": { "main": "#7d1f2d", "second": "#e6dcb4" },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": {
   "use": "biceps",
   "hint": "Big flex",
@@ -27,7 +27,7 @@
   "photo": "floor",
   "parts": [
    "do",
-   ["classes", { "head": ["This week’s classes"] }],
+   ["classes", { "head": ["This week’s classes"], "say": "Just come. Only spin needs a reservation." }],
    ["photos", { "head": ["Look around"], "only": ["spin", "doors", "dumbbells", "sled", "studio"] }],
    ["list", { "head": ["What you get"] }],
    ["about", { "head": ["About the club"] }],
@@ -45,7 +45,7 @@
   "spin": { "label": "Reserve a spin bike", "icon": "bike", "url": "https://www.supersaas.com/schedule/login/TodaysFitness/Today's_Fitness_Group_Exercise" },
   "memberships": { "label": "Memberships", "icon": "tag", "soon": "No commitment, 12 months or family, side by side with what they cost." },
   "personal-training": { "label": "Personal training", "icon": "biceps-flexed", "soon": "People will say what they want to work on and ask for a trainer." },
-  "insurance": { "label": "Money back from insurance", "icon": "receipt", "soon": "Which health plans may pay some of it back, and how to get your receipts." }
+  "insurance": { "label": "Insurance", "icon": "receipt", "soon": "Which health plans may pay some of it back, and how to get your receipts." }
  },
  "list": [
   { "name": "On the floor", "items": [
@@ -59,9 +59,9 @@
    { "name": "Personal training" }
   ] },
   { "name": "Ways to join", "items": [
-   { "name": "No commitment" },
-   { "name": "12 months" },
-   { "name": "Family", "note": "Up to four people" },
+   { "name": "Membership with no commitment" },
+   { "name": "12 month membership" },
+   { "name": "Family membership", "note": "Up to four people" },
    { "name": "Company rates", "note": "Ask at the club" }
   ] }
  ],
@@ -69,27 +69,27 @@
   { "name": "Pilates", "day": "mon", "from": "7:00", "to": "8:00", "group": "Yoga and Pilates" },
   { "name": "HIIT", "day": "mon", "from": "8:00", "to": "9:00", "group": "Strength" },
   { "name": "Zumba", "day": "mon", "from": "9:30", "to": "10:15", "group": "Cardio" },
-  { "name": "Cycle Beats", "day": "mon", "from": "18:00", "to": "19:00", "group": "Spin" },
+  { "name": "Cycle Beats", "day": "mon", "from": "18:00", "to": "19:00", "group": "Spin", "url": "https://www.supersaas.com/schedule/login/TodaysFitness/Today's_Fitness_Group_Exercise" },
   { "name": "Strength Overload", "day": "tue", "from": "5:15", "to": "6:15", "group": "Strength" },
   { "name": "Strength Overload", "day": "tue", "from": "7:30", "to": "8:25", "group": "Strength" },
-  { "name": "Power Hour Spin", "day": "tue", "from": "8:30", "to": "9:35", "group": "Spin" },
+  { "name": "Power Hour Spin", "day": "tue", "from": "8:30", "to": "9:35", "group": "Spin", "url": "https://www.supersaas.com/schedule/login/TodaysFitness/Today's_Fitness_Group_Exercise" },
   { "name": "Strength Overload", "day": "tue", "from": "17:30", "to": "18:30", "group": "Strength" },
-  { "name": "Cycle & Strength", "day": "wed", "from": "5:15", "to": "6:15", "group": "Spin" },
+  { "name": "Cycle & Strength", "day": "wed", "from": "5:15", "to": "6:15", "group": "Spin", "url": "https://www.supersaas.com/schedule/login/TodaysFitness/Today's_Fitness_Group_Exercise" },
   { "name": "Cardio Kickbox", "day": "wed", "from": "7:30", "to": "8:25", "group": "Cardio" },
-  { "name": "Pop Up Band", "day": "wed", "from": "8:30", "to": "9:30", "who": "Every other week", "group": "Strength" },
-  { "name": "Cycle & Core", "day": "wed", "from": "18:00", "to": "19:00", "group": "Spin" },
+  { "name": "Pop Up Band, every other week", "day": "wed", "from": "8:30", "to": "9:30", "group": "Strength" },
+  { "name": "Cycle & Core", "day": "wed", "from": "18:00", "to": "19:00", "group": "Spin", "url": "https://www.supersaas.com/schedule/login/TodaysFitness/Today's_Fitness_Group_Exercise" },
   { "name": "HIIT/Pilates", "day": "thu", "from": "5:30", "to": "6:15", "group": "Strength" },
   { "name": "Strength Overload", "day": "thu", "from": "6:30", "to": "7:25", "group": "Strength" },
   { "name": "HIIT", "day": "thu", "from": "8:00", "to": "9:00", "group": "Strength" },
   { "name": "Kickbox", "day": "fri", "from": "6:00", "to": "7:00", "group": "Cardio" },
   { "name": "Pilates", "day": "fri", "from": "7:00", "to": "8:00", "group": "Yoga and Pilates" },
-  { "name": "Spin/Weights", "day": "fri", "from": "8:15", "to": "9:15", "who": "10 people at most", "group": "Spin" },
+  { "name": "Spin/Weights, 10 people at most", "day": "fri", "from": "8:15", "to": "9:15", "group": "Spin", "url": "https://www.supersaas.com/schedule/login/TodaysFitness/Today's_Fitness_Group_Exercise" },
   { "name": "Zumba", "day": "fri", "from": "10:15", "to": "11:00", "group": "Cardio" },
   { "name": "Kickbox/HIIT", "day": "sat", "from": "7:15", "to": "8:15", "group": "Cardio" },
-  { "name": "Spin 45", "day": "sat", "from": "7:30", "to": "8:15", "group": "Spin" },
+  { "name": "Spin 45", "day": "sat", "from": "7:30", "to": "8:15", "group": "Spin", "url": "https://www.supersaas.com/schedule/login/TodaysFitness/Today's_Fitness_Group_Exercise" },
   { "name": "Strength Overload with Yoga", "day": "sat", "from": "8:20", "to": "9:20", "group": "Strength" },
   { "name": "Kickbox", "day": "sun", "from": "8:05", "to": "9:00", "group": "Cardio" },
-  { "name": "Spin 45", "day": "sun", "from": "8:30", "to": "9:30", "group": "Spin" },
+  { "name": "Spin 45", "day": "sun", "from": "8:30", "to": "9:30", "group": "Spin", "url": "https://www.supersaas.com/schedule/login/TodaysFitness/Today's_Fitness_Group_Exercise" },
   { "name": "Pop Up Yoga", "day": "sun", "from": "9:15", "to": "10:15", "group": "Yoga and Pilates" }
  ],
  "photos": [
@@ -105,7 +105,7 @@
  "about": {
   "text": [
    "Today’s Fitness Center is at 27 Normac Road in Woburn, run by the same ownership for over 25 years.",
-   "In good weather the big doors in the cardio room open up, so you run facing the outside."
+   "The cardio room has big dock doors. When they’re open, you run facing the outside."
   ],
   "photo": "front"
  },

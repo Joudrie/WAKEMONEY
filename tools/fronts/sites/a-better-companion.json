@@ -40,6 +40,7 @@
   "first-day": { "label": "Plan a first day", "short": "First day", "icon": "calendar-days", "soon": "They pick a day and tell you about the dog. You get a message." },
   "book-a-groom": { "label": "Book a groom", "icon": "scissors", "soon": "They pick a day and tell you the breed and the size." },
   "ask-about-training": { "label": "Ask about training", "icon": "dog", "soon": "They tell you what the dog is doing. You call them back." },
+  "prices": { "label": "Services" },
   "prices-by-size": { "label": "Prices", "icon": "tag", "soon": "Day care by the day, grooming by size. You choose what it shows." },
   "shot-records": { "label": "Send shot records", "icon": "clipboard-list", "soon": "They take a photo of the papers before the first day." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
@@ -47,10 +48,11 @@
  "list": [
   {
    "name": "",
+   "photo": "steps",
    "items": [
     { "name": "Doggie day care", "note": "Company and playtime while you’re at work" },
-    { "name": "Grooming", "note": "Baths and full grooms, by certified groomers" },
-    { "name": "Training", "note": "Call and tell us what your dog is up to" }
+    { "name": "Dog grooming", "note": "Baths and full grooms, by certified groomers" },
+    { "name": "Dog training", "note": "Call and tell us what your dog is up to" }
    ]
   }
  ],
@@ -61,7 +63,6 @@
   { "file": "curls", "alt": "A curly red doodle looking up with its mouth open", "focus": "50% 30%" },
   { "file": "steps", "alt": "A spaniel sitting on the yard steps, with a gray husky next to it" },
   { "file": "tunnel", "alt": "A red setter leaning on the big metal tunnel in the yard" },
-  { "file": "training", "alt": "A golden retriever and a German shepherd sitting still, side by side" },
   { "file": "friends", "alt": "A yellow Lab right up close, with a black shepherd behind it", "focus": "40% 60%" },
   { "file": "splash", "alt": "A brown dog splashing in the pool while the others wait their turn" },
   { "file": "dress", "alt": "A fluffy doodle, freshly groomed, in a green holiday dress" }
@@ -74,9 +75,9 @@
   "photo": "pool"
  },
  "pages": [
-  { "id": "services", "nav": "What we do", "head": ["What we do"], "photo": "training", "parts": [["list", {}], ["note", { "line": "Not sure which one? Call and tell us about your dog.", "act": "call" }]] },
+  { "id": "services", "nav": "Services", "head": ["What we do"], "photo": "steps", "parts": [["list", {}], ["note", { "line": "Not sure which one? Call and tell us about your dog.", "act": "call" }]] },
   { "id": "photos", "nav": "Photos", "head": ["A day at ABC"], "parts": [["photos", {}], ["note", { "line": "Want to see if your dog likes it? Call us.", "act": "call" }]] },
-  { "id": "contact", "nav": "Hours and directions", "head": ["Hours and", "directions"], "photo": "bench", "parts": [["hours", {}], ["about", { "head": ["The place"] }]] }
+  { "id": "contact", "nav": "Find us", "head": ["Hours and", "directions"], "photo": "bench", "parts": [["hours", {}], ["about", { "head": ["The place"] }]] }
  ],
  "ok": { "certified": "their own words: “We have only certified groomers on staff.”" },
  "notes": { "src": "The photos are the ones on your Google and Yelp pages." }

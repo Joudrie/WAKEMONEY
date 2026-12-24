@@ -1,0 +1,2 @@
+/* the other pages: the logo says the whole name already, and next to it the long name took four lines */
+@media(max-width:899px){.top .name:has(.l-top)>span:not(.l-top){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}

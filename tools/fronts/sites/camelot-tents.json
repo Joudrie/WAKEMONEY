@@ -11,7 +11,7 @@
  "zip": "01880",
  "phone": "(781) 246-0101",
  "colors": { "main": "#4d0410", "second": "#ffd84a" },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": { "use": "castle", "hint": "Raise the flags" },
  "home": {
   "say": "Party tents, tables, chairs, stages and dance floors to rent in Wakefield.",
@@ -86,6 +86,7 @@
   { "id": "about", "nav": "About", "head": ["For 2 or 50,000"], "parts": [["about", {}]] },
   { "id": "contact", "nav": "Contact", "head": ["Find us"], "parts": [["hours", { "photo": "drape" }]] }
  ],
+ "ok": { "10": "their 2026 price list: a 60 inch round seats 8 to 10, and tents go from 10 to 60 feet wide" },
  "notes": {
   "beats": [
    "The tent goes up: Tall peaks for the lawn, or a frame tent for the driveway, no stakes needed.",

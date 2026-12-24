@@ -47,13 +47,14 @@
    "items": [
     { "name": "Manicures" },
     { "name": "Pedicures" },
-    { "name": "Gel" },
-    { "name": "Dip powder" },
-    { "name": "Acrylics", "note": "Pink and white sets too" },
+    { "name": "Gel nails" },
+    { "name": "Dip powder nails" },
+    { "name": "Acrylic nails", "note": "Pink and white sets too" },
     { "name": "Waxing" }
    ]
   }
  ],
+ "book": { "what": ["Manicure", "Pedicure", "Gel nails", "Dip powder nails", "Acrylic nails", "Waxing"] },
  "about": {
   "text": [
    "A nail salon at 416 Main St in Wakefield. We do hands, feet and waxing, and you can walk in any time we’re open.",
