@@ -1,0 +1,8 @@
+{
+ "top": "TODO",
+ "new": ["Peabody", "Medford", "Malden"],
+ "off": ["2027-01-18"],
+ "done": [],
+ "who": [{"name": "Sean", "towns": ["Wakefield", "Saugus", "Stoneham", "Reading", "Melrose", "Lynnfield", "Woburn"], "fill": ["Peabody", "Medford", "Malden"], "max": 200, "per_day": 20, "start": "2027-01-05", "note": "20 a day, Monday to Friday."}],
+ "next": "Peabody, Medford and Malden."
+}

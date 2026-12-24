@@ -1,70 +1,79 @@
 #!/usr/bin/env python3
-"""Writes the call plans from private/ (after apply.mjs) and work/leads/fixes.json. Run it from the repo.
+"""Writes the call plan from private/ (after apply.mjs) and work/leads/fixes.json. Run it from the repo.
   python3 -I .claude/skills/add-town/plan.py
-Settings are in work/leads/plan.json: who calls which towns, how many, and the first day. Writes work/leads/call-plan.md (to read) and call-plan.json (for the site).
-Only names that were looked up and passed go in: open yes or probably, a confirmed phone, no good website, not a chain."""
+Settings are in work/leads/plan.json: who calls which towns, how many, the first day, days to skip, and "done", the IDs already called. Writes work/leads/call-plan.md (to read) and call-plan.json (for the site).
+Only names that were looked up and passed go in: open yes or probably, a confirmed phone, no good website, not a chain. The dated days only take names that were looked at twice. The rest wait under "Next"."""
 import json,re,datetime as dt,collections
 J=lambda f:json.load(open(f)); A,T,CO,CARDS,X,S=J('private/all.json'),J('private/towns.json'),J('private/cols.json'),J('private/calls.json'),{x['id']:x for x in J('work/leads/fixes.json')},J('work/leads/plan.json')
-KIND=CO['cols'][0]['o']; code=lambda t:t.replace(' ','')[:3]; n=[0]*len(T); card={b['i']:b for d in CARDS['days'] for b in d['l']}
-# group: heading, when to call, the words that stay the same all day, kinds in it, first day of the week it fits (0 = Monday)
-G=[('Heating, plumbing, electric, roofs','7:00 to 9:00 AM, before the first job',['Plumber'],0),
-('Garages, body shops, car places','9:00 to 11:00 AM',['Garage','Car or'],0),
-('Builders and remodelers','7:00 to 9:00 AM, before the first job',['Remodeler'],0),
-('Painters, yard, cleaning, movers','7:00 to 9:00 AM, before the first job',['Painter','Mover'],0),
-('Hair, nails, barbers, spas','10:00 to 11:30 AM. Many are closed Monday',['Hair'],1),
-('Gyms, classes, daycares','12:30 to 2:30 PM, before classes start and at nap time',['Classes','Daycare'],0),
-('Dentists, doctors, health','10:00 AM to noon. Ask for the office manager',['Dentist','Doctor','Home care','Chiropractor','Counselor'],0),
-('Lawyers, accountants, insurance, design','10:00 AM to noon',['Lawyer','Accountant','Insurance','Architect'],0),
-('Real estate','9:00 to 11:00 AM',['Real estate','Property'],0),
-('Shops, food, pets, everybody else','10:00 AM to noon. Food places 2:00 to 2:30 PM, never at lunch',None,0)]
-SAY={0:'When something breaks at home, people call the first company that looks real.',1:'When a car breaks down, people call the first place they can find.',2:'People want to see your work before they call.',3:'People want to see your work before they call.',4:'People want your prices and a way to book from their phone.',5:'Parents and new members look up the schedule before they call.',6:'New patients look you up before they call.',7:'People look you up before they trust you with something big.',8:'People look you up before they list with you.',9:'People check your hours on their phone before they come.'}
-gi=lambda k:next((i for i,g in enumerate(G) if g[2] and any(k.startswith(p) for p in g[2])),len(G)-1)
+KIND=CO['cols'][0]['o']; code=lambda t:t.replace(' ','')[:3]; n=[0]*len(T); card={b['i']:b for d in CARDS['days'] for b in d['l']}; DONE=set(S.get('done',[]))
+# group: heading, when to call (order in the day, words, short), the words that stay the same all day, kinds in it
+G=[('Heating, plumbing, electric, roofs',1,'8 to 9 AM, before the first job',"When something breaks at home, people call the first company that looks real.",['Plumber']),
+('Garages, body shops, car places',4,'9 to 11 AM',"When a car breaks down, people call the first place they can find.",['Garage','Car or']),
+('Builders and remodelers',1,'8 to 9 AM, before the first job',"People want to see your work before they call.",['Remodeler']),
+('Painters, yards, cleaning, movers',1,'8 to 9 AM, before the first job',"People want to see your work before they call.",['Painter','Mover']),
+('Hair, nails, barbers, spas',5,'10 to 11:30 AM, not Mondays',"People want your prices and a way to book from their phone.",['Hair']),
+('Gyms, classes, daycares',8,'12:30 to 2:30 PM, before classes and at nap time',"Parents and new members look up the schedule before they call.",['Classes','Daycare']),
+('Dentists, doctors, health',6,'10 AM to noon. Ask for the office manager',"New patients look you up before they call.",['Dentist','Doctor','Home care','Chiropractor','Counselor']),
+('Lawyers, accountants, insurance, design',6,'10 AM to noon',"People look you up before they trust you with something big.",['Lawyer','Accountant','Insurance','Architect']),
+('Real estate',5,'9 to 11 AM',"People look you up before they list with you.",['Real estate','Property']),
+('Shops, pets, everybody else',7,'10 AM to noon',"People check your hours on their phone before they come.",None),
+('Food',9,'2 to 2:30 PM, never at lunch',"People look for the menu and a way to order.",['Restaurant','Takeout','Food','Cafe','Bakery','Bar'])]
+gi=lambda k:next((i for i,g in enumerate(G) if g[4] and any(k.startswith(p) for p in g[4])),9)
+tel=lambda p:re.sub(r'\D','',p)[-10:]; fmt=lambda p:'-'.join((tel(p)[:3],tel(p)[3:6],tel(p)[6:]))
 P=[]
 for i,a in enumerate(A):
-    t=a.get('tn') or 0; n[t]+=1; ID=f"{code(T[t]['n'])}-{n[t]}"; x=X.get(ID); b=card.get(i)
-    if not x or x['open'] not in('yes','probably') or x['site'] in('fine','ask') or x['skip'] or not x['phone'] or x['phone_ok']=='no' or a['S'].get('no') and not b: continue
-    ask=x['ask_for'] or (b or {}).get('ask','') ; ask='' if re.match(r'(the |an? |owner|office|manager)',ask,re.I) else ask
-    P.append(dict(id=ID,name=a['n'].strip(),town=T[t]['n'],kind=KIND[a['S']['v'][0]],g=gi(KIND[a['S']['v'][0]]),phone=x['phone'],ask=ask,open=x['open'],why=x['why'],site=x['site'],wrong=x['wrong'] or x['note'],offer=x['offer'],hours=x['hours'],stars=x['stars'],score=a['S']['t'],fp=(b or {}).get('fp',''),rank=a['S']['t']+(12 if (b or {}).get('fp') else 0)+(4 if x['open']=='yes' else 0)))
-# same phone twice = one call
-seen={}; 
-for p in sorted(P,key=lambda p:-p['rank']): seen.setdefault(p['phone'],p)
+    t=a.get('tn') or 0; n[t]+=1; ID=f"{code(T[t]['n'])}-{n[t]}"; x=X.get(ID); b=card.get(i) or {}
+    if not x or ID in DONE or x['open'] not in('yes','probably') or x['site'] in('fine','ask') or x['skip'] or len(tel(x['phone'] or ''))<10 or x['phone_ok']=='no' or a['S'].get('no') and not b: continue
+    ask=x['ask_for'] or b.get('ask','') or ''; ask='' if re.match(r'(the |an? |owner|office|manager|whoever)',ask,re.I) else ask; k=KIND[a['S']['v'][0]]
+    P.append(dict(id=ID,name=a['n'].strip(),town=T[t]['n'],kind=k,g=gi(k),phone=fmt(x['phone']),ask=ask,open=x['open'],why=x['why'],site=x['site'],wrong=x['wrong'] or x['note'],offer=x['offer'],hours=x['hours'],stars=x['stars'],score=a['S']['t'],twice=bool(x['wrong']) and (x.get('looks',1)>1 or T[t]['n'] not in S['new']),fp=b.get('fp',''),
+      rank=a['S']['t']+(12 if b.get('fp') else 0)+(4 if x['open']=='yes' else 0)+(3 if x['site'] in('down','uc') else 0)-(15 if gi(k)==8 else 0)))
+seen={}   # same phone twice = one call
+for p in sorted(P,key=lambda p:(not p['twice'],-p['rank'])): seen.setdefault(p['phone'],p)
 P=sorted(seen.values(),key=lambda p:(-p['rank'],p['id'])); print(len(P),'names passed',dict(collections.Counter(p['town'] for p in P)))
 used=set(); OUT=[]
 def pack(L,per):
-    """Fill days with one kind each; what's left over goes together, kinds that share a time of day first."""
+    """Fill days with one kind each. What's left over goes together, kinds that share a time of day first."""
     by=collections.defaultdict(list); [by[p['g']].append(p) for p in L]; days=[]; rest=[]
     for g in sorted(by,key=lambda g:-len(by[g])):
         q=by[g]
         while len(q)>=per: days.append(q[:per]); q=q[per:]
         if q: rest.append(q)
-    early={0,2,3}; rest.sort(key=lambda q:(q[0]['g'] not in early,-len(q))); cur=[]
+    near=lambda q:min(G[q[0]['g']][1],4); rest.sort(key=lambda q:(near(q),-len(q))); cur=[]
     while rest:
-        room=per-len(cur); same=[q for q in rest if not cur or (q[0]['g'] in early)==(cur[0]['g'] in early)] or rest
-        q=next((q for q in same if len(q)<=room),same[0]); rest.remove(q); cur+=q[:room]
+        room=per-len(cur); fit=[q for q in rest if len(q)==room] or [q for q in rest if cur and near(q)==near(cur)] or rest
+        q=next((q for q in fit if len(q)<=room),fit[0]); rest.remove(q); cur+=q[:room]
         if q[room:]: rest.insert(0,q[room:])
         if len(cur)==per: days.append(cur); cur=[]
     if cur: days.append(cur)
     return days
 def order(days,start):
-    """Best days first, but hair not on a Monday."""
-    val=lambda d:-sum(p['rank'] for p in d)/len(d)-(6 if d[0]['g'] in(0,1,5) else 0); left=sorted(days,key=val); out=[]; d=start
+    """Best days first, but not a hair day on a Monday, and not the same kind two days in a row when there's a choice."""
+    val=lambda d:-sum(p['rank'] for p in d)/len(d)-len(d)/10; left=sorted(days,key=val); out=[]; d=start; top=lambda q:collections.Counter(p['g'] for p in q).most_common(1)[0][0]
     while left:
         while d.weekday()>4 or d.isoformat() in S.get('off',[]): d+=dt.timedelta(1)
-        pick=next((q for q in left if not(d.weekday()==0 and sum(p['g']==4 for p in q)>len(q)/3)),left[0]); left.remove(pick); out.append((d,pick)); d+=dt.timedelta(1)
+        ok=[q for q in left if not(d.weekday()==0 and sum(p['g']==4 for p in q)>2)] or left; new=[q for q in ok if not out or top(q)!=top(out[-1][1])] or ok
+        q=new[0]; left.remove(q); out.append((d,q)); d+=dt.timedelta(1)
     return out
-esc=lambda s:re.sub(r'\s+',' ',(s or '').replace('|','/')).strip(); M=[S['top'].strip(),'']
+esc=lambda s:re.sub(r'\s+',' ',(s or '').replace('|','/')).strip(); up=lambda s:s[:1].upper()+s[1:]
+def row(p,j): return f"| {j} | **{esc(p['name'])}**, {p['town']} | {p['phone']} | {esc(p['ask']) or 'the owner'} | {esc(p['wrong'])} | {'**Their front page is made.** ' if p['fp'] else ''}{up(esc(p['offer']))} |"
+HEAD=['| # | Business | Phone | Ask for | What’s wrong | Offer first |','|---|---|---|---|---|---|']; M=[S['top'].strip(),'']; save=lambda p,**k:OUT.append(dict(**k,time=G[p['g']][2],group=G[p['g']][0],line=G[p['g']][3],**{c:p[c] for c in('id','name','town','kind','phone','ask','open','why','site','wrong','offer','hours','stars','score','fp')}))
 for who in S['who']:
-    L=[p for p in P if p['town'] in who['towns'] and p['id'] not in used][:who['max']]; used|={p['id'] for p in L}
+    home=[p for p in P if p['twice'] and p['town'] in who['towns'] and p['id'] not in used]; more=[p for p in P if p['twice'] and p['town'] in who.get('fill',[]) and p['id'] not in used]; L=(home+more)[:who['max']]; used|={p['id'] for p in L}
     D=order(pack(L,who['per_day']),dt.date.fromisoformat(who['start'])); M+=[f"# {who['name']}: {len(L)} names",'',who['note'],'']
     for k,(d,q) in enumerate(D,1):
-        q.sort(key=lambda p:(p['g'] not in(0,2,3),p['g']!=1,p['g'],-p['rank'])); gs=list(dict.fromkeys(p['g'] for p in q)); M+=[f"## Day {k}, {d.strftime('%a %b')} {d.day}: {' + '.join(G[g][0] for g in gs[:3])+(' + more' if len(gs)>3 else '')}",'']
-        for g in gs: M+=[f"- **{G[g][0]}:** {G[g][1]}. *“{SAY[g]}”*"]
-        M+=['','| # | Business | Phone | Ask for | What’s wrong | Offer first |','|---|---|---|---|---|---|']
-        for j,p in enumerate(q,1):
-            M.append(f"| {j} | **{esc(p['name'])}**, {p['town']}{' ★' if p['fp'] else ''} | {p['phone'].replace(' ',' ').replace('-','‑')} | {esc(p['ask']) or 'the owner'} | {esc(p['wrong'])} | {'Their front page is made. ' if p['fp'] else ''}{esc(p['offer'])[:1].upper()+esc(p['offer'])[1:]} |")
-            OUT.append(dict(who=who['name'],day=k,date=d.isoformat(),n=j,time=G[p['g']][1],group=G[p['g']][0],**{c:p[c] for c in('id','name','town','kind','phone','ask','open','why','site','wrong','offer','hours','stars','score','fp')}))
+        q.sort(key=lambda p:(G[p['g']][1],p['g'],-p['rank'])); gs=list(dict.fromkeys(p['g'] for p in q)); big=[g for g,_ in collections.Counter(p['g'] for p in q).most_common(2)]; M+=[f"## Day {k}, {d.strftime('%a %b')} {d.day}: {' + '.join(G[g][0].split(',')[0] if len(gs)>1 else G[g][0] for g in big)}{' + more' if len(gs)>2 else ''}",'']; j=0
+        for g in gs:
+            M+=[f"**{G[g][0]}.** Call {G[g][2]}. Say: *“{G[g][3]}”*",'',*HEAD]
+            for p in (p for p in q if p['g']==g): j+=1; M.append(row(p,j)); save(p,who=who['name'],day=k,date=d.isoformat(),n=j)
+            M.append('')
+    print(who['name'],len(L),'names,',len(D),'days,',dict(collections.Counter(p['town'] for p in L)))
+left=[p for p in P if p['id'] not in used]
+if left:
+    M+=[f"# Next: {len(left)} more",'',S.get('next',''),'']
+    for g in sorted({p['g'] for p in left},key=lambda g:(G[g][1],g)):
+        q=[p for p in left if p['g']==g]; M+=[f"**{G[g][0]}.** Call {G[g][2]}. Say: *“{G[g][3]}”*",'',*HEAD]
+        for j,p in enumerate(q,1): M.append(row(p,j)); save(p,who='',day=0,date='',n=j)
         M.append('')
-    print(who['name'],len(L),'names,',len(D),'days'); 
-left=[p for p in P if p['id'] not in used]; print(len(left),'passed but not on a list')
+print(len(left),'under Next')
 open('work/leads/call-plan.md','w').write('\n'.join(M)); json.dump(OUT,open('work/leads/call-plan.json','w'),indent=1,ensure_ascii=False)
 dup=[k for k,v in collections.Counter(p['phone'] for p in OUT).items() if v>1]; assert not dup and len({p['id'] for p in OUT})==len(OUT),dup
