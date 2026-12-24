@@ -126,5 +126,11 @@
   "park": "carleton dr|tenney st|martel way|searle st|jackman st",
   "dir": "georgetown",
   "code": "Geo"
+ },
+ {
+  "n": "Small towns",
+  "busy": "main st|boston st|bay rd|beach st|central st|railroad ave|eastern ave|bearskin nck|school st|grapevine rd|elm st|western ave|summer st|broadway|bearskin neck|newburyport tpke|washington st",
+  "dir": "small",
+  "code": "Sml"
  }
 ]

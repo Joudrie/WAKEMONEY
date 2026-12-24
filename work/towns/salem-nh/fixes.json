@@ -1,0 +1,809 @@
+[
+ {
+  "id": "SNH-157",
+  "name": "Salem Vision Center",
+  "open": "yes",
+  "why": "MyEyeDr. location page is current (December 2026 offers) and lists this office",
+  "phone": "(603) 890-8821",
+  "phone_ok": "site",
+  "website": "https://www.myeyedr.com/locations/nh/salem/8-stiles-road",
+  "website_state": "fine",
+  "note": "Now part of the MyEyeDr. chain, an optometry office. Not a lead.",
+  "skip": "chain",
+  "ask_for": "",
+  "stars": "4.8 (611)",
+  "page": "",
+  "source": [
+   "https://www.myeyedr.com/locations/nh/salem/8-stiles-road",
+   "https://reviews.birdeye.com/salem-vision-center-155742902452752"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-244",
+  "name": "Lake Street Garden Center",
+  "open": "yes",
+  "why": "A January 2026 review (seen in search results)",
+  "phone": "(603) 893-5858",
+  "phone_ok": "site",
+  "website": "https://www.lakestreet.com/",
+  "website_state": "old",
+  "note": "Garden center whose website is tiny on a phone (not mobile friendly). The latest events listed there are from 2025.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.lakestreet.com/",
+   "https://www.lakestreet.com/events",
+   "https://startpage.mapquest.com/us/new-hampshire/lake-street-garden-center-368037"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-486",
+  "name": "Underworld Tattoo Company",
+  "open": "probably",
+  "why": "Listing and its own booking form agree on the address; nothing dated",
+  "phone": "(603) 458-7739",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Only social pages and a booking form found. underworldtattoocompany.com shows a Wix domain error; not confirmed it was theirs.",
+  "skip": "",
+  "ask_for": "Tyler Malek",
+  "stars": "",
+  "page": "http://www.instagram.com/UnderworldTattooCompany",
+  "source": [
+   "https://form.jotform.com/232706983970164",
+   "https://www.yellowpages.com/georgetown-ma/tattoos",
+   "http://underworldtattoocompany.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-715",
+  "name": "Carter Law Office Pc",
+  "open": "unsure",
+  "why": "Only an undated business directory listing",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "No phone or website found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://naicslist.com/company-profile/carter-law-office-pc-salem-nh-03079"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-717",
+  "name": "Ak Web Design Services, Llc.",
+  "open": "unsure",
+  "why": "No listing found under this name or phone",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "A directory lists an AK Web Design LLC in Salem at another address, which may or may not be the same firm. It sells web design, so likely not a prospect.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://naicslist.com/company-profile/ak-web-design-llc-salem-nh-03079"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-771",
+  "name": "North American Plumbing & Heating Co",
+  "open": "probably",
+  "why": "Several listings and its own website agree; nothing dated 2026",
+  "phone": "(603) 898-1100",
+  "phone_ok": "site",
+  "website": "https://northamericanplumbing.com/",
+  "website_state": "fine",
+  "note": "Has a clean website that fits a phone, though its copyright says 2018. It pitches commercial plumbing.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://northamericanplumbing.com/",
+   "https://angi.com/companylist/us/nh/salem/north-american-plumbing-and-heating-co-reviews-2017356.htm"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-836",
+  "name": "Kathryn Early, REALTOR in MA & NH",
+  "open": "yes",
+  "why": "Lamacchia Realty announced her joining its Salem office, December 2, 2026",
+  "phone": "(978) 257-7683",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "An agent at Lamacchia Realty's Salem office since October 2026, with a brokerage profile page rather than a site of her own.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.lamacchiarealty.com/team_members/kathryn-early/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-888",
+  "name": "Pinnacle Personalized Healthcare",
+  "open": "unsure",
+  "why": "Listings and an active NPI entry, but the newest dated review seen is from 2022",
+  "phone": "(603) 458-2233",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "No website found; call to check the practice is still running. The NPI registry also shows (603) 362-2767.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.7 (179)",
+  "page": "",
+  "source": [
+   "https://doctor.webmd.com/practice/pinnacle-personalized-healthcare-pllc-ab678597-31b7-4d86-b915-a5bbc6bd9161",
+   "https://www.stedi.com/site/npi-registry/npis/1609312644",
+   "https://reviews.birdeye.com/pinnacle-personalized-healthcare-155732969667319"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-938",
+  "name": "William H. Edwards, M.d., P.c",
+  "open": "probably",
+  "why": "Listings agree on address and phone, but they are old or undated",
+  "phone": "(603) 898-4269",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "OB-GYN practice with no website found. The newest dated items seen are years old, so check it is still practicing.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://npifinder.com/1710036348/william-h-edwards-md-pc",
+   "https://reviews.birdeye.com/edwards-william-md-155729432662659"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1008",
+  "name": "Instock Flooring New England Inc.",
+  "open": "probably",
+  "why": "Own website and listings agree; nothing dated 2026",
+  "phone": "(603) 898-1507",
+  "phone_ok": "site",
+  "website": "https://instockflooring.com/",
+  "website_state": "old",
+  "note": "Website is a fixed wide desktop layout, so it is tiny on a phone. Last changed in 2022 by its server date.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://instockflooring.com/",
+   "https://angi.com/companylist/us/nh/salem/instock-flooring-reviews-4346915.htm"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1104",
+  "name": "Fit Figures",
+  "open": "yes",
+  "why": "Google review dated July 28, 2026",
+  "phone": "(978) 902-0455",
+  "phone_ok": "site",
+  "website": "https://fitfiguresstudio.com/",
+  "website_state": "fine",
+  "note": "Has a modern website. The top headline is slightly cut off on a phone.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "5.0 (24)",
+  "page": "",
+  "source": [
+   "https://fitfiguresstudio.com/",
+   "https://reviews.birdeye.com/fit-figures-166789504979547"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1151",
+  "name": "Insurance Express.com, Inc.",
+  "open": "probably",
+  "why": "Agency listings agree; its website shows © 2026, but no dated activity for the Salem office",
+  "phone": "(603) 898-7000",
+  "phone_ok": "listed",
+  "website": "https://www.insuranceexpress.com/",
+  "website_state": "fine",
+  "note": "An insurance agency, not a lawyer. It has a modern national website. Progressive lists (617) 906-7000 and 221 N Broadway; the website gives (800) 268-9137.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.progressiveagent.com/local-agent/new-hampshire/salem/insurance-expresscom-inc-03079/",
+   "https://www.insuranceexpress.com/",
+   "https://dev.insuranceproviders.com/?p=350926"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1170",
+  "name": "R Designs Auto Body",
+  "open": "unsure",
+  "why": "No listing found for this name in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://rdesignsautobody.net",
+  "website_state": "down",
+  "note": "The domain in their email (rdesignsautobody.net) does not resolve. Directories show Kelly Rd Auto Repair & Exhaust, a different name, at this address.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://rdesignsautobody.net",
+   "https://www.bbb.org/us/nh/salem/category/auto-repair"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1220",
+  "name": "Kasbarian Glass",
+  "open": "unsure",
+  "why": "Only an undated Checkbook directory listing",
+  "phone": "(978) 257-1280",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "none",
+  "note": "Checkbook lists it at this address with this phone. No reviews or website seen.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.checkbook.org/nh/salem/auto-glass-repair/ratings"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1226",
+  "name": "Spofford Excavation Enterprises",
+  "open": "unsure",
+  "why": "Only undated BBB and directory listings",
+  "phone": "(603) 893-5282",
+  "phone_ok": "listed",
+  "website": "https://spoffordenterprises.com/",
+  "website_state": "down",
+  "note": "The website on record now belongs to a real estate and venture capital firm, not an excavation business. Listings show differing addresses.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://bbb.org/us/nh/salem/category/excavating-contractors",
+   "https://spoffordenterprises.com/what-we-do/",
+   "https://naicslist.com/company-profile/spofford-excavation-enterprises-llc-salem-nh-03079"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1232",
+  "name": "Black Water Investigations",
+  "open": "unsure",
+  "why": "Only old listings; a Patch post from 2013",
+  "phone": "(603) 898-2226",
+  "phone_ok": "listed",
+  "website": "http://www.blackwaterinvestigations.webs.com/",
+  "website_state": "down",
+  "note": "Private investigator, not a lawyer. The website in its old listing is dead. Nothing recent found.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://patch.com/new-hampshire/salem-nh/cheating-spouse--let-us-find-out--free-consultation",
+   "https://veteranbusinessowners.com/business/12543/black-water-investigations"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1243",
+  "name": "Renew Fitness",
+  "open": "unsure",
+  "why": "Newest thing found is a Patch grand-opening post from September 2014",
+  "phone": "(603) 458-6717",
+  "phone_ok": "listed",
+  "website": "http://renewfitnessnh.com",
+  "website_state": "down",
+  "note": "Their website renewfitnessnh.com no longer resolves. The phone comes from the 2014 post, so it may be out of date.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://patch.com/new-hampshire/salem-nh/renew-fitness-provides-targeted-approach-help-women-rockingham-county-lose-weight-and-keep-it",
+   "http://renewfitnessnh.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1256",
+  "name": "Putnam Concrete Forms",
+  "open": "unsure",
+  "why": "No listing for the business found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Hardly any trace online. The Facebook page on record asks for a login, so it was not checked.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/121988264840895",
+  "source": [
+   "https://www.facebook.com/121988264840895"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1264",
+  "name": "MJ Mechanical",
+  "open": "probably",
+  "why": "Own website (© 2025) and listings agree; nothing dated 2026",
+  "phone": "(603) 898-5772",
+  "phone_ok": "site",
+  "website": "https://mjmechanicalinc.com/",
+  "website_state": "fine",
+  "note": "Has a working, phone-friendly website at a newer address; the one on record is dead. Commercial and industrial HVAC.",
+  "skip": "",
+  "ask_for": "Mitchell Messer",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://mjmechanicalinc.com/",
+   "http://www.mj-mechanical.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1272",
+  "name": "Stoughton Painting and Refinishing",
+  "open": "unsure",
+  "why": "No listing found for this name in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Nothing found online to confirm the business or its phone.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://bbb.org/us/nh/salem/category/painting-contractors"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1277",
+  "name": "Bumpy's Auto Service",
+  "open": "probably",
+  "why": "Birdeye and Superpages listings agree; reviews seen were years old",
+  "phone": "(603) 458-5690",
+  "phone_ok": "listed",
+  "website": "http://bumpysautoservice.localsearch.com",
+  "website_state": "page",
+  "note": "Only a one-page directory site (localsearch) with name, hours and phone.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.7 (104)",
+  "page": "",
+  "source": [
+   "https://bumpysautoservice.localsearch.com/",
+   "https://reviews.birdeye.com/bumpys-auto-service-156041949586820",
+   "https://www.superpages.com/salem-nh/auto-repair-shops"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1308",
+  "name": "R.J. Moretti Carpentry and Remodeling",
+  "open": "unsure",
+  "why": "No listing for the business found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "page",
+  "note": "Hardly any trace online. The Facebook page on record asks for a login, so it was not checked.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/179966707550",
+  "source": [
+   "https://www.facebook.com/179966707550"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1354",
+  "name": "Diamond Estates & Associates",
+  "open": "unsure",
+  "why": "Only an undated mention on a homes.com listing page",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Appears to be an agent team under Keller Williams Gateway Realty in Salem, not a separate business.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://homes.com/salem-nh/03079/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1357",
+  "name": "Sandra Soler - Realtor",
+  "open": "unsure",
+  "why": "Only an undated homes.com agent profile",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://sgshomes.com",
+  "website_state": "ask",
+  "note": "A homes.com profile puts Sandra Soler with Realty One Group Reliant. The email domain sgshomes.com forwards to a Keller Williams page that shows a bot check.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.homes.com/real-estate-agents/sandra-galvez/gf8629y",
+   "https://sgshomes.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1359",
+  "name": "Debbie Tringali",
+  "open": "unsure",
+  "why": "No current listing found in two searches, and the website is parked",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://DebbieTringali.com/",
+  "website_state": "down",
+  "note": "The website on record is a parked GoDaddy page. The phone on record was not confirmed. The email on record suggests a Keller Williams agent.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://DebbieTringali.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1361",
+  "name": "Phil Harasek Realtor",
+  "open": "yes",
+  "why": "Birdeye shows Google reviews about 4 months old (seen December 2026)",
+  "phone": "(978) 606-6910",
+  "phone_ok": "site",
+  "website": "https://philharasek.com/",
+  "website_state": "fine",
+  "note": "Has a good, phone-friendly website. Listed as a Keller Williams agent in Salem.",
+  "skip": "part of a bigger one",
+  "ask_for": "",
+  "stars": "5.0 (29)",
+  "page": "",
+  "source": [
+   "https://philharasek.com/",
+   "https://reviews.birdeye.com/phil-harasek-realtor-171746289547638",
+   "https://www.ratemyagent.com/real-estate-agent/phil-harasek-b2ip9k/sales"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1392",
+  "name": "Brochu Pest Solutions",
+  "open": "yes",
+  "why": "Website marked 2026 and Google reviews a few months old on Birdeye",
+  "phone": "(603) 339-9881",
+  "phone_ok": "site",
+  "website": "https://brochupest.com/",
+  "website_state": "fine",
+  "note": "Good, phone-friendly website with many reviews. Nothing to sell here.",
+  "skip": "",
+  "ask_for": "Dave and Abby Brochu",
+  "stars": "5.0 (429)",
+  "page": "",
+  "source": [
+   "https://brochupest.com/",
+   "https://reviews.birdeye.com/brochu-pest-solutions-166661484493409"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1403",
+  "name": "MW Auto Repair",
+  "open": "probably",
+  "why": "Carfax, Birdeye and Superpages listings agree; no dated 2026 item seen",
+  "phone": "(603) 898-4261",
+  "phone_ok": "listed",
+  "website": "https://www.mwautorepair.com",
+  "website_state": "down",
+  "note": "Also listed as Mobile Welding & Auto Repair. Superpages links to mwautorepair.com, which no longer resolves.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.8 (110)",
+  "page": "",
+  "source": [
+   "https://www.carfax.com/Reviews-MW-Auto-Repair-Salem-NH_KA8N5ASBMF",
+   "https://www.superpages.com/salem-nh/auto-repair-shops",
+   "https://reviews.birdeye.com/mobile-welding-auto-repair-156044300417167",
+   "http://mwautorepair.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1499",
+  "name": "C and M Towing",
+  "open": "unsure",
+  "why": "No listing found for this name in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Nothing found online to confirm the business or its phone.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/salem-nh/auto-repair-shops"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1522",
+  "name": "R. Adams Property Services",
+  "open": "unsure",
+  "why": "No listing found for this name in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "none",
+  "note": "Nothing found online to confirm the business or its phone.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://bbb.org/us/nh/salem/category/property-management"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1546",
+  "name": "Project Soul Yoga",
+  "open": "yes",
+  "why": "Its website lists December 2026 classes and events",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "https://projectsoulyoga.com/",
+  "website_state": "fine",
+  "note": "Has a current website that fits a phone. The phone on record could not be confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/ProjectSoulYoga",
+  "source": [
+   "https://projectsoulyoga.com/",
+   "https://linktr.ee/ProjectSoulYoga",
+   "https://r.yogaalliance.org/TeacherPublicProfile?tid=222868"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1621",
+  "name": "Lynch Chiropractic",
+  "open": "probably",
+  "why": "Directory listings and an active NPI registry entry agree; no dated 2026 item seen",
+  "phone": "(603) 890-1123",
+  "phone_ok": "listed",
+  "website": "https://idealbodyandwellnesscenter.com",
+  "website_state": "ask",
+  "note": "The site at this address for Ideal Body and Wellness Center, idealbodyandwellnesscenter.com, refused to load, so check it by hand. The domain on record is dead.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.stedi.com/site/npi-registry/npis/1609086958",
+   "https://bbb.org/us/nh/salem/category/health-and-wellness",
+   "https://idealbodyandwellnesscenter.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1633",
+  "name": "RG Motors",
+  "open": "yes",
+  "why": "Google reviews on Birdeye dated December 2026",
+  "phone": "(603) 506-5766",
+  "phone_ok": "site",
+  "website": "https://www.rg-motors.com/",
+  "website_state": "fine",
+  "note": "Has a good dealer website. It shows (603) 506-5766, not the number on record; that may be a call-recording number.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.7 (31)",
+  "page": "",
+  "source": [
+   "https://www.rg-motors.com/",
+   "https://reviews.birdeye.com/rg-motors-170888732107338"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1644",
+  "name": "Pellet Stove Master",
+  "open": "probably",
+  "why": "Superpages and Manta listings agree; no dated 2026 item seen",
+  "phone": "(603) 553-7402",
+  "phone_ok": "listed",
+  "website": "http://www.pelletstovemaster.com/",
+  "website_state": "ask",
+  "note": "Their website shows a bot check, so check it by hand. Superpages links the shop to eastcoasthearth.com, which also shows one.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://cars.superpages.com/salem-nh/range-oven-dealers",
+   "https://www.manta.com/mb_54_E02E5_CS5/masonry_stone_setting_and_other_stone_work/salem_nh",
+   "http://www.pelletstovemaster.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1645",
+  "name": "Patsy's House Daycare and Learning Center",
+  "open": "probably",
+  "why": "Several undated listings agree on name, address and phone",
+  "phone": "(603) 898-5655",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "No website found. The Facebook page on record asks for a login, so it was not checked. State license status not confirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "https://www.facebook.com/176163105811995",
+  "source": [
+   "https://www.care.com/b/l/patsy-s-house-day-care-learning/salem-nh",
+   "https://www.trulia.com/schools/NH-salem-patsy_s_house_daycare_learning_center-5700091171",
+   "https://thedaycarebook.pages.dev/daycare/patsys-house-day-care-learning-center"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1670",
+  "name": "Tony Coppola Plumbing & Heating",
+  "open": "unsure",
+  "why": "No listing found for this name in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://www.TheShackk.com/",
+  "website_state": "down",
+  "note": "The website on record (theshackk.com) no longer resolves. Nothing confirms the phone or that the business is active.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://www.TheShackk.com/",
+   "https://bbb.org/us/nh/salem/category/plumbing-and-heating"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1704",
+  "name": "Genesse Auto Repair Inc",
+  "open": "yes",
+  "why": "Carfax reviews from 2026 (seen in search results)",
+  "phone": "(603) 898-1899",
+  "phone_ok": "listed",
+  "website": "https://genesse.autos/",
+  "website_state": "down",
+  "note": "The website listings give (genesse.autos) now shows a may-be-for-sale page, and genesseautorepair.com does not resolve. Superpages lists a different number, (603) 898-6940.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.9 (136)",
+  "page": "",
+  "source": [
+   "https://www.carfax.com/Reviews-Genesse-Auto-Repair-Inc-Salem-NH_1RLGQX61EC",
+   "https://startpage.mapquest.com/us/new-hampshire/genesse-auto-repair-367401",
+   "https://reviews.birdeye.com/genesse-auto-repair-inc-156041698628659",
+   "https://genesse.autos/",
+   "https://www.superpages.com/salem-nh/auto-repair-shops"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-1707",
+  "name": "Todisco Auto Salvage",
+  "open": "unsure",
+  "why": "No listing for this name at 74 Wheeler Ave found in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "",
+  "website_state": "ask",
+  "note": "A used-parts listing at 74 Wheeler Ave is under Bruce's Garage, (603) 893-0827. The email on record points to todiscotowing.com, which showed a bot check and was not read.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.superpages.com/north-salem-nh/used-rebuilt-auto-parts",
+   "https://ai.fmcsa.dot.gov/SMS/Carrier/912603/CompleteProfile.aspx",
+   "https://todiscotowing.com/"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-2641",
+  "name": "Gadget Monkeys",
+  "open": "unsure",
+  "why": "No listing found for this name in two searches",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://fusion5motorosports.com/",
+  "website_state": "down",
+  "note": "The site on record is dead, and the email domain gmonkeys.com now forwards to an unrelated news site.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "http://fusion5motorosports.com/",
+   "http://gmonkeys.com"
+  ],
+  "date": "2026-12-24"
+ },
+ {
+  "id": "SNH-2739",
+  "name": "Residential Roofing & Siding",
+  "open": "probably",
+  "why": "RoofVista page updated June 2026 shows it operating, with a customer review then marked 4 months old",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://residentialroofingnh.com/",
+  "website_state": "down",
+  "note": "Website is dead. No listing showed the phone on record, so it is unconfirmed.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "4.3 (16)",
+  "page": "",
+  "source": [
+   "https://roofvista.com/directory/nh/residential-roofing-siding-salem-nh",
+   "https://reviews.birdeye.com/residential-roofing-siding-110186493",
+   "http://residentialroofingnh.com/"
+  ],
+  "date": "2026-12-24"
+ }
+]

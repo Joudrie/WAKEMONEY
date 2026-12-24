@@ -122,6 +122,12 @@ PUB=re.compile(r"^city of |^n/a$|county district|irish american club|market stre
 SOC=re.compile(r'\.as\.me|facebook\.|instagram\.|yelp\.|linktr|doordash|grubhub|ubereats|toasttab|slicelife|clover\.com|seamless|opentable|vagaro|booksy|styleseat|schedulicity|mapquest|yellowpages|google\.|tripadvisor|healthgrades|zocdoc|psychologytoday|linkedin|menufy|beyondmenu|chownow|square\.site|thumbtack|houzz|angi\.|nextdoor|glossgenius|fresha|mindbodyonline',re.I)
 FREE=re.compile(r'wixsite|weebly\.com|business\.site|godaddysites|wordpress\.com|blogspot|webs\.com|homestead|tripod|angelfire|site123|sites\.google|netfirms|yolasite|jimdo',re.I)
 
+# From Peabody, Medford and Malden. Kept on lines of their own, so two chats can add names without a clash.
+_or=lambda r,x:re.compile(r.pattern+'|'+x,re.I)
+OWN=_or(OWN,r"alamo roast|easy clean carpet|allstate power|michaels limo|precision collision repair|simply lawn care|off road motor sports|ford tavern|modern hardware|hallmark adjustment|bodhi wireless")
+MALL=_or(MALL,r"^bmw$|colonial volkswagen|york kia|grava mitsu|iloveki?c?kboxing|thrive pet health|biological specialty|\bmini of |lamborghini|harvard vanguard|\bdialysis\b|at nordstrom|\bmr\.? handyman|ryan family amusements")
+PUB=_or(PUB,r"\bat tufts|steve tisch|^jackson gym$|haskell hall|^richardson house$|institute for global lead|after school program|instructional rounds|law enforcement action|ames and lunder|division on addiction|^my ombudsman|hibernian club|neagle apartments|^commerce place$|bryant terrace|ledgewood estates|malden emergency center|^emerge$")
+
 def site(b):
     best=None
     for u in b['sites'][:2]:
@@ -170,6 +176,13 @@ for b in B:
     b.update(tier=t,tier_why=wy); b['site_score'],b['site_state'],b['site_note']=site(b)
 # ---- 5. a second look: some have a working site at another address, and some only looked broken to a robot
 FM=re.compile(r'gmail|yahoo|hotmail|aol|comcast|verizon|outlook|icloud|msn|live\.com|att\.net|gmal|me\.com|rcn|sbcglobal|ymail|mac\.com|earthlink')
+def mail(b):
+    """The first address that is plainly the business's. A Gmail or Yahoo one with nothing of the business's name in it is somebody's own, and the list is public."""
+    n=re.sub(r"['’`]",'',b['name'].lower()); w=[x[:5] for x in re.findall(r'[a-z]{3,}',n) if x not in('the','and','inc','llc')]; ini=''.join(x[0] for x in re.findall(r'[a-z0-9]+',n))[:3]
+    for e in b['emails']:
+        l,_,d=e.partition('@'); l=re.sub(r'[^a-z]','',l.lower())
+        if d and (not FM.search(d.lower()) or any(x in l for x in w) or len(ini)>2 and ini in l): return e
+    return ''
 def cands(b):
     w=re.sub(r"['’`]",'',b['name'].lower()).replace('&',' and '); w=re.sub(r'\b(inc|llc|llp|pc|corp|co|ltd|dmd|dds|md)\b\.?',' ',w); w=re.sub(r'[^a-z0-9 ]',' ',w).split()
     nw=[x for x in w if x not in('of','at','in',*LOWS,ST.lower(),'the')]; s=[]
@@ -270,7 +283,7 @@ O=[];FA=[]
 for i,b in enumerate(B):
     s,k,t=b['site_score'],b['site_state'],b['tier']
     col='RED' if t=='D' else 'CHECK' if k=='check' else ('YELLOW' if (s or 0)<60 else 'RED') if t=='C' else 'GREEN' if s<=45 else 'YELLOW' if s<75 else 'RED'
-    O.append(dict(n=b['name'],c=col,r=t,t=nice(b['cat']),w='; '.join(x for x in [b['site_note'],b['tier_why'] if t in 'CD' else ''] if x),a=b['addr'],k='Not yet',p=fp(f1(b['phones'])),e=f1(b['emails']),u=f1(b['sites'])))
+    O.append(dict(n=b['name'],c=col,r=t,t=nice(b['cat']),w='; '.join(x for x in [b['site_note'],b['tier_why'] if t in 'CD' else ''] if x),a=b['addr'],k='Not yet',p=fp(f1(b['phones'])),e=mail(b),u=f1(b['sites'])))
     if len(LOWS)>1 and b.get('ct'): O[-1]['ct']=b['ct']
     O[-1]['i'],O[-1]['q']=kind(O[-1]),prob(O[-1]['w'])
     o={}; rows=[r for n in {re.sub(r'\W+',' ',b['name'].upper()).strip()} for r in LN.get(n,[])] or [r for L in LN.values() for r in L if nk(r['BorrowerName'])==b['key'] and any(r['NAICSCode'] in x for x in b['notes'])]

@@ -26,11 +26,11 @@ def score(rows,facts,keep=None):
         json.dump(dict(town=T,all=rows,facts=facts),open(D+'/clean.json','w')); p=subprocess.run(['node',R+'/tools/columns.mjs','add',D+'/clean.json'],capture_output=True,text=True)
         if p.returncode: sys.exit(p.stderr)
         k=[t['n'] for t in TT].index(T); return [a for a in J(PV+'all.json') if (a.get('tn') or 0)==k],e
-FREE=re.compile(r'@(gmail|yahoo|hotmail|aol|comcast|verizon|outlook|icloud|msn|live|att|me|rcn|sbcglobal|ymail|mac|earthlink|protonmail|charter)\.',re.I)
-def own(e,n):   # a free mail address stays only if it carries the business's own name
-    if not e or not FREE.search(e): return e
-    l=re.sub(r'[^a-z]','',e.split('@')[0].lower()); w=[x for x in re.findall('[a-z]{4,}',n.lower())]; j=re.sub('[^a-z]','',n.lower())
-    return e if any(x[:5] in l for x in w) or len(l)>4 and l[:6] in j else ''
+# This list is public. A free mail address (Gmail and the like) stays only if it plainly belongs to a business, with a trade in it, like sunriseauto@. Anything that could be a person's own is dropped.
+FREE=re.compile(r'@(.*\.)?(gmail|gmal|googlemail|yahoo|hotmail|aol|comcast|verizon|outlook|icloud|msn|live|att|me|rcn|sbcglobal|ymail|rocketmail|mac|earthlink|proton|protonmail|pm|charter|myfairpoint|fairpoint|tds|metrocast|rr|roadrunner|netzero|juno|gmx|mail|optonline|cox|bellsouth|prodigy|mindspring|netscape|worldnet|excite|email|usa|zoho|inbox|conversent|galaxyinternet|shore|gis|tiac|attbi|mediaone|netway|worldpath|ttlc|adelphia|spectrum|frontier|frontiernet|windstream|q|centurylink|suddenlink)\.[a-z.]+$',re.I)
+TRADE=re.compile(r'auto(?!n)|motors?(?![a-z]*ola)|tires?$|towing|garage|collision|plumbing|heating|hvac|electric|roofing|construct|contract(or|ing)|builders?|building|remodel|painting|landscap|lawncare|treeservice|treecare|masonry|fence|flooring|tileand|cleaning|cleaners|salon|hair|nails|barbershop|beauty|dayspa|medspa|lashes|skincare|tattoo|pizza|restaurant|cafe|coffee|bakery|cakes|catering|grill|kitchen|market|liquor|store|(?<!bi)shop|boutique|jewel|florist|flowers|dental|dentist|orthodon|chiro|massage|wellness|therapy|yoga|pilates|fitness|dance|karate|martialarts|studio|photo|printing|designs?$|lawoffice|lawfirm|lawgroup|legal|accounting|taxservice|insurance|realty|realtor|realestate|properties|daycare|childcare|preschool|learning|school|academy|petcare|grooming|veterin|marine$|movers|transport|limo|taxi|travel|clinic|optical|glass|cabinets?|woodwork|carpentry|repair|services?$|office|info$|^info|company|llc',re.I)
+def own(e,n): return e if e and (not FREE.search(e) or TRADE.search(e.split('@')[0])) else ''
+MAIL=re.compile(r'[\w.+-]+(?:@|%40)[\w-]+\.[\w.]+')
 def same(n,u):   # the web address carries the business's name
     h=re.sub('[^a-z]','',re.sub(r'^https?://(www\.)?','',u.lower()).split('/')[0].rsplit('.',1)[0]); g=set(T.lower().split())|{'north','shore','auto','home','services','service','construction','center','salon','company','care'}
     w=[x for x in re.findall('[a-z]{4,}',re.sub("['’]",'',n.lower())) if x not in g]; return any(x[:6] in h for x in w) or not w
@@ -39,6 +39,9 @@ def clean():
     for a,f in zip(d['all'],d['facts']):
         if f.get('l') or not f.get('o') and a['t']=='Civic organization': a['a']=''   # often somebody's house
         a['e']=own(a['e'],a['n'])
+        if a.get('ct'): c=re.sub(r' Ma\b.*|, .*|^Town Of ','',a['ct']); a['ct']={'S Hamilton':'South Hamilton','Manchester-By-The-Sea':'Manchester-by-the-Sea','Manchester By The Sea':'Manchester-by-the-Sea','Manchester':'Manchester-by-the-Sea'}.get(c,c)
+        for k in('n','w','u'): a[k]=MAIL.sub(lambda m:m[0] if own(m[0].replace('%40','@'),'') else '',a[k]) if '@' in a[k] or '%40' in a[k] else a[k]
+        if f.get('s') and MAIL.search(f['s']): del f['s']
     PH=J(D+'/phone.json') if os.path.exists(D+'/phone.json') else {}
     W=J(D+'/web.json') if os.path.exists(D+'/web.json') else {}; C=collections.Counter(); Z=set(A[1].split(',')); odd=[]
     for a in d['all']:
