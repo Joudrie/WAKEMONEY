@@ -1,12 +1,15 @@
 # Gathers every business in one town from public records and tests every website.
-#   python3 -I tools/town.py Saugus 01906 -71.08,-70.96,42.41,42.52 <raw folder>
-# The raw folder needs ppp/*.txt (rows of the federal loan files that mention the town), npi2.json (health registry) and eo_ma.csv (nonprofit list).
+#   python3 -I tools/town.py Saugus 01906 -71.08,-70.96,42.41,42.52 <raw folder> [NH] ["other town,village"]
+# Several zip codes: 01901,01902. A name like "Salem NH" is looked up as Salem. Places from the other towns named share the list, and each row says its town in ct.
+# The raw folder needs ppp/*.txt (rows of the federal loan files that mention the town), npi2.json (health registry) and eo_ma.csv (nonprofit list, eo_nh.csv in New Hampshire).
 # Run it again until it stops saying "more to do". Then open the odd looking websites in a real browser with  node tools/look.js <raw folder>  and run this once more.
 # Writes <raw folder>/town.json: the same kind of rows as private/all.json and private/facts.json. Nothing here is sent to anybody.
 import json,re,csv,sys,os,glob,time,subprocess,collections,concurrent.futures as cf,urllib.parse as up,urllib.request
 TOWN,ZIP,BOX,R=sys.argv[1],sys.argv[2],[float(x) for x in sys.argv[3].split(',')],sys.argv[4].rstrip('/')+'/'
-low=TOWN.lower(); J=lambda f:json.load(open(R+f)); have=lambda f:os.path.exists(R+f)
-SUF=r"\b(inc|incorporated|llc|llp|pllc|pc|p c|corp|corporation|co|company|ltd|lp|the|of|and|at|wakefield|"+low+r"|ma|dba|dmd|dds|md|cpa|pllc|group|services|service)\b"
+ST=(sys.argv[5:] or ['MA'])[0].upper(); ZIPS=ZIP.split(','); CITY=re.sub(r' '+ST+'$','',TOWN); LOWS=[x.strip().lower() for x in [CITY]+(sys.argv[6].split(',') if len(sys.argv)>6 else []) if x.strip()]
+low=LOWS[0]; lows='(?:'+'|'.join(map(re.escape,LOWS))+')'; stre={'MA':'(?:ma|mass)','NH':r'(?:nh|n\.h|new hampshire)'}[ST]
+J=lambda f:json.load(open(R+f)); have=lambda f:os.path.exists(R+f)
+SUF=r"\b(inc|incorporated|llc|llp|pllc|pc|p c|corp|corporation|co|company|ltd|lp|the|of|and|at|wakefield|"+lows+r"|"+ST.lower()+r"|dba|dmd|dds|md|cpa|pllc|group|services|service)\b"
 def nk(s):
     s=re.sub(r"['’`]",'',(s or '').lower()); s=re.sub(r'[^a-z0-9]+',' ',s)
     t=re.sub(SUF,' ',s).split(); return ' '.join(t) or s.strip()
@@ -15,7 +18,7 @@ def num(a):
 def ph(p):
     d=re.sub(r'\D','',p or ''); return d[-10:] if len(d)>=10 else ''
 B=[];byphone={};byname=collections.defaultdict(list)
-def add(name,src,cat='',addr='',phones=(),sites=(),socials=(),emails=(),brand=None,conf=None,status=None,note='',match_only_name=False):
+def add(name,src,cat='',addr='',phones=(),sites=(),socials=(),emails=(),brand=None,conf=None,status=None,note='',match_only_name=False,ct=''):
     k=nk(name)
     if not k: return
     P=[x for x in map(ph,phones or ()) if x]; b=None
@@ -40,6 +43,7 @@ def add(name,src,cat='',addr='',phones=(),sites=(),socials=(),emails=(),brand=No
     for p in P: byphone.setdefault(p,b)
     b['brand']=b['brand'] or brand; b['conf']=max(b['conf'],conf or 0); b['status']=status if status=='permanently_closed' else (b['status'] or status)
     if note: b['notes'].append(note)
+    b['ct']=b.get('ct') or (ct or '').title()
 
 # ---- 1. the map
 if not have('ov.json'):
@@ -48,31 +52,31 @@ if not have('ov.json'):
     x=urllib.request.urlopen(H+f'?list-type=2&prefix=release/{rel}/theme=places/type=place/').read().decode(); F=[H+k for k in re.findall('<Key>(.*?)</Key>',x) if k.endswith('.parquet')]
     c=duckdb.connect(); c.execute("install httpfs; load httpfs;")
     L=c.execute(f"""select id, names.primary as name, basic_category as cat, brand.names.primary as brand, confidence, websites, socials, emails, phones, addresses[1].freeform as addr, addresses[1].locality as town, addresses[1].postcode as zip, operating_status
-from read_parquet({F}) where bbox.xmin between {BOX[0]} and {BOX[1]} and bbox.ymin between {BOX[2]} and {BOX[3]} and (lower(addresses[1].locality)=? or addresses[1].postcode like ?)""",[low,ZIP+'%']).df().to_dict('records')
+from read_parquet({F}) where bbox.xmin between {BOX[0]} and {BOX[1]} and bbox.ymin between {BOX[2]} and {BOX[3]} and (lower(addresses[1].locality) in ({','.join('?'*len(LOWS))}) or left(addresses[1].postcode,5) in ({','.join('?'*len(ZIPS))}))""",LOWS+ZIPS).df().to_dict('records')
     json.dump(L,open(R+'ov.json','w'),default=lambda v:v.tolist() if hasattr(v,'tolist') else str(v))
 ok=lambda v:v if isinstance(v,(list,str)) or isinstance(v,float) and v==v else None
 
 # ---- 2. one row per place
 for x in sorted(J('ov.json'),key=lambda x:-(x['confidence'] or 0)):
-    if x['name']: add(x['name'],'map data',ok(x['cat']),ok(x['addr']),ok(x['phones']),ok(x['websites']),ok(x['socials']),ok(x['emails']),ok(x['brand']),x['confidence'],ok(x['operating_status']))
+    if x['name']: add(x['name'],'map data',ok(x['cat']),ok(x['addr']),ok(x['phones']),ok(x['websites']),ok(x['socials']),ok(x['emails']),ok(x['brand']),x['confidence'],ok(x['operating_status']),ct=ok(x['town']))
 n0=len(B)
 for r in J('npi2.json'):
     b=r['basic']; o=[x['organization_name'] for x in r.get('other_names',[]) if x.get('organization_name')]
     a=[a for a in r['addresses'] if a['address_purpose']=='LOCATION'][0]; tx=(r.get('taxonomies') or [{}])[0].get('desc') or ''
-    add((o[0] if o else b['organization_name']).title(),'federal health registry','dental_clinic' if 'Dent' in tx else 'health_care',a['address_1'].title(),[a.get('telephone_number')],note=tx)
+    add((o[0] if o else b['organization_name']).title(),'federal health registry','dental_clinic' if 'Dent' in tx else 'health_care',a['address_1'].title(),[a.get('telephone_number')],note=tx,ct=a['city'])
 SECT={'722':'restaurant','812':'personal_or_beauty_service','238':'home_service','236':'home_service','811':'automotive_service','561':'home_service','541':'professional_service','531':'real_estate_service','523':'financial_service','524':'financial_service','441':'auto_dealer','713':'gym','621':'health_care','624':'social_or_community_service','813':'civic_organization','445':'food_and_beverage_store'}
 HD='LoanNumber,DateApproved,SBAOfficeCode,ProcessingMethod,BorrowerName,BorrowerAddress,BorrowerCity,BorrowerState,BorrowerZip,LoanStatusDate,LoanStatus,Term,SBAGuarantyPercentage,InitialApprovalAmount,CurrentApprovalAmount,UndisbursedAmount,FranchiseName,ServicingLenderLocationID,ServicingLenderName,ServicingLenderAddress,ServicingLenderCity,ServicingLenderState,ServicingLenderZip,RuralUrbanIndicator,HubzoneIndicator,LMIIndicator,BusinessAgeDescription,ProjectCity,ProjectCountyName,ProjectState,ProjectZip,CD,JobsReported,NAICSCode,Race,Ethnicity,UTILITIES_PROCEED,PAYROLL_PROCEED,MORTGAGE_INTEREST_PROCEED,RENT_PROCEED,REFINANCE_EIDL_PROCEED,HEALTH_CARE_PROCEED,DEBT_INTEREST_PROCEED,BusinessType,OriginatingLenderLocationID,OriginatingLender,OriginatingLenderCity,OriginatingLenderState,Gender,Veteran,NonProfit,ForgivenessAmount,ForgivenessDate'.split(',')
 LN=collections.defaultdict(list); BT=set()
 for f in glob.glob(R+'ppp/*.txt'):
     for r in csv.reader(open(f,errors='ignore')):
-        if len(r)==53 and r[6].strip().lower()==low and r[7]=='MA': d=dict(zip(HD,r)); LN[re.sub(r'\W+',' ',d['BorrowerName'].upper()).strip()].append(d)
+        if len(r)==53 and r[6].strip().lower() in LOWS and r[7]==ST: d=dict(zip(HD,r)); LN[re.sub(r'\W+',' ',d['BorrowerName'].upper()).strip()].append(d)
 person=0
 for L in LN.values():
     r=L[0]; t=r['BusinessType'].lower(); nm=r['BorrowerName']
     if ('self-employed' in t or 'sole prop' in t or 'independent' in t) and not re.search(r'llc|inc|corp|salon|hair|nail|clean|construct|land|paint|electric|plumb|design|studio|auto|servic|shop|cafe|pizza|barber|day ?care|photo|consult|&',nm,re.I): person+=1; continue
-    add(nm.title(),'federal loan record',SECT.get(r['NAICSCode'][:3],'corporate_or_business_office'),r['BorrowerAddress'].title(),note=f"NAICS {r['NAICSCode']}, {r['JobsReported']} jobs (2020-21)")
-for r in csv.DictReader(open(R+'eo_ma.csv')):
-    if r['CITY'].strip().lower()==low: add(r['NAME'].title(),'IRS nonprofit list','civic_organization',r['STREET'].title())
+    add(nm.title(),'federal loan record',SECT.get(r['NAICSCode'][:3],'corporate_or_business_office'),r['BorrowerAddress'].title(),note=f"NAICS {r['NAICSCode']}, {r['JobsReported']} jobs (2020-21)",ct=r['BorrowerCity'])
+for r in csv.DictReader(open(R+f'eo_{ST.lower()}.csv')):
+    if r['CITY'].strip().lower() in LOWS: add(r['NAME'].title(),'IRS nonprofit list','civic_organization',r['STREET'].title(),ct=r['CITY'])
 for b in B: b['sources']=sorted(b['sources'])
 print('map',n0,'all',len(B),'loan rows that are only a person\'s name, left out',person,collections.Counter(s for b in B for s in b['sources']))
 
@@ -112,9 +116,9 @@ CH=re.compile(r"(?<![a-z])(?:dunkin|cvs|walgreens|7.?eleven|mcdonald'?s\b|circle
 NB=re.compile(r"\bschool\b|church|parish|town of|department|playground|\bpark\b|cemetery|memorial|house \(|house$|library|council on aging|food pantry|trust\b|condominium|association|foundation|\blodge\b|knights of|scout|pto\b|booster|club inc|post \d",re.I)
 OWN=re.compile(r"allstate env|emily aarons|writing coach|bp eatery|best choice home insp|bernardi wood|independent honda|rhonda|coach 1\b|allstate care|tom's east side|lucey|j michaels salon|laura michaels|jessica ford|viking world|counsel (&|and) coach|recovery coach|regal coach|fairchild net|smokey'?s|carters hill|burlington sew|aaron'?s taco|chimney savers|michaels oil|jiffy mart|amato'?s liquor|bella noel|avalon (motel|hosp)|all tech|dom's post|square one pizza|kane'?s|mcr chiro|saugus eye|matthew crampton",re.I)
 MALL=re.compile(r"(?<![a-z])(?:piercing pagoda|dick's sporting|town fair tire|visionworks|mavis|\blowe'?s\b|floor (and|&) decor|la fitness|ethan allen|victoria'?s secret|elements massage|honey ?baked|champs sports|la-?z-?boy|bernie (&|and) phyl|big y\b|foot locker|cardsmart|american legion|hannoush|quick lane|stop (&|and) shop|bob's discount|\blids\b|f45|burger king|\bsavers\b|\bdsw\b|hot topic|harbor freight|110 grill|panera|pearle vision|wendy'?s\b(?! (fam|day))|raising cane|sullivan tire|five guys|skechers|goddard school|carter'?s\b|batteries plus|taco bell|tropical smoothie|wingstop|paper store|mattress firm|\bati physical|sephora|european wax|joint chiropractic|trader joe|petsmart|5\.11|massage envy|applebee|\bkfc\b|\bihop\b|home depot|buffalo wild|\bpetco\b|vitamin shoppe|\bww studio|weight ?watchers|salvation army|best buy|orange leaf|chipotle|charley'?s (cheese|phil)|keyme|bath (&|and) body|aeropostale|\bjourneys\b|claire'?s\b|zumiez|old navy|hollister|sherwin|jackson hewitt|nothing bundt|for eyes|oshkosh|lakeshore learning|russell cellular|wireless agent|hand (&|and) stone|all my sons|clear channel|kelly nissan|central rock gym|banfield|play it again|get in shape for women|\buno (pizz|chic)|toys ?.?r.? ?us|acrisure|senior helpers|walgreen co\b|ehrlich pest|randstad|\boptum\b|pearson prof|finance of america|new england rehabilitation|winchester (hospital|physician)|woburn dialysis|hogan tire|jn phillips|belknap white|\bnewpro\b|woburn jaguar|rotor rooter|raytheon|toyota auto parts|progressive insurance|dollar rent a|glass america|linc mechanical|hyatt|sonesta|safesplash|expedia cruise|fastsigns|\bfyzical|everbowl|the little gym|wild birds unl|ll flooring|pizza hut|^cava\b|\bames tools|\bdeltek|genji|pearson vue|sun (&|and) ski|metal supermarkets|new american funding|prosource|alphagraphics|home matters care|boost home health|lifestance|recruiting office|yamato transport|gei consultants|berkshire hathaway home|boston sports club|smart center|flagship motorcars|abercrombie|\bvuori|miniluxe|anthropologie|allmodern|bond vet|tommy bahama|skin laundry|kendra scott|\bgorjana|altar'?d state|\blevi'?s\b|\blush cosm|sweetgreen|legal c bar|legal sea|^apple$|free people|\bboloco|indochino|^casper\b|capital one|^rowan mark|eastern mountain|bluemercury|soft surroundings|\bchico'?s\b|vineyard vines|^j\.? ?jill|\bevereve|white house black|roosters men|lucky brand|hanna anders|paper source|it'?sugar|charlotte tilbury|eddie bauer|california pizza|\bfatface|\bglowbar|\bfaherty|wagamama|peet'?s coffee|\bivivva|muse paint|\btumi\b|sunrise of|mercedes-benz of|99 rest|\bhotworx|homewell|\basbury|state (&|and) liberty|oola bowls|\bsobol\b|davio'?s|j\.?p\.? licks|\bwahlburg|\bcarhartt|herb chambers|fuddruckers|k&g fashion|caff[eè] nero|goodwill|nuvia dental|fitness together|artis senior|shops at saugus|alloy personal|beltone|sunglass hut|spirit halloween|\bmac cosmetics|geek squad|coinme|lenscrafters|charlotte russe|\bsquare one\b|boss menswear|hugo boss|homegoods|auntie anne|\bsnipes\b|my salon suite|budget (car|truck)|bridgewell|club pilates|cpr cell|cell phone repair cpr|donuts? (i+|v?i*|iv|inc)\b.*(inc|llc)|donut (i+|v?i*) |macy'?s|h ?& ?m\b|zales|\bkay jewel|\bgnc\b(?! home)|gamestop|spencer'?s|pacsun|american eagle( outf.*| store.*)?$|\baerie\b|\bexpress\b.*mall|forever 21|\bgap\b|banana republic|old country buffet|olive garden|red lobster|outback|longhorn|texas roadhouse|chili'?s|tgi ?friday|cheesecake factory|dave (&|and) buster|\btarget\b|walmart|kohl'?s|marshalls|t\.? ?j\.? ?maxx|^burlington( coat.*| stores?.*)?$|ross dress|michaels\b(?!'? \w+ (salon|law))|jo-?ann( fabric.*|s|)$|staples|office depot|barnes (&|and) noble|\bulta\b|sally beauty|rite aid|\baldi\b|market basket|costco|bj'?s\b|sleep number|^jared\b( the| gall|$)|\bat&t|verizon|t-?mobile|sprint|cricket wireless|metro by|boost mobile|xfinity|comcast|redbox|blue ?rhino|minute ?key|exxon|\bgulf\b|\bcitgo|speedway|\bbp\b|lukoil|firestone( complete.*| auto.*| tire.*)?$|goodyear(?! elem)|monro\b|pep boys|meineke|maaco|aamco|hertz|\bavis\b|public storage|cubesmart|extra space|life storage|red roof|motel 6|super 8|holiday inn|hampton inn|comfort inn|days inn|quality inn|marines? recruit|aspen dental|convenientmd|carewell|afc urgent|quest diag|labcorp|fresenius|davita|clearchoice|tempur|crumbl|insomnia cook|krispy|jamba|panda express|sbarro|cinnabon|shake shack|smashburger|popeyes|chick-fil|sonic drive|dairy queen|baskin|ben (&|and) jerry|build-a-bear|yankee candle|torrid|lane bryant|jd sports|finish line|famous footwear|rainbow shops|^windsor( store.*| at .*| radio.*)?$|\bbuckle\b|swarovski|pandora jewel|warby|america's best|empire beauty|regis\b|hair ?cuttery|sport clips|floyd'?s 99|tide clean|fantastic sams|signature ?style|mastercuts|smartstyle|dollar general|family dollar|five below|petland|tractor supply|\brei\b|golf galaxy|guitar center|jiffy|safelite|u-?haul|penske|ryder|sunrun|vivint|servpro|servicemaster|stanley steemer|roto-?rooter|terminix|orkin\b|trugreen|merry maids|molly maid|two men and|1-?800|chamberlain (univ|coll)|primrose|aggregate industries|elizabeth grady|bay ?state physical|north shore physicians|federal realty|shred nations|vinted|world insurance|mass general|beth israel|lahey|tufts med|ups access|access point|gold'?s gym|crunch fitness|workout world|\bretro ?fitness|sylvan learn|code ninjas|kiddie academy|learning express|men'?s wearhouse|jos\.? a\.? bank|david'?s bridal|tuxedo by|things remembered|vera bradley|lululemon|athleta|^coach\b( outlet.*| store.*)?$|nine west|payless|sketchers|timberland\b|\bnike\b|adidas\b(?! print)|under armour|\bpuma\b|perfumania|sunglass|piercing pagoda|teavana|godiva|lindt|see'?s candies|gymboree|children'?s place|justice\b.*mall|disney|\blego\b|hallmark (?!law|elec|plumb|construct)|party city|big lots|christmas tree shop|bed bath|pier 1|cost plus|crate (&|and) barrel|pottery barn|west elm|williams.sonoma|raymour|jordan'?s furniture|ashley (furn|home)|rent-?a-?center|aaron'?s\b|bright horizons|little sprouts|huntington learning|\bavalon\b)",re.I)
-LOC=re.compile(r'//(www\.)?(locations?|stores?|local|restaurants|office|offices)\.|/(stores?|locations?|store-locations?|store-locator|storelocator|clubhome|kiosks?)[/.]|/(ma|massachusetts)/'+low+r'|utm_source=.{0,20}(yext|gmb|google)',re.I)
+LOC=re.compile(r'//(www\.)?(locations?|stores?|local|restaurants|office|offices)\.|/(stores?|locations?|store-locations?|store-locator|storelocator|clubhome|kiosks?)[/.]|/(ma|massachusetts|nh|new-hampshire)/'+lows+r'|utm_source=.{0,20}(yext|gmb|google)',re.I)
 DIR=re.compile(r'hub\.biz|trustthisbiz|saugus\.net|chamberofcommerce|manta\.com|birdeye|mapquest|yellowpages|bizapedia|^g\.co$|bit\.ly|google\.',re.I)
-PUB=re.compile(r"^city of |^n/a$|county district|irish american club|market street (south|retail)|voter reg|cemetery|playground|\bpark$|youth (&|and) rec|\bfield$|fish (&|and) game|e-? ?z-? ?pass|middle school|elementary|little league|senior center|housing authority|\brmv\b|registry of motor|\btown of|police|fire dep|\bdpw\b|\bvfw\b|rod (&|and) gun|commuter|\bmbta\b|public (library|school)|recreation dep|"+low+r" (center|branch|station)$",re.I)
+PUB=re.compile(r"^city of |^n/a$|county district|irish american club|market street (south|retail)|voter reg|cemetery|playground|\bpark$|youth (&|and) rec|\bfield$|fish (&|and) game|e-? ?z-? ?pass|middle school|elementary|little league|senior center|housing authority|\brmv\b|registry of motor|\btown of|police|fire dep|\bdpw\b|\bvfw\b|rod (&|and) gun|commuter|\bmbta\b|public (library|school)|recreation dep|"+lows+r" (center|branch|station)$",re.I)
 SOC=re.compile(r'\.as\.me|facebook\.|instagram\.|yelp\.|linktr|doordash|grubhub|ubereats|toasttab|slicelife|clover\.com|seamless|opentable|vagaro|booksy|styleseat|schedulicity|mapquest|yellowpages|google\.|tripadvisor|healthgrades|zocdoc|psychologytoday|linkedin|menufy|beyondmenu|chownow|square\.site|thumbtack|houzz|angi\.|nextdoor|glossgenius|fresha|mindbodyonline',re.I)
 FREE=re.compile(r'wixsite|weebly\.com|business\.site|godaddysites|wordpress\.com|blogspot|webs\.com|homestead|tripod|angelfire|site123|sites\.google|netfirms|yolasite|jimdo',re.I)
 
@@ -168,12 +172,12 @@ for b in B:
 FM=re.compile(r'gmail|yahoo|hotmail|aol|comcast|verizon|outlook|icloud|msn|live\.com|att\.net|gmal|me\.com|rcn|sbcglobal|ymail|mac\.com|earthlink')
 def cands(b):
     w=re.sub(r"['’`]",'',b['name'].lower()).replace('&',' and '); w=re.sub(r'\b(inc|llc|llp|pc|corp|co|ltd|dmd|dds|md)\b\.?',' ',w); w=re.sub(r'[^a-z0-9 ]',' ',w).split()
-    nw=[x for x in w if x not in('of','at','in',low,'ma','the')]; s=[]
+    nw=[x for x in w if x not in('of','at','in',*LOWS,ST.lower(),'the')]; s=[]
     for e in b['emails']:
         d=e.split('@')[-1].lower()
         if d and not FM.search(d): s.append(d)
     j=''.join(w); k=''.join(nw)
-    if len(k)>=6: s+= [j+'.com',k+'.com',k+'ma.com',k+low+'.com',low+k+'.com']
+    if len(k)>=6: s+= [j+'.com',k+'.com',k+ST.lower()+'.com',k+low.replace(' ','')+'.com',low.replace(' ','')+k+'.com']
     old={re.sub(r'^https?://(www\.)?','',u).split('/')[0].lower() for u in b['sites']} if b['site_state']=='dead' and 'gone' in b['site_note'] else set()
     return [x for x in dict.fromkeys(s) if x not in old and len(x)<50][:6]
 def chk(t):
@@ -183,7 +187,7 @@ def chk(t):
     st=(b['addr'] or '').lower().split(',')[0]; st=' '.join(st.split()[:2])
     hit=[]
     if any(x and x in dg for x in ph): hit.append('phone')
-    if ZIP in l or re.search(r'(?<!north )'+low+r',?\s*(ma|mass)',l): hit.append('town')
+    if any(z in l for z in ZIPS) or re.search(r'(?<!north )'+lows+r',?\s*'+stre,l): hit.append('town')
     if len(st)>5 and st in l: hit.append('street')
     return i,d,c,f,hit,'name="viewport"' in l
 G=[b for b in B if b['tier']!='D' and b['site_state'] in('none','dead')]
@@ -267,6 +271,7 @@ for i,b in enumerate(B):
     s,k,t=b['site_score'],b['site_state'],b['tier']
     col='RED' if t=='D' else 'CHECK' if k=='check' else ('YELLOW' if (s or 0)<60 else 'RED') if t=='C' else 'GREEN' if s<=45 else 'YELLOW' if s<75 else 'RED'
     O.append(dict(n=b['name'],c=col,r=t,t=nice(b['cat']),w='; '.join(x for x in [b['site_note'],b['tier_why'] if t in 'CD' else ''] if x),a=b['addr'],k='Not yet',p=fp(f1(b['phones'])),e=f1(b['emails']),u=f1(b['sites'])))
+    if len(LOWS)>1 and b.get('ct'): O[-1]['ct']=b['ct']
     O[-1]['i'],O[-1]['q']=kind(O[-1]),prob(O[-1]['w'])
     o={}; rows=[r for n in {re.sub(r'\W+',' ',b['name'].upper()).strip()} for r in LN.get(n,[])] or [r for L in LN.values() for r in L if nk(r['BorrowerName'])==b['key'] and any(r['NAICSCode'] in x for x in b['notes'])]
     q=[re.match(r'NAICS (\d+), (\d+) jobs',x) for x in b['notes']]; q=[x for x in q if x]
