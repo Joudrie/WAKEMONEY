@@ -34,7 +34,7 @@ If they ask how many sites you've made, tell them you're just getting started an
 >
 > I don't want to send you any links, I know how annoying that is. If you're interested, we can do a quick call, or I can stop by and show you. Whatever your budget is, we can make something work.
 >
-> Have a good one, and happy holidays.
+> [sign-off]
 >
 > Sean Joudrie
 > [Your number]
@@ -51,7 +51,7 @@ If they ask how many sites you've made, tell them you're just getting started an
 >
 > I don't want to send you any links, I know how annoying that is. If you're interested, we can do a quick call, or I can stop by and show you. Whatever your budget is, we can make something work.
 >
-> Have a good one, and happy holidays.
+> [sign-off]
 >
 > Sean Joudrie
 > [Your number]
@@ -68,7 +68,7 @@ If they ask how many sites you've made, tell them you're just getting started an
 >
 > I don't want to send you any links, I know how annoying that is. If you're interested, we can do a quick call, or I can stop by and show you. Whatever your budget is, we can make something work.
 >
-> Have a good one, and happy holidays.
+> [sign-off]
 >
 > Sean Joudrie
 > [Your number]
@@ -85,7 +85,9 @@ If they ask how many sites you've made, tell them you're just getting started an
 >
 > If it's something you'd be interested in, I'd be happy to set up a quick call or stop by at a time that works for you. We can work with whatever budget you have. If there's somebody better to talk to, I'd really appreciate you passing it along.
 >
-> Thank you, and happy holidays to everyone in the office.
+> Thank you.
+>
+> [sign-off]
 >
 > Sean Joudrie
 > [Your number]
@@ -98,7 +100,7 @@ If they ask how many sites you've made, tell them you're just getting started an
 >
 > You said you wanted [the change they asked for], so I put that in.
 >
-> The full site is [regular price], one time. That covers [list the parts]. It's half to start and half when it's live. Take [$25] off for cash or check, and [$25] off if you pay it all up front. Paid in full goes to the front of the line. I can have something to show you by [day].
+> The full site is $800, one time. That covers [list the parts]. It's half to start and half when it's live. Take $25 off for cash or check, and $25 off if you pay it all up front. Paid in full goes to the front of the line. I can have something to show you around [day].
 >
 > Want me to go ahead?
 >
@@ -106,8 +108,8 @@ If they ask how many sites you've made, tell them you're just getting started an
 > [Your number]
 
 ## One follow-up
-The whole plan, day by day, is in **What to write back**. Send this two or three days later. Reply to your first email so they see both.
-> Hi [owner's name], just checking if you got a chance to look. Happy to change anything. If now's a bad time, tell me and I'll check back after New Year's.
+The whole plan, day by day, is in **What to write back**. Send this three days later, one time. Reply to your first email so they see both.
+> Hi [owner's name], just checking if you got a chance to look. Happy to change anything. If now's a bad time, tell me and I'll check back in a few weeks.
 
 ## Text message
 Only text someone who gave you their number.

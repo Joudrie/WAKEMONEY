@@ -3,7 +3,9 @@
 
 The site stays in **your** account until it's paid for. That's how you can take it down if they don't pay.
 
-Every text to send after this, ready to copy, is in **Reminders**. **The board** tells you which one is due today.
+Every text to send after this, ready to copy, is in **Reminders**. **The board** tells you which one is due today. Mark each step on it as you go: Half paid, Building, Live, Paid in full.
+
+**[half]** in a text is the dollar amount on their agreement or receipt.
 
 ## Set up once, before the first yes
 You already have what you need to get paid. No Stripe.
@@ -11,7 +13,8 @@ You already have what you need to get paid. No Stripe.
 2. **PayPal:** practice making one invoice so you know where it is. That's how people pay with a card. Skip the $14.99 a month invoice subscription. **PayPal can hold a new seller's money for [up to 21 days](https://www.paypal.com/us/brc/article/funds-availability),** so don't count on card money this week.
 3. **Cloudflare:** open an account at [cloudflare.com](https://www.cloudflare.com). This is where the websites live. The free plan covers a small business site.
 4. **Two-step login:** turn it on for your email, GitHub, Cloudflare, PayPal and Venmo. Those logins are what somebody would try to break into.
-5. **Practice once:** put a sample site online from start to finish before a real owner is waiting. Ask Claude to walk you through it.
+5. **Practice once:** put a sample site online from start to finish, and hand it over, before a real owner is waiting. Ask Claude to walk you through it.
+6. **Google reviews:** set up your free Google profile so the first review has somewhere to go. The steps are in **Where to go next**.
 
 Don't put client websites on GitHub's free hosting. [GitHub doesn't allow it](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) for running a business.
 
@@ -23,10 +26,13 @@ Tap **Documents**, then **Make an agreement**. Fill it in once and pick how they
 
 It's one sheet, front and back. The front is the price and a short version. The back is the full agreement. Give them a copy and keep one in your folder. On paper, take a picture of both sides of both copies.
 
-Take the money the same day and give them a receipt. Tap **Documents**, then **Make a receipt**. It fills itself in from the agreement. **Don't build the full site until it's signed and paid.** Both. **Text them the day you start,** because refunds change that day:
-> Hey [owner's name], I'm starting on your website today. I'll have something to show you by [day].
+Take the money the same day and give them a receipt. Tap **Documents**, then **Make a receipt**. It fills itself in from the agreement. **Don't build the full site until it's signed and paid.** Both.
 
-> Got it, thanks [owner's name]! That's [half] for the first half of your website. I'll have something for you to look at by [day].
+**When they pay:**
+> Got it, thanks [owner's name]! That's [half] for the first half of your website. I'll text you the day I start.
+
+**The day you really start.** Refunds change that day:
+> Hey [owner's name], I'm starting on your website today. I'll have something to show you around [day].
 
 ## 2. Get these the same day
 - **Who has the web address, and can they log in right now?** Ask this first. It's the thing most likely to hold you up
@@ -55,21 +61,21 @@ No payment ever goes through a website we build. We never see or store a card nu
 
 **Them paying you**
 - **Cash or check:** best one. No fee. Checks go to Sean Joudrie. Put it in your bank, and wait for it to clear before you build
-- **Venmo:** 1.9% plus 10 cents on a business profile, so $6.75 out of $350. On your personal one they have to mark it "goods and services," and it's 2.99%, so $10.47. [Venmo's fees](https://venmo.com/legal/fees/)
-- **Card or online:** send them a PayPal invoice. They can pay with a card and [don't need a PayPal account](https://www.paypal.com/us/business/accept-payments/invoice). It's 2.99% plus 49 cents by card, so about $11 out of $350
+- **Venmo:** 1.9% plus 10 cents on a business profile, so $7.70 out of $400. On your personal one they have to mark it "goods and services," and it's 2.99%, so $11.96. [Venmo's fees](https://venmo.com/legal/fees/)
+- **Card or online:** send them a PayPal invoice. They can pay with a card and [don't need a PayPal account](https://www.paypal.com/us/business/accept-payments/invoice). It's 2.99% plus 49 cents by card, so about $12.45 out of $400
 - **Monthly plan:** a PayPal invoice that repeats every month
 
 ## What to say about the price
-In **Make an agreement**, put what you want to get in the box called **Price with both discounts**. It works out the rest and tells you what to say. For $700, it's:
-> It's $750, half now and half when it's live. Take $25 off for cash or check, and $25 off if you pay it all today.
+In **Make an agreement**, put what you want to get in the box called **Price with both discounts**. It works out the rest and tells you what to say. **Put in 750.** That makes it $800, which is what you ask everybody. Took the $50 off? Put in 700.
+> It's $800, half now and half when it's live. Take $25 off for cash or check, and $25 off if you pay it all today.
 
-| How they pay | Price |
-|---|---|
-| All today, cash or check | $700 |
-| All today, Venmo or card | $725 |
-| Half and half, cash or check | $725 |
-| Half and half, Venmo or card | $750 |
-| Payment plan | $750, no discounts |
+| How they pay | Price | With the $50 off |
+|---|---|---|
+| All today, cash or check | $750 | $700 |
+| All today, Venmo or card | $775 | $725 |
+| Half and half, cash or check | $775 | $725 |
+| Half and half, Venmo or card | $800 | $750 |
+| Payment plan | $800, no discounts | $750 |
 
 - **Paid in full goes to the front of the line.** Then half down, then payment plans.
 - **Short on money?** Take what they can put down and set up monthly payments. Start building once a third is paid. Put it live once half is paid. Or sell them a smaller website.
@@ -99,8 +105,11 @@ If somebody asks us to build our own checkout, say no.
 > Here's your finished website: [link]. Everything on our list is there and working. Take a good look at the prices, hours and phone number. If it's all good, text me back "good to go" and I'll put it live.
 
 ## 5. Put it live
+**Pick the day as soon as they say "good to go":**
+> Awesome. What day can I come by for half an hour to put it live? You'll need to log in to your web address, so have that handy.
+
 **Text them the day before:**
-> Tomorrow we put it live! The other [half] is due then, cash or check.
+> Hey [owner's name], tomorrow at [time] we put it live! Have your web address login handy. The other [half] is due then, cash or check.
 
 Sit with them. Plan on half an hour. Have them pay while you're at the table, then switch it over. If they can't, put it live anyway and get a day and an amount by text.
 1. In **your** Cloudflare account, add their web address to the site.
@@ -113,11 +122,13 @@ Sit with them. Plan on half an hour. Have them pay while you're at the table, th
 Don't let them cancel their old website plan for a month. First make sure their email and web address aren't part of it.
 
 ## 6. Get the second half
-It's due the day it's live. Get it at the table if you can. If not, ask while they're looking at it on their phone.
+It's due the day it's live, unless you agreed on more time. Get it at the table if you can. If not, ask while they're looking at it on their phone.
+
+**The link is Venmo or PayPal,** and the cash discount comes off if they use it (number 2). On an $800 job, $387 in cash is $412 by link. Paying cash or check? Take the link out and write "cash or check."
 
 > You're live at [address]! The other [half] is due today. You can pay here: [link]. Once that's in, I'll put everything in your name.
 
-**If they haven't paid,** remind them at least twice. You promised that in number 9, so don't skip one. The board tells you when.
+**If they haven't paid,** remind them at least twice. You promised that in number 9, so don't skip one. The board tells you when. **Gave them more time or a new day? Put that day on the board,** because the 30 days count from the day it was due.
 
 > Hey [owner's name], hope the site's treating you well. Just a reminder that the other [half] is due [day]. Here's the link: [link]
 
@@ -126,33 +137,34 @@ It's due the day it's live. Get it at the table if you can. If not, ask while th
 **If they say "I'll pay you later,"** get a day and an amount. That's the only thing that counts.
 > No problem at all. What day works, and how much? Text it to me and I'll write it down.
 
-**If it's been 30 days** with no payment and no new day, take it offline. Send them a picture of number 9 in the agreement with it.
+**If it's been 30 days since it was due** with no payment and no new day, take it offline. Send them a picture of number 9 in the agreement with it.
 1. Take a picture of the site and the date, and save your messages.
 2. Save the whole website folder. Then in your Cloudflare account, remove their web address and delete the site. If you only remove the address, it still opens at theirname.pages.dev.
 3. Check both links on your phone.
 4. **Never touch their web address, email or old website.** Those are theirs, even if they owe you.
 5. Send this:
 
-> Hey [owner's name], I had to take the website offline today. It's been 30 days since the payment was due and we didn't set a new day. That's number 9 in our agreement. Nothing's deleted. Once you're caught up, plus the $25 restart fee, I'll have it back up within 3 days. Call me and we'll sort it out.
+> Hey [owner's name], I took the website offline today. It's been 30 days since the payment was due and we didn't set a new day. That's number 9 in our agreement. Nothing's deleted. Once you're caught up, plus the $25 restart fee, I'll have it back up within 3 days. Call me and we'll sort it out.
 
 Say the $25 covers your time. Don't say it's out of your control, because you're the one who turned it off. Keep a copy for 6 months. They still owe you for the work. **Only do this over the price of the website.** Never over a $25 fix or a month of upkeep. If it comes to it, [small claims court](https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleI/Chapter218/Section21) covers up to $7,000.
 
-**Paid in full?** Open **Make a receipt** and tap **Next payment**. It'll say the website is paid in full and that it's theirs now. **Sign it.** By law [that has to be in writing](https://www.law.cornell.edu/uscode/text/17/204). Give them that one before you hand anything over.
+**Paid in full?** Open **Make a receipt**, check the name on top, and tap **Next payment**. It'll say the website is paid in full and that it's theirs now. **Sign it.** By law [that has to be in writing](https://www.law.cornell.edu/uscode/text/17/204). Give them that one before you hand anything over.
 
 ## 7. Hand it over
-Only after it's paid in full. About 20 minutes together.
+Only after it's paid in full. A check has to clear first. About 20 minutes together.
 1. Open a free Cloudflare account with **their** email. They pick the password.
 2. Upload the finished site there. Take their web address off your copy, add it to theirs, and point **www** at the new one. It may be down for a few minutes.
-3. Email them the files in one zip. Keep your own copy, so you can put it back if they ruin it.
-4. Send this:
+3. **They have upkeep?** Before you leave, have them [add you as a member](https://developers.cloudflare.com/fundamentals/manage-members/manage/) of their Cloudflare account, with your work email. That's how you make their changes. Never keep their password.
+4. Email them the files in one zip. Keep your own copy, so you can put it back if they ruin it.
+5. Send the one that fits:
 
-> It's all yours! The website, the files, the web address and the account are in your name. For the next 7 days, if something I built isn't working right, tell me and I'll fix it. After that a small fix or change is $25, or it's $10 a month and I look after it no matter who breaks it. Want me to set that up?
+**They have upkeep**
+> It's all yours! The website, the files, the web address and the account are in your name. I'm looking after it until [a year after it went live], so if anything breaks or you need a small change, just text me.
 
-**Then ask for two things:**
+**No upkeep**
+> It's all yours! The website, the files, the web address and the account are in your name. If something I built isn't working right before [7 days after it went live], tell me and I'll fix it. After that a small fix or change is $25, or it's $10 a month and I look after it no matter who breaks it.
 
-> Would you leave me a Google review? And who else should I talk to?
-
-Ask everybody the same way. Google doesn't let you ask only the happy ones.
+**Then ask for a review, by text.** A few days later, ask for a name. Both are in **Reminders**. Don't ask for them together, and ask everybody, not only the happy ones.
 
 We haven't done a handover yet. Practice it once with a pretend client first.
 

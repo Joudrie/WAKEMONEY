@@ -4,14 +4,16 @@
 ## What goes in your folder
 Print these from the bottom of **Documents**.
 - 2 blank agreements. You both sign both, and each of you keeps one
-- 2 talk sheets. Fill it in together. There's a filled in one under **Documents** so you can see how
+- 2 talk sheets. Fill them in together. There's a filled in one under **Documents** so you can see how
 - 2 receipts
 - 1 price card
 - 2 pens
 - Your phone, charged, with their sample already open
 
 ## 1. Call and get their email
-> Hey, is [owner's name] around? My name's Sean Joudrie, I live here in Wakefield. I went to look you guys up and [the one thing you noticed]. I design websites, so I'd like to make you a free sample of what a new one could look like. What's the best email for you?
+> Hey, is [owner's name] around? My name's Sean Joudrie, I live here in Wakefield. I went to look you guys up and [the one thing you noticed]. I design websites, and I actually made you a front page already, just to show you. What's the best email for you?
+
+No front page yet? Say "I'd like to make you one, free."
 
 Send the short email while you're still on the phone. The words for each place are in **First emails**. No email on our list? It's in **Emails for after the call**.
 > I just sent it. It might be in your spam, so look for Sean Joudrie. Write me back and I'll send you the sample.
@@ -28,37 +30,45 @@ Hand them your phone. **Don't talk while they scroll.**
 Put the talk sheet on the table and fill it in with them, from the top. Only make the homepage for free. The rest gets built after they pay.
 
 ## 4. If they ask the price early
-Give them a range, so the real number isn't a shock later.
-> For a place like yours, probably [likely price] to [say first price], depending on what you want on it. The sample's free either way. Once I know what you need, I'll give you one number.
+Tell them, so it isn't a shock later.
+> A website's $800, one time, and there are a couple of ways to bring that down. The sample's free either way. Let's see what you'd want on it first.
 
 **Always say "the sample is free."** Don't say "you don't pay if you don't like it" about the whole website. After they sign and you start building, that isn't true.
 
 ## 5. Say the price
-Look up their type in **Documents**, then **Prices**. This one is for a restaurant you want $700 from.
-> When I looked it up online, a website like this was $1,000 to $5,000. I live here and I'm just getting started, so yours is $750. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today. So you could have it for $700.
+**Every website is $800,** no matter what kind of business it is.
+> When I looked it up online, a website like this was $1,000 to $5,000. I live here and I'm just getting started, so it's $800. Half now, half when it's live. I take $25 off for cash or check, and $25 off if you pay it all today. So you could have it for $750.
 
 Then stop talking. Let them go first.
 
-The $1,000 to $5,000 is for a simple restaurant website from a freelancer, [from Owner.com](https://www.owner.com/blog/how-much-does-a-restaurant-website-cost). Every type in **Prices** has its own number.
+The $1,000 to $5,000 is for a simple restaurant website from a freelancer, [from Owner.com](https://www.owner.com/blog/how-much-does-a-restaurant-website-cost). What others charge for the other types is in **Documents**, then **Prices**.
+
+**They want something custom?** The first two things cost extra, and the prices are in **Plans and extras**. After that, throw the small ones in for free. That list is in **What to throw in**.
 
 ## 6. If they hesitate
 > Is it the price, or is it something else?
 
 If it's the price, go in this order:
-1. **Come down $50, one time, and get something for it.**
-> Tell you what. Introduce me to one other owner in town and I'll take $50 off. That's $650 if you do cash and pay it today.
+1. **Throw something in.** Pick two or three that fit them from **What to throw in**.
+> Tell you what. If we do it today, I'll also [clean up your Google listing] and [make you a sign with a scan code for the counter], no charge.
+2. **Come down $50, one time, and get something for it.**
+> Introduce me to one other owner in town and I'll take $50 off. That's $700 if you do cash and pay it today.
 
 That takes the place of the $50 cash for sending a friend. They don't get both.
-2. **Split it up.**
-> Or we do $250 today, and $250 a month for two months. It goes live after the second one.
-3. **Make it smaller.**
-> Or we start with one page, with your hours, menu and a call button, for [smaller price]. We can add the rest later.
+3. **Split it up.**
+> Or we do $300 today, and $250 a month for two months. It goes live after the second one.
+4. **Make it smaller.**
+> Or we start with one page, with your hours, menu and a call button. That costs less, and we can add the rest later.
+5. **Ask them.** A small yes beats no yes.
+> What would you feel good paying? Tell me, and I'll tell you what I can do for it.
 
 Say it in your normal voice. Skip "between me and you." Owners here talk to each other, and you want the same story every time.
 
 ## 7. After they say yes, offer one more thing
 Not before. Get the yes on the website first.
-> For $60 more, I'll look after it for the whole first year. If it breaks, I fix it. You get a small change every month, and I'll dress it up for one holiday. That's $159 if you buy them separately. So $710 for everything.
+> For $60 more, I'll look after it for the whole first year. If it breaks, I fix it. You get a small change every month, and I'll dress it up for one holiday. That's $159 if you buy them separately. So [their price plus $60] for everything.
+
+At $750, that's $810.
 
 If they say no, that's fine. Offer the photos if theirs aren't good. **One or two extras, not the whole list.**
 
@@ -73,9 +83,9 @@ Never guess a number for that one on the spot. Look it over at home first.
 ## 9. Sign it and get paid
 1. Fill in the agreement, or use **Make an agreement** on your phone. You both sign.
 2. Take the money. Checks go to **Sean Joudrie**.
-3. Give them a receipt. **Make a receipt** fills itself in from the agreement.
-4. Ask for the logo, photos, menu and web address login before you leave. The list is in **Instructions**, under **When they say yes**.
-5. Mark them **Said yes** on **The board**. It tells you what's next and when.
+3. Give them a receipt. **Make a receipt** fills itself in from the agreement. Then tap **Put it on the board,** and it tells you what's next and when.
+4. Ask for the logo, photos and menu, and see if they can log in to their web address right now. They log in, not you. The list is in **Instructions**, under **When they say yes**.
+5. They said yes but didn't pay yet? Mark them **Said yes** on **The board** and it reminds you in two days.
 6. Text them the day you start building.
 
 **The agreement and the receipt aren't the same thing.** The agreement is what you both promised. The receipt is what they've paid so far. Give one every time money changes hands, even for $25.

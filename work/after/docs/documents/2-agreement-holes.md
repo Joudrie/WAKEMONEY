@@ -110,7 +110,7 @@ An hour is plenty. In this order:
 
 **Where to go**
 - [Boston Bar referral](https://bostonbar.org/lawyer-referral/). They say the first half hour is $25 at most. Start here.
-- [Dial-A-Lawyer](https://www.masslawhelp.com/). Free, first Wednesday of the month, 5:30 to 7:30. That's during your shift, so ask for the night off or skip it.
+- [Dial-A-Lawyer](https://www.masslawhelp.com/). Free, first Wednesday of the month, 5:30 to 7:30. It's in the evening.
 - [Small Claims Advisory Service](https://masmallclaims.org/), (833) 365-7227. Free answers about small claims court.
 
 ## Don't worry about these

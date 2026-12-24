@@ -1,7 +1,7 @@
 # Cold calls
 The call has one job: get a yes to a **free sample homepage** or five minutes in person. Don't sell the whole site on the phone.
 
-The 16 in **Documents** each have their own line to say. Use that first. These are for everybody else.
+80 places already have a front page. What to say to them is on their **Leads** card, so use that first. These are for everybody else.
 
 ## Before you dial
 - **Search the name plus Wakefield, every time.** Some places moved to a new web address. Does a website come up? Does it load? Can you read it on your phone?
@@ -59,10 +59,10 @@ Keep it to 20 or 30 seconds. Most won't call back, so call again.
 > Hi [owner's name], this is [your name] here in Wakefield. The website I found for you isn't loading, and I thought you'd want to know. I build websites, and I'd like to make you a sample homepage for free. I'm at [your number]. Again, [your name], [your number]. I'll try you tomorrow too.
 
 ## They ask the price on the phone
-Don't dodge it.
-> For a place like yours probably [likely price] to [say first price], one time, depending on what you want on it. But look at the free sample first. The sample's free either way.
+> Whatever your budget is, we can make something work. It's easier once you've seen it. The sample's free either way.
 
-Get the number from **Documents**.
+If they ask again, tell them. Every website is the same price.
+> The whole thing is $800, one time. Half to start, half when it's live.
 
 ## They say yes
 > Great. Can you text me your logo and three or four photos you like? And what's the one thing you want people to do on the site: call, order or book? I'll be there at [day and time].
@@ -74,7 +74,7 @@ Then build it that night. Speed is the best thing we've got.
 - **Day 4:** walk in.
 - **Day 7:** one last message. Then leave them alone.
 
-> Hi [name], it's [your name] about the website. I said I'd try you again. Is this week better, or should I leave you alone until after New Year's?
+> Hey [owner's name], it's [your name] in Wakefield. I made you a sample front page. This is my last try, so if you ever want to see it, I'm at [your number]. Have a good one.
 
 ## Openers worth testing
 Try each one ten times and keep the winner.

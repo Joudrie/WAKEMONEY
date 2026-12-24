@@ -6,6 +6,11 @@ You only want one thing back: a day to stop by, or a time to talk. Answer the sa
 Their link is on their **Leads** card, under **Copy the link**. Send it once they've said yes or asked for info. **No front page made yet?** Change "I made you" to "I'd like to make you."
 
 ## They want to see it, or know more
+### "Tuesday works"
+> Perfect, I'll see you [day] at [time]. If something comes up, just text me.
+
+Mark it **Meeting** and pick the day, so the board reminds you.
+
 ### "Yes, send it"
 > Here it is: [their link]
 >
@@ -34,13 +39,15 @@ Call the next day.
 > It depends what you want on it, and whatever your budget is, we can make something work. Could I stop by for five minutes and show you first? What day's good?
 
 **They ask again**
-> For a place like yours, probably [likely price] to [say first price], one time. Once I know what you want on it, I'll give you one number.
+> The whole website is $800, one time. Half to start, half when it's live. It's $25 off for cash or check, and $25 off if you pay it all at once. If that's more than you want to spend, tell me what works and we'll figure it out.
 
 ### "That's too much"
 > I hear you. Is it more than you want to spend, or more than you think it's worth? If it's the money, we can split it up or start with something smaller.
 
-### "Can you do it for $100?"
-> I can do something for that. For $100 you'd get [what fits]. The whole website would be about [likely price]. Want me to show you both?
+### They name a low number
+> I can probably make something work. What does it have to have on it? Tell me that, and I'll tell you what fits.
+
+Don't agree to a number by text. Get the visit first.
 
 ### "What's the catch?" or "Why is it free?"
 > No catch. It's easier to show you than explain it. If you want the whole website, that part costs money, and you'd know the price first. If you don't, you don't owe me a thing.
@@ -66,8 +73,10 @@ If theirs is good, say so and leave it there.
 If they say OK, mark it **Call back** and pick the day.
 
 ## Not right now
-### "Not now" or "After the holidays"
+### "Not now" or "Try me later"
 > Totally OK. Want me to try you again [day], or leave you alone? Either one's fine.
+
+If they pick a day, mark it **Call back** and pick the same day.
 
 ### "We're too busy"
 > No problem at all. I'd only need about 20 minutes from you, and I do the rest. When's your slowest time? I'll come then.
@@ -77,6 +86,8 @@ If they say OK, mark it **Call back** and pick the day.
 
 ### "I'll think about it"
 > Of course. What's the part you're not sure about? I'll check back [day]. If it's a no, just tell me. No hard feelings.
+
+Mark it **Call back** and pick the day.
 
 ### "I have to ask my wife" or "my partner"
 > Makes sense. Here it is so you can show them: [their link]. When are you both around? I'll come to you.
@@ -156,7 +167,7 @@ If the place is gone, mark it **Closed or wrong**.
 ### You called or left a voicemail
 - **Day 2:** call at a different time of day
 - **Day 4:** stop by, if they have a shop
-- **Day 7:** one last message, then leave them alone
+- **Day 7:** one last message, then leave them alone. Say it as a voicemail. Only text it if they gave you their number
 
 > Hey [owner's name], it's Sean Joudrie in Wakefield. I made you a sample front page. This is my last try, so if you ever want to see it, I'm at [your number]. Have a good one.
 
@@ -173,7 +184,7 @@ Go by the day they picked. If they didn't pick one, check in once, three days la
 > Hey [owner's name], thanks for the time the other day. Did you think of anything you'd change?
 
 ### They know the price
-One time, on the day they picked. If there wasn't one, three days later.
+One time, on the day they picked. If there wasn't one, three days later. Mark it **Call back** with that day.
 > Hey [owner's name], checking in like I said I would. Do you want to go ahead, make it smaller, or leave it? Any answer's fine.
 
 ## When to stop
