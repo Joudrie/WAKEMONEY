@@ -9,11 +9,11 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Lynn | 4,504 | 140 | 0 | 0 |
 | Salem | 4,065 | 67 | 0 | 0 |
 | Beverly | 4,309 | 74 | 0 | 0 |
-| Danvers | 3,412 | 55 | 0 | 0 |
+| Danvers | 3,412 | 53 | 0 | 0 |
 | North Reading | 1,430 | 29 | 0 | 0 |
 | Middleton | 1,178 | 22 | 0 | 0 |
 | Marblehead | 1,759 | 37 | 0 | 0 |
-| Swampscott with Nahant | 1,196 | 27 | 0 | 0 |
+| Swampscott with Nahant | 1,196 | 28 | 0 | 0 |
 | Pelham NH | 718 | 23 | 0 | 0 |
 | Salem NH | not yet | | | |
 | Hudson NH | not yet | | | |
@@ -26,7 +26,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Rowley | not yet | | | |
 | Georgetown | not yet | | | |
 | Small towns | not yet | | | |
-| **All** | **22,571** | **474** | **0** | **0** |
+| **All** | **22,571** | **473** | **0** | **0** |
 
 ## The five best in each town
 
