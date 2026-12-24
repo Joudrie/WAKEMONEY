@@ -6,6 +6,7 @@
   "moving": 1
  },
  "name": "Animal Kingdom",
+ "what": "Pet groomer",
  "at": "627 Main St",
  "town": "Wakefield",
  "state": "MA",
@@ -30,7 +31,15 @@
  },
  "home": {
   "say": "Pet grooming on Main Street in Wakefield, nose to tail.",
-  "photo": "front"
+  "photo": "front",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"], "max": 0 }],
+   ["photos", { "head": ["Fresh out of the tub"], "only": ["black", "schnauzer", "doodle"], "more": "More photos" }],
+   ["about", { "head": ["Look for the", "black awning"] }],
+   ["hours", { "head": ["Bring them in"], "photo": "front" }],
+   ["note", { "line": "Somebody need a bath?" }]
+  ]
  },
  "first": "book",
  "second": "call",
@@ -40,11 +49,13 @@
   "prices-by-size": { "label": "Prices by size", "icon": "tag", "soon": "Small dog, big dog, extra fluffy dog." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
   "first-visit": { "label": "First visit", "icon": "paw-print", "soon": "Shots, allergies and what makes them nervous." },
-  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "prices": { "label": "Services" }
  },
  "list": [
   {
    "name": "",
+   "photo": "pup",
    "items": [
     { "name": "Grooming", "note": "Nose to tail" },
     { "name": "Teeth brushing" },
@@ -55,7 +66,7 @@
   }
  ],
  "photos": [
-  { "file": "front", "alt": "The Animal Kingdom awning and painted window on Main Street" },
+  { "file": "front", "alt": "The Animal Kingdom awning and painted window on Main Street", "focus": "0% 12%" },
   { "file": "golden", "alt": "A golden retriever in a big red bow" },
   { "file": "tongue", "alt": "A fluffy black dog with its tongue out" },
   { "file": "pup", "alt": "A gray and white puppy in a plaid bow" },
@@ -67,8 +78,56 @@
   "text": [
    "Look for the black awning with the white paw prints and the painted window at 627 Main St.",
    "We open at 7:30 in the morning, Tuesday to Friday, so you can come by before work. We carry pet supplies too."
-  ],
-  "photo": "awning"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we do"],
+   "parts": [
+    ["list", {}],
+    ["note", { "line": "Somebody need a bath?" }]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": ["Fresh out of the tub"],
+   "parts": [
+    ["photos", { "head": [] }],
+    ["note", { "line": "Somebody need a bath?" }]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": ["Pick a day"],
+   "parts": [
+    ["book", {}],
+    ["hours", { "head": ["Bring them in"] }]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": ["Look for the", "black awning"],
+   "parts": [
+    ["about", { "head": [] }]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": ["Bring them in"],
+   "parts": [
+    ["hours", { "photo": "front" }]
+   ]
+  }
+ ],
+ "book": {
+  "what": ["Bath", "Bath and haircut", "Nails", "Something else"],
+  "ask": "What do they need?"
  },
  "notes": {
   "beats": [

@@ -24,9 +24,10 @@
   "sun": []
  },
  "colors": {
-  "main": "#b23f3b",
-  "second": "#ffe6da"
+  "main": "#ab4149",
+  "second": "#ffdcd4"
  },
+ "logo": { "file": "logo", "plate": 1 },
  "piece": {
   "use": "glow",
   "hint": "Wake it up"

@@ -6,6 +6,7 @@
   "moving": 1
  },
  "name": "Puddle Duck Day Care",
+ "what": "Preschool and day care",
  "at": "21 X Olympia Ave",
  "town": "Woburn",
  "state": "MA",
@@ -30,8 +31,17 @@
   "hint": "Splash"
  },
  "home": {
-  "say": "Infants through kindergarten in Woburn, since 1989. Now enrolling.",
-  "photo": "yard"
+  "say": "Infants through kindergarten, since 1989. Now enrolling.",
+  "photo": "yard",
+  "parts": [
+   "do",
+   ["list", { "head": ["A room for", "every age"], "index": 0, "max": 0 }],
+   ["photos", { "head": ["The rooms and the yard"] }],
+   ["about", { "head": ["How it started"] }],
+   ["faq", { "head": ["What parents ask"] }],
+   ["hours", { "head": ["Find us"] }],
+   ["note", { "line": "Come see the rooms" }]
+  ]
  },
  "first": "plan-a-visit",
  "second": "call",
@@ -42,7 +52,8 @@
   "tuition": { "label": "Tuition", "icon": "tag", "soon": "Your rates by room, or a short form to ask for them. You choose." },
   "closed-today": { "label": "Closed today?", "icon": "calendar-x", "soon": "Your holidays for the year, and snow days the minute you decide." },
   "meet-the-teachers": { "label": "Meet the teachers", "icon": "users", "soon": "A photo and a few words about each person." },
-  "what-parents-say": { "label": "What parents say", "icon": "heart", "soon": "The kind words families already wrote you, easy to find." }
+  "what-parents-say": { "label": "What parents say", "icon": "heart", "soon": "The kind words families already wrote you, easy to find." },
+  "services": { "label": "Ages" }
  },
  "list": [
   {
@@ -52,17 +63,16 @@
     { "name": "Toddlers", "note": "15 months to 2½ years. 2 teachers, up to 9 children." },
     { "name": "Preschool", "note": "2½ to 3½ years. 2 teachers, up to 9 children." },
     { "name": "Pre-K", "note": "3½ to 4½ years. 1 teacher, up to 10 children." },
-    { "name": "Kindergarten", "note": "4½ to 6 years. 1 teacher, up to 14 children." },
-    { "name": "In every room", "note": "Art, cooking, music, math, science and stories. Lunch and two snacks." }
+    { "name": "Kindergarten", "note": "4½ to 6 years. 1 teacher, up to 14 children." }
    ]
   }
  ],
  "photos": [
   { "file": "yard", "alt": "The Puddle Duck playground in the sun: a tunnel, slides, a playhouse and a blue ride-on dog" },
   { "file": "ladybug", "alt": "The dramatic play corner, with a giant ladybug and a beach on the wall" },
-  { "file": "tree", "alt": "The big pine tree in the yard, with a face on it" },
+  { "file": "pine", "alt": "The big pine tree in the yard, with a face on it" },
   { "file": "table", "alt": "A classroom with a red table, a shelf of blocks and a painted beach" },
-  { "file": "whale", "alt": "A painted whale leaping out of blue paper water" }
+  { "file": "orca", "alt": "A painted whale leaping out of blue paper water" }
  ],
  "about": {
   "text": [
@@ -71,6 +81,49 @@
   ],
   "photo": "duck"
  },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Ages",
+   "head": ["A room for", "every age"],
+   "parts": [
+    ["list", {}],
+    ["note", { "line": "Come see the rooms" }]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": ["The rooms and the yard"],
+   "parts": [
+    ["photos", { "head": [] }],
+    ["note", { "line": "Come see the rooms" }]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": ["How it started"],
+   "parts": [
+    ["about", { "head": [] }],
+    ["faq", { "head": ["What parents ask"] }]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": ["Find us"],
+   "parts": [
+    ["hours", {}]
+   ]
+  }
+ ],
+ "faq": [
+  ["Is lunch included?", "Yes, lunch and two snacks. The daily rate covers a ten hour day."],
+  ["What do they do all day?", "Art, cooking, music, math, science and stories, with a new theme every month."],
+  ["Do you teach sign language?", "Every day, from the infant room up. It helps the little ones who can’t say it yet."],
+  ["Is there music?", "Yes, with Ms. Dara. The older rooms end it with a parade around the building."]
+ ],
  "notes": {
   "beats": [
    "Hands that talk: Sign language every day, from the infant room up. It helps the little ones who can’t say it yet.",

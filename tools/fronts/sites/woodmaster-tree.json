@@ -16,22 +16,36 @@
   "main": "#17100a",
   "second": "#ff8f1f"
  },
- "logo": { "file": "logo", "plate": 1 },
+ "logo": {
+  "file": "logo",
+  "plate": 1
+ },
  "piece": {
   "use": "tree",
   "hint": "Shake it"
  },
  "home": {
-  "say": "Trees trimmed, taken down and cleaned up, all over Wakefield.",
-  "photo": "logs"
+  "say": "Trimmed, taken down and cleaned up, all over town.",
+  "google": "Trees trimmed, taken down and cleaned up, all over Wakefield.",
+  "photo": "logs",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"], "index": 0 }],
+   ["photos", { "head": ["On the job"], "only": ["tree", "branch"] }],
+   ["about", { "head": ["Not sure", "what it needs?"], "more": "" }],
+   ["note", { "line": "Tree down?", "act": "call" }]
+  ]
  },
  "first": "quote",
  "second": "call",
- "do": ["call", "where-we-work", "photos", "license-insurance", "reviews"],
+ "do": ["send-a-photo", "tree-down", "book", "photos", "where-we-work", "reviews"],
  "actions": {
   "quote": { "label": "Get a quote", "short": "Quote" },
+  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They send a picture of the tree before you drive out." },
+  "tree-down": { "label": "Tree down?", "icon": "siren", "soon": "What to do first, and one tap to call you." },
+  "book": { "label": "Book a visit", "icon": "calendar-days", "soon": "They pick a day for you to come look at the tree." },
+  "photos": { "label": "On the job", "short": "Photos" },
   "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." },
-  "license-insurance": { "label": "License & insurance", "icon": "shield-check", "soon": "Your papers, one tap away, for anyone who asks." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
  "list": [
@@ -47,17 +61,24 @@
   }
  ],
  "photos": [
-  { "file": "logs", "alt": "A chainsaw cutting through a pile of fresh logs" },
   { "file": "tree", "alt": "One of the crew looking up into a big green maple" },
+  { "file": "logs", "alt": "A chainsaw cutting through a pile of fresh logs" },
   { "file": "branch", "alt": "Sawdust flying as a big branch comes off" }
  ],
- "about": {
-  "text": [
-   "A tree service on North Ave in Wakefield. We prune trees, take them down, grind the stump and clear whole lots.",
-   "Not sure what your tree needs? Send a photo or give us a call."
-  ],
-  "photo": "logo"
+ "quote": {
+  "ask": ["How tall is it, and is it near a house or wires?", "What town is it in?", "What do you need done?"]
  },
+ "about": {
+  "text": ["A tree service on North Ave in Wakefield. We prune trees, take them down, grind the stump and clear whole lots.", "Not sure what your tree needs? Send a photo or give us a call."],
+  "photo": "card"
+ },
+ "pages": [
+  { "id": "photos", "nav": "Photos", "head": ["On the job"], "parts": [["photos", { "head": [] }], ["note", { "line": "Tree down?", "act": "call" }]] },
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {  }], ["note", { "line": "Tree down?", "act": "call" }]] },
+  { "id": "quote", "nav": "Quote", "head": ["Tell us about the tree"], "say": "How tall it is and what it’s next to.", "parts": [["quote", {  }]] },
+  { "id": "about", "nav": "About", "head": ["A tree service on North Ave"], "parts": [["about", {  }], ["note", { "line": "Tree down?", "act": "call" }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Where we are"], "parts": [["hours", {  }], ["area", { "head": ["Where we work"] }]] }
+ ],
  "notes": {
   "beats": [
    "Trimmed: The dead wood and the wild branches come off. The tree stays.",

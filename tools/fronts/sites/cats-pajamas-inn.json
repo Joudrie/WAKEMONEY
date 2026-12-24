@@ -7,11 +7,12 @@
   "moving": 1
  },
  "name": "The Cat’s Pajamas Inn",
+ "what": "Cat boarding",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
  "phone": "(781) 587-1298",
- "hoursNote": "Drop off & pickup: by appointment.",
+ "hoursNote": "Drop off and pickup by appointment.",
  "colors": {
   "main": "#4d0a5c",
   "second": "#ffcb3d"
@@ -23,7 +24,15 @@
  },
  "home": {
   "say": "Boarding for cats, and only cats, right here in Wakefield.",
-  "photo": "room"
+  "photo": "room",
+  "parts": [
+   "do",
+   ["list", { "head": ["What a stay costs"], "only": ["A day here"], "more": "What’s included" }],
+   ["about", { "head": ["The cat room"] }],
+   ["hours", { "head": ["When to come"] }],
+   ["faq", { "head": ["Before the first stay"] }],
+   ["note", { "line": "Going away?" }]
+  ]
  },
  "first": "book",
  "second": "call",
@@ -39,13 +48,26 @@
  },
  "list": [
   {
-   "name": "",
+   "name": "A day here",
    "items": [
-    { "name": "First cat", "note": "A day", "price": "$35" },
-    { "name": "Each extra cat", "note": "A day", "price": "$33" },
-    { "name": "Longer stays", "note": "Ask about the discount" },
-    { "name": "Every stay comes with", "note": "A tall kennel, clean litter, fresh water, catnip and play time" },
-    { "name": "To book", "note": "Two days’ deposit. Cash or check, no credit cards" }
+    { "name": "First cat", "price": "$35" },
+    { "name": "Each extra cat", "price": "$33" },
+    { "name": "Longer stays", "note": "Ask about the discount" }
+   ]
+  },
+  {
+   "name": "Every stay comes with",
+   "items": [
+    { "name": "A tall kennel", "note": "With shelves to climb on" },
+    { "name": "Clean litter and fresh water" },
+    { "name": "Catnip and play time" },
+    { "name": "Someone here around the clock" }
+   ]
+  },
+  {
+   "name": "To book",
+   "items": [
+    { "name": "Two days’ deposit", "note": "Cash or check, no credit cards" }
    ]
   }
  ],
@@ -58,8 +80,72 @@
    "No dogs, just cats. They stay in tall wooden kennels with shelves to climb on, in a room with a stove, a fish tank and a climbing tree.",
    "Soft music plays all night, and there’s someone here around the clock. The windows look out on a yard full of birds."
   ],
-  "photo": "full"
+  "photo": "room"
  },
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": ["What a stay costs"],
+   "parts": [
+    ["list", {}],
+    ["note", { "line": "Going away?" }]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": ["Where they", "sleep and play"],
+   "parts": [
+    ["photos", { "head": [] }],
+    ["note", { "line": "Going away?" }]
+   ]
+  },
+  {
+   "id": "faq",
+   "nav": "Questions",
+   "head": ["Before the first stay"],
+   "parts": [
+    ["faq", {}],
+    ["note", { "line": "Going away?" }]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Dates",
+   "head": ["Going away?"],
+   "parts": [
+    ["book", {}],
+    ["hours", { "head": ["When to come"] }]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": ["The cat room"],
+   "parts": [
+    ["about", { "head": [] }]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": ["When to come"],
+   "parts": [
+    ["hours", {}]
+   ]
+  }
+ ],
+ "book": {
+  "what": ["One night", "A few nights", "A week or more"],
+  "ask": "How long?"
+ },
+ "faq": [
+  ["Do you take dogs?", "No dogs, just cats."],
+  ["What should I bring?", "Their own food and a favorite toy, so it feels like home."],
+  ["Is someone there at night?", "Yes, around the clock. Soft music plays all night too."],
+  ["How do I pay?", "Cash or check, with two days’ deposit to book. We don’t take credit cards."]
+ ],
  "notes": {
   "beats": [
    "Check in: Bring their own food and a favorite toy, so it feels like home.",

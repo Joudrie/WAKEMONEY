@@ -21,8 +21,8 @@
   "mon": []
  },
  "colors": {
-  "main": "#d3202c",
-  "second": "#ffcf33"
+  "main": "#17408a",
+  "second": "#f6e3bd"
  },
  "piece": {
   "use": "jar",
@@ -36,7 +36,7 @@
  "do": ["how-long-s-the-wait", "prices", "haircuts", "dad-and-son", "reviews", "directions"],
  "actions": {
   "book": { "label": "Ask for a time", "short": "Book" },
-  "how-long-s-the-wait": { "label": "How long’s the wait?", "icon": "hourglass", "soon": "You tap a number, and they see it before they drive over." },
+  "how-long-s-the-wait": { "label": "Wait time", "icon": "hourglass", "soon": "You tap a number, and they see it before they drive over." },
   "haircuts": { "label": "Haircuts", "icon": "images", "soon": "Photos of your cuts, so they can point at one." },
   "dad-and-son": { "label": "Dad and son", "icon": "users", "soon": "One tap asks for two cuts, back to back." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }

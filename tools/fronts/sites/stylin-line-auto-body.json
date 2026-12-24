@@ -1,15 +1,13 @@
 {
  "kind": "body",
  "style": "photo",
- "wants": {
-  "quote": 1,
-  "moving": 1
- },
+ "wants": { "quote": 1, "book": 1, "moving": 1 },
  "name": "Stylin’ Line Auto Body",
  "at": "103 Foundry St",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
+ "what": "Auto body shop",
  "phone": "(781) 245-2244",
  "hours": {
   "mon": ["9:00-17:00"],
@@ -20,27 +18,36 @@
   "sat": ["9:00-12:00"],
   "sun": []
  },
- "colors": {
-  "main": "#0a1a9c",
-  "second": "#f3e9d2"
- },
- "logo": { "file": "logo", "plate": 0 },
- "piece": {
-  "use": "neon",
-  "hint": "Give it a tap"
- },
+ "social": { "facebook": "https://www.facebook.com/StylinLineAutoBody/" },
+ "colors": { "main": "#0a1a9c", "second": "#f3e9d2" },
+ "logo": { "file": "plate", "plate": 1 },
+ "piece": { "use": "neon", "hint": "Give it a tap" },
  "home": {
-  "say": "Collision repair and paint on Foundry Street in Wakefield.",
-  "photo": "coupe"
+  "say": "Collision repair, rust repair and paint on Foundry Street in Wakefield. Classic cars too.",
+  "photo": "coupe",
+  "parts": [
+   "do",
+   ["list", { "head": "What we do" }],
+   ["photos", { "head": "Out of the booth" }],
+   ["about", { "head": "Paint and body, start to finish", "max": 2, "more": "More about us" }],
+   ["hours", { "head": "Find the shop" }],
+   ["note", { "line": "Got hit? Send it our way" }]
+  ]
  },
  "first": "quote",
  "second": "call",
- "do": ["insurance-claim", "photos", "is-my-car-ready", "services", "reviews", "directions"],
+ "do": ["insurance-claim", "photos", "book", "is-my-car-ready", "reviews", "directions"],
  "actions": {
   "quote": { "label": "Get an estimate", "short": "Estimate" },
-  "insurance-claim": { "label": "Insurance claim", "icon": "shield-check", "soon": "They send the claim number and photos before they come in." },
+  "insurance-claim": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "They send the claim number and photos before they come in."
+  },
   "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
-  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "book": { "label": "Book a drop-off" },
+  "photos": { "label": "Our work", "icon": "images" }
  },
  "list": [
   {
@@ -55,12 +62,13 @@
   }
  ],
  "photos": [
-  { "file": "coupe", "alt": "A red 1930s coupe with fresh paint, outside the shop" },
+  { "file": "coupe", "alt": "A red 1930s coupe with fresh paint, outside the shop", "focus": "86% 50%" },
   { "file": "wet", "alt": "Fresh maroon paint on a classic car, still masked" },
   { "file": "roadster", "alt": "The same maroon roadster finished, outside the shop" },
   { "file": "muscle", "alt": "A maroon muscle car from behind" },
   { "file": "limo", "alt": "A long black antique car in front of the shop" }
  ],
+ "book": { "what": ["Collision damage", "Rust", "A classic car", "Something else"] },
  "about": {
   "text": [
    "An auto body shop at 103 Foundry St in Wakefield. We fix collision damage and rust on any make and model, and work with every insurance company.",
@@ -68,6 +76,36 @@
   ],
   "photo": "wet"
  },
+ "pages": [
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": ["Our work"],
+   "parts": [["photos", {}], ["note", { "line": "Got hit? Send it our way" }]]
+  },
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we do"],
+   "parts": [["list", {}], ["note", { "line": "Got hit? Send it our way" }]]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": ["Show us the damage"],
+   "say": "Tell us what got hit, and we’ll call you back.",
+   "parts": ["quote"]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": ["Drop it off"],
+   "say": "Pick a day and tell us what happened.",
+   "parts": ["book", ["hours", { "head": ["Find the shop"] }]]
+  },
+  { "id": "about", "nav": "About", "head": ["Paint and body, start to finish"], "parts": ["about"] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the shop"], "parts": ["hours"] }
+ ],
  "notes": {
   "beats": [
    "Primer: Dents out, metal smooth, first coat on.",

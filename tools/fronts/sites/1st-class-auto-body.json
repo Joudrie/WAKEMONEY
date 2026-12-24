@@ -1,15 +1,13 @@
 {
  "kind": "body",
  "style": "bold",
- "wants": {
-  "quote": 1,
-  "moving": 1
- },
+ "wants": { "quote": 1, "moving": 1 },
  "name": "1st Class Auto Body",
  "at": "71 Broadway St",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
+ "what": "Auto body shop",
  "phone": "(781) 245-0897",
  "hours": {
   "mon": ["8:00-17:00"],
@@ -20,26 +18,39 @@
   "sat": [],
   "sun": []
  },
- "colors": {
-  "main": "#de0f18",
-  "second": "#ffd21f"
- },
+ "colors": { "main": "#de0f18", "second": "#ffd21f" },
  "logo": { "file": "logo", "plate": 1 },
- "piece": {
-  "use": "boxed",
-  "hint": "Shake the box"
- },
+ "piece": { "use": "boxed", "hint": "Shake the box" },
  "home": {
-  "say": "Collision repair on Broadway in Wakefield. The rental car comes to you."
+  "say": "Collision repair on Broadway in Wakefield. Can’t get here? We bring you a rental and take your car.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What", "we do"] }],
+   ["about", { "head": ["We come", "to you"], "max": 2, "more": "More about us" }],
+   ["hours", { "head": ["Find", "the shop"] }],
+   ["note", { "line": "Can’t drive it? We come to you" }]
+  ]
  },
  "first": "quote",
  "second": "call",
  "do": ["come-get-my-car", "insurance-claim", "track-my-car", "before-after", "reviews", "directions"],
  "actions": {
   "quote": { "label": "Get an estimate", "short": "Estimate" },
-  "come-get-my-car": { "label": "Come get my car", "icon": "truck", "soon": "They send the address. You bring a rental and take the car." },
-  "insurance-claim": { "label": "Insurance claim", "icon": "shield-check", "soon": "They send the claim number and photos before they come in." },
-  "track-my-car": { "label": "Track my car", "icon": "car", "soon": "You post where the car is at. They check here instead of calling." },
+  "come-get-my-car": {
+   "label": "Come get my car",
+   "icon": "truck",
+   "soon": "They send the address. You bring a rental and take the car."
+  },
+  "insurance-claim": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "They send the claim number and photos before they come in."
+  },
+  "track-my-car": {
+   "label": "Track my car",
+   "icon": "car",
+   "soon": "You post where the car is at. They check here instead of calling."
+  },
   "before-after": { "label": "Before & after", "icon": "images", "soon": "Photos of your jobs, before and after." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
@@ -62,6 +73,23 @@
   ],
   "photo": "logo"
  },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we do"],
+   "parts": [["list", {}], ["note", { "line": "Can’t drive it? We come to you" }]]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": ["Send us the damage"],
+   "say": "Tell us what got hit, and we’ll call you back.",
+   "parts": ["quote"]
+  },
+  { "id": "about", "nav": "About", "head": ["We come to you"], "parts": ["about"] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the shop"], "parts": ["hours"] }
+ ],
  "notes": {
   "beats": [
    "Crunched?: Collision repair, start to finish. Big hit or small.",

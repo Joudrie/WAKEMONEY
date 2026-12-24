@@ -1,9 +1,9 @@
 {
  "kind": "restaurant",
  "type": "truck",
+ "what": "Hot dog truck",
  "style": "warm",
  "wants": {
-  "hours": 1,
   "moving": 1
  },
  "name": "Fred’s Franks",
@@ -13,10 +13,7 @@
  "zip": "01880",
  "spot": "At Lowell Street, on the grass by the lake. Cash or Venmo.",
  "phone": "(978) 818-0861",
- "hours": {
-  "sun": []
- },
- "hoursNote": "Monday to Saturday: opens 10:30 AM. Bad weather: call first.",
+ "hoursNote": "Monday to Saturday, from 10:30 AM. Closed Sunday. In bad weather, call first.",
  "colors": {
   "main": "#7c0f12",
   "second": "#ffcf2e"
@@ -26,18 +23,25 @@
   "hint": "Tap for toppings"
  },
  "home": {
-  "say": "Charcoal grilled hot dogs by the lake in Wakefield."
+  "say": "Hot dogs and sausages grilled over charcoal, by the lake in Wakefield.",
+  "parts": [
+   "do",
+   ["list", { "head": ["Straight off", "the board"], "only": ["The Shnurble", "Hot dogs"], "more": "The whole menu" }],
+   ["about", { "head": ["Down by the lake"] }],
+   ["hours", { "head": ["Where the truck is"] }],
+   ["faq", { "head": ["Good to know"] }],
+   ["note", { "line": "See you by the lake" }]
+  ]
  },
- "first": "hours",
+ "first": "contact",
  "second": "call",
- "do": ["truck-alerts", "order", "book", "directions", "photos", "reviews"],
+ "do": ["menu", "truck-alerts", "order-ahead", "book-the-truck", "directions", "reviews"],
  "actions": {
-  "hours": { "label": "Open today?", "short": "Open?" },
+  "contact": { "label": "Open today?", "short": "Open?", "icon": "clock" },
   "truck-alerts": { "label": "Truck alerts", "icon": "bell", "soon": "They get a text on the days the truck is out." },
-  "photos": { "label": "Photos", "icon": "images", "soon": "Your best photos, big and easy to swipe." },
-  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
-  "order": { "label": "Order ahead" },
-  "book": { "label": "Book the truck" }
+  "order-ahead": { "label": "Order ahead", "icon": "shopping-bag", "soon": "People send the order first and pick it up at the window." },
+  "book-the-truck": { "label": "Book the truck", "icon": "truck", "soon": "Parties, games and cookouts. They send the date, you call them back." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
  "list": [
   {
@@ -88,10 +92,44 @@
  "listAsOf": "Prices are from a photo of the board and may have gone up. Ask at the window.",
  "about": {
   "text": [
-   "A hot dog truck on the grass by Lake Quannapowitt, where the parkway meets Lowell Street. Besides the dogs there are sausages, burgers, linguica and fried dough.",
-   "We take cash or Venmo. If the weather looks bad, call before you come."
+   "A hot dog truck on the grass by Lake Quannapowitt, where the parkway meets Lowell Street. Your dog goes over charcoal while you wait.",
+   "Besides the dogs there are sausages, burgers, linguica and fried dough. We take cash or Venmo."
   ]
  },
+ "pages": [
+  {
+   "id": "menu",
+   "nav": "Menu",
+   "head": ["The menu"],
+   "parts": [
+    ["list", { "say": "Before placing your order, please inform your server if a person in your party has a food allergy." }],
+    ["note", { "line": "See you by the lake" }]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": ["Down by the lake"],
+   "parts": [
+    ["about", { "head": [] }],
+    ["faq", { "head": ["Good to know"] }]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": ["Where the truck is"],
+   "parts": [
+    ["hours", {}]
+   ]
+  }
+ ],
+ "faq": [
+  ["What’s a Shnurble?", "A Pearl hot dog and two pieces of chourico on sweet cabbage, with mayo and special sauce. It comes in four sizes."],
+  ["How do I pay?", "Cash or Venmo."],
+  ["What if the weather is bad?", "Call first, at (978) 818-0861."],
+  ["What else is on the grill?", "Sausages, burgers, linguica, kielbasa, bratwurst and chicken. There’s fried dough too."]
+ ],
  "notes": {
   "beats": [
    "The Shnurble: A Pearl hot dog, chourico, sweet cabbage and special sauce.",

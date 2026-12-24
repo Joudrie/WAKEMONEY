@@ -24,16 +24,28 @@
  "hoursNote": "Saturday: call first.",
  "colors": {
   "main": "#d3161d",
-  "second": "#0b8540"
+  "second": "#ffd58a"
  },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": {
+  "file": "logo",
+  "plate": 0
+ },
  "piece": {
   "use": "helmet",
   "hint": "Knock knock"
  },
  "home": {
-  "say": "New fences and fence repair in Wakefield. We’ve been at it for more than 70 years.",
-  "photo": "picket"
+  "say": "New fences and fence repair. We’ve been at it for more than 70 years.",
+  "google": "New fences and fence repair in Wakefield. More than 70 years at it.",
+  "photo": "picket",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we put up"], "index": 0 }],
+   ["photos", { "head": ["Fences we’ve built"], "only": ["cedar", "yard", "vinyl", "lattice"] }],
+   ["about", { "head": ["Come by the shop"], "more": "" }],
+   ["hours", {  }],
+   ["note", { "line": "Need a fence?" }]
+  ]
  },
  "first": "quote",
  "second": "call",
@@ -49,30 +61,29 @@
  "list": [
   {
    "name": "",
-   "items": [
-    { "name": "White picket", "photo": "picket" },
-    { "name": "Cedar privacy", "photo": "cedar" },
-    { "name": "White vinyl", "photo": "vinyl" },
-    { "name": "Gates", "photo": "lattice" },
-    { "name": "Business & industrial" },
-    { "name": "Repairs" }
-   ]
+   "items": [{ "name": "White picket" }, { "name": "Cedar privacy" }, { "name": "White vinyl" }, { "name": "Gates" }, { "name": "Business & industrial" }, { "name": "Repairs" }]
   }
  ],
  "photos": [
-  { "file": "picket", "alt": "A white picket fence running along a green yard" },
   { "file": "cedar", "alt": "A new cedar privacy fence behind a lawn" },
+  { "file": "picket", "alt": "A white picket fence running along a green yard" },
+  { "file": "yard", "alt": "White pickets in front, a tall white fence down the side" },
   { "file": "vinyl", "alt": "A tall white vinyl fence around a corner yard" },
-  { "file": "lattice", "alt": "White vinyl gates with an open top, next to a blue house" },
-  { "file": "yard", "alt": "White pickets in front, a tall white fence down the side" }
+  { "file": "lattice", "alt": "White vinyl gates with an open top, next to a blue house" }
  ],
  "about": {
   "text": [
    "We put up wood and vinyl fences and gates, and we fix old ones. The shop is at 116 Foundry St in Wakefield.",
    "We work on houses, stores and big industrial lots. Come by on a weekday from 7 AM, or call first on a Saturday."
-  ],
-  "photo": "cedar"
+  ]
  },
+ "pages": [
+  { "id": "photos", "nav": "Photos", "head": ["Fences we’ve built"], "parts": [["photos", { "head": [] }], ["note", { "line": "Need a fence?" }]] },
+  { "id": "services", "nav": "Services", "head": ["What we put up"], "parts": [["list", {  }], ["note", { "line": "Need a fence?" }]] },
+  { "id": "quote", "nav": "Quote", "head": ["Tell us about the fence"], "say": "A rough guess is fine.", "parts": [["quote", {  }]] },
+  { "id": "about", "nav": "About", "head": ["More than 70 years of fences"], "parts": [["about", {  }], ["note", { "line": "Need a fence?" }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Hours and directions"], "parts": [["hours", {  }], ["area", { "head": ["Where we work"] }]] }
+ ],
  "notes": {
   "beats": [
    "White picket: Straight line, sharp points, and a gate that swings the way you want it.",

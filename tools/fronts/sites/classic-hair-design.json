@@ -21,9 +21,10 @@
   "mon": []
  },
  "colors": {
-  "main": "#1b1420",
-  "second": "#ffd25e"
+  "main": "#2f3340",
+  "second": "#8bd6ee"
  },
+ "logo": { "file": "sign", "plate": 1 },
  "piece": {
   "use": "curls",
   "hint": "Pop the curlers"

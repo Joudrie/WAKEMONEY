@@ -1,6 +1,6 @@
 {
  "kind": "salon",
- "style": "photo",
+ "style": "bold",
  "wants": {
   "book": 1,
   "moving": 1
@@ -21,9 +21,10 @@
   "mon": []
  },
  "colors": {
-  "main": "#2a0f1c",
-  "second": "#ffc13a"
+  "main": "#1a1213",
+  "second": "#f0c232"
  },
+ "logo": { "file": "logo", "plate": 0 },
  "piece": {
   "use": "crown",
   "hint": "Shake it"

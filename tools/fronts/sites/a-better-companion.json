@@ -1,0 +1,83 @@
+{
+ "kind": "pets",
+ "type": "dogtrainer",
+ "style": "photo",
+ "wants": { "gallery": 1, "moving": 1, "prices": 0 },
+ "name": "A Better Companion",
+ "what": "Dog day care, grooming and training",
+ "at": "162 Tremont St",
+ "town": "Melrose",
+ "state": "MA",
+ "zip": "02176",
+ "spot": "There’s a parking lot.",
+ "phone": "(781) 662-4597",
+ "social": { "facebook": "https://www.facebook.com/ABCMelrose" },
+ "hours": { "mon": ["7:00-18:00"], "tue": ["7:00-18:00"], "wed": ["7:00-18:00"], "thu": ["7:00-18:00"], "fri": ["7:00-18:00"], "sat": [], "sun": [] },
+ "colors": { "main": "#1769ad", "second": "#c3e04a" },
+ "piece": {
+  "use": "dog",
+  "what": "A shaggy golden dog with a blue bow",
+  "hint": "Pet the dog",
+  "opt": { "fur": ["#b4672a", "#f3bd74"], "skin": "#d49a55", "bow": "#1f7fd1", "groomed": 1 }
+ },
+ "home": {
+  "head": ["Day care, grooming", "and training"],
+  "say": "A place for dogs to play, get a bath and learn some manners in Melrose. Monday to Friday, all under one roof.",
+  "photo": "trio",
+  "parts": [
+   "do",
+   ["photos", { "head": ["A day at ABC"], "say": "Inside, out in the yard, and in the pool.", "max": 6 }],
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["The place"] }],
+   ["hours", { "head": ["Drop-off and pick-up"] }],
+   ["note", { "line": "Want to see if your dog likes it? Call us.", "act": "call" }]
+  ]
+ },
+ "first": "first-day",
+ "second": "call",
+ "do": ["book-a-groom", "ask-about-training", "prices-by-size", "shot-records", "reviews", "directions"],
+ "actions": {
+  "first-day": { "label": "Plan a first day", "short": "First day", "icon": "calendar-days", "soon": "They pick a day and tell you about the dog. You get a message." },
+  "book-a-groom": { "label": "Book a groom", "icon": "scissors", "soon": "They pick a day and tell you the breed and the size." },
+  "ask-about-training": { "label": "Ask about training", "icon": "dog", "soon": "They tell you what the dog is doing. You call them back." },
+  "prices-by-size": { "label": "Prices", "icon": "tag", "soon": "Day care by the day, grooming by size. You choose what it shows." },
+  "shot-records": { "label": "Send shot records", "icon": "clipboard-list", "soon": "They take a photo of the papers before the first day." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Doggie day care", "note": "Company and playtime while you’re at work" },
+    { "name": "Grooming", "note": "Baths and full grooms, by certified groomers" },
+    { "name": "Training", "note": "Call and tell us what your dog is up to" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "trio", "alt": "A golden retriever, a black and white doodle and a Bernese, all smiling in front of a blue wall", "focus": "36% 75%" },
+  { "file": "pool", "alt": "A golden retriever standing in the splash pool with six dogs around it" },
+  { "file": "bench", "alt": "Two dogs in red bandanas sitting on a big wooden bench", "focus": "50% 35%" },
+  { "file": "curls", "alt": "A curly red doodle looking up with its mouth open", "focus": "50% 30%" },
+  { "file": "steps", "alt": "A spaniel sitting on the yard steps, with a gray husky next to it" },
+  { "file": "tunnel", "alt": "A red setter leaning on the big metal tunnel in the yard" },
+  { "file": "training", "alt": "A golden retriever and a German shepherd sitting still, side by side" },
+  { "file": "friends", "alt": "A yellow Lab right up close, with a black shepherd behind it", "focus": "40% 60%" },
+  { "file": "splash", "alt": "A brown dog splashing in the pool while the others wait their turn" },
+  { "file": "dress", "alt": "A fluffy doodle, freshly groomed, in a green holiday dress" }
+ ],
+ "about": {
+  "text": [
+   "There’s an indoor room with a rubber floor, and a yard with a covered deck, a tunnel and a splash pool.",
+   "People here call it ABC. Day care, a bath and training are in the same building, so it’s one drop-off."
+  ],
+  "photo": "pool"
+ },
+ "pages": [
+  { "id": "services", "nav": "What we do", "head": ["What we do"], "photo": "training", "parts": [["list", {}], ["note", { "line": "Not sure which one? Call and tell us about your dog.", "act": "call" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["A day at ABC"], "parts": [["photos", {}], ["note", { "line": "Want to see if your dog likes it? Call us.", "act": "call" }]] },
+  { "id": "contact", "nav": "Hours and directions", "head": ["Hours and", "directions"], "photo": "bench", "parts": [["hours", {}], ["about", { "head": ["The place"] }]] }
+ ],
+ "ok": { "certified": "their own words: “We have only certified groomers on staff.”" },
+ "notes": { "src": "The photos are the ones on your Google and Yelp pages." }
+}

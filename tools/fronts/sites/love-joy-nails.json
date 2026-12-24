@@ -3,6 +3,7 @@
  "style": "photo",
  "wants": {
   "directions": 1,
+  "book": 1,
   "moving": 1
  },
  "name": "Love Joy Nails",
@@ -24,7 +25,6 @@
   "main": "#a0185a",
   "second": "#c9b3ea"
  },
- "logo": { "file": "logo", "plate": 1 },
  "piece": {
   "use": "lacquer",
   "hint": "Next color"
@@ -61,11 +61,13 @@
  ],
  "photos": [
   { "file": "fan", "alt": "A fan of red color sticks with the Love Joy Nails card on a white blanket" },
+  { "file": "snow", "alt": "Bright blue nails with white snowflakes, and the Love Joy Nails card" },
+  { "file": "bows", "alt": "Red nails with white bows, silver glitter and stars" },
+  { "file": "teal", "alt": "Long teal and white nails next to a bottle of polish" },
+  { "file": "lines", "alt": "Nude nails with thin black lines" },
   { "file": "sangria", "alt": "Long dark wine nails next to a bottle of Sangria gel polish" },
   { "file": "reds", "alt": "Color sticks from bright red to deep burgundy" },
   { "file": "ballerina", "alt": "The Ballerina Collection, 24 pinks, nudes and purples" },
-  { "file": "bows", "alt": "Red nails with white bows, silver glitter and stars" },
-  { "file": "snow", "alt": "Bright blue nails with white snowflakes, and the Love Joy Nails card" },
   { "file": "fall", "alt": "Color sticks in fall colors: brown, wine, orange and green" }
  ],
  "about": {
@@ -73,7 +75,7 @@
    "Love Joy Nails is on Lincoln Avenue in Saugus. Call ahead for a time, or just walk in, Monday to Saturday.",
    "The LADY IN RED colors come in gel polish and dipping powder, and the Ballerina Collection is a hybrid gel in soft pinks. Ask to see the color sticks."
   ],
-  "photo": "sign"
+  "photo": "lines"
  },
  "notes": {
   "beats": [

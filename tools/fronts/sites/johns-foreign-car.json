@@ -1,38 +1,47 @@
 {
  "kind": "garage",
  "style": "classic",
- "wants": {
-  "book": 1,
-  "moving": 1
- },
+ "wants": { "quote": 1, "moving": 1 },
  "name": "John’s Foreign Car",
  "full": "John’s Foreign Car Service",
  "at": "31 New Salem St",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
- "spot": "Open Monday to Friday. Call first.",
+ "what": "Foreign car repair",
  "phone": "(781) 246-0959",
- "colors": {
-  "main": "#0b1c4d",
-  "second": "#ffd766"
- },
- "piece": {
-  "use": "engine",
-  "hint": "Tap to rev it"
- },
+ "hoursNote": "Open Monday to Friday",
+ "colors": { "main": "#0b1c4d", "second": "#cfd8e3" },
+ "piece": { "use": "engine", "hint": "Tap to rev it" },
  "home": {
-  "say": "Mercedes-Benz and BMW repair in Wakefield. A family shop since 1963."
+  "say": "Mercedes-Benz and BMW repair on New Salem Street in Wakefield. The same family since 1963.",
+  "parts": [
+   "do",
+   ["list", { "head": "What we work on" }],
+   ["about", { "head": "Since 1963", "max": 2, "more": "More about us" }],
+   ["hours", { "head": "Find the shop" }],
+   ["note", { "line": "Does yours need a look?" }]
+  ]
  },
  "first": "book",
  "second": "call",
- "do": ["quote", "is-my-car-ready", "classics", "reviews", "directions"],
+ "do": ["quote", "warning-light-on", "is-my-car-ready", "classics", "reviews", "directions"],
  "actions": {
-  "book": { "label": "Book a repair", "short": "Book" },
+  "book": {
+   "label": "Book a repair",
+   "short": "Book",
+   "icon": "calendar-days",
+   "soon": "People pick a day here. You say yes, or call them with another one."
+  },
   "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
-  "classics": { "label": "Classics", "icon": "key", "soon": "A page for the old ones you look after." },
+  "classics": { "label": "Classics", "icon": "key", "soon": "A page for the old ones you look after, with photos." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
-  "quote": { "label": "Get a quote" }
+  "quote": { "label": "Get a quote" },
+  "warning-light-on": {
+   "label": "Warning light on?",
+   "icon": "triangle-alert",
+   "soon": "They tell you the car and which light, before they drive in."
+  }
  },
  "list": [
   {
@@ -52,6 +61,23 @@
    "We work on Mercedes-Benz and BMW, new ones and classics, and on Volkswagen and Audi too. We’re open Monday to Friday, and it’s best to call before you come by."
   ]
  },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we work on"],
+   "parts": [["list", {}], ["note", { "line": "Does yours need a look?" }]]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": ["What’s it doing?"],
+   "say": "Tell us the car and what’s wrong, and we’ll call you back.",
+   "parts": ["quote"]
+  },
+  { "id": "about", "nav": "About", "head": ["Since 1963"], "parts": ["about"] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the shop"], "parts": ["hours"] }
+ ],
  "notes": {
   "beats": [
    "New ones: Mercedes-Benz, BMW, Volkswagen and Audi.",

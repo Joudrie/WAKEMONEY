@@ -7,6 +7,7 @@
   "moving": 1
  },
  "name": "Paul W. Taylor Co.",
+ "full": "Paul W. Taylor Co., Inc.",
  "at": "New Salem St",
  "town": "Wakefield",
  "state": "MA",
@@ -22,18 +23,34 @@
  },
  "home": {
   "say": "Wakefield movers with heated indoor storage. In business since 1976.",
-  "photo": "truck"
+  "photo": "truck",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["How we can help"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About us"], "max": 1 }
+   ],
+   [
+    "note",
+    { "line": "Have a date?" }
+   ]
+  ]
  },
  "first": "quote",
  "second": "call",
- "do": ["book", "storage", "boxes-tape", "moving-checklist", "pay-for-storage", "photos"],
+ "do": ["pick-a-date", "storage", "boxes-tape", "moving-checklist", "pay-for-storage", "photos"],
  "actions": {
   "quote": { "label": "Get a quote", "short": "Quote" },
+  "pick-a-date": { "label": "Pick a date", "icon": "calendar-days", "soon": "They ask for their moving day. You say yes or no." },
   "storage": { "label": "Storage", "icon": "warehouse", "soon": "Unit sizes and what they cost a month." },
   "boxes-tape": { "label": "Boxes & tape", "icon": "package", "soon": "Everything they need to pack, ready to pick up." },
   "moving-checklist": { "label": "Moving checklist", "icon": "clipboard-list", "soon": "What to do each week before the truck shows up." },
   "pay-for-storage": { "label": "Pay for storage", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
-  "book": { "label": "Pick a date" }
+  "photos": { "label": "Photos" }
  },
  "list": [
   {
@@ -57,6 +74,13 @@
   ],
   "photo": "units"
  },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["How we can help"], "parts": [["list", {}], ["note", {"line": "Have a date?"}]] },
+  { "id": "quote", "nav": "Quote", "head": ["Where to?"], "parts": [["quote", {}]] },
+  { "id": "photos", "nav": "Photos", "head": ["The truck and the storage"], "parts": [["photos", {}], ["note", {"line": "Have a date?"}]] },
+  { "id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {}], ["note", {"line": "Have a date?"}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the office"], "parts": [["hours", {}]] }
+ ],
  "notes": {
   "beats": [
    "We can pack: You can do it, or we can do it for you.",

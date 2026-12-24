@@ -1,43 +1,51 @@
 {
  "kind": "body",
  "style": "warm",
- "wants": {
-  "quote": 1,
-  "moving": 1
- },
+ "wants": { "quote": 1, "moving": 1 },
  "name": "P & L Automotive",
  "full": "P & L Automotive Collision Repair Experts",
  "at": "155 Foundry St",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
+ "what": "Auto body shop",
  "phone": "(781) 224-4320",
- "hours": {
-  "sat": [],
-  "sun": []
- },
- "hoursNote": "Monday to Friday: open until 6.",
- "colors": {
-  "main": "#2ecfc2",
-  "second": "#ffb42b"
- },
- "piece": {
-  "use": "billboard",
-  "hint": "Flip the sign"
- },
+ "hoursNote": "Monday to Friday until 6",
+ "colors": { "main": "#2ecfc2", "second": "#ffb42b" },
+ "piece": { "use": "billboard", "hint": "Flip the sign" },
  "home": {
-  "say": "Collision repair and paint in Wakefield. Family owned since 1993."
+  "say": "Collision repair and paint in Wakefield. Family owned since 1993.",
+  "parts": [
+   "do",
+   ["list", { "head": "We can fix that" }],
+   ["about", { "head": "About P & L", "max": 2, "more": "More about us" }],
+   ["hours", { "head": "Find the shop" }],
+   ["note", { "line": "How bad is it?" }]
+  ]
  },
  "first": "quote",
  "second": "call",
  "do": ["book", "show-off-your-car", "insurance-claim", "is-my-car-ready", "reviews", "directions"],
  "actions": {
   "quote": { "label": "Get an estimate", "short": "Estimate" },
-  "show-off-your-car": { "label": "Show off your car", "icon": "images", "soon": "Customers send a picture of their finished car, and it goes up here. They are your advertisement." },
-  "insurance-claim": { "label": "Insurance claim", "icon": "shield-check", "soon": "They send the claim number and photos before they come in." },
+  "show-off-your-car": {
+   "label": "Show off your car",
+   "icon": "images",
+   "soon": "Customers send a picture of their finished car, and it goes up here. They are your advertisement."
+  },
+  "insurance-claim": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "They send the claim number and photos before they come in."
+  },
   "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
-  "book": { "label": "Book a drop-off" }
+  "book": {
+   "label": "Book a drop-off",
+   "short": "Book",
+   "icon": "calendar-days",
+   "soon": "People pick a day here. You say yes, or call them with another one."
+  }
  },
  "list": [
   {
@@ -58,6 +66,23 @@
    "We straighten what got hit, take out dents, dings and scratches, and paint it. Call before you come by."
   ]
  },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["We can fix that"],
+   "parts": [["list", {}], ["note", { "line": "How bad is it?" }]]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": ["How bad is it?"],
+   "say": "Tell us what got hit, and we’ll call you back.",
+   "parts": ["quote"]
+  },
+  { "id": "about", "nav": "About", "head": ["About P & L"], "parts": ["about"] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the shop"], "parts": ["hours"] }
+ ],
  "notes": {
   "beats": [
    "Got hit?: Collision repair. The front end goes back where it was.",

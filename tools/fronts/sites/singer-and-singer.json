@@ -22,7 +22,26 @@
   "hint": "Type fast"
  },
  "home": {
-  "say": "A general law practice on North Avenue in Wakefield, since 1928."
+  "say": "A general law practice on North Avenue in Wakefield, since 1928.",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What we handle"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About the office"], "max": 1 }
+   ],
+   [
+    "hours",
+    { "head": ["The office"] }
+   ],
+   [
+    "note",
+    { "line": "Not sure if you need a lawyer? Call and ask" }
+   ]
+  ]
  },
  "first": "book",
  "second": "call",

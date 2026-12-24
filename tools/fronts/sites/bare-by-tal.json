@@ -7,6 +7,7 @@
   "moving": 1
  },
  "name": "Bare By Tal",
+ "what": "Waxing studio",
  "at": "480 Lincoln Ave",
  "town": "Saugus",
  "state": "MA",
@@ -23,8 +24,8 @@
   "sun": ["8:00-19:00"]
  },
  "colors": {
-  "main": "#12110f",
-  "second": "#f3b8a2"
+  "main": "#10373f",
+  "second": "#a9d9de"
  },
  "piece": {
   "use": "peach",
@@ -32,7 +33,8 @@
  },
  "home": {
   "say": "Waxing and dermaplaning on Lincoln Avenue in Saugus, one on one. Open Sundays.",
-  "photo": "wax"
+  "photo": "wax",
+  "parts": ["do", ["list", { "only": ["Face", "Arms & legs", "Body"] }], "photos", "about", "hours", ["note", { "line": "Ready for smooth skin?" }]]
  },
  "first": "book",
  "second": "call",
@@ -46,14 +48,6 @@
   "reviews": { "label": "Reviews", "icon": "heart", "soon": "What your clients say, on your own page." }
  },
  "list": [
-  {
-   "name": "Wax Wednesdays",
-   "note": "Wednesdays only",
-   "items": [
-    { "name": "Brazilian", "note": "15 minutes", "price": "$60" },
-    { "name": "Brazilian and vajacial", "note": "45 minutes", "price": "$110" }
-   ]
-  },
   {
    "name": "Face",
    "items": [
@@ -87,6 +81,14 @@
     { "name": "Chest and upper back", "note": "20 minutes", "price": "$78" },
     { "name": "Stomach", "note": "15 minutes", "price": "$45" },
     { "name": "Full body", "note": "90 minutes, $50 deposit", "price": "$310" }
+   ]
+  },
+  {
+   "name": "Wax Wednesdays",
+   "note": "Wednesdays only",
+   "items": [
+    { "name": "Brazilian", "note": "15 minutes", "price": "$60" },
+    { "name": "Brazilian and vajacial", "note": "45 minutes", "price": "$110" }
    ]
   },
   {

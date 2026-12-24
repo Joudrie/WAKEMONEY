@@ -4,9 +4,11 @@
  "style": "classic",
  "wants": {
   "book": 1,
+  "gallery": 0,
   "moving": 1
  },
  "name": "Wakefield Music",
+ "what": "Violin, viola and piano lessons",
  "at": "1 Elm St",
  "town": "Wakefield",
  "state": "MA",
@@ -22,8 +24,16 @@
   "hint": "Pluck a string"
  },
  "home": {
-  "say": "Violin, viola and piano lessons for kids and adults in Wakefield.",
-  "photo": "hands"
+  "say": "For kids from age 5, and for adults. The first lesson is free.",
+  "photo": "hands",
+  "parts": [
+   "do",
+   ["list", { "head": ["The lessons"], "index": 0, "max": 0 }],
+   ["about", { "head": ["In the Goodwin", "Homestead"] }],
+   ["faq", { "head": ["Before the first lesson"] }],
+   ["hours", { "head": ["Find us"] }],
+   ["note", { "line": "Always wanted to play?" }]
+  ]
  },
  "first": "book",
  "second": "call",
@@ -34,32 +44,82 @@
   "tuition": { "label": "Tuition", "icon": "tag", "soon": "What a semester costs, so nobody has to ask." },
   "do-i-need-a-violin": { "label": "Do I need a violin?", "icon": "circle-help", "soon": "What size to get and where to rent one, before they buy the wrong one." },
   "recitals": { "label": "Recitals", "icon": "calendar-days", "soon": "The next one, where it is and who’s playing." },
-  "meet-dr-lieber": { "label": "Meet Dr. Lieber", "icon": "users", "soon": "Who you are, how you teach and why you started this in 2003." }
+  "meet-dr-lieber": { "label": "Meet Dr. Lieber", "icon": "users", "soon": "Who you are, how you teach and why you started this in 2003." },
+  "prices": { "label": "Lessons" }
  },
  "list": [
   {
-   "name": "",
+   "name": "Lessons",
    "items": [
     { "name": "First lesson", "note": "Every new student gets one", "price": "Free" },
-    { "name": "Violin, viola, piano", "note": "Kids from age 5, and adults" },
-    { "name": "Private lessons", "note": "30, 45 or 60 minutes" },
-    { "name": "Small groups" },
-    { "name": "Workshops & rehearsals" },
-    { "name": "Recitals" },
+    { "name": "Private lessons", "note": "Violin, viola or piano. 30, 45 or 60 minutes" },
+    { "name": "Small groups" }
+   ]
+  },
+  {
+   "name": "The year",
+   "items": [
     { "name": "Two semesters", "note": "17 weeks each, plus a summer program" },
-    { "name": "Music & books", "note": "Included in tuition" }
+    { "name": "Workshops, rehearsals and recitals" },
+    { "name": "Music and books", "note": "Included in tuition" }
    ]
   }
  ],
  "photos": [
-  { "file": "hands", "alt": "Close-up of a hand on the neck of a violin" }
+  { "file": "hands", "alt": "Close-up of a hand on the neck of a violin", "focus": "62% 50%" }
  ],
  "about": {
   "text": [
-   "Wakefield Music has been teaching strings and piano since 2003. Lessons are in the Goodwin Homestead at 1 Elm St.",
-   "Kids can start at 5, and adults at any age. The first lesson is free, and music and books are included in tuition."
+   "Wakefield Music has been teaching strings and piano since 2003. Lessons are in the Goodwin Homestead at 1 Elm St, a house from 1760.",
+   "Say hello to the viola while you’re here. It’s bigger than a violin, with a deeper voice."
   ]
  },
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Lessons",
+   "head": ["The lessons"],
+   "parts": [
+    ["list", {}],
+    ["note", { "line": "Always wanted to play?" }]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "First lesson",
+   "head": ["Your first lesson"],
+   "parts": [
+    ["book", {}]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": ["In the Goodwin", "Homestead"],
+   "parts": [
+    ["about", { "head": [] }]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": ["Find us"],
+   "parts": [
+    ["hours", {}],
+    ["faq", { "head": ["Before the first lesson"] }]
+   ]
+  }
+ ],
+ "book": {
+  "what": ["Violin", "Viola", "Piano", "Not sure yet"],
+  "ask": "What would you like to play?"
+ },
+ "faq": [
+  ["How old do you have to be?", "Kids can start at 5. Adults can start any time."],
+  ["What does the first lesson cost?", "Nothing. Every new student gets a free first lesson, and beginners are welcome."],
+  ["How long is a lesson?", "30, 45 or 60 minutes."],
+  ["Do I have to buy the books?", "No, music and books are included in tuition."]
+ ],
  "notes": {
   "beats": [
    "The first one is free: Every new student gets a free first lesson. Beginners are welcome.",

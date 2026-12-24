@@ -1,39 +1,42 @@
 {
  "kind": "shop",
  "style": "bold",
- "wants": {
-  "ask-about-a-party": 1,
-  "moving": 1
- },
- "name": "Planet X Mini Glow Golf",
+ "wants": { "ask-about-a-party": 1, "moving": 1 },
+ "name": "Planet X",
+ "full": "Planet X Mini Glow Golf",
+ "what": "Glow in the dark mini golf",
  "at": "1201 Broadway",
  "town": "Saugus",
  "state": "MA",
  "zip": "01906",
  "spot": "Inside Square One Mall",
  "phone": "(520) 305-0242",
- "colors": {
-  "main": "#ff62bd",
-  "second": "#a5f52f"
- },
- "piece": {
-  "use": "orbit",
-  "hint": "Putt"
- },
+ "hoursNote": "Call for today’s hours.",
+ "colors": { "main": "#3a129c", "second": "#b4ff3a" },
+ "piece": { "use": "orbit", "hint": "Putt" },
  "home": {
-  "say": "18 holes of glow in the dark mini golf at Square One Mall in Saugus.",
-  "photo": "room"
+  "say": "18 holes under black light, inside Square One Mall in Saugus. Admission covers three rounds.",
+  "photo": "room",
+  "parts": [
+   "do",
+   ["list", { "head": ["What you get"], "max": 0 }],
+   ["photos", { "head": ["Take a look"], "only": ["sun", "cave", "putters", "bowl"] }],
+   ["about", { "head": ["Golfers in space"] }],
+   ["hours", { "head": ["Land here"] }],
+   ["note", { "line": "Got a birthday coming up?" }]
+  ]
  },
  "first": "ask-about-a-party",
  "second": "call",
  "do": ["open-today", "what-it-costs", "buy-tickets", "big-groups", "scorecard", "directions"],
  "actions": {
-  "ask-about-a-party": { "label": "Ask about a party", "icon": "party-popper", "soon": "They send the date and how many kids. You call them back." },
-  "open-today": { "label": "Open today?", "icon": "clock", "soon": "Today’s hours, right up top, so nobody drives over to find out." },
-  "what-it-costs": { "label": "What it costs", "icon": "tag", "soon": "Your prices, what’s included and any discounts, all in one place." },
-  "buy-tickets": { "label": "Buy tickets", "icon": "ticket", "soon": "They pay on their phone and walk right up to the desk." },
-  "big-groups": { "label": "Big groups", "icon": "users", "soon": "Camps, schools and teams send a day and a head count." },
-  "scorecard": { "label": "Scorecard", "icon": "trophy", "soon": "They keep score on their phone, three rounds of it, and your name is at the top." }
+  "ask-about-a-party": { "label": "Ask about a party", "short": "Party", "icon": "party-popper", "soon": "People will send the date and how many kids, and you call them back." },
+  "services": { "label": "What you get" },
+  "open-today": { "label": "Open today?", "icon": "clock", "soon": "Today’s hours will be right up top, so nobody drives over to find out." },
+  "what-it-costs": { "label": "What it costs", "icon": "tag", "soon": "Your prices, what’s included and any discounts will all be in one place." },
+  "buy-tickets": { "label": "Buy tickets", "icon": "ticket", "soon": "People will pay on their phone and walk right up to the desk." },
+  "big-groups": { "label": "Big groups", "icon": "users", "soon": "Camps, schools and teams will send a day and a head count." },
+  "scorecard": { "label": "Scorecard", "icon": "trophy", "soon": "People will keep score on their phone, with your name at the top." }
  },
  "list": [
   {
@@ -51,6 +54,7 @@
  "photos": [
   { "file": "room", "alt": "The whole Planet X course glowing under black light, with painted space walls and neon lanes" },
   { "file": "sun", "alt": "A painted solar system glowing over the course" },
+  { "file": "desert", "alt": "An astronaut swinging a golf club, painted on a glowing wall" },
   { "file": "cave", "alt": "A yellow slot machine hole, a purple car and an astronaut painted on the wall" },
   { "file": "putters", "alt": "Putters on the rack, next to an orange lane" },
   { "file": "bowl", "alt": "A giant golf ball full of neon balls on the front desk" }
@@ -62,6 +66,12 @@
   ],
   "photo": "desert"
  },
+ "pages": [
+  { "id": "services", "nav": "What you get", "head": ["What you get"], "parts": [["list", {}], ["note", { "line": "Got a birthday coming up?" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["Take a look"], "parts": [["photos", {}], ["note", { "line": "Got a birthday coming up?" }]] },
+  { "id": "about", "nav": "About", "head": ["Golfers in space"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Land here"], "parts": [["hours", {}]] }
+ ],
  "notes": {
   "beats": [
    "Three rounds: One admission, three trips around all 18 holes. Plenty of time for a rematch.",

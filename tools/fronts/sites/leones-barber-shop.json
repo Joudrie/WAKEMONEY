@@ -3,6 +3,7 @@
  "style": "warm",
  "wants": {
   "book": 1,
+  "gallery": 0,
   "moving": 1
  },
  "name": "Leone’s Barber Shop",
@@ -21,8 +22,8 @@
   "mon": []
  },
  "colors": {
-  "main": "#ff6b63",
-  "second": "#0b1f86"
+  "main": "#c4161f",
+  "second": "#1b3aa0"
  },
  "logo": { "file": "logo", "plate": 0 },
  "piece": {
@@ -35,10 +36,11 @@
  },
  "first": "book",
  "second": "call",
- "do": ["prices", "wait-time", "photos", "gift-cards", "reviews", "directions"],
+ "do": ["prices", "wait-time", "haircuts", "gift-cards", "reviews", "directions"],
  "actions": {
   "book": { "label": "Book a cut", "short": "Book" },
   "wait-time": { "label": "Wait time", "icon": "hourglass", "soon": "How long the wait is right now." },
+  "haircuts": { "label": "Haircuts", "icon": "images", "soon": "Photos of your cuts, so they can point at one." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
@@ -64,7 +66,7 @@
    "A barber shop at 935 Main St in the Greenwood part of Wakefield, with three chairs and Boston sports on the wall.",
    "A cut takes about 20 minutes. Pick a time online, or call the shop."
   ],
-  "photo": "sign"
+  "photo": "room"
  },
  "notes": {
   "beats": [

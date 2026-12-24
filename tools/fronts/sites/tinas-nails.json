@@ -32,7 +32,14 @@
  },
  "home": {
   "say": "Nails, pedicures and waxing on Main Street in Wakefield. Walk in or call ahead.",
-  "photo": "polish"
+  "photo": "polish",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["About the salon"] }],
+   ["hours", { "head": ["Come by"], "photo": "arches" }],
+   ["note", { "line": "Time for a new set?" }]
+  ]
  },
  "first": "book",
  "second": "call",
@@ -46,6 +53,7 @@
  "list": [
   {
    "name": "Hands",
+   "photo": "pink",
    "items": [
     { "name": "Regular manicure", "note": "With a sugar scrub" },
     { "name": "Spa manicure", "note": "With a mask and a hot towel" },
@@ -56,6 +64,7 @@
   },
   {
    "name": "Feet",
+   "photo": "chairs",
    "items": [
     { "name": "Regular pedicure", "note": "Massage, mask, hot towel, hot stone" },
     { "name": "Spa pedicure", "note": "A full hour, with a special mask" },
@@ -65,6 +74,7 @@
   },
   {
    "name": "Nails",
+   "photo": "leopard",
    "items": [
     { "name": "Acrylic", "note": "Full set or fill" },
     { "name": "Gel with powder", "note": "Full set or fill" },
@@ -99,16 +109,17 @@
   { "file": "polish", "alt": "The salon, with a tall wall of polish and white arches" },
   { "file": "stars", "alt": "Navy stars on short nails, next to a red rose" },
   { "file": "leopard", "alt": "Long red, black and leopard nails" },
-  { "file": "pink", "alt": "Pink nails that fade to white" },
+  { "file": "pink", "alt": "Pink nails that fade to white", "focus": "50% 15%" },
   { "file": "chairs", "alt": "A row of burgundy pedicure chairs" },
-  { "file": "arches", "alt": "White arches and an orchid in the salon" }
+  { "file": "arches", "alt": "White arches and an orchid in the salon" },
+  { "file": "front", "alt": "The front of the salon, with flowers, polish and white arches" }
  ],
  "about": {
   "text": [
    "Tina’s is a full nail salon: manicures, pedicures, Shellac, gel, acrylics and nail art. We do waxing too.",
    "We’re open until 7 Monday to Saturday, and until 5 on Sundays. Coming with friends? Ask about the group discount."
   ],
-  "photo": "stars"
+  "photo": "front"
  },
  "notes": {
   "beats": [

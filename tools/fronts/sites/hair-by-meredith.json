@@ -1,0 +1,96 @@
+{
+ "kind": "salon",
+ "style": "clean",
+ "what": "Hair salon",
+ "wants": { "book": 1, "moving": 1, "gallery": 1 },
+ "name": "Hair By Meredith",
+ "at": "56 General Way, Suite 7",
+ "town": "Reading",
+ "state": "MA",
+ "zip": "01867",
+ "spot": "A private suite, by appointment.",
+ "phone": "(617) 221-6474",
+ "social": { "instagram": "https://www.instagram.com/hair_bymeredith" },
+ "hours": { "mon": [], "tue": [], "wed": [], "thu": ["11:00-19:00"], "fri": ["9:00-17:00"], "sat": [], "sun": [] },
+ "colors": { "main": "#43294f", "second": "#cdb8ea" },
+ "piece": {
+  "use": "braid",
+  "hint": "New color",
+  "what": "A long braid that changes color when you tap it",
+  "opt": { "tone": "blonde", "petal": ["#b79be0", "#cdb8ea", "#a688d6"], "center": "#ffd98a", "sets": [["copper", "copper", "blonde"], ["blonde", "violet", "silver"], ["silver", "silver", "blonde"], ["brown", "copper", "brown"], ["plum", "violet", "plum"]] }
+ },
+ "home": {
+  "say": "Color, cuts and blowouts in a private suite in Reading. Open Thursdays and Fridays.",
+  "photo": "copper",
+  "parts": [
+   "do",
+   ["photos", { "head": ["Hair Meredith did"], "max": 6 }],
+   ["list", { "head": ["What it costs"], "max": 8 }],
+   ["about", { "head": ["Your time in the chair"] }],
+   ["hours", { "head": ["Two days a week"] }],
+   ["note", { "line": "Pick your Thursday or Friday" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["bundles", "gift-cards", "photos", "your-time", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book online", "short": "Book" },
+  "bundles": { "label": "Blowout bundles", "icon": "ticket", "soon": "They buy 3, 5 or 10 blowouts here and use them one by one." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "url": "https://hairbymereditharsenault.glossgenius.com/shop/gift-cards" },
+  "your-time": { "label": "While you sit", "icon": "heart", "soon": "Wi-Fi, water and snacks, and what else to know before a visit." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  { "name": "Cuts and blowouts", "items": [
+   { "name": "Wash, cut and blowdry", "price": "$65+" },
+   { "name": "Wash and cut", "price": "$40+" },
+   { "name": "Wash and blowdry", "note": "Curls included", "price": "$45+" },
+   { "name": "Formal style", "price": "$90+" }
+  ] },
+  { "name": "Blowout bundles", "items": [
+   { "name": "3 blowouts", "price": "$115+" },
+   { "name": "5 blowouts", "price": "$180+" },
+   { "name": "10 blowouts", "price": "$350" }
+  ] },
+  { "name": "Color", "items": [
+   { "name": "Root color", "price": "$85+" },
+   { "name": "Root color and cut", "price": "$150+" },
+   { "name": "Face frame foil", "price": "$95+" },
+   { "name": "Face frame foil and cut", "price": "$160+" },
+   { "name": "Full or partial foil", "note": "The price depends on your hair" },
+   { "name": "Glaze", "note": "The price depends on your hair" }
+  ] },
+  { "name": "Keratin and extensions", "items": [
+   { "name": "Express keratin", "price": "$200+" },
+   { "name": "Full keratin", "price": "$325+" },
+   { "name": "Tape-in extensions", "price": "$150+" }
+  ] }
+ ],
+ "listAsOf": "Prices from the booking page, December 2026",
+ "photos": [
+  { "file": "copper", "alt": "Long copper brown waves with light ribbons" },
+  { "file": "lilac", "alt": "Blonde hair with lilac ends" },
+  { "file": "honey", "alt": "Long honey blonde waves" },
+  { "file": "black", "alt": "Long, glossy blue-black waves" },
+  { "file": "icy", "alt": "Icy blonde curls" },
+  { "file": "bob", "alt": "A short brown bob with soft highlights" },
+  { "file": "ribbons", "alt": "Brown waves with blonde ribbons" },
+  { "file": "platinum", "alt": "Platinum blonde waves" },
+  { "file": "plum", "alt": "Deep plum brown waves" }
+ ],
+ "book": { "url": "https://hairbymereditharsenault.glossgenius.com/services" },
+ "about": {
+  "text": [
+   "Your time in my chair is yours. Bring a book, an iPad or your work. There’s Wi-Fi, water and snacks, and it’s a private suite.",
+   "I’m Meredith, the stylist and the owner. I trained at Toni & Guy Academy."
+  ],
+  "photo": "honey"
+ },
+ "ask": [
+  "Are Thursday and Friday still your only days?",
+  "Do you have a logo, or a photo of your suite?",
+  "Are the people in your hair photos okay with being on a website?"
+ ],
+ "notes": { "src": "" }
+}

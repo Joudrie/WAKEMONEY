@@ -1,0 +1,2 @@
+/* warm: no dotted line when there's no price at the end of it */
+.item:not(:has(.i-price)) .i-dots{border:0}

@@ -6,49 +6,78 @@
   "moving": 1
  },
  "name": "Pilot Plumbing & Heating",
+ "what": "Plumbing and heating",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
  "phone": "(781) 621-5199",
  "colors": {
   "main": "#0e5a94",
-  "second": "#7c2511"
+  "second": "#d98a4b"
  },
  "piece": {
   "use": "pipes",
   "hint": "Turn the valve"
  },
  "home": {
-  "say": "Plumbing and heating in Wakefield. Leaks, boilers, furnaces and water heaters."
+  "say": "Leaks, boilers, furnaces and water heaters in Wakefield.",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What we fix"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About us"], "max": 1 }
+   ],
+   [
+    "note",
+    { "line": "No heat, or a leak? Call", "act": "call" }
+   ]
+  ]
  },
  "first": "quote",
  "second": "call",
- "do": ["call", "book", "pay-a-bill", "where-we-work", "reviews"],
+ "do": ["book-a-visit", "send-a-photo", "no-heat", "where-we-work", "pay-a-bill", "reviews"],
  "actions": {
+  "call": { "short": "Call (781) 621-5199" },
   "quote": { "label": "Get a quote", "short": "Quote" },
-  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "book-a-visit": { "label": "Book a visit", "icon": "calendar-days", "soon": "People will pick a day and a time here." },
+  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the leak or the boiler, so you know what to bring." },
+  "no-heat": { "label": "No heat?", "icon": "flame", "soon": "What to check first, and one tap to call you." },
   "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." },
-  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
-  "book": { "label": "Book a visit" }
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
  "list": [
   {
    "name": "",
    "items": [
     { "name": "Plumbing repairs", "note": "Drips, leaks and clogs", "guess": 1 },
-    { "name": "Boilers", "guess": 1 },
-    { "name": "Furnaces", "guess": 1 },
+    { "name": "Boilers", "note": "Fixed or replaced", "guess": 1 },
+    { "name": "Furnaces", "note": "Fixed or replaced", "guess": 1 },
     { "name": "Water heaters", "note": "No hot water, or not enough", "guess": 1 },
     { "name": "Heating checkups", "note": "Before the cold gets here", "guess": 1 }
    ]
   }
  ],
+ "quote": {
+  "ask": ["What town are you in?", "What make is it, and about how old?", "What’s leaking, cold or broken?"],
+  "label": "Ask for a price",
+  "how": "Or call and tell us."
+ },
  "about": {
   "text": [
    "We’re a plumbing and heating company in Wakefield. A leak, a cold house or a water heater on its way out: call and tell us what it’s doing.",
    "It helps to know the make of the boiler or furnace, and about how old it is. A photo of the label works too."
   ]
  },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we fix"], "parts": [["list", {}], ["note", {"line": "No heat, or a leak? Call", "act": "call"}]] },
+  { "id": "quote", "nav": "Quote", "head": ["What’s going on?"], "say": "Say what’s wrong and we’ll call you back.", "parts": [["quote", {}]] },
+  { "id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {}], ["note", {"line": "No heat, or a leak? Call", "act": "call"}]] }
+ ],
  "notes": {
   "beats": [
    "Drips and leaks: Faucets, toilets, and the pipe behind the wall.",

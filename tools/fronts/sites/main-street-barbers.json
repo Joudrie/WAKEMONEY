@@ -10,18 +10,22 @@
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
- "spot": "Closed Tuesdays. Times for the other days are on Booksy.",
+ "spot": "Times for the other days are on Booksy.",
  "phone": "(781) 587-1589",
+ "hoursNote": "Closed Tuesdays",
  "colors": {
-  "main": "#ff5a5a",
-  "second": "#7fb0ff"
+  "main": "#161616",
+  "second": "#e8413a"
  },
+ "logo": { "file": "logo", "plate": 1 },
+ "motif": "check",
  "piece": {
   "use": "pole",
   "hint": "Spin it"
  },
  "home": {
-  "say": "Haircuts, beard trims and hot towel shaves on Princess Street in Wakefield."
+  "say": "Haircuts, beard trims and hot towel shaves on Princess Street in Wakefield.",
+  "rows": [["Haircut, 20 minutes", "$35"], ["Haircut and beard", "$45"]]
  },
  "first": "book",
  "second": "call",
@@ -54,8 +58,7 @@
   "text": [
    "A barber shop at 16 Princess St in Wakefield. A haircut takes about 20 minutes, or 40 if you want the beard or a hot towel shave with it.",
    "Pick your time on Booksy, or call the shop. We’re closed Tuesdays."
-  ],
-  "photo": "logo"
+  ]
  },
  "notes": {
   "beats": [

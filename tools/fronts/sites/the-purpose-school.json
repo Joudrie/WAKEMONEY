@@ -1,0 +1,135 @@
+{
+ "kind": "daycare",
+ "style": "warm",
+ "what": "Preschool",
+ "wants": {
+  "book": 0,
+  "docs": 1,
+  "gallery": 1,
+  "moving": 1
+ },
+ "name": "The Purpose School",
+ "at": "1 Church St",
+ "town": "Stoneham",
+ "state": "MA",
+ "zip": "02180",
+ "spot": "In the First Congregational Church building. We’re not part of the church.",
+ "phone": "(781) 438-2815",
+ "email": "purposeschoolstoneham@gmail.com",
+ "hours": {
+  "mon": ["8:30-13:00"],
+  "tue": ["8:30-13:00"],
+  "wed": ["8:30-13:00"],
+  "thu": ["8:30-13:00"],
+  "fri": ["8:30-13:00"],
+  "sat": [],
+  "sun": []
+ },
+ "hoursNote": "School is 8:30 to noon. Lunch Bunch goes to 1.",
+ "holidays": [
+  { "on": "2026-12-21", "until": "2027-01-01", "name": "the holidays", "hours": [] },
+  { "on": "2027-01-18", "name": "Martin Luther King Day", "hours": [] },
+  { "on": "2027-01-28", "until": "2027-01-29", "name": "two days with no school", "hours": [] },
+  { "on": "2027-02-15", "until": "2027-02-19", "name": "February vacation", "hours": [] },
+  { "on": "2027-04-19", "until": "2027-04-23", "name": "April vacation", "hours": [] },
+  { "on": "2027-05-31", "name": "Memorial Day", "hours": [] }
+ ],
+ "social": { "facebook": "https://www.facebook.com/162571407136211" },
+ "colors": {
+  "main": "#8a0f9b",
+  "second": "#7fd6e8"
+ },
+ "piece": {
+  "use": "blocks",
+  "what": "Three wooden blocks with the letters A, B and C",
+  "hint": "Stack them",
+  "opt": { "letters": ["A", "B", "C"], "inks": ["#9711a3", "#0e7f9b", "#d2361f"] }
+ },
+ "home": {
+  "say": "Mornings for ages 2 years 9 months to 6, in Stoneham since 1943.",
+  "photo": "sign",
+  "parts": [
+   "do",
+   ["photos", { "head": ["The rooms and the yard"], "max": 5 }],
+   ["list", { "head": ["Five rooms, and what it costs"], "max": 12 }],
+   ["about", { "head": ["A morning here"] }],
+   ["facts", { "head": ["How to sign up"], "steps": 1, "items": [
+    { "name": "Come see it", "say": "Call and we’ll find a morning." },
+    { "name": "Fill out the form", "say": "New families can apply from Monday, January 4, 2027." },
+    { "name": "Pick your mornings", "say": "Two, three, four or five a week." }
+   ] }],
+   ["docs", { "head": ["Forms"] }],
+   ["hours", { "head": ["Find us"] }],
+   ["faq", { "head": ["What parents ask"] }],
+   ["note", { "line": "Come see the rooms" }]
+  ]
+ },
+ "first": "visit",
+ "second": "call",
+ "do": ["prices", "docs", "snow-day", "teachers", "waitlist", "directions"],
+ "actions": {
+  "visit": { "label": "Visit the school", "short": "Visit", "icon": "calendar-days", "soon": "Parents will pick a morning to come see the rooms." },
+  "prices": { "label": "Rooms and rates", "short": "Rates" },
+  "docs": { "label": "Enrollment form", "short": "Forms" },
+  "snow-day": { "label": "Is there school today?", "icon": "snowflake", "soon": "Parents will see snow days here the minute you decide." },
+  "teachers": { "label": "Meet the teachers", "icon": "users", "soon": "A photo and a few words about each teacher." },
+  "waitlist": { "label": "Join the waitlist", "icon": "list", "soon": "Parents will send the birthday and the mornings they want. It costs nothing to join." }
+ },
+ "list": [
+  {
+   "name": "The rooms",
+   "items": [
+    { "name": "Beginnings Room", "note": "About 2.9 to 3 years. 8 children, a teacher and an assistant" },
+    { "name": "Star Room", "note": "About 3.1 to 3.6 years. 10 children, a teacher and an assistant" },
+    { "name": "Rainbow Room", "note": "About 3.6 to 4 years. 16 children, two teachers" },
+    { "name": "Discovery Room", "note": "About 4.1 years and up. 10 children, one teacher" },
+    { "name": "Sunroom", "note": "About 4.1 years and up. 24 children, three teachers" }
+   ]
+  },
+  {
+   "name": "Rates for 2027 to 2028",
+   "note": "Each month, over 10 payments. A second child is 5% off the school session.",
+   "cols": ["To noon", "To 1:00"],
+   "items": [
+    { "name": "2 mornings a week", "prices": ["$366", "$461"] },
+    { "name": "3 mornings a week", "prices": ["$526", "$655"] },
+    { "name": "4 mornings a week", "prices": ["$680", "$825"] },
+    { "name": "5 mornings a week", "prices": ["$822", "$970"] },
+    { "name": "Drop in for one day", "prices": ["$45", "$57"] }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "sign", "alt": "The Purpose School sign on the lawn, with two smiling faces on it" },
+  { "file": "blue", "alt": "A sky blue room with a low table, bright chairs and jars of paint" },
+  { "file": "sun", "alt": "A big room with long tables and a paper sun on the wall" },
+  { "file": "yard", "alt": "Three wooden play kitchens on the grass in the school’s yard" },
+  { "file": "red", "alt": "The play corner by a window with striped curtains" },
+  { "file": "yellow", "alt": "A yellow room with shelves of books and a doll house" }
+ ],
+ "about": {
+  "text": [
+   "The morning has learning centers, stories and music, a snack, and time to run around. If you like, they stay for lunch.",
+   "Outside there’s a fenced classroom with three play kitchens and a sandbox. On rainy days we use the big hall.",
+   "The school opened in September 1943. All of our staff are trained in CPR, First Aid and EpiPen."
+  ],
+  "photo": "yard"
+ },
+ "docs": [
+  { "name": "Enrollment form", "url": "https://www.purposeschool.com/_files/ugd/eb0de8_fc817325675d4a448123f8a4abc54068.pdf" },
+  { "name": "School calendar", "url": "https://www.purposeschool.com/_files/ugd/eb0de8_2d50dab656b245b0b31c8efbdd8314f8.pdf" }
+ ],
+ "faq": [
+  ["Is it part of the church?", "No. We’re in the church building, but we do not have a religious affiliation with the church."],
+  ["When can we apply?", "New families can apply from Monday, January 4, 2027. The application fee is $100 and isn’t refunded."],
+  ["What does the waitlist cost?", "Nothing."],
+  ["Who brings lunch?", "You do. Parents send the snack and the lunch."]
+ ],
+ "pages": [
+  { "id": "prices", "nav": "Rooms and rates", "head": ["Rooms and rates"], "say": "Two to five mornings a week.", "parts": [["list", {}], ["note", { "line": "Come see the rooms" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["The rooms and the yard"], "parts": [["photos", {}], ["note", { "line": "Come see the rooms" }]] },
+  { "id": "docs", "nav": "Forms", "head": ["Signing up"], "say": "Print the form and fill it out.", "parts": [["docs", {}], ["faq", { "head": ["What parents ask"] }]] },
+  { "id": "about", "nav": "About", "head": ["A morning here"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Find us"], "parts": [["hours", {}]] }
+ ]
+}

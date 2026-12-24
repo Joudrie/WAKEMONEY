@@ -1,0 +1,108 @@
+{
+ "kind": "builder",
+ "style": "photo",
+ "what": "Kitchens and baths",
+ "wants": {
+  "quote": 1
+ },
+ "name": "Adams Kitchens",
+ "full": "Adams Kitchens, Inc.",
+ "at": "440 Main St",
+ "town": "Stoneham",
+ "state": "MA",
+ "zip": "02180",
+ "phone": "(781) 438-5065",
+ "hoursNote": "Call for showroom hours.",
+ "notice": { "say": "We moved to 440 Main Street in Stoneham. Great discounts on existing displays." },
+ "social": { "facebook": "https://www.facebook.com/people/Adams-Kitchens-Inc/100057628232850/" },
+ "colors": {
+  "main": "#8a2f7c",
+  "second": "#b2d234"
+ },
+ "logo": { "file": "logo", "plate": 1 },
+ "home": {
+  "say": "Kitchens, baths and built-ins in Stoneham since 1970. We plan it with you, order it and can build it.",
+  "photo": "doors",
+  "parts": [
+   "do",
+   ["photos", { "head": ["Kitchens and baths"] }],
+   ["facts", { "head": ["Six steps", "to a new kitchen"], "steps": 1, "items": [
+    { "name": "A quick conversation", "say": "Your goals, your budget and when you want it." },
+    { "name": "We come to your home", "say": "We look at the room and talk it through." },
+    { "name": "You come to the showroom", "say": "Doors, colors and countertops, side by side." },
+    { "name": "A design agreement", "say": "Drawings, and changes until you approve them." },
+    { "name": "We order and schedule", "say": "The products show up when you’re ready." },
+    { "name": "The job gets done", "say": "“A great day all around.”" }
+   ] }],
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["In Stoneham", "since 1970"] }],
+   ["hours", { "head": ["Come see", "the doors"] }],
+   ["note", { "line": "Ready when you are" }]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["visit", "directions", "photos", "door-styles", "display-sale", "for-the-trade"],
+ "actions": {
+  "quote": { "label": "Plan your kitchen", "short": "Plan it" },
+  "photos": { "label": "Kitchens and baths", "short": "Photos" },
+  "visit": { "label": "Visit the showroom", "icon": "calendar-days", "soon": "People will pick a time to come in." },
+  "door-styles": { "label": "Pick a door style", "icon": "palette", "soon": "People will flip through the doors and colors and save the ones they like." },
+  "display-sale": { "label": "Displays for sale", "icon": "tag", "soon": "Each display you’re selling, with a photo and the price." },
+  "for-the-trade": { "label": "Builders & designers", "icon": "hammer", "soon": "A page for contractors, designers and architects, with its own form." }
+ },
+ "list": [
+  {
+   "name": "Rooms",
+   "items": [
+    { "name": "Kitchens" },
+    { "name": "Baths" },
+    { "name": "Built-ins", "note": "And other rooms" }
+   ]
+  },
+  {
+   "name": "How much we do is up to you",
+   "items": [
+    { "name": "Design and products", "note": "We draw it and deliver it" },
+    { "name": "Design and installation", "note": "We put it in, too" },
+    { "name": "Design, build and install", "note": "The whole job" }
+   ]
+  },
+  {
+   "name": "Cabinets",
+   "items": [
+    { "name": "Greenfield" },
+    { "name": "Diamond" },
+    { "name": "Siteline" },
+    { "name": "Versiniti" }
+   ]
+  },
+  {
+   "name": "Countertops",
+   "items": [
+    { "name": "Granite and engineered stone" },
+    { "name": "Solid surface and laminate" },
+    { "name": "Wood, concrete and glass" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "doors", "alt": "A wall of cabinet doors filed upright like books, next to shelves of color samples", "focus": "35% 50%" },
+  { "file": "island", "alt": "A white kitchen with a long curved island and black stools" },
+  { "file": "gray", "alt": "A kitchen with a dark wood island under three drum lights" },
+  { "file": "modern", "alt": "A bright modern kitchen with a long wood and stone counter" },
+  { "file": "granite", "alt": "A big granite island with a vase of roses" },
+  { "file": "corner", "alt": "Cherry corner cabinets with glass doors" },
+  { "file": "bath", "alt": "A bath with two glass sinks on a long black vanity" },
+  { "file": "glass", "alt": "A kitchen display with a thick glass counter" }
+ ],
+ "about": {
+  "text": [
+   "Adams Kitchens is a family business. It has been in Stoneham since it opened in 1970.",
+   "“In 1999, our family purchased the abandoned Stoneham Theatre and renovated it.”",
+   "We also work with contractors, designers and architects."
+  ],
+  "photo": "corner"
+ },
+ "quote": { "ask": ["Kitchen, bath or built-ins?", "What town are you in?", "When would you like it done?"], "photos": 1 }
+}

@@ -22,26 +22,45 @@
  },
  "home": {
   "say": "Real estate, wills and injury law in the white house on Yale Avenue, Wakefield.",
-  "photo": "house"
+  "photo": "house",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What we handle"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About the office"], "max": 1 }
+   ],
+   [
+    "hours",
+    { "head": ["The office"] }
+   ],
+   [
+    "note",
+    { "line": "Not sure if you need a lawyer? Call and ask", "act": "call" }
+   ]
+  ]
  },
  "first": "book",
  "second": "call",
- "do": ["quote", "buying-a-house", "settling-an-estate", "first-visit", "who-you-ll-meet", "directions"],
+ "do": ["tell-us-what-happened", "buying-a-house", "settling-an-estate", "first-visit", "who-you-ll-meet", "directions"],
  "actions": {
   "book": { "label": "Book a visit", "short": "Book" },
+  "tell-us-what-happened": { "label": "Tell us what happened", "icon": "message-circle", "soon": "They write it down once, just for you. You call them back." },
   "buying-a-house": { "label": "Buying a house?", "icon": "house", "soon": "Each step from the offer to the keys, on one page." },
   "settling-an-estate": { "label": "Settling an estate?", "icon": "scroll-text", "soon": "What probate is, which papers to find and what happens first." },
   "first-visit": { "label": "First visit", "icon": "footprints", "soon": "What to bring, where to park and which door." },
-  "who-you-ll-meet": { "label": "Who you’ll meet", "icon": "users", "soon": "A photo and a few words about each lawyer." },
-  "quote": { "label": "Tell us what happened" }
+  "who-you-ll-meet": { "label": "Who you’ll meet", "icon": "users", "soon": "A photo and a few words about each lawyer." }
  },
  "list": [
   {
    "name": "",
    "items": [
-    { "name": "Real estate" },
-    { "name": "Estate planning" },
-    { "name": "Probate" },
+    { "name": "Real estate", "note": "Buying a house, selling one, or stuck on a deed" },
+    { "name": "Estate planning", "note": "Wills, and who gets what" },
+    { "name": "Probate", "note": "Settling an estate after someone dies" },
     { "name": "Personal injury", "note": "And wrongful death" }
    ]
   }

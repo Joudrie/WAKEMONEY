@@ -30,17 +30,37 @@
   "hint": "Snap it shut"
  },
  "home": {
-  "say": "Locksmiths for homes and businesses, on Lowell Street in Wakefield since 1967."
+  "say": "Locksmiths for homes and businesses, on Lowell Street in Wakefield since 1967.",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What we do"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About the shop"], "max": 1 }
+   ],
+   [
+    "hours",
+    { "head": ["Find the shop"] }
+   ],
+   [
+    "note",
+    { "line": "Need a lock or a key?" }
+   ]
+  ]
  },
  "first": "call",
  "second": "services",
- "do": ["quote", "copy-a-key", "just-moved-in", "shops-offices", "high-security", "directions"],
+ "do": ["send-a-photo", "copy-a-key", "just-moved-in", "shops-offices", "high-security", "directions"],
  "actions": {
+  "call": { "label": "Locked out? Call", "short": "Call" },
+  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the lock, so you bring the right parts." },
   "copy-a-key": { "label": "Copy a key", "icon": "key-round", "soon": "They ask if you have the blank before they drive over." },
   "just-moved-in": { "label": "Just moved in?", "icon": "house", "soon": "How re-keying works, so the old keys stop working." },
   "shops-offices": { "label": "Shops & offices", "icon": "building-2", "soon": "Lots of doors, lots of keys. A page just for businesses." },
-  "high-security": { "label": "High security", "icon": "shield-check", "soon": "What a Medeco lock does, and why it’s hard to copy." },
-  "quote": { "label": "Send a photo" }
+  "high-security": { "label": "High security", "icon": "shield-check", "soon": "What a Medeco lock does, and why it’s hard to copy." }
  },
  "list": [
   {
@@ -63,6 +83,11 @@
    "The shop is at 383R Lowell St, Suite 3. Park in back and look for the blue awning."
   ]
  },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", {"line": "Need a lock or a key?"}]] },
+  { "id": "about", "nav": "About", "head": ["About the shop"], "parts": [["about", {}], ["note", {"line": "Need a lock or a key?"}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the shop"], "parts": [["hours", {}]] }
+ ],
  "notes": {
   "beats": [
    "Locked out?: House, shop or office, call us and we’ll get you back in.",

@@ -1,0 +1,106 @@
+{
+ "kind": "plumber",
+ "type": "heating",
+ "style": "classic",
+ "what": "Plumbing and heating",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Doughty & Sons",
+ "full": "Doughty & Sons, Inc.",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "area": ["Woburn"],
+ "phone": "(781) 932-3291",
+ "email": "info@doughtyandsonsinc.com",
+ "colors": {
+  "main": "#2e4186",
+  "second": "#e9a26b"
+ },
+ "logo": { "file": "logo", "light": 1 },
+ "piece": {
+  "use": "pipes",
+  "what": "Copper pipes with a red valve you can turn",
+  "hint": "Turn it"
+ },
+ "home": {
+  "say": "Plumbing, heating, cooling and remodeling in Woburn. A second generation of master plumbers, since 1980.",
+  "parts": [
+   "do",
+   ["photos", { "head": ["Our work"], "max": 5 }],
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["Who shows up at your door"] }],
+   ["faq", { "head": ["Good to know"] }],
+   ["note", { "line": "Is the old boiler tired?" }]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["services", "new-boiler", "radiant", "cooling-old-houses", "photos", "email"],
+ "actions": {
+  "quote": { "label": "Ask for a quote", "short": "Quote" },
+  "new-boiler": { "label": "Time for a new boiler?", "icon": "flame", "soon": "People will send a photo of the old boiler and say if it’s gas or oil." },
+  "radiant": { "label": "Warm floors", "icon": "thermometer-sun", "soon": "A page about radiant floor heat, with photos of floors you’ve done." },
+  "cooling-old-houses": { "label": "Cooling an old house", "icon": "snowflake", "soon": "A page about the small-duct systems you put in." }
+ },
+ "list": [
+  {
+   "name": "Heating",
+   "items": [
+    { "name": "Gas and oil boilers", "note": "High efficiency, like Viessmann" },
+    { "name": "Steam boilers" },
+    { "name": "Warm air furnaces" },
+    { "name": "Radiant floor heat" },
+    { "name": "Steam or warm air to hot water heat" },
+    { "name": "Oil to gas, or gas to oil" },
+    { "name": "Repair and service" }
+   ]
+  },
+  {
+   "name": "Plumbing",
+   "items": [
+    { "name": "Small repairs, up to a whole new set of pipes" },
+    { "name": "Gas and electric water heaters" },
+    { "name": "Faucets, sinks, toilets and tubs" },
+    { "name": "Garbage disposals" },
+    { "name": "Gas appliances" }
+   ]
+  },
+  {
+   "name": "Remodeling",
+   "items": [
+    { "name": "Kitchens and bathrooms" },
+    { "name": "Additions" }
+   ]
+  },
+  {
+   "name": "Cooling",
+   "items": [
+    { "name": "Unico small-duct systems", "note": "Cooling that fits an older home" },
+    { "name": "Whole house air filters" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "boiler", "alt": "A white wall boiler with straight copper pipes and red pumps" },
+  { "file": "copper", "alt": "Rows of copper pipe with red pumps on a plywood wall" },
+  { "file": "silver", "alt": "A silver boiler with a row of red controls behind it" },
+  { "file": "room", "alt": "A finished boiler room: a tall steel water tank, copper pipes and a wall boiler" },
+  { "file": "truck", "alt": "The white Doughty & Sons truck" }
+ ],
+ "about": {
+  "text": [
+   "Doughty & Sons started in 1980. Today it’s run by the second generation, and they’re master plumbers too.",
+   "We work in homes and businesses. If it has to do with your plumbing system, we can do it."
+  ],
+  "photo": "truck"
+ },
+ "faq": [
+  ["What if nobody picks up?", "Our answering service takes the call when we’re out on a job."],
+  ["How can I pay?", "All major credit cards, checks and cash."],
+  ["What licenses do you have?", "Master Plumbing 11968 and 12705. Oil Burner Technician 59539 and 59510. Home Improvement Contractor 136186."]
+ ],
+ "quote": { "ask": ["Heat, hot water, plumbing or a remodel?", "Gas or oil?", "What town are you in?"], "photos": 1 }
+}

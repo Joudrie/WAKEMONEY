@@ -6,7 +6,8 @@
   "book": 1,
   "moving": 1
  },
- "name": "Izumi Yuki Massage Therapy",
+ "name": "Izumi Yuki Massage",
+ "full": "Izumi Yuki Massage Therapy",
  "at": "15 Richardson Ave",
  "town": "Wakefield",
  "state": "MA",
@@ -23,8 +24,8 @@
   "sun": ["10:00-18:00"]
  },
  "colors": {
-  "main": "#4f2413",
-  "second": "#f5d6a0"
+  "main": "#6b3015",
+  "second": "#f3d3a0"
  },
  "piece": {
   "use": "knot",
@@ -62,7 +63,7 @@
   }
  ],
  "photos": [
-  { "file": "lotus", "alt": "Pink lotus paintings around a shelf of bowls and plants" },
+  { "file": "lotus", "alt": "Pink lotus paintings around a shelf of bowls and plants", "focus": "0% 40%" },
   { "file": "tables", "alt": "Two massage tables side by side in a quiet room" },
   { "file": "desk", "alt": "The front desk with lucky bamboo in a blue and white pot" },
   { "file": "oils", "alt": "Little bottles of oil on a round black stand" },

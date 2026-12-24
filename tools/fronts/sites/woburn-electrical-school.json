@@ -1,0 +1,120 @@
+{
+ "kind": "dance",
+ "type": "tutor",
+ "style": "classic",
+ "what": "Classes for electricians",
+ "wants": {
+  "classes": 1,
+  "gallery": 1,
+  "docs": 1,
+  "about": 1,
+  "book": 0,
+  "moving": 1
+ },
+ "name": "Woburn Electrical School",
+ "full": "Woburn Electrical School of Code & Theory",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "phone": "(781) 223-1924",
+ "email": "woburnelectrical@comcast.net",
+ "hoursNote": "Tuesday and Thursday, 6 to 9 PM. Classes start again January 5 and 7, 2027.",
+ "notice": { "say": "All classes start again January 5 and 7, 2027.", "until": "2027-01-07", "to": "classes" },
+ "colors": {
+  "main": "#8c1414",
+  "second": "#ffb285"
+ },
+ "piece": {
+  "use": "gauge",
+  "what": "A round volt meter with a needle that swings up to 120",
+  "hint": "Test it",
+  "opt": { "dial": ["VOLTS", "WOBURN"], "top": 240, "steps": 6, "zones": ["#ede5da", "#ffb285", "#8c1414"] }
+ },
+ "home": {
+  "say": "Night classes for electricians in Woburn since 1980. Tuesday and Thursday, 6 to 9.",
+  "photo": "wheel",
+  "parts": [
+   "do",
+   ["list", { "head": ["Classes and prices"], "max": 12 }],
+   ["classes", { "head": ["Tuesday and Thursday nights"] }],
+   ["facts", { "head": ["How it works"], "steps": 1, "items": [
+    { "name": "Pick your class", "say": "Tuesday for A and B licenses, Thursday for C and D." },
+    { "name": "Sign up and pay", "say": "Before the first night. Cash, check or PayPal." },
+    { "name": "Start any week", "say": "“Begin any time during the cycle, take all five nights in any convenient order.”" }
+   ] }],
+   ["about", { "head": ["Teaching electricians", "since 1980"] }],
+   ["docs", { "head": ["Forms"] }],
+   ["faq", { "head": ["Good to know"] }],
+   ["note", { "line": "Not sure which class you need?" }]
+  ]
+ },
+ "first": "register",
+ "second": "call",
+ "do": ["prices", "classes", "docs", "payment-plan", "at-your-place", "email"],
+ "actions": {
+  "register": { "label": "Sign up", "icon": "file-pen", "url": "https://woburnelectrical.wixsite.com/woburnelectricalschool/price-list" },
+  "prices": { "label": "Classes and prices", "short": "Prices" },
+  "classes": { "label": "Class nights", "short": "Nights" },
+  "docs": { "label": "Forms", "short": "Forms" },
+  "payment-plan": { "label": "Payment plan", "icon": "wallet", "soon": "People will set up $200 down and $200 a month." },
+  "at-your-place": { "label": "Class at your shop", "icon": "building-2", "soon": "Companies will ask for a 15 or 6 hour class at their own place." }
+ },
+ "list": [
+  {
+   "name": "Keep your license",
+   "note": "Tuesday for A and B licenses, Thursday for C and D",
+   "items": [
+    { "name": "15 Hour", "note": "5 nights", "price": "$200" },
+    { "name": "21 Hour", "note": "7 nights", "price": "$300" },
+    { "name": "Most 6 Hour classes", "price": "$100" }
+   ]
+  },
+  {
+   "name": "Get your license",
+   "items": [
+    { "name": "Journeyman", "note": "150 hours, part of a 600 hour program over several years", "price": "$1,500" },
+    { "name": "Master", "note": "150 hours", "price": "$1,600" },
+    { "name": "Systems Contractor, C license", "note": "75 hours", "price": "$850" },
+    { "name": "Systems Technician, D license", "note": "150 hours, out of 300 you need", "price": "$1,500" },
+    { "name": "Exam Prep", "note": "75 hours", "price": "$900" },
+    { "name": "Fire Alarm Control", "note": "75 hours. Call for the price" }
+   ]
+  }
+ ],
+ "classes": [
+  { "name": "15 Hour, A and B licenses", "day": "tue", "from": "18:00", "to": "21:00", "price": "$200" },
+  { "name": "21 Hour, A and B licenses", "day": "tue", "from": "18:00", "to": "21:00", "price": "$300" },
+  { "name": "15 Hour, C and D licenses", "day": "thu", "from": "18:00", "to": "21:00", "price": "$200" },
+  { "name": "21 Hour, C and D licenses", "day": "thu", "from": "18:00", "to": "21:00", "price": "$300" }
+ ],
+ "classesUrl": "https://woburnelectrical.wixsite.com/woburnelectricalschool/price-list",
+ "photos": [
+  { "file": "wheel", "alt": "The Ohm’s law wheel drawn on a whiteboard: E on top, I and R below" },
+  { "file": "point", "alt": "A teacher’s hand pointing at the wheel on the whiteboard" }
+ ],
+ "about": {
+  "text": [
+   "The first thing on the whiteboard is a circle with three letters in it: E, I and R. The rest of the trade starts there.",
+   "We’re licensed by the Massachusetts Division of Occupational Licensure, and approved for continuing education in the 2026 code cycle."
+  ],
+  "photo": "point"
+ },
+ "docs": [
+  { "name": "Enrollment form", "url": "https://b5f30af3-18d5-4243-9032-1f3f7b24d28f.filesusr.com/ugd/e5321f_18819960a73445a1a389dcc4fb999895.pdf" },
+  { "name": "15, 21 and 6 hour sign-up form", "url": "https://b5f30af3-18d5-4243-9032-1f3f7b24d28f.filesusr.com/ugd/e5321f_d7365ee3bab14d91a4324dc9a4d52483.pdf" }
+ ],
+ "faq": [
+  ["Are books included?", "No. You can buy them from the NFPA catalog at NFPA.org/catalog."],
+  ["Can I pay over time?", "Yes. $200 down, then $200 a month."],
+  ["Can I miss a night?", "Start any time in the cycle and take the five nights in any order that works for you."],
+  ["Do you teach groups?", "Yes. Ask about group rates. We can also teach the 15 and 6 hour classes at your place."],
+  ["Where do classes meet?", "Call (781) 223-1924 and we’ll tell you where to go."]
+ ],
+ "pages": [
+  { "id": "prices", "nav": "Prices", "head": ["Classes and prices"], "say": "Sign up and pay before the first night. Books are not included.", "parts": [["list", {}], ["note", { "line": "Not sure which class you need?" }]] },
+  { "id": "classes", "nav": "Nights", "head": ["Tuesday and", "Thursday nights"], "say": "6 to 9 PM. Classes start again January 5 and 7, 2027.", "parts": [["classes", {}], ["note", { "line": "Not sure which class you need?" }]] },
+  { "id": "docs", "nav": "Forms", "head": ["Forms"], "say": "Print the one you need and fill it out.", "parts": [["docs", {}], ["faq", { "head": ["Good to know"] }]] },
+  { "id": "about", "nav": "About", "head": ["Teaching electricians", "since 1980"], "parts": [["about", {}], ["photos", { "head": ["On the whiteboard"] }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Call or write"], "parts": [["hours", {}]] }
+ ]
+}

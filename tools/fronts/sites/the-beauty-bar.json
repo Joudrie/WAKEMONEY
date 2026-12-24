@@ -1,0 +1,107 @@
+{
+ "kind": "salon",
+ "type": "spa",
+ "style": "photo",
+ "what": "Skin care",
+ "wants": { "book": 1, "moving": 1, "gallery": 1 },
+ "name": "The Beauty Bar",
+ "at": "22 Woburn Street, Suite 23",
+ "town": "Reading",
+ "state": "MA",
+ "zip": "01867",
+ "spot": "By appointment only.",
+ "phone": "(781) 588-0050",
+ "social": { "facebook": "https://www.facebook.com/thebeautybar.kml", "instagram": "https://www.instagram.com/tbbesthetics" },
+ "hours": { "mon": ["10:00-14:00"], "tue": ["10:00-20:00"], "wed": ["10:00-18:00"], "thu": ["10:00-20:00"], "fri": [], "sat": ["9:00-13:00"], "sun": [] },
+ "colors": { "main": "#2c443b", "second": "#e7dfc6" },
+ "logo": { "file": "logo", "plate": 1 },
+ "piece": {
+  "use": "glow",
+  "hint": "Wake it up",
+  "what": "A sun with a face mask on that wakes up and glows",
+  "opt": { "clay": "#8fae95", "towel": "#f3efe2" }
+ },
+ "home": {
+  "say": "Facials, brows, lashes, waxing and spray tans in Reading, in a quiet green room, by appointment.",
+  "photo": "room"
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["gift-cards", "packages", "first-visit", "spa-parties", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book online", "short": "Book" },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "url": "https://thebeautybar.glossgenius.com/shop/gift-cards" },
+  "packages": { "label": "Packages", "icon": "package", "url": "https://thebeautybar.glossgenius.com/shop/packages" },
+  "first-visit": { "label": "First time here?", "icon": "sparkles", "soon": "A few questions about your skin, and which facial fits." },
+  "spa-parties": { "label": "Spa parties", "icon": "party-popper", "soon": "They pick a date and say how many people are coming." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  { "name": "Facials", "items": [
+   { "name": "Signature Custom facial", "note": "60, 75 or 90 minutes", "price": "$165+" },
+   { "name": "The Glass Effect", "note": "Korean skin care, 75 minutes", "price": "$175" },
+   { "name": "Lift & Sculpt V-Tox", "note": "75 minutes", "price": "$195" },
+   { "name": "Facial massage", "price": "$125" },
+   { "name": "Teen facial", "price": "$100" },
+   { "name": "Dermaplane only", "price": "$75" }
+  ] },
+  { "name": "Brows and lashes", "items": [
+   { "name": "Brow wax and shaping", "price": "$25+" },
+   { "name": "Brow wax with hybrid stain", "price": "$50" },
+   { "name": "Brow lamination", "price": "$75+" },
+   { "name": "Lash lift and tint", "price": "$80+" },
+   { "name": "Lash tint", "price": "$30" }
+  ] },
+  { "name": "Peels and microneedling", "items": [
+   { "name": "Microneedling", "price": "$250+" },
+   { "name": "TCA peel", "price": "$200" },
+   { "name": "KrX chemical peel", "price": "$150" }
+  ] },
+  { "name": "Waxing", "items": [
+   { "name": "Lip", "price": "$10" },
+   { "name": "Chin", "price": "$10" },
+   { "name": "Brow, lip and chin", "price": "$40" },
+   { "name": "Full face", "price": "$50" },
+   { "name": "Underarm", "price": "$25" },
+   { "name": "Arms", "price": "$40+" },
+   { "name": "Bikini", "price": "$30" },
+   { "name": "Brazilian", "note": "$65 when you’re back within 6 weeks", "price": "$75" }
+  ] },
+  { "name": "Tans, makeup and parties", "items": [
+   { "name": "Rapid spray tan", "note": "Rinse it off after 1 to 2 hours", "price": "$35+" },
+   { "name": "Traditional spray tan", "price": "$30+" },
+   { "name": "Makeup", "note": "90 minutes", "price": "$175" },
+   { "name": "Spa party", "note": "2 hours", "price": "$600" },
+   { "name": "Spray tan party", "price": "$240+" }
+  ] }
+ ],
+ "listAsOf": "Prices from the booking page, December 2026",
+ "photos": [
+  { "file": "room", "alt": "The treatment room, with a dark green blanket and a warm lamp", "focus": "60% 60%" },
+  { "file": "ferns", "alt": "The treatment table by the fern wallpaper and a round gold mirror" },
+  { "file": "light", "alt": "A curved lamp that turns the whole room purple" },
+  { "file": "brow", "alt": "A shaped and tinted brow, close up" },
+  { "file": "party", "alt": "Headbands, brushes and mirrors set out for a spa party" },
+  { "file": "towel", "alt": "Clean white towels folded on the table" }
+ ],
+ "book": { "url": "https://thebeautybar.glossgenius.com/services" },
+ "about": {
+  "text": [
+   "The Beauty Bar is Katie’s. Katie has been a licensed esthetician since 2018 and opened this studio in 2020.",
+   "Katie works with Glymed+, Circadia, Skin Script and Korean skin care, and has more than 12 certifications."
+  ],
+  "photo": "ferns"
+ },
+ "faq": [
+  ["Do you take walk-ins?", "No, it’s by appointment only. There’s a waitlist when it’s full."],
+  ["What if I have to cancel?", "Tell us 48 hours ahead. After that it’s half the price, and the full price on the same day."],
+  ["Can I bring my kids?", "Children under 10 can come along for brow appointments only."]
+ ],
+ "ask": [
+  "Do you have photos from clients who said yes to being on your page?",
+  "Could you take a photo of your neon sign, with the lights on?",
+  "Which facial should a new client book first?"
+ ],
+ "ok": { "2018": "their own About page", "2020": "their own About page" },
+ "notes": { "src": "" }
+}

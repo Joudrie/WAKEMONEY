@@ -6,33 +6,34 @@
   "moving": 1
  },
  "name": "Roberto Landscaping",
- "at": "30 Summer St",
  "town": "Wakefield",
  "state": "MA",
- "zip": "01880",
- "spot": "Suite 4",
  "phone": "(617) 799-3695",
  "colors": {
   "main": "#0b3a1e",
   "second": "#ffd83a"
  },
+ "what": "Landscaper",
  "piece": {
   "use": "planet",
   "hint": "Floor it"
  },
  "home": {
-  "say": "Lawn mowing, yard cleanups, bushes and trees in Wakefield."
+  "say": "Lawn mowing, yard cleanups, bushes and trees.",
+  "google": "Lawn mowing, yard cleanups, bushes and trees in Wakefield.",
+  "parts": ["do", ["list", { "head": ["What we do"], "index": 0 }], ["about", { "head": ["Your yard, looked after"], "more": "" }], ["note", { "line": "What does your yard need?" }]]
  },
  "first": "quote",
  "second": "call",
- "do": ["sign-up-for-mowing", "book", "before-after", "pay-a-bill", "reviews"],
+ "do": ["sign-up-for-mowing", "book", "send-a-photo", "before-after", "pay-a-bill", "reviews"],
  "actions": {
   "quote": { "label": "Get a quote", "short": "Quote" },
-  "sign-up-for-mowing": { "label": "Sign up for mowing", "icon": "tractor", "soon": "They pick every week or every other week, and the day to start." },
+  "sign-up-for-mowing": { "label": "Weekly mowing", "icon": "tractor", "soon": "They pick every week or every other week, and the day to start." },
+  "book": { "label": "Book a cleanup", "icon": "leaf", "soon": "Spring or fall. They pick a week and you say yes or no." },
+  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the yard, front and back, so you see it before you drive out." },
   "before-after": { "label": "Before & after", "icon": "images", "soon": "Photos of your jobs, before and after." },
   "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
-  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
-  "book": { "label": "Book a cleanup" }
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
  "list": [
   {
@@ -48,18 +49,24 @@
    ]
   }
  ],
- "about": {
-  "text": [
-   "Roberto Landscaping is at 30 Summer St in Wakefield. We cut lawns, rake out leaves, clear wild bushes and trim trees.",
-   "Call and tell us where the yard is and what it needs."
-  ]
+ "quote": {
+  "ask": ["What town is the yard in?", "Once, or on a schedule?", "What does the yard need?"]
  },
+ "about": {
+  "text": ["We cut lawns, rake out leaves, clear wild bushes and trim trees in Wakefield.", "Call and tell us where the yard is and what it needs."]
+ },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {  }], ["note", { "line": "What does your yard need?" }]] },
+  { "id": "quote", "nav": "Quote", "head": ["What does it need?"], "say": "The town and a few words.", "parts": [["quote", {  }]] },
+  { "id": "about", "nav": "About", "head": ["Your yard, looked after"], "parts": [["about", {  }], ["note", { "line": "What does your yard need?" }]] }
+ ],
  "notes": {
   "beats": [
    "Fresh stripes: The lawn gets cut, and you get your Saturday back.",
    "Leaves? What leaves?: Spring and fall cleanups. The whole yard, raked out.",
    "A little off the top: Wild bushes cleared, trees trimmed. The bunny is up to you."
   ],
-  "src": ""
+  "src": "",
+  "left": "30 Summer St, Suite 4 may be a home, so it’s not on the page."
  }
 }

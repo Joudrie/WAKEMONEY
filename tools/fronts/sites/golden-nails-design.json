@@ -21,10 +21,10 @@
   "sun": []
  },
  "colors": {
-  "main": "#c3122e",
+  "main": "#15100e",
   "second": "#f0c25e"
  },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "file": "logo", "plate": 1 },
  "piece": {
   "use": "petals",
   "hint": "New color"
@@ -65,7 +65,7 @@
    "Golden Nails Design has been doing nails in Wakefield for more than 20 years. The shop is at 396 Main St, open Monday to Saturday.",
    "Pick gel, dip powder, acrylics or plain polish. There are pedicures and waxing too, and if you want nail art, bring a picture."
   ],
-  "photo": "sign"
+  "photo": "red"
  },
  "notes": {
   "beats": [

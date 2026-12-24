@@ -22,10 +22,9 @@
   "mon": []
  },
  "colors": {
-  "main": "#12331f",
+  "main": "#1c5239",
   "second": "#f5c44f"
  },
- "logo": { "file": "logo", "plate": 0 },
  "piece": {
   "use": "train",
   "hint": "Pull the whistle"
@@ -49,9 +48,8 @@
    "name": "",
    "items": [
     { "name": "Traditional barber’s haircut", "note": "Any style you like" },
-    { "name": "Hot lather and a hot towel", "note": "With every haircut" },
-    { "name": "Your pick of barber", "note": "Young, Rory or Dan" },
-    { "name": "Free parking", "note": "At the shop" }
+    { "name": "Hot lather", "note": "Around the neck and ears, with every haircut" },
+    { "name": "Hot towel", "note": "With every haircut" }
    ]
   }
  ],
@@ -63,7 +61,7 @@
    "We’ve been cutting hair at the old depot on Tuttle Street since 1989. Every haircut ends with hot lather around the neck and ears, then a hot towel.",
    "Walk in, or book ahead with Young, Rory or Dan. Bring cash, because we don’t take cards."
   ],
-  "photo": "logo"
+  "photo": "card"
  },
  "notes": {
   "beats": [

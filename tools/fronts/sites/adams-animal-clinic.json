@@ -1,0 +1,76 @@
+{
+ "kind": "pets",
+ "type": "vet",
+ "style": "warm",
+ "wants": { "gallery": 1, "moving": 1, "docs": 0 },
+ "name": "Adams Animal Clinic",
+ "what": "Vet",
+ "at": "216 Cambridge Rd",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "spot": "Down the long driveway, in the back. Watch for the maroon sign on the road.",
+ "phone": "(781) 933-3369",
+ "hours": { "mon": ["8:00-18:00"], "tue": ["8:00-18:00"], "wed": ["8:00-18:00"], "thu": ["8:00-18:00"], "fri": ["8:00-18:00"], "sat": ["8:00-15:00"], "sun": ["9:00-12:00"] },
+ "hoursNote": "The vet sees animals by appointment, so call first.",
+ "colors": { "main": "#6b2f33", "second": "#f1d9a6" },
+ "piece": {
+  "use": "house",
+  "what": "The little white clinic with green shutters and a flag on the roof",
+  "hint": "Open the door",
+  "opt": { "built": 1, "open": 1, "wing": 0, "deck": 0, "fan": 1, "flag": 1, "sign": "ANIMAL CLINIC", "shutters": "#23492f", "tall": 1.75, "size": 1.7, "low": 0.42, "colors": { "wall": "#f5efe4", "roof": "#6d7076", "door": "#1e3b29", "green": "#4e8a45", "base": "#8c8f94" } }
+ },
+ "home": {
+  "head": ["Open seven days,", "Sunday mornings too"],
+  "say": "A vet for dogs, cats and small animals on Cambridge Road in Woburn, since 1950.",
+  "photo": "clinic",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["The little white clinic"] }],
+   ["photos", { "head": ["Down the driveway"], "only": ["clinic", "sign", "donkey"] }],
+   ["hours", { "head": ["Find us"] }],
+   ["note", { "line": "Something wrong? Call before you drive over.", "act": "call" }]
+  ]
+ },
+ "first": "call",
+ "second": "ask-for-a-visit",
+ "do": ["ask-for-a-visit", "refills", "boarding", "shot-records", "hours", "directions"],
+ "actions": {
+  "call": { "label": "Call the clinic", "short": "Call" },
+  "ask-for-a-visit": { "label": "Ask for a visit", "short": "Visit", "icon": "calendar-days", "soon": "They pick a day and say what’s going on. You call back with a time." },
+  "refills": { "label": "Refill a prescription", "icon": "pill", "soon": "They send the pet’s name and the medicine. You say when it’s ready." },
+  "boarding": { "label": "Boarding", "icon": "house", "soon": "They send the dates and tell you about the pet." },
+  "shot-records": { "label": "Shot records", "icon": "clipboard-list", "soon": "They ask for a copy, for the groomer or the kennel. You email it." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Checkups", "note": "Routine visits, by appointment" },
+    { "name": "Medical care", "note": "When something isn’t right" },
+    { "name": "Surgery" },
+    { "name": "Boarding", "note": "A kennel for when you’re away" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "clinic", "alt": "The clinic, a small white building with green shutters, a half-round window and a flag on the roof", "focus": "34% 70%" },
+  { "file": "sign", "alt": "An old hand-painted sign on a barn wall: Dr. P.A. Adams, Veterinarian", "say": "The old sign, in the barn" },
+  { "file": "donkey", "alt": "A gray donkey looking over a picket fence" }
+ ],
+ "about": {
+  "text": [
+   "The clinic is the small white building with green shutters and a flag on the roof. It sits at the end of a long driveway, so watch for the maroon sign.",
+   "It opened in 1950. The hand-painted sign in the barn still says Dr. P.A. Adams, Veterinarian."
+  ],
+  "photo": "shutters"
+ },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Not sure if it can wait? Call and ask.", "act": "call" }]] },
+  { "id": "photos", "nav": "The clinic", "head": ["Down the", "driveway"], "parts": [["photos", { "only": ["clinic", "sign", "donkey"] }], ["about", {}]] },
+  { "id": "contact", "nav": "Hours and directions", "head": ["Hours and", "directions"], "parts": [["hours", {}]] }
+ ],
+ "ok": { "1950": "started 1950, on MapQuest and Superpages (76 years in business)" },
+ "notes": { "src": "The photos came from your Google page." }
+}

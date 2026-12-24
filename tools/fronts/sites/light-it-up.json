@@ -11,25 +11,42 @@
  "state": "MA",
  "phone": "(339) 227-3443",
  "colors": {
-  "main": "#2a1c8c",
-  "second": "#ffd434"
+  "main": "#1d2b55",
+  "second": "#ffdf94"
  },
  "piece": {
   "use": "bulb",
   "hint": "Pull the chain"
  },
  "home": {
-  "say": "Electricians in Wakefield, for homes and businesses."
+  "say": "New outlets, panels and wiring for homes and businesses in Wakefield. Estimates are free.",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What we do"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About us"], "max": 1 }
+   ],
+   [
+    "note",
+    { "line": "Something not working? Call" }
+   ]
+  ]
  },
  "first": "quote",
  "second": "call",
- "do": ["call", "book", "for-businesses", "our-work", "where-we-work"],
+ "do": ["book-a-visit", "send-a-photo", "for-businesses", "our-work", "where-we-work", "pay-a-bill"],
  "actions": {
   "quote": { "label": "Free estimate", "short": "Estimate" },
+  "book-a-visit": { "label": "Book a visit", "icon": "calendar-days", "soon": "They pick a day for you to come take a look." },
+  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the panel or the outlet, so you know before you drive over." },
   "for-businesses": { "label": "For businesses", "icon": "store", "soon": "Lights, fire alarms and data lines, on a page just for them." },
   "our-work": { "label": "Our work", "icon": "images", "soon": "Photos of your best jobs, with the lights on." },
   "where-we-work": { "label": "Where we work", "icon": "map", "soon": "Essex, Middlesex and Suffolk, on a map." },
-  "book": { "label": "Book a visit" }
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card on their phone. No waiting on a check." }
  },
  "list": [
   {
@@ -45,6 +62,11 @@
    ]
   }
  ],
+ "quote": {
+  "ask": ["What town are you in?", "How soon do you need it?", "What needs power, or what stopped working?"],
+  "label": "Ask for an estimate",
+  "how": "Or call and tell us."
+ },
  "about": {
   "text": [
    "Light It Up is an electrical company in Wakefield. The work goes from a new outlet or light to a panel upgrade, or the wiring for a whole addition.",
@@ -52,6 +74,11 @@
   ],
   "photo": "logo"
  },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", {"line": "Something not working? Call"}]] },
+  { "id": "quote", "nav": "Estimate", "head": ["What needs power?"], "say": "Say what you need and we’ll call you back.", "parts": [["quote", {}]] },
+  { "id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {}], ["note", {"line": "Something not working? Call"}]] }
+ ],
  "notes": {
   "beats": [
    "Adding on?: Wires, outlets and lights for additions and remodels.",

@@ -1,0 +1,126 @@
+{
+ "kind": "gym",
+ "style": "clean",
+ "wants": { "book": 0, "moving": 1, "gallery": 1, "classes": 1 },
+ "name": "Today’s Fitness",
+ "full": "Today’s Fitness Center",
+ "at": "27 Normac Road",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "phone": "(781) 935-5355",
+ "social": { "facebook": "https://www.facebook.com/TodaysFitness", "instagram": "https://instagram.com/tfcwoburn" },
+ "hours": {
+  "mon": ["5:00-20:30"], "tue": ["5:00-20:30"], "wed": ["5:00-20:30"], "thu": ["5:00-20:30"],
+  "fri": ["5:00-20:00"], "sat": ["7:00-16:00"], "sun": ["8:00-15:00"]
+ },
+ "colors": { "main": "#7d1f2d", "second": "#e6dcb4" },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "biceps",
+  "hint": "Big flex",
+  "what": "Two arms that press a bar under the Today’s sign",
+  "opt": { "sign": "TODAY’S", "plate": "TODAY’S", "red": "#8d2434", "sleeve": "#3f3b38", "cuff": "#e6dcb4", "skin": "#8a5534", "plates": ["#8d2434", "#59504c", "#8d2434"] }
+ },
+ "home": {
+  "say": "Weights, cardio and group classes on Normac Road in Woburn. The doors open at 5 on weekdays.",
+  "photo": "floor",
+  "parts": [
+   "do",
+   ["classes", { "head": ["This week’s classes"] }],
+   ["photos", { "head": ["Look around"], "only": ["spin", "doors", "dumbbells", "sled", "studio"] }],
+   ["list", { "head": ["What you get"] }],
+   ["about", { "head": ["About the club"] }],
+   ["hours", { "head": ["When we’re open"] }],
+   ["faq", { "head": ["Good to know"] }],
+   ["note", { "line": "Come try it" }]
+  ]
+ },
+ "first": "join",
+ "second": "call",
+ "do": ["join", "classes", "spin", "memberships", "personal-training", "insurance"],
+ "actions": {
+  "join": { "label": "Join online", "short": "Join", "icon": "id-card", "url": "https://todaysfitness.thememberspot.com/SignUp" },
+  "classes": { "label": "Class schedule", "short": "Classes" },
+  "spin": { "label": "Reserve a spin bike", "icon": "bike", "url": "https://www.supersaas.com/schedule/login/TodaysFitness/Today's_Fitness_Group_Exercise" },
+  "memberships": { "label": "Memberships", "icon": "tag", "soon": "No commitment, 12 months or family, side by side with what they cost." },
+  "personal-training": { "label": "Personal training", "icon": "biceps-flexed", "soon": "People will say what they want to work on and ask for a trainer." },
+  "insurance": { "label": "Money back from insurance", "icon": "receipt", "soon": "Which health plans may pay some of it back, and how to get your receipts." }
+ },
+ "list": [
+  { "name": "On the floor", "items": [
+   { "name": "Free weights" },
+   { "name": "Weight machines", "note": "Hammer Strength, Icarian and Life Fitness" },
+   { "name": "Cardio machines" },
+   { "name": "Turf lane with a push sled" }
+  ] },
+  { "name": "With a coach", "items": [
+   { "name": "Group classes", "note": "Spin, Zumba, yoga, Pilates, kickboxing and strength" },
+   { "name": "Personal training" }
+  ] },
+  { "name": "Ways to join", "items": [
+   { "name": "No commitment" },
+   { "name": "12 months" },
+   { "name": "Family", "note": "Up to four people" },
+   { "name": "Company rates", "note": "Ask at the club" }
+  ] }
+ ],
+ "classes": [
+  { "name": "Pilates", "day": "mon", "from": "7:00", "to": "8:00", "group": "Yoga and Pilates" },
+  { "name": "HIIT", "day": "mon", "from": "8:00", "to": "9:00", "group": "Strength" },
+  { "name": "Zumba", "day": "mon", "from": "9:30", "to": "10:15", "group": "Cardio" },
+  { "name": "Cycle Beats", "day": "mon", "from": "18:00", "to": "19:00", "group": "Spin" },
+  { "name": "Strength Overload", "day": "tue", "from": "5:15", "to": "6:15", "group": "Strength" },
+  { "name": "Strength Overload", "day": "tue", "from": "7:30", "to": "8:25", "group": "Strength" },
+  { "name": "Power Hour Spin", "day": "tue", "from": "8:30", "to": "9:35", "group": "Spin" },
+  { "name": "Strength Overload", "day": "tue", "from": "17:30", "to": "18:30", "group": "Strength" },
+  { "name": "Cycle & Strength", "day": "wed", "from": "5:15", "to": "6:15", "group": "Spin" },
+  { "name": "Cardio Kickbox", "day": "wed", "from": "7:30", "to": "8:25", "group": "Cardio" },
+  { "name": "Pop Up Band", "day": "wed", "from": "8:30", "to": "9:30", "who": "Every other week", "group": "Strength" },
+  { "name": "Cycle & Core", "day": "wed", "from": "18:00", "to": "19:00", "group": "Spin" },
+  { "name": "HIIT/Pilates", "day": "thu", "from": "5:30", "to": "6:15", "group": "Strength" },
+  { "name": "Strength Overload", "day": "thu", "from": "6:30", "to": "7:25", "group": "Strength" },
+  { "name": "HIIT", "day": "thu", "from": "8:00", "to": "9:00", "group": "Strength" },
+  { "name": "Kickbox", "day": "fri", "from": "6:00", "to": "7:00", "group": "Cardio" },
+  { "name": "Pilates", "day": "fri", "from": "7:00", "to": "8:00", "group": "Yoga and Pilates" },
+  { "name": "Spin/Weights", "day": "fri", "from": "8:15", "to": "9:15", "who": "10 people at most", "group": "Spin" },
+  { "name": "Zumba", "day": "fri", "from": "10:15", "to": "11:00", "group": "Cardio" },
+  { "name": "Kickbox/HIIT", "day": "sat", "from": "7:15", "to": "8:15", "group": "Cardio" },
+  { "name": "Spin 45", "day": "sat", "from": "7:30", "to": "8:15", "group": "Spin" },
+  { "name": "Strength Overload with Yoga", "day": "sat", "from": "8:20", "to": "9:20", "group": "Strength" },
+  { "name": "Kickbox", "day": "sun", "from": "8:05", "to": "9:00", "group": "Cardio" },
+  { "name": "Spin 45", "day": "sun", "from": "8:30", "to": "9:30", "group": "Spin" },
+  { "name": "Pop Up Yoga", "day": "sun", "from": "9:15", "to": "10:15", "group": "Yoga and Pilates" }
+ ],
+ "photos": [
+  { "file": "floor", "alt": "A wood walkway between two rows of weight machines" },
+  { "file": "spin", "alt": "The spin room, with the Today’s sign on the wall" },
+  { "file": "doors", "alt": "A row of cardio machines facing the big open doors" },
+  { "file": "dumbbells", "alt": "The dumbbell wall, with red benches in front" },
+  { "file": "sled", "alt": "A red push sled on the black turf lane" },
+  { "file": "studio", "alt": "The class room, with a wood floor and a rack of exercise balls" },
+  { "file": "treadmills", "alt": "Rows of treadmills" },
+  { "file": "front", "alt": "The front door, under the Today’s awning" }
+ ],
+ "about": {
+  "text": [
+   "Today’s Fitness Center is at 27 Normac Road in Woburn, run by the same ownership for over 25 years.",
+   "In good weather the big doors in the cardio room open up, so you run facing the outside."
+  ],
+  "photo": "front"
+ },
+ "faq": [
+  ["Do I need to sign up for a class?", "Only for spin, 36 hours ahead. For the rest you just come."],
+  ["Do I have to sign a contract?", "No. You can join with no commitment, or for 12 months."],
+  ["Will my health insurance pay some of it?", "Some plans give money back. Ask about yours, and ask us for the receipts."],
+  ["I have ClassPass. How do I book?", "At the front desk or by phone."]
+ ],
+ "ask": [
+  "Your sign-up page says $49.99 a month in one place and $45 in another. Which one is right?",
+  "Is spin reserved from 36 hours ahead, or at least 36 hours ahead?",
+  "Is it Today’s Fitness Center or Today’s Fitness Centers?",
+  "Your web address only works without https, so many phones warn people. Shall we fix that?"
+ ],
+ "ok": { "25": "same ownership for over 25 years, their own words", "36": "36 hours, from their class schedule" },
+ "notes": { "src": "" }
+}

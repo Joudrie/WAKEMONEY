@@ -2,11 +2,9 @@
  "kind": "shop",
  "type": "print",
  "style": "bold",
- "wants": {
-  "quote": 1,
-  "moving": 1
- },
+ "wants": { "quote": 1, "moving": 1 },
  "name": "Gregory’s Graphics",
+ "what": "Print shop",
  "at": "137 Water St",
  "town": "Wakefield",
  "state": "MA",
@@ -21,28 +19,31 @@
   "sat": ["10:00-16:00"],
   "sun": []
  },
- "colors": {
-  "main": "#1b120b",
-  "second": "#ffd21f"
- },
+ "colors": { "main": "#1b120b", "second": "#ffd21f" },
  "logo": { "file": "logo", "plate": 0 },
- "piece": {
-  "use": "press",
-  "hint": "Spin the press"
- },
+ "piece": { "use": "press", "hint": "Spin the press" },
  "home": {
   "say": "Printed shirts, stitched hats, signs and stickers, on Water Street in Wakefield.",
-  "photo": "press"
+  "photo": "press",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we make"], "max": 0 }],
+   ["photos", { "head": ["In the shop"], "only": ["stitch", "ink"] }],
+   ["about", { "head": ["About the shop"] }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Got an idea?" }]
+  ]
  },
  "first": "quote",
  "second": "call",
  "do": ["upload-your-logo", "design-a-shirt", "team-orders", "smallest-order", "photos", "directions"],
  "actions": {
   "quote": { "label": "Get a quote", "short": "Quote" },
-  "upload-your-logo": { "label": "Upload your logo", "icon": "upload", "soon": "They send the file, or a photo of a napkin." },
-  "design-a-shirt": { "label": "Design a shirt", "icon": "shirt", "soon": "They put their logo on a shirt and see it." },
-  "team-orders": { "label": "Team orders", "icon": "users", "soon": "Everybody picks a size and pays on their own." },
-  "smallest-order": { "label": "Smallest order", "icon": "circle-help", "soon": "How few you’ll print, and how long it takes." }
+  "photos": { "label": "Photos" },
+  "upload-your-logo": { "label": "Upload your logo", "icon": "upload", "soon": "People will send the file, or a photo of a napkin." },
+  "design-a-shirt": { "label": "Design a shirt", "icon": "shirt", "soon": "People will put their logo on a shirt and see it." },
+  "team-orders": { "label": "Team orders", "icon": "users", "soon": "Everybody will pick a size and pay on their own." },
+  "smallest-order": { "label": "Smallest order", "icon": "circle-help", "soon": "It will say how few you print, and how long it takes." }
  },
  "list": [
   {
@@ -72,6 +73,13 @@
   ],
   "photo": "screen"
  },
+ "pages": [
+  { "id": "services", "nav": "What we make", "head": ["What we make"], "parts": [["list", {}], ["note", { "line": "Got an idea?" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["In the shop"], "parts": [["photos", {}], ["note", { "line": "Got an idea?" }]] },
+  { "id": "quote", "nav": "Quote", "head": ["Get a quote"], "parts": [["quote", {}]] },
+  { "id": "about", "nav": "About", "head": ["About the shop"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]] }
+ ],
  "notes": {
   "beats": [
    "Printed shirts: Up to 12 colors, on kids’ sizes to extra big.",

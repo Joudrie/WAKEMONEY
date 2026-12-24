@@ -2,10 +2,7 @@
  "kind": "shop",
  "type": "gifts",
  "style": "warm",
- "wants": {
-  "shop-online": 1,
-  "moving": 1
- },
+ "wants": { "shop-online": 1, "moving": 1 },
  "name": "Fringe on Main",
  "at": "897 Main St",
  "town": "Wakefield",
@@ -18,28 +15,30 @@
   "sat": ["10:00-14:00"]
  },
  "hoursNote": "Sunday to Wednesday: call first.",
- "colors": {
-  "main": "#3c0d3f",
-  "second": "#ffe27a"
- },
- "logo": { "file": "logo", "plate": 0 },
- "piece": {
-  "use": "fringe",
-  "hint": "Give it a spin"
- },
+ "colors": { "main": "#8a1f3d", "second": "#ffd3dc" },
+ "piece": { "use": "fringe", "hint": "Give it a spin" },
  "home": {
   "say": "Custom gifts and home decor on Main Street in Wakefield.",
-  "photo": "front"
+  "photo": "front",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we make"], "max": 0 }],
+   ["about", { "head": ["The little pink shop"] }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Need a gift?" }]
+  ]
  },
  "first": "shop-online",
  "second": "call",
  "do": ["make-it-custom", "t-shirt-quilts", "gift-cards", "photos", "events", "directions"],
  "actions": {
-  "shop-online": { "label": "Shop online", "icon": "shopping-bag", "soon": "They buy it here. Pick it up, or you mail it." },
-  "make-it-custom": { "label": "Make it custom", "icon": "wand-sparkles", "soon": "They type the name or the town and see it on the mug." },
-  "t-shirt-quilts": { "label": "T-shirt quilts", "icon": "shirt", "soon": "They send a photo of the shirts and you send back a price." },
-  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
-  "events": { "label": "Events", "icon": "calendar-days", "soon": "Where you’ll be next, and when." }
+  "shop-online": { "label": "Shop online", "icon": "shopping-bag", "soon": "People will buy it here. They pick it up, or you mail it." },
+  "photos": { "label": "Photos" },
+  "services": { "label": "Gifts" },
+  "make-it-custom": { "label": "Make it custom", "icon": "wand-sparkles", "soon": "People will type a name or a town and see it on the mug." },
+  "t-shirt-quilts": { "label": "T-shirt quilts", "icon": "shirt", "soon": "People will send a photo of the shirts, and you send back a price." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People will buy one here and send it to a friend." },
+  "events": { "label": "Events", "icon": "calendar-days", "soon": "It will say where you’ll be next, and when." }
  },
  "list": [
   {
@@ -58,21 +57,28 @@
   }
  ],
  "photos": [
-  { "file": "front", "alt": "The little pink shop on Main Street, with the Fringe sign over the window" },
   { "file": "shelf", "alt": "Shelves of mugs, candles and glasses with ZIP codes on them" },
   { "file": "candles", "alt": "Soy candles tied with checked ribbon" },
   { "file": "clock", "alt": "A white clock that says Wakefield" },
   { "file": "boards", "alt": "Wooden boards with lettering burned in" },
   { "file": "shells", "alt": "Hand painted clam shells" },
-  { "file": "potholders", "alt": "Pink and blue potholders covered in flip-flops" }
+  { "file": "potholders", "alt": "Pink and blue potholders covered in flip-flops" },
+  { "file": "glass", "alt": "A glass engraved with Melrose Rocks" },
+  { "file": "front", "alt": "The little pink shop on Main Street, with the Fringe sign over the window" }
  ],
  "about": {
   "text": [
    "We’re the little pink shop at 897 Main St in Wakefield. We put a name, a town or a ZIP code on mugs, pillows, boards and glasses.",
    "Save up your old T-shirts and we’ll make them into a quilt. Gift cards come in any amount."
   ],
-  "photo": "shelf"
+  "photo": "front"
  },
+ "pages": [
+  { "id": "services", "nav": "Gifts", "head": ["What we make"], "parts": [["list", {}], ["note", { "line": "Need a gift?" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["In the shop"], "parts": [["photos", {}], ["note", { "line": "Need a gift?" }]] },
+  { "id": "about", "nav": "About", "head": ["The little pink shop"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]] }
+ ],
  "notes": {
   "beats": [
    "Gifts: Mugs, candles, pillows, clocks and painted shells.",

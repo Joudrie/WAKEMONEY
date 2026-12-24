@@ -8,6 +8,7 @@
  },
  "name": "Unified Mechanical",
  "full": "Unified Mechanical Inc.",
+ "what": "Heating, cooling and plumbing",
  "at": "6 Greenwood St",
  "town": "Wakefield",
  "state": "MA",
@@ -31,17 +32,33 @@
   "hint": "Turn it up"
  },
  "home": {
-  "say": "Heating, cooling and plumbing in Wakefield. In business since 1996."
+  "say": "The furnace, the air conditioner, the water heater and the pipes. In business since 1996.",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What we fix"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About us"], "max": 1 }
+   ],
+   [
+    "note",
+    { "line": "No heat? Call", "act": "call" }
+   ]
+  ]
  },
  "first": "quote",
  "second": "call",
- "do": ["call", "book", "pay-a-bill", "where-we-work", "reviews"],
+ "do": ["book-a-tune-up", "send-a-photo", "where-we-work", "pay-a-bill", "reviews", "directions"],
  "actions": {
   "quote": { "label": "Get a quote", "short": "Quote" },
-  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "book-a-tune-up": { "label": "Book a tune-up", "icon": "calendar-days", "soon": "People will pick a day and a time here." },
+  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the furnace or the leak, so you know what to bring." },
   "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." },
-  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
-  "book": { "label": "Book a tune-up" }
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
  "list": [
   {
@@ -55,12 +72,23 @@
    ]
   }
  ],
+ "quote": {
+  "ask": ["No heat, no cool air, a leak or something new?", "What town are you in?", "What’s going on?"],
+  "label": "Ask for a price",
+  "how": "Or call and tell us."
+ },
  "about": {
   "text": [
    "Unified Mechanical is a heating, cooling and plumbing company at 6 Greenwood St in Wakefield. We started in 1996.",
    "The furnace, the air conditioner, the water heater and the pipes all go to one number. We’re open Monday to Friday, 9 to 6."
   ]
  },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we fix"], "parts": [["list", {}], ["note", {"line": "No heat? Call", "act": "call"}]] },
+  { "id": "quote", "nav": "Quote", "head": ["What’s going on?"], "say": "Say what’s wrong and we’ll call you back.", "parts": [["quote", {}]] },
+  { "id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {}], ["note", {"line": "No heat? Call", "act": "call"}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Hours and address"], "parts": [["hours", {}]] }
+ ],
  "notes": {
   "beats": [
    "Too cold?: We fix the heat you have, or put in a new system.",

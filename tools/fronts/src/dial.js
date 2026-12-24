@@ -1,6 +1,7 @@
 // A round thermostat you can turn. Cold snows, hot glows, and then a drop for the plumbing.
 import { THREE, M, shiny, chrome, lathe, mesh, group, paint, ss, mix, clamp, seeded, dust, still } from './kit.js';
-export default (S, { face }) => {
+// opt: cooling = 0 for a place that only does heat: it warms up and stays warm
+export default (S, { face, cooling = 1 }) => {
   S.size = 1.5; S.sway = .34; S.tilt = .08; S.scene.environmentIntensity = .95; const l = new THREE.DirectionalLight('#fff', 2.2); l.position.set(-3, 5, 6); S.scene.add(l); const G = group(); S.R.add(G);
   G.add(mesh(lathe([[0, -.3], [1.12, -.3], [1.2, -.26], [1.22, -.2], [1.2, -.06], [1.1, -.02]], 128), shiny('#ffffff', { side: THREE.DoubleSide }))); const ring = group(); G.add(ring); ring.add(mesh(lathe([[1.0, .06], [1.03, .2], [1.1, .27], [1.24, .27], [1.32, .19], [1.34, .06], [1.3, -.08], [1.2, -.1]], 160), new THREE.MeshStandardMaterial({ color: '#dfe3e8', metalness: 1, roughness: .27, side: THREE.DoubleSide }))); const kn = new THREE.InstancedMesh(new THREE.CapsuleGeometry(.016, .2, 4, 8).rotateX(Math.PI / 2), chrome('#c4c9d0', .3), 96), m4 = new THREE.Matrix4(); for (let i = 0; i < 96; i++) { const a = i / 96 * Math.PI * 2; m4.makeTranslation(Math.cos(a) * 1.335, Math.sin(a) * 1.335, .06); kn.setMatrixAt(i, m4); } ring.add(kn); ring.add(mesh(new THREE.SphereGeometry(.05, 24, 16), shiny('#ff5a1f'), 0, 1.17, .27));
   const tx = paint(1024, 1024, () => { }), fm = new THREE.MeshPhysicalMaterial({ map: tx, emissive: '#fff', emissiveMap: tx, emissiveIntensity: .55, roughness: .12, clearcoat: 1, clearcoatRoughness: .03 }); G.add(mesh(new THREE.CircleGeometry(1.04, 96), fm, 0, 0, .1));
@@ -11,7 +12,7 @@ export default (S, { face }) => {
   let off = 0, T = 58, ra = 0, dir = -1, age = 0; const la = { a: 0 }; S.tap = () => { off = off > 3 ? 0 : off + 7; };
   return (dt, t, k) => {
     age += dt; const da = S.a - la.a; la.a = S.a; if (Math.abs(da) > .0004 && Math.abs(S.v) > .15) off = clamp(off + S.v * dt * 7, -8, 30); if (k > .3) off *= Math.pow(.2, dt);
-    const base = mix(58, 72, ss(k, .3, .95)) + 16 * ss(k, 1.15, 1.45) - 20 * ss(k, 1.5, 2.05), want = clamp(base + off, 50, 90); T += (want - T) * Math.min(1, dt * 5); ring.rotation.z = -(T - 70) * .13; const dr = ss(k, 2.3, 2.9); draw(T, k > 1.2 && k < 2.6 ? 'Cooling' : T > 64 ? 'Heating' : 'Brrr', dr); G.scale.setScalar(1 + dr * .04);
-    D.visible = k < .5; const hot = clamp((T - 60) / 10) * (1 - ss(k, 1.4, 1.8)) , warm = hot > .5 ? 1 : -1; dir += (warm - dir) * Math.min(1, dt * 1.4); D.material.color.copy(cw).lerp(ch, hot); D.material.opacity = .95 * (1 - ss(k, 2.2, 2.6)); p.forEach((o, i) => { o.y += dt * dir * o.s * .9; if (o.y < -3.5) o.y = 3.5; if (o.y > 3.5) o.y = -3.5; D.a.set([o.x + Math.sin(t * o.s + o.q) * .25, o.y, o.z], i * 3); }); D.push(); S.temp = clamp((T - 58) / 14);
+    const base = mix(58, 72, ss(k, .3, .95)) + (cooling ? 16 * ss(k, 1.15, 1.45) - 20 * ss(k, 1.5, 2.05) : 0), want = clamp(base + off, 50, 90); T += (want - T) * Math.min(1, dt * 5); ring.rotation.z = -(T - 70) * .13; const dr = ss(k, 2.3, 2.9); draw(T, cooling && k > 1.2 && k < 2.6 ? 'Cooling' : T > 64 ? 'Heating' : 'Brrr', dr); G.scale.setScalar(1 + dr * .04);
+    D.visible = k < .5; const hot = clamp((T - 60) / 10) * (1 - cooling * ss(k, 1.4, 1.8)) , warm = hot > .5 ? 1 : -1; dir += (warm - dir) * Math.min(1, dt * 1.4); D.material.color.copy(cw).lerp(ch, hot); D.material.opacity = .95 * (1 - ss(k, 2.2, 2.6)); p.forEach((o, i) => { o.y += dt * dir * o.s * .9; if (o.y < -3.5) o.y = 3.5; if (o.y > 3.5) o.y = -3.5; D.a.set([o.x + Math.sin(t * o.s + o.q) * .25, o.y, o.z], i * 3); }); D.push(); S.temp = clamp((T - 58) / 14);
   };
 };

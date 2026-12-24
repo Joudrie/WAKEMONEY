@@ -1,15 +1,13 @@
 {
  "kind": "garage",
  "style": "clean",
- "wants": {
-  "book": 1,
-  "moving": 1
- },
+ "wants": { "book": 1, "quote": 1, "moving": 1 },
  "name": "Foundry Street Garage",
  "at": "153R Foundry St",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
+ "what": "Auto repair shop",
  "phone": "(781) 245-0649",
  "hours": {
   "mon": ["7:00-16:00"],
@@ -20,27 +18,34 @@
   "sat": [],
   "sun": []
  },
- "colors": {
-  "main": "#1b1405",
-  "second": "#ffc21a"
- },
- "piece": {
-  "use": "wheel",
-  "hint": "Spin it"
- },
+ "social": { "facebook": "https://www.facebook.com/FSGINC1963/" },
+ "colors": { "main": "#1b1a1a", "second": "#ff7d4d" },
+ "piece": { "use": "wheel", "hint": "Spin it" },
  "home": {
-  "say": "Auto repair in Wakefield, around back at 153R Foundry Street.",
-  "photo": "car"
+  "say": "Brakes, tires, engines and general auto repair in Wakefield, around back at 153R Foundry Street.",
+  "photo": "car",
+  "parts": [
+   "do",
+   ["list", { "head": "What we fix" }],
+   ["about", { "head": "Around the back", "max": 2, "more": "More about us" }],
+   ["hours", { "head": "Find the garage" }],
+   ["note", { "line": "Making a noise? Bring it in" }]
+  ]
  },
  "first": "book",
  "second": "call",
- "do": ["quote", "is-my-car-ready", "early-drop-off", "reviews", "directions"],
+ "do": ["quote", "is-my-car-ready", "early-drop-off", "warning-light-on", "reviews", "directions"],
  "actions": {
   "book": { "label": "Book a repair", "short": "Book" },
   "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
   "early-drop-off": { "label": "Early drop-off", "icon": "key", "soon": "Where to park and where the key goes." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
-  "quote": { "label": "Get a quote" }
+  "quote": { "label": "Get a quote" },
+  "warning-light-on": {
+   "label": "Warning light on?",
+   "icon": "triangle-alert",
+   "soon": "They tell you the car and which light, before they drive in."
+  }
  },
  "list": [
   {
@@ -56,6 +61,7 @@
  "photos": [
   { "file": "car", "alt": "A silver classic car in the garage, seen from behind" }
  ],
+ "book": { "what": ["Brakes", "Tires", "Engine", "A noise", "Something else"] },
  "about": {
   "text": [
    "Foundry Street Garage does brakes, tires, engines and general auto repair. If it’s making a noise and you can’t place it, bring it in and we’ll take a look.",
@@ -63,6 +69,30 @@
   ],
   "photo": "shirt"
  },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we fix"],
+   "parts": [["list", {}], ["note", { "line": "Making a noise? Bring it in" }]]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": ["What’s it doing?"],
+   "say": "Tell us the car and what’s wrong, and we’ll call you back.",
+   "parts": ["quote"]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": ["Bring it in"],
+   "say": "Pick a day and tell us what it needs.",
+   "parts": ["book", ["hours", { "head": ["Find the garage"] }]]
+  },
+  { "id": "about", "nav": "About", "head": ["Around the back"], "parts": ["about"] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the garage"], "parts": ["hours"] }
+ ],
  "notes": {
   "beats": [
    "Brakes, tires, engines: One garage for all of it.",

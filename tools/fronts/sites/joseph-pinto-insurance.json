@@ -2,10 +2,7 @@
  "kind": "accountant",
  "type": "insurance",
  "style": "classic",
- "wants": {
-  "quote": 1,
-  "moving": 1
- },
+ "wants": { "quote": 1, "moving": 1 },
  "name": "Joseph Pinto Insurance",
  "full": "Joseph Pinto Insurance Agency",
  "at": "7 Lincoln St",
@@ -14,31 +11,33 @@
  "zip": "01880",
  "spot": "Suite 204",
  "phone": "(781) 224-0503",
- "colors": {
-  "main": "#1b75bc",
-  "second": "#f3e9d2"
- },
- "piece": {
-  "use": "umbrella",
-  "hint": "Spin it dry"
- },
+ "colors": { "main": "#1b75bc", "second": "#f3e9d2" },
+ "piece": { "use": "umbrella", "hint": "Spin it dry" },
  "home": {
-  "say": "Car, home and business insurance on Lincoln Street in Wakefield."
+  "say": "Car, home and business insurance on Lincoln Street in Wakefield.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we cover"], "max": 0 }],
+   ["about", { "head": ["About the office"], "tone": "tint" }],
+   ["hours", { "head": ["The office"] }],
+   ["note", { "line": "Policy running out soon?", "tone": "plain" }]
+  ]
  },
  "first": "quote",
  "second": "call",
  "do": ["file-a-claim", "id-cards", "pay-a-bill", "change-my-policy", "meet-the-team", "directions"],
  "actions": {
   "quote": { "label": "Get a quote", "short": "Quote" },
-  "file-a-claim": { "label": "File a claim", "icon": "shield-check", "soon": "The right number for each company, day or night." },
-  "id-cards": { "label": "ID cards", "icon": "id-card", "soon": "They ask for a new card without calling." },
-  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
-  "change-my-policy": { "label": "Change my policy", "icon": "repeat", "soon": "New car, new driver or new address." },
-  "meet-the-team": { "label": "Meet the team", "icon": "users", "soon": "A photo and a few words about each person." }
+  "file-a-claim": { "label": "File a claim", "icon": "shield-check", "soon": "The right number for each company will be here, day or night." },
+  "id-cards": { "label": "ID cards", "icon": "id-card", "soon": "People will ask for a new card without calling." },
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "People will pay by card, with no waiting on a check." },
+  "change-my-policy": { "label": "Change my policy", "icon": "repeat", "soon": "New car, new driver or new address. People will send it from here." },
+  "meet-the-team": { "label": "Meet the team", "icon": "users", "soon": "A photo and a few words about each person will go here." }
  },
  "list": [
+  { "name": "Insurance for", "items": [{ "name": "Your car" }, { "name": "Your home" }, { "name": "Your business" }] },
   {
-   "name": "",
+   "name": "Have this ready for a quote",
    "items": [
     { "name": "Your policy now", "note": "So you can compare the two side by side", "guess": 1 },
     { "name": "The car", "note": "Year, model and the VIN on the dash", "guess": 1 },
@@ -53,6 +52,12 @@
    "Have your policy handy when you ask for a quote. That way you can compare the two side by side."
   ]
  },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we cover"], "parts": [["list", {}], ["note", { "line": "Policy running out soon?" }]] },
+  { "id": "quote", "nav": "Quote", "head": ["Get a quote"], "parts": [["quote", {}]] },
+  { "id": "about", "nav": "About", "head": ["About the office"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["The office"], "parts": [["hours", {}]] }
+ ],
  "notes": {
   "beats": [
    "Your car: Auto insurance. Ask us for a quote.",

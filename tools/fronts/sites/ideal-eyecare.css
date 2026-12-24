@@ -1,0 +1,2 @@
+/* on a phone their logo goes at the top, where the name was, not over the eyes */
+@media(max-width:899px){.home .m-pic{display:none}.home .top .name .m-top{display:inline-flex;height:64px;max-width:230px}.home .top .name>span:last-child{position:absolute;clip-path:inset(50%)}}

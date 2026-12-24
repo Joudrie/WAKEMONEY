@@ -1,0 +1,86 @@
+{
+ "kind": "body",
+ "style": "warm",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "George’s Auto Body",
+ "at": "19 Jefferson Ave, Unit C",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "phone": "(781) 933-8544",
+ "hours": {
+  "mon": ["8:00-17:00"],
+  "tue": ["8:00-17:00"],
+  "wed": ["8:00-17:00"],
+  "thu": ["8:00-17:00"],
+  "fri": ["8:00-17:00"],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#0b3b74",
+  "second": "#a9d6ee"
+ },
+ "piece": {
+  "use": "dent",
+  "what": "A red car door that gets a dent and loses it again",
+  "hint": "Dent it",
+  "opt": { "paint": "#b3121b" }
+ },
+ "home": {
+  "say": "Collision repair, body work and paint on Jefferson Avenue in Woburn. Open weekdays, 8 to 5.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we fix"] }],
+   ["facts", { "head": ["Got Plymouth Rock insurance?"], "steps": 1, "items": [
+    { "name": "They get the car", "say": "It’s picked up and brought to our shop." },
+    { "name": "You get a rental", "say": "It’s arranged for you." },
+    { "name": "We fix it", "say": "At 19 Jefferson Ave." },
+    { "name": "It comes back", "say": "To your home or your office." }
+   ] }],
+   ["about", { "head": ["Dents are", "what we do"] }],
+   ["hours", { "head": ["Bring it in"] }],
+   ["faq", { "head": ["Insurance and estimates"] }],
+   ["note", { "line": "Got a dent? Call" }]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["damage-photos", "insurance", "plymouth-rock", "is-it-ready", "services", "directions"],
+ "actions": {
+  "quote": { "label": "Get an estimate", "short": "Estimate" },
+  "damage-photos": { "label": "Send photos", "icon": "camera", "soon": "People will send pictures of the damage from their phone." },
+  "insurance": { "label": "Insurance claim", "icon": "shield-check", "soon": "People will send the claim number before they come in." },
+  "plymouth-rock": { "label": "Door to door", "icon": "truck", "soon": "Plymouth Rock customers will ask for a pickup here." },
+  "is-it-ready": { "label": "Is my car ready?", "icon": "car", "soon": "People will check here instead of calling the shop." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Collision repair" },
+    { "name": "Body work and paint" },
+    { "name": "Bumper repair" },
+    { "name": "Rear-end damage" },
+    { "name": "Frame testing" },
+    { "name": "Steering and suspension" },
+    { "name": "Auto detailing" }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "George’s is a body shop at 19 Jefferson Ave in Woburn. Bumpers, rear ends, frames, paint and detailing.",
+   "We’re on Plymouth Rock’s list of door to door shops. If that’s your insurance, they can bring us the car and bring it back to you."
+  ]
+ },
+ "faq": [
+  ["How do I start?", "Call, or bring the car by on a weekday between 8 and 5."],
+  ["Is door to door for everybody?", "No, it’s a Plymouth Rock program for their own customers. Ask us or ask them."],
+  ["Are you open Saturday?", "No. We’re open Monday to Friday, 8 to 5."]
+ ],
+ "quote": { "ask": ["Year, make and model?", "What happened?", "Is it going through insurance?"], "photos": 1 }
+}

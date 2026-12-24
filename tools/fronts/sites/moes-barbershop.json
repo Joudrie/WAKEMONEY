@@ -3,6 +3,7 @@
  "style": "clean",
  "wants": {
   "book": 1,
+  "gallery": 0,
   "moving": 1
  },
  "name": "Moe’s Barbershop",
@@ -21,7 +22,7 @@
   "mon": []
  },
  "colors": {
-  "main": "#ff6f5e",
+  "main": "#17368f",
   "second": "#8fd3ff"
  },
  "logo": { "file": "logo", "plate": 1 },
@@ -35,10 +36,11 @@
  },
  "first": "book",
  "second": "call",
- "do": ["prices", "wait-time", "photos", "reviews", "gift-cards", "directions"],
+ "do": ["prices", "wait-time", "haircuts", "reviews", "gift-cards", "directions"],
  "actions": {
   "book": { "label": "Book a cut", "short": "Book" },
   "wait-time": { "label": "Wait time", "icon": "hourglass", "soon": "How long the wait is right now." },
+  "haircuts": { "label": "Haircuts", "icon": "images", "soon": "Photos of your cuts, so they can point at one." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
  },

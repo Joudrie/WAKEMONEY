@@ -2,11 +2,9 @@
  "kind": "shop",
  "type": "fixit",
  "style": "warm",
- "wants": {
-  "quote": 1,
-  "moving": 1
- },
+ "wants": { "quote": 1, "moving": 1 },
  "name": "Main Street Shoe Repair",
+ "what": "Shoe, boot and bag repair",
  "at": "399 Main St",
  "town": "Wakefield",
  "state": "MA",
@@ -18,27 +16,28 @@
   "fri": ["10:00-17:00"],
   "sat": ["9:30-14:30"]
  },
- "colors": {
-  "main": "#0b3a22",
-  "second": "#ffb072"
- },
- "piece": {
-  "use": "cobbler",
-  "hint": "Wind him up"
- },
+ "colors": { "main": "#0b3a22", "second": "#ffb072" },
+ "piece": { "use": "cobbler", "hint": "Wind him up" },
  "home": {
-  "say": "Shoes, boots and bags, fixed on Main Street in Wakefield."
+  "say": "New heels, new soles, zippers and stretching, on Main Street in Wakefield.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we fix"], "max": 0 }],
+   ["about", { "head": ["About the shop"] }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Don’t throw it out yet" }]
+  ]
  },
  "first": "quote",
  "second": "call",
  "do": ["is-it-ready", "open-right-now", "services", "before-after", "reviews", "directions"],
  "actions": {
-  "quote": { "label": "Can you fix this?", "short": "Ask" },
-  "is-it-ready": { "label": "Is it ready?", "icon": "bell", "soon": "They get a text when it’s done, so nobody walks over for nothing." },
-  "open-right-now": { "label": "Open right now?", "icon": "clock", "soon": "Shows if you’re in. Out on business? Flip it from your phone." },
-  "before-after": { "label": "Before & after", "icon": "footprints", "soon": "Photos of the shoes you saved." },
-  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
-  "services": { "label": "Prices" }
+  "quote": { "label": "Fix my shoes", "short": "Ask", "icon": "camera" },
+  "services": { "label": "What we fix" },
+  "is-it-ready": { "label": "Is it ready?", "icon": "bell", "soon": "People will get a text when it’s done, so nobody walks over for nothing." },
+  "open-right-now": { "label": "Open right now?", "icon": "clock", "soon": "It will show if you’re in. Out on business? You flip it from your phone." },
+  "before-after": { "label": "Before & after", "icon": "footprints", "soon": "Photos of the shoes you saved will go here." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews will go here, on your own page." }
  },
  "list": [
   {
@@ -59,6 +58,12 @@
    "We put on new heels and soles, fix zippers and stretch tight shoes. Handbags, belts and other leather goods get fixed here too."
   ]
  },
+ "pages": [
+  { "id": "services", "nav": "What we fix", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Don’t throw it out yet" }]] },
+  { "id": "quote", "nav": "Ask", "head": ["What’s broken?"], "parts": [["quote", {}]] },
+  { "id": "about", "nav": "About", "head": ["About the shop"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]] }
+ ],
  "notes": {
   "beats": [
    "Heels & soles: New heels, new soles, and rubber half soles.",

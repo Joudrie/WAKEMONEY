@@ -1,7 +1,7 @@
 {
  "kind": "salon",
  "type": "spa",
- "style": "clean",
+ "style": "bold",
  "wants": {
   "book": 1,
   "moving": 1
@@ -23,9 +23,10 @@
   "tue": []
  },
  "colors": {
-  "main": "#5a0f35",
-  "second": "#ffe066"
+  "main": "#b0154f",
+  "second": "#ffd9b8"
  },
+ "logo": { "file": "logo", "plate": 0 },
  "piece": {
   "use": "peach",
   "hint": "Make it blush"

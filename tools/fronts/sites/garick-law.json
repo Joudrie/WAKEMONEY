@@ -1,6 +1,5 @@
 {
  "kind": "lawyer",
- "type": "injury",
  "style": "classic",
  "wants": {
   "ask-about-a-case": 1,
@@ -8,6 +7,7 @@
  },
  "name": "Joshua N. Garick",
  "full": "Law Offices of Joshua N. Garick, P.C.",
+ "what": "Law office",
  "at": "34 Salem St",
  "town": "Reading",
  "state": "MA",
@@ -18,14 +18,33 @@
   "main": "#14264a",
   "second": "#ecd08a"
  },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "file": "logo", "plate": 0, "light": 1 },
  "piece": {
   "use": "typewriter",
   "hint": "Take a letter"
  },
  "home": {
   "say": "A law office in Reading for people and small businesses in a legal fight.",
-  "photo": "lawyer"
+  "photo": "courthouse",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What we handle"] }
+   ],
+   [
+    "about",
+    { "head": ["About the office"], "max": 1 }
+   ],
+   [
+    "hours",
+    { "head": ["The office"] }
+   ],
+   [
+    "note",
+    { "line": "Not sure if you need a lawyer? Call and ask" }
+   ]
+  ]
  },
  "first": "ask-about-a-case",
  "second": "call",
@@ -56,15 +75,16 @@
   }
  ],
  "photos": [
-  { "file": "lawyer", "alt": "Joshua N. Garick by the harbor, with the federal courthouse in Boston behind" },
-  { "file": "ticket", "alt": "Joshua N. Garick holding a giant scratch ticket at the Lottery in 2017" }
+  { "file": "courthouse", "alt": "The federal courthouse in Boston, seen across the harbor", "focus": "30% 60%" },
+  { "file": "ticket", "alt": "The giant scratch ticket from the 2017 lottery claim" }
  ],
  "about": {
   "text": [
    "Joshua N. Garick grew up on the North Shore, studied at Cornell and Suffolk Law, and has been licensed in Massachusetts since 2009. On the Super Lawyers list every year since 2020.",
    "The office takes cases all over the state, and sets itself a goal of 100 hours of free legal work a year. In 2017 it claimed a $1 million lottery ticket for a client who wanted to stay unnamed."
   ],
-  "photo": "ticket"
+  "photo": "ticket",
+  "caption": "The ticket from 2017"
  },
  "notes": {
   "beats": [

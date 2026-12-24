@@ -2,10 +2,7 @@
  "kind": "shop",
  "type": "clothes",
  "style": "classic",
- "wants": {
-  "new-arrivals": 1,
-  "moving": 1
- },
+ "wants": { "new-arrivals": 1, "moving": 1 },
  "name": "Florence’s Fashions",
  "at": "68 Albion St",
  "town": "Wakefield",
@@ -21,27 +18,28 @@
   "sun": [],
   "mon": []
  },
- "colors": {
-  "main": "#0f5236",
-  "second": "#ffe17a"
- },
- "piece": {
-  "use": "dress",
-  "hint": "Next dress"
- },
+ "colors": { "main": "#0f5236", "second": "#f6c5bd" },
+ "piece": { "use": "dress", "hint": "Next dress" },
  "home": {
-  "say": "Dresses, hats, bags and bra fittings on Albion Street in Wakefield."
+  "say": "Dresses, hats, bags and bra fittings on Albion Street in Wakefield.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we carry"], "max": 0 }],
+   ["about", { "head": ["The pink house"], "tone": "tint" }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Need a dress?" }]
+  ]
  },
  "first": "new-arrivals",
  "second": "call",
  "do": ["ask-for-a-size", "shop-online", "book", "gift-cards", "reviews", "directions"],
  "actions": {
-  "new-arrivals": { "label": "New arrivals", "icon": "sparkles", "soon": "What just came in, the day it comes in." },
-  "ask-for-a-size": { "label": "Ask for a size", "icon": "message-circle", "soon": "They send the style and the size. You say if you have it." },
-  "shop-online": { "label": "Shop online", "icon": "shopping-bag", "soon": "They buy it here and pick it up from you." },
-  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
-  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
-  "book": { "label": "Book a fitting" }
+  "new-arrivals": { "label": "New arrivals", "icon": "sparkles", "soon": "What just came in will be here, the day it comes in." },
+  "ask-for-a-size": { "label": "Ask for a size", "icon": "message-circle", "soon": "People will send the style and the size, and you say if you have it." },
+  "shop-online": { "label": "Shop online", "icon": "shopping-bag", "soon": "People will buy it here and pick it up from you." },
+  "book": { "label": "Book a fitting", "icon": "calendar-days", "soon": "People will pick a time for a bra fitting here." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People will buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews will go here, on your own page." }
  },
  "list": [
   {
@@ -59,10 +57,15 @@
  "about": {
   "text": [
    "Look for the pink house at 68 Albion St. It’s a small shop with packed racks, and we have wigs, scarves and jewelry too.",
-   "Open Tuesday to Saturday. Come in, try things on and take your time."
+   "For a bra that fits, get measured and helped one to one, with no rush."
   ],
   "photo": "sign"
  },
+ "pages": [
+  { "id": "services", "nav": "In store", "head": ["What we carry"], "parts": [["list", {}], ["note", { "line": "Need a dress?" }]] },
+  { "id": "about", "nav": "About", "head": ["The pink house"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]] }
+ ],
  "notes": {
   "beats": [
    "Dresses: Try them on right here. There’s always one more to look at.",

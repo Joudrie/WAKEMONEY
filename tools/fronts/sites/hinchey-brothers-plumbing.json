@@ -1,0 +1,106 @@
+{
+ "kind": "plumber",
+ "type": "heating",
+ "style": "bold",
+ "what": "Plumbing and heating",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Hinchey Brothers",
+ "full": "Hinchey Brothers Plumbing & Heating",
+ "town": "Melrose",
+ "state": "MA",
+ "zip": "02176",
+ "area": ["Melrose"],
+ "phone": "(781) 665-3919",
+ "colors": {
+  "main": "#a30d12",
+  "second": "#9fd3e6"
+ },
+ "logo": { "file": "logo", "plate": 1 },
+ "piece": {
+  "use": "dial",
+  "what": "A round thermostat that turns the heat up",
+  "hint": "Turn it up",
+  "bg": ["#9fd3e6", "#f3b7a6", "#9fd3e6", "#f3b7a6"],
+  "ink": "#241a1b",
+  "opt": { "cooling": 0 }
+ },
+ "home": {
+  "head": ["No heat?", "Call us."],
+  "say": "Plumbing and heating in Melrose, family owned since 1984. From 100 year old steam to new radiant floors.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we fix"] }],
+   ["facts", { "head": ["Why people", "call us"], "items": [
+    { "name": "Old steam is fine", "say": "A 100 year old steam system, a new radiant one, or anything in between." },
+    { "name": "Faces you know", "say": "The average person here has stayed well over 10 years. Half of us have over 25." },
+    { "name": "Day or night", "say": "Emergency service 24 hours a day, 7 days a week." }
+   ] }],
+   ["about", { "head": ["Who shows up", "at your door"] }],
+   ["faq", { "head": ["Good to know"] }],
+   ["note", { "line": "Can’t wait? Call" }]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": ["service-call", "services", "steam-heat", "rebates", "condos-offices", "water-heater"],
+ "actions": {
+  "call": { "label": "Call now" },
+  "quote": { "label": "Tell us what’s wrong", "short": "Ask us" },
+  "service-call": { "label": "Set up a service call", "icon": "calendar-days", "soon": "People will pick a day and say what’s wrong." },
+  "steam-heat": { "label": "Old steam heat", "icon": "flame", "soon": "A page about old steam systems, with the questions you hear most." },
+  "rebates": { "label": "Gas company rebates", "icon": "piggy-bank", "soon": "People will see which rebates you can help them get." },
+  "condos-offices": { "label": "Condos & offices", "icon": "building-2", "soon": "A page for apartments, condos and offices, with its own short form." },
+  "water-heater": { "label": "New water heater", "icon": "droplets", "soon": "People will send a photo of the old one and hear back." }
+ },
+ "list": [
+  {
+   "name": "Heating",
+   "items": [
+    { "name": "Boiler and furnace replacement", "note": "Weil-McLain, Burnham, Buderus, Viessmann and Lochinvar" },
+    { "name": "Heating repair and yearly service" },
+    { "name": "Whole new systems" },
+    { "name": "Steam to radiant heat" },
+    { "name": "Heating controls" }
+   ]
+  },
+  {
+   "name": "Plumbing",
+   "items": [
+    { "name": "Water heaters replaced" },
+    { "name": "Faucets, fixtures and toilets" },
+    { "name": "Drain cleaning" },
+    { "name": "Frozen pipes thawed" },
+    { "name": "Sump pumps" },
+    { "name": "Gas piping", "note": "Stoves, dryers and fireplaces too" },
+    { "name": "Bathroom renovation" },
+    { "name": "Second meter for lawn sprinklers" },
+    { "name": "Plumbing for new homes" }
+   ]
+  },
+  {
+   "name": "Condos, apartments and offices",
+   "items": [
+    { "name": "Boilers and water heaters" },
+    { "name": "Backflow devices" },
+    { "name": "Sewer and gas lines" },
+    { "name": "Sump pumps" }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Hinchey Brothers has been family owned and operated in Melrose since 1984.",
+   "“If others can’t find a solution we will, whether it is a 100 year old steam system, a new radiant system or anything in between.”"
+  ]
+ },
+ "faq": [
+  ["Will someone different come every time?", "No. The average person has been with us well over 10 years, and half of us have over 25 years here."],
+  ["Do you come at night?", "Yes. We take emergency calls 24 hours a day, 7 days a week."],
+  ["Can you help with rebates?", "Yes. We help people get gas company rebates on high-efficiency systems."],
+  ["Do you take cards?", "Yes, Visa and MasterCard."]
+ ],
+ "quote": { "ask": ["Heat, hot water, or a leak?", "Steam, hot water or warm air?", "What town are you in?"], "photos": 1 }
+}

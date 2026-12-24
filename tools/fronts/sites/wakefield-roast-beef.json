@@ -1,12 +1,14 @@
 {
  "kind": "restaurant",
  "type": "sandwich",
+ "what": "Roast beef and seafood",
  "style": "clean",
  "wants": {
   "order": 1,
   "moving": 1
  },
- "name": "Wakefield Roast Beef & Seafood",
+ "name": "Wakefield Roast Beef",
+ "full": "Wakefield Roast Beef & Seafood",
  "at": "650 Main St",
  "town": "Wakefield",
  "state": "MA",
@@ -25,34 +27,46 @@
   "main": "#17130f",
   "second": "#ffd91c"
  },
+ "logo": { "file": "mark", "plate": 1 },
  "piece": {
   "use": "beef",
   "hint": "Squash it"
  },
  "home": {
-  "say": "Roast beef, seafood and subs to go, on Main Street in Wakefield."
+  "say": "Subs, salads and rice bowls too. At 650 Main St, Monday to Saturday.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What’s good"] }],
+   ["about", { "head": ["Call it in,", "or walk in"] }],
+   ["hours", { "head": ["Come eat"] }],
+   ["note", { "line": "Hungry?" }]
+  ]
  },
  "first": "order",
  "second": "call",
- "do": ["today-s-special", "doordash", "party-platters", "gift-cards", "reviews", "directions"],
+ "do": ["menu", "today-s-special", "doordash", "party-platters", "gift-cards", "directions"],
  "actions": {
   "order": { "label": "Order online", "short": "Order" },
   "today-s-special": { "label": "Today’s special", "icon": "tag", "soon": "What’s good today, right up front." },
   "doordash": { "label": "DoorDash", "icon": "bike", "soon": "One tap to your DoorDash page." },
   "party-platters": { "label": "Party platters", "icon": "party-popper", "soon": "They send the date and how many people. You call them back." },
-  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
-  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
  },
  "list": [
   {
-   "name": "",
+   "name": "Start here",
    "items": [
-    { "name": "King Beef", "note": "Come hungry" },
+    { "name": "King Beef", "note": "Piled high. Come hungry" },
+    { "name": "Fish & Chips Special", "note": "Not in the mood for beef?" }
+   ]
+  },
+  {
+   "name": "Also on the menu",
+   "items": [
     { "name": "Roast beef" },
-    { "name": "Fish & Chips Special" },
     { "name": "Seafood" },
     { "name": "Subs" },
-    { "name": "Grill" },
+    { "name": "Off the grill" },
     { "name": "Salads" },
     { "name": "Rice bowls" }
    ]
@@ -63,8 +77,43 @@
    "A roast beef and seafood place at 650 Main St in Wakefield. Besides the beef there are subs, salads, rice bowls and things off the grill.",
    "Open Monday to Saturday, from 11 in the morning until 9 at night. Call it in, or just walk in."
   ],
-  "photo": "logo"
+  "photo": "sign"
  },
+ "pages": [
+  {
+   "id": "menu",
+   "nav": "Menu",
+   "head": ["The menu"],
+   "parts": [
+    ["list", { "say": "Before placing your order, please inform your server if a person in your party has a food allergy." }],
+    ["note", { "line": "Hungry?" }]
+   ]
+  },
+  {
+   "id": "order",
+   "nav": "Order",
+   "head": ["Order for pickup"],
+   "parts": [
+    "order"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": ["Call it in,", "or walk in"],
+   "parts": [
+    ["about", { "head": [] }]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": ["Come eat"],
+   "parts": [
+    ["hours", {}]
+   ]
+  }
+ ],
  "notes": {
   "beats": [
    "Piled high: Come hungry and ask for the King Beef.",

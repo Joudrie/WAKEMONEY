@@ -22,10 +22,10 @@
   "sun": []
  },
  "colors": {
-  "main": "#4a0a34",
-  "second": "#ffd3ec"
+  "main": "#5e0f48",
+  "second": "#ffc4ea"
  },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "file": "wings", "light": 1 },
  "piece": {
   "use": "wings",
   "hint": "Tap the heart"

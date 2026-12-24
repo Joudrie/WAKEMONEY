@@ -1,7 +1,7 @@
-// Lets a place have its own photo big AND the moving piece small on it, like a sticker. Runs once on our copy of the engine (engine.sh). When chat 5's styles can do it themselves this goes away.
+// The few things samples need on top of the engine. Runs once on our copy of it (engine.sh). Says so when something isn't needed any more.
 import fs from 'fs'; const f = process.argv[2] + '/build.mjs'; let s = fs.readFileSync(f, 'utf8'); const put = (a, b) => { if (!s.includes(a)) throw Error('The engine changed, look at cherry.mjs: ' + a.slice(0, 60)); s = s.replace(a, () => b); };
-put("W.moving && site.piece ? F.pieceBox(", "W.moving && site.piece && !(site.piece.on && site.home.photo) ? F.pieceBox(");
-put("const h = make(p), first = top(p, h), seen", `const h = make(p), first = p.id == 'home' && W.moving && site.piece?.on && site.home.photo ? top(p, h).replace(new RegExp('<img[^>]* src="[^"]*' + tidy(site.home.photo) + '-[^>]*>'), m => m + F.pieceBox(site, h, K.still?.(0), 0, 1).replace('class="piece"', 'class="piece cherry"').replace(/<button[^>]*class="hint"[^]*?<\\/button>/, '')) : top(p, h), seen`);
+// their photo big AND the moving piece small in its corner: chat 5's styles ask for it with h.piece({ small: 1 })
+put("piece: (h, { k = 0, steps = 1 } = {}) => W.moving && site.piece ? F.pieceBox(site, h, K.still?.(k), k, steps) : ''", `piece: (h, { k = 0, steps = 1, small = 0 } = {}) => W.moving && site.piece && !!small == !!(site.piece.on && site.home.photo) ? F.pieceBox(site, h, K.still?.(k), k, steps).replace(small ? 'class="piece"' : 'class=""', 'class="piece small"').replace(small ? /<button[^>]*class="hint"[^]*?<\\/button>/ : '@@', '') : ''`);
 fs.writeFileSync(f, s);
 // six quick buttons (the engine stops at five), and a place that never closes says so in the bold style's big line
 const also = (file, a, b) => { const g = process.argv[2] + '/' + file, t = fs.readFileSync(g, 'utf8'); if (t.includes(a)) fs.writeFileSync(g, t.replace(a, () => b)); else console.log('Not needed any more in ' + file + ': ' + a); };
@@ -22,11 +22,14 @@ a[href^="tel:"] [data-fact=phone],a[href^="tel:"][data-fact=phone]>span,.tel{whi
 @media(min-width:900px){[data-style=warm] .board h1{font-size:min(5rem,calc(76cqw/(var(--n)*.54)))}}
 /* clean: come to you and no hours: the call button takes the whole card */
 @media(max-width:899px){.h-now:has(.h-open:empty):not(:has(.where)){padding:4px}.h-now:has(.h-open:empty):not(:has(.where)) .ring{flex:1;justify-content:center}}
-/* classic: the photo fills the first screen to the bottom */
-@media(max-width:899px){[data-style=classic] .hero:has(.hero-pic .cherry){display:flex;flex-direction:column;min-height:calc(100svh - 30px)}[data-style=classic] .hero-pic:has(.cherry){flex:1 0 220px;position:relative;margin:0}[data-style=classic] .hero-pic:has(.cherry)>img{position:absolute;inset:0;height:100%}[data-style=classic] .piece.piece.cherry{bottom:18px}}
-/* the piece small, as a sticker on their photo */
-:where(:has(>.piece.cherry)){position:relative}.hero:has(.cherry){overflow-x:clip}.piece.piece.cherry{--d:clamp(104px,30vw,132px);position:absolute;right:12px;bottom:12px;left:auto;top:auto;width:var(--d);height:var(--d);min-height:0;max-height:none;margin:0;z-index:3;border-radius:50%;background:var(--dot,var(--second));box-shadow:0 0 0 4px #fff,0 6px 18px rgba(0,0,0,.35)}.piece.cherry .spin{inset:-4%;overflow:visible;container-type:size}
-@media(min-width:900px){.piece.piece.cherry{--d:clamp(170px,15vw,220px);right:28px;bottom:28px}}
-[data-style=warm] .piece.piece.cherry{right:auto;left:10px;bottom:10px}[data-style=photo] .piece.piece.cherry{bottom:auto;top:62px}[data-style=clean] .piece.piece.cherry{bottom:auto;top:12px}[data-style=classic] .piece.piece.cherry{bottom:46px}
-@media(min-width:900px){[data-style=photo] .piece.piece.cherry{top:28px}[data-style=clean] .piece.piece.cherry{top:auto;bottom:28px}[data-style=classic] .piece.piece.cherry{bottom:56px}[data-style=bold] .piece.piece.cherry{right:96px}[data-style=warm] .piece.piece.cherry{--d:clamp(130px,11vw,160px);left:18px;bottom:16px}}
+/* bold: with a logo and no hours the menu button stays on the right, and one phone button on top, not two */
+[data-style=bold] .top .brand{margin-right:auto}[data-style=bold] .top:has(.tel) .ring-us,[data-style=warm] .page .ring-us{display:none}
+/* photo: the sample strip on top takes 30 px of the first screen */
+[data-style=photo] .wall{--top:30px}@media(min-width:900px){[data-style=photo] .wall.hero{height:clamp(620px,calc(100svh - 94px),940px)}}
+/* clean: without the photo button the send button is as wide as the field. warm: no dots when no price follows */
+[data-style=clean] .hero .quote:not(:has(.q-pics)) .btn.main{grid-column:1/-1}[data-style=warm] .item:not(:has(.i-price)) .i-dots{border:0}
+/* the piece small, like a round sticker on their photo, in their second color so it pops */
+.hero:has(.piece.small){overflow-x:clip}.hero .piece.piece.piece.small{--d:clamp(104px,30vw,132px);position:absolute;inset:auto 12px 12px auto;width:var(--d);height:var(--d);max-width:none;min-height:0;max-height:none;margin:0;z-index:3;border:0;border-radius:50%;background:var(--dot,var(--second));box-shadow:0 0 0 4px #fff,0 6px 18px rgba(0,0,0,.35);overflow:visible;opacity:1}.piece.small .spin{inset:-4%;overflow:visible}
+@media(max-width:899px){[data-style=warm] .hero .piece.piece.piece.small{inset:auto auto 10px 10px}[data-style=photo] .hero .piece.piece.piece.small{inset:62px 12px auto auto}[data-style=clean] .hero .piece.piece.piece.small{inset:12px 12px auto auto}[data-style=classic] .hero .piece.piece.piece.small{inset:auto 18px 18px auto}}
+@media(min-width:900px){.hero .piece.piece.piece.small{--d:clamp(170px,15vw,220px);inset:auto 28px 28px auto}[data-style=photo] .hero .piece.piece.piece.small{inset:28px 28px auto auto}[data-style=bold] .hero .piece.piece.piece.small{right:96px}[data-style=classic] .hero .piece.piece.piece.small{bottom:56px}[data-style=warm] .hero .piece.piece.piece.small{--d:clamp(130px,11vw,160px);inset:auto auto 16px 18px}[data-style=warm] .win:has(.piece.small) .decal{left:auto;right:14px;bottom:14px}}
 `);

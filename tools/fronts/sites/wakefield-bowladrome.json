@@ -1,11 +1,9 @@
 {
  "kind": "shop",
  "style": "warm",
- "wants": {
-  "book": 1,
-  "moving": 1
- },
+ "wants": { "book": 1, "moving": 1 },
  "name": "Wakefield Bowladrome",
+ "what": "Candlepin bowling",
  "at": "92 Water St",
  "town": "Wakefield",
  "state": "MA",
@@ -20,35 +18,56 @@
   "wed": [],
   "thu": []
  },
- "colors": {
-  "main": "#3b1d10",
-  "second": "#f4b92f"
- },
- "piece": {
-  "use": "pins",
-  "hint": "Tap to bowl"
- },
+ "colors": { "main": "#3b1d10", "second": "#f4b92f" },
+ "piece": { "use": "pins", "hint": "Tap to bowl" },
  "home": {
-  "say": "Candlepin bowling on Water Street in Wakefield since the 1950s."
+  "say": "Candlepin on Water Street in Wakefield since the 1950s. Bring cash.",
+  "parts": [
+   "do",
+   ["list", { "head": ["How to play"], "max": 0 }],
+   ["about", { "head": ["Since the 1950s"] }],
+   ["hours", { "head": ["Come bowl"] }],
+   ["note", { "line": "Got a birthday coming up?" }]
+  ]
  },
  "first": "book",
  "second": "call",
- "do": ["prices", "leagues", "how-to-play", "gift-certificates", "photos", "directions"],
+ "do": ["prices", "leagues", "services", "gift-certificates", "photos", "directions"],
  "actions": {
-  "book": { "label": "Book a party", "short": "Party" },
-  "prices": { "label": "Prices", "icon": "tag", "soon": "By the game, with shoes, so nobody has to ask." },
-  "leagues": { "label": "Leagues", "icon": "trophy", "soon": "When they play, how to join and who’s winning." },
-  "how-to-play": { "label": "How to play", "icon": "circle-help", "soon": "Candlepin, explained in five lines." },
-  "gift-certificates": { "label": "Gift certificates", "icon": "gift", "soon": "People buy one here and send it to a friend." },
-  "photos": { "label": "Photos", "icon": "images", "soon": "Your best photos, big and easy to swipe." }
+  "book": { "label": "Book a party", "short": "Party", "icon": "cake", "soon": "People will pick a day, how many kids and how many lanes." },
+  "services": { "label": "How to play", "icon": "circle-help" },
+  "prices": { "label": "Prices", "icon": "tag", "soon": "Your prices will go here, by the game and with shoes, so nobody has to ask." },
+  "leagues": { "label": "Leagues", "icon": "trophy", "soon": "It will say when they play, how to join and who’s winning." },
+  "gift-certificates": { "label": "Gift certificates", "icon": "gift", "soon": "People will buy one here and send it to a friend." },
+  "photos": {
+   "label": "Photos",
+   "icon": "images",
+   "soon": "Your best photos will go here, big and easy to swipe."
+  }
  },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "The ball", "note": "It’s small and fits in your hand, so kids can throw it too" },
+    { "name": "Your turn", "note": "You get three balls to knock down all ten pins" },
+    { "name": "The wood", "note": "Pins that fall stay where they are. Use them" },
+    { "name": "The score", "note": "You keep it by hand, with paper and pencil" }
+   ]
+  }
+ ],
  "about": {
   "text": [
-   "Wakefield Bowladrome is a candlepin alley at 92 Water St in Wakefield, and it’s been here since the 1950s. You still keep score by hand, on paper.",
+   "Wakefield Bowladrome is a candlepin alley at 92 Water St in Wakefield, and it’s been here since the 1950s.",
    "We’re open Friday to Sunday. Bring cash."
   ],
   "photo": "logo"
  },
+ "pages": [
+  { "id": "services", "nav": "How to play", "head": ["How to play"], "parts": [["list", {}], ["note", { "line": "Got a birthday coming up?" }]] },
+  { "id": "about", "nav": "About", "head": ["Since the 1950s"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Come bowl"], "parts": [["hours", {}]] }
+ ],
  "notes": {
   "beats": [
    "Little ball: It fits in your hand, so kids can throw it too.",

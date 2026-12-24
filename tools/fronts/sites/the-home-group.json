@@ -1,0 +1,81 @@
+{
+ "kind": "realtor",
+ "style": "warm",
+ "wants": { "quote": 1, "moving": 1 },
+ "name": "The Home Group Real Estate",
+ "full": "The Home Group Real Estate, Coldwell Banker Realty",
+ "what": "Real estate team at Coldwell Banker Realty",
+ "at": "1085 Summer St",
+ "town": "Lynnfield",
+ "state": "MA",
+ "zip": "01940",
+ "spot": "The Coldwell Banker Realty office",
+ "phone": "(781) 367-8584",
+ "text": "(781) 367-8584",
+ "social": { "instagram": "https://www.instagram.com/thehomegrouprealestate/" },
+ "license": ["Broker: Coldwell Banker Realty"],
+ "colors": { "main": "#24476b", "second": "#f3b7c0" },
+ "piece": {
+  "use": "house",
+  "what": "A yellow house with four brass keys going around it",
+  "hint": "Open the door",
+  "opt": { "built": 1, "open": 1, "keys": 4, "size": 1.8, "shutters": "#23272e", "flowers": "#e58aa5", "colors": { "wall": "#f3dc93", "wing": "#f6e4a9", "roof": "#4b515b", "door": "#24476b", "deck": "#efe9dc", "green": "#4e9347" } }
+ },
+ "home": {
+  "head": ["Four agents,", "one team"],
+  "say": "The Home Group Real Estate helps people buy and sell homes in Lynnfield and on the North Shore. All four of us are with Coldwell Banker Realty.",
+  "photo": "blue",
+  "parts": [
+   "do",
+   ["facts", { "head": ["Call any of us"], "say": "Everybody has their own number.", "items": [
+     { "name": "Christina Hixon", "say": "Has an appraisal license too, so she looks at a house the way an appraiser does.", "tel": "(781) 367-8584", "label": "(781) 367-8584" },
+     { "name": "Liana Bevilacqua", "say": "Buying or selling, on the North Shore.", "tel": "(617) 710-8136", "label": "(617) 710-8136" },
+     { "name": "Eve Paone", "say": "An agent since 2017. She keeps the paperwork moving, too.", "tel": "(781) 910-2427", "label": "(781) 910-2427" },
+     { "name": "Penny", "say": "More than 30 years of experience. A Senior Real Estate Specialist, if you’re downsizing.", "tel": "(781) 929-7237", "label": "(781) 929-7237" }
+   ] }],
+   ["photos", { "head": ["From our listings"], "max": 5 }],
+   ["list", { "head": ["How we can help"] }],
+   ["find", { "head": ["Find us on Summer Street"] }],
+   ["note", { "line": "Thinking of selling?" }]
+  ]
+ },
+ "first": "quote",
+ "second": "homes",
+ "do": ["homes", "recently-sold", "see-a-house", "reviews", "instagram", "directions"],
+ "actions": {
+  "quote": { "label": "What’s my home worth?", "short": "My home" },
+  "homes": { "label": "Homes for sale", "short": "Homes", "icon": "key", "url": "https://www.coldwellbankerhomes.com/ma/lynnfield/team/hixon-and-bevilacqua-home-group/tid_3771/listings/" },
+  "recently-sold": { "label": "Just sold", "icon": "house", "url": "https://www.coldwellbankerhomes.com/ma/lynnfield/team/hixon-and-bevilacqua-home-group/tid_3771/recent-sales/" },
+  "see-a-house": { "label": "See a house", "icon": "calendar-days", "soon": "They pick a house and a time. One of you gets a message." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "directions": { "label": "The office" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Selling your home", "note": "The price, the plan and the talks with buyers" },
+    { "name": "Buying a home", "note": "All over the North Shore" },
+    { "name": "Staging and photos", "note": "So it looks its best before anybody sees it" },
+    { "name": "Downsizing", "note": "A smaller place, one step at a time" },
+    { "name": "New construction" },
+    { "name": "Luxury homes" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "blue", "alt": "A long blue house behind a green lawn and pink hydrangeas", "say": "Sold in Middleton" },
+  { "file": "yellow", "alt": "A yellow Colonial with black shutters on a deep green lawn", "say": "Sold in Lynnfield" },
+  { "file": "dusk", "alt": "A yellow house at dusk with the windows lit and a pink sky" },
+  { "file": "pool", "alt": "A back yard with a pool and an umbrella over the table" },
+  { "file": "living", "alt": "A bright living room with a fireplace and a chandelier" }
+ ],
+ "quote": { "type": "ask", "ask": ["What’s the address?", "When are you thinking of selling?", "When’s a good time to call?"], "words": "What is my home worth?" },
+ "pages": [
+  { "id": "services", "nav": "How we can help", "head": ["How we", "can help"], "parts": [["list", {}], ["photos", { "head": ["From our listings"] }], ["note", { "line": "Four agents. One shared vision." }]] },
+  { "id": "quote", "nav": "My home’s worth", "head": ["What’s my", "home worth?"], "say": "Tell us the address and one of us calls you back. The report is complimentary.", "parts": [["quote", {}]] },
+  { "id": "contact", "nav": "Reach us", "head": ["Reach us"], "say": "Call or text, or come by the office.", "parts": [["find", {}]] }
+ ],
+ "ok": { "30": "Penny’s own profile: over 30 years of experience", "2017": "Eve Paone licensed since 2017, own profile" },
+ "notes": { "src": "The photos are from your own listing pages, without the addresses." }
+}

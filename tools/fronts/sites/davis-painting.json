@@ -15,32 +15,40 @@
   "main": "#17120d",
   "second": "#f0a45c"
  },
- "logo": { "file": "logo", "plate": 1 },
+ "what": "Painting & murals",
+ "logo": {
+  "file": "logo",
+  "plate": 1
+ },
  "piece": {
   "use": "room",
   "hint": "Pet the dog"
  },
  "home": {
-  "say": "Inside painting and murals in Wakefield, by a real artist. Over 25 years at it.",
-  "photo": "mountains"
+  "say": "Rooms, trim, cabinets and murals, by an artist with more than 25 years at it.",
+  "google": "Inside painting and murals in Wakefield, by an artist with more than 25 years at it.",
+  "photo": "mountains",
+  "parts": ["do", ["list", { "head": ["What I paint"], "index": 0 }], ["about", { "head": ["Painter and artist"], "more": "" }], ["note", { "line": "What are we painting?" }]]
  },
  "first": "quote",
  "second": "call",
- "do": ["book", "murals", "pick-a-color", "before-i-come", "reviews"],
+ "do": ["photos", "murals", "pick-a-color", "book", "houzz", "reviews"],
  "actions": {
   "quote": { "label": "Get a quote", "short": "Quote" },
+  "photos": { "label": "See the work", "short": "Photos" },
   "murals": { "label": "Murals", "icon": "brush", "soon": "A page for the big fun ones." },
   "pick-a-color": { "label": "Pick a color", "icon": "palette", "soon": "They try colors on a wall before you open a can." },
-  "before-i-come": { "label": "Before I come", "icon": "circle-help", "soon": "What to move and what to leave to you." },
+  "book": { "label": "Book a look", "icon": "calendar-days", "soon": "They pick a day for you to come see the rooms." },
+  "houzz": { "label": "More on Houzz", "icon": "house", "url": "https://www.houzz.com/pro/besthousepainter" },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
-  "book": { "label": "See the work" }
+  "contact": { "url": "tel:+15083958350" }
  },
  "list": [
   {
    "name": "",
    "items": [
-    { "name": "Rooms", "note": "One, or the whole house", "photo": "dining" },
-    { "name": "Kids’ murals", "note": "Mountains, soccer, stripes", "photo": "soccer" },
+    { "name": "Rooms", "note": "One, or the whole house" },
+    { "name": "Kids’ murals", "note": "Mountains, soccer, stripes" },
     { "name": "Small businesses", "note": "Studios and offices", "photo": "studio" },
     { "name": "Doors and trim", "photo": "entry" },
     { "name": "Kitchen cabinets" },
@@ -56,22 +64,24 @@
   { "file": "studio", "alt": "An art studio with big red, green and blue triangles" },
   { "file": "entry", "alt": "An entry with a gray door and trim" }
  ],
- "book": {
-  "url": "https://www.houzz.com/pro/besthousepainter"
+ "quote": {
+  "ask": ["How many rooms?", "What town are you in?", "Walls, trim, cabinets or a mural?"]
  },
  "about": {
   "text": [
    "Gary is an artist as well as a house painter, and has been painting the insides of homes for more than 25 years.",
    "Rooms, doors, trim and cabinets. Old wallpaper comes down and walls get patched first. If you can’t pick a color, you get help with that too."
   ],
-  "photo": "full"
+  "photo": "card"
  },
+ "pages": [
+  { "id": "photos", "nav": "Photos", "head": ["See the work"], "parts": [["photos", { "head": [] }], ["note", { "line": "What are we painting?" }]] },
+  { "id": "services", "nav": "Services", "head": ["What I paint"], "parts": [["list", {  }], ["note", { "line": "What are we painting?" }]] },
+  { "id": "quote", "nav": "Quote", "head": ["Tell me about the rooms"], "say": "How many, what shape they’re in and any colors you like.", "parts": [["quote", {  }]] },
+  { "id": "about", "nav": "About", "head": ["Painter and artist"], "parts": [["about", {  }], ["note", { "line": "What are we painting?" }]] }
+ ],
  "notes": {
-  "beats": [
-   "Rooms: Walls, trim, doors and kitchen cabinets.",
-   "Murals: Mountains over the crib, or whatever they’re into.",
-   "Big color: Can’t pick one? You get help with that."
-  ],
+  "beats": ["Rooms: Walls, trim, doors and kitchen cabinets.", "Murals: Mountains over the crib, or whatever they’re into.", "Big color: Can’t pick one? You get help with that."],
   "src": ""
  }
 }

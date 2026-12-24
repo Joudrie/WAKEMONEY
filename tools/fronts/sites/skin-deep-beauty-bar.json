@@ -22,8 +22,8 @@
   "sun": []
  },
  "colors": {
-  "main": "#3a0f2e",
-  "second": "#ff9fc0"
+  "main": "#1d4035",
+  "second": "#ffb5d3"
  },
  "piece": {
   "use": "bloom",

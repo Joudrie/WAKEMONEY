@@ -15,37 +15,48 @@
   "main": "#26160f",
   "second": "#ffd02e"
  },
+ "what": "Mason",
  "piece": {
   "use": "stones",
   "hint": "Stoke it"
  },
  "home": {
-  "say": "Patios, walls, steps and fireplaces in stone and brick, from Wakefield.",
-  "photo": "steps"
+  "say": "Patios, walls, steps and fireplaces in stone and brick.",
+  "google": "Patios, walls, steps and fireplaces in stone and brick, from Wakefield.",
+  "photo": "steps",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"], "index": 0 }],
+   ["photos", { "head": ["More jobs"], "only": ["walk", "stairs", "repoint"] }],
+   ["about", { "head": ["Stone and brick"], "more": "" }],
+   ["note", { "line": "What are we building?" }]
+  ]
  },
  "first": "quote",
  "second": "call",
- "do": ["all-our-jobs", "pick-your-stone", "book", "wet-basement", "where-we-work"],
+ "do": ["photos", "pick-your-stone", "send-a-photo", "book", "wet-basement", "where-we-work"],
  "actions": {
   "quote": { "label": "Get an estimate", "short": "Estimate" },
-  "all-our-jobs": { "label": "All our jobs", "icon": "images", "soon": "Every photo from your jobs, sorted by walls, patios, steps and fireplaces." },
+  "photos": { "label": "All our jobs", "short": "Photos" },
   "pick-your-stone": { "label": "Pick your stone", "icon": "brick-wall", "soon": "Fieldstone, bluestone, granite or brick, each with a photo." },
+  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the wall, the steps or the chimney and send it." },
+  "book": { "label": "Book a visit", "icon": "calendar-days", "soon": "They pick a day for you to come measure." },
   "wet-basement": { "label": "Wet basement?", "icon": "droplets", "soon": "A page just for waterproofing and foundation joints." },
   "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." },
-  "book": { "label": "Book a visit" }
+  "contact": { "url": "tel:+19782575552" }
  },
  "list": [
   {
    "name": "",
    "items": [
-    { "name": "Walls & pillars", "photo": "wall" },
-    { "name": "Fireplaces & chimneys", "photo": "fire" },
+    { "name": "Walls & pillars" },
+    { "name": "Fireplaces & chimneys" },
     { "name": "Patios & fire pits", "photo": "patio" },
-    { "name": "Walkways", "photo": "walk" },
-    { "name": "Stairs", "photo": "stairs" },
+    { "name": "Walkways" },
+    { "name": "Stairs" },
     { "name": "Driveways", "photo": "drive" },
     { "name": "Stone & brick veneer", "photo": "veneer" },
-    { "name": "Repointing", "note": "Brick and stone", "photo": "repoint" }
+    { "name": "Repointing", "note": "Brick and stone" }
    ]
   }
  ],
@@ -60,6 +71,9 @@
   { "file": "veneer", "alt": "A house with a stone veneer front" },
   { "file": "repoint", "alt": "A brick column inside a house, with fresh joints" }
  ],
+ "quote": {
+  "ask": ["About how big is it?", "What town are you in?", "What do you want built or fixed?"]
+ },
  "about": {
   "text": [
    "We build with fieldstone, bluestone, granite, brick, block and pavers, from the front steps to the fire pit out back.",
@@ -67,6 +81,12 @@
   ],
   "photo": "lit"
  },
+ "pages": [
+  { "id": "photos", "nav": "Photos", "head": ["All our jobs"], "parts": [["photos", { "head": [] }], ["note", { "line": "What are we building?" }]] },
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {  }], ["note", { "line": "What are we building?" }]] },
+  { "id": "quote", "nav": "Estimate", "head": ["Tell us about the job"], "say": "A few words is plenty.", "parts": [["quote", {  }]] },
+  { "id": "about", "nav": "About", "head": ["Stone and brick"], "parts": [["about", {  }], ["note", { "line": "What are we building?" }]] }
+ ],
  "notes": {
   "beats": [
    "Walls & pillars: Fieldstone, stacked and fitted, with a granite cap on top.",

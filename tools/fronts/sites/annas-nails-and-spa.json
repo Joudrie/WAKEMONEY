@@ -30,16 +30,24 @@
  },
  "home": {
   "say": "Manicures, pedicures and waxing on Main Street in Melrose. Open seven days.",
-  "photo": "room"
+  "photo": "room",
+  "parts": [
+   "do",
+   ["list", { "head": ["What it costs"] }],
+   ["photos", { "head": ["The salon"] }],
+   ["about", { "head": ["About the salon"] }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Time for a new set?" }]
+  ]
  },
  "first": "book",
  "second": "call",
- "do": ["gift-cards", "photos", "pick-a-color", "pick-your-tech", "reviews", "directions"],
+ "do": ["prices", "photos", "pick-a-color", "gift-cards", "reviews", "directions"],
  "actions": {
   "book": { "label": "Book online", "short": "Book" },
+  "photos": { "label": "See the salon", "short": "Photos" },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend. Yours are on Fresha already." },
   "pick-a-color": { "label": "Pick a color", "icon": "palette", "soon": "Your wall of polish on their phone, so they sit down already knowing." },
-  "pick-your-tech": { "label": "Pick your tech", "icon": "users", "soon": "They choose who does their nails, or whoever is free first." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
  "list": [
@@ -92,6 +100,12 @@
   }
  ],
  "listAsOf": "These are starting prices. Two nail art designs are free with any service.",
+ "pages": [
+  { "id": "prices", "nav": "Prices", "head": ["What it costs"], "parts": ["list", ["note", { "line": "Time for a new set?" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["The salon"], "parts": [["photos", {}], ["note", { "line": "Time for a new set?" }]] },
+  { "id": "about", "nav": "About", "head": ["About the salon"], "parts": ["about"] },
+  { "id": "contact", "nav": "Contact", "head": ["Get in touch"], "parts": ["hours"] }
+ ],
  "photos": [
   { "file": "room", "alt": "The whole salon: pedicure chairs, lit manicure tables and the copper gear clock on the wall" },
   { "file": "chairs", "alt": "Four quilted pedicure chairs with striped steps" },

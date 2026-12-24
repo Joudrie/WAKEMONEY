@@ -3,10 +3,12 @@
  "style": "bold",
  "wants": {
   "book": 1,
+  "gallery": 0,
   "moving": 1
  },
  "name": "Catch the FUNk",
  "full": "Catch the FUNk Dance Studio",
+ "what": "Kids’ dance studio",
  "at": "249 North Ave",
  "town": "Wakefield",
  "state": "MA",
@@ -22,17 +24,27 @@
   "hint": "Spin it"
  },
  "home": {
-  "say": "Dance classes in Wakefield, from age two through high school."
+  "say": "Dance classes from age two through high school.",
+  "parts": [
+   "do",
+   ["list", { "head": ["The classes"], "index": 0, "max": 0 }],
+   ["about", { "head": ["20 years", "of dance"] }],
+   ["faq", { "head": ["Your first class"] }],
+   ["hours", { "head": ["Find us"] }],
+   ["note", { "line": "Come try a class" }]
+  ]
  },
  "first": "book",
  "second": "call",
- "do": ["class-schedule", "try-a-class", "prices", "recital-tickets", "meet-the-teachers", "directions"],
+ "do": ["class-schedule", "try-a-class", "what-it-costs", "recital-tickets", "meet-the-teachers", "directions"],
  "actions": {
   "book": { "label": "Sign up", "short": "Sign up" },
   "class-schedule": { "label": "Class schedule", "icon": "calendar-days", "soon": "Every class by day, age and style." },
   "try-a-class": { "label": "Try a class", "icon": "footprints", "soon": "One class, to see if they love it." },
   "recital-tickets": { "label": "Recital tickets", "icon": "ticket", "soon": "Seats for the big show." },
-  "meet-the-teachers": { "label": "Meet the teachers", "icon": "users", "soon": "A photo and a few words about each person." }
+  "meet-the-teachers": { "label": "Meet the teachers", "icon": "users", "soon": "A photo and a few words about each person." },
+  "what-it-costs": { "label": "Prices", "icon": "tag", "soon": "By class or by season, all in one place." },
+  "services": { "label": "Classes" }
  },
  "list": [
   {
@@ -53,6 +65,48 @@
   ],
   "photo": "sign"
  },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Classes",
+   "head": ["The classes"],
+   "parts": [
+    ["list", {}],
+    ["note", { "line": "Come try a class" }]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Sign up",
+   "head": ["Try a class"],
+   "parts": [
+    ["book", {}]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": ["20 years", "of dance"],
+   "parts": [
+    ["about", { "head": [] }]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": ["Find us"],
+   "parts": [
+    ["hours", {}],
+    ["faq", { "head": ["Your first class"] }]
+   ]
+  }
+ ],
+ "faq": [
+  ["How old do they have to be?", "Two. There are classes all the way through high school."],
+  ["Which class is right for my kid?", "Call us and we’ll help you pick."],
+  ["Is there a recital?", "Yes, so bring the grandparents."],
+  ["Where are you?", "249 North Ave, right next to the North Ave Diner."]
+ ],
  "notes": {
   "beats": [
    "20 years of dance: We celebrated at the 2025 recital.",

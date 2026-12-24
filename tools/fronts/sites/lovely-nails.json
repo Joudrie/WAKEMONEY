@@ -23,7 +23,7 @@
  },
  "colors": {
   "main": "#14235e",
-  "second": "#ffe45c"
+  "second": "#ffb3d6"
  },
  "piece": {
   "use": "lacquer",
@@ -62,7 +62,7 @@
    "A nail salon at 979 Main St, in the Greenwood part of Wakefield. We’re open seven days a week, and until 7 on weeknights.",
    "Get a manicure or a pedicure, or ask for gel, dip powder, acrylics, extensions or nail art. Men are welcome too."
   ],
-  "photo": "sign"
+  "photo": "card"
  },
  "notes": {
   "beats": [

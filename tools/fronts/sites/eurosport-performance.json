@@ -1,15 +1,13 @@
 {
  "kind": "garage",
  "style": "photo",
- "wants": {
-  "book": 1,
-  "moving": 1
- },
+ "wants": { "book": 1, "quote": 1, "moving": 1 },
  "name": "Eurosport Performance",
  "at": "414 Lowell St",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
+ "what": "European auto repair",
  "phone": "(339) 219-6393",
  "hours": {
   "mon": ["8:00-17:00"],
@@ -20,25 +18,32 @@
   "sun": []
  },
  "hoursNote": "Saturday: call first.",
- "colors": {
-  "main": "#f04a3c",
-  "second": "#ffd60a"
- },
+ "social": { "facebook": "https://www.facebook.com/EurosportPerfromance/" },
+ "colors": { "main": "#c4121d", "second": "#ffd60a" },
  "logo": { "file": "logo", "plate": 0 },
- "piece": {
-  "use": "shifter",
-  "hint": "Tap to shift"
- },
+ "piece": { "use": "shifter", "hint": "Tap to shift" },
  "home": {
-  "say": "European car repair and performance work on Lowell Street in Wakefield.",
-  "photo": "ferrari"
+  "say": "Porsche, Ferrari, Audi and BMW repair on Lowell Street in Wakefield. Oil changes and brakes on any make.",
+  "photo": "ferrari",
+  "parts": [
+   "do",
+   ["list", { "head": "What we do" }],
+   ["about", { "head": "From oil changes to track prep", "max": 2, "more": "More about us" }],
+   ["photos", { "head": "In the shop", "max": 6}],
+   ["hours", { "head": "Find the shop" }],
+   ["note", { "line": "Hear something you don’t like?" }]
+  ]
  },
  "first": "book",
  "second": "call",
  "do": ["quote", "warning-light-on", "photos", "is-my-car-ready", "reviews", "directions"],
  "actions": {
   "book": { "label": "Book a repair", "short": "Book" },
-  "warning-light-on": { "label": "Warning light on?", "icon": "triangle-alert", "soon": "They tell you the car and which light, before they drive in." },
+  "warning-light-on": {
+   "label": "Warning light on?",
+   "icon": "triangle-alert",
+   "soon": "They tell you the car and which light, before they drive in."
+  },
   "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
   "quote": { "label": "Get a quote" }
@@ -74,7 +79,7 @@
   }
  ],
  "photos": [
-  { "file": "ferrari", "alt": "A red Ferrari in the shop, with a black Porsche behind it" },
+  { "file": "ferrari", "alt": "A red Ferrari in the shop, with a black Porsche behind it", "focus": "38% 50%" },
   { "file": "gt3", "alt": "A dark blue Porsche 911 GT3 in the shop" },
   { "file": "turbo", "alt": "A silver Porsche 911 Turbo by the lift" },
   { "file": "audi", "alt": "A gray Audi with its hood up" },
@@ -83,6 +88,7 @@
   { "file": "yellow", "alt": "A yellow Porsche GT3 under the shop’s banner" },
   { "file": "bmw", "alt": "A BMW M steering wheel" }
  ],
+ "book": { "what": ["Oil change", "Brakes", "Warning light", "Performance work", "Something else"] },
  "about": {
   "text": [
    "Porsches, Ferraris, Audis and BMWs come through the shop at 414 Lowell St in Wakefield, and we do oil changes and brakes on any make.",
@@ -90,6 +96,36 @@
   ],
   "photo": "gt3"
  },
+ "pages": [
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": ["In the shop"],
+   "parts": [["photos", {}], ["note", { "line": "Hear something you don’t like?" }]]
+  },
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we do"],
+   "parts": [["list", {}], ["note", { "line": "Hear something you don’t like?" }]]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": ["What does it need?"],
+   "say": "Tell us the car and what it’s doing, and we’ll call you back.",
+   "parts": ["quote"]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": ["Bring it in"],
+   "say": "Pick a day and tell us what it needs.",
+   "parts": ["book", ["hours", { "head": ["Find the shop"] }]]
+  },
+  { "id": "about", "nav": "About", "head": ["From oil changes to track prep"], "parts": ["about"] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the shop"], "parts": ["hours"] }
+ ],
  "notes": {
   "beats": [
    "Upkeep: Oil changes, brakes and tune-ups.",

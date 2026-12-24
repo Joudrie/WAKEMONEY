@@ -13,12 +13,12 @@
  "phone": "(781) 245-5788",
  "hours": {
   "tue": ["8:00-17:00"],
-  "thu": ["8:00-17:00"]
+  "thu": ["8:00-17:00"],
+  "fri": "appt"
  },
- "hoursNote": "Friday: by appointment.",
  "colors": {
   "main": "#0b3a40",
-  "second": "#ffe07a"
+  "second": "#6fc3c6"
  },
  "logo": { "file": "logo", "plate": 1 },
  "piece": {
@@ -26,17 +26,37 @@
   "hint": "Say hi"
  },
  "home": {
-  "say": "Checkups, cleanings and dental care on Lowell Street in Wakefield."
+  "say": "Checkups, cleanings and dental care on Lowell Street in Wakefield.",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What we do"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About the office"], "max": 1 }
+   ],
+   [
+    "hours",
+    { "head": ["The office"] }
+   ],
+   [
+    "note",
+    { "line": "Tooth hurts? Call first", "act": "call" }
+   ]
+  ]
  },
  "first": "book",
  "second": "call",
  "do": ["call", "new-patient-forms", "insurance-we-take", "pay-a-bill", "meet-the-dentist", "directions"],
  "actions": {
   "book": { "label": "Book a visit", "short": "Book" },
-  "new-patient-forms": { "label": "New patient forms", "icon": "clipboard-list", "soon": "Filled out at home, not in the waiting room." },
+  "call": { "label": "Tooth hurts? Call", "short": "Call" },
+  "new-patient-forms": { "label": "New patients", "icon": "clipboard-list", "soon": "The forms, filled out at home and not in the waiting room." },
   "insurance-we-take": { "label": "Insurance we take", "icon": "shield-check", "soon": "A list, so nobody has to call and ask." },
   "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
-  "meet-the-dentist": { "label": "Meet the dentist", "icon": "users", "soon": "A photo and a few words about each person." }
+  "meet-the-dentist": { "label": "Meet the dentist", "icon": "users", "soon": "A photo and a few words about the dentist." }
  },
  "list": [
   {
@@ -55,8 +75,7 @@
   "text": [
    "Joy Dental Care is a dentist’s office at 384 Lowell St in Wakefield. We see patients Tuesday and Thursday, and Friday by appointment.",
    "New here, or been a while? Call us and we’ll find you a time."
-  ],
-  "photo": "logo"
+  ]
  },
  "notes": {
   "beats": [
