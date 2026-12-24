@@ -1,14 +1,9 @@
-// Runs every page: gives the sections their helpers (t), the page menu, today's hours, and starts the moving piece when the phone has a quiet moment.
-import { now, open, dayHours, text } from './client/when.js'; import { send } from './client/send.js';
-const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)], still = matchMedia('(prefers-reduced-motion: reduce)').matches, idle = f => window.requestIdleCallback ? requestIdleCallback(f, { timeout: 2500 }) : setTimeout(f, 400);
-const site = JSON.parse($('#site').textContent);
-let shown = 0; const toast = words => { let e = $('.toast'); if (!e) { e = document.createElement('div'); e.className = 'toast'; e.setAttribute('role', 'status'); document.body.append(e); } ($('dialog[open]') || document.body).append(e); e.textContent = words; requestAnimationFrame(() => e.classList.add('on')); clearTimeout(shown); shown = setTimeout(() => e.classList.remove('on'), 3400 + words.length * 30); };
-const dialog = html => { const d = document.createElement('dialog'); d.className = 'pop'; d.innerHTML = `<button type="button" class="x" aria-label="Close">×</button>${html}`; const from = document.activeElement; d.addEventListener('click', e => { if (e.target == d || e.target.closest('.x')) d.close(); }); d.addEventListener('close', () => { d.remove(); from?.focus?.({ preventScroll: true }); }); document.body.append(d); d.showModal(); return d; };
-const t = { $, $$, still, site, now, open: (s = site) => open(s), toast, dialog, send: o => send(o, t) };
-
+// Starts everything on a page: the live marks, the sections, the style's own script, and the moving piece once the phone has a quiet moment.
+import { t, $, $$, site } from './client/core.js';
+const idle = f => window.requestIdleCallback ? requestIdleCallback(f, { timeout: 2500 }) : setTimeout(f, 400);
 export default ({ every, look, parts, piece }) => {
-  const day = now(); document.documentElement.dataset.day = day.day; $$('.week [data-d]').forEach(e => e.classList.toggle('today', e.dataset.d.split(' ').includes(['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'][day.day])));
-  const more = $('.more'); if (more) { more.addEventListener('toggle', () => document.documentElement.classList.toggle('shut', more.open)); more.addEventListener('click', e => { if (e.target.closest('.sheet a')) more.open = false; }); addEventListener('keydown', e => { if (e.key == 'Escape' && more.open) { more.open = false; $('summary', more).focus(); } }); matchMedia('(min-width:900px)').addEventListener('change', () => { more.open = false; }); addEventListener('pagehide', () => { more.open = false; }); }
-  every?.(t); $$('[data-part]').forEach(async el => { const f = parts[el.dataset.part]; if (!f) return; const d = $('script.data', el); try { (await f()).default(el, d ? JSON.parse(d.textContent) : {}, t); } catch (e) { console.error(e); } }); look?.(t);
-  const boxes = $$('.piece'); if (piece && boxes.length) { const begin = () => idle(() => piece().then(([S, P]) => S.default(P.default, site, boxes, t)).catch(e => { console.warn(e); document.body.classList.add('flat'); })); const go = () => { if (document.prerendering) document.addEventListener('prerenderingchange', begin, { once: true }); else begin(); }; if (document.readyState == 'complete') go(); else addEventListener('load', go); }
+  every?.(t);
+  for (const [n, get] of Object.entries(parts)) { const L = $$(`.p-${n},[data-use=${n}]`); if (L.length) get().then(m => L.forEach(e => { try { const d = $('script.data', e) || e.nextElementSibling; m.default(e, d?.matches?.('script.data') ? JSON.parse(d.textContent) : {}, t); } catch (x) { console.error(n, x); } })); }
+  try { look?.(t); } catch (x) { console.error(x); }
+  const boxes = $$('.piece'); if (piece && boxes.length) { const begin = () => idle(() => piece().then(([S, P]) => S.default(P.default, site, boxes, t)).catch(e => { console.warn(e); document.body.classList.add('flat'); })), go = () => document.prerendering ? document.addEventListener('prerenderingchange', begin, { once: true }) : begin(); if (document.readyState == 'complete') go(); else addEventListener('load', go); }
 };

@@ -134,22 +134,22 @@ def sharpness(im):  # a score, and up to how many pixels (longest side) it still
     if len(S) > 1 and S[-1][1] >= .095: use *= (S[-2][0] / S[-1][0]) ** ((S[-1][1] - .095) / max(.001, S[-1][1] - S[-2][1]))
     return S[0][1], round(use), S[0][2]
 
-def writing(im):  # share of the picture that is lines of text on something flat, how clean it is around it, and which way the lines run
+def writing(im):  # how clean the page around the text is, how much text, how far down it goes, and strokes across / down: under 1 = the text lies on its side
     g = fit(im.convert('L'), 900); w, h = g.size; n = 36; nx, ny = w // n, h // n
-    if max(im.size) < 500 or not nx or not ny: return 0, 0
+    if max(im.size) < 500 or not nx or not ny: return 0, 0, 0, 1
     def grow(g, op):
         for o in ((1, 0), (2, 0), (4, 0), (0, 1), (0, 2), (0, 4)): g = op(g, ImageChops.offset(g, *o))
         return g
-    best = (0, 0)
+    best = (0, 0, 0, 1)
     for q in (g, ImageChops.invert(g)):
         paper = ImageChops.offset(grow(grow(q, ImageChops.lighter), ImageChops.darker), -7, -7)
         ink = ImageChops.subtract(paper, q).point(lambda v: 255 if v > 28 else 0)
         C, X, Y, R = [cells(x, nx, ny, n) for x in (ink, shift(ink, 1, 0), shift(ink, 0, 1), shift_blur(paper))]
-        text = mess = 0
-        for c, x, y, r in zip(C, X, Y, R):
-            if 8 < c < 100 and x + y > 18 and r < 5: text += 1
+        text = mess = across = down = 0; rows = set()
+        for i, (c, x, y, r) in enumerate(zip(C, X, Y, R)):
+            if 8 < c < 100 and x + y > 18 and r < 5: text += 1; across += x; down += y; rows.add(i // nx)
             elif r >= 5 or c >= 100: mess += 1
-        N = nx * ny; best = max(best, (text / (text + mess + .01 * N) if text / N > .06 else 0, text / N))
+        N = nx * ny; best = max(best, (text / (text + mess + .01 * N) if text / N > .06 else 0, text / N, len(rows) / ny, across / (down + 1)))
     return best
 def shift_blur(g): return ImageChops.difference(g, g.filter(ImageFilter.GaussianBlur(5)))
 
@@ -174,9 +174,7 @@ def crooked(L):  # degrees to straighten, only when upright things (door frames,
     else: return 0
     return a if abs(a) >= 1 else 0
 
-def sideways(im, L, paper):
-    (_, hr, hs), (_, vr, vs) = L
-    if paper: return vs > hs * 1.6
+def sideways(im):
     s = fit(im.convert('RGB'), 200); g = s.convert('L'); w, h = s.size; e = shift_blur(g); sat = s.convert('HSV').getchannel('S')
     def diff(a, b): return sum(k * (ImageStat.Stat(x.crop(p)).mean[0] - ImageStat.Stat(x.crop(q)).mean[0]) / d for x, p, q, k, d in
         ((g, a, b, 1, ImageStat.Stat(g).stddev[0] + 1), (e, b, a, .6, ImageStat.Stat(e).mean[0] + .5), (sat, b, a, .4, ImageStat.Stat(sat).stddev[0] + 1)))
@@ -230,12 +228,12 @@ def one_color(im):  # how much of it is the same color as the background
 
 def kind(im, info, crop):  # photo, shot (screenshot), paper, or art (a logo, a drawing)
     if im.mode == 'RGBA': return 'art'
-    f = flat(im); w, h = im.size; share, text = writing(im); W, H = info['size']; png = info['fmt'] == 'PNG'
+    f = flat(im); w, h = im.size; share, text, rows, strokes = writing(im); info['strokes'] = strokes; W, H = info['size']; png = info['fmt'] == 'PNG'
     if info['pdf']: return 'paper' if text > .05 else 'art'
     if not info['camera'] and not crop:
         if info['shot'] or (H / W > 1.9 or H / W > 1.7 and W in (640, 720, 750, 828, 1080, 1125, 1170, 1179, 1206, 1242, 1260, 1284, 1290, 1320, 1440)) and (f > .65 or f > .3 and (png or bar(im))): return 'shot'
     plain = 0 if info['camera'] else one_color(im); art = plain > .5 or not info['camera'] and f > .65 and sum(shift(im.convert('L'), 1, 0).histogram()[40:]) > .025 * w * h
-    if share > .38 and (text > .2 or not art): return 'paper'
+    if share > .38 and (text > .2 or rows > .74 or not art) or not art and share > .3 and text > .165: return 'paper'
     if art: return 'art'
     return 'shot' if png and not info['camera'] and not crop and W > H and W >= 1000 and f > .5 and text > .05 else 'photo'
 
@@ -265,7 +263,7 @@ def light(im, e, paper=0):  # one curve per color for the whole picture: exposur
     c = s.split(); g = s.convert('L'); q = lambda p: median(g, p); lo, mid, hi = q(.005), q(.5), median(ImageChops.lighter(ImageChops.lighter(c[0], c[1]), c[2]), .995); auto = not e.get('asis')
     gain = gam = 1; black = con = 0; wr = wb = 0; lift = 0
     if auto:
-        black = clamp((lo - .03) * .75, 0, .16)
+        black = clamp((lo - .03) * .7, 0, .12)
         top = (hi - black) / (1 - black); gain = clamp((.95 / max(top, .05)) ** .9, 1, 2.1) if top < .92 else 1
         m = clamp((mid - black) / (1 - black) * gain, .01, .99); want = clamp(.26 + m, .3, .42)  # a picture that's dark on purpose stays dark
         if m < want: gam = clamp(math.log(m + (want - m) * .65) / math.log(m), .7, 1)
@@ -313,7 +311,7 @@ def hide(im, p):  # gone for good: only about 6 squares of color are left, then 
 
 def flatten(im, c, wide=1):  # four corners of a sign -> a straight rectangle
     W, H = im.size; c = [(x * W / 100, y * H / 100) for x, y in c]; d = lambda a, b: math.dist(c[a], c[b])
-    w, h = (d(0, 1) + d(3, 2)) / 2 * wide, (d(0, 3) + d(1, 2)) / 2; k = min(1, 1800 / max(w, h)); w, h = round(w * k), round(h * k)
+    w, h = (d(0, 1) + d(3, 2)) / 2 * wide, (d(0, 3) + d(1, 2)) / 2; k = min(1, 1800 / max(w, h, 1)); w, h = round(w * k), round(h * k)
     if min(w, h) < 8: raise ValueError('those corners are too close together')
     A = []
     for (x, y), (u, v) in zip(((0, 0), (w, 0), (w, h), (0, h)), c): A += [[x, y, 1, 0, 0, 0, -u * x, -u * y, u], [0, 0, 0, x, y, 1, -v * x, -v * y, v]]
@@ -371,7 +369,7 @@ def cut(im, how=1):
     for a in range(w * h):
         if not part[a]:
             f = fill(a, a + 2, 1); holes.setdefault(f[5], []).append((a + 2, *f))
-    top = max((f[6] for f in inks.values()), default=0); dirt = {k for k, f in inks.items() if f[0] < 13 and f[6] < .4 * top}; real = [f for k, f in inks.items() if k not in dirt] or [(1, 0, 0, w, h)]
+    top = max((f[6] for f in inks.values()), default=0); dirt = {k for k, f in inks.items() if f[0] < 13 and f[6] < .4 * top or min(f[3] - f[1], f[4] - f[2]) < 3 and f[6] < .2 * top}; real = [f for k, f in inks.items() if k not in dirt] or [(1, 0, 0, w, h)]
     W, H = max(f[3] for f in real) - min(f[1] for f in real) + 1, max(f[4] for f in real) - min(f[2] for f in real) + 1; out = {1}; kept = 0
     for owner in sorted(inks, reverse=True):  # from the outside in. The hole in an O shows what's behind the logo. White letters on a red badge, or a white panel in a frame, belong to it
         n, x0, y0, x1, y1, _, _ = inks[owner]; L = holes.get(owner, []); first = -owner - 2; free = first < w or part[first - w] in out; small = max(x1 - x0, y1 - y0) < 60
@@ -420,9 +418,9 @@ def make(path, e, logo=0, key=''):
     im = fit(im, BIG); before = im; what = kind(im, info, c or e.get('corners')) if not logo else 'art'; rgb = im.convert('RGB')
     s, use, back = sharpness(rgb) if min(im.size) > 40 else (0, 0, 0); g = fit(rgb, 200).convert('L'); m = ImageStat.Stat(g).mean[0] / 2.55
     r = dict(size=size, kind=what, sharp=s, use=use, back=back, light=round(m), dark=median(g, .5) < .13 and median(g, .97) < .5, warn=[], info=info)
-    L = lines(rgb) if what in ('photo', 'paper') and max(im.size) > 300 else None
-    r['tilt'] = crooked(L) if L and what == 'photo' and not e.get('straighten') else 0
-    r['side'] = L and not info['marked'] and 'turn' not in e and sideways(rgb, L, what == 'paper')
+    L = lines(rgb) if what == 'photo' and max(im.size) > 300 else None
+    r['tilt'] = crooked(L) if L and not e.get('straighten') else 0
+    r['side'] = 'turn' not in e and (info['strokes'] < .95 if what == 'paper' else what == 'photo' and not info['marked'] and min(im.size) > 200 and sideways(rgb))
     r['finger'] = what == 'photo' and not c and finger(rgb)
     r['inside'] = inside(full) if what == 'shot' else None
     r['sig'] = list(rgb.convert('L').resize((24, 24), Image.BOX).tobytes())
@@ -452,7 +450,7 @@ def judge(r):
     if k == 'art': W.append('looks like a logo or a drawing, not a photo: try  logo')
     if math.sqrt(w * h) < 330: W.append('tiny: ask for the original')
     elif math.sqrt(w * h) < 740 and k == 'photo': W.append('small file: ask for the original')
-    if s is not None and s < .095 and k in ('photo', 'paper'): W.append('focus is on the background' if r['back'] else 'blurry' if s < .075 or r['good'] == 'don’t use' else 'a little soft')
+    if s is not None and s < .095 and k in ('photo', 'paper'): W.append('focus is on the background' if r['back'] else 'blurry' if r['good'] == 'don’t use' or s < .075 and r['good'] != 'big' else 'a little soft')
     if r['dark']:
         W.append('very dark' + (', grainy when made lighter' if r['light'] < 9 else ''))
         if r['light'] < 9 and r['good'] == 'big': r['good'] = 'small only'
@@ -632,11 +630,11 @@ def beside(a, b, path):
 def one(cmd, name, a):
     E = edits()
     with tempfile.TemporaryDirectory() as tmp:
-        key, path, name, old = find(plan(sources(tmp)[0], E), name); e, extra = words(a, old if cmd != 'look' or not a else {k: v for k, v in old.items() if k in ('turn', 'straighten')}); new = extra.get('also') or extra.get('as') or name
+        P = plan(sources(tmp)[0], E); key, path, name, old = find(P, name); e, extra = words(a, old if cmd != 'look' or not a else {k: v for k, v in old.items() if k in ('turn', 'straighten')}); new = extra.get('also') or extra.get('as') or name
         if cmd == 'look':
             im, _, r = make(path, e, 0, key); judge(r); beside(grid(whole(path, e)[0], e), im, 'shots/photo.jpg')
             r['name'] = name; table([r]); return print('The whole picture with percents, and how it comes out: shots/photo.jpg. Nothing was changed.')
-        if new != name and (new in E or any(n == new for _, _, n, _ in plan(sources(tmp + '/')[0] if 0 else sources(tempfile.mkdtemp(dir=tmp))[0], E))): sys.exit(f'There already is a picture called {new}')
+        if new != name and (new in E or any(p[2] == new for p in P)): sys.exit(f'There already is a picture called {new}')
         e['from'] = key
         if 'also' in extra: e['also'] = 1
         im, _, r = make(path, e, 0, key); judge(r); os.makedirs(OUT, exist_ok=True); save(im, f'{OUT}/{new}.webp', 90 if r['kind'] in ('art', 'shot') else Q)
@@ -644,7 +642,7 @@ def one(cmd, name, a):
             E.pop(name, None)
             if os.path.exists(f'{OUT}/{name}.webp'): os.remove(f'{OUT}/{name}.webp')
         E[new] = e; keep(E); beside(grid(whole(path, e)[0], e), im, 'shots/photo.jpg'); r['name'] = new; table([r])
-        say = lambda k: k if e[k] == 1 and k in ('bw', 'asis', 'cut', 'whole') else f'{k} {json.dumps(e[k])}'
+        num = lambda v: ','.join(f'{x:g}' for x in v) if isinstance(v, list) else str(v); say = lambda k: k if e[k] == 1 and k in ('bw', 'asis', 'cut', 'whole') else f'{k} ' + (' + '.join(map(num, e[k])) if k in ('blur', 'corners') else num(e[k]))
         print(f'{OUT}/{new}.webp is {im.width}x{im.height}. Kept for next time: ' + (', '.join(say(k) for k in KEYS if k in e) or 'nothing') + '. LOOK at shots/photo.jpg')
 
 def keep(E):
@@ -652,8 +650,6 @@ def keep(E):
     os.replace(EDITS + '.tmp', EDITS)
 
 def logo(path, name, e):  # twice the size it's shown at: at most 400 x 200 on the page
-    if not e.get('corners'):
-        im, info = whole(path, e); c = fit(im.convert('RGB'), 120)
     im, before, r = make(path, e, 1); own = max(im.size); k = min(1, 800 / im.width, 400 / im.height)
     if k < 1: im = fit(im, own * k)
     os.makedirs(OUT, exist_ok=True); save(im, f'{OUT}/{name}.webp', 92); sharp = r['use'] if r['sharp'] is not None else max(r['size']); part = own / max(before.size); real = min(max(r['size']), sharp) * part

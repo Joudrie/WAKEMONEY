@@ -1,7 +1,3 @@
-.p-piece .one{height:min(60svh,560px)}
-.beats{position:relative}
-.beats>.piece{position:sticky;top:0;height:46svh;min-height:0;background:var(--bg);z-index:1}
-.beat{min-height:40svh;padding:24px 0}
-.beat .hd{font-size:var(--h2)}
-.beat p{margin:12px 0 20px;max-width:28em}
-@media (min-width:900px){.beats{display:grid;grid-template-columns:1fr 1fr;gap:5vw}.beats>.piece{height:100svh;order:2}.beat{min-height:80svh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}}
+/* the piece in a section of its own */
+.beats{position:relative}.beats>.piece{position:sticky;top:0;height:46svh;min-height:0;background:var(--bg);z-index:1}.beat{min-height:40svh;padding:24px 0}.beat h3{font-size:var(--h2)}.beat p{margin:12px 0 20px;max-width:28em}
+@media(min-width:900px){.beats{display:grid;grid-template-columns:1fr 1fr;gap:5vw}.beats>.piece{height:100svh;order:2}.beat{min-height:80svh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}}

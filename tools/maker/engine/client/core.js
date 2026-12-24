@@ -1,0 +1,29 @@
+// Runs on every page: the phone menu, the bar at the bottom, and t: what the sections and the styles share. The live marks (open now, today, notice) are in every.js.
+export const $ = (q, e = document) => e.querySelector(q), $$ = (q, e = document) => [...e.querySelectorAll(q)];
+export const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+export const site = JSON.parse($('#site')?.textContent || '{}');
+export const DAYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'], LONG = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+export const now = () => { const f = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: site.zone || 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date()).map(p => [p.type, p.value])); return new Date(+f.year, f.month - 1, +f.day, f.hour % 24, +f.minute); };
+export const mins = t => { const [h, m] = t.split(':'); return h * 60 + +m; };
+export const clock = (m, full) => { m = (m + 1440) % 1440; const h = Math.floor(m / 60), q = m % 60; return m == 720 && !full ? 'noon' : `${h % 12 || 12}${q ? ':' + String(q).padStart(2, '0') : ''}${full ? h < 12 ? ' am' : ' pm' : ''}`; };
+export const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+export const hoursOn = d => { const k = iso(d), h = (site.holidays || []).find(x => x.on <= k && k <= (x.until || x.on)); return h?.hours ? h.hours : site.hours?.[DAYS[d.getDay()]]; };
+export const plus = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+// { on, until, next }: open right now, until when, or when it opens next. null = hours unknown
+export const open = (at = now()) => {
+  if (!site.hours) return null; const m = at.getHours() * 60 + at.getMinutes(), span = d => (hoursOn(d) || []).map(s => s.split('-').map(mins)).map(([a, b]) => [a, b <= a ? b + 1440 : b]);
+  for (const [a, b] of span(plus(at, -1))) if (b > 1440 && m < b - 1440) return { on: true, until: clock(b, 1) };
+  for (const [a, b] of span(at)) if (m >= a && m < b) return { on: true, until: clock(b, 1), soon: b - m <= 45 };
+  for (let i = 0; i < 8; i++) for (const [a] of span(plus(at, i))) if (i || a > m) return { on: false, next: clock(a, 1), day: i == 0 ? 'today' : i == 1 ? 'tomorrow' : LONG[plus(at, i).getDay()], today: !i };
+  return { on: false };
+};
+export const toast = s => { let e = $('.toast'); if (!e) { e = document.createElement('div'); e.className = 'toast'; e.setAttribute('role', 'status'); document.body.append(e); } e.textContent = s; e.classList.add('on'); clearTimeout(e.t); e.t = setTimeout(() => e.classList.remove('on'), 3600); };
+export const dialog = (html, cls = '') => { const d = document.createElement('dialog'); d.className = 'pop ' + cls; d.innerHTML = html + '<button class="shut" type="button" aria-label="Close"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>'; document.body.append(d); d.addEventListener('click', e => { if (e.target == d || e.target.closest('.shut')) d.close(); }); d.addEventListener('close', () => d.remove()); d.showModal(); return d; };
+import { send as post } from './send.js';
+export const send = o => post(o, t);
+export const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+export const t = { $, $$, still, now, open, toast, dialog, send, site, clock, mins, iso, hoursOn, plus, DAYS, LONG, esc };
+
+{ const b = $('.burger'), m = $('#pages'); if (b && m) { const set = v => { b.setAttribute('aria-expanded', v); m.classList.toggle('open', v); document.documentElement.classList.toggle('menu-open', v); }; b.onclick = () => set(b.getAttribute('aria-expanded') != 'true'); addEventListener('keydown', e => { if (e.key == 'Escape' && m.classList.contains('open')) { set(false); b.focus(); } }); m.addEventListener('click', e => e.target.closest('a') && set(false)); matchMedia('(min-width: 900px)').addEventListener('change', () => set(false)); } }
+// the bar at the bottom of a phone shows once the first screen's own buttons are gone
+{ const k = $('.dock'), h = $('.hero .acts') || $('.top'); if (k && h) new IntersectionObserver(([e]) => { const on = !e.isIntersecting; k.classList.toggle('on', on); k.inert = !on; }).observe(h); }

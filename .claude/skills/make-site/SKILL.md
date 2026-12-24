@@ -34,6 +34,7 @@ Put the answers in `answers.txt` word for word, all of it. Put every picture in 
 node engine/read.mjs          # writes a first site.json, and says what it couldn't place
 python3 engine/photo.py       # fixes the pictures. Then look at shots/photos.jpg
 ```
+Look at `shots/photos.jpg` yourself: turned the right way, nobody's face or plate that shouldn't be there. `python3 engine/photo.py look <name>` shows one big, `set <name> turn left` (or `crop`, `blur`, `bright`) fixes it. A picture of a menu or price list: read it line by line into `list`.
 
 ## 2. Write site.json
 Read `engine/SITE.md` (every field), and the part of `engine/kinds.mjs` for this kind of business: what customers want first, which sections, what the law wants shown, what not to say.
