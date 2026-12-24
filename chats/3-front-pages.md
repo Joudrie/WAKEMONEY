@@ -1,6 +1,8 @@
 # Chat 3: front pages for the best places in the other towns
 **Your folders:** `tools/fronts/`, `tools/shop/`, `.claude/skills/front-page/`, `work/fronts/`, `work/3-*`
 
+**Read `chats/orders.md` first.** Sean changed what a front page is: a real, practical home page, with a small moving piece as the extra on top.
+
 **The goal:** "I already made your front page" works in every town, not only Wakefield.
 
 80 exist, all made for Wakefield. The 27 below are green, open as far as we could check, and have none.
@@ -11,7 +13,8 @@ Clone the public repo `joudrie/joudrie.github.io` next to this one, then `bash t
 ## Then, for each place
 1. **Facts and pictures** with FACTS.md. If it turns out closed, or it has a good website now, skip it and write that in `work/fronts/skipped.md`.
 2. **The page** with BUILD.md. Each builder agent gets its own workshop and two or three places. Set `town`.
-   - One of a kind. Its own moving piece that could only be this business. Never an idea that's been used.
+   - A proper website home page first: top bar, what they do, the main buttons, menu or services, photos, hours, how to find them.
+   - The moving piece is a small extra. Reuse one we have when it fits.
    - Their own logo, sign, photos and prices whenever they're online. No faces, no kids, no readable plates, nothing from reviewers.
    - The buttons that kind of owner asks about first. They don't have to work.
    - The phone matters most.
