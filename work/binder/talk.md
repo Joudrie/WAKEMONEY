@@ -8,8 +8,8 @@ Half a page to practice with. One or two lines on each page, then quiet. Let the
 | **Pick a style** | Same shop, five looks. Imagine your logo there. Which one feels like your place? |
 | **Pick your colors** | Which one's closest to your sign? If it's none of them, I'll match yours. |
 | **Mix them** | Any of these in any of those. We're carpenters, not a cookie cutter. If what you want isn't in here, tell me. |
-| **Your kind of place** | This is what I'd do for a place like yours. What do people call and ask you the most? |
-| **Other things** | These are extras. I'd only do the ones you'd really use. |
+| **Your kind of place** | This is what I'd do for a place like yours. What do people call and ask you the most? *(A place that does pickup?)* Ordering's included. The order comes to your phone as a text, or it opens your Toast or Square page if you have one. |
+| **Other things** | These are extras. I'd only do the ones you'd really use. *(They want people to pay online?)* I set that up on Square for $75. Square keeps its own fee from each order. |
 | **How it goes** | I ask you a few questions and you see a rough one. We look it over twice, and then it's live. Most are done in a few days. |
 | **It's yours** | The address is in your name, and once it's paid for, the whole website is yours. |
 | **Let's build yours** | Here, you take the marker. What goes at the top, your name or a picture? |

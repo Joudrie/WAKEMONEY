@@ -33,3 +33,5 @@ input{font:800 32px Mona,sans-serif;border:0;border-bottom:4px solid #141414;bor
 .m .build{position:relative}.m .line{position:absolute;left:0;width:200px;top:446px;margin:0!important}.m .line+.line{top:500px}.m .line input{font-size:24px}
 .m .cover .fan{gap:12px;margin-top:24px}.m .cover .fan .ph{height:calc(var(--h)*.27)}.m .cover .foot .big{font-size:44px}.m .cover .foot .num{font-size:47px}
 .m .cap p{font-size:15px}.m .trio .ph{height:calc(var(--h)*.34)}.m .small{font-size:15px;margin-top:8px}.m .line b{font-size:19px}.m .line+.line{top:522px}
+.m .trio .ph{height:calc(var(--h)*.29)}.m .more{gap:10px 14px}.m .more p{font-size:15px}.m .more .small{margin:0}.m .cap p{font-size:14px;line-height:1.1}.m [data-kind="0"] .kind>.ph,.m [data-kind="0"] .kind .side{height:calc(var(--h)*.46)}
+[data-kind="0"] .side .crop{height:126px!important}.m [data-kind="0"] .kind .side .crop{height:calc(var(--h)*.23 - 66px)!important}
