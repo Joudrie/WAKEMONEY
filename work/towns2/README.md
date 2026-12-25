@@ -12,13 +12,13 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Burlington | 4,026 | 39 | 0 | 0 | 0 |
 | Andover | 3,061 | 38 | 0 | 0 | 0 |
 | North Andover | 2,848 | 60 | 0 | 0 | 0 |
-| Methuen | 2,873 | 58 | 0 | 0 | 0 |
+| Methuen | 2,873 | 58 | 39 | 15 | 0 |
 | Dracut | 1,600 | 42 | 0 | 0 | 0 |
 | Billerica | 2,658 | 56 | 0 | 0 | 0 |
 | Waltham | 6,627 | 78 | 0 | 0 | 0 |
 | Lexington | 3,063 | 36 | 0 | 0 | 0 |
 | Tewksbury | 2,003 | 47 | 0 | 0 | 0 |
-| **All** | **30,366** | **467** | **0** | **0** | **0** |
+| **All** | **30,366** | **467** | **39** | **15** | **0** |
 
 ## The five best in each town
 
@@ -32,7 +32,7 @@ Best first, only from the ones we looked up.
 
 **North Andover:** not looked up yet
 
-**Methuen:** not looked up yet
+**Methuen:** Law Office of Rachel L. Judkins, (978) 687-9154; Precise Physical Therapy, (978) 455-4254; A Plus Two Autobody Inc, (978) 794-2040; E&W Auto Body, (978) 423-9147; Carmen R Corsaro Law Offices, (978) 683-8418
 
 **Dracut:** not looked up yet
 
