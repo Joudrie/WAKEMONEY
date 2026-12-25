@@ -1,0 +1,16 @@
+// Somebody calling for Sean: every script has their own name, says who they work with, and never says they live in Wakefield.
+const fs=require('fs'),http=require('http'),path=require('path'),{chromium}=require('playwright'),W='@R@';
+const J=f=>JSON.parse(fs.readFileSync(W+'/private/'+f)),S=J('script.json'),all=J('all.json'),batch=J('batch.json'),pr=J('prices.json').types,M=require(W+'/private/app/maker.js')(S);
+let n=0,bad=0;const no=(x,t)=>{n++;if(bad++<14)console.log('BAD',x,JSON.stringify(t).slice(0,260))},WRONG=/(I'm|I’m|I live|resident|I am)[^.]{0,30}Wakefield|I build websites|I design websites|undefined|\[object|I'm just starting|I’m just starting|I (actually )?(built|made)|my work|my website/;
+for(const a of all.slice(0,700)){const b=a.b!=null?{...a,...batch[a.b],q:a.q,i:a.i}:a;for(const how in M.HOW)for(const v of[0,1,2]){const o={type:b.i,how,tone:'nice',site:b.q,offer:0,v,me:'Dana Example',num:'781-555-0100'},t=M.write(b,o,pr).join('\n');n++;if(WRONG.test(t)||!/Dana/.test(t)||how!='email'&&!/work with Sean Joudrie/.test(t))no(b.n+' '+how+v,t)}for(const[q,x]of M.answers(b,{type:b.i,offer:0,site:b.q,me:'Dana Example'},pr)){n++;if(WRONG.test(x))no('answer '+q,x)}}
+const s=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]);if(p.endsWith('/'))p+='index.html';const f=path.join(W,'docs',p);if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':{html:'text/html',json:'application/json',js:'text/javascript',css:'text/css'}[f.split('.').pop()]||'application/octet-stream'});r.end(fs.readFileSync(f))}).listen(0,async()=>{
+ const U=`http://localhost:${s.address().port}/`,b=await chromium.launch(),docs=JSON.parse(fs.readFileSync(W+'/docs/data.json')).docs;
+ for(const me of['','Dana Example','Sean Joudrie']){const p=await b.newPage({viewport:{width:390,height:844}});p.on('pageerror',e=>no('page error',e.message));await p.addInitScript(m=>{if(m)localStorage.setItem('wm-me',m)},me);await p.goto(U);await p.waitForSelector('#tabs button');
+  const at=async(g,v)=>{await p.evaluate(([g,v])=>history.replaceState({g,v},''),[g,v]);await p.reload();await p.waitForTimeout(400);return p.evaluate(()=>{document.querySelectorAll('details').forEach(x=>x.open=true);return document.body.innerText})};
+  const t=await at('scripts','doc'+docs.findIndex(d=>d.f=='0-book-it.md'));n++;
+  if(me==''&&(!/I'm \[your.name\], I work with Sean Joudrie/.test(t)||/I'm Sean Joudrie/.test(t)))no('book it, no name yet',t.slice(900,1500));
+  if(me=='Dana Example'&&!/I'm Dana Example, I work with Sean Joudrie\. I saw you guys/.test(t))no('book it, Dana',t.slice(900,1500));
+  if(me=='Sean Joudrie'&&(/I'm Sean Joudrie, I work with/.test(t)||!/I'm Sean Joudrie\. I saw you guys/.test(t)))no('book it, Sean',t.slice(900,1500));
+  const k=await at('leads','');n++;if(me=='Dana Example'&&(!/Dana Example, I work with Sean Joudrie/.test(k)||WRONG.test(k)))no('cards, Dana',(k.match(WRONG)||[k.slice(300,900)])[0]);if(me!='Dana Example'&&/I work with Sean/.test(k))no('cards, Sean',k.slice(300,900));
+  const f=await p.evaluate(()=>document.documentElement.scrollWidth);n++;if(f>390)no('too wide '+me,f);await p.close()}
+ console.log(n,'checked, bad',bad);await b.close();s.close()});

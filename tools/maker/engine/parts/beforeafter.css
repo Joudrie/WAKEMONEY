@@ -1,0 +1,16 @@
+/* Before and after: the line sits at --at. The shape is the photo's own, never cut: as wide as there's room for, never higher than the screen, in the middle */
+.bas{display:grid;gap:28px}
+.ba.ba{box-sizing:border-box;width:min(100%,86svh*var(--r,1.33));margin-inline:auto}
+.ba-box{--at:50%;position:relative;overflow:hidden;aspect-ratio:var(--r,4/3);border-radius:var(--rad);background:var(--tint);touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.ba-box img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ba-before{clip-path:inset(0 calc(100% - var(--at)) 0 0)}
+.ba-box input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--at);width:4px;margin-left:-2px;background:#fff;pointer-events:none}
+.ba-line::after{content:"";position:absolute;top:50%;left:50%;width:52px;height:52px;translate:-50% -50%;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m8 7-5 5 5 5M16 7l5 5-5 5'/%3E%3C/svg%3E") center/26px no-repeat}
+.ba-box input:focus-visible~.ba-line::after{outline:3px solid #111;box-shadow:0 0 0 6px #fff}
+.ba-tag{position:absolute;left:0;top:0;background:#fff;color:#111;padding:8px 14px;font-weight:600;z-index:1;pointer-events:none;transition:opacity .2s}
+.ba-tag.b{left:auto;right:0}
+.no-before .ba-tag:not(.b),.no-after .ba-tag.b{opacity:0}
+.ba figcaption{padding-top:10px}
+@media (min-width:900px){.bas:not(.n1){grid-template-columns:1fr 1fr;align-items:start}}
+@media (scripting:none){.ba-box{aspect-ratio:auto;max-height:none;display:grid;gap:4px}.ba-box img{position:static;height:auto;clip-path:none}.ba-before{order:-1}.ba-line,.ba-tag,.ba-box input{display:none}}

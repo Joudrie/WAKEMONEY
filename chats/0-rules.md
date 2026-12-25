@@ -6,7 +6,7 @@ Sean runs everything from one chat, the command chat (`session_01YHagmNVZX1JWoGa
 Message the command chat (`send_message`) only when a big piece is done, when you're finished, or when you're stuck on something only Sean can decide. Three lines at most.
 
 ## Start
-1. `git fetch origin claude/keen-mayer-lpr33q && git checkout -B <your own branch> origin/claude/keen-mayer-lpr33q`. `main` is empty, so don't start there.
+1. `git fetch origin claude/keen-mayer-lpr33q && git checkout -B <your own branch> origin/claude/keen-mayer-lpr33q`. `main` is a copy of it, so either works.
 2. Read the memories for this repo, then `README.md`, then your own plan.
 3. `node tools/site.mjs open` puts the working files in `private/`.
 

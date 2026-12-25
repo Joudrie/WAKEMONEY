@@ -1,0 +1,2 @@
+<script>/* Hands the marks made on the new site back to the old one. Goes right before the module script in the old index.html. */
+try{var L=JSON.parse(localStorage.getItem('wm-log')||'[]'),gone={},C={};L.forEach(function(e){if(e[1]=='u')gone[e[2]]=1});L.filter(function(e){return e[1]!='u'&&!gone[e[0]]}).sort(function(a,b){return a[0]<b[0]?-1:1}).forEach(function(e){C[e[2]]=/^(met|deal|half|build|live|paid|due)$/.test(e[1])?'yes':e[1]});if(L.length)localStorage.setItem('wm-calls',JSON.stringify(C))}catch(e){}</script>

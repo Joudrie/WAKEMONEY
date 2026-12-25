@@ -1,0 +1,82 @@
+// Shared by the parts while the site is built: prices, the list cleaned up, and what the scripts need to know.
+import { DAY, NAME, dayHours, WHEN, come, text } from '../client/when.js';
+// A price as the owner wrote it → a list of prices. A bare number gets a dollar sign
+export const prices = p => (Array.isArray(p) ? p : p == null || p === '' ? [] : [p]).map(x => typeof x == 'number' ? '$' + (x % 1 ? x.toFixed(2) : x) : String(x));
+// '$1,250.50' → 1250.5, anything that isn’t one plain number → null
+export const plain = p => { const m = /^\s*\$?\s*(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?\s*$/.exec(p); return m ? +(m[1].replace(/,/g, '') + (m[2] || '')) : null; };
+// The list with every shortcut filled in. An item can be just a name. only = names of groups, or { Pizza: 6, Subs: ['Italian', 'Meatball'] }. max = how many of each group, but one more is never left out. Without only it stops after the groups that make about two times max
+export const groups = (site, { only, max } = {}) => {
+  const by = only && !Array.isArray(only) ? only : null, names = by ? Object.keys(by) : only, L = (site.list || []).map(g => ({ ...g, name: g.name || '', cols: g.cols?.length ? g.cols : null, items: (g.items || []).map(x => typeof x == 'string' ? { name: x } : x).filter(x => x?.name).map(x => ({ ...withOnly(x), p: prices(x.price) })) }));
+  if (names) for (const n of names) if (!L.some(g => g.name == n)) throw Error(`list: there is no group called “${n}”. There is: ${L.map(g => g.name).join(', ')}.`);
+  const some = g => { const w = by?.[g.name], n = +w || max || 1e9; return !Array.isArray(w) ? g.items.length < n + 2 ? g.items : g.items.slice(0, n) : w.map(n => { const x = g.items.find(x => x.name == n); if (!x) throw Error(`list: there is no “${n}” in ${g.name}. There is: ${g.items.map(x => x.name).join(', ')}.`); return x; }); };
+  const R = L.filter(g => (!names || names.includes(g.name)) && (g.items.length || g.note)).map(g => { const items = some(g); return { ...g, items, cut: g.items.length - items.length }; }).filter(g => g.items.length || (!max && g.note)); if (names || !max) return R;
+  let n = 0; return R.filter((g, i) => { const k = Math.min(g.items.length, max), fits = !i || n + k <= max * 2; n = fits ? n + k : 1e9; return fits; });
+};
+// One headline: a section that would say the page's title again has none. prep: once, or once(site, o, h) inside a prep
+const said = s => [].concat(s || []).join(' ').replace(/\s+/g, ' ').trim().toLowerCase();
+export const title = h => { const id = h.here?.() ?? 'home', p = id != 'home' && h.pages?.find(p => p.id == id); return p ? said(p.head || p.nav || p.id) : ''; };
+export const once = (site, o, h) => { if (said(o.head) && said(o.head) == title(h)) o.head = ''; return site; };
+export const sameHead = (o, h, name) => !!said(name) && said(name) == (said(o.head) || title(h));
+// Languages they speak, site.speaks: [{ say, lang }]. The owner's own sentence, with its language on it, so a phone reads it out right. The build puts it under the first screen, on contact and at the bottom of every page
+export const speaks = (site, h) => [].concat(site.speaks || []).filter(x => x?.say).map(x => `<p class="speaks" lang="${h.esc(x.lang || 'en')}"${guess(x, x.say, h)}>${h.esc(x.say)}</p>`).join('');
+// Something to tell whoever builds the site, once
+const told = new Set(); export const tell = s => { if (!told.has(s)) { told.add(s); console.log('Look at: ' + s); } };
+export const slug = s => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'x';
+export const guess = (x, words, h) => x?.guess ? ` data-guess="${h.esc(words)}"` : '';
+export const sr = s => `<span class="sr">${s}</span>`;
+export const and = (L, w = 'and') => L.length < 2 ? L.join('') : `${L.slice(0, -1).join(', ')} ${w} ${L.at(-1)}`;
+// The size a picture really is, read from the finished <img>
+export const size = img => { const g = k => +(new RegExp(`\\s${k}="(\\d+)"`).exec(img) || [])[1] || 0; return [g('width') || 4, g('height') || 3]; };
+// What the scripts need to reach the shop, and to know when it’s open
+export const reach = site => ({ name: site.name, call: site.phone || '', text: site.text || '', email: site.email || '' });
+export const clock = site => ({ hours: site.hours || {}, holidays: site.holidays || [] });
+// A link to the page that has all of it, for a short version on another page. '' when there isn't one
+export const whole = (h, id, label) => { const u = h.href(id); return u && u[0] != '#' && !/^(https?|tel|sms|mailto):/.test(u) ? `<p class="more">${h.act(id, { cls: 'btn', label })}</p>` : ''; };
+// The spot of every group on the page with the whole list, and a link to one of them. '' when no group has that name
+export const spots = L => { const n = {}; return L.map(g => { const s = 'l-' + (g.name.toLowerCase().replace(/\W+/g, '-') || 'x'); n[s] = (n[s] || 0) + 1; return n[s] > 1 ? `${s}-${n[s]}` : s; }); };
+export const spot = (site, h, name) => { const L = groups(site), i = L.findIndex(g => g.name && g.name == name), u = h.href(h.kind?.list || 'services'); return i < 0 || !u ? '' : u.split('#')[0] + '#' + spots(L)[i]; };
+// Lines that each go somewhere, with an arrow: [{ name, say, to }]. to = a group of the list, a page, a button of the site, or 'page#spot'. A page that has the list, and a group with this name: straight to that group
+export const lines = (site, h, L) => {
+  const list = (h.href(h.kind?.list || 'services') || '').split('#')[0], find = x => { const [p, s] = String(x.to).split('#'), u = s ? h.page(p) && `${h.page(p).split('#')[0]}#${s}` : spot(site, h, x.to) || h.page(p) || h.href(p); if (!u) throw Error(`“${x.to}” isn’t a group of the list, a page or a button.`); return !s && u.split('#')[0] == list && spot(site, h, x.name) || u; };
+  return `<ul class="goes">${L.map(x => { const u = x.to && find(x), T = u ? 'a' : 'div'; return `<li><${T}${u ? ` href="${h.esc(u)}"` : ''}><span class="g-t">${h.esc(x.name)}</span>${x.say ? `<span class="g-s">${h.esc(x.say)}</span>` : ''}${u ? h.icon('arrow-right') : ''}</${T}></li>`; }).join('')}</ul>`;
+};
+// The week, days with the same hours together, days nobody told us about too: [{ days, name, spans, appt }]. spans: null = we don't know, appt = by appointment
+export const week = site => { const R = []; for (const i of [1, 2, 3, 4, 5, 6, 0]) { const { spans, appt } = dayHours({ hours: site.hours }, `2026-02-0${i + 1}`), c = comes(site, DAY[i]), k = JSON.stringify([spans, appt, c]), l = R.at(-1); if (l && l.k == k) l.D.push(i); else R.push({ k, spans, appt, come: c, D: [i] }); } return R.map(r => ({ days: r.D.map(i => DAY[i]), name: r.D.length == 7 ? 'Every day' : r.D.length == 1 ? NAME[r.D[0]] : `${NAME[r.D[0]]} ${r.D.length == 2 ? 'and' : 'to'} ${NAME[r.D.at(-1)]}`, spans: r.spans, appt: r.appt, come: r.come })); };
+// When people can come that day, in words: 'drop off 8 to 9:30', '' when there's nothing special
+export const comes = (site, day) => { const C = come({ hours: site.hours, come: site.come }, `2026-02-0${DAY.indexOf(day) + 1}`), L = site.come?.label; return C?.length ? `${L[0].toLowerCase() + L.slice(1)} ${text(C).replace(/^Noon/, 'noon')}` : ''; };
+// What to say where the hours would be, for a place that only gave a note: 'By appointment', or the note when it’s short. '' when there are hours, or nothing to say
+export const noHours = site => { const n = String(site.hoursNote || '').trim(); return !n || DAY.some(d => site.hours?.[d]) ? '' : /appointment/i.test(n) ? 'By appointment' : n.length < 27 ? n.replace(/\.$/, '') : ''; };
+// Our own sentences for an owner who works alone (site.voice: 'I'): we → I, us → me, our → my
+const ME = { We: 'I', we: 'I', Our: 'My', our: 'my', Us: 'Me', us: 'me' };
+export const me = (site, s) => site?.voice != 'I' ? s : s.replace(/\b[Ww]e’re\b/g, 'I’m').replace(/\b(We|we|Our|our|Us|us)\b/g, w => ME[w]);
+// A price away from its list has to say what it's for: 'Cheese pizza, small'. x = an item, g = its group
+const ONE = { pizzas: 'pizza', calzones: 'calzone', subs: 'sub', sandwiches: 'sandwich', salads: 'salad', wraps: 'wrap', burgers: 'burger', soups: 'soup', bowls: 'bowl', platters: 'platter', plates: 'plate' };
+export const fullName = (g, x) => { const size = Array.isArray(x.price) && x.price.length > 1 && g.cols?.[0], k = slug(g.name), one = ONE[k] || (Object.values(ONE).includes(k) ? k : ''); return !size ? x.name : `${x.name}${one && !slug(x.name).split('-').some(w => w == one || ONE[w] == one) ? ` ${one}` : ''}, ${size.toLowerCase()}`; };
+// The same site for a first screen that shows a few prices by themselves: every price is one price, and its name says the size
+// 'from $45' is only true with its note: 'Mowing, that’s a small yard'. sizes = 1 for a style that shows every size itself (clean)
+export const fromNote = (x, price = x?.price) => /^\s*(from|starting|about|up from)\b/i.test([].concat(price ?? '')[0]) && x?.note ? String(x.note).split(/[.!?](?:\s|$)/)[0].replace(/^(That|It|This|A|An|The|For|Up|Most|Small|If|When|Depends|Per|With)(?=[\s’])/, w => w.toLowerCase()) : '';
+export const onePrice = (site, sizes) => !site.list ? site : { ...site, list: site.list.map(g => ({ ...g, items: g.items.map(x => { const n = typeof x == 'object' && fromNote(x); return n ? { ...x, name: `${x.name}, ${n}` } : !sizes && Array.isArray(x.price) && x.price.length > 1 ? { ...x, name: fullName(g, x), price: x.price.find(p => p !== '' && p != null) } : x; }) })) };
+// Things they only do in some places, or for some people: only: 'North Reading only' on an item of the list or on a choice of a form. [[name, only]]
+export const onlys = site => { const R = new Map(); for (const x of [...(site.list || []).flatMap(g => g.items || []), ...[site.quote?.what, site.book?.what].flatMap(w => [].concat(w || []))]) if (x?.name && x.only) R.set(x.name, x.only); return [...R]; };
+export const onlyOf = (site, w) => w?.only || onlys(site).find(([n]) => n == (Array.isArray(w) ? w[0] : w?.name || w))?.[1] || '';
+export const withOnly = x => x?.only ? { ...x, note: [String(x.note || '').replace(/\.$/, ''), x.only].filter(Boolean).join('. ') } : x;
+// What a section, a row or a button only says some of the time. from, until = dates ('12-01' = every year), when = 'open' or 'before 10:00', else = what a line says the rest of the time, for = what it's about, for the form it goes to. Goes on the tag, parts/every.mjs and client/every.js do the rest
+export const marks = (h, x) => {
+  if (!x || typeof x != 'object' || Array.isArray(x)) return ''; const bad = s => { throw Object.assign(Error(s), { known: 1 }); }, D = /^(\d{4}-)?\d\d-\d\d$/; for (const k of ['from', 'until']) if (x[k] && !D.test(x[k])) bad(`${k}: “${x[k]}” has to look like 2026-12-01, or 12-01 for every year.`); if (x.when && !WHEN.test(x.when)) bad(`when: “${x.when}” has to be "open" or like "before 10:00".`);
+  return `${x.from || x.until ? ` data-timed="${x.from || ''}|${x.until || ''}" hidden` : ''}${x.when ? ` data-while="${x.when}"${x.else ? ` data-else="${h.esc(x.else)}"` : ''}` : ''}${x.for ? ` data-for="${h.esc(x.for)}"` : ''}`;
+};
+// When the kitchen stops, from site.kitchen or read from the note under the hours
+export const kitchen = site => { if (site.kitchen != null) return site.kitchen; const m = /kitchen[^.]*?(\d+) ?min/i.exec(site.hoursNote || ''); return m ? +m[1] : undefined; };
+// A sentence of the owner with links in it: 'Order online, or call the store'
+export const linked = (h, text) => { let s = h.esc(text); for (const [id, re] of [['order', /\border online\b/i], ['call', /\bcall (?:the (?:store|shop|office)|us|me)\b/i], ['text', /\btext (?:the (?:store|shop|office)|us|me)\b/i]]) { const u = h.href(id); if (u && u[0] != '#') s = s.replace(re, w => `<a href="${h.esc(u)}" data-act="${id}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${w}</a>`); } return s; };
+// Two buttons that do the same thing: the same address, or "Text us" next to a form that only writes a text
+export const same = (site, a, b, h) => a == b || !!h && h.href(a) == h.href(b) || [a, b].includes('quote') && site.quote?.type == 'ask' && !/^https?:/.test(site.quote.url || '') && [a, b].includes(site.text ? 'text' : site.email ? 'email' : 'call');
+// The ages a class is for: [3, 4], from ages, or read from who: 'Ages 7 to 9', '11 and up', 'Grownups'. null = it doesn't say, so it's for everybody
+export const ages = c => {
+  if (c.ages != null) { const L = [].concat(c.ages).map(Number); return L.length < 2 ? [L[0], L[0]] : [Math.min(...L), Math.max(...L)]; } const s = String(c.who || ''); if (/month/i.test(s)) return null;
+  let m = /(\d+)\s*(?:\+|(?:and|or|&) (?:up|older|over))/i.exec(s); if (m) return [+m[1], 99]; if (m = /(\d+)\s*(?:to|-|–|and|or|&)\s*(\d+)/i.exec(s)) return [+m[1], +m[2]]; if (m = /under (\d+)/i.exec(s)) return [0, m[1] - 1]; if (/adult|grown/i.test(s)) return [18, 99]; if (/teen/i.test(s)) return [13, 17]; return (m = /\bages? (\d+)/i.exec(s)) ? [+m[1], +m[1]] : null;
+};
+// What a button to a number says: whose number it is. 'Call Northgate Towing'
+export const callWho = (site, n) => { const d = x => String(x).replace(/\D/g, '').slice(-10), w = [].concat(site.phones || []).find(x => x?.label && d(x.number) == d(n))?.label; return !w ? `Call ${n}` : /^(call|text)\b|\?$/i.test(w) ? w : `Call ${w}`; };
+// The parts on the page that's being made
+export const onPage = (h, site, part) => { if (h.on) return h.on(part); const id = h.here?.() ?? h.pageId, p = id == 'home' ? site.home : h.pages?.find(p => p.id == id) || site.pages?.find(p => p.id == id); return (p?.parts || []).some(x => (Array.isArray(x) ? x[0] : x) == part); };

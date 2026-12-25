@@ -1,0 +1,19 @@
+/* Somebody without a photo, next to people who have one */
+.c-start{background:color-mix(in srgb,currentColor 9%,transparent)}
+.crew{align-items:start}
+.crew:where(.n1){grid-template-columns:minmax(0,420px)}
+/* five is three and two, not four and one */
+@media (min-width:900px){.crew:where(.by3){grid-template-columns:repeat(3,1fr)}[data-style=classic] .crew.by3>li{flex-basis:calc(33.3% - 4px)}[data-style=photo] .crew.by3{flex-wrap:wrap}[data-style=photo] .crew.by3>li{flex:1 1 30%}
+.crew.no-pics{grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}.crew.no-pics.by3{grid-template-columns:repeat(3,1fr)}[data-style=photo] .crew.no-pics.no-pics>li{flex:1 1 30%}}
+@media (max-width:899px){.crew.no-pics{grid-template-columns:1fr;gap:22px}[data-style=classic] .crew.no-pics>li{flex-basis:100%}}
+.no-pics+.names{margin-top:28px}
+[data-style=photo] .p-people .names{margin:28px var(--pad) 0}[data-style=photo] .crew.no-pics>li>div{padding-left:var(--pad)}
+[data-style=bold] .p-people .crew.no-pics{margin-inline:0}[data-style=bold] .crew.no-pics>li>div{padding-inline:0}
+
+/* nobody has a photo: their first letters in the owner's color */
+.c-in{display:grid;place-items:center;flex:none;width:68px;height:68px;border-radius:50%;background:var(--main);color:var(--on);outline:2px solid var(--main);outline-offset:3px;font:700 1.5rem/1 var(--text);letter-spacing:0;margin:5px}
+:is(.tone-main,.tone-ink) .c-in{background:var(--on);color:var(--main);outline-color:var(--on)}
+.crew.no-pics>li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 18px;align-items:start}[data-style=classic] .crew.no-pics>li{display:block}[data-style=classic] .no-pics .c-in{margin:5px auto 16px}
+.names li:has(.c-in){align-items:center;justify-content:flex-start}.names .c-in{width:40px;height:40px;font-size:1rem;outline-width:0;margin:0;max-width:none}.names b{margin-right:auto}
+[data-style=photo] .crew.no-pics .c-in{margin-left:calc(var(--pad) + 5px)}[data-style=photo] .crew.no-pics.no-pics>li>div{padding-left:0}
+[data-style=warm] .crew.no-pics>li{padding:28px 16px 18px}

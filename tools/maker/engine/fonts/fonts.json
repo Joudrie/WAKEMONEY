@@ -1,0 +1,66 @@
+{
+ "Libre Caslon Condensed": [
+  {
+   "file": "LibreCaslonCondensed.woff2",
+   "weight": "400 700",
+   "style": "normal"
+  }
+ ],
+ "Public Sans": [
+  {
+   "file": "PublicSans.woff2",
+   "weight": "400 700",
+   "style": "normal"
+  }
+ ],
+ "Schibsted Grotesk": [
+  {
+   "file": "SchibstedGrotesk.woff2",
+   "weight": "400 800",
+   "style": "normal"
+  }
+ ],
+ "Anybody": [
+  {
+   "file": "Anybody.woff2",
+   "weight": "800",
+   "style": "normal",
+   "stretch": "50% 150%"
+  }
+ ],
+ "Sansita": [
+  {
+   "file": "Sansita.woff2",
+   "weight": "800",
+   "style": "normal"
+  }
+ ],
+ "Figtree": [
+  {
+   "file": "Figtree.woff2",
+   "weight": "400 800",
+   "style": "normal"
+  }
+ ],
+ "Caveat Brush": [
+  {
+   "file": "CaveatBrush.woff2",
+   "weight": "400",
+   "style": "normal"
+  }
+ ],
+ "Familjen Grotesk": [
+  {
+   "file": "FamiljenGrotesk.woff2",
+   "weight": "400 700",
+   "style": "normal"
+  }
+ ],
+ "Hanken Grotesk": [
+  {
+   "file": "HankenGrotesk.woff2",
+   "weight": "400 800",
+   "style": "normal"
+  }
+ ]
+}

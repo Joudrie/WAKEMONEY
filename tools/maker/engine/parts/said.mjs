@@ -1,0 +1,3 @@
+// What customers said, word for word. Only reviews the owner gave us to use.
+import { once } from './lib.mjs';
+export default { prep: once, html(site, o, h) { const S = (site.said || []).filter(s => s?.say).slice(0, o.max || 99), g = site.social?.google; return S.length ? `<div class="says n${Math.min(S.length, 4)}">${S.map(s => `<blockquote><p>${h.esc(s.say.trim().replace(/^[“"]([\s\S]*)[”"]$/, '$1'))}</p>${s.who ? `<footer>${h.esc(s.who)}</footer>` : ''}</blockquote>`).join('')}</div>${/^https?:/.test(g || '') ? `<p class="more"><a class="btn" href="${h.esc(g)}" target="_blank" rel="noopener">Read more on Google</a></p>` : ''}` : ''; } };
