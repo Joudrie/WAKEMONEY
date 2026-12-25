@@ -29,7 +29,7 @@ if cmd=='take':
     import glob
     s=sys.argv[2]; N={i:a for i,a,_ in rows(s)[1]}; F=W+s+'/fixes.json'; X={x['id']:x for x in J(F)} if os.path.exists(F) else {}; bad=[]
     OK=dict(open={'yes','probably','unsure','no','moved'},site={'none','page','down','old','fine','uc','ask'},phone_ok={'site','listed','no'})
-    PERS=re.compile(r'\b(home address|lives at|passed away|died|obituar|divorc|cancer|illness|arrest|lawsuit|bankrupt|foreclos)|[\w.+-]+@(gmail|yahoo|hotmail|aol|comcast|verizon|outlook|icloud|msn)\.\w+',re.I)
+    PERS=re.compile(r'\b(home address|lives at|passed away|died|obituar|divorc|cancer|illness|arrest|lawsuit|bankrupt|foreclos|husband|wife)|[\w.+-]+@(gmail|yahoo|hotmail|aol|comcast|verizon|outlook|icloud|msn)\.\w+',re.I)
     for f in sorted(glob.glob(H+f'out/{s}-'+('b' if AGAIN else '')+'[0-9].json')):
         for x in J(f):
             i=x.get('id'); e=[f'{k}={x.get(k)}' for k,v in OK.items() if x.get(k) not in v]
