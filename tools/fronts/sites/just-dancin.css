@@ -4,3 +4,5 @@
 /* the whole dancer, and the mirror ball off the legs */
 .home .a-pic figure img{object-fit:contain!important;background:#ee4b9f}
 @media(min-width:900px){[data-style=bold] .hero .piece.piece.piece.small{inset:28px auto auto 28px}}
+/* air above the words on the About page */
+@media(max-width:899px){body:not(.home) .p-about{padding-top:44px}}

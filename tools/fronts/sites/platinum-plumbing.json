@@ -95,7 +95,7 @@
  "first": "call",
  "second": "quote",
  "do": [
-  "quote",
+  "services",
   "send-a-photo",
   "book-a-visit",
   "photos",

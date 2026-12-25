@@ -60,7 +60,7 @@
  "pages": [
   { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Got hit? Call us" }]] },
   { "id": "quote", "nav": "Estimate", "head": ["What happened", "to the car?"], "say": "Write it down here, then call and read it to us.", "parts": ["quote"] },
-  { "id": "about", "nav": "About", "head": ["Look for the", "white building"], "parts": ["about", ["photos", {}]] },
+  { "id": "about", "nav": "About", "head": ["The office is", "the black door"], "parts": ["about"] },
   { "id": "contact", "nav": "Contact", "head": ["Bring it by"], "parts": ["hours"] }
  ],
  "notes": { "beats": ["Got hit: Send a picture of the damage.", "Fixed: Straight metal, fresh paint.", "Ready: Pick it up on Winter Street."], "src": "" }

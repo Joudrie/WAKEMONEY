@@ -1,0 +1,223 @@
+{
+ "kind": "garage",
+ "style": "classic",
+ "name": "Woburn Brake & Alignment",
+ "at": "100 Winn St",
+ "town": "Woburn",
+ "zip": "01801",
+ "what": "Brakes and alignment",
+ "phone": "(781) 933-9844",
+ "hours": {
+  "mon": [
+   "8:00-14:00"
+  ],
+  "tue": [
+   "8:00-14:00"
+  ],
+  "wed": [
+   "8:00-14:00"
+  ],
+  "thu": [
+   "8:00-14:00"
+  ],
+  "fri": [
+   "8:00-14:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#17365c",
+  "second": "#e8b54a"
+ },
+ "piece": {
+  "use": "shifter",
+  "hint": "Shift it",
+  "what": "A car’s gear shifter that goes through the gears"
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "quote",
+  "book-a-drop-off",
+  "squeak-or-pull",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "book-a-drop-off": {
+   "label": "Book a drop-off",
+   "icon": "calendar-days",
+   "soon": "People will pick a day to leave the car."
+  },
+  "squeak-or-pull": {
+   "label": "Squeak or pull?",
+   "icon": "triangle-alert",
+   "soon": "People will tell you what the car does when it stops or drives straight."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Brakes"
+    },
+    {
+     "name": "Wheel alignment"
+    },
+    {
+     "name": "Brake pads and rotors",
+     "guess": 1
+    },
+    {
+     "name": "Steering and suspension",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Woburn Brake & Alignment is at 100 Winn St in Woburn.",
+   "Open Monday to Friday, 8 to 2. Call and tell us what the car is doing."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Brakes: It says so in the name.",
+   "Alignment: So the car drives straight.",
+   "Weekdays: 8 to 2 on Winn Street."
+  ],
+  "src": ""
+ },
+ "state": "MA",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "home": {
+  "say": "Brakes and wheel alignment at 100 Winn Street in Woburn. Open weekdays, 8 to 2.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ]
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The shop, the lift, the sign.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "On Winn Street",
+      "in Woburn"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Squeaking? Pulling? Call"
+    }
+   ]
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "What’s it doing?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Squeaking? Pulling? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What’s it doing?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "On Winn Street",
+    "in Woburn"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Squeaking? Pulling? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ]
+}

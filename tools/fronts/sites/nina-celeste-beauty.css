@@ -1,2 +1,4 @@
 /* the two short words stay together */
 .p-hours .btn span{white-space:nowrap}
+/* the round rose stays off the words on the gift card */
+@media(min-width:900px){[data-style=classic] .hero .piece.piece.piece.small{inset:28px 28px auto auto}}

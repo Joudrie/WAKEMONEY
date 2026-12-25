@@ -1,0 +1,235 @@
+{
+ "kind": "body",
+ "style": "warm",
+ "name": "Lofa Auto Body",
+ "at": "55R Walnut St",
+ "town": "Peabody",
+ "zip": "01960",
+ "what": "Auto body shop",
+ "phone": "(781) 244-7691",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#1b1f4a",
+  "second": "#ff9a4d"
+ },
+ "piece": {
+  "use": "neon",
+  "hint": "Give it a tap",
+  "what": "One line that draws a car, which then gets its paint"
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "need-a-tow",
+  "damage-photos",
+  "restoration",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get an estimate",
+   "short": "Estimate"
+  },
+  "need-a-tow": {
+   "label": "Need a tow?",
+   "icon": "truck",
+   "soon": "People will send where the car is. You send the truck."
+  },
+  "damage-photos": {
+   "label": "Send photos",
+   "icon": "camera",
+   "soon": "People will send pictures of the damage from their phone."
+  },
+  "restoration": {
+   "label": "Restore a car",
+   "icon": "key",
+   "soon": "People will tell you what they have and what they want it to be."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Collision repair"
+    },
+    {
+     "name": "Car restoration"
+    },
+    {
+     "name": "Custom projects"
+    },
+    {
+     "name": "Towing",
+     "note": "We pick up anywhere in Massachusetts"
+    },
+    {
+     "name": "Domestic and foreign cars"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Lofa Auto Body opened in 2017. The shop is at 55R Walnut St in Peabody.",
+   "We fix crash damage, restore cars and take on custom projects, domestic or foreign. Our tow trucks can pick up your car anywhere in Massachusetts."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Collision: Crash damage, fixed.",
+   "Custom: Restorations and projects.",
+   "Towing: Anywhere in Massachusetts."
+  ],
+  "src": ""
+ },
+ "state": "MA",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "home": {
+  "say": "Collision repair, car restoration and custom work on Walnut Street in Peabody, since 2017.",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>4.5</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>15 reviews on Google</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ]
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The shop, the trucks, the cars.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Since 2017"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got hit? Call us"
+    }
+   ]
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "What happened, or what do you want done?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "Tell us about",
+    "the car"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Since 2017"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ]
+}

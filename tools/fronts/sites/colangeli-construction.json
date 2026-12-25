@@ -57,7 +57,7 @@
     "list",
     {
      "head": [
-      "How we work"
+      "What we build"
      ],
      "index": 0,
      "max": 10
@@ -100,7 +100,7 @@
    "short": "Photos"
   },
   "services": {
-   "label": "How we work"
+   "label": "What we build"
   },
   "send-plans": {
    "label": "Send your plans",
@@ -259,7 +259,7 @@
    "id": "services",
    "nav": "Services",
    "head": [
-    "How we work"
+    "What we build"
    ],
    "parts": [
     [

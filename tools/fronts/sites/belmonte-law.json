@@ -21,7 +21,7 @@
   "say": "I’d rather settle a divorce at the table than in court. Call and tell me what’s going on.",
   "parts": [
    "do",
-   ["list", { "head": ["What I handle"] }],
+   ["list", { "head": ["What I handle"], "max": 4 }],
    ["about", { "head": ["Why I like", "mediation"], "max": 1, "more": "More about Peter" }],
    ["find", { "head": ["Reach the office"] }],
    ["note", { "line": "Not sure if you need a lawyer? Call and ask", "act": "call" }]
@@ -52,7 +52,7 @@
  "about": {
   "text": [
    "I’ve handled hundreds of contested divorces and seen the pain they cause, most of it needless. So I believe in mediation and collaborative law: both sides sit down and work toward something fair.",
-   "I studied at Harvard College and Boston University Law School, and I’ve been in private practice for forty years, with more and more of it in real estate, estate planning and domestic relations."
+   "I studied at Harvard College and Boston University Law School, and I’ve been in private practice ever since, with more and more of it in real estate, estate planning and domestic relations."
   ]
  },
  "book": { "what": ["A first meeting", "A phone call"] },

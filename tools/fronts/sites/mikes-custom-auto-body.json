@@ -1,0 +1,243 @@
+{
+ "kind": "body",
+ "style": "bold",
+ "name": "Mike’s Custom Autobody & Towing",
+ "at": "100 Birney St",
+ "town": "Peabody",
+ "zip": "01960",
+ "what": "Collision repair",
+ "phone": "(978) 228-3205",
+ "hours": {
+  "mon": [
+   "7:00-17:00"
+  ],
+  "tue": [
+   "7:00-17:00"
+  ],
+  "wed": [
+   "7:00-17:00"
+  ],
+  "thu": [
+   "7:00-17:00"
+  ],
+  "fri": [
+   "7:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#12305e",
+  "second": "#ff8a1f"
+ },
+ "piece": {
+  "use": "tow",
+  "hint": "Tap the truck",
+  "what": "A flatbed tow truck that picks up a car",
+  "opt": {
+   "short": "MIKE’S"
+  }
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "need-a-tow",
+  "damage-photos",
+  "insurance",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get an estimate",
+   "short": "Estimate"
+  },
+  "need-a-tow": {
+   "label": "Need a tow?",
+   "icon": "truck",
+   "soon": "People will send where the car is."
+  },
+  "damage-photos": {
+   "label": "Send photos",
+   "icon": "camera",
+   "soon": "People will send pictures of the damage from their phone."
+  },
+  "insurance": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "People will send the claim number before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Collision repair",
+     "note": "The whole job"
+    },
+    {
+     "name": "Towing"
+    },
+    {
+     "name": "Insurance claims",
+     "note": "We talk to the company for you"
+    },
+    {
+     "name": "Wheel repair"
+    },
+    {
+     "name": "Dents and paint",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Had an accident? Mike’s Custom Autobody & Towing does the whole collision repair, at 100 Birney St in Peabody.",
+   "We also work with your insurance company, so you don’t have to do all the talking."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Accident: Call the shop.",
+   "Insurance: They talk to the company.",
+   "4.9 stars: 44 reviews on Google."
+  ],
+  "src": ""
+ },
+ "state": "MA",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "home": {
+  "say": "Collision repair and towing at 100 Birney Street in Peabody. We deal with your insurance company too.",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>4.9</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>44 reviews on Google</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ]
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The shop, the truck, the jobs.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Start",
+      "to finish"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Had an accident? Call"
+    }
+   ]
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "What happened?",
+   "Is it going through insurance?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Had an accident? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "What happened",
+    "to the car?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Start",
+    "to finish"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Had an accident? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ]
+}
