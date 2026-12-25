@@ -8,10 +8,11 @@ Branch: `claude/chat-3-front-pages`. Nothing is published. December 24, 2026.
 - `work/fronts/cards.json`: what the Leads card of each place needs.
 - **The skill** `.claude/skills/front-page/`: "front page for Doucet Remodeling in Stoneham" gave a finished page in 25 minutes. What went wrong in that try is fixed in the skill and the guides.
 
-## For the first chat
-1. Merge this branch. The pages are in `tools/fronts/` like the old ones.
-2. `. ~/shop/env.sh`, copy `preview.jpg`, `look.webp` and `clip.mp4` from `work/fronts/<slug>/` into the site repo's `<slug>/` folders, then `node tools/fronts/build.mjs $S`.
-3. Put the cards in with `work/fronts/cards.json` (`id` is the ID in the spreadsheet).
+## Read this before merging
+**Two chats did the same plan today.** The other one is on `claude/modest-shannon-tvppxa`, in the newer style Sean picked later: a practical home page with a small moving piece. This branch started from the older plan, so its pages are the full-screen kind.
+- **Both have:** 24 of these 30 places.
+- **Only here:** Apex Remodeling, Doucet Remodeling, Hixon + Bevilacqua, Lori Kramich, Safari Landscaping, Walt Curran.
+- **Don't merge this branch whole.** It would clash with the other one in `tools/fronts/`, `tools/shop/` and the `front-page` skill. What's worth taking is the 30 moving pieces in `tools/fronts/src/` (with `clay.js`, their helper), the clips, and the notes in `cards.json`.
 
 ## Left
 - The two skipped ones, see `work/fronts/skipped.md`.
