@@ -40,13 +40,13 @@
   "second": "#ffd9b8"
  },
  "piece": {
-  "use": "tooth",
-  "hint": "Say hi",
-  "what": "A big shiny tooth that gets brushed and smiles",
+  "use": "toothbrush",
+  "hint": "More toothpaste",
+  "what": "A toothbrush with Lynn Dental Health on the handle, and a tube that puts the toothpaste on",
   "opt": {
-   "brush": "#e2703a",
-   "face3": "#0f3b66",
-   "smile": 1
+   "words": "Lynn Dental Health",
+   "brush": "#0f3b66",
+   "stripe": "#e2703a"
   }
  },
  "home": {
