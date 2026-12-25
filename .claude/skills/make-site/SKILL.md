@@ -70,7 +70,7 @@ Only when `wants.moving` is 1. Read [piece.md](piece.md). 10 minutes. With `--fr
 
 Fix it. Then `node engine/check.mjs`. It opens every page on a phone and a computer, taps everything, and holds every fact against the answers. Fix what it says and look again only there, it takes a second: `node engine/check.mjs menu 320` (page, width). Then the whole check, until **0 bad**. A number it stops at that's right goes in `ok` with the reason. Never use `ok` to make it be quiet.
 
-**Second look-over: as the owner who's paying real money for it.** Look at `shots/check.jpg`, every page on phone and computer, and read `shots/said.txt`: every line they said, and where it went. Then answer these one by one. Owners gave sites a 7 for exactly these, with 0 bad:
+**Second look-over: as the owner who's paying real money for it.** Start a helper who plays the owner ([owner.md](owner.md), 3 minutes, it finds what you've stopped seeing). While it looks, you look too: at `shots/check.jpg`, every page on phone and computer, and read `shots/said.txt`: every line they said, and where it went. Then answer these one by one. Owners gave sites a 7 for exactly these, with 0 bad:
 
 | Ask | A no means |
 |---|---|
@@ -91,7 +91,7 @@ Fix it. Then `node engine/check.mjs`. It opens every page on a phone and a compu
 | Would it stop fitting if the name were swapped? | more of this owner: their words, prices, street, way of working |
 | Anything here they never said? | out, or into `ask` |
 
-Fix the worst things, run the check once more, and stop.
+Fix the worst things, yours and the helper's, run the check once more, and stop.
 
 ## 5. Save and show
 1. `node engine/build.mjs --done` writes the end time.

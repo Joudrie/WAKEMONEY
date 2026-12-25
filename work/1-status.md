@@ -43,6 +43,11 @@ Every fault goes into the maker or the check, so the next site can’t have it. 
 | Dance studio | clean, with a moving piece | 14½ | ½ | 7 of 10, fix first | “Try a free class” wasn’t on the first phone screen, the round logo was cut flat, “Closed” was the biggest word |
 | Nail salon | bold, with a moving piece | 16 | 5 | 8 of 10, small fixes first | A grainy photo shown big, the picture that comes with a texted link looked like another shop, no button to the rest of the pictures |
 | Pizza and subs | warm, with a moving piece | 18 | 5 | 8 of 10, small fixes first | All 107 prices right. Named DoorDash though they want nothing to do with it, the catering form took a Monday, no prices on the menu’s first screen |
+| Contractor | classic | 9 | 3 | 8 of 10, small fixes first | A ceiling picture turned sideways and called a basement, a button named “Pictures” that opened a form |
+| Electrician | bold, no pictures, so it drew ten | 9 | 2½ | 8.5 of 10, **show it** | “$95” on the first screen without “comes off the job”, job tiles that looked like buttons |
+| Dog groomer | warm | 11 | 2 | 8 of 10, small fixes first | The word “After” sat on the dog’s face, the phone number stood where “Book online” should |
+| Body shop | bold | 8 | 1½ | judge has it | |
+| Lawyer | classic | 10 | 2 | judge has it | |
 | Barber, grown from the front page they said yes to | its own | 15 | 4 | 7 of 10, fix first | Still their shop, but the whistle’s cloud was cut off, the ride got lost, the call button ran off phones 360 wide and smaller |
 
 **Changing a finished site:** a fresh chat did five changes from one text message (price, closed days, a new line, Christmas look, a photo off) in under 6 minutes, 0 bad.
