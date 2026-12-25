@@ -46,6 +46,32 @@
   "looks": 1
  },
  {
+  "id": "Tew-136",
+  "name": "Farmer & Dee Funeral Home",
+  "open": "yes",
+  "why": "Legacy.com memorial from 2026 names this funeral home",
+  "phone": "(978) 851-7411",
+  "phone_ok": "listed",
+  "website": "http://www.farmeranddee.com",
+  "website_state": "old",
+  "note": "Website is not built for phones: tiny text, copyright 2003, several pictures did not load here.",
+  "skip": "",
+  "ask_for": "Brad Dee",
+  "stars": "",
+  "page": "https://www.facebook.com/156223597749204",
+  "source": [
+   "http://www.farmeranddee.com",
+   "https://www.legacy.com/person/edmond-l.-angelli-jr.-61980277",
+   "https://www.yellowpages.com/tewksbury-ma/mip/farmer-dee-funeral-home-2649612",
+   "https://www.funeralfinder.com/funeral-homes/farmer-and-dee-funeral-home/11888/"
+  ],
+  "date": "2026-12-25",
+  "wrong": "Your website is tiny on a phone; I had to pinch to read it.",
+  "offer": "obituaries and service times, readable on phones",
+  "hours": "",
+  "looks": 1
+ },
+ {
   "id": "Tew-163",
   "name": "T K Lee",
   "open": "yes",
@@ -705,7 +731,7 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "BBB shows 913 East St, not 911, and also an 820 Livingston St address. No reviews or website found.",
+  "note": "BBB shows 913 East St, not 911, and a second address. No reviews or website found.",
   "skip": "",
   "ask_for": "",
   "stars": "",

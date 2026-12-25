@@ -17,8 +17,8 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Billerica | 2,658 | 54 | 40 | 13 | 0 |
 | Waltham | 6,627 | 78 | 40 | 14 | 0 |
 | Lexington | 3,063 | 36 | 40 | 7 | 0 |
-| Tewksbury | 2,003 | 47 | 39 | 14 | 0 |
-| **All** | **30,366** | **464** | **399** | **109** | **35** |
+| Tewksbury | 2,003 | 46 | 40 | 15 | 0 |
+| **All** | **30,366** | **463** | **400** | **110** | **35** |
 
 ## The five best in each town
 
@@ -42,7 +42,7 @@ Best first, only from the ones we looked up.
 
 **Lexington:** O'donnell & Tessitore, (781) 863-0610; Lynn Hopkins Architect, (781) 863-2585; Lexington Health Stop, (781) 863-8080; Balikian Law, (617) 314-6367; Dr. Joyce Tattelman, (781) 860-7306
 
-**Tewksbury:** LiveWire Electric, (781) 315-2008; Malas Motors, (978) 455-0436; Darleene Daycare, Tewksbury Ma  01876, (978) 851-7206; Ceramident Dental Laboratory, (978) 658-4436; Peabody Landscape, (978) 851-5405
+**Tewksbury:** LiveWire Electric, (781) 315-2008; Malas Motors, (978) 455-0436; Farmer & Dee Funeral Home, (978) 851-7411; Darleene Daycare, Tewksbury Ma  01876, (978) 851-7206; Ceramident Dental Laboratory, (978) 658-4436
 
 ## To put these on the site
 

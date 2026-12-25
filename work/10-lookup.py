@@ -39,6 +39,7 @@ if cmd=='take':
             if p and len(p)!=10: e.append('phone '+p); p=''
             t=json.dumps({k:v for k,v in x.items() if k!='source'})
             if re.search('attorney|legal',N[i]['t']+N[i]['n'],re.I) or re.search(r'\blaw|esq',N[i]['n'],re.I): t=re.sub('divorc|bankrupt|foreclos|lawsuit|arrest','',t,flags=re.I)   # a lawyer's line of work, not their life
+            if 'funeral' in N[i]['n'].lower(): t=re.sub('obituar','',t,flags=re.I)
             if PERS.search(t): e.append('personal: '+PERS.search(t)[0])
             if e: bad.append(f"{i} {N[i]['n']}: "+', '.join(e))
             if any('=' in y or y.startswith('personal') for y in e): continue
