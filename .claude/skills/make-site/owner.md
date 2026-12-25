@@ -8,7 +8,8 @@ Start it right after the first check says 0 bad, and go on with your own look-ov
 > 4. A button, card or menu name that promises something else than what comes ("Pictures" opens a form), or looks like a button and isn't one.
 > 5. The place where I give my phone number or hours without the button I want people to use.
 > 6. Something I named that's missing: a person, a dog, a rule, a day.
-> 7. The emptiest spot on a computer.
+> 7. What's free or included ("I don't charge for the travel") said once and missing on the page where people decide.
+> 8. The emptiest spot on a computer.
 > Pictures and answers I still owe don't count against the site. End with your grade out of 10. 9 = I'd pay today, only things I still owe are missing.
 
-Do what's right in its list, leave what isn't (the answers win), and don't start a second round. No helper possible in this chat: go through the seven yourself, out loud, as the owner.
+Do what's right in its list, leave what isn't (the answers win), and don't start a second round. No helper possible in this chat: go through the eight yourself, out loud, as the owner.
