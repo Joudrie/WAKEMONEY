@@ -78,6 +78,7 @@ Fix it. Then `node engine/check.mjs`. It opens every page on a phone and a compu
 | Does it ever ask customers for what this owner is sick of? ("Call to check" for somebody who can't pick up, "text us about your car") | take it out |
 | Is every line on the first screen true on a Sunday night, on a holiday, at lunch, and after the last drop off? | say when to come, not when somebody's inside |
 | Every picture the right way up, shown once, soft ones small? | `photo.py set`, or out |
+| Does the picture show what the words next to it say? (a cemented tower under "no cement", a mansion's lawn under "small yard, $45") | crop it, move it, or other words |
 | Partners, family, staff: does the site pick a side they didn't pick? ("owner" for one, "partner" for the other; "or ask for Tyrell, same thing") | the same words for both, and a question in `ask` |
 | A bare word on a list a customer may not know ("night guards")? | one plain line that says what it is. What any dictionary says is fine, a promise about this shop isn't |
 | Does each promise stand there once? ("We don't disappear", five times on one page) | keep the best one |
