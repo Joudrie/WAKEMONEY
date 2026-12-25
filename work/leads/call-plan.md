@@ -8,7 +8,7 @@
 - *Offer* is the first thing a new website would do for them.
 - Everybody with a day was looked up twice: open, right phone, no good website.
 
-# Sean: 373 names
+# Sean: 371 names
 
 Monday, January 18 is a holiday, so it's skipped. Most of the last two days are places with only old signs of life, so some may be gone.
 
@@ -47,12 +47,12 @@ Monday, January 18 is a holiday, so it's skipped. Most of the last two days are 
 4. **The Classic Hair Design**, Wakefield<br>**781-246-3155**, Susan. “Your web address, theclassichairdesign.biz, has expired.” *Offer: your hours and a call button.* [Front page made](https://joudrie.github.io/classic-hair-design/)
 5. **Felinos Barbershop** ✓, Wakefield<br>**781-587-0827**. “I couldn't find a website for you, only listing pages.” *Offer: photos of cuts and late hours.* [Front page made](https://joudrie.github.io/felinos-barbershop/)
 6. **Depot Square Barber** ✓, Wakefield<br>**781-246-0006**. “I couldn't find a website for you, only listing pages.” *Offer: your barbers, prices and hours.* [Front page made](https://joudrie.github.io/depot-square-barber/)
-7. **Angela's Beauty Lounge** ✓, Wakefield<br>**617-694-0298**, Angela. “I couldn't find a website of your own, only your GlossGenius booking page.” *Offer: lash photos and a book button.* [Front page made](https://joudrie.github.io/angelas-beauty-lounge/)
-8. **Moe’s Barbershop** ✓, Wakefield<br>**781-808-1457**, Moe. “I couldn't find a website for you, even with all those five-star reviews.” *Offer: your reviews, kids' cuts and hours.* [Front page made](https://joudrie.github.io/moes-barbershop/)
-9. **Laura’s Hair Dreams** ✓, Wakefield<br>**253-951-0231**, Laura. “I couldn't find a website of your own, only your Vagaro booking page.” *Offer: color and extension photos, text to book.* [Front page made](https://joudrie.github.io/lauras-hair-dreams/)
-10. **All Things Beauty** ✓, Wakefield<br>**781-277-1329**, Brooke Johnson. “I couldn't find a website of your own, only your Vagaro booking page.” *Offer: your facial, lash and waxing menu.* [Front page made](https://joudrie.github.io/all-things-beauty/)
-11. **Lovely Nails**, Wakefield<br>**781-587-0513**. “I couldn't find a website for you, only listing pages.” *Offer: your services, prices and hours.* [Front page made](https://joudrie.github.io/lovely-nails/)
-12. **Salon 941**, Wakefield<br>**781-224-2468**. “I couldn't find a website of your own, only your Vagaro booking page.” *Offer: your services and a book button.* [Front page made](https://joudrie.github.io/salon-941/)
+7. **Salon 941**, Wakefield<br>**781-224-2468**. “MapQuest sends people to salon941.com for you, and that address doesn't open.” *Offer: your services and a book button.* [Front page made](https://joudrie.github.io/salon-941/)
+8. **Angela's Beauty Lounge** ✓, Wakefield<br>**617-694-0298**, Angela. “I couldn't find a website of your own, only your GlossGenius booking page.” *Offer: lash photos and a book button.* [Front page made](https://joudrie.github.io/angelas-beauty-lounge/)
+9. **Moe’s Barbershop** ✓, Wakefield<br>**781-808-1457**, Moe. “I couldn't find a website for you, even with all those five-star reviews.” *Offer: your reviews, kids' cuts and hours.* [Front page made](https://joudrie.github.io/moes-barbershop/)
+10. **Laura’s Hair Dreams** ✓, Wakefield<br>**253-951-0231**, Laura. “I couldn't find a website of your own, only your Vagaro booking page.” *Offer: color and extension photos, text to book.* [Front page made](https://joudrie.github.io/lauras-hair-dreams/)
+11. **All Things Beauty** ✓, Wakefield<br>**781-277-1329**, Brooke Johnson. “I couldn't find a website of your own, only your Vagaro booking page.” *Offer: your facial, lash and waxing menu.* [Front page made](https://joudrie.github.io/all-things-beauty/)
+12. **Lovely Nails**, Wakefield<br>**781-587-0513**. “I couldn't find a website for you, only listing pages.” *Offer: your services, prices and hours.* [Front page made](https://joudrie.github.io/lovely-nails/)
 13. **Anna's Nails & Spa** ✓, Melrose<br>**781-665-1383**. “The website on your Yellow Pages listing, annanailsandspa.com, sends people to a gambling site.” *Offer: a menu of services with a booking button.*
 14. **Leone's Barber Shop**, Wakefield<br>**781-245-1424**. “I couldn't find a website for you, only listing and booking pages.” *Offer: hours, prices and a book button.* [Front page made](https://joudrie.github.io/leones-barber-shop/)
 15. **Manoo Hair Studio** ✓, Wakefield<br>**857-417-4724**, Manoucheka. “I couldn't find a website of your own, only your Booksy page.” *Offer: silk press and braid photos.* [Front page made](https://joudrie.github.io/manoo-hair-studio/)
@@ -262,7 +262,7 @@ Monday, January 18 is a holiday, so it's skipped. Most of the last two days are 
 17. **Planet X Mini Glow Golf**, Saugus<br>**520-305-0242**. “The website listed for you, planetxminiglowgolf.com, doesn't open.” *Offer: hours, prices and birthday party booking.*
 18. **Pro Trades Academy** ✓, Woburn<br>**857-800-2011**. “I looked you up and protradesacademy.com only says it's under construction.” *Offer: course list and signup in Portuguese, Spanish.*
 19. **Just Dancin**, Woburn<br>**781-640-7320**, Leeann Dukas. “Your website is tiny on a phone, I had to pinch to read it.” *Offer: class schedule and online registration.*
-20. **Elohim Music School**, Saugus<br>**617-388-8603**. “I went to elohimmusic.online and it only says Coming Soon.” *Offer: lesson list and a sign-up button.*
+20. **Elohim Music School**, Saugus<br>**617-388-8603**. “I went to elohimmusic.online and it's just an empty starter page, nothing about your school.” *Offer: lesson list and a sign-up button.*
 
 ## Day 10, Tue Jan 19: Garages + Dentists + more
 
@@ -305,20 +305,20 @@ Monday, January 18 is a holiday, so it's skipped. Most of the last two days are 
 4. **Pasquale Autobody** ✓, Medford<br>**781-391-3663**. “Your web address, pasqualeautobody.com, doesn't open.” *Offer: photos of your body work, estimate button.*
 5. **Michael's Auto Body** ✓, Beverly<br>**978-927-4964**. “I couldn't find a website for you.” *Offer: before and after photos of your repairs.*
 6. **VIP WORKS Auto Center** ✓, Lynn<br>**339-440-4680**. “I couldn't find a website for you, only directory listings.” *Offer: your repair and body work services.*
-7. **Solutions Auto Repair**, Lynn<br>**781-595-8500**. “Birdeye lists solutionsautorepairma.com as your website, and that address doesn't open.” *Offer: your engine work and repair services.*
-8. **Eurasia Collision and Service Center** ✓, Malden<br>**781-324-4466**. “The website listed for you, eurasiaautocollision.com, doesn't open.” *Offer: your collision, repair and electrical work.*
-9. **Royal Battery Company**, Malden<br>**781-322-6863**. “I looked you up and carandtruckbatteriesma.com says there's no website at that address.” *Offer: battery testing, hours and a call button.*
-10. **781motorsports** ✓, Salem<br>**781-656-4097**. “I couldn't find a website for you, only a Birdeye page with your reviews.” *Offer: photos of your custom builds and repairs.*
-11. **CNC Autowerks** ✓, Salem<br>**978-741-0511**. “I couldn't find a website for you. The website button on MapQuest just opens a Hubbiz listing.” *Offer: a way to book Mercedes service.*
-12. **Pudgy's Towing & Auto Repair, Inc.** ✓, Lynn<br>**781-595-8999**. “I couldn't find a website for you, only listings like MapQuest.” *Offer: a tap-to-call button for a tow.*
-13. **Peterson's Automotive** ✓, Peabody<br>**978-535-0741**. “I couldn't find your own website, just a listing page that files you under used car dealers.” *Offer: collision repair work and estimate requests.*
-14. **Finishline Auto Body and Repair** ✓, Malden<br>**781-605-2281**. “I couldn't find a website for you, only directory listings.” *Offer: photos of your body work and repairs.*
-15. **Automotive Services of Boston**, Medford<br>**781-395-1330**. “Your web address, medfordautomotive.com, goes to a page selling the name.” *Offer: a button to book a repair visit.*
-16. **Chicken and Shakes Automotive** ✓, Medford<br>**617-628-6622**. “I couldn't find a website for you, only directory listings.” *Offer: your repair services and a call button.*
-17. **Melo's Tire And Auto Service**, Lynn<br>**781-842-2678**. “I couldn't find a website for you, only a listing page with your address and phone.” *Offer: tires, repairs, hours and a call button.*
-18. **Paul's Foreign Auto Repair**, Malden<br>**781-397-9020**. “The website listed for you, paulsforeignautomalden.com, doesn't open.” *Offer: which foreign cars you fix, and hours.*
-19. **Exclusive Auto Design**, Malden<br>**781-480-4442**. “The website listed for you, exclusiveautodesign.com, doesn't open.” *Offer: before and after photos of body work.*
-20. **Tanner City Auto Body Repair** ✓, Peabody<br>**978-532-3212**, Rogerio or Tony. “On a phone your site is one photo and a call button; the Services page you have on a computer isn't there.” *Offer: your collision services and night drop-off.*
+7. **Eurasia Collision and Service Center** ✓, Malden<br>**781-324-4466**. “The website listed for you, eurasiaautocollision.com, doesn't open.” *Offer: your collision, repair and electrical work.*
+8. **Royal Battery Company**, Malden<br>**781-322-6863**. “I looked you up and carandtruckbatteriesma.com says there's no website at that address.” *Offer: battery testing, hours and a call button.*
+9. **781motorsports** ✓, Salem<br>**781-656-4097**. “I couldn't find a website for you, only a Birdeye page with your reviews.” *Offer: photos of your custom builds and repairs.*
+10. **CNC Autowerks** ✓, Salem<br>**978-741-0511**. “I couldn't find a website for you. The website button on MapQuest just opens a Hubbiz listing.” *Offer: a way to book Mercedes service.*
+11. **Pudgy's Towing & Auto Repair, Inc.** ✓, Lynn<br>**781-595-8999**. “I couldn't find a website for you, only listings like MapQuest.” *Offer: a tap-to-call button for a tow.*
+12. **Peterson's Automotive** ✓, Peabody<br>**978-535-0741**. “I couldn't find your own website, just a listing page that files you under used car dealers.” *Offer: collision repair work and estimate requests.*
+13. **Finishline Auto Body and Repair** ✓, Malden<br>**781-605-2281**. “I couldn't find a website for you, only directory listings.” *Offer: photos of your body work and repairs.*
+14. **Automotive Services of Boston**, Medford<br>**781-395-1330**. “Your web address, medfordautomotive.com, goes to a page selling the name.” *Offer: a button to book a repair visit.*
+15. **Chicken and Shakes Automotive** ✓, Medford<br>**617-628-6622**. “I couldn't find a website for you, only directory listings.” *Offer: your repair services and a call button.*
+16. **Melo's Tire And Auto Service**, Lynn<br>**781-842-2678**. “I couldn't find a website for you, only a listing page with your address and phone.” *Offer: tires, repairs, hours and a call button.*
+17. **Paul's Foreign Auto Repair**, Malden<br>**781-397-9020**. “The website listed for you, paulsforeignautomalden.com, doesn't open.” *Offer: which foreign cars you fix, and hours.*
+18. **Exclusive Auto Design**, Malden<br>**781-480-4442**. “The website listed for you, exclusiveautodesign.com, doesn't open.” *Offer: before and after photos of body work.*
+19. **Tanner City Auto Body Repair** ✓, Peabody<br>**978-532-3212**, Rogerio or Tony. “On a phone your site is one photo and a call button; the Services page you have on a computer isn't there.” *Offer: your collision services and night drop-off.*
+20. **Super Kleen Auto Detailing**, Saugus<br>**781-231-0399**. “I couldn't find a website for you, just a Facebook page and listings.” *Offer: detail packages and a booking button.*
 
 ## Day 12, Thu Jan 21: Lawyers + Gyms + more
 
@@ -419,7 +419,7 @@ Monday, January 18 is a holiday, so it's skipped. Most of the last two days are 
 19. **Junk Removal Hayoo Corp** ✓, Malden<br>**617-634-2444**. “hayoo.site is only a contact card. It has your phone and address, but no prices and no photos of finished jobs.” *Offer: a send-a-photo-for-a-price button.*
 20. **Burigo's Painting Contractor**, Medford<br>**617-629-2666**. “I looked you up and burigospainting.net, the web address on your Yellow Pages listing, doesn't open.” *Offer: photos of your painting jobs.*
 
-## Day 15, Tue Jan 26: Garages + Hair
+## Day 15, Tue Jan 26: Garages + Hair + more
 
 **Garages, body shops, car places.** Call 9 to 11 AM. Say: *“When a car breaks down, people call the first place they can find.”*
 
@@ -442,10 +442,13 @@ Monday, January 18 is a holiday, so it's skipped. Most of the last two days are 
 14. **The Men's Room** ✓, Medford<br>**781-393-0010**, Mike Novia. “Your Booksy page links to mensroommedford.com, and that website doesn't load.” *Offer: prices, hours and a button to book.*
 15. **Fernandez Style Barber Shop** ✓, Malden<br>**781-480-4097**, Rey Christopher Bernardo. “I couldn't find a website for you, only your Booksy page and directory listings.” *Offer: your barbers, photos and a booking button.*
 16. **Hairspace Salon & Spa** ✓, Medford<br>**781-888-4725**. “I couldn't find a website for you, only your Vagaro booking page.” *Offer: your hair, skin and lash services with booking.*
-17. **Like a Boss Barber Shop** ✓, Medford<br>**617-294-4170**. “I couldn't find a website for you, only your Booksy booking page.” *Offer: haircut and beard prices with a booking button.*
-18. **Four Seasons Nails & Spa**, Danvers<br>**978-777-4346**. “The front page of your website still has the COVID notice about face coverings.” *Offer: your nail services, prices and booking.*
-19. **Teased Hair Studio**, Peabody<br>**978-871-2401**. “I couldn't find a website for you, only your Vagaro booking page and Facebook link.” *Offer: a button to book a haircut.*
-20. **KSH&CO Beauty**, Peabody<br>**978-717-5917**. “Your web address, kshcobeauty.com, just sends me to a Vagaro booking page.” *Offer: your hair, waxing and bridal services.*
+17. **Four Seasons Nails & Spa**, Danvers<br>**978-777-4346**. “The front page of your website still has the COVID notice about face coverings.” *Offer: your nail services, prices and booking.*
+18. **Teased Hair Studio**, Peabody<br>**978-871-2401**. “I couldn't find a website for you, only your Vagaro booking page and Facebook link.” *Offer: a button to book a haircut.*
+19. **KSH&CO Beauty**, Peabody<br>**978-717-5917**. “Your web address, kshcobeauty.com, just sends me to a Vagaro booking page.” *Offer: your hair, waxing and bridal services.*
+
+**Gyms, classes, daycares.** Call 12:30 to 2:30 PM, before classes and at nap time. Say: *“Parents and new members look up the schedule before they call.”*
+
+20. **Miniature Adventures Daycare** ✓, Lynn<br>**617-838-4828**. “I couldn't find a website for Miniature Adventures, only a license listing under another name.” *Offer: your daycare's name and a spot request form.*
 
 ## Day 16, Wed Jan 27: Painters + Heating + more
 
@@ -579,20 +582,18 @@ Monday, January 18 is a holiday, so it's skipped. Most of the last two days are 
 
 **Garages, body shops, car places.** Call 9 to 11 AM. Say: *“When a car breaks down, people call the first place they can find.”*
 
-3. **Super Kleen Auto Detailing**, Saugus<br>**781-231-0399**. “I couldn't find a website for you, just a Facebook page and listings.” *Offer: detail packages and a booking button.*
-4. **Town Line Service**, Lynn<br>**781-595-9365**. “I couldn't find a website for you, only listings like Birdeye and Checkbook.” *Offer: the car makes you service and a call button.*
-5. **Caruso's Auto Repairs**, Lynn<br>**781-581-2202**. “I couldn't find a website of your own, only an automatic listing page and directory entries.” *Offer: your hours and a call button.*
-6. **Bergeron's Automotive**, Salem<br>**978-740-6655**. “I couldn't find a website for your shop, only directory listings.” *Offer: a button to call about a repair.*
-7. **Five Star Auto Repair**, Beverly<br>**978-922-9700**. “I couldn't find a website of your own, only listing pages, and they don't agree on your hours.” *Offer: correct hours and a repair booking button.*
-8. **George's Expert Auto & Marine**, Lynn<br>**781-595-9638**. “I couldn't find a website of your own, only an automatic listing page and Yellow Pages.” *Offer: your auto and marine repair services listed.*
+3. **Town Line Service**, Lynn<br>**781-595-9365**. “I couldn't find a website for you, only listings like Birdeye and Checkbook.” *Offer: the car makes you service and a call button.*
+4. **Caruso's Auto Repairs**, Lynn<br>**781-581-2202**. “I couldn't find a website of your own, only an automatic listing page and directory entries.” *Offer: your hours and a call button.*
+5. **Bergeron's Automotive**, Salem<br>**978-740-6655**. “I couldn't find a website for your shop, only directory listings.” *Offer: a button to call about a repair.*
+6. **Five Star Auto Repair**, Beverly<br>**978-922-9700**. “I couldn't find a website of your own, only listing pages, and they don't agree on your hours.” *Offer: correct hours and a repair booking button.*
+7. **George's Expert Auto & Marine**, Lynn<br>**781-595-9638**. “I couldn't find a website of your own, only an automatic listing page and Yellow Pages.” *Offer: your auto and marine repair services listed.*
 
 **Shops, pets, everybody else.** Call 10 AM to noon. Say: *“People check your hours on their phone before they come.”*
 
-9. **John's Pet Grooming**, Danvers<br>**978-777-7404**. “I looked you up and couldn't find a website for you, only directory listings.” *Offer: hours and how to get a grooming time.*
+8. **John's Pet Grooming**, Danvers<br>**978-777-7404**. “I looked you up and couldn't find a website for you, only directory listings.” *Offer: hours and how to get a grooming time.*
 
 **Gyms, classes, daycares.** Call 12:30 to 2:30 PM, before classes and at nap time. Say: *“Parents and new members look up the schedule before they call.”*
 
-10. **Miniature Adventures Daycare** ✓, Lynn<br>**617-838-4828**. “I couldn't find a website for Miniature Adventures, only a license listing under another name.” *Offer: your daycare's name and a spot request form.*
-11. **Brenda's Childcare** ✓, Lynn<br>**339-206-3099**. “I couldn't find a website for your daycare, and an old listing still shows your old license and number.” *Offer: your current number and open spots.*
-12. **Faith Hope & Love Family Childcare** ✓, Lynn<br>**781-518-3172**. “I couldn't find a website for you, only a licensing directory listing.” *Offer: show openings, ages and how to ask.*
-13. **Yami's Day Care** ✓, Lynn<br>**978-350-2381**. “I couldn't find a website for you, only a licensing directory listing.” *Offer: show openings, ages and how to ask.*
+9. **Brenda's Childcare** ✓, Lynn<br>**339-206-3099**. “I couldn't find a website for your daycare, and an old listing still shows your old license and number.” *Offer: your current number and open spots.*
+10. **Faith Hope & Love Family Childcare** ✓, Lynn<br>**781-518-3172**. “I couldn't find a website for you, only a licensing directory listing.” *Offer: show openings, ages and how to ask.*
+11. **Yami's Day Care** ✓, Lynn<br>**978-350-2381**. “I couldn't find a website for you, only a licensing directory listing.” *Offer: show openings, ages and how to ask.*

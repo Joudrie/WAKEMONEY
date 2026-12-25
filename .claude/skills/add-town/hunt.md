@@ -1,5 +1,5 @@
 # Find the website we missed
-Sean will call these businesses to say "I couldn't find a website for you" or "your website doesn't load". Two looks agreed, but in the first plan 9 of about 250 had a good website all along, like safarilandscapingco.com, apexremodelinginc.net and saugusdentalclinic.com. A new address, a longer name, or .net. Your only job is to find the ones like that before Sean calls.
+Sean will call these businesses to say "I couldn't find a website for you" or "your website doesn't load". Two looks agreed, but in the first plan 11 of about 300 had a good website all along, like safarilandscapingco.com, apexremodelinginc.net and saugusdentalclinic.com. A new address, a longer name, or .net. Your only job is to find the ones like that before Sean calls.
 
 Input: /root/leads/in/<pile>.json. Write /root/leads/out/<pile>.json. Scratch folder: /root/leads/tmp/<pile>. Never write in the repo folder. Today's date is in your orders.
 
