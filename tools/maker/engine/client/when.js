@@ -25,7 +25,7 @@ const spans = L => L == null ? null : appt(L) ? [] : L.map(span).sort((a, b) => 
 export const FIXED = ['12-25', '01-01', '07-04'];
 const every = on => /^\d\d-\d\d$/.test(on || '');
 // The same list with the years written out, ten years on. Days in a row for the same reason are one line
-const joined = L => { const R = [], same = (a, b) => (a.name || '') == (b.name || '') && JSON.stringify(a.hours) == JSON.stringify(b.hours); for (const x of [...L].sort((a, b) => (a?.on || '') < (b?.on || '') ? -1 : 1)) { const l = R.at(-1), end = l && (l.until || l.on); if (l?.on && x?.on && !every(x.on) && same(l, x) && x.on <= add(end, 1)) R[R.length - 1] = { ...l, until: (x.until || x.on) > end ? x.until || x.on : end }; else R.push(x); } return R; };
+const joined = L => { const R = [], same = (a, b) => (a.name || '') == (b.name || '') && (a.say || '') == (b.say || '') && JSON.stringify(a.hours) == JSON.stringify(b.hours); for (const x of [...L].sort((a, b) => (a?.on || '') < (b?.on || '') ? -1 : 1)) { const l = R.at(-1), end = l && (l.until || l.on); if (l?.on && x?.on && !every(x.on) && same(l, x) && x.on <= add(end, 1)) R[R.length - 1] = { ...l, until: (x.until || x.on) > end ? x.until || x.on : end }; else R.push(x); } return R; };
 export const yearly = (L, from = now().iso) => joined([].concat(L || []).flatMap(x => { if (!every(x?.on)) return x; if (!FIXED.includes(x.on)) throw Object.assign(Error(`holidays: “${x.on}” needs a year, like ${from.slice(0, 4)}-${x.on}. Only December 25, January 1 and July 4 can go without.`), { known: 1 }); return Array.from({ length: 11 }, (_, i) => ({ ...x, on: `${+from.slice(0, 4) + i}-${x.on}` })).filter(x => x.on >= from); }));
 const said = (site, iso) => (site.holidays || []).find(x => every(x.on) ? x.on == iso.slice(5) : x.on <= iso && iso <= (x.until || x.on));
 // When the kitchen stops, in minutes since midnight of that day. site.kitchen: 15 = that many minutes before closing, '21:45', or { fri: '21:45' }
@@ -51,6 +51,8 @@ export const shut = (site, x) => { const n = reason(x), b = n && !(x.until > x.o
 // A holiday can be one day (on) or several (on, until). The hours of one date. spans: [] = closed, null = we don't know
 export const dayHours = (site, iso) => { const o = said(site, iso), u = unsure(site, iso), H = u ? null : o ? o.hours : (site.hours || {})[DAY[weekday(iso)]]; return { iso, day: weekday(iso), name: o ? reason(o) : u, set: !!o || !!u, unsure: !!u, appt: appt(H), spans: spans(H) }; };
 const cap = s => s && s[0].toUpperCase() + s.slice(1);
+// The next day somebody's there to hear about it: today until closing time, after that the next day they're open
+export const there = (site, at = now()) => { let d = at.iso; for (let i = 0; i < 40; i++, d = add(d, 1)) { const { spans: L, appt } = dayHours(site, d); if (!L || appt || L.length && (d != at.iso || at.min < L.at(-1)[1])) return d; } return at.iso; };
 export const allDay = L => L?.length == 1 && L[0][1] - L[0][0] >= 1440;
 // '8 to 5', '11 to 2, 5 to 9', 'Noon to 8', 'Closed', '' when we don't know
 export const text = L => L == null ? '' : !L.length ? 'Closed' : allDay(L) ? 'Open 24 hours' : cap(L.map(([a, b]) => `${time(a)} to ${time(b)}`).join(', '));
@@ -63,7 +65,7 @@ export const open = (site, at = now()) => {
   if (cur) { // runs on over midnight into the next day's hours, for places that never close
     let end = cur[1], iso = at.iso, n = 0; while (end >= 1440 && n < 8) { iso = add(iso, 1); const j = dayHours(site, iso).spans?.find(([a]) => a <= end - 1440); if (!j) break; end = j[1]; n++; }
     const stop = n ? null : stops(site, late ? add(at.iso, -1) : at.iso, late || cur), food = stop == null ? null : late ? stop - 1440 : stop;
-    const back = quiet(site, at.iso, at.min); if (back != null && (n || back < end)) { const say = `Phones are back at ${time(back, 1)}`; return { ...none, known: true, on: true, quiet: true, word: 1, until: time(end, 1), name: T.name, long: say, short: say }; }
+    const back = quiet(site, at.iso, at.min); if (back != null) { const say = n || back < end ? `Phones are back at ${time(back, 1)}` : `Phones are off. Open until ${time(end, 1)}`; return { ...none, known: true, on: true, quiet: true, word: 1, until: time(end, 1), name: T.name, long: say, short: say }; }
     if (food != null && at.min >= food - 45) { const say = at.min < food ? `Kitchen open until ${time(food, 1)}` : `Kitchen’s closed, open until ${time(end, 1)}`; return { ...none, known: true, on: true, soon: true, word: 1, until: time(end, 1), name: T.name, long: say, short: say }; }
     const C = !late && come(site, at.iso); if (C?.length && !n) {
       const L = site.come.label, on = C.find(([a, b]) => at.min >= a && at.min < b), next = C.find(([a]) => a > at.min), A = String(site.come.after || '').replace(/,?\s*(until|till|by|to)\s.*$/i, ''), stay = time(end, 1), R = { ...none, known: true, on: true, soon: end - at.min <= 45, word: 1, until: stay, name: T.name };

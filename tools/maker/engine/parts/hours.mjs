@@ -1,5 +1,5 @@
 // Hours, address, phone and directions together: the thing people come for. Open now, today and the holidays are painted by client/every.js.
-import { week, guess, noHours, callWho, me, once } from './lib.mjs';
+import { week, guess, noHours, callWho, me, once, soft, tell } from './lib.mjs';
 import { yearly, dates, text, time, allDay, dayHours, appt, reason, again, shut, DAY, NAME } from '../client/when.js';
 const cap = s => s[0].toUpperCase() + s.slice(1);
 // Another number they want people to call, and whose it is. site.phones: [{ number, label: 'Northgate Towing', say }]. A plain number in there may be on the page, but isn't shown here
@@ -30,7 +30,7 @@ export const note = (site, h) => { const n = String(site.hoursNote || '').trim()
 export const known = site => week(site).some(d => d.spans);
 // mine: hours that only this one can say, so a style that draws its own steps aside (photo only wraps this one, and clean's is drawn here because its own can't do holidays of several days). after: what goes under a style's own
 export default { prep: once, mine: (site, o, h) => h?.style == 'clean' ? known(site) || !!site.hoursNote : h?.style != 'photo' && (DAY.some(d => appt(site.hours?.[d])) || (!known(site) && !!site.hoursNote)), after: phones, html(site, o, h) {
-  const K = known(site); if (!K && !site.hoursNote && !site.at) return ''; const act = K ? '' : [site.first, 'book', 'quote', 'call', 'text', 'email'].find(a => ['book', 'quote', 'call', 'text', 'email'].includes(a) && h.href(a));
+  const K = known(site); if (!K && !site.hoursNote && !site.at) return ''; if (o.photo && soft(site, o.photo)) tell(`hours: the photo “${o.photo}” isn’t sharp enough to stand big next to the hours. Pick another one.`); const act = K ? '' : [site.first, 'book', 'quote', 'call', 'text', 'email'].find(a => ['book', 'quote', 'call', 'text', 'email'].includes(a) && h.href(a));
   if (K && h.style == 'clean') return `<div class="visit${o.photo ? ' has-pic' : ''}"><div class="v-hours"${guess(site.hours, 'hours', h)}><p class="v-now" data-live><span data-open="long">Hours</span></p>${holidays(site, h)}${strip(site, h)}${every(site, h)}${site.hoursNote ? `<p class="h-note">${h.esc(site.hoursNote)}</p>` : ''}</div>${where(site, h, 0)}<div class="v-do">${h.act('call', { cls: 'btn', label: site.phone })}${h.act('directions', { cls: 'btn' })}${texts(site, h) ? h.act('text', { cls: 'btn' }) : ''}</div>${o.photo ? `<div class="v-pic">${h.pic(o.photo, { sizes: '(min-width: 900px) 50vw, 100vw' })}</div>` : ''}</div>`;
   return `<div class="visit">${K || site.hoursNote ? `<div class="v-hours${K ? '' : ' no-hours'}"${guess(site.hours, 'hours', h)}>${K ? `${nowLine}${holidays(site, h)}${table(site, h)}${site.hoursNote ? `<p class="h-note">${h.esc(site.hoursNote)}</p>` : ''}` : `${note(site, h)}${holidays(site, h)}${act ? `<div class="row">${h.act(act, { cls: 'btn main' })}</div>` : ''}`}</div>` : ''}${where(site, h)}${o.photo ? `<div class="v-pic">${h.pic(o.photo, { sizes: 'auto, (min-width: 900px) 40vw, 100vw' })}</div>` : ''}</div>`;
 } };

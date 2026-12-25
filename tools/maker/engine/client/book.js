@@ -1,5 +1,5 @@
 // Asking for a time: shows only the days and times they're open, never one that has passed, and writes the message as you pick.
-import { now, add, dayHours, come, date, weekday, DAY, NAME } from './when.js';
+import { now, add, dayHours, come, date, weekday, there, apart, DAY, NAME } from './when.js';
 import { finish, keep, carry, realPhone } from './send.js';
 const PART = [['Morning', 0, 720], ['Afternoon', 720, 1020], ['Evening', 1020, 1800]], two = n => String(n).padStart(2, '0');
 export const clock = m => { m %= 1440; const h = Math.floor(m / 60); return `${(h + 11) % 12 + 1}${m % 60 ? ':' + two(m % 60) : ''} ${h < 12 ? 'am' : 'pm'}`; };
@@ -9,8 +9,8 @@ export const times = (site, iso, step = 0, at = now(), min = 0) => {
   for (const [a, b] of S) for (let x = a; x + k <= b; x += k) if (x > from && (!min || all.some(([y, z]) => x >= y && x + min <= z))) T.push(x); if (!T.length || step && !soft) return T.map(clock);
   const P = PART.filter(([, a, b]) => T.filter(x => x >= a && x < b).length > 1).map(p => p[0]); return [...(P.length > 1 || soft ? P : []), ...(soft ? [] : T.map(clock))];
 };
-// The next days that have a time left, from `lead` days on
-export const days = (site, lead = 0, step = 0, at = now(), want = 7, min = 0) => { const L = []; for (let i = Math.max(0, lead); i < lead + 45 && L.length < want; i++) { const iso = add(at.iso, i); if (times(site, iso, step, at, min).length) L.push(iso); } return L; };
+// The next days that have a time left, from `lead` days on, counted from the next time somebody's there to hear it
+export const days = (site, lead = 0, step = 0, at = now(), want = 7, min = 0) => { const L = [], a = lead > 0 ? lead + apart(at.iso, there(site, at)) : 0; for (let i = a; i < a + 45 && L.length < want; i++) { const iso = add(at.iso, i); if (times(site, iso, step, at, min).length) L.push(iso); } return L; };
 // The finished message
 export const words = v => { const when = !v.iso ? '' : ` ${date(v.iso)}${!v.time ? '' : /\d/.test(v.time) ? ` at ${v.time}` : `, in the ${v.time.toLowerCase()}`}`; return [`Hi${v.name ? `, this is ${v.name}` : ''}. Can ${v.go ? 'you come' : 'I come in'}${when}?`, v.what && `For: ${v.what}`, v.where && `Where: ${v.where}`, v.phone && `My number: ${v.phone}`, v.note && `Note: ${v.note}`].filter(Boolean).join('\n'); };
 
@@ -24,7 +24,7 @@ export default (el, o, t) => {
   const fill = () => { if (!D.length) return; const p = pick('.times'), T = times(site, pick('.days'), o.step, at, min()), k = Math.max(0, T.indexOf(p)); tbox.innerHTML = T.map((x, i) => pill('time', 'time', x, i == k, x)).join(''); tbox.scrollLeft = 0; }; box.addEventListener('change', fill); week(); fill(); $('.b-what', f).addEventListener('change', () => { if (D.length) { week(); fill(); } });
   const now_ = () => ({ go: o.go, what: pick('.b-what') || val('what'), iso: pick('.days'), time: pick('.times'), ...Object.fromEntries(K.map(k => [k, val(k)])) });
   if (was.what) { const r = $$('.b-what input', f).find(x => x.value == was.what); if (r) r.checked = true; else if (E('what')) E('what').value = was.what; } K.forEach(k => { if (was[k] && E(k)) E(k).value = was[k]; }); if (was.note) $('.b-more', f).open = true;
-  carry($('.b-what', f)); if (D.length && min()) { week(); fill(); }
+  carry($('.b-what', f), t); if (D.length && min()) { week(); fill(); }
   const there = k => E(k)?.getClientRects().length, seen = k => there(k) && !val(k), row = k => E(k).closest('p,fieldset');
   finish(f, t, { words: () => words(now_()), subject: () => `Asking for a time${D.length ? ', ' + date(pick('.days')) : ''}`, sent: () => { const { iso, time, go, ...v } = now_(); mem.set(v); }, missing: () => seen('what') ? [row('what'), 'What do you need?'] : seen('name') ? [row('name'), 'What’s your name?'] : o.go && seen('where') ? [row('where'), 'Put in the address.'] : there('phone') && val('phone') && !realPhone(val('phone')) ? [row('phone'), 'Put in the whole phone number, with the area code.'] : null });
 };

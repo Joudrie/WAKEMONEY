@@ -1,4 +1,5 @@
 // Shared by the parts while the site is built: prices, the list cleaned up, and what the scripts need to know.
+import { looks } from '../looks.mjs';
 import { DAY, NAME, dayHours, WHEN, come, text } from '../client/when.js';
 // A price as the owner wrote it → a list of prices. A bare number gets a dollar sign
 export const prices = p => (Array.isArray(p) ? p : p == null || p === '' ? [] : [p]).map(x => typeof x == 'number' ? '$' + (x % 1 ? x.toFixed(2) : x) : String(x));
@@ -19,6 +20,21 @@ export const once = (site, o, h) => { if (said(o.head) && said(o.head) == title(
 export const sameHead = (o, h, name) => !!said(name) && said(name) == (said(o.head) || title(h));
 // Languages they speak, site.speaks: [{ say, lang }]. The owner's own sentence, with its language on it, so a phone reads it out right. The build puts it under the first screen, on contact and at the bottom of every page
 export const speaks = (site, h) => [].concat(site.speaks || []).filter(x => x?.say).map(x => `<p class="speaks" lang="${h.esc(x.lang || 'en')}"${guess(x, x.say, h)}>${h.esc(x.say)}</p>`).join('');
+// Somebody's own part that already prints the section's headline or say: then the build doesn't print it again
+const bare = x => String(x).replace(/<[^>]+>|\s+/g, '');
+export const twice = (x, words, h, tag = 'p') => { const w = bare(h.esc([].concat(words || []).join(' '))); return !!w && [...String(x).matchAll(new RegExp(`<(${tag})\\b[^>]*>([\\s\\S]*?)</\\1>`, 'gi'))].some(m => bare(m[2]) == w); };
+// Towns the owner said no to: a name in `left` with a reason like “they don't go there, it's too far”
+export const never = site => Object.entries(site.left || {}).filter(([k, v]) => /^[A-Z][a-z’']+( [A-Z][a-z’']+){0,2}$/.test(k) && /\btoo far\b|\b(don.t|do not|doesn.t|won.t|not|never) (go|travel|serve|drive|work|come|cover|plow|deliver)\b|\bout of (the|their|our) (area|way)\b/i.test(v) && ![].concat(site.area || []).includes(k)).map(([k]) => k);
+// A choice for only some towns: { Plowing: { in: ['North Reading'], say: 'We only plow in North Reading.' } }. The owner's words (then) win when they name the town
+const DOES = /^(plow|mow|tow|haul|paint|clean|wash|groom|board|walk|sand|install|repair|seed|deliver|cater)ing$/i;
+export const justIn = (site, W, then = {}) => Object.fromEntries(W.map(w => {
+  const n = Array.isArray(w) ? w[0] : w?.name || w, only = onlyOf(site, w), own = then?.[n]?.say ?? (typeof then?.[n] == 'string' ? then[n] : ''), v = DOES.exec(n)?.[1]; let r = /\b(not|except|no)\b/i.test(only) ? '' : only;
+  const IN = [...new Set([...[].concat(site.area || []), site.town].filter(Boolean).map(String))].sort((a, b) => b.length - a.length).filter(t => { const x = r.replace(new RegExp(`\\b${t.replace(/[^\w ]/g, '.')}\\b`, 'i'), ' '), hit = x != r; r = x; return hit; });
+  return [n, IN.length && { in: IN, say: IN.some(t => own.includes(t)) ? own : me(site, v ? `We only ${v.toLowerCase()} in ${and(IN)}.` : `${n}: only in ${and(IN)}.`) }];
+}).filter(x => x[1]));
+// A photo that isn't for the full width: small: 1 in site.json, or “no” in photos/look.txt (soft, hazy). few = too few dots by itself. How many pixels it may be drawn from
+let LOOK; export const soft = (site, f) => { const n = String(f).replace(/\.(webp|jpe?g|png)$/i, ''); LOOK ??= looks(process.cwd()) || {}; return !!LOOK[n]?.small || (site.photos || []).some(p => p?.small && p.file == n); };
+export const dots = (site, f, w) => soft(site, f) ? Math.min(w, 640) : w;
 // Something to tell whoever builds the site, once
 const told = new Set(); export const tell = s => { if (!told.has(s)) { told.add(s); console.log('Look at: ' + s); } };
 export const slug = s => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'x';
@@ -59,7 +75,7 @@ export const onePrice = (site, sizes) => !site.list ? site : { ...site, list: si
 // Things they only do in some places, or for some people: only: 'North Reading only' on an item of the list or on a choice of a form. [[name, only]]
 export const onlys = site => { const R = new Map(); for (const x of [...(site.list || []).flatMap(g => g.items || []), ...[site.quote?.what, site.book?.what].flatMap(w => [].concat(w || []))]) if (x?.name && x.only) R.set(x.name, x.only); return [...R]; };
 export const onlyOf = (site, w) => w?.only || onlys(site).find(([n]) => n == (Array.isArray(w) ? w[0] : w?.name || w))?.[1] || '';
-export const withOnly = x => x?.only ? { ...x, note: [String(x.note || '').replace(/\.$/, ''), x.only].filter(Boolean).join('. ') } : x;
+export const withOnly = x => x?.only && !String(x.note || '').toLowerCase().includes(String(x.only).toLowerCase()) ? { ...x, note: [String(x.note || '').replace(/\.$/, ''), x.only].filter(Boolean).join('. ') } : x;
 // What a section, a row or a button only says some of the time. from, until = dates ('12-01' = every year), when = 'open' or 'before 10:00', else = what a line says the rest of the time, for = what it's about, for the form it goes to. Goes on the tag, parts/every.mjs and client/every.js do the rest
 export const marks = (h, x) => {
   if (!x || typeof x != 'object' || Array.isArray(x)) return ''; const bad = s => { throw Object.assign(Error(s), { known: 1 }); }, D = /^(\d{4}-)?\d\d-\d\d$/; for (const k of ['from', 'until']) if (x[k] && !D.test(x[k])) bad(`${k}: “${x[k]}” has to look like 2026-12-01, or 12-01 for every year.`); if (x.when && !WHEN.test(x.when)) bad(`when: “${x.when}” has to be "open" or like "before 10:00".`);
@@ -72,9 +88,14 @@ export const linked = (h, text) => { let s = h.esc(text); for (const [id, re] of
 // Two buttons that do the same thing: the same address, or "Text us" next to a form that only writes a text
 export const same = (site, a, b, h) => a == b || !!h && h.href(a) == h.href(b) || [a, b].includes('quote') && site.quote?.type == 'ask' && !/^https?:/.test(site.quote.url || '') && [a, b].includes(site.text ? 'text' : site.email ? 'email' : 'call');
 // The ages a class is for: [3, 4], from ages, or read from who: 'Ages 7 to 9', '11 and up', 'Grownups'. null = it doesn't say, so it's for everybody
+export const KID = /\b(kids?|child(ren)?|teens?|youth|junior|toddlers?|bab(y|ies)|grades?)\b/i, GROWN = /adult|grown|all ages|any age|every(one|body)/i;
 export const ages = c => {
-  if (c.ages != null) { const L = [].concat(c.ages).map(Number); return L.length < 2 ? [L[0], L[0]] : [Math.min(...L), Math.max(...L)]; } const s = String(c.who || ''); if (/month/i.test(s)) return null;
-  let m = /(\d+)\s*(?:\+|(?:and|or|&) (?:up|older|over))/i.exec(s); if (m) return [+m[1], 99]; if (m = /(\d+)\s*(?:to|-|–|and|or|&)\s*(\d+)/i.exec(s)) return [+m[1], +m[2]]; if (m = /under (\d+)/i.exec(s)) return [0, m[1] - 1]; if (/adult|grown/i.test(s)) return [18, 99]; if (/teen/i.test(s)) return [13, 17]; return (m = /\bages? (\d+)/i.exec(s)) ? [+m[1], +m[1]] : null;
+  if (c.ages != null) { const L = [].concat(c.ages).map(Number); return L.length < 2 ? [L[0], L[0]] : [Math.min(...L), Math.max(...L)]; } const s = String(c.who || ''), all = [c.name, c.group, s].join(' '), y = n => Math.floor(n / 12); let m;
+  if (/month/i.test(s)) return (m = /(\d+)\s*(?:to|-|–)\s*(\d+)\s*month/i.exec(s)) ? [y(m[1]), y(m[2])] : (m = /(\d+)\s*months?\s*(?:to|-|–)\s*(\d+)/i.exec(s)) ? [y(m[1]), +m[2]] : null; if (/\bgrades?\b/i.test(s)) return null;
+  // “11 and up” in a class for kids or teens stops at 17, unless it says grownups
+  if (m = /(\d+)\s*(?:\+|(?:and|or|&) (?:up|older|over))/i.exec(s)) return [+m[1], m[1] > 15 || GROWN.test(all) ? 99 : 17]; if (m = /(\d+)\s*(?:to|-|–|and|or|&)\s*(?:adult|grown)/i.exec(s)) return [+m[1], 99]; if (m = /(\d+)\s*(?:to|-|–|and|or|&)\s*(\d+)/i.exec(s)) return [+m[1], +m[2]]; if (m = /under (\d+)/i.exec(s)) return [0, m[1] - 1]; if (m = /\bages? (\d+)/i.exec(s)) return [+m[1], +m[1]];
+  // no number: the words, in who first and then in its name
+  for (const t of [s, all]) { const g = /adult|grown/i.test(t), n = /teen/i.test(t); if (g) return n ? [13, 99] : KID.test(t) ? null : [18, 99]; if (n) return [13, 17]; } return null;
 };
 // What a button to a number says: whose number it is. 'Call Northgate Towing'
 export const callWho = (site, n) => { const d = x => String(x).replace(/\D/g, '').slice(-10), w = [].concat(site.phones || []).find(x => x?.label && d(x.number) == d(n))?.label; return !w ? `Call ${n}` : /^(call|text)\b|\?$/i.test(w) ? w : `Call ${w}`; };

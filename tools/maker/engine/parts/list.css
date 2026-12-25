@@ -8,6 +8,8 @@
 :where(.group h3:focus){outline:0}
 :where(.i-name,.i-note){overflow-wrap:break-word;min-width:0}
 .item{grid-template-columns:minmax(0,auto) 1fr auto}
+/* under the bar that comes down on a computer. That one has the main button already */
+@media(min-width:900px){body:has(>.tbar) .p-list .jump{top:var(--top)}body:has(>.tbar .btn) .p-list .j-do.j-do{display:none}}
 @media print{.jump,.p-list .more{display:none!important}.groups{display:block!important;columns:2;column-gap:36px}.item{break-inside:avoid}.group{margin-bottom:24px}.g-top{break-after:avoid}.i-pic{display:none}}
 /* a group without a name or anything else on top has no bare line there */
 .g-top:empty,.g-top:has(>h3:empty:only-child){display:none}
@@ -17,10 +19,8 @@
 [data-cols] .g-cols i{min-width:0;width:auto;font-family:var(--text);font-size:1rem;font-stretch:100%;text-align:right;align-self:end}
 [data-cols] .i-prices .i-price.i-price.i-price{min-width:0;width:auto;text-align:right;white-space:nowrap;font-size:var(--ps)}
 [data-cols] .i-prices .i-price.i-price.i-price:only-child{grid-column:1/-1}
-/* one price where the others have sizes: under its own name at the left, so nobody takes it for the price of a size. A picture next to it stays next to all of it */
-[data-cols] .items .i-one.i-one :is(.i-name,.i-prices.i-prices,.i-note){grid-area:auto/1/auto/-1;justify-self:start;align-self:start;margin:0;text-align:left}
-[data-cols] .items .i-one .i-prices.i-prices{justify-content:start}[data-cols] .items .i-one .i-dots{display:none}
-[data-style=bold] [data-cols] .items .i-one.has-pic.has-pic :is(.i-name,.i-prices.i-prices,.i-note){grid-column:2/-1}[data-style=bold] [data-cols] .items .i-one.i-one .i-pic{grid-row:1/span 3}[data-style=bold] [data-cols] .items .i-one.i-one .i-prices.i-prices{margin-block:7px 3px}
+/* one price where the others have sizes: on the name's line, at the right edge like in a group without sizes. list.mjs puts these after the ones with sizes, and a little space keeps it from looking like the price of the last size */
+[data-cols] .item:not(.i-one)+.i-one{margin-top:18px}
 /* the unseen copies that make a column as wide as its widest price or the words over it */
 [data-cols] :is(.g-cols i,.i-price:not(:only-child))::before,[data-cols] :is(.g-cols i,.i-price:not(:only-child))::after{display:block;height:0;overflow:hidden;visibility:hidden;white-space:pre;content:var(--w," ");contain:layout;font-variant-numeric:tabular-nums;letter-spacing:0;word-spacing:0;font-family:var(--pf);font-size:var(--ps);font-weight:var(--pw,600);font-stretch:var(--pt,100%)}
 [data-cols] :is(.g-cols i,.i-price:not(:only-child))::after{content:var(--h," ");font-family:var(--text);font-size:1rem;font-stretch:100%}
@@ -30,7 +30,7 @@
 [data-style=bold] [data-cols~=mid]{--ps:1.8rem}[data-style=bold] [data-cols~=long]{--ps:1.5rem}
 @media(min-width:900px){[data-style=classic] [data-cols]{--ps:1.25rem}[data-style=bold] [data-cols]{--ps:3rem;--pg:24px}[data-style=bold] [data-cols~=mid]{--ps:2.5rem}[data-style=bold] [data-cols~=long]{--ps:2.1rem}[data-style=bold] .p-list .item{padding-right:20px}[data-style=bold] .p-list .item:not(.has-pic){padding-left:20px}}
 /* a phone has no room for these next to the names: they go under them */
-@media(max-width:1199px){[data-cols~=low] .i-dots{display:none}[data-cols~=low] .item .i-prices.i-prices{grid-area:3/1/4/-1;justify-self:end;margin-top:4px}[data-cols~=low] .g-cols{grid-column:1/-1;justify-self:end}[data-style=bold] [data-cols~=low]{--ps:1.6rem;--pg:14px}[data-style] [data-cols^="4"],[data-style] [data-cols^="5"]{--ps:1.05rem;--pg:8px}[data-style=bold] [data-cols^="4"]{--ps:1.45rem}}
+@media(max-width:1199px){[data-cols~=low] .item:not(.i-one) .i-dots{display:none}[data-cols~=low] .item:not(.i-one) .i-prices.i-prices{grid-area:3/1/4/-1;justify-self:end;margin-top:4px}[data-cols~=low] .g-cols{grid-column:1/-1;justify-self:end}[data-style=bold] [data-cols~=low]{--ps:1.6rem;--pg:14px}[data-style] [data-cols^="4"],[data-style] [data-cols^="5"]{--ps:1.05rem;--pg:8px}[data-style=bold] [data-cols^="4"]{--ps:1.45rem}}
 /* photo draws its own list: there the columns are as wide as what's in them */
 [data-style=photo] .g-in:has(.i-price:nth-child(2)){display:grid;grid-template-columns:minmax(0,1fr) repeat(2,auto);align-content:start}
 [data-style=photo] .g-in:has(.i-price:nth-child(3)){grid-template-columns:minmax(0,1fr) repeat(3,auto)}
@@ -38,7 +38,7 @@
 [data-style=photo] .g-in:has(.i-price:nth-child(2)) :is(.g-line,.items,.item){display:grid;grid-column:1/-1;grid-template-columns:subgrid;column-gap:14px}
 [data-style=photo] .g-in:has(.i-price:nth-child(2)) :is(.g-cols,.i-prices){display:grid;grid-column:2/-1;grid-template-columns:subgrid;column-gap:14px;margin:0}
 [data-style=photo] .g-in:has(.i-price:nth-child(2)) :is(.g-cols i,.i-price){min-width:2.6rem;white-space:nowrap}
-[data-style=photo] .g-in .i-price:only-child{grid-column:1/-1}[data-style=photo] .g-in:has(.g-cols) .item:has(.i-price:only-child) :is(.i-name,.i-prices.i-prices,.i-note){grid-area:auto/1/auto/-1;justify-self:start;text-align:left}[data-style=photo] .g-in:has(.g-cols) .item .i-price:only-child{text-align:left;min-width:0}
+[data-style=photo] .g-in .i-price:only-child{grid-column:1/-1;text-align:right}[data-style=photo] .g-in:has(.g-cols) .item:has(.i-price:nth-child(2))+.item:has(.i-price:only-child){margin-top:18px}
 /* clean writes the size next to the price. On a phone those stand under each other too */
 @media(max-width:899px){[data-style=clean] .lists .sizes .i-prices.i-prices{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0 12px;padding-right:0;white-space:normal;text-align:right}[data-style=clean] .lists .sizes .i-prices:has(>:nth-child(3))>span>i{display:block}}[data-style=clean] .lists .i-price{white-space:nowrap}
 /* “Call us” in place of a price, on a phone */
@@ -51,3 +51,10 @@
 /* fixes.css gives warm's columns a least width of their own, which pulled the words and the prices apart */
 [data-style=warm] [data-cols] :is(.g-cols i,.i-price){min-width:0!important}
 @media(max-width:359px){[data-style=warm] [data-cols]{--ps:1.05rem;--pg:8px}[data-style] [data-cols^="4"],[data-style] [data-cols^="5"]{--ps:1rem;--pg:5px}[data-style=photo] .g-in:has(.i-price:nth-child(4)) .i-name{grid-column:1/-1}}
+/* a photo, a note and a price in one row on a narrow phone: the note gets the whole width under them */
+@media(max-width:389px){:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)){display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center}:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)) .i-say{display:contents}:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)) .i-dots{display:none}:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)) .i-pic{grid-area:1/1;width:72px;height:72px;margin:0}:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)) .i-name{grid-area:1/2;align-self:center}:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)) .i-prices{grid-area:1/3;margin:0;align-self:center}:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)) .i-note{grid-area:2/1/3/-1}}
+/* the size that's only read out loud, not in the big lettering: it stuck out of the page */
+.i-price .sr{font-size:1px}
+/* bold's prices leave room for the names on the narrowest phones and where two groups stand next to each other on a small computer */
+@media(max-width:374px){[data-style=bold] [data-cols][data-cols]{--ps:1.35rem;--pg:8px}}
+@media(min-width:900px) and (max-width:1199px){[data-style=bold] [data-cols][data-cols]{--ps:1.6rem;--pg:12px}}

@@ -13,5 +13,6 @@
 .c-price{grid-row:1;grid-column:3;font-weight:700}
 .c-join{grid-column:2/-1;justify-self:start;display:inline-flex;align-items:center;min-height:48px;font-weight:600;text-underline-offset:.25em}
 @media (min-width:900px){.c-days{display:none}.week-of{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:20px}.c-day,.c-day.on{display:block}.c-day li{grid-template-columns:minmax(0,1fr)}.c-day time,.c-price,.c-who,.c-join{grid-row:auto;grid-column:auto}.c-day time span{display:inline}.c-day.today h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.3em}}
+@media (min-width:900px){[data-style=classic] .c-day .c-join{justify-self:center}[data-style=photo] .c-day .c-off{margin:0;padding:10px 16px}}
 @media (scripting:none){.c-day{display:block}.c-days,.c-groups{display:none}}
-@media print{.c-day{display:block;break-inside:avoid}.c-days,.c-groups,.c-join{display:none}}
+@media print{.c-day{display:block;break-inside:avoid}.c-days,.c-groups,.c-join:not(.c-drop){display:none}}

@@ -1,7 +1,9 @@
-// Who they are, in the owner's words. site.about { text: ['paragraph', …], photo, caption, sign }. max: 2 with more: 'More about us' makes a short one
-import { whole, once } from './lib.mjs';
+// Who they are, in the owner's words. site.about { text: ['paragraph', …], photo, caption, sign }. max: 2 with more: 'More about us' makes a short one. A button of its own: act, words, tel or url, with label
+import { whole, once, size, soft, dots } from './lib.mjs';
+import { goes } from './send.mjs';
 const arr = x => x == null || x === '' ? [] : [].concat(x);
 export default { prep: once, html(site, o, h) {
-  const a = { ...site.about, ...o }, all = arr(a.text); if (!all.length) return ''; const more = o.max && all.length > o.max || o.more ? whole(h, 'about', o.more || 'More about us') : '', T = more && o.max ? all.slice(0, o.max) : all;
-  return `<div class="who${a.photo ? '' : ' nopic'}">${a.photo ? `<figure>${h.pic(a.photo, { sizes: 'auto, (min-width: 900px) 45vw, 100vw' })}${a.caption ? `<figcaption>${h.esc(a.caption)}</figcaption>` : ''}</figure>` : ''}<div class="words">${T.map(p => `<p>${h.esc(p)}</p>`).join('')}${a.sign ? `<p class="sign">${h.esc(a.sign)}</p>` : ''}${more}</div></div>`;
+  const a = { ...site.about, ...o }, all = arr(a.text), go = goes(site, h, a); if (!all.length) return ''; const more = o.max && all.length > o.max || o.more ? whole(h, 'about', o.more || 'More about us') : '', T = more && o.max ? all.slice(0, o.max) : all;
+  const img = a.photo ? h.pic(a.photo, { sizes: 'auto, (min-width: 900px) 45vw, 100vw' }) : '', w = img ? size(img)[0] : 0, small = img && (w < 640 || soft(site, a.photo));
+  return `<div class="who${img ? '' : ' nopic'}${small ? ' is-small' : ''}"${small ? ` style="--px:${dots(site, a.photo, w)}px"` : ''}>${img ? `<figure>${img}${a.caption ? `<figcaption>${h.esc(a.caption)}</figcaption>` : ''}</figure>` : ''}<div class="words">${T.map(p => `<p>${h.esc(p)}</p>`).join('')}${a.sign ? `<p class="sign">${h.esc(a.sign)}</p>` : ''}${go ? `<div class="row">${go}</div>` : ''}${more}</div></div>`;
 } };
