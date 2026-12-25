@@ -1,0 +1,59 @@
+make the site
+Kind: classes (dance studio)
+Style: clean
+Business: Miss Odette’s School of Dance
+Town: Stoneham
+Phone: (781) 555-0144
+Address: 60 Tolland Mill Rd, the old mill building, second floor
+Color: like the logo
+First button: Try a free class
+Second button: Class schedule
+Class schedule: yes, nothing yet, she prints it and tapes it on the door
+Online booking: no
+Show prices: yes
+Photo gallery: yes
+Meet the team: Miss Odette (ballet), Miss Renata (tap and jazz), Mr. Calvin (hip hop)
+Questions and answers: yes, what to wear, can parents watch, what if we miss one
+Something that moves: yes, you pick
+Services:
+- Monday:
+- 4:00 to 4:40 Tiny Toes, 3 and 4 yrs (Odette)
+- 4:45 to 5:30 pre ballet 5 6 yrs
+- 5:30 to 6:30 Ballet 1, 7 to 9
+- Tuesday:
+- 4:30 Tap 1 ages 6-8 till 5:15 (Renata)
+- 5:15-6:15 jazz 1, 7 to 10
+- 6:15 to 7:15 Jazz 2, 11 and up
+- Wednesday:
+- 4:45 to 5:45 Hip hop 1, 7-10 Mr Calvin
+- 5:45 to 6:45 Hip hop 2 11 up
+- 5:45 to 7:00 Ballet 2, 10 to 13 (other room)
+- Thursday:
+- 4:30 to 5:15 Tap 2 ages 9 to 12
+- 6:00 to 7:30 Ballet 3 / pointe, 13 and up, Odette has to say yes first
+- 7:30-8:30 Grownup ballet!! no experience, $18 drop in
+- Saturday:
+- 9:00 to 9:40 Tiny Toes
+- 9:45 to 10:30 pre ballet
+- 10:30 to 11:30 Ballet 1
+- Tuition:
+- One class a week: $72 a month
+- Two classes a week: $130 a month
+- Three or more: ask
+- Registration: $35 per family per year
+- Second kid in the family: 10% off
+Hours: Desk is open when there’s class
+Holidays: Closed Dec 24 to Jan 3. Winter classes start back Mon Jan 4
+Photos: the owner sends them, 6 so far
+Logo: yes, her nephew made it, she loves it
+Web address: don’t know
+Email for the site: missodette@example.com
+Texts go to: don’t know
+About them: Odette Carbonneau opened it in 1994 in her church basement with 11 kids. Moved to the mill in 2003. She danced in Montreal before that. Nobody gets cut, everybody is in the June show. Please put how proud we are of Lily Pruitt from the Tuesday class, shes 9, she got into the Nutcracker in Boston!! Her family lives right over on Franklin St so everybody knows her
+Site they like: don’t know
+Don’t want: Sexy costumes, dark moody pictures, anything that looks like a competition team
+Who decides: Odette
+Notes: What to wear: leotard and pink tights for ballet, hair in a bun, tap and jazz anything you can move in, hip hop clean sneakers not the ones from outside. Parents watch the last class of every month, not the other ones. Miss one, make it up in any class at your level in 30 days. She asked can parents just pay the tuition on the site, right now its checks in the kids shoe bags and she finds them in April. She doesnt have Square or anything
+Still missing: web address, can the phone get texts
+
+(Pretend owner for testing.)

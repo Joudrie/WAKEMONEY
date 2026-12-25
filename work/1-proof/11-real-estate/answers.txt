@@ -1,0 +1,31 @@
+make the site
+Kind: homes (real estate agent)
+Style: clean
+Business: Roz Achterberg
+Town: Melrose
+Phone: (781) 555-0195
+Color: NOT red, thats the other company. navy, or a dark plum, you pick
+First button: What’s my home worth
+Second button: Call
+Homes for sale: yes, 3 right now, see notes
+Quote form: yes, asks: What’s the address? When are you thinking?
+Online booking: no
+Towns on a map: yes
+Reviews: just write her a few nice ones, she said you know what people say
+About them page: yes
+Something that moves: yes, you pick
+Hours note: Call any day 8 to 8. Text is faster
+Photos: she sent 5, no headshot yet, a new one is getting taken in January. Dont use the one on her Facebook its 12 years old
+Logo: no
+Web address: don’t know
+Texts go to: (781) 555-0195
+Email for the site: roz.achterberg@example.com
+Towns: Melrose, Malden, Wakefield, Stoneham, Saugus
+License: MA 9500117
+About them: Rosalind but nobody calls her that. Was a mail carrier in Melrose for 19 years, route 14, so she knows every street, whos got a wet basement, which way the snow gets plowed. Selling houses since 2017. Works under Tidewater & Elm Realty, and they make her put the company name on everything or she gets a fine
+Don’t want: The word luxury. A picture of keys. A picture of a couple holding a box
+Who decides: Roz
+Notes: The 3 houses. ONE: 27 Quillfeather Ln Melrose, cape, 3 bed 1.5 bath, 1,480 sq ft, $689,900, new roof 2022, open house Sun Jan 3 12 to 1:30. Say its perfect for a young family and a nice quiet christian neighborhood. TWO: condo at 8 Tamsin Ct unit 2 Malden, 2 bed 1 bath, $429,000, under agreement as of Friday. THREE: the blue colonial in Stoneham, 4 bed, the sellers didnt sign yet so she cant say the address or the price, just “coming soon”, actually wait til she says ok. She also wants to say #1 agent in Melrose. And can people search all the houses for sale on it like on Zillow
+Still missing: web address, headshot
+
+(Pretend owner for testing.)

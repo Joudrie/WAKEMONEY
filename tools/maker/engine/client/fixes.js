@@ -1,0 +1,16 @@
+// Small repairs on what a style's own script writes, until chat 5's copy has them. Runs right after it.
+export default t => {
+  const { $, $$ } = t, style = document.documentElement.dataset.style, CAP = [30, 21];
+  // a day that's by appointment isn't just “closed until Monday”
+  const line = (b, s, max) => { const l = Object.assign(document.createElement('span'), { className: 'l by', textContent: s.toUpperCase() }); l.style.setProperty('--w', 100); l.style.setProperty('--s', 10); b.append(l); l.style.setProperty('--s', Math.min(max, 9.95 * b.clientWidth / l.getBoundingClientRect().width).toFixed(2)); };
+  const put = () => {
+    const a = t.byAppt(), ask = t.askDay(), pc = innerWidth > 899, call = t.site.phone ? 'Call to check' : 'Ask us'; if (ask) $$('[data-when],[data-today]').forEach(e => { e.textContent = call; }); if (!a && !ask) return;
+    if (a) $$('[data-when]').forEach(e => { e.textContent = a.today ? 'By appointment today' : `${a.day.slice(0, 3)} by appointment`; });
+    if (a?.today) $$('[data-today]').forEach(e => { e.textContent = ''; });
+    const e = $('.v-hours .now'); if (style != 'bold' || !e) return; let b = $('.state', e.parentNode);
+    if (!b) { b = document.createElement('p'); b.className = 'fit state'; b.setAttribute('aria-hidden', 'true'); e.before(b); e.classList.add('sr'); }
+    if ($('.by', b)) return; if (ask || a.today) b.replaceChildren();
+    const L = ask ? [call] : pc ? [a.today ? 'By appointment today' : `${a.day} by appointment`] : a.today ? ['By appointment', 'today'] : [a.day, 'by appointment']; L.forEach(s => line(b, s, CAP[+pc]));
+  };
+  put(); document.fonts.load('800 40px Anybody').then(put, put); setInterval(put, 60000); addEventListener('resize', put);
+};

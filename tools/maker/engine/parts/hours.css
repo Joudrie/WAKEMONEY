@@ -1,0 +1,29 @@
+/* Hours: the holiday line is easy to see. A place with only a note gets that note big */
+:where(.p-hours) .week th{padding-right:16px}
+:where(.week) :is(th,td){vertical-align:top}
+:where(.p-hours .holiday){margin:0 0 10px}
+:where(.holiday.today){font-weight:700}
+.no-hours .h-note{margin-top:12px;font-size:1.15rem}
+.no-hours .row{display:block;margin-top:22px}
+[data-style=bold] .v-hours.no-hours{display:block}
+.v-hours>.holiday+.strip{margin-top:18px}
+@media (min-width:900px){[data-style=clean] .visit>.v-hours:is(.no-hours,:has(.week)){grid-column:1/7}[data-style=clean] .v-hours:is(.no-hours,:has(.week))+.v-find{grid-column:7/-1;padding-left:48px}}
+.v-mail a{display:inline-flex;align-items:center;min-height:48px;overflow-wrap:anywhere}
+.v-hours .dot{flex:none}
+/* warm's window: the holidays are lines on a white card like the days, and the frame is as wide below as on the sides */
+[data-style=warm] .v-hours{border-bottom-width:16px}
+[data-style=warm] .v-hours .now{align-items:center;margin-bottom:16px}
+[data-style=warm] .v-hours .holiday{margin:0 0 10px;padding:10px 11px;border-radius:5px;background:#fff;color:var(--dk,var(--ink))}
+[data-style=warm] .v-hours .holiday.today{background:var(--plate);color:var(--onplate)}
+/* two spans on one day ('4:30 to 5:15, 6 to 8:30') don't fit next to the day on a small phone */
+@media (max-width:899px){[data-style=warm] .v-hours td{white-space:normal;text-wrap:balance}}
+/* the dot stays with the first word when the line is two lines, not alone on the left */
+[data-style=classic] .visit .now{display:block;min-height:0;text-wrap:balance}
+[data-style=classic] .visit .now .dot{display:inline-block;margin-right:.5em}
+/* bold draws its own big words, and those only know open and closed. For a break or the kitchen it's our line, big */
+[data-style=bold][data-word] .v-hours .state{display:none}
+[data-style=bold][data-word] .v-hours .now.sr{position:static;width:auto;height:auto;margin:0 0 28px;clip:auto;clip-path:none;overflow:visible;white-space:normal;grid-column:1/-1;font:800 clamp(2.6rem,7vw,5.4rem)/1 var(--face);font-stretch:75%;text-transform:uppercase;text-wrap:balance;color:var(--signk)}
+[data-style=bold][data-word] .v-hours .now.sr .dot{display:none}
+/* when people can come (site.come), under the hours of that day */
+.w-come{display:block;font-size:1rem;font-weight:600;line-height:1.3}
+[data-style=warm] .hang .is-long{font-size:1.2rem;line-height:1.3}

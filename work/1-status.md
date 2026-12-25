@@ -1,0 +1,54 @@
+# Chat 1 status
+**Goal:** pasted answers to a finished website in under an hour, 10 out of 10. **Ready to use by Tuesday, January 5, 2027.**
+
+## Where it stands (Dec 24, 2026, evening)
+- **Done:** the question sheet (online at docs/questions/), the maker with all five of Chat 5’s styles, the check, what each kind of business needs, the Massachusetts rules for what has to be on a website, ready-made 3D things, online ordering and booking pages.
+- **Done:** seasonal looks. Nine of them, one switch, they put themselves back. 100 sites: 2 minutes for one look, 6 for a whole year, and nothing on the sites changed when they went off.
+- **Almost:** the going-live guide (`work/1-going-live.md`). The third first-time reader has it now.
+- **Running now:** round 2. Everybody gets built again from scratch.
+
+## Test sites, round 1
+Real times, start to finish, from the clock in each folder. The judge plays the owner.
+
+| Owner | Style | Minutes | Judge | What was wrong |
+|---|---|---|---|---|
+| Lawyer | classic | 8 | 8 of 10, small fixes first | Name ran out of its frame on big screens, phone menu crooked, “what I don’t take” was too low |
+| Body shop | bold | 9 | 7 of 10, fix first | Said “closed” and “come till 6” on one page, “no oil changes” was too low, photos were hard to send |
+| Nail salon | warm, with a moving piece | 15 | 7 of 10, fix first | Prices in cursive are hard to read, “door on the left” wasn’t on the first screen, sign said open on Christmas |
+| Dance studio | clean, with a moving piece | 17 | 7 of 10, fix first | Every time and age right. On a phone, tapping Jazz said “nothing that day”; teachers filled in where she never said one |
+| Pizza and subs | warm, with a moving piece | 19 | 8 of 10, fix first | All 69 dishes and 107 prices right. The front said “Pepperoni $11” without saying it’s a small one |
+| Electrician | clean | 12 | 7 of 10, fix first | Said “we” for a one-person business, the text button on a computer gave a blank note |
+| Landscaper | bold | 16 | 7 of 10, fix first | No phone number on the first phone screen, and the form had “Mowing” picked already for everybody |
+| Dentist | classic, with a moving piece | 20 | 8 of 10, small fixes first | Told people with a toothache to call while the office was closed, and “open” while the phones were off for lunch |
+
+Every fault goes into the maker or the check, so the next site can’t have it. Then everybody gets built again.
+
+## Test sites, round 2 (from scratch again, new builders, after the fixes)
+| Owner | Style | Minutes | Round 1 | Judge | What was wrong |
+|---|---|---|---|---|---|
+| Dog groomer | warm | 5 | – | 7 of 10, fix first | “Open until 4” when drop off ends at 9:30, their own dog wasn’t named, price board broke on the smallest phone |
+| Body shop | bold | 6 | 9 min, 7 of 10 | 7.5 of 10, fix first | A blurry picture shown big that looked like a mechanic’s, “text us about your car” for an owner who’s sick of texts |
+| Contractor | classic | 9 | – | 6.5 of 10, fix first | The tile photo hung sideways on the front page, and the first screen said what they don’t do before what they do |
+| Lawyer | classic | 8½ | 8 min, 8 of 10 | 8 of 10, small fixes first | Tapping the email address opened an empty message box, the one thing a lawyer doesn’t want |
+| Electrician | bold | 9 (4 of it waiting for a browser) | 12 min, 7 of 10 | 8 of 10, small fixes first | “Panels” looked like a button and did nothing, phone numbers didn’t line up on a computer, $95 just under the first phone screen |
+
+**Changing a finished site:** a fresh chat did five changes from one text message (price, closed days, a new line, Christmas look, a photo off) in under 6 minutes, 0 bad.
+
+## Orders from the command chat (written down in chats/orders.md on the shared branch)
+- The website is the sundae, the moving piece is the cherry: one yes or no at the very end, and the site is finished without it.
+- Website and photos $800 first, just the website $700, the works $950, more than one place from $1,000. No lowest price anywhere in this repo.
+- Extras and plans in the sheet as yes or no, the fix-it plan already picked.
+- Seasonal looks: one switch, puts itself back, quick enough for 100 sites in one sitting.
+- Going live is Sean’s biggest worry: `site-live` does all a computer can, the guide is short steps for somebody who has never done it, and there’s a free practice run before January 5.
+- Cloudflare’s free account holds 100 projects: count them, warn at 80, say what comes after.
+
+## Decided
+- Every customer is a folder of its own with a copy of the maker in it. Nothing about them comes in this repo. The format is `tools/maker/SITE.md`: one `site.json`, plain data.
+- Facts, working parts and look are kept apart. Changing the style is one word.
+- If the place has a front page already and the owner liked it, `new.sh --front <slug>` brings its piece, colors and words along.
+- Buttons go to what the owner already uses. With nothing in place, “book”, “quote” and “order” write the text message for the customer. That’s free, needs no account and works from day one.
+- When an owner says two different things, the site shows the safe one and we ask.
+
+## Learned
+- Owners care most about two lines: what people like best about them, and what they’re sick of explaining. Both belong on the first phone screen.
+- A check on one phone and one computer isn’t enough. It tries nine screen sizes now.

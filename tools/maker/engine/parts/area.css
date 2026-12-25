@@ -1,0 +1,6 @@
+.towns{display:flex;flex-wrap:wrap;gap:0 .55em;font:var(--w) clamp(1.5rem,5.5vw,2.6rem)/1.3 var(--face),serif;letter-spacing:var(--ls)}
+.towns li:not(:last-child)::after{content:","}
+.towns.is-many{font-size:clamp(1.25rem,3.6vw,1.8rem)}
+.t-ask{margin:18px 0 14px}
+.t-only{margin-top:14px}
+.t-only+.t-only{margin-top:4px}

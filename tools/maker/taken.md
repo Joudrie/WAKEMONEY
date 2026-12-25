@@ -1,0 +1,87 @@
+# Moving pieces that are taken
+A moving piece is one of a kind: that's what the owner is told. Never make one that's here. Add one line for each new one. **No names, no towns, nothing about the customer.**
+
+- **dial**: A round thermostat you can turn
+- **car**: A little car with a dent in the door
+- **wheel**: A car wheel that comes apart as you scroll
+- **pole**: A barber pole
+- **pipes**: Copper pipe bent into a house, with the pilot light burning inside
+- **gauge**: A dashboard gauge
+- **blade**: A diamond saw blade
+- **arch**: Two planters that grow into a wedding arch
+- **ink**: A tattoo made of ink dots
+- **house**: A house drawn like a blueprint
+- **stack**: A stack of pancakes that flips itself
+- **disco**: A mirror ball
+- **crate**: A moving box
+- **speaker**: A car speaker that thumps
+- **pasta**: A fork twirling spaghetti
+- **tooth**: A big shiny tooth
+- **tow**: A flatbed tow truck
+- **bloom**: A peony
+- **eyes**: Two big eyes that follow you around
+- **pins**: Candlepins and a little ball
+- **numbers**: Salon 941: the number is made of hair
+- **pizza**: A pizza
+- **hotdog**: A hot dog that gets its toppings as you scroll
+- **umbrella**: It's raining on the whole page
+- **dog**: A very shaggy dog
+- **shifter**: A gated shifter from an old Italian sports car
+- **dryer**: A big hair dryer
+- **fringe**: A gift box under a skirt of fringe
+- **wings**: The glitter heart with wings from the salon's own logo
+- **braid**: Loose hair that braids itself as you scroll
+- **glow**: A sleepy little sun getting a facial
+- **shears**: Barber shears
+- **train**: The barbershop is at the old upper depot, so the barber pole is a steam engine
+- **lion**: A lion walks into a barbershop
+- **mirror**: A hand mirror that is really a kaleidoscope of hair
+- **layers**: One old wall, every coat it ever had
+- **nails**: A flower made of nails, painted one at a time
+- **engine**: A straight six
+- **neon**: One line draws the car
+- **dent**: A car door you can dent
+- **room**: A little room that gets repainted every time you scroll, by one roller, while the dog from the logo watches
+- **chair**: The barber chair
+- **curls**: A wig full of curlers
+- **faces**: Nail Expressions: every nail has a face
+- **pajamas**: The cat's pajamas: a tabby in striped pajamas on its own round bed
+- **dress**: A dress form that twirls into a new dress every few seconds
+- **press**: A screen printing press
+- **tree**: One big tree, start to finish: a saw trims the wild branches, a hook lifts it out in pieces, a grinder takes t
+- **bricks**: A front stoop that keeps getting fixed: bricks crumble and fly home, a wet foundation gets sealed, one brick g
+- **roof**: A roof made of hundreds of shingles that flip to a new color in one wave
+- **beef**: A roast beef sandwich piled up in front of you, then fish and chips, then the whole order packed to go
+- **boot**: The work boot from the shop sign
+- **mascot**: The fellow on the shop sign, come to life
+- **petals**: A flower made of polished nails, growing out of a gold bottle with the two leaves from the salon badge
+- **clip**: A shaggy ball meets the clippers: every pass uncovers the stripes of a barber pole
+- **knot**: A rope with a knot in it, like the one in your shoulder
+- **padlock**: A brass padlock cut open so you see the works: the key rides in, the pins line up, the core turns, the shackle
+- **bulb**: Light It Up, for real: the page is dark until somebody pulls the chain on a big glass bulb with the logo's L f
+- **lobster**: A lobster in a top hat who waits tables
+- **biceps**: One big arm curls a dumbbell and the muscle blows up like a balloon
+- **peach**: The client is a peach
+- **lacquer**: A big heart-shaped bottle of polish that really sloshes
+- **helmet**: The helmet from the fence company's truck
+- **planet**: A tiny planet of lawn with a garden gnome on a ride-on mower
+- **jar**: The barber's jar of blue, kept like an aquarium
+- **violin**: A violin that plays itself, with the music pouring out of it as a rope of five colored lines
+- **magnet**: A big red magnet that a dog and a cat are stuck to, by the tags on their collars
+- **cobbler**: The wind-up cobbler doll from the shop window: white cap, round glasses, yellow apron, small hammer
+- **boxed**: A toy car in its collector box
+- **billboard**: A real roadside billboard with three-sided slats that says "We do not advertise", and the wood-sided wagon par
+- **stones**: A heap of fieldstones, no two alike, that fits itself together: a fire pit, a pillar with a lantern, a firepla
+- **boom**: A concrete pump truck
+- **crown**: A head of hair that changes its mind: a big round afro, long braids, locs, then finger waves like the ones in
+- **flutter**: The butterfly from the shop sign, made of two hands
+- **castle**: Camelot, but the castle is party tents
+- **invention**: The name is Vinci, so here is the flying machine Leonardo would have built with a good electrician: canvas win
+- **paw**: One enormous fluffy left paw comes up through the page and gives you a high five
+- **blocks**: Three solid blue cubes with the letters C, S and S, like the firm's logo
+- **typewriter**: A 1920s typewriter in ruby enamel that really types, letter by letter
+- **popup**: A big hardcover that opens, and the firm's own white Victorian pops up out of the pages
+- **gloves**: Two hockey gloves with the shop's name on the cuffs drop off, and the ten nails under them get painted and spell the ten letters of the name
+- **recital**: The circle of a dance school’s logo tips over into a stage, and slippers, tap shoes and sneakers each dance on it
+- **bomb**: A steak bomb sub with a lit fuse goes off, lands back in the roll and gets boxed
+- **bear**: A nervous teddy bear in the dentist’s chair: the lamp swings over, a paw goes up and everything stops
