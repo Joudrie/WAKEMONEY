@@ -15,4 +15,3 @@ The best 40 in each town, two piles of 20 per town, five towns at a time. Then s
 ## Learned
 - Andover and North Andover get mixed up in every source, so `tools/town.py` lets the zip code decide.
 - Doctors listed at a hospital's own address aren't leads. `HOSP` in `tools/town.py` has those addresses, like 41 Mall Rd in Burlington.
-- Winchester has few greens, because most places there already have a good website.
