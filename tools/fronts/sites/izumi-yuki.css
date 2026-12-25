@@ -1,4 +1,2 @@
-/* the photos page already has this headline on top */
-[data-part=title]~.p-photos>header{display:none}
 /* very small phones: the name and the menu fit without the lotus */
 @media(max-width:374px){.page .top .l-top{display:none}}

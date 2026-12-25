@@ -1,6 +1,6 @@
 {
  "kind": "lawyer",
- "style": "classic",
+ "style": "clean",
  "wants": {
   "ask-about-a-case": 1,
   "moving": 1
