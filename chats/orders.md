@@ -2,6 +2,8 @@
 Newest first. Sean decided these in the command chat.
 
 ## Dec 24, 2026
+**50 more front pages (Chat 5 and Chat 11, new):** for the people Sean calls in the first ten days. Plan and lists in `chats/11-front-pages.md`. No more towns after Chat 10's ten: there are enough names, and old lists go stale.
+
 **Chat 10 (new):** ten more towns: Winchester, Burlington, Andover, North Andover, Methuen, Dracut, Billerica, Waltham, Lexington, Tewksbury. Plan in `chats/10-new-towns.md`.
 
 **Online ordering:** a button to what they already use, or orders texted to their phone, is included with the website. Setting them up on Square so customers pay by card is $75, $100 for more than one location.
