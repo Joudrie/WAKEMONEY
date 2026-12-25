@@ -55,14 +55,14 @@
    [
     "note",
     {
-     "line": "Looking for a car? Call",
+     "line": "Looking for a car?",
      "act": "call"
     }
    ]
   ]
  },
- "first": "cars-for-sale",
- "second": "call",
+ "first": "call",
+ "second": "cars-for-sale",
  "do": [
   "book",
   "book-a-detail",
@@ -101,6 +101,10 @@
    "label": "Is my car ready?",
    "icon": "key",
    "soon": "They check here instead of calling you."
+  },
+  "call": {
+   "label": "Call us",
+   "short": "Call"
   }
  },
  "list": [
@@ -154,7 +158,7 @@
     [
      "note",
      {
-      "line": "Looking for a car? Call",
+      "line": "Looking for a car?",
       "act": "call"
      }
     ]

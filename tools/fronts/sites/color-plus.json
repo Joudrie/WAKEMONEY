@@ -276,7 +276,8 @@
  "photos": [
   {
    "file": "silver",
-   "alt": "Long silver and blonde waves against a gold wall"
+   "alt": "Long silver and blonde waves against a gold wall",
+   "focus": "25% 60%"
   },
   {
    "file": "copper",
@@ -316,7 +317,7 @@
  },
  "about": {
   "text": [
-   "“Through ongoing education, our stylists stay up to date on the latest cut and color styles and techniques.”",
+   "“Through ongoing education, our stylists stay up to date on the latest cut and color styles and techniques to bring you the looks you are looking for.”",
    "We do the whole look here: hair, makeup, nails, brows and facials."
   ],
   "photo": "room"

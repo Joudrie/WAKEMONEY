@@ -67,6 +67,10 @@
      "line": "Got a pile of empties?"
     }
    ]
+  ],
+  "head": [
+   "Bottles and cans in,",
+   "cash out"
   ]
  },
  "first": "directions",
@@ -87,7 +91,7 @@
   "services": {
    "label": "What we take",
    "icon": "repeat",
-   "short": "Returns"
+   "short": "We take"
   },
   "count-my-cans": {
    "label": "Count my cans",
@@ -136,7 +140,7 @@
  "pages": [
   {
    "id": "services",
-   "nav": "Returns",
+   "nav": "We take",
    "head": [
     "What we take"
    ],
