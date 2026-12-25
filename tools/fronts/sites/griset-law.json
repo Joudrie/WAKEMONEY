@@ -1,7 +1,7 @@
 {
  "kind": "lawyer",
  "style": "clean",
- "wants": { "book": 1, "moving": 1 },
+ "wants": { "quote": 1, "moving": 1 },
  "name": "William J. Griset, Jr.",
  "full": "Law Offices of William J. Griset, Jr.",
  "what": "Law office",
@@ -31,11 +31,11 @@
    ["note", { "line": "Not sure if you need a lawyer? Call and ask", "act": "call" }]
   ]
  },
- "first": "book",
+ "first": "quote",
  "second": "call",
  "do": ["hurt-in-an-accident", "hurt-at-sea", "mediation", "divorce", "send-papers", "directions"],
  "actions": {
-  "book": { "label": "Free first meeting", "short": "Meet" },
+  "quote": { "label": "Free first meeting", "short": "Meet" },
   "hurt-in-an-accident": { "label": "Hurt in an accident?", "icon": "car", "soon": "What to write down, what to keep and when to call." },
   "hurt-at-sea": { "label": "Hurt at sea?", "icon": "waves", "soon": "A page for fishermen, seamen and cruise passengers." },
   "mediation": { "label": "Mediation", "icon": "heart-handshake", "soon": "How it works, and what both sides should bring." },
@@ -65,11 +65,11 @@
   ],
   "photo": "boston"
  },
- "book": { "label": "Ask for this time", "what": ["A first meeting", "A phone call"] },
+ "quote": { "label": "Write my message", "ask": ["What’s it about, in a few words?", "What day suits you?"] },
  "pages": [
   { "id": "services", "nav": "Services", "head": ["What we handle"], "parts": [["list", {}], ["note", { "line": "Not sure if you need a lawyer? Call and ask", "act": "call" }]] },
   { "id": "about", "nav": "About", "head": ["About", "the lawyer"], "parts": [["about", { "head": [] }]] },
-  { "id": "book", "nav": "Meet", "head": ["Ask for", "a first meeting"], "say": "The first meeting is free. Please don’t send private details until we’ve talked.", "parts": [["book", {}]] },
+  { "id": "quote", "nav": "Meet", "head": ["Ask for", "a first meeting"], "say": "The first meeting is free. Please don’t send private details until we’ve talked.", "parts": [["quote", {}]] },
   { "id": "contact", "nav": "Contact", "head": ["The office"], "say": "Please don’t send private details until we’ve talked. Writing to us doesn’t make us your lawyer.", "parts": [["hours", {}]] }
  ],
  "ok": { "free": "their website: free initial consultations" },

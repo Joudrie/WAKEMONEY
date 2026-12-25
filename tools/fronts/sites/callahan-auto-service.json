@@ -1,0 +1,230 @@
+{
+ "kind": "garage",
+ "style": "warm",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Callahan Auto Service",
+ "at": "278 Salem St",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "what": "Auto repair",
+ "phone": "(781) 933-3303",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#17452f",
+  "second": "#f2c230"
+ },
+ "piece": {
+  "use": "engine",
+  "hint": "Tap to rev it",
+  "what": "A car engine that revs when it’s tapped"
+ },
+ "home": {
+  "say": "Car repair in Woburn since 1976, at 278 Salem Street. Open weekdays, 8 to 5.",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>4.9</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>50 reviews on Google</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ]
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The shop, the lift, the sign.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "In Woburn",
+      "since 1976"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Something sound wrong? Call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "quote",
+  "book-a-drop-off",
+  "warning-light",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "book-a-drop-off": {
+   "label": "Book a drop-off",
+   "icon": "calendar-days",
+   "soon": "People will pick a day to leave the car."
+  },
+  "warning-light": {
+   "label": "Warning light on",
+   "icon": "triangle-alert",
+   "soon": "People will send a photo of the light before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Car repair"
+    },
+    {
+     "name": "Service",
+     "guess": 1,
+     "note": "Oil, filters, tires"
+    },
+    {
+     "name": "Brakes",
+     "guess": 1
+    },
+    {
+     "name": "Check engine light",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Callahan Auto Service is at 278 Salem St in Woburn. We’ve been fixing cars in Woburn since 1976.",
+   "Call and tell us what the car is doing."
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "What’s it doing?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something sound wrong? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What’s it doing?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Since 1976"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Something sound wrong? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Bring it in: Weekdays, 8 to 5.",
+   "Since 1976: Fixing cars in Woburn.",
+   "4.9 stars: 50 reviews on Google."
+  ],
+  "src": ""
+ }
+}
