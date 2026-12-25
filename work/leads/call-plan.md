@@ -10,7 +10,7 @@
 
 # Sean: 371 names
 
-Monday, January 18 is a holiday, so it's skipped. Most of the last two days are places with only old signs of life, so some may be gone.
+Monday, January 18 is a holiday, so it's skipped. No ✓ means no fresh proof they're open. After January 19 that's most of the names, so a few may be gone.
 
 ## Day 1, Tue Jan 5: Garages, body shops, car places
 
