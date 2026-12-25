@@ -151,4 +151,6 @@ export default {
   'halcon-carpentry': { mine: 1, mhead: ['What', 'we do'], menu: [['Siding'], ['Decks'], ['Remodeling'], ['Something else?', 'Call and ask.']] },
   'woburn-electrical-school': { mine: 1, mhead: ['One', 'subject'], menu: [['Electrical theory', 'How it works, and why'], ['Electrical code', 'What the book says'], ['Journeyman license classes', 'Toward the Massachusetts Journeyman Electrician (B) license']] },
   'todays-fitness-center': { mine: 1, mhead: ['What’s', 'inside'], menu: [['Kickboxing', '60 minutes'], ['Spin 45', '45 minutes'], ['Strength Overload with Yoga', '60 minutes'], ['Yoga'], ['Pilates'], ['Zumba'], ['Personal training'], ['Gym equipment']] },
+  'hixon-bevilacqua-home-group': { mine: 1, mhead: ['It all', 'adds up'], menu: [['Selling a home'], ['Buying a home'], ['Selling + buying', 'One move, both ends of it'], ['A rough price', 'Tell us the address and we’ll talk it over'], ['Showings', 'Ours, or one you spotted'], ['Open houses']] },
+  'lisa-howitt': { mine: 1, mhead: ['The', 'program'], menu: [['Home staging', 'What stays, what goes, where the sofa lands'], ['Selling a home'], ['Buying a home'], ['Relocation', 'Coming to Melrose, or leaving it'], ['Showings'], ['Open houses'], ['Your stage manager', 'Lisa Howitt, Realtor with Compass']] },
 };

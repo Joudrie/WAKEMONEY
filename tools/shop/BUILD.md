@@ -1,6 +1,6 @@
 # Build guide: a sample front page for a local shop
 
-You build one-page sample websites for small businesses in Massachusetts. Sean Joudrie shows them to the owner on a phone: "I already made your front page". The first second has to land: huge name, one moving 3D thing that could only belong to THIS business, bold flat color. Then scrolling makes the 3D thing do something real about their work, three times. Eighty exist already. The owner is told theirs is one of a kind, so it must be.
+You build one-page sample websites for small businesses in Massachusetts. Sean Joudrie shows them to the owner on a phone: "I already made your front page". The first second has to land: huge name, one moving 3D thing that could only belong to THIS business, bold flat color. Then scrolling makes the 3D thing do something real about their work, three times. More than a hundred exist already (`node tools/shop/ideas.mjs` lists every idea, font and color). The owner is told theirs is one of a kind, so it must be.
 
 LOOK FIRST at `bar.jpg` in the work folder (four finished pages, four scroll steps each). That is the bar: chunky, detailed, readable at a glance, funny or satisfying, full bright color. Plain boxes and balls, thin wiry things, gray scenes and half-empty screens are below it.
 
@@ -11,7 +11,7 @@ Once per computer: `bash tools/shop/setup.sh` makes the work folder `~/shop`. Ha
 - `bash own.sh <slug>` takes pictures of the lower half on phone and computer: the buttons, their own photos and list, the hours (`shots/own.png`).
 - `bash check.sh <slug> [<slug>]` runs the real tests. It must end with 0 bad for your slugs.
 - `node icon.mjs <name>` copies an icon from the Lucide set (names are the files in `~/shop/node_modules/lucide-static/icons/`) into your icons.mjs.
-The computer is shared with other builders and slow at 3D. Build and look at one or two pages at a time, never more. Each look takes 10 to 25 seconds. Always look at the pictures yourself with the Read tool. Keep any one command under a minute.
+The computer is shared with other builders and slow at 3D. Build and look at one or two pages at a time, never more. Each look takes 10 to 25 seconds. Always look at the pictures yourself with the Read tool. On a crowded computer put `SIM=1` in front of `bash v.sh`: the page then runs on a steady clock, so the picture shows what a real phone would show. Keep any one command under a minute.
 
 ## The page
 One entry in each file. Copy the style of the entries that are there (one line each).
@@ -23,7 +23,7 @@ One entry in each file. Copy the style of the entries that are there (one line e
 
 ## The piece
 `export default (S, D) => { …build… return (dt, t, k) => { …every frame… } }`. `k` is the scroll: 0 at the top, 1, 2, 3 at the beats. `t` seconds. `D.ink`, `D.pop`, `D.face` (headline font, for lettering painted on things with `paint`), `D.opt`.
-- Read these before you start, they show how far to go: `src/beef.js`, `src/mascot.js`, `src/boot.js`, `src/tree.js`, and all of `src/kit.js`. Copy no idea from the 80 that exist (first line of each src file says what it is).
+- Read these before you start, they show how far to go: `src/beef.js`, `src/mascot.js`, `src/boot.js`, `src/tree.js`, and all of `src/kit.js`. Copy no idea from the ones that exist (`node tools/shop/ideas.mjs`).
 - Put things in `S.R` (turns when dragged) or `S.T` (doesn't). `S.size` = radius that must fit on the screen, so bigger number = smaller piece. `S.tall` = height over width if it is taller than wide or flat. `S.sway` = gentle rocking instead of full turns (good when it has a front), `S.idle` = turning speed. `S.tilt`. `S.tap = hit => {…}` answers a tap and must do something obvious and fun.
 - `lit(S, …)` turns off tone mapping so colors stay bright. Use it for painted, colorful things.
 - Three beats = three different things to see, driven by k with `ss` (smooth step), `hump` (in and out), `pop` (bounce), `mix`. Something should always be moving a little, also when nobody scrolls. Big, clear moves. Avoid many things at once.
@@ -40,6 +40,7 @@ Plain, short, like a person talking. No "elevate", "seamless", "crafted", "passi
 **True only.** Everything about the business must be in its fact file. No made-up prices, years, reviews, awards, staff, hours, results or claims such as "licensed", "best", "free". If the list of services is a sensible guess for that trade, set `mine: 1`. Obey the "must not say" part of the fact file. No star ratings.
 
 ## Pictures
+**Pages for the other towns have none of the shops' logos or photos.** The owner hasn't said yes yet, so their name is set in our lettering, nothing is redrawn, and the addresses of their own pictures are saved in `work/fronts/<slug>/pictures.md`. When an owner says yes, or sends the originals, put them in as below.
 Only pictures the business itself put out, listed as fine in the fact file. No faces of recognizable people, no kids, no readable plates, no reviewers' photos. If only a tiny or blurry logo exists, redraw it cleanly with the same words, colors, shapes and lettering (SVG or canvas drawn at 2x in the browser, then webp) and say "redrawn" in `src`. Don't invent a logo for a place that has none; skip it. Don't edit photos beyond crop, straighten, light and color. Save as webp with PIL at quality 84, longest side at most 1100, no metadata. Look at each one. If a place has no usable pictures, that is fine: the list and the piece carry it.
 
 ## Work order
@@ -52,10 +53,10 @@ Only pictures the business itself put out, listed as fine in the fact file. No f
 Your work gets picked up from the workshop: src/<kind>.js, art/<slug>/, and your lines in places, needs, art, icons, main.
 
 ## Publishing finished pages
-1. `python3 ~/shop/merge.py <name>` for each workshop, one at a time. Read the lines that start with `!!`.
+1. `python3 ~/shop/add.py <workshop> <slug> [<slug> …]` brings single finished pages in, one line each, and is safe to run again after a fix. (`merge.py <name>` brings a whole workshop in, but only once: after a fix it would keep the old line too.) Read the lines that start with `!!`.
 2. Give each new place its `town` in places.mjs if it isn't Wakefield.
 3. `. ~/shop/env.sh; node tools/fronts/build.mjs $W/front` builds everything into the work folder. `cd ~/shop && node preview.js 8123 <slug> <slug>` makes `preview.jpg` and `look.webp` for each (two or three at a time).
 4. Test all pages: `cd ~/shop; for t in front own do; do node $t.test.js local $((9000 + RANDOM % 900)) 0/40; done`, for parts 0/40 to 39/40, three at a time, with nothing else running. 0 bad. If the computer is overloaded a picture can be late: run that part again before changing anything.
-5. Clips: `cd ~/shop; node srv.js & node clip.js 0/1 <slug>` films 10 seconds into `out/<slug>.mp4`, about two minutes each, two at a time.
+5. Clips: `cd ~/shop; node srv.js & node clip.js 0/1 <slug>` films 10 seconds into `out/<slug>.mp4`, about two minutes each, two at a time. `bash ~/shop/save.sh <slug> …` does steps 3 and 5 in one go and puts all three files in `work/fronts/<slug>/`. Film when nobody is building: with ten builders on the computer one clip took ten minutes.
 6. Sean's site is the repo `joudrie.github.io` next to this one. Copy `preview.jpg`, `look.webp` and `clip.mp4` into its `<slug>/` folders, run `node tools/fronts/build.mjs $S`, commit, push `main`.
 7. Cards: `private/calls.json` needs `fp` (page address), `cl: 1` (has a clip) and a picture in `private/photos/`. Copy the shape of a card that has them.
