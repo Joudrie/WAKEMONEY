@@ -1,0 +1,219 @@
+{
+ "kind": "daycare",
+ "style": "warm",
+ "what": "Daycare and preschool",
+ "wants": {
+  "book": 0,
+  "quote": 0,
+  "docs": 0,
+  "people": 0,
+  "gallery": 0,
+  "moving": 0
+ },
+ "name": "Greater Boston Early Academy",
+ "at": "144 Commercial St",
+ "town": "Malden",
+ "state": "MA",
+ "zip": "02148",
+ "phone": "(781) 853-7509",
+ "hoursNote": "Monday to Friday",
+ "colors": {
+  "main": "#1f6048",
+  "second": "#ffcb57"
+ },
+ "home": {
+  "head": [
+   "From six months",
+   "to six years"
+  ],
+  "say": "Daycare and preschool on Commercial Street in Malden, with teachers who speak Spanish and Portuguese.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "A place for",
+      "every age"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "English, Spanish",
+      "and Portuguese"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find us"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Come and see it",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "directions",
+ "do": [
+  "plan-a-visit",
+  "any-spots",
+  "tuition",
+  "vouchers",
+  "closed-today",
+  "meet-the-teachers"
+ ],
+ "actions": {
+  "call": {
+   "label": "Call for a visit",
+   "short": "Call"
+  },
+  "directions": {
+   "label": "Directions"
+  },
+  "plan-a-visit": {
+   "label": "Plan a visit",
+   "icon": "calendar-days",
+   "soon": "Parents will pick a day to come see the rooms, and you get a message."
+  },
+  "any-spots": {
+   "label": "Any spots?",
+   "icon": "baby",
+   "soon": "Parents will send their child’s age and the start date, and you call them back."
+  },
+  "tuition": {
+   "label": "Tuition",
+   "icon": "tag",
+   "soon": "Your rates by age, or a short form to ask for them. You choose."
+  },
+  "vouchers": {
+   "label": "Child care vouchers",
+   "icon": "file-text",
+   "soon": "What to bring if the family has a state voucher."
+  },
+  "closed-today": {
+   "label": "Closed today?",
+   "icon": "calendar-x",
+   "soon": "Your holidays and snow days, the minute you decide."
+  },
+  "meet-the-teachers": {
+   "label": "Meet the teachers",
+   "icon": "users",
+   "soon": "A few words about each teacher, and the languages they speak."
+  },
+  "services": {
+   "label": "Ages",
+   "short": "Ages"
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Babies",
+     "note": "From 6 months"
+    },
+    {
+     "name": "Toddlers"
+    },
+    {
+     "name": "Preschool"
+    },
+    {
+     "name": "Before and after school"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "yours",
+   "alt": "An empty spot for your own photos"
+  }
+ ],
+ "about": {
+  "text": [
+   "Our teachers speak Spanish and Portuguese, and the children learn about other countries along the way. Christian values are part of the day too.",
+   "We’re licensed for 47 children, and we take state child care vouchers."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Ages",
+   "head": [
+    "A place for",
+    "every age"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Come and see it",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Three languages"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find us"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "ask": [
+  "What time do you open and close? Two listings disagree.",
+  "Is the way in on Commercial Street or on Florence Street?"
+ ],
+ "ok": {
+  "47": "licensed capacity on the state’s list, Dec 2, 2026"
+ },
+ "notes": {
+  "beats": [
+   "Six months to six years: Babies, toddlers and preschool.",
+   "Three languages: English, Spanish and Portuguese.",
+   "Vouchers: We take state child care vouchers."
+  ],
+  "src": ""
+ }
+}

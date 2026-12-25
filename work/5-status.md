@@ -25,10 +25,18 @@
 - From the picky owners: dance classes in columns on a computer, a from-price on the first screen in Classic, plowing first on the yard sample in winter, fewer repeats of the same photo, Clean looks the most like a template, Photo has big empty color blocks when there are few pictures (accountant).
 - Nobody has tried it on a real phone yet.
 
-## Front pages, list A (chats/11-front-pages.md)
-- **Done:** all 59 places looked at. 16 pages built, 43 skipped with the reason in `work/fronts/skipped-5.md`, nearly all because they have no logo or photo of their own.
-- Cards: `work/fronts/cards-5.json`. Pictures: `work/fronts/<slug>/`, and `work/fronts/list-a-12.jpg` has the first 12 together.
-- Every page went to a fresh agent playing the owner, and what it sent back was fixed.
-- **Not online.** Nobody was contacted.
+## Front pages (chats/11-front-pages.md, then the call plan's even days)
+- **List A is done:** 59 places, 22 pages. The rest are in `work/fronts/skipped-5.md` with the reason.
+- **Even days of the call plan, places proven open first:** days 4 to 12 are done, 13 pages. Ball Bros and Real Estate with Emma were skipped: nothing from 2026 could be proven.
+- Cards: `work/fronts/cards-5.json`. Pictures: `work/fronts/<slug>/`, and together in `list-a-12.jpg` and `list-a-next-10.jpg`.
+- A fresh agent played the owner for every page but three, and what it sent back was fixed. Not judged yet: `greater-boston-early-learning`, `built-by-buccieri`, `ashley-preschool`.
+- The command chat puts pages online, not chat 5. An online page keeps its address.
+- **Mendez Concrete:** ask which jobs the photos show before the page goes online.
 - `karate-pro-dojo` ends at `1 bad`: a label in the shared class table, reported to chat 3. It doesn't show.
-- Woburn Glass and McLaughlin came off the call plan after they were built. Look for a website before calling.
+
+### Next, when Sean wants more (stopped on December 25 to save the usage limit)
+How: `work/5-pages-without-photos.md`, and `work/5-yours.py` makes the "Your photos here" spot. Proven open, no page yet:
+- Day 14: American Chimney Sweeps (Pea-1694), Junk Removal Hayoo (Mal-2522)
+- Day 16: The Glam Den (Med-1506), Hair Ties (Med-656)
+- Day 18: Auto Haus Import Auto Care (Sal-425), Bouchard & Son's Garage (Sal-218), Prestige Auto Body (Sal-1143), B and J Auto Collision (Sal-434), Legere's Auto Body (Lnn-1233), Abdiel's Auto Repair (Lnn-1868), VEO Auto Body (Lnn-1701), Fleming's Towing (Lnn-1239), Angeli Hair Studio (Dan-1448), First Steps Christian Daycare (Lnn-1475), VMV Fitness (Lnn-1620)
+- Then the ones the plan calls "probably" open: prove 2026 first.

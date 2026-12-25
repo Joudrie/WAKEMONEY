@@ -1,0 +1,238 @@
+{
+ "kind": "daycare",
+ "style": "clean",
+ "what": "Preschool and daycare",
+ "wants": {
+  "book": 0,
+  "quote": 0,
+  "docs": 0,
+  "people": 0,
+  "gallery": 0,
+  "moving": 0
+ },
+ "name": "Ashley’s Preschool & Daycare",
+ "at": "1 Olde Village Dr",
+ "town": "Salem",
+ "state": "MA",
+ "zip": "01970",
+ "spot": "Just off Route 107.",
+ "phone": "(978) 744-2397",
+ "hours": {
+  "mon": [
+   "6:30-18:00"
+  ],
+  "tue": [
+   "6:30-18:00"
+  ],
+  "wed": [
+   "6:30-18:00"
+  ],
+  "thu": [
+   "6:30-18:00"
+  ],
+  "fri": [
+   "6:30-18:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#33407a",
+  "second": "#f9ddd0"
+ },
+ "home": {
+  "head": [
+   "Preschool and daycare",
+   "in Salem"
+  ],
+  "say": "For children from 6 weeks to 7 years old. Open at 6:30 in the morning, Monday to Friday.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "Three age groups"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Early mornings,",
+      "full days"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find us"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Come and see it",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "directions",
+ "do": [
+  "plan-a-visit",
+  "any-spots",
+  "tuition",
+  "closed-today",
+  "first-day",
+  "vouchers"
+ ],
+ "actions": {
+  "call": {
+   "label": "Call for a visit",
+   "short": "Call"
+  },
+  "plan-a-visit": {
+   "label": "Plan a visit",
+   "icon": "calendar-days",
+   "soon": "Parents will pick a day to come see the rooms, and you get a message."
+  },
+  "any-spots": {
+   "label": "Any spots?",
+   "icon": "baby",
+   "soon": "Parents will send their child’s age and the start date, and you call them back."
+  },
+  "tuition": {
+   "label": "Tuition",
+   "icon": "tag",
+   "soon": "Your rates by age, or a short form to ask for them. You choose."
+  },
+  "closed-today": {
+   "label": "Closed today?",
+   "icon": "calendar-x",
+   "soon": "Your holidays and snow days, the minute you decide."
+  },
+  "vouchers": {
+   "label": "Child care vouchers",
+   "icon": "file-text",
+   "soon": "What to bring if the family has a state voucher."
+  },
+  "first-day": {
+   "label": "The first day",
+   "icon": "backpack",
+   "soon": "Your list of what to pack, for each age."
+  },
+  "services": {
+   "label": "Ages",
+   "short": "Ages"
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Infants",
+     "note": "From 6 weeks to 15 months. Up to 7 babies."
+    },
+    {
+     "name": "Toddlers",
+     "note": "15 months to 2 years 9 months. Up to 17 children."
+    },
+    {
+     "name": "Preschool",
+     "note": "2 years 9 months to kindergarten. Up to 27 children."
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "yours",
+   "alt": "An empty spot for your own photos"
+  }
+ ],
+ "about": {
+  "text": [
+   "Drop off from 6:30 in the morning, pick up until 6. Come full time or part time.",
+   "There’s a place to play outside. We’re licensed for 51 children, and we take state child care vouchers."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Ages",
+   "head": [
+    "Three age groups"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Come and see it",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Early mornings,",
+    "full days"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find us"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "ask": [
+  "Which holidays are you closed?",
+  "Is Friday still pizza day?"
+ ],
+ "ok": {
+  "51": "licensed capacity on the state’s list, Dec 2, 2026",
+  "15": "months, the state’s line between infants and toddlers",
+  "9": "2 years 9 months is the state’s 33 months for preschool",
+  "7": "infant places on the state’s list",
+  "17": "toddler places on the state’s list",
+  "27": "preschool places on the state’s list"
+ },
+ "notes": {
+  "beats": [
+   "From 6 weeks: Infants, toddlers and preschool.",
+   "Open at 6:30: Monday to Friday, until 6.",
+   "Vouchers: We take state child care vouchers."
+  ],
+  "src": ""
+ }
+}

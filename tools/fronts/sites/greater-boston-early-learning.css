@@ -1,0 +1,5 @@
+/* no hours known yet: no hanging hours sign over the empty photo spot */
+.hang{display:none}
+/* a thin frame inside the empty spot, so it looks like it's waiting for a picture */
+.hero .glass::before{content:"";position:absolute;inset:16px 14px 14px;border:1.5px solid #1f6048;opacity:.35;border-radius:8px;z-index:1;pointer-events:none}
+.p-list .i-name{font-size:1.4rem}

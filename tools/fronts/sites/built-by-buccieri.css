@@ -1,0 +1,4 @@
+/* phone, inner pages: the wide logo needs the room, the hours are on every page further down */
+@media(max-width:899px){body:not(.home) .top .now{display:none}.pg-about .p-about.part{padding-top:36px}}
+/* computer: the wide logo is shown no bigger than the picture file that gets loaded for it */
+@media(min-width:900px){.home h1 .lh-box.lh-box.lh-box{width:720px;max-width:720px}.top .brand .logo.logo{width:200px;height:auto}}

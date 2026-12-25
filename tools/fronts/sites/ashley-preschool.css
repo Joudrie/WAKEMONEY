@@ -1,0 +1,9 @@
+/* a thin frame inside the empty spot, so it looks like it's waiting for a picture */
+.hero .h-pic{position:relative;overflow:hidden}.hero .h-pic::after{content:"";position:absolute;inset:14px 14px 40px;border:1.5px solid #33407a;opacity:.35;border-radius:10px;pointer-events:none}
+@media(min-width:900px){.hero .h-pic::after{inset:26px}
+/* three short lines: no tall empty boxes on a computer */
+.p-list .items .item.item{min-height:0;padding-block:22px}.p-list .items.items{grid-auto-rows:auto}}
+/* the one empty photo spot is on the home page only */
+[data-part=title] .h-pic.extra{display:none}
+/* short phones: the words stay clear of the hours card */
+@media(max-width:899px){.hero .h-pic img{object-position:50% 78%!important}}

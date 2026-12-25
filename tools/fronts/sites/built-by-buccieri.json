@@ -1,0 +1,252 @@
+{
+ "kind": "gym",
+ "style": "bold",
+ "what": "Private gym",
+ "wants": {
+  "book": 1,
+  "gallery": 0,
+  "moving": 0
+ },
+ "name": "Built By Buccieri",
+ "full": "Built By Buccieri Private Fitness",
+ "town": "Danvers",
+ "state": "MA",
+ "spot": "In Danvers, with free parking.",
+ "phone": "(617) 947-6948",
+ "social": {
+  "instagram": "https://www.instagram.com/anthonybuccieri_cpt"
+ },
+ "hours": {
+  "mon": [
+   "5:30-19:00"
+  ],
+  "tue": [
+   "5:30-18:00"
+  ],
+  "wed": [
+   "5:30-19:00"
+  ],
+  "thu": [
+   "5:30-17:00"
+  ],
+  "fri": [
+   "5:30-14:00"
+  ],
+  "sat": [
+   "7:00-10:00"
+  ],
+  "sun": []
+ },
+ "colors": {
+  "main": "#101012",
+  "second": "#d3a878"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 0,
+  "big": 1,
+  "light": 1
+ },
+ "home": {
+  "head": [
+   "There are",
+   "no shortcuts"
+  ],
+  "say": "Women’s classes, and one-on-one training for women and men. 5.0 from 178 reviews on Vagaro.",
+  "photo": "gym",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "Train here"
+     ],
+     "max": 10
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Private since",
+      "2014"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Hours"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Up before the sun?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "class-schedule",
+  "personal-training",
+  "join-the-waitlist",
+  "first-class",
+  "gift-cards",
+  "reviews"
+ ],
+ "actions": {
+  "services": {
+   "label": "Training",
+   "short": "Training",
+   "icon": "dumbbell"
+  },
+  "book": {
+   "label": "Book a session",
+   "short": "Book"
+  },
+  "class-schedule": {
+   "label": "Class schedule",
+   "icon": "calendar-days",
+   "url": "https://mysite.vagaro.com/builtbybuccieriprivatefitness/classes"
+  },
+  "personal-training": {
+   "label": "Personal training",
+   "icon": "dumbbell",
+   "url": "https://mysite.vagaro.com/builtbybuccieriprivatefitness/services"
+  },
+  "join-the-waitlist": {
+   "label": "Join the waitlist",
+   "icon": "bell",
+   "soon": "When a class is full, people leave their number and hear when a spot opens."
+  },
+  "first-class": {
+   "label": "First class?",
+   "icon": "circle-question-mark",
+   "soon": "What to wear, what to bring, and which class to start with."
+  },
+  "gift-cards": {
+   "label": "Gift cards",
+   "icon": "gift",
+   "soon": "People will buy one here and send it to a friend."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "url": "https://mysite.vagaro.com/builtbybuccieriprivatefitness/reviews"
+  }
+ },
+ "book": {
+  "with": "Vagaro",
+  "url": "https://mysite.vagaro.com/builtbybuccieriprivatefitness/book-now"
+ },
+ "list": [
+  {
+   "name": "One-on-one",
+   "items": [
+    {
+     "name": "Personal training",
+     "note": "60 minutes, private. For women and men.",
+     "price": "$75"
+    }
+   ]
+  },
+  {
+   "name": "Women’s classes, 60 minutes",
+   "items": [
+    {
+     "name": "Boot Camp"
+    },
+    {
+     "name": "Full Body Workout"
+    },
+    {
+     "name": "Leg Day"
+    },
+    {
+     "name": "Pilates"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "gym",
+   "alt": "The gym floor with racks and plates, and There Are No Shortcuts painted on the back door",
+   "focus": "50% 40%"
+  }
+ ],
+ "about": {
+  "text": [
+   "Built By Buccieri is a private gym in Danvers, open since 2014. The classes are for women. One-on-one training is for women and men, at any fitness level.",
+   "Need to cancel? Please give us 3 hours’ notice."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Training",
+   "head": [
+    "Train here"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Up before the sun?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Private since",
+    "2014"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Hours"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "ok": {
+  "5.0": "Vagaro rating on their own page, Dec 25, 2026",
+  "178": "Vagaro reviews on their own page, Dec 25, 2026"
+ },
+ "notes": {
+  "beats": [
+   "Women’s classes: Boot Camp, Full Body Workout, Leg Day and Pilates.",
+   "One-on-one: 60 minutes, for women and men.",
+   "From 5:30: Monday to Friday."
+  ],
+  "src": "The logo is sharpened up from yours. The photo, the hours and the price came from your own Vagaro page."
+ }
+}
