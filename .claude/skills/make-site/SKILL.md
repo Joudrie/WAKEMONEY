@@ -66,7 +66,7 @@ Only when `wants.moving` is 1. Read [piece.md](piece.md). 10 minutes. With `--fr
 - What is this place, where is it, is it open, what does it cost, how do I call? Five seconds.
 - What's empty, crooked, cut off, covered up, stretched, said twice?
 
-Fix it. Then `node engine/check.mjs`. It opens every page on a phone and a computer, taps everything, and holds every fact against the answers. Fix and run again until **0 bad**. A number it stops at that's right goes in `ok` with the reason. Never use `ok` to make it be quiet.
+Fix it. Then `node engine/check.mjs`. It opens every page on a phone and a computer, taps everything, and holds every fact against the answers. Fix what it says and look again only there, it takes a second: `node engine/check.mjs menu 320` (page, width). Then the whole check, until **0 bad**. A number it stops at that's right goes in `ok` with the reason. Never use `ok` to make it be quiet.
 
 **Second look-over: as the owner who's paying real money for it.** Look at `shots/check.jpg`, every page on phone and computer, and read `shots/said.txt`: every line they said, and where it went. Then answer these one by one. Owners gave sites a 7 for exactly these, with 0 bad:
 
