@@ -11,6 +11,7 @@
 ## Pick up here
 Paste in a new chat: *Get branch claude/upbeat-goodall-63s6mj. Read chats/0-rules.md (on claude/keen-mayer-lpr33q) and work/1-status.md, then go on at “Pick up here”.*
 
+0. Merge `main` into the branch first (it had 104 newer commits on December 25 and merged without a clash in a dry run).
 1. **The front page they said yes to has to be the first screen.** The biggest thing left, because that’s how Sean sells: about 80 places have a front page. Today `new.sh --front` keeps the piece, colors and words but opens with the style’s own first screen, and the judge asked “where’d my big train go?” (7 of 10). Nothing built yet. The plan: `work/1-unfinished/engine/front-page-home.txt`. Try it on the barber first, then all of them.
 2. **Put in the written but unused repairs:** `git apply work/1-unfinished/engine/batch5.patch`, then every test. It wasn’t tried in a browser after today’s other changes.
 3. **Dance school’s class schedule:** the builder’s own is better than the maker’s (age picked by itself when only one fits, “Closed this week” once, shorter rows). It’s in `work/1-unfinished/dance-school/parts` and `client`.
