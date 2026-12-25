@@ -3,64 +3,287 @@
  "type": "spa",
  "style": "photo",
  "what": "Lashes and brows",
- "wants": { "book": 1, "gallery": 1, "moving": 0 },
+ "wants": {
+  "book": 1,
+  "gallery": 1,
+  "moving": 0
+ },
  "name": "Luxe Beauty Spa",
  "at": "130 Newbury St, Suite 7",
  "town": "Peabody",
  "state": "MA",
  "zip": "01960",
  "phone": "(978) 438-0944",
- "social": { "facebook": "https://www.facebook.com/luxebeautyink", "instagram": "https://www.instagram.com/luxebeautyspa_ma" },
- "colors": { "main": "#4a3b2a", "second": "#f6cfcb" },
- "logo": { "big": 1, "file": "logo", "plate": 1 },
+ "social": {
+  "facebook": "https://www.facebook.com/luxebeautyink",
+  "instagram": "https://www.instagram.com/luxebeautyspa_ma"
+ },
+ "colors": {
+  "main": "#4a3b2a",
+  "second": "#f6cfcb"
+ },
+ "logo": {
+  "big": 1,
+  "file": "logo",
+  "plate": 1
+ },
  "home": {
   "say": "Lash extensions, lash lifts and brows on Newbury Street in Peabody. Lie back, you can even take a nap.",
   "photo": "lashes",
   "parts": [
    "do",
-   ["list", { "head": ["What we do"], "max": 0 }],
-   ["faq", { "head": ["Before you come"], "max": 4 }],
-   ["find", { "head": ["Come see us"] }],
-   ["note", { "line": "Time for new lashes?" }]
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "max": 0
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Before you come"
+     ],
+     "max": 4
+    }
+   ],
+   [
+    "find",
+    {
+     "head": [
+      "Come see us"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Time for new lashes?"
+    }
+   ]
   ]
  },
  "first": "book",
  "second": "call",
- "do": ["photos", "directions", "lash-fills", "pick-a-look", "gift-cards", "reviews"],
+ "do": [
+  "photos",
+  "directions",
+  "lash-fills",
+  "pick-a-look",
+  "gift-cards",
+  "reviews"
+ ],
  "actions": {
-  "book": { "label": "Book online", "short": "Book" },
-  "photos": { "label": "Our work" },
-  "prices": { "label": "Services", "short": "Services" },
-  "services": { "label": "Services" },
-  "lash-fills": { "label": "Lash fills", "icon": "calendar-days", "soon": "People see when it’s time for a fill and pick a day." },
-  "pick-a-look": { "label": "Pick a look", "icon": "eye", "soon": "Your lash styles next to each other, so they show up already knowing." },
-  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
-  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+  "book": {
+   "label": "Book online",
+   "short": "Book"
+  },
+  "photos": {
+   "label": "Our work"
+  },
+  "prices": {
+   "label": "Services",
+   "short": "Services"
+  },
+  "services": {
+   "label": "Services"
+  },
+  "lash-fills": {
+   "label": "Lash fills",
+   "icon": "calendar-days",
+   "soon": "People see when it’s time for a fill and pick a day."
+  },
+  "pick-a-look": {
+   "label": "Pick a look",
+   "icon": "eye",
+   "soon": "Your lash styles next to each other, so they show up already knowing."
+  },
+  "gift-cards": {
+   "label": "Gift cards",
+   "icon": "gift",
+   "soon": "People buy one here and send it to a friend."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
  },
  "list": [
-  { "name": "Lashes", "photo": "dark", "items": [{ "name": "Lash extensions" }, { "name": "Lash lift" }, { "name": "Lash lift and tint" }, { "name": "Lash tint" }] },
-  { "name": "Brows", "photo": "brow", "items": [{ "name": "Brow lamination" }, { "name": "Brow shaping" }, { "name": "Brow tint" }] },
-  { "name": "Also here", "photo": "hazel", "items": [{ "name": "Skin care" }, { "name": "Waxing" }, { "name": "Nails" }, { "name": "Permanent makeup" }] }
+  {
+   "name": "Lashes",
+   "photo": "dark",
+   "items": [
+    {
+     "name": "Lash extensions"
+    },
+    {
+     "name": "Lash lift"
+    },
+    {
+     "name": "Lash lift and tint"
+    },
+    {
+     "name": "Lash tint"
+    }
+   ]
+  },
+  {
+   "name": "Brows",
+   "photo": "browtop",
+   "items": [
+    {
+     "name": "Brow lamination"
+    },
+    {
+     "name": "Brow shaping"
+    },
+    {
+     "name": "Brow tint"
+    }
+   ]
+  },
+  {
+   "name": "Also here",
+   "items": [
+    {
+     "name": "Skin care"
+    },
+    {
+     "name": "Waxing"
+    },
+    {
+     "name": "Nails"
+    },
+    {
+     "name": "Permanent makeup"
+    }
+   ]
+  }
  ],
  "photos": [
-  { "file": "lashes", "alt": "A green eye with long curled lashes and a brushed-up brow", "focus": "40% 95%" },
-  { "file": "volume", "alt": "Long, full lashes on a brown eye" },
-  { "file": "wispy", "alt": "Wispy lashes under a soft dark brow" },
-  { "file": "dark", "alt": "Thick black lashes, close up" },
-  { "file": "hazel", "alt": "Curled lashes on a hazel eye" },
-  { "file": "brow", "alt": "A filled brow over spiky lashes" }
+  {
+   "file": "lashes",
+   "alt": "A green eye with long curled lashes and a brushed-up brow",
+   "focus": "40% 95%"
+  },
+  {
+   "file": "volume",
+   "alt": "Long, full lashes on a brown eye"
+  },
+  {
+   "file": "wispy",
+   "alt": "Wispy lashes under a soft dark brow"
+  },
+  {
+   "file": "dark",
+   "alt": "Thick black lashes, close up"
+  },
+  {
+   "file": "hazel",
+   "alt": "Curled lashes on a hazel eye"
+  },
+  {
+   "file": "brow",
+   "alt": "A filled brow over spiky lashes"
+  },
+  {
+   "file": "browtop",
+   "alt": "A full, shaped brow above long lashes",
+   "hide": 1
+  }
  ],
- "book": { "url": "https://www.vagaro.com/luxebeautyspa" },
+ "book": {
+  "url": "https://www.vagaro.com/luxebeautyspa"
+ },
  "faq": [
-  ["How do I get ready for lashes?", "Come without makeup and without contacts, and skip caffeine for 3 hours before."],
-  ["When should I get there?", "10 minutes early, so there’s time for the paperwork."],
-  ["What if I have to cancel?", "Please tell us at least 24 hours before. Later than that, it’s half the price of the visit."],
-  ["Is there parking?", "Yes, parking is free."]
+  [
+   "How do I get ready for lashes?",
+   "Come without makeup and without contacts, and skip caffeine for 3 hours before."
+  ],
+  [
+   "When should I get there?",
+   "10 minutes early, so there’s time for the paperwork."
+  ],
+  [
+   "What if I have to cancel?",
+   "Please tell us at least 24 hours before. Later than that, it’s half the price of the visit. Under 12 hours, or if you don’t come, it’s the full price."
+  ],
+  [
+   "Is there parking?",
+   "Yes, parking is free."
+  ]
  ],
  "pages": [
-  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["faq", { "head": ["Before you come"] }], ["note", { "line": "Time for new lashes?" }]] },
-  { "id": "photos", "nav": "Photos", "head": ["Our work"], "parts": [["photos", {}], ["note", { "line": "Time for new lashes?" }]] },
-  { "id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["find", {}]] }
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before you come"
+      ]
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Time for new lashes?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Our work"
+   ],
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Time for new lashes?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come see us"
+   ],
+   "parts": [
+    [
+     "find",
+     {}
+    ]
+   ]
+  }
  ],
- "notes": { "beats": ["Lashes: Extensions, lifts and tints.", "Brows: Shaped, tinted or laminated.", "Book online: Pick a time on Vagaro."], "src": "The logo and the photos are from your booking page." }
+ "notes": {
+  "beats": [
+   "Lashes: Extensions, lifts and tints.",
+   "Brows: Shaped, tinted or laminated.",
+   "Book online: Pick a time on Vagaro."
+  ],
+  "src": "The logo and the photos are from your booking page."
+ }
 }

@@ -1,3 +1,5 @@
 /* the empty photo spot: a thin frame inside it, clear of the slanted edge */
 .hero .a-pic figure::after{content:"";position:absolute;inset:48px 16px 14px;border:1.5px solid #a30005;opacity:.4;pointer-events:none}
 @media(min-width:900px){.hero .a-pic figure::after{inset:28px 128px 28px 28px}}
+/* the words sit in the middle of the frame, not of the slanted picture */
+@media(min-width:900px){.hero .a-pic figure img{object-position:50% 50%;width:calc(100% - 100px)!important;max-width:none}.hero .a-pic figure{background:#fbe7e4}}
