@@ -26,7 +26,7 @@
  },
  "piece": {
   "use": "house",
-  "what": "A small white house with a front door that opens",
+  "what": "A small blue-gray house with a front door that opens",
   "hint": "Open the door",
   "on": 0,
   "bg": [
@@ -42,8 +42,8 @@
    "keys": 3,
    "shutters": "#3a4657",
    "colors": {
-    "wall": "#f6f4ee",
-    "wing": "#e6eaee",
+    "wall": "#8296ab",
+    "wing": "#93a5b8",
     "roof": "#3a4657",
     "door": "#cd7f32",
     "green": "#5c8a5a"
@@ -165,6 +165,26 @@
   ]
  },
  "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we handle"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Not sure where to start? Call and ask",
+      "act": "call"
+     }
+    ]
+   ]
+  },
   {
    "id": "quote",
    "nav": "Meeting",

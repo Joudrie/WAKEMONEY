@@ -1,0 +1,218 @@
+{
+ "kind": "body",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "moving": 0
+ },
+ "name": "Jendriel Auto Body",
+ "at": "12 Caller St",
+ "spot": "In the rear",
+ "town": "Peabody",
+ "state": "MA",
+ "zip": "01960",
+ "what": "Auto body shop",
+ "phone": "(978) 826-5081",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#14506b",
+  "second": "#cfe6ea"
+ },
+ "home": {
+  "head": [
+   "Auto body shop",
+   "in Peabody"
+  ],
+  "say": "Body work and paint, in the rear at 12 Caller Street. 5.0 from 69 reviews on Google.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we fix"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "After",
+      "the accident"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got a dent? Call",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "damage-photos",
+  "insurance",
+  "is-it-ready",
+  "before-after",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get an estimate",
+   "short": "Estimate"
+  },
+  "damage-photos": {
+   "label": "Send photos",
+   "icon": "camera",
+   "soon": "People will send pictures of the damage from their phone."
+  },
+  "insurance": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "People will send the claim number before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "before-after": {
+   "label": "Before & after",
+   "icon": "images",
+   "soon": "Photos of your jobs, before and after."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your Google reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Accident repair"
+    },
+    {
+     "name": "Body work"
+    },
+    {
+     "name": "Paint"
+    },
+    {
+     "name": "Help with the insurance",
+     "note": "We talk to the company with you"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "yours",
+   "alt": "An empty spot for your own photos"
+  }
+ ],
+ "about": {
+  "text": [
+   "Been in an accident? Bring the car to 12 Caller Street in Peabody. We do the body work and the paint, and we help you talk to the insurance company.",
+   "The shop is in the rear. We’re here Monday to Friday, 8 to 5."
+  ]
+ },
+ "quote": {
+  "ask": [
+   "Year, make and model?",
+   "Is it going through insurance?",
+   "What happened to the car?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we fix"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got a dent? Call",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "What happened",
+    "to the car?"
+   ],
+   "say": "A few words is plenty to start.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "ok": {
+  "5.0": "Google rating shown on Birdeye, Dec 25, 2026",
+  "69": "Google reviews shown on Birdeye, Dec 25, 2026"
+ },
+ "notes": {
+  "beats": [
+   "Accident repair: Body work and paint.",
+   "Insurance: We help you talk to the company.",
+   "Weekdays 8 to 5: In the rear at 12 Caller St."
+  ],
+  "src": ""
+ }
+}

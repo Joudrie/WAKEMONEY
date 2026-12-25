@@ -1,0 +1,2 @@
+/* their portfolio photos are 500 wide: all six the same size on a computer, so none gets blown up */
+@media(min-width:900px){.home .p-photos .shots{grid-template-columns:repeat(3,1fr)}.home .p-photos .shot.s1{grid-area:auto}}

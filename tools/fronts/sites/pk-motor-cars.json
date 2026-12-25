@@ -1,0 +1,194 @@
+{
+ "kind": "garage",
+ "style": "warm",
+ "wants": {
+  "book": 1,
+  "moving": 0
+ },
+ "name": "PK Motor Cars",
+ "at": "195 Washington St",
+ "town": "Peabody",
+ "state": "MA",
+ "zip": "01960",
+ "what": "Used cars and repairs",
+ "phone": "(978) 826-7403",
+ "colors": {
+  "main": "#a63d14",
+  "second": "#ffd98a"
+ },
+ "home": {
+  "head": [
+   "Buy it here,",
+   "fix it here"
+  ],
+  "say": "Cars for sale, repairs and detailing, all at 195 Washington Street in Peabody.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "More than",
+      "a car lot"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come by"
+     ],
+     "say": "Call first for today’s hours."
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Looking for a car? Call",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "cars-for-sale",
+ "second": "call",
+ "do": [
+  "book",
+  "book-a-detail",
+  "find-me-a-car",
+  "our-languages",
+  "is-my-car-ready",
+  "directions"
+ ],
+ "actions": {
+  "cars-for-sale": {
+   "label": "Cars for sale",
+   "short": "Cars",
+   "icon": "car",
+   "soon": "Every car on the lot, with photos and the price."
+  },
+  "book": {
+   "label": "Book a repair",
+   "short": "Book"
+  },
+  "book-a-detail": {
+   "label": "Book a detail",
+   "icon": "sparkles",
+   "soon": "They pick a day for a steam clean or a carpet shampoo."
+  },
+  "find-me-a-car": {
+   "label": "Find me a car",
+   "icon": "search",
+   "soon": "They say what they want and what they can spend."
+  },
+  "our-languages": {
+   "label": "Our languages",
+   "icon": "message-circle",
+   "soon": "The languages you speak, so people know they can ask."
+  },
+  "is-my-car-ready": {
+   "label": "Is my car ready?",
+   "icon": "key",
+   "soon": "They check here instead of calling you."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Cars for sale"
+    },
+    {
+     "name": "Repairs"
+    },
+    {
+     "name": "Detailing",
+     "note": "Steam cleaning and carpet shampoo"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "yours",
+   "alt": "An empty spot for your own photos"
+  }
+ ],
+ "book": {
+  "what": [
+   "A repair",
+   "A detail",
+   "Something else"
+  ]
+ },
+ "about": {
+  "text": [
+   "PK Motor Cars is a full service dealership at 195 Washington St in Peabody. Besides the cars for sale, we do repairs and detailing.",
+   "We speak more than one language here, and we’re glad to help everybody."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Looking for a car? Call",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": [
+    "Bring it in"
+   ],
+   "say": "Pick a day and tell us what it needs.",
+   "parts": [
+    "book"
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come by"
+   ],
+   "say": "Call first for today’s hours.",
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Cars for sale: At 195 Washington St in Peabody.",
+   "Repairs: Fixed where you bought it.",
+   "Detailing: Steam cleaning and carpet shampoo."
+  ],
+  "src": ""
+ }
+}

@@ -1,0 +1,4 @@
+/* phone: the words of the empty photo spot sit under the hanging Open sign. Computer: back in the middle, and the three things they take side by side */
+.hero .glass img{object-position:50% 50%}
+.p-list .i-name{font-size:1.5rem}
+@media(min-width:900px){.hero .glass img{object-position:50% 100%}.p-list .groups,.p-list .group{width:100%;max-width:none}.p-list .items{display:grid;grid-template-columns:repeat(3,1fr);columns:auto}}

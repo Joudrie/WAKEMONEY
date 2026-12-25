@@ -1,0 +1,4 @@
+/* the empty photo spot: a thin frame inside it, clear of the address on a phone */
+.hero .h-pic{position:relative;overflow:hidden}
+.hero .h-pic::after{content:"";position:absolute;inset:16px 16px 40px;border:1.5px solid #2f5a48;opacity:.4;border-radius:10px;pointer-events:none}
+@media(min-width:900px){.hero .h-pic::after{inset:28px}.top .name{white-space:nowrap}}

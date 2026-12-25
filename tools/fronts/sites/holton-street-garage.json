@@ -1,0 +1,245 @@
+{
+ "kind": "garage",
+ "style": "bold",
+ "wants": {
+  "book": 1,
+  "quote": 1,
+  "moving": 0
+ },
+ "name": "Holton Street Garage",
+ "full": "Holton Street Garage Inc",
+ "at": "17 Holton St",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "what": "Auto repair shop",
+ "phone": "(781) 938-6614",
+ "hours": {
+  "mon": [
+   "8:00-16:00"
+  ],
+  "tue": [
+   "8:00-16:00"
+  ],
+  "wed": [
+   "8:00-16:00"
+  ],
+  "thu": [
+   "8:00-16:00"
+  ],
+  "fri": [
+   "8:00-16:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#17452f",
+  "second": "#f2b632"
+ },
+ "home": {
+  "say": "Maintenance, diagnosis and repairs at 17 Holton Street in Woburn. Open weekdays, 8 to 4.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we",
+      "work on"
+     ],
+     "max": 10
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "On Holton",
+      "Street"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find",
+      "the garage"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Hear a noise you don’t like?"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "book",
+ "do": [
+  "warning-light-on",
+  "quote",
+  "is-my-car-ready",
+  "early-drop-off",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "book": {
+   "label": "Book a repair",
+   "short": "Book"
+  },
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "warning-light-on": {
+   "label": "Warning light on?",
+   "icon": "triangle-alert",
+   "soon": "They tell you the car and which light, before they drive in."
+  },
+  "is-my-car-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "They check here instead of calling you."
+  },
+  "early-drop-off": {
+   "label": "Drop off early",
+   "icon": "key",
+   "soon": "Where to park and where the key goes."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "The work",
+   "items": [
+    {
+     "name": "Maintenance"
+    },
+    {
+     "name": "Diagnosis",
+     "note": "Finding out what’s wrong"
+    },
+    {
+     "name": "Repairs"
+    }
+   ]
+  },
+  {
+   "name": "The cars",
+   "items": [
+    {
+     "name": "Cadillac"
+    },
+    {
+     "name": "Fiat"
+    },
+    {
+     "name": "Honda"
+    },
+    {
+     "name": "Mercedes-Benz"
+    },
+    {
+     "name": "Nissan"
+    },
+    {
+     "name": "Porsche"
+    },
+    {
+     "name": "Toyota"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "yours",
+   "alt": "An empty spot for your own photos"
+  }
+ ],
+ "book": {
+  "what": [
+   "Maintenance",
+   "A repair",
+   "Something’s wrong, not sure what",
+   "Something else"
+  ]
+ },
+ "about": {
+  "text": [
+   "Holton Street Garage does maintenance, diagnosis and repairs. Call first, or bring the car by 17 Holton St on a weekday.",
+   "Pay with cash, a check, debit, Visa, Mastercard, American Express or Discover."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we work on"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Hear a noise you don’t like?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What’s it doing?"
+   ],
+   "say": "Tell us the car and what’s wrong, and we’ll call you back.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": [
+    "Bring it in"
+   ],
+   "say": "Pick a day and tell us what it needs.",
+   "parts": [
+    "book"
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the garage"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Maintenance: Keep it running.",
+   "Diagnosis: Find out what’s wrong.",
+   "Weekdays 8 to 4: At 17 Holton St in Woburn."
+  ],
+  "src": ""
+ }
+}

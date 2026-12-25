@@ -1,0 +1,398 @@
+{
+ "kind": "salon",
+ "style": "clean",
+ "what": "Beauty salon",
+ "wants": {
+  "book": 1,
+  "gallery": 1,
+  "moving": 0
+ },
+ "name": "Color Plus by Idania",
+ "at": "5 Washington St",
+ "town": "Peabody",
+ "state": "MA",
+ "zip": "01960",
+ "phone": "(978) 532-2284",
+ "social": {
+  "instagram": "https://www.instagram.com/color_plus_by_idania"
+ },
+ "colors": {
+  "main": "#7a1631",
+  "second": "#ecca78"
+ },
+ "home": {
+  "say": "Color, cuts, blowouts and extensions on Washington Street in Peabody.",
+  "photo": "silver",
+  "parts": [
+   "do",
+   [
+    "photos",
+    {
+     "head": [
+      "Color we did"
+     ],
+     "only": [
+      "copper",
+      "lilac",
+      "burgundy",
+      "curls",
+      "caramel",
+      "violet"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What it costs"
+     ],
+     "max": 8
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "About the salon"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come see us"
+     ],
+     "say": "5 stars from 50 reviews on GlossGenius."
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Ready for a new color?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "weddings",
+  "photos",
+  "gift-cards",
+  "pick-a-color",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "book": {
+   "label": "Book online",
+   "short": "Book"
+  },
+  "photos": {
+   "label": "Our work"
+  },
+  "weddings": {
+   "label": "Weddings",
+   "icon": "heart",
+   "soon": "Brides will send the date and how many people need hair and makeup."
+  },
+  "gift-cards": {
+   "label": "Gift cards",
+   "icon": "gift",
+   "url": "https://colorplus.glossgenius.com/shop/gift-cards"
+  },
+  "pick-a-color": {
+   "label": "Show us a color",
+   "icon": "palette",
+   "soon": "People will send a photo of their hair and the color they want before they come in."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews will go here, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "Color",
+   "items": [
+    {
+     "name": "Root touch-up",
+     "price": "$85+"
+    },
+    {
+     "name": "Gloss",
+     "price": "$85+"
+    },
+    {
+     "name": "Face frame highlights",
+     "price": "$95"
+    },
+    {
+     "name": "Partial highlights",
+     "price": "$165+"
+    },
+    {
+     "name": "Full highlights, short hair",
+     "price": "$210+"
+    },
+    {
+     "name": "Partial balayage",
+     "price": "$245+"
+    },
+    {
+     "name": "Balayage",
+     "price": "$345+"
+    },
+    {
+     "name": "Corrective color",
+     "note": "Starts with a consultation",
+     "price": "$450+"
+    }
+   ]
+  },
+  {
+   "name": "Cuts and blowouts",
+   "items": [
+    {
+     "name": "Haircut, wash and conditioner",
+     "price": "$65"
+    },
+    {
+     "name": "Haircut added to another service",
+     "price": "$45+"
+    },
+    {
+     "name": "Blowout, short hair",
+     "price": "$40+"
+    },
+    {
+     "name": "Blowout, medium hair",
+     "price": "$45"
+    },
+    {
+     "name": "Blowout, long hair",
+     "price": "$50+"
+    },
+    {
+     "name": "Updo",
+     "note": "With a wash and blowout",
+     "price": "$145+"
+    }
+   ]
+  },
+  {
+   "name": "Smoothing",
+   "items": [
+    {
+     "name": "Keratin treatment, short hair",
+     "price": "$250"
+    },
+    {
+     "name": "Keratin treatment, long hair",
+     "price": "$350+"
+    },
+    {
+     "name": "Hair botox, short hair",
+     "price": "$250+"
+    },
+    {
+     "name": "Hair botox, long hair",
+     "price": "$350+"
+    }
+   ]
+  },
+  {
+   "name": "Bellami extensions",
+   "items": [
+    {
+     "name": "Tape-in extensions",
+     "note": "Hair not included",
+     "price": "$400+"
+    },
+    {
+     "name": "I-tip extensions",
+     "note": "Hair not included",
+     "price": "$600+"
+    },
+    {
+     "name": "K-tip extensions",
+     "note": "Hair not included",
+     "price": "$750+"
+    },
+    {
+     "name": "Weft extensions moved up",
+     "price": "$85"
+    }
+   ]
+  },
+  {
+   "name": "Weddings",
+   "items": [
+    {
+     "name": "Bride’s hair",
+     "price": "$285"
+    },
+    {
+     "name": "Bride’s makeup",
+     "price": "$285+"
+    },
+    {
+     "name": "Bridal party hair",
+     "price": "$150+"
+    },
+    {
+     "name": "Bridal party makeup",
+     "price": "$145"
+    }
+   ]
+  },
+  {
+   "name": "Nails, brows and skin",
+   "items": [
+    {
+     "name": "Gel manicure",
+     "price": "$40"
+    },
+    {
+     "name": "Gel pedicure",
+     "price": "$45"
+    },
+    {
+     "name": "Brow shaping and henna tint",
+     "price": "$55"
+    },
+    {
+     "name": "Mini facial",
+     "price": "$75"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices from the salon’s booking page, December 2026",
+ "photos": [
+  {
+   "file": "silver",
+   "alt": "Long silver and blonde waves against a gold wall"
+  },
+  {
+   "file": "copper",
+   "alt": "Long hair going from brown to copper"
+  },
+  {
+   "file": "lilac",
+   "alt": "Waves with pink and lilac ends"
+  },
+  {
+   "file": "burgundy",
+   "alt": "Long, straight burgundy hair"
+  },
+  {
+   "file": "curls",
+   "alt": "Tight curls with blonde and pink pieces"
+  },
+  {
+   "file": "caramel",
+   "alt": "Brown hair with caramel curls"
+  },
+  {
+   "file": "violet",
+   "alt": "A silver bob with violet underneath"
+  },
+  {
+   "file": "room",
+   "alt": "The front of the salon, with black couches and shelves of products"
+  },
+  {
+   "file": "chairs",
+   "alt": "The styling chairs and the front desk"
+  }
+ ],
+ "book": {
+  "url": "https://colorplus.glossgenius.com/book"
+ },
+ "about": {
+  "text": [
+   "“Through ongoing education, our stylists stay up to date on the latest cut and color styles and techniques.”",
+   "We do the whole look here: hair, makeup, nails, brows and facials."
+  ],
+  "photo": "room"
+ },
+ "faq": [
+  [
+   "Do I pay a deposit?",
+   "Most services ask for one when you book online."
+  ],
+  [
+   "What if I have to cancel?",
+   "Please tell us at least 24 hours before."
+  ]
+ ],
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "What it costs"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before you book"
+      ]
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Ready for a new color?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Our work"
+   ],
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Ready for a new color?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come see us"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "src": "The photos and prices are from your booking page."
+ }
+}

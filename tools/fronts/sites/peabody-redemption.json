@@ -1,0 +1,173 @@
+{
+ "kind": "shop",
+ "style": "warm",
+ "what": "Bottle and can returns",
+ "wants": {
+  "quote": 0,
+  "gallery": 0,
+  "moving": 0
+ },
+ "name": "Peabody Redemption Center",
+ "full": "Peabody Redemption Center Company",
+ "at": "27 Caller St",
+ "town": "Peabody",
+ "state": "MA",
+ "zip": "01960",
+ "phone": "(978) 532-4110",
+ "hours": {
+  "mon": [
+   "9:00-17:00"
+  ],
+  "tue": [
+   "9:00-17:00"
+  ],
+  "wed": [
+   "9:00-17:00"
+  ],
+  "thu": [
+   "9:00-17:00"
+  ],
+  "fri": [
+   "9:00-17:00"
+  ],
+  "sat": [
+   "9:00-16:00"
+  ],
+  "sun": []
+ },
+ "colors": {
+  "main": "#8fc1e8",
+  "second": "#c8322b"
+ },
+ "home": {
+  "say": "Bring your empty bottles and cans to Caller Street in Peabody and get paid in cash.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we take"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come by"
+     ],
+     "say": "5 stars from 9 reviews on Yelp."
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got a pile of empties?"
+    }
+   ]
+  ]
+ },
+ "first": "directions",
+ "second": "call",
+ "do": [
+  "services",
+  "hours",
+  "count-my-cans",
+  "do-you-take-it",
+  "bottle-drive",
+  "reviews"
+ ],
+ "actions": {
+  "directions": {
+   "label": "Get directions",
+   "short": "Directions"
+  },
+  "services": {
+   "label": "What we take",
+   "icon": "repeat",
+   "short": "Returns"
+  },
+  "count-my-cans": {
+   "label": "Count my cans",
+   "icon": "calculator",
+   "soon": "People will type in how many they have and see about what they’ll get back."
+  },
+  "do-you-take-it": {
+   "label": "Do you take this?",
+   "icon": "camera",
+   "soon": "People will send a photo of a can or bottle, and you say yes or no."
+  },
+  "bottle-drive": {
+   "label": "Plan a bottle drive",
+   "icon": "users",
+   "soon": "Schools and teams will tell you the day and about how much they’re bringing."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews will go here, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Cans",
+     "note": "Aluminum"
+    },
+    {
+     "name": "Glass bottles"
+    },
+    {
+     "name": "Plastic bottles"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "yours",
+   "alt": "An empty spot for your own photos"
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Returns",
+   "head": [
+    "What we take"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got a pile of empties?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come by"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "src": "The light blue is the color of your building."
+ }
+}

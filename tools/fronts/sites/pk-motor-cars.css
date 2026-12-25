@@ -1,0 +1,2 @@
+/* no hours next to it, so the address stays on one line and the board fills the row on a computer */
+@media(min-width:900px){.visit.visit{grid-template-columns:1fr}.visit .v-find.v-find{grid-column:1/-1;width:100%;max-width:none}.p-list .groups,.p-list .group{max-width:none;width:100%}}

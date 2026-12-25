@@ -1,0 +1,47 @@
+{
+ "kind": "dentist",
+ "style": "clean",
+ "what": "Dentist",
+ "wants": { "moving": 0, "docs": 0, "quote": 0, "gallery": 0 },
+ "name": "Mark Gianatassio, D.M.D.",
+ "at": "820 Lynn Fells Pkwy, #1",
+ "town": "Melrose",
+ "state": "MA",
+ "zip": "02176",
+ "phone": "(781) 979-0235",
+ "colors": { "main": "#2f5a48", "second": "#dfc98f" },
+ "home": {
+  "head": ["Your dentist on", "Lynn Fells Parkway"],
+  "say": "The dental office of Dr. Mark Gianatassio in Melrose. Call us to set up a visit.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   ["about", { "head": ["About the office"] }],
+   ["find", { "head": ["Find us"] }],
+   ["note", { "line": "Tooth hurts? Call us", "act": "call" }]
+  ]
+ },
+ "first": "call",
+ "second": "directions",
+ "do": ["ask-for-a-visit", "first-visit", "insurance", "change-a-visit", "pay-a-bill", "where-to-park"],
+ "actions": {
+  "call": { "label": "Call the office", "short": "Call" },
+  "ask-for-a-visit": { "label": "Ask for a visit", "icon": "calendar-days", "soon": "They pick a day that suits them. You call back with a time." },
+  "first-visit": { "label": "First visit", "icon": "clipboard-list", "soon": "The new patient forms, filled out at home." },
+  "insurance": { "label": "Insurance", "icon": "shield-check", "soon": "The plans you take, so nobody has to call and ask." },
+  "change-a-visit": { "label": "Change a visit", "icon": "repeat", "soon": "They ask for another day, and you call back." },
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "where-to-park": { "label": "Where to park", "icon": "car", "soon": "Where to leave the car and which door to use." }
+ },
+ "photos": [{ "file": "yours", "alt": "An empty spot for your own photos" }],
+ "about": {
+  "text": [
+   "Mark Gianatassio, D.M.D., is a dentist in Melrose, on Lynn Fells Parkway.",
+   "Want to come in, or have a question first? Call us and we’ll set up a time."
+  ]
+ },
+ "pages": [
+  { "id": "contact", "nav": "Find us", "head": ["Find us"], "say": "The office is in Unit 1.", "parts": [["find", {}], ["about", { "head": ["About the office"] }]] }
+ ],
+ "notes": { "beats": ["Dentist: In Melrose.", "Call: (781) 979-0235.", "Find us: 820 Lynn Fells Parkway, Unit 1."], "src": "" }
+}

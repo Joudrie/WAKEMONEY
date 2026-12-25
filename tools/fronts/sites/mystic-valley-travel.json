@@ -47,9 +47,9 @@
      ],
      "only": [
       "fruit",
-      "castle",
+      "arno",
       "market",
-      "towers"
+      "castle"
      ]
     }
    ],
@@ -154,6 +154,11 @@
    "say": "Fruit by the kilo"
   },
   {
+   "file": "arno",
+   "alt": "Old houses along the river in Florence, with red vines on the wall",
+   "say": "Florence"
+  },
+  {
    "file": "castle",
    "alt": "A brick castle tower behind a garden",
    "say": "A castle garden"
@@ -162,11 +167,6 @@
    "file": "market",
    "alt": "Crates of fruit inside a small food shop",
    "say": "A little food shop"
-  },
-  {
-   "file": "towers",
-   "alt": "An old stone tower over the rooftops of Florence",
-   "say": "Florence"
   }
  ],
  "about": {
@@ -218,7 +218,7 @@
   },
   {
    "id": "quote",
-   "nav": "Plan a trip",
+   "nav": 0,
    "head": [
     "Where would you like to go?"
    ],

@@ -56,17 +56,6 @@
     }
    ],
    [
-    "photos",
-    {
-     "head": [
-      "On the job"
-     ],
-     "only": [
-      "brick"
-     ]
-    }
-   ],
-   [
     "about",
     {
      "head": [
@@ -104,7 +93,7 @@
  "actions": {
   "quote": {
    "label": "Tell us about the job",
-   "short": "Tell us the job"
+   "short": "Your job"
   },
   "photos": {
    "label": "Photos",
@@ -297,7 +286,8 @@
      "quote",
      {}
     ]
-   ]
+   ],
+   "photo": "plant"
   },
   {
    "id": "about",
@@ -318,7 +308,8 @@
       "line": "Got a stack to fix?"
      }
     ]
-   ]
+   ],
+   "photo": "tall"
   },
   {
    "id": "contact",
@@ -339,7 +330,8 @@
       ]
      }
     ]
-   ]
+   ],
+   "photo": "tall"
   }
  ],
  "notes": {
