@@ -12,13 +12,13 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Burlington | 4,026 | 40 | 0 | 0 | 0 |
 | Andover | 3,061 | 40 | 0 | 0 | 0 |
 | North Andover | 2,848 | 61 | 0 | 0 | 0 |
-| Methuen | not yet | | | | |
+| Methuen | 2,873 | 60 | 0 | 0 | 0 |
 | Dracut | 1,600 | 43 | 0 | 0 | 0 |
-| Billerica | not yet | | | | |
+| Billerica | 2,658 | 58 | 0 | 0 | 0 |
 | Waltham | not yet | | | | |
 | Lexington | not yet | | | | |
 | Tewksbury | not yet | | | | |
-| **All** | **13,142** | **197** | **0** | **0** | **0** |
+| **All** | **18,673** | **315** | **0** | **0** | **0** |
 
 ## The five best in each town
 
@@ -32,7 +32,11 @@ Best first, only from the ones we looked up.
 
 **North Andover:** not looked up yet
 
+**Methuen:** not looked up yet
+
 **Dracut:** not looked up yet
+
+**Billerica:** not looked up yet
 
 ## To put these on the site
 
