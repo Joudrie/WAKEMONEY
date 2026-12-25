@@ -45,7 +45,7 @@ What owners sent back before, so check it yourself:
 If you can start another agent, give it the pictures from `shots/`, the fact file and this: "You own this shop. A stranger holds up his phone with this page. Score it 1 to 10 against bar.jpg. What must be fixed? Which words aren't in the fact file?" Without agents, do it yourself after a break, from the pictures only. Under 8 goes back. Fix every must-fix.
 
 ## 6. Finish
-1. `bash check.sh <slug>` in the workshop: 0 bad. `node touch.js <slug>`: no hits, so the piece crosses no words, also in the middle of a tap.
+1. `bash check.sh <slug>` in the workshop: 0 bad. `node touch.js <slug>` shows where the piece crosses words: none while nobody taps, and in the middle of a tap only for a moment and never so the words can't be read.
 2. `python3 ~/shop/add.py <slug> <slug>` brings it into the repo (first word is the workshop, second the page). Port anything after `!!` by hand.
 3. `bash ~/shop/save.sh <slug>` makes `preview.jpg`, `look.webp` and `clip.mp4` in `work/fronts/<slug>/`. About three minutes.
 4. Write `work/fronts/<slug>/note.json`: `{"check": "what to ask or check first", "know": "what not to mix up"}`. The repo is public, so neutral words only. Then `node tools/shop/cards.mjs` writes `work/fronts/cards.json`.
