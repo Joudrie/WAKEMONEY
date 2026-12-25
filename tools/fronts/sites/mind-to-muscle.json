@@ -1,0 +1,79 @@
+{
+ "kind": "salon",
+ "type": "massage",
+ "style": "classic",
+ "wants": { "book": 1, "moving": 1 },
+ "name": "Mind to Muscle",
+ "full": "Mind to Muscle Massage Therapy",
+ "at": "6 Essex Center Dr",
+ "town": "Peabody",
+ "state": "MA",
+ "zip": "01960",
+ "what": "Massage therapy",
+ "spot": "In the North Shore Medical and Dental Center, next to the North Shore Mall. Plenty of free parking.",
+ "phone": "(978) 327-8639",
+ "social": { "facebook": "https://www.facebook.com/MindtoMuscleMassage", "instagram": "https://www.instagram.com/mindtomusclema/" },
+ "hours": { "mon": ["8:00-19:00"], "tue": ["8:00-19:00"], "wed": ["8:00-19:00"], "thu": ["8:00-19:00"], "fri": ["8:00-19:00"], "sat": ["9:00-15:00"], "sun": [] },
+ "colors": { "main": "#046383", "second": "#f0b429" },
+ "logo": { "file": "logo", "plate": 0, "big": 1, "light": 1 },
+ "piece": { "use": "bloom", "hint": "Open it", "what": "A flower that opens, petal by petal", "opt": { "base": "#0b7c9f", "petal": ["#046383", "#a5dcea"], "pollen": ["#f0b429", "#ffd977"], "leaf": "#2f7d5b" } },
+ "home": {
+  "head": ["For the neck, the back", "and the shoulders"],
+  "say": "Swedish and deep tissue massage in Peabody, in a bright, clean studio by the North Shore Mall.",
+  "photo": "room",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["Two yellow chairs", "and nowhere to be"], "max": 2, "more": "About the studio" }],
+   ["photos", { "head": ["The studio"] }],
+   ["hours", { "head": ["Hours and parking"] }],
+   ["note", { "line": "Which day works for you?" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["services", "monthly-membership", "gift-cards", "first-visit", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book a massage", "short": "Book" },
+  "services": { "label": "Massages" },
+  "monthly-membership": { "label": "Monthly membership", "icon": "calendar-days", "soon": "They sign up here for one 60-minute massage every month." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "first-visit": { "label": "First visit?", "icon": "file-text", "soon": "They fill in your form at home, before they come." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "book": { "ask": "Which massage?", "what": ["Swedish", "Deep tissue", "Neck, back and shoulders", "Not sure yet"], "lead": 1, "step": 60 },
+ "list": [
+  {
+   "name": "Massages",
+   "items": [
+    { "name": "Neck, back and shoulders", "note": "Where a desk job ends up" },
+    { "name": "Swedish massage", "note": "Long, easy strokes" },
+    { "name": "Deep tissue massage", "note": "Slower, with more pressure" }
+   ]
+  },
+  {
+   "name": "Every month",
+   "items": [
+    { "name": "Monthly membership", "note": "One 60-minute massage each month", "price": "$80 a month" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "room", "alt": "The waiting room, with two yellow chairs and a green moss wall", "say": "The waiting room", "focus": "38% 55%" },
+  { "file": "table", "alt": "A massage table in warm, low light", "say": "Ready when you are", "focus": "45% 60%" }
+ ],
+ "about": {
+  "text": [
+   "Come in, sit down by the moss wall, and leave the phone in your pocket. The studio is bright and clean, with plenty of parking outside.",
+   "Tell us what hurts and what you like. The massage is planned around that, not the other way around."
+  ],
+  "photo": "table"
+ },
+ "pages": [
+  { "id": "services", "nav": "Massages", "head": ["What we do"], "say": "Not sure which one? Call and tell us what hurts.", "parts": [["list", {}], ["note", { "line": "Know which one?" }]] },
+  { "id": "book", "nav": "Book", "head": ["Pick a time"], "parts": [["book", {}], ["hours", { "head": ["Hours"] }]] },
+  { "id": "about", "nav": "About", "head": ["The studio"], "parts": [["about", {}], ["photos", { "head": ["Take a look"] }]] },
+  { "id": "contact", "nav": "Find us", "head": ["Find us"], "say": "Next to the North Shore Mall and the post office.", "parts": [["hours", { "photo": "room" }]] }
+ ],
+ "notes": { "src": "The logo, the photos, the hours and the membership price came from your own MassageBook page." }
+}
