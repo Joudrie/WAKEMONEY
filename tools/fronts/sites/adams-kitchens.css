@@ -1,3 +1,0 @@
-/* inner pages on a phone: one call button is enough, and the logo already says the name */
-@media(max-width:899px){header .t-tel{display:none}}
-header .name .l-top.own+span{display:none}

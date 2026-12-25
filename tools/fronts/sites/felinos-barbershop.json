@@ -36,7 +36,7 @@
  "second": "call",
  "do": ["wait-time", "haircuts", "the-second-game", "gift-cards", "reviews", "directions"],
  "actions": {
-  "book": { "label": "Save my spot", "short": "Join line" },
+  "book": { "label": "Save my spot", "short": "Save spot" },
   "wait-time": { "label": "Wait time", "icon": "hourglass", "soon": "How long the wait is right now." },
   "haircuts": { "label": "Haircuts", "icon": "images", "soon": "Photos of your cuts, so they can point at one." },
   "the-second-game": { "label": "The 10 second game", "icon": "clock", "soon": "The rules, and who won a free cut this week." },

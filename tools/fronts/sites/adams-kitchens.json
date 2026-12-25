@@ -115,9 +115,9 @@
  "pages": [
   { "id": "photos", "nav": "Photos", "head": ["Kitchens and baths"], "parts": [["photos", {}], ["note", { "line": "Ready when you are" }]] },
   { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Ready when you are" }]] },
-  { "id": "quote", "nav": 0, "head": ["Plan your kitchen"], "say": "A few words and a photo or two is plenty.", "parts": [["quote", {}]] },
+  { "id": "quote", "nav": 0, "head": ["Plan your kitchen"], "say": "A few words is plenty to start.", "parts": [["quote", {}]] },
   { "id": "about", "nav": "About", "head": ["In Stoneham", "since 1970"], "parts": [["about", {}]] },
   { "id": "contact", "nav": "Contact", "head": ["Come see", "the doors"], "parts": [["hours", {}]] }
  ],
- "quote": { "ask": ["Kitchen, bath or built-ins?", "What town are you in?", "When would you like it done?"], "photos": 1 }
+ "quote": { "ask": ["Kitchen, bath or built-ins?", "What town are you in?", "When would you like it done?"] }
 }

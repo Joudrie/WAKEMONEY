@@ -1,2 +1,2 @@
-/* their sign stands in the corner, the hands a little lower so they don't touch it */
-@media(max-width:899px){.hero .h-pic .spin{inset:40px 0 0}}
+/* the hands sit a little lower on a phone, so the button in the corner doesn’t cover a finger */
+@media(max-width:899px){.hero .h-pic .spin{inset:30px 0 0}}

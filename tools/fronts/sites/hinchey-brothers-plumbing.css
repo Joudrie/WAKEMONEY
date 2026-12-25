@@ -1,2 +1,0 @@
-/* the phone number stays on one line when the two buttons sit next to each other */
-@media(min-width:900px) and (max-width:1200px){.p-note .slab,.hero .slab{padding-left:16px;padding-right:16px;font-size:1.5rem}.p-note .slab b,.hero .slab b{white-space:nowrap;font-size:1rem}}

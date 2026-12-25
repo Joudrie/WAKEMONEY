@@ -1,4 +1,2 @@
 /* the house stands on the blueprint from their logo */
 .hero .h-pic.has-piece{background:#1159a6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cpath d='M24 0v120M48 0v120M72 0v120M96 0v120M0 24h120M0 48h120M0 72h120M0 96h120' stroke='%232369b5'/%3E%3Cpath d='M0 0h120v120' fill='none' stroke='%233f81c6' stroke-width='2'/%3E%3C/svg%3E")}
-/* clean on a phone: two phone buttons next to each other on the other pages */
-@media(max-width:899px){.page .ring-us{display:none}}

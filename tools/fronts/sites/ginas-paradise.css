@@ -1,2 +1,4 @@
 /* one phone button at the top, not two */
 .top .t-call~.ring-us{display:none}
+/* on a computer the round logo grew over the whole first screen */
+@media(min-width:900px){h1.lh.lh .lh-box.lh-box.lh-box{display:block;width:200px;margin:8px 0}}

@@ -1,4 +1,2 @@
 /* the button stays off the words on the box */
 @media(max-width:899px){.hero .piece .hint{bottom:auto;top:0;padding:10px 12px;font-size:1rem}}
-/* the big logo leaves room for the rest on a first computer screen */
-@media(min-width:900px){[data-style=bold] h1.lh .lh-box{--mh:min(210px,24vh)}}

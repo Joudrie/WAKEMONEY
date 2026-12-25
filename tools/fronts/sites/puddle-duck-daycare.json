@@ -111,7 +111,7 @@
   },
   {
    "id": "contact",
-   "nav": "Visit",
+   "nav": "Contact",
    "head": ["Find us"],
    "parts": [
     ["hours", {}]

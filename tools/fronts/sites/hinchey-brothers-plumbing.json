@@ -101,5 +101,11 @@
   ["Can you help with rebates?", "Yes. We help people get gas company rebates on high-efficiency systems."],
   ["Do you take cards?", "Yes, Visa and MasterCard."]
  ],
- "quote": { "ask": ["Heat, hot water, or a leak?", "Steam, hot water or warm air?", "What town are you in?"], "photos": 1 }
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Can’t wait? Call" }]] },
+  { "id": "quote", "nav": "Ask us", "head": ["What’s going on?"], "say": "Say what’s wrong and we’ll take it from there.", "parts": [["quote", {}]] },
+  { "id": "about", "nav": "About", "head": ["Who shows up", "at your door"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Call us"], "parts": [["find", {}], ["faq", { "head": ["Good to know"] }]] }
+ ],
+ "quote": { "ask": ["Heat, hot water, or a leak?", "Steam, hot water or warm air?", "What town are you in?"] }
 }

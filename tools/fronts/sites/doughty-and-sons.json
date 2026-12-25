@@ -102,5 +102,12 @@
   ["How can I pay?", "All major credit cards, checks and cash."],
   ["What licenses do you have?", "Master Plumbing 11968 and 12705. Oil Burner Technician 59539 and 59510. Home Improvement Contractor 136186."]
  ],
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Is the old boiler tired?" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["Our work"], "parts": [["photos", {}], ["note", { "line": "Is the old boiler tired?" }]] },
+  { "id": "quote", "nav": "Quote", "head": ["What’s going on?"], "say": "Say what you need and send a photo if you can.", "parts": [["quote", {}]] },
+  { "id": "about", "nav": "About", "head": ["Who shows up", "at your door"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Call or write"], "parts": [["find", {}], ["faq", { "head": ["Good to know"] }]] }
+ ],
  "quote": { "ask": ["Heat, hot water, plumbing or a remodel?", "Gas or oil?", "What town are you in?"], "photos": 1 }
 }

@@ -40,7 +40,7 @@
  "second": "call",
  "do": ["weddings", "photos", "free-color-consult", "meet-the-stylists", "gift-cards", "directions"],
  "actions": {
-  "prices": { "label": "Services" },
+  "prices": { "label": "Services", "short": "Services" },
   "book": { "label": "Book a time", "short": "Book" },
   "weddings": { "label": "Weddings", "icon": "heart", "soon": "They send the date and how many people need hair or makeup." },
   "free-color-consult": { "label": "Free color consult", "icon": "palette", "soon": "They send a photo of their hair now and what they want." },

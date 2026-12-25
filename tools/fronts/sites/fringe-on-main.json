@@ -72,7 +72,7 @@
   "photo": "front"
  },
  "pages": [
-  { "id": "services", "nav": "What we make", "head": ["What we make"], "parts": [["list", {}], ["note", { "line": "Need a gift?" }]] },
+  { "id": "services", "nav": "Our gifts", "head": ["What we make"], "parts": [["list", {}], ["note", { "line": "Need a gift?" }]] },
   { "id": "photos", "nav": "Photos", "head": ["In the shop"], "parts": [["photos", {}], ["note", { "line": "Need a gift?" }]] },
   { "id": "about", "nav": "About", "head": ["The little pink shop"], "parts": [["about", {}]] },
   { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]] }

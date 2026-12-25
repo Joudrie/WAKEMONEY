@@ -82,5 +82,11 @@
   ["Is door to door for everybody?", "No, it’s a Plymouth Rock program for their own customers. Ask us or ask them."],
   ["Are you open Saturday?", "No. We’re open Monday to Friday, 8 to 5."]
  ],
- "quote": { "ask": ["Year, make and model?", "What happened?", "Is it going through insurance?"], "photos": 1 }
+ "pages": [
+  { "id": "quote", "nav": "Estimate", "head": ["What happened", "to the car?"], "say": "A few words is plenty to start.", "parts": [["quote", {}]] },
+  { "id": "services", "nav": "Services", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Got a dent? Call" }]] },
+  { "id": "about", "nav": "About", "head": ["Dents are", "what we do"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Bring it in"], "parts": [["hours", {}], ["faq", { "head": ["Insurance and estimates"] }]] }
+ ],
+ "quote": { "ask": ["Year, make and model?", "What happened?", "Is it going through insurance?"] }
 }

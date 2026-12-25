@@ -1,2 +1,0 @@
-/* a phone: no empty field under the moving piece, so the quick buttons come up on the first screen */
-@media(max-width:899px){.hero:has(.piece:not(.small)){min-height:0}.hero .piece:not(.small){flex:none;height:33svh}}

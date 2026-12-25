@@ -42,8 +42,8 @@
   "color": { "label": "Bold color", "icon": "palette", "soon": "They send a photo of the color they want, and one of their hair now." }
  },
  "people": [
-  { "name": "Kaisha", "job": "Curls and cuts", "say": "Custom curly cuts, cuts for men and kids, balayage and foils." },
-  { "name": "Jaselyn", "job": "Bold color and weddings", "say": "19 years in the business, with work at New York Fashion Week." }
+  { "name": "Kaisha", "say": "Custom curly cuts, cuts for men and kids, balayage and foils." },
+  { "name": "Jaselyn", "say": "Bold color and weddings. 19 years in the business, with work at New York Fashion Week." }
  ],
  "list": [
   { "name": "Both stylists", "cols": ["Kaisha", "Jaselyn"], "items": [

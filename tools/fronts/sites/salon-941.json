@@ -37,6 +37,7 @@
  "second": "call",
  "do": ["prices", "photos", "meet-the-stylists", "gift-cards", "reviews", "directions"],
  "actions": {
+  "prices": { "label": "Services", "short": "Services" },
   "book": { "label": "Book on Vagaro", "short": "Book" },
   "meet-the-stylists": { "label": "Meet the stylists", "icon": "users", "soon": "A photo and a few words about each person." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },

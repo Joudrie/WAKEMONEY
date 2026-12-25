@@ -40,6 +40,7 @@
  "second": "call",
  "do": ["prices", "first-time", "wedding-skin", "gift-cards", "reviews", "directions"],
  "actions": {
+  "prices": { "label": "Services", "short": "Services" },
   "book": { "label": "Book a facial", "short": "Book" },
   "first-time": { "label": "First time?", "icon": "circle-help", "soon": "What happens, how long it takes and what to skip the day before." },
   "wedding-skin": { "label": "Wedding skin", "icon": "heart", "soon": "They send the date. You plan their facials back from there." },

@@ -1,2 +1,0 @@
-/* a long email address may break in the button, so a very small phone doesn’t scroll sideways */
-@media(max-width:340px){.q-to{white-space:normal;overflow-wrap:anywhere}}

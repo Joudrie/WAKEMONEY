@@ -43,7 +43,7 @@
  "second": "call",
  "do": ["prices", "which-massage", "first-visit", "photos", "gift-cards", "directions"],
  "actions": {
-  "prices": { "label": "Services" },
+  "prices": { "label": "Services", "short": "Services" },
   "book": { "label": "Book a time", "short": "Book" },
   "which-massage": { "label": "Which massage?", "icon": "circle-help", "soon": "They say where it hurts and it picks one off your list." },
   "first-visit": { "label": "First visit", "icon": "clipboard-list", "soon": "What to wear, when to show up and what to tell us." },

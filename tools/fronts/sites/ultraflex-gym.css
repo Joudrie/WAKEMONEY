@@ -1,2 +1,4 @@
 /* on the smallest phones the two buttons under the address were 4 px wider than the screen */
 @media(max-width:360px){.v-find .row .btn{padding-inline:14px}}
+/* the photos page said its headline twice */
+.pg-photos .p-photos>header{display:none}

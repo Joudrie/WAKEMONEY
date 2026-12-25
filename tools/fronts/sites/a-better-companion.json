@@ -75,7 +75,7 @@
   "photo": "pool"
  },
  "pages": [
-  { "id": "services", "nav": "Services", "head": ["What we do"], "photo": "steps", "parts": [["list", {}], ["note", { "line": "Not sure which one? Call and tell us about your dog.", "act": "call" }]] },
+  { "id": "services", "nav": "Services", "head": ["What we do"], "photo": "tunnel", "parts": [["list", {}], ["note", { "line": "Not sure which one? Call and tell us about your dog.", "act": "call" }]] },
   { "id": "photos", "nav": "Photos", "head": ["A day at ABC"], "parts": [["photos", {}], ["note", { "line": "Want to see if your dog likes it? Call us.", "act": "call" }]] },
   { "id": "contact", "nav": "Find us", "head": ["Hours and", "directions"], "photo": "bench", "parts": [["hours", {}], ["about", { "head": ["The place"] }]] }
  ],

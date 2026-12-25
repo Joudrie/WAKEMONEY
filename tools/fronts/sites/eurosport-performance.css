@@ -1,2 +1,0 @@
-/* a small computer: five pages, the phone and the button do not fit in one line, and Book is in the menu already */
-@media(min-width:900px) and (max-width:1199px){.nav{gap:18px}.page .nav{margin-left:24px}.top .btn.main{display:none}}

@@ -30,6 +30,7 @@
  "second": "call",
  "do": ["prices", "reviews", "our-work", "before-you-come", "gift-cards", "directions"],
  "actions": {
+  "prices": { "label": "Services", "short": "Services" },
   "book": { "label": "Book now", "short": "Book" },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
   "our-work": { "label": "Our work", "icon": "images", "soon": "Your best photos, big and easy to swipe." },

@@ -18,7 +18,7 @@
  "piece": {
   "use": "crate",
   "what": "A moving box with Laura’s name on it",
-  "hint": "Open the box",
+  "hint": "Tap the box",
   "opt": { "short": "LAURA", "line": "New address", "ink": "#0a4166", "dish": 1 }
  },
  "home": {

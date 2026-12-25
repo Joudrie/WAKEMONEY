@@ -1,2 +1,0 @@
-/* no price on a line: no dots that lead to nothing */
-.item:not(:has(.i-price)) .i-dots{visibility:hidden}

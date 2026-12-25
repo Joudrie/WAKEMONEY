@@ -1,2 +1,2 @@
-/* the other pages on a phone: next to the logo and the hours the phone got too narrow to tap */
-@media(max-width:899px){.top .tel{flex:none;min-width:44px}}
+/* a computer: the logo file is 900px wide, so it isn't blown up any bigger than it can take */
+@media(min-width:900px){[data-style] h1.lh .lh-box.lh-box.lh-box{width:740px}}

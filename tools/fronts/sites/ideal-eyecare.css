@@ -1,2 +1,4 @@
 /* their logo is nearly square: without a height it filled half the first screen */
 .lh-bar .lh-pic.lh-pic.lh-pic{width:auto;height:72px}@media(min-width:900px){.lh-bar .lh-pic.lh-pic.lh-pic{height:84px}}
+/* on a phone the glasses stay above the card with the hours */
+@media(max-width:899px){.home .hero .piece:not(.small) .spin{bottom:34px}}
