@@ -10,3 +10,5 @@
 .mk-soon b{display:block;font-weight:700}
 .mk-soon.on{opacity:1;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){.mk-soon{transition:none}}
+/* the finished message shows whole, down to the phone number */
+textarea[readonly]{field-sizing:content;min-height:9em}

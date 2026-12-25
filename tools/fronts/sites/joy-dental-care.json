@@ -11,7 +11,8 @@
  "hours": { "tue": ["8:00-17:00"], "thu": ["8:00-17:00"], "fri": ["appt"] },
  "colors": { "main": "#0b3a40", "second": "#6fc3c6" },
  "logo": { "big": 1, "file": "logo", "plate": 1 },
- "piece": { "use": "tooth", "hint": "Say hi" },
+ "motif": "waves",
+ "piece": { "use": "toothbrush", "what": "A toothbrush that says Joy Dental Care, and a tube of toothpaste", "hint": "More toothpaste", "opt": { "words": "Joy Dental Care", "brush": "#0b3a40", "letters": "#ffffff", "stripe": "#2f9ea3", "cap": "#2f9ea3", "mint": "MINT" } },
  "social": { "facebook": "https://www.facebook.com/jenatjoydentalcare/" },
  "home": {
   "say": "Checkups, cleanings and dental care on Lowell Street in Wakefield.",

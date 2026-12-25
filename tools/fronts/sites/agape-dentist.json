@@ -13,7 +13,8 @@
  "hours": { "mon": ["9:00-17:00"], "tue": ["11:00-19:00"], "wed": ["11:00-19:00"], "thu": ["9:00-17:00"], "fri": ["appt"], "sat": ["appt"], "sun": [] },
  "colors": { "main": "#3f7075", "second": "#f0d9a8" },
  "logo": { "big": 1, "file": "logo", "plate": 0, "light": 1 },
- "piece": { "use": "tooth", "what": "A shiny tooth with little hearts around it", "hint": "Say hi", "on": 0, "opt": { "brush": "#518286", "face3": "#173750", "hearts": "#ff93a2", "smile": 1 } },
+ "motif": "waves",
+ "piece": { "use": "toothbrush", "what": "A toothbrush that says Agape Dentist, and a tube of toothpaste", "hint": "More toothpaste", "on": 0, "opt": { "words": "Agape Dentist", "brush": "#e2687c", "letters": "#ffffff", "stripe": "#ff93a2", "cap": "#e2687c", "mint": "MINT" } },
  "home": {
   "head": ["Your teeth,", "looked after"],
   "say": "Checkups, crowns, implants, Invisalign and care for kids on Main Street in Woburn. Open until 7 on Tuesday and Wednesday.",
