@@ -10,15 +10,15 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 |---|---|---|---|---|---|
 | Winchester | 1,607 | 13 | 40 | 8 | 0 |
 | Burlington | 4,026 | 39 | 40 | 10 | 10 |
-| Andover | 3,061 | 37 | 40 | 7 | 0 |
+| Andover | 3,061 | 37 | 40 | 3 | 3 |
 | North Andover | 2,848 | 60 | 40 | 8 | 8 |
 | Methuen | 2,873 | 58 | 40 | 14 | 14 |
 | Dracut | 1,600 | 42 | 40 | 18 | 0 |
 | Billerica | 2,658 | 54 | 40 | 13 | 0 |
 | Waltham | 6,627 | 78 | 40 | 14 | 0 |
 | Lexington | 3,063 | 36 | 40 | 7 | 0 |
-| Tewksbury | 2,003 | 47 | 0 | 0 | 0 |
-| **All** | **30,366** | **464** | **360** | **99** | **32** |
+| Tewksbury | 2,003 | 47 | 39 | 14 | 0 |
+| **All** | **30,366** | **464** | **399** | **109** | **35** |
 
 ## The five best in each town
 
@@ -28,7 +28,7 @@ Best first, only from the ones we looked up.
 
 **Burlington:** Highland Dental Studio, (781) 552-5198; Little Steps Child Care, (781) 273-0027; Law Offices of Gary F Romagna & Associates, (781) 229-0077; CCC Seamless Gutters, (781) 933-5011; EASE hair studio, (781) 365-0739
 
-**Andover:** Schwartz Hannum PC, (978) 623-0900; Praful Thakkar, (508) 314-1640; Yvonne Rosario, (978) 994-5940; Nicolosi Auto Repair, (978) 662-0232; Jamie James, Esquire, (978) 470-3600
+**Andover:** Schwartz Hannum PC, (978) 623-0900; Andover Rompers Nursery School, (978) 475-4080; Osborne Plumbing, (978) 509-1095
 
 **North Andover:** The Lush Group, (978) 880-8095; Timothy A. Giard & Son Plumbing & Heating Inc, (978) 689-8336; Oakley O'sullivan And Eaton, (978) 474-4447; Steven J Harris Md Pc, (978) 685-9600; Lucky Nails, (978) 686-7665
 
@@ -42,7 +42,7 @@ Best first, only from the ones we looked up.
 
 **Lexington:** O'donnell & Tessitore, (781) 863-0610; Lynn Hopkins Architect, (781) 863-2585; Lexington Health Stop, (781) 863-8080; Balikian Law, (617) 314-6367; Dr. Joyce Tattelman, (781) 860-7306
 
-**Tewksbury:** not looked up yet
+**Tewksbury:** LiveWire Electric, (781) 315-2008; Malas Motors, (978) 455-0436; Darleene Daycare, Tewksbury Ma  01876, (978) 851-7206; Ceramident Dental Laboratory, (978) 658-4436; Peabody Landscape, (978) 851-5405
 
 ## To put these on the site
 

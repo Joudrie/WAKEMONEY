@@ -169,28 +169,28 @@
  {
   "id": "And-477",
   "name": "Jamie James, Esquire",
-  "open": "probably",
-  "why": "Justia, MapQuest and Yellow Pages list the Andover firm with this number; nothing dated 2026",
+  "open": "unsure",
+  "why": "Listings only, nothing dated 2026; they disagree on whether the office is in Andover or North Andover",
   "phone": "(978) 470-3600",
   "phone_ok": "listed",
   "website": "http://www.jjameslaw.com",
   "website_state": "down",
-  "note": "Family law. The listed website says Site not found. Listings give 15 Railroad St or 1 Elm Sq in Andover, and Avvo also shows a North Andover office, so ask which is current.",
+  "note": "Confirm the office town first: Yellow Pages says 15 Railroad St, Andover, but Avvo shows 575 Turnpike St, North Andover. jmjameslaw.com refused us, and we don't know whose it is.",
   "skip": "",
   "ask_for": "",
   "stars": "4.9 (101)",
   "page": "",
   "source": [
-   "https://lawyers.justia.com/lawyer/jamie-mauritz-james-1339651",
    "https://www.yellowpages.com/andover-ma/mip/the-law-offices-of-jamie-mauritz-james-associates-531275247",
    "https://www.avvo.com/attorneys/01845-ma-jamie-james-1328674.html",
-   "http://www.jjameslaw.com"
+   "http://www.jjameslaw.com",
+   "https://lawyers.justia.com/lawyer/jamie-mauritz-james-1339651"
   ],
   "date": "2026-12-25",
-  "wrong": "I looked you up and jjameslaw.com just says 'Site not found.'",
-  "offer": "family law services and a consultation form",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "And-487",
@@ -240,13 +240,13 @@
  {
   "id": "And-574",
   "name": "Nicolosi Auto Repair",
-  "open": "probably",
-  "why": "Yellow Pages and localsearch listings agree; nothing dated found",
+  "open": "unsure",
+  "why": "Only a Yellow Pages entry and the listing page it links to; nothing dated, and two searches found no other trace",
   "phone": "(978) 662-0232",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Only a one-screen localsearch listing page and directory entries. No dated sign of life, so confirm they're still there.",
+  "note": "Make sure they're still in business. Only a one-screen listing page was found; the Facebook page on record needs a login.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -256,10 +256,10 @@
    "https://www.yellowpages.com/andover-ma/mip/nicolosi-auto-579775001"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find a website of your own, just a basic listing page.",
-  "offer": "tap to call and book a repair",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "And-576",
@@ -450,27 +450,28 @@
  {
   "id": "And-805",
   "name": "Praful Thakkar",
-  "open": "yes",
-  "why": "Own agent blog posts dated March 2026",
+  "open": "moved",
+  "why": "Their ActiveRain blog page, with posts from March 2026, gives a LAER Realty Partners office in Burlington",
   "phone": "(508) 314-1640",
   "phone_ok": "listed",
   "website": "https://www.prafulthakkar.com",
   "website_state": "uc",
-  "note": "prafulthakkar.com says it is under construction. Their ActiveRain profile gives a LAER Realty Partners office in Burlington, not Andover, while still listing Andover as an area served.",
-  "skip": "",
+  "note": "Their own profile puts them at a Burlington office. A LAER team is also listed at 185 N Main St in Andover, but nothing seen ties them to it now.",
+  "skip": "part of a bigger one",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/Andover-Home-Sales-249152904241/",
   "source": [
    "https://www.prafulthakkar.com",
    "https://activerain.com/blogs/pthakkar",
-   "https://activerain.com/profile/pthakkar"
+   "https://activerain.com/profile/pthakkar",
+   "https://www.provenexpert.com/zohreh-kim/"
   ],
   "date": "2026-12-25",
-  "wrong": "I looked up prafulthakkar.com and it just says it's under construction.",
-  "offer": "your listings and a home value request",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "And-810",
@@ -548,37 +549,39 @@
   "id": "And-880",
   "name": "Andover Rompers Nursery School",
   "open": "probably",
-  "why": "Care.com, Yellow Pages and a Localsearch page agree; nothing dated 2026",
+  "why": "Care.com, Yellow Pages, BeAKid and a listing page agree; nothing dated 2026",
   "phone": "(978) 475-4080",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Small nursery school. Only directory pages found, including a Localsearch listing page.",
+  "note": "Small nursery school with only directory pages found. Today is Christmas, so call after the holiday break.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://andoverrompersnurseryschool.localsearch.com",
+   "https://andoverrompersnurseryschool.localsearch.com/",
+   "https://www.yellowpages.com/andover-ma/mip/andover-rompers-nursery-school-453073410",
    "https://www.care.com/b/l/andover-rompers-nursery-school/andover-ma",
-   "https://www.yellowpages.com/andover-ma/mip/andover-rompers-nursery-school-453073410"
+   "https://beakid.com/ma/andover/andover-rompers-nursery-school-address",
+   "https://andoverrompersnurseryschool.localsearch.com"
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for your school, only directory listings.",
   "offer": "class days, hours and how to enroll",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "And-888",
   "name": "Schwartz Hannum PC",
   "open": "yes",
-  "why": "Own site shows 2026 news (a 2026 Top Women of Law award) and a 2026 copyright",
+  "why": "Own site shows a 2026 Top Women of Law award and a 2026 copyright",
   "phone": "(978) 623-0900",
   "phone_ok": "site",
   "website": "http://www.shpclaw.com/",
   "website_state": "old",
-  "note": "Employment and education law firm. The site is kept up to date but does not fit a phone: the text is tiny.",
+  "note": "Employment and education law firm. The site is kept up to date but doesn't fit a phone: the text is tiny.",
   "skip": "",
   "ask_for": "Sara Goldsmith Schwartz",
   "stars": "",
@@ -589,9 +592,9 @@
   ],
   "date": "2026-12-25",
   "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
-  "offer": "phone-friendly legal updates, seminars and contact",
+  "offer": "phone-friendly seminars, legal updates and contact",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "And-919",
@@ -811,13 +814,13 @@
   "id": "And-1143",
   "name": "Yvonne Rosario",
   "open": "probably",
-  "why": "Active Compass agent profile with the same phone; no 2026-dated activity seen",
+  "why": "Live Compass agent profile with the same phone; nothing dated 2026",
   "phone": "(978) 994-5940",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Only a Compass agent profile found. Another directory lists Coco, Early & Associates, so check which brokerage it is.",
-  "skip": "",
+  "note": "Agent at Compass, 14 Essex St, not a separate business. A search result also showed them under Coco, Early & Associates.",
+  "skip": "part of a bigger one",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/yvonnerosariorealestate/",
@@ -829,7 +832,7 @@
   "wrong": "I couldn't find a website of your own, only your Compass profile page.",
   "offer": "a buyer and seller page in English and Spanish",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "And-1224",
@@ -881,12 +884,12 @@
   "id": "And-1229",
   "name": "Osborne Plumbing",
   "open": "probably",
-  "why": "Yellow Pages and Angi list it at this address; nothing dated 2026",
+  "why": "Yellow Pages and Angi list it at the address on record; nothing dated 2026",
   "phone": "(978) 509-1095",
   "phone_ok": "listed",
   "website": "https://osborneplumbing.com",
   "website_state": "down",
-  "note": "Plumbing, water heaters and fireplaces. The web address shows a parked Hover placeholder.",
+  "note": "Plumbing and water heaters. The web address shows only a Hover placeholder. The phone was seen on Yellow Pages only.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -894,13 +897,14 @@
   "source": [
    "https://www.yellowpages.com/andover-ma/mip/osborne-plumbing-531203550",
    "https://angi.com/companylist/us/ma/andover/osborne-plumbing-reviews-2199284.htm",
+   "http://www.osborneplumbing.com/",
    "http://osborneplumbing.com/"
   ],
   "date": "2026-12-25",
   "wrong": "I looked you up and osborneplumbing.com only shows a placeholder page saying to check back later.",
   "offer": "plumbing and water heater services, tap to call",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "And-1241",
