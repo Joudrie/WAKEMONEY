@@ -1,11 +1,11 @@
 # The piece: one moving 3D thing that could only be this business
-20 minutes. It's the one strong accent on a practical page. It lives in a box in the top of the front page, about 340 pixels wide on a phone, and the page has to be good without it. The bar for how it looks is `tools/shop/kit/bar.jpg` in WAKEMONEY: look at it first. Chunky, detailed, readable at a glance, funny or satisfying, full bright color. Plain boxes and balls, thin wiry things, gray scenes and half-empty screens are below it.
+10 minutes. It's the one strong accent on a practical page. It lives in a box in the top of the front page, about 340 pixels wide on a phone, and the page has to be good without it. The bar for how it looks is `tools/shop/kit/bar.jpg` in WAKEMONEY: look at it first. Chunky, detailed, readable at a glance, funny or satisfying, full bright color. Plain boxes and balls, thin wiry things, gray scenes and half-empty screens are below it.
 
-## 1. The idea (2 minutes)
+## 1. The idea (1 minute)
 Write one line in `piece.what`: what it is, what happens as you scroll (three beats), what a tap does. Get it from something this owner said: what they're known for, the odd thing in the shop, the truck, the dog, the name. "A wrench" is any garage. "The toolbox from his grandfather's truck that opens and hands you the right tool" is one garage. It must not be in `engine/taken.md`.
 The three beats show three real things about their work.
 
-## 2. Put it together from ready-made things (10 minutes)
+## 2. Put it together from ready-made things (5 minutes)
 Look at `engine/props/index.jpg`: ready-made 3D things, each with parts that move. `grep -B1 "^export const" engine/props/<file>.js` shows the options. `engine/props/moves.js` has ready-made ways to move them (fly in, explode, grow up, hop, swap, trail, confetti, spring). **Use two or three of them and put your work into what happens,** plus the one part nobody else has, made by you: their sign, their dog, their exact truck color, their name painted on it.
 
 ```js
@@ -30,7 +30,7 @@ export default (S, D) => {                 // D.ink D.pop D.bg D.face (headline 
 - It has to fill its box, read at 340 pixels wide, and stand out from the color behind it.
 - Under 150 draws and 250,000 triangles.
 
-## 3. Look, fix, look (8 minutes)
-`node engine/look.mjs piece 0,1,2,3` after every round. In-between steps: `0.5,1.5,2.5`. A tap: `TAP=900 node engine/look.mjs piece 0`. At least four rounds: shape and size, then light and color, then the moves, then the details.
+## 3. Look, fix, look (4 minutes)
+`node engine/look.mjs piece 0,1,2,3` after every round. In-between steps: `0.5,1.5,2.5`. A tap: `TAP=900 node engine/look.mjs piece 0`. Three or four rounds: shape and size, then light and color, then the moves, then the details.
 Ask each time: what is it, in half a second? Would this owner laugh or say wow? What looks cheap? Fix that one thing.
-Stop at 20 minutes. Take out what isn't finished; two beats that land beat three that don't.
+Stop at 10 minutes. Take out what isn't finished; two beats that land beat three that don't.
