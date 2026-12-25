@@ -15,10 +15,10 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Methuen | 2,873 | 58 | 40 | 14 | 14 |
 | Dracut | 1,600 | 42 | 40 | 18 | 0 |
 | Billerica | 2,658 | 54 | 40 | 13 | 0 |
-| Waltham | 6,627 | 78 | 40 | 14 | 0 |
+| Waltham | 6,627 | 78 | 40 | 13 | 13 |
 | Lexington | 3,063 | 36 | 40 | 7 | 0 |
 | Tewksbury | 2,003 | 46 | 40 | 15 | 0 |
-| **All** | **30,366** | **463** | **400** | **110** | **35** |
+| **All** | **30,366** | **463** | **400** | **109** | **48** |
 
 ## The five best in each town
 
@@ -38,7 +38,7 @@ Best first, only from the ones we looked up.
 
 **Billerica:** A-CAL COPIERS,INC, (800) 439-7374; Global Masonry & Construction Corporation, (978) 670-0899; Pleasant Automobile Sales, (978) 528-3188; Butler and Sons Electrical Contractor, (978) 667-1606; Bassett Glass, (978) 663-5771
 
-**Waltham:** Valiant Oil Co Inc, (781) 891-1000; Royal Wheel and Tire, (781) 907-7181; Prospect Hill Forge, (781) 816-9433; V Castillo Construction, (781) 428-0010; United Law, (888) 685-7689
+**Waltham:** Valiant Oil Co Inc, (781) 891-1000; Long Life Auto Repair, (781) 891-8680; Skipton Kennel, (781) 899-2800; Royal Wheel and Tire, (781) 907-7181; Prospect Hill Forge, (781) 816-9433
 
 **Lexington:** O'donnell & Tessitore, (781) 863-0610; Lynn Hopkins Architect, (781) 863-2585; Lexington Health Stop, (781) 863-8080; Balikian Law, (617) 314-6367; Dr. Joyce Tattelman, (781) 860-7306
 

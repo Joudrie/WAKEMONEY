@@ -3,12 +3,12 @@
   "id": "Wal-135",
   "name": "Foster & Cannon Attorneys, P.c",
   "open": "probably",
-  "why": "Own Justia site, Yellow Pages, Avvo and Justia agree on 685 Main St; nothing dated 2026",
+  "why": "Own Justia site, Yellow Pages and lawyer directories agree on 685 Main St and the phone; nothing dated 2026",
   "phone": "(781) 894-3309",
   "phone_ok": "site",
   "website": "https://fostercannon.justia.website",
   "website_state": "old",
-  "note": "Law firm, real estate focus. Their Justia-built site is tiny on a phone and nearly empty.",
+  "note": "Real estate law. Their Justia site is tiny on a phone and nearly empty. The Avvo firm listing dates from 2011, so confirm the firm name is still used.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -16,13 +16,15 @@
   "source": [
    "https://fostercannon.justia.website",
    "https://www.yellowpages.com/waltham-ma/mip/foster-cannon-10795374",
+   "https://www.avvo.com/attorneys/02451-ma-laura-cannonordile-1432684.html",
+   "https://lawyers.law.cornell.edu/lawyer/laura-cannon-ordile-1333362",
    "https://lawyers.justia.com/lawyer/laura-cannon-ordile-1333362"
   ],
   "date": "2026-12-25",
   "wrong": "Your website is tiny on a phone, and under Practice Areas it just says 'Practice Area'.",
   "offer": "your real estate services, clearly listed",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-212",
@@ -74,13 +76,13 @@
  {
   "id": "Wal-351",
   "name": "J and L Auto",
-  "open": "probably",
-  "why": "Birdeye and other listings agree on address; reviews seen are years old",
+  "open": "unsure",
+  "why": "Listings agree on 230 Newton St, but the reviews with dates are 6 to 10 years old, nothing from 2026 found, and listings show two phone numbers",
   "phone": "(857) 540-0895",
   "phone_ok": "listed",
   "website": "http://jlautowaltham.com",
   "website_state": "down",
-  "note": "Auto repair. The listed web address shows a Wix 'connect your domain' error.",
+  "note": "jlautowaltham.com shows a Wix 'domain isn't connected' page. Birdeye gives a different number, (781) 647-0084, and a web address (jandlautorepair.com) that doesn't load.",
   "skip": "",
   "ask_for": "",
   "stars": "4.9 (121)",
@@ -91,10 +93,10 @@
    "https://jlautowaltham.com"
   ],
   "date": "2026-12-25",
-  "wrong": "I looked you up and jlautowaltham.com just shows a Wix error page.",
-  "offer": "your repair services, hours and call button",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-382",
@@ -125,38 +127,38 @@
  {
   "id": "Wal-385",
   "name": "Long Life Auto Repair",
-  "open": "probably",
-  "why": "Checkbook, MapQuest and Yellow Pages listings agree; newest dated review seen February 2025",
+  "open": "yes",
+  "why": "Yelp reviews dated June 2026, shown on MapQuest",
   "phone": "(781) 891-8680",
   "phone_ok": "listed",
   "website": "http://longlifeautorepair.com",
   "website_state": "down",
-  "note": "Listed as established 1998. The web address on their Yellow Pages listing does not resolve.",
+  "note": "Auto repair. The web address on their Yellow Pages listing does not resolve. Reviews name Mike.",
   "skip": "",
   "ask_for": "",
-  "stars": "",
+  "stars": "4.5 (71)",
   "page": "",
   "source": [
-   "https://www.checkbook.org/ma/waltham/auto-repair-shops/long-life-auto-repair/von7n",
    "https://startpage.mapquest.com/us/massachusetts/long-life-auto-repair-248792",
+   "https://www.checkbook.org/ma/waltham/auto-repair-shops/long-life-auto-repair/von7n",
    "https://www.yellowpages.com/waltham-ma/mip/long-life-auto-repair-16803158"
   ],
   "date": "2026-12-25",
   "wrong": "The web address on your Yellow Pages listing, longlifeautorepair.com, doesn't load.",
   "offer": "services, hours and a call button",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-416",
   "name": "Paul's Auto Body",
   "open": "probably",
-  "why": "BBB, Yellow Pages and MapQuest agree on 44 Charles St and phone; nothing dated 2026",
+  "why": "Yellow Pages, BBB and MapQuest agree on 44 Charles St and the phone; nothing dated 2026",
   "phone": "(781) 893-8543",
   "phone_ok": "listed",
   "website": "https://paulsautobody.com",
   "website_state": "down",
-  "note": "Family auto body shop. Their listed web address no longer loads.",
+  "note": "Family auto body shop; paulsautobody.com does not resolve. A MapQuest listing as PPA Inc at the same address mentions a website I could not see.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (3)",
@@ -164,38 +166,39 @@
   "source": [
    "https://www.yellowpages.com/waltham-ma/mip/pauls-autobody-453140887",
    "https://wwwww.bbb.org/us/ma/waltham/category/auto-body-repair-and-painting",
+   "https://www.mapquest.com/us/massachusetts/ppa-inc-427536051",
    "https://paulsautobody.com"
   ],
   "date": "2026-12-25",
   "wrong": "I looked you up and paulsautobody.com doesn't load at all.",
   "offer": "photos of your collision repair work",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-463",
   "name": "Skipton Kennel",
-  "open": "probably",
-  "why": "Several listings agree; a directory profile shows a rating updated April 2026",
+  "open": "yes",
+  "why": "Yelp review dated July 2026, shown on MapQuest",
   "phone": "(781) 899-2800",
   "phone_ok": "listed",
   "website": "http://skiptonkennelpetcenter.localsearch.com",
   "website_state": "page",
-  "note": "Boarding kennel. Only a basic directory page on localsearch.com.",
+  "note": "Dog and cat boarding. Only a basic directory page on localsearch.com.",
   "skip": "",
   "ask_for": "",
-  "stars": "4.7 (54)",
+  "stars": "4.5 (69)",
   "page": "",
   "source": [
    "https://skiptonkennelpetcenter.localsearch.com/",
-   "https://lantern.llc/b/skipton-kennel-pet-center-waltham",
-   "https://startpage.mapquest.com/us/massachusetts/skipton-kennel-289280125"
+   "https://startpage.mapquest.com/us/massachusetts/skipton-kennel-289280125",
+   "https://lantern.llc/b/skipton-kennel-pet-center-waltham"
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website of your own, only a directory page on localsearch.com.",
   "offer": "boarding drop-off hours and a booking request",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-746",
@@ -247,27 +250,29 @@
   "id": "Wal-1088",
   "name": "Victor S. Maldonado Pc",
   "open": "probably",
-  "why": "Own site and several directories agree on 40 Crescent St; nothing dated 2026",
+  "why": "Own site, localsearch and Avvo agree on 40 Crescent St; nothing dated 2026",
   "phone": "(781) 899-4580",
   "phone_ok": "site",
   "website": "https://www.abogadomaldonado.com",
   "website_state": "old",
-  "note": "Immigration lawyer, site in Spanish. One lawyer directory marks the profile inactive, so confirm they are still practicing.",
+  "note": "Immigration lawyer, site in Spanish, desktop layout shrunk onto a phone. Some older directory listings show a Boston office.",
   "skip": "",
   "ask_for": "Victor Maldonado",
   "stars": "",
   "page": "",
   "source": [
    "https://www.abogadomaldonado.com",
+   "https://www.abogadomaldonado.com/biografia",
    "https://lawofficesofvictormaldonado.localsearch.com",
    "https://www.avvo.com/attorneys/02453-ma-victor-maldonado-1320488.html",
+   "https://www.myvisajobs.com/ImmigrationAttorneyFirm/Victor-S.-Maldonado,-P.C.-22574.htm",
    "https://lawyers.justia.com/lawyer/victor-s-maldonado-1773839"
   ],
   "date": "2026-12-25",
   "wrong": "Your website is tiny on a phone, and it still talks about President Obama's DACA proposal.",
   "offer": "immigration services in Spanish, tap to call",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-1126",
@@ -324,24 +329,25 @@
   "id": "Wal-1549",
   "name": "Prospect Hill Forge",
   "open": "yes",
-  "why": "Own website lists classes for December 26 to 31, 2026",
+  "why": "Own website lists classes on December 26 to 31, 2026",
   "phone": "(781) 816-9433",
   "phone_ok": "site",
   "website": "http://www.prospecthillforge.com/",
   "website_state": "old",
-  "note": "Blacksmithing school. The site is tiny on a phone. It also has an older notice giving (781) 608-0900 as a temporary number.",
+  "note": "Blacksmithing school with classes this week. The site is a desktop layout, tiny on a phone.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/25234039685",
   "source": [
-   "http://www.prospecthillforge.com/"
+   "http://www.prospecthillforge.com/",
+   "https://www.findglocal.com/US/Waltham/25234039685/Prospect-Hill-Forge"
   ],
   "date": "2026-12-25",
   "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
   "offer": "class dates you can book from a phone",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-1670",
@@ -372,38 +378,41 @@
   "id": "Wal-1671",
   "name": "Leblanc Mechanical",
   "open": "probably",
-  "why": "Carrier dealer page, Birdeye and other listings agree; newest reviews about a year old",
+  "why": "Carrier dealer page, Birdeye and MapQuest agree on 1250 Main St; newest reviews seen about a year old",
   "phone": "(781) 899-3984",
   "phone_ok": "listed",
-  "website": "https://leblancmechanical.com",
+  "website": "https://leblancmechanical.net",
   "website_state": "down",
-  "note": "Heating and air conditioning. An old Yellow Pages listing shows (781) 899-7700 instead.",
+  "note": "Heating and air conditioning. leblancmechanical.net shows Page Not Found and leblancmechanical.com doesn't load. An old Yellow Pages listing shows (781) 899-7700.",
   "skip": "",
   "ask_for": "",
-  "stars": "",
+  "stars": "3.7 (39)",
   "page": "",
   "source": [
    "https://reviews.birdeye.com/leblanc-mechanical-165361410491552",
+   "https://startpage.mapquest.com/us/massachusetts/leblanc-mechanical-271243090",
+   "https://www.experience.com/reviews/leblanc-22750268",
    "https://www.carrier.com/us/en/residential/dealers/ma/waltham/1250-main-st-132181-loc",
+   "https://leblancmechanical.net/",
    "http://leblancmechanical.com",
    "https://www.leblancmechanical.net/"
   ],
   "date": "2026-12-25",
-  "wrong": "I looked you up and leblancmechanical.com won't load.",
+  "wrong": "I looked you up and leblancmechanical.net just says Page Not Found.",
   "offer": "heating and AC service with a call button",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-1695",
   "name": "United Law",
   "open": "probably",
-  "why": "Listed on Birdeye and legal directories (FindLaw updated March 2026); newest review about a year old",
+  "why": "Birdeye, Yellow Pages and lawyer directories place it in Waltham; newest review seen about a year old",
   "phone": "(888) 685-7689",
   "phone_ok": "listed",
   "website": "https://www.unitedlawteam.com",
   "website_state": "down",
-  "note": "Also trades as United Law Associates (Coveney Law). One directory shows a newer office at 890 Winter St, so confirm the address.",
+  "note": "Also called United Law Associates (Coveney Law). The attorney registry shows 890 Winter St, Ste 230, so confirm the address.",
   "skip": "",
   "ask_for": "",
   "stars": "1.0 (4)",
@@ -411,20 +420,20 @@
   "source": [
    "https://www.unitedlawteam.com",
    "https://reviews.birdeye.com/united-law-167403156502023",
-   "https://opengovny.com/attorney/5065990",
-   "https://www.yellowpages.com/waltham-ma/mip/united-law-513587558"
+   "https://www.yellowpages.com/waltham-ma/mip/united-law-513587558",
+   "https://opengovny.com/attorney/5065990"
   ],
   "date": "2026-12-25",
   "wrong": "I looked you up and unitedlawteam.com shows a database error page.",
   "offer": "a working page with a contact form",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-1731",
   "name": "Bloomenthal & De Bastos Llc",
   "open": "probably",
-  "why": "Directories and attorney listings agree on 935 Main St; own placeholder page is up; nothing dated 2026",
+  "why": "Own placeholder page, Yellow Pages and ALTA directory agree on 935 Main St; nothing dated 2026",
   "phone": "(781) 899-2400",
   "phone_ok": "site",
   "website": "http://www.bdlawllc.com",
@@ -437,13 +446,14 @@
   "source": [
    "http://www.bdlawllc.com",
    "https://www.yellowpages.com/waltham-ma/mip/bloomenthal-de-bastos-453023282",
+   "https://www.alta.org/membership/directory-profile/1003270",
    "https://lawyers.justia.com/lawyer/debra-ann-debastos-1202256"
   ],
   "date": "2026-12-25",
-  "wrong": "Your website is just your names and phone numbers with 'New website coming soon', and it's tiny on a phone.",
+  "wrong": "Your website is just your names and contact details with 'New website coming soon', and it's tiny on a phone.",
   "offer": "your real estate closing services, explained",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-1747",
@@ -665,7 +675,7 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Heating oil company. No website found, only directory pages.",
+  "note": "Heating oil company. No website found. The newest review is nearly a year old.",
   "skip": "",
   "ask_for": "",
   "stars": "4.8 (21)",
@@ -674,10 +684,10 @@
    "https://reviews.birdeye.com/valiant-oil-co-inc-165371348776493"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find a website for you, only review listings.",
+  "wrong": "I couldn't find a website for you, only review and directory listings.",
   "offer": "a button to order heating oil",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-2062",
@@ -743,13 +753,14 @@
   "page": "",
   "source": [
    "https://reviews.birdeye.com/v-castillo-construction-171652475320548",
+   "https://thumbtack.com/ma/waltham/decks/v-castillo-construccin-inc/service/488047167396175877",
    "https://www.thumbtack.com/ma/waltham/decks/v-castillo-construccin-inc/service/488047167396175877"
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for you, only review and Thumbtack listings.",
   "offer": "photos of your decks and roofs",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-2154",
@@ -874,7 +885,7 @@
   "id": "Wal-2615",
   "name": "Pat Patuto & Son, Inc.",
   "open": "probably",
-  "why": "Own site, Yellow Pages and a regional directory agree on address and phone; nothing dated 2026",
+  "why": "Own site, Yellow Pages and Regional Directory agree on address and phone; nothing dated 2026",
   "phone": "(781) 894-4192",
   "phone_ok": "site",
   "website": "http://www.patutoelectric.com",
@@ -893,7 +904,7 @@
   "wrong": "Your website is tiny on a phone, I had to pinch to read it, and it still says copyright 2008.",
   "offer": "a tap-to-call button for service calls",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-2682",
@@ -918,7 +929,7 @@
   "wrong": "I couldn't find a website for you, and royalwheelandtire.com is just a parked page.",
   "offer": "tire and wheel services with a quote button",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wal-2701",
