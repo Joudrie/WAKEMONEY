@@ -1,8 +1,8 @@
 .c-groups,.c-days{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding:4px 0}
 .c-groups .chip,.c-days .chip{flex:none}
-.c-day{display:none;min-width:0}
-.c-day.on{display:block}
-@media (max-width:899px){.c-all .c-day{display:block}.c-all .c-day.is-empty,.c-all .c-days{display:none}}
+.c-day{min-width:0}
+@media (max-width:899px){.c-one .c-day:not(.on),.c-day.is-empty:not(.on){display:none}}
+.c-nil{font-weight:600}
 .c-day h3{margin:14px 0 6px}
 .c-off{font-weight:600}
 .c-day li{display:grid;grid-template-columns:7.2em 1fr auto;gap:2px 14px;padding:14px 0;border-bottom:1px solid var(--line)}
@@ -12,6 +12,7 @@
 :where(.c-who){opacity:.85}
 .c-price{grid-row:1;grid-column:3;font-weight:700}
 .c-join{grid-column:2/-1;justify-self:start;display:inline-flex;align-items:center;min-height:48px;font-weight:600;text-underline-offset:.25em}
-@media (min-width:900px){.c-days{display:none}.week-of{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:20px}.c-day,.c-day.on{display:block}.c-day li{grid-template-columns:minmax(0,1fr)}.c-day time,.c-price,.c-who,.c-join{grid-row:auto;grid-column:auto}.c-day time span{display:inline}.c-day.today h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.3em}}
-@media (scripting:none){.c-day{display:block}.c-days,.c-groups{display:none}}
-@media print{.c-day{display:block;break-inside:avoid}.c-days,.c-groups,.c-join{display:none}}
+@media (min-width:900px){.c-days{display:none}.week-of{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:20px}.c-day li{grid-template-columns:minmax(0,1fr)}.c-day time,.c-price,.c-who,.c-join{grid-row:auto;grid-column:auto}.c-day time span{display:inline}.c-day.today h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.3em}}
+@media (min-width:900px){[data-style=classic] .c-day .c-join{justify-self:center}[data-style=photo] .c-day .c-off{margin:0;padding:10px 16px}}
+@media (scripting:none){.c-days,.c-groups{display:none}}
+@media print{.c-day{display:block!important;break-inside:avoid}.c-days,.c-groups,.c-join{display:none}}

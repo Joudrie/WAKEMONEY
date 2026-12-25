@@ -1,10 +1,10 @@
 .quote{display:grid;gap:20px;max-width:40rem}
 .quote legend{font-weight:700;margin-bottom:10px}
 .q-pics{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
-.q-pics input:checked+.btn{background:var(--main);border-color:var(--main);color:var(--on)}
-.tone-main .q-pics input:checked+.btn{background:var(--on);color:var(--main)}
+.q-pics input:checked+.btn{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.q-pics input:checked+.btn span::before{content:"\2713\a0"}
 .q-pics input:focus-visible+.btn{outline:3px solid var(--focus,var(--ink));outline-offset:3px}
-.q-add{flex:1 1 14rem}
+.q-add{flex:1 1 14rem;font-weight:700}.q-add:empty{display:none}
 .q-fast{padding-bottom:4px}
 .q-fast .btn{width:100%;font-size:1.2rem;min-height:64px}
 .q-to{white-space:nowrap}
@@ -29,3 +29,10 @@
 .q-no:not(:empty){grid-column:1/-1;margin-top:10px;padding:18px 20px;border:1.5px solid currentColor;border-radius:var(--rad);font-size:1.1rem}
 .q-no b{display:block;margin-bottom:4px;font-size:1.25rem}
 @media (scripting:none){.q-pics{display:none}}
+/* more than one can be picked: a box to tick in front of each */
+.q-many .pick input+span{justify-content:flex-start}.q-many .pick span>b{margin-left:auto}
+.q-many .pick input+span::before{content:"";flex:none;box-sizing:border-box;width:22px;height:22px;padding:2px;border:2px solid currentColor;border-radius:min(var(--rad),5px);line-height:15px;font-size:15px;text-align:center}
+.q-many .pick input:checked+span::before{content:"\2713"}
+.q-many legend .b-opt{display:block;margin-top:2px;font:400 1rem/1.4 var(--text),sans-serif;letter-spacing:0;text-transform:none}
+/* clean on a computer: only what the job is stands on the left, the other questions with choices are in line with the rest */
+@media(min-width:900px){[data-style=clean] .p-quote .quote>.b-what.q-one{grid-area:auto;grid-column:7/-1}}

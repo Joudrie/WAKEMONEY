@@ -1,0 +1,7 @@
+// The question in a word or two, for the message: “What town are you in?” → “Town:”. A question that isn't about one thing stays as it is. Used by client/quote.js and parts/send.mjs
+const cap = s => s[0].toUpperCase() + s.slice(1), VERB = /^(do|does|did|is|are|was|were|can|could|should|would|will|happen\w*|else|need\w*|time|if|about|makes?|we|you|i)$/i, REST = "( (is|are|was|do|does|did|will|would|should|can|in|you|we|it)\\b.*)?$";
+// “Matter:” alone says nothing, “Sort of matter:” does
+const VAGUE = /^(matter|work|job|project|help|thing|event|question|problem|service|case)s?$/i;
+export const label = q => { const s = q.trim().replace(/\s*\?$/, ''); let m; if (/^anything else\b/i.test(s)) return 'Also:'; if (/^what do you need( done)?$/i.test(s)) return 'I need:'; if (/^what(?:[’']s| is) (?:it|this) about$/i.test(s)) return 'It’s about:'; if (m = /^(when|where)\b/i.exec(s)) return cap(m[1].toLowerCase()) + ':';
+  if ((m = new RegExp(`^(?:what|which) ((?:kind|type|sort) of ([a-z]+))${REST}`, 'i').exec(s)) && VAGUE.test(m[2])) return cap(m[1].toLowerCase()) + ':';
+  m = new RegExp(`^(?:what|which)(?: (?:kind|type|sort) of)? ([a-z]+(?: and [a-z]+)?)${REST}`, 'i').exec(s) || /^what(?:[’']s| is| are) (?:the|your) ([a-z]+(?:,? (?:and )?[a-z]+){0,3})$/i.exec(s) || new RegExp(`^how many ([a-z]+)${REST}`, 'i').exec(s); return m && !VERB.test(m[1]) ? cap(m[1]) + ':' : /[?:.!]$/.test(q.trim()) ? q.trim() : q.trim() + ':'; };

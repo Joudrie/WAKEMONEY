@@ -26,3 +26,5 @@
 [data-style=warm] .mini button{box-sizing:border-box;padding:9px;background:#fff;border-radius:3px;box-shadow:var(--e6)}[data-style=warm] .mini img{border-radius:0}
 /* one photo alone on a computer: its own shape, in the middle, never bigger than its dots allow. bold with a headline puts it next to that */
 @media(min-width:900px){[data-style]:not([data-style=bold]) .shots.n1.n1{display:block;columns:auto}:is([data-style]:not([data-style=bold]) .p-photos,[data-style=bold] .p-photos:not(:has(>header))) .shots.n1 .shot.shot.shot{grid-column:1/-1;width:min(100%,86svh*var(--pr,1.5),var(--px,100vw)/1.1);max-width:none;height:auto;margin-inline:auto;justify-self:center}:is([data-style]:not([data-style=bold]) .p-photos,[data-style=bold] .p-photos:not(:has(>header))) .shots.n1 .shot.shot.shot img{aspect-ratio:var(--pr,1.5)!important;width:100%;height:auto;position:static}[data-style=bold] .p-photos:has(.shots.n1)>header{grid-row:span 2}}
+/* photo draws its own button: ours has the owner's words */
+.p-photos .more:has(~.more){display:none}

@@ -4,10 +4,14 @@
 :where(.tone-main .jump){background:var(--main)}
 :where(.tone-ink .jump){background:var(--ink)}
 :where(.jump a[aria-current]){box-shadow:inset 0 -4px}
-:where(.group){scroll-margin-top:calc(var(--top,0px) + 80px);min-width:0}
+:where(.group){scroll-margin-top:calc(var(--top,0px) + var(--jump,60px) + 20px);min-width:0}
+/* on a computer nothing in that row is cut off: it takes a second line */
+@media(min-width:900px){.p-list .jump.jump{flex-wrap:wrap;overflow:visible}}
 :where(.group h3:focus){outline:0}
 :where(.i-name,.i-note){overflow-wrap:break-word;min-width:0}
 .item{grid-template-columns:minmax(0,auto) 1fr auto}
+/* under the bar that comes down on a computer. That one has the main button already */
+@media(min-width:900px){body:has(>.tbar) .p-list .jump{top:var(--top)}body:has(>.tbar .btn) .p-list .j-do.j-do{display:none}}
 @media print{.jump,.p-list .more{display:none!important}.groups{display:block!important;columns:2;column-gap:36px}.item{break-inside:avoid}.group{margin-bottom:24px}.g-top{break-after:avoid}.i-pic{display:none}}
 /* a group without a name or anything else on top has no bare line there */
 .g-top:empty,.g-top:has(>h3:empty:only-child){display:none}
@@ -16,8 +20,9 @@
 [data-cols] :is(.g-cols,.i-prices){display:grid;grid-template-columns:var(--gt);justify-content:end;gap:4px var(--pg);font-family:var(--pf);font-size:var(--ps);font-weight:var(--pw,600);font-stretch:var(--pt,100%)}
 [data-cols] .g-cols i{min-width:0;width:auto;font-family:var(--text);font-size:1rem;font-stretch:100%;text-align:right;align-self:end}
 [data-cols] .i-prices .i-price.i-price.i-price{min-width:0;width:auto;text-align:right;white-space:nowrap;font-size:var(--ps)}
-/* one price for all sizes stands across the columns, not under the last one */
-[data-cols] .i-prices .i-price.i-price.i-price:only-child{grid-column:1/-1;text-align:center}
+[data-cols] .i-prices .i-price.i-price.i-price:only-child{grid-column:1/-1}
+/* one price where the others have sizes: on the name's line, at the right edge like in a group without sizes. list.mjs puts these after the ones with sizes, and a little space keeps it from looking like the price of the last size */
+[data-cols] .item:not(.i-one)+.i-one{margin-top:18px}
 /* the unseen copies that make a column as wide as its widest price or the words over it */
 [data-cols] :is(.g-cols i,.i-price:not(:only-child))::before,[data-cols] :is(.g-cols i,.i-price:not(:only-child))::after{display:block;height:0;overflow:hidden;visibility:hidden;white-space:pre;content:var(--w," ");contain:layout;font-variant-numeric:tabular-nums;letter-spacing:0;word-spacing:0;font-family:var(--pf);font-size:var(--ps);font-weight:var(--pw,600);font-stretch:var(--pt,100%)}
 [data-cols] :is(.g-cols i,.i-price:not(:only-child))::after{content:var(--h," ");font-family:var(--text);font-size:1rem;font-stretch:100%}
@@ -27,7 +32,7 @@
 [data-style=bold] [data-cols~=mid]{--ps:1.8rem}[data-style=bold] [data-cols~=long]{--ps:1.5rem}
 @media(min-width:900px){[data-style=classic] [data-cols]{--ps:1.25rem}[data-style=bold] [data-cols]{--ps:3rem;--pg:24px}[data-style=bold] [data-cols~=mid]{--ps:2.5rem}[data-style=bold] [data-cols~=long]{--ps:2.1rem}[data-style=bold] .p-list .item{padding-right:20px}[data-style=bold] .p-list .item:not(.has-pic){padding-left:20px}}
 /* a phone has no room for these next to the names: they go under them */
-@media(max-width:1199px){[data-cols~=low] .i-dots{display:none}[data-cols~=low] .item .i-prices.i-prices{grid-area:3/1/4/-1;justify-self:end;margin-top:4px}[data-cols~=low] .g-cols{grid-column:1/-1;justify-self:end}[data-style=bold] [data-cols~=low]{--ps:1.6rem;--pg:14px}[data-style] [data-cols^="4"],[data-style] [data-cols^="5"]{--ps:1.05rem;--pg:8px}[data-style=bold] [data-cols^="4"]{--ps:1.45rem}}
+@media(max-width:1199px){[data-cols~=low] .item:not(.i-one) .i-dots{display:none}[data-cols~=low] .item:not(.i-one) .i-prices.i-prices{grid-area:3/1/4/-1;justify-self:end;margin-top:4px}[data-cols~=low] .g-cols{grid-column:1/-1;justify-self:end}[data-style=bold] [data-cols~=low]{--ps:1.6rem;--pg:14px}[data-style] [data-cols^="4"],[data-style] [data-cols^="5"]{--ps:1.05rem;--pg:8px}[data-style=bold] [data-cols^="4"]{--ps:1.45rem}}
 /* photo draws its own list: there the columns are as wide as what's in them */
 [data-style=photo] .g-in:has(.i-price:nth-child(2)){display:grid;grid-template-columns:minmax(0,1fr) repeat(2,auto);align-content:start}
 [data-style=photo] .g-in:has(.i-price:nth-child(3)){grid-template-columns:minmax(0,1fr) repeat(3,auto)}
@@ -35,7 +40,7 @@
 [data-style=photo] .g-in:has(.i-price:nth-child(2)) :is(.g-line,.items,.item){display:grid;grid-column:1/-1;grid-template-columns:subgrid;column-gap:14px}
 [data-style=photo] .g-in:has(.i-price:nth-child(2)) :is(.g-cols,.i-prices){display:grid;grid-column:2/-1;grid-template-columns:subgrid;column-gap:14px;margin:0}
 [data-style=photo] .g-in:has(.i-price:nth-child(2)) :is(.g-cols i,.i-price){min-width:2.6rem;white-space:nowrap}
-[data-style=photo] .g-in .i-price:only-child{grid-column:1/-1}[data-style=photo] .g-in:has(.i-price:nth-child(2)) .i-price:only-child{text-align:center}
+[data-style=photo] .g-in .i-price:only-child{grid-column:1/-1;text-align:right}[data-style=photo] .g-in:has(.g-cols) .item:has(.i-price:nth-child(2))+.item:has(.i-price:only-child){margin-top:18px}
 /* clean writes the size next to the price. On a phone those stand under each other too */
 @media(max-width:899px){[data-style=clean] .lists .sizes .i-prices.i-prices{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0 12px;padding-right:0;white-space:normal;text-align:right}[data-style=clean] .lists .sizes .i-prices:has(>:nth-child(3))>span>i{display:block}}[data-style=clean] .lists .i-price{white-space:nowrap}
 /* “Call us” in place of a price, on a phone */
@@ -43,5 +48,83 @@
 /* the main button at the end of the jump links. A phone has it in the bar at the bottom */
 .jump .j-do.j-do{position:sticky;right:0;margin-left:auto;flex:none;min-height:48px;padding:0 20px;border:0;background:var(--main);color:var(--on);text-decoration:none}
 @media (max-width:899px){body:has(.dock) .j-do.j-do{display:none}}
-/* the narrowest phones */
+/* the narrowest phones. warm's big letter is too wide for four prices there */
+@media(max-width:399px){[data-style=warm] [data-cols^="4"],[data-style=warm] [data-cols^="5"]{--pf:var(--text);--pw:700}[data-style=warm] :is([data-cols^="4"],[data-cols^="5"]) .i-prices .i-price.i-price.i-price{font-family:var(--text);font-weight:700}}
+/* fixes.css gives warm's columns a least width of their own, which pulled the words and the prices apart */
+[data-style=warm] [data-cols] :is(.g-cols i,.i-price){min-width:0!important}
 @media(max-width:359px){[data-style=warm] [data-cols]{--ps:1.05rem;--pg:8px}[data-style] [data-cols^="4"],[data-style] [data-cols^="5"]{--ps:1rem;--pg:5px}[data-style=photo] .g-in:has(.i-price:nth-child(4)) .i-name{grid-column:1/-1}}
+/* a photo, a note and a price in one row on a narrow phone: the note gets the whole width under them */
+@media(max-width:389px){:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)){display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center}:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)) .i-say{display:contents}:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)) .i-dots{display:none}:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)) .i-pic{grid-area:1/1;width:72px;height:72px;margin:0}:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)) .i-name{grid-area:1/2;align-self:center}:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)) .i-prices{grid-area:1/3;margin:0;align-self:center}:is([data-style=bold],[data-style=clean],[data-style=warm]) .item.has-pic:not([data-cols] .item:not(.i-one)) .i-note{grid-area:2/1/3/-1}}
+/* the size that's only read out loud, not in the big lettering: it stuck out of the page */
+.i-price .sr{font-size:1px}
+/* bold's prices leave room for the names on the narrowest phones and where two groups stand next to each other on a small computer */
+@media(max-width:374px){[data-style=bold] [data-cols][data-cols]{--ps:1.35rem;--pg:8px}}
+@media(min-width:900px) and (max-width:1199px){[data-style=bold] [data-cols][data-cols]{--ps:1.6rem;--pg:12px}}
+/* cards: 1. A picture for each thing. A phone has it next to the words, a computer over them, the first ones bigger */
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.k-top{margin:0 0 14px;scroll-margin-top:calc(var(--top,0px) + 80px)}.cards+.k-top{margin-top:36px}
+.item-k{display:grid;grid-template-columns:42% minmax(0,1fr);gap:0 16px;align-items:center;min-width:0}
+.item-k.no-pic{grid-template-columns:minmax(0,1fr)}
+.k-pic{margin:0;min-width:0;align-self:stretch;display:grid;align-items:center}
+.k-pic img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--rad);background:none}
+.is-small>.k-pic img{max-width:var(--px);margin-inline:auto}
+.k-in{min-width:0}
+.k-in .i-name{margin:0;font-size:1.35rem;line-height:1.12;overflow-wrap:break-word}
+.k-in p{margin:.35em 0 0;line-height:1.4}
+.k-price{display:flex;flex-wrap:wrap;gap:2px 16px;font-weight:600}.k-price b{font-variant-numeric:tabular-nums;font-size:1.15em}
+@media(min-width:900px){
+.cards{grid-template-columns:repeat(6,minmax(0,1fr));gap:36px 28px}
+.item-k,.item-k.no-pic{grid-column:span 2;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;gap:16px 0;align-items:start}
+.item-k.w2{grid-column:span 3}.item-k.w2 .k-pic img{aspect-ratio:16/10}
+.item-k.w1:not(.no-pic){grid-column:1/-1;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto;gap:0 40px;align-items:center}.item-k.w1.no-pic{grid-column:1/-1}.item-k.w1 .k-pic img{aspect-ratio:16/10}
+.is-small>.k-pic img{max-width:calc(var(--px)/1.3)}
+.k-in .i-name{font-size:1.6rem}:is(.w1,.w2) .k-in .i-name{font-size:1.9rem}.k-in p{font-size:1.1rem}
+}
+@media print{.cards{columns:2;display:block}.item-k{break-inside:avoid;margin-bottom:14px}.k-pic{display:none}}
+/* bold: one drawn frame around all of them, lines between */
+[data-style=bold] .cards{margin:0 var(--out);gap:0;border-top:var(--k) var(--ink)}
+[data-style=bold] .item-k{border-bottom:var(--k) var(--ink);gap:0;min-height:128px;background:var(--bg);color:var(--ink)}
+[data-style=bold] .k-pic img{height:100%;border-right:var(--k) var(--ink)}
+[data-style=bold] .k-in{padding:14px var(--pad) 16px 14px}[data-style=bold] .no-pic .k-in{padding-left:var(--pad)}
+[data-style=bold] .k-in .i-name{font-size:1.75rem;line-height:1}
+@media(min-width:900px){[data-style=bold] .cards{margin:0;border-left:var(--k) var(--ink)}[data-style=bold] .item-k{border-right:var(--k) var(--ink)}[data-style=bold] .item-k:not(.w1) .k-pic img{border-right:0;border-bottom:var(--k) var(--ink);height:auto}[data-style=bold] .k-in,[data-style=bold] .no-pic .k-in{padding:20px 24px 28px}[data-style=bold] .k-in .i-name{font-size:2.3rem}}
+/* classic: a thin line over each one */
+[data-style=classic] .cards{gap:0}[data-style=classic] .item-k{padding:18px 0;border-top:1px solid var(--line)}[data-style=classic] .k-in .i-name{color:var(--head)}
+@media(min-width:900px){[data-style=classic] .cards{gap:0 40px}[data-style=classic] .item-k{padding:28px 0 36px}}
+/* photo: tiles against each other */
+[data-style=photo] .cards{gap:var(--g)}[data-style=photo] .item-k{background:var(--light);color:var(--ink);gap:0}[data-style=photo] .k-in{padding:14px var(--pad) 14px 16px}[data-style=photo] .no-pic .k-in{padding:18px var(--pad)}
+[data-style=photo] .k-pic img{height:100%}[data-style=photo] .k-top{padding-inline:var(--pad)}
+@media(min-width:900px){[data-style=photo] .k-in,[data-style=photo] .no-pic .k-in{padding:18px 24px 26px}[data-style=photo] .item-k:not(.w1) .k-pic img{height:auto}}
+/* warm: a print with its words under it, on paper */
+[data-style=warm] .item-k{background:#fff;color:var(--dk);border-radius:8px;box-shadow:var(--e);padding:10px}[data-style=warm] .k-pic img{border-radius:4px}[data-style=warm] .no-pic .k-in{padding:8px 10px}
+@media(min-width:900px){[data-style=warm] .cards{gap:24px}[data-style=warm] .item-k{padding:12px}[data-style=warm] .item-k:not(.w1) .k-in{padding:0 8px 12px}}
+@media(min-width:900px){[data-style=bold] .p-list:has(.cards){display:block}[data-style=bold] .p-list:has(.cards)>header{position:static;margin-bottom:36px}}
+/* a row or a card that goes somewhere: all of it is the link, with an arrow */
+.is-to{position:relative}
+.i-go{color:inherit;text-decoration:none}
+.i-go::after{content:"";position:absolute;inset:0;border-radius:var(--rad)}
+.i-go:focus-visible{outline:0}.i-go:focus-visible::after{outline:3px solid var(--focus,currentColor);outline-offset:2px}
+@media(hover:hover){.is-to:hover .i-go{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}}
+.i-to{white-space:nowrap}.i-to .ic{width:1.05em;height:1.05em;vertical-align:-.16em}
+.k-in .i-to{margin-left:.4em}
+.item.is-to{padding-right:40px}.item.is-to .i-dots{visibility:hidden}.item.is-to .i-to{position:absolute;right:4px;top:50%;translate:0 -50%;font-size:1.2rem;font-weight:600;letter-spacing:0;text-transform:none}
+.i-price .i-call{position:relative;z-index:1}
+.item.is-paid{padding-right:0}.item.is-paid .i-dots{visibility:visible}.item.is-paid .i-to{position:static;translate:none;margin-left:.4em;font-size:1em}
+.l-do{margin-top:36px}[data-style=classic] .l-do{justify-content:center}[data-style=photo] .l-do{padding:0 var(--pad) 56px}
+/* no price, no dots: they would lead to nothing */
+.item:not(:has(.i-price,[data-fact=price],.i-prices .btn)) .i-dots{visibility:hidden}
+/* the departures board. A flap is as wide as the board allows, --n of them in a row */
+.fb{--fb:color-mix(in srgb,var(--main) 36%,#0a0c0b);container-type:inline-size;box-sizing:border-box;width:100%;max-width:calc(var(--n)*58px);padding:16px 14px;border-radius:min(var(--rad),16px);background:var(--fb);color:#fff;box-shadow:inset 0 0 0 4px var(--second)}
+.fb ul{list-style:none;margin:0;padding:0;display:grid;gap:clamp(12px,2.6cqw,22px)}.fb li{margin:0;padding:0;border:0}
+.fb-g+.fb-g{margin-top:28px}.fb h3{margin:0 0 12px;color:#fff;text-align:left}.fb-note{margin:-6px 0 12px;color:#fff}
+.fb li a{display:block;color:#fff;text-decoration:none}
+.fl{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:max(2px,.45cqw)}.fl+.fl{margin-top:max(2px,.45cqw)}
+.fl i{display:grid;place-items:center;aspect-ratio:.7;border-radius:max(2px,.5cqw);background:linear-gradient(#171918 49%,#000 49% 52%,#212423 52%);color:#fff;font:600 calc(104cqw/var(--n))/1 var(--text),sans-serif;letter-spacing:0;animation:flap .5s var(--d) backwards}
+.fb.wait .fl i{animation-play-state:paused}
+.fb-say{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;margin-top:7px;font-size:1.0625rem;line-height:1.35;color:#fff}.fb-p{display:flex;flex-wrap:wrap;gap:2px 16px;margin-left:auto}.fb-p .i-price{color:#fff;font-size:1.15rem;line-height:1.35}[data-style=classic] .fb{margin-inline:auto}.fb-say .i-to{margin-left:auto}.fb-p+.i-to{margin-left:0}
+@keyframes flap{from{transform:rotateX(-90deg)}60%{transform:rotateX(18deg)}}
+@media(prefers-reduced-motion:reduce){.fl i{animation:none}}
+[data-style=photo] .fb{margin-bottom:44px}
+@media(min-width:900px){.fb{padding:26px}[data-style=photo] .fb{width:auto;margin:0 auto 64px var(--pad)}}
+@media print{.fb{background:none;color:#000;box-shadow:none}.fl{display:none}.fb .sr{position:static;width:auto;height:auto;clip:auto;clip-path:none}}
+.fb .sr{white-space:nowrap}

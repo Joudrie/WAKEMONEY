@@ -1,0 +1,16 @@
+/* the drawings on top of a page show whole on a computer, not a strip of them */
+@media(min-width:900px){
+main>figure.t-photo img{width:min(100% - 2*var(--pad),820px);height:auto;max-height:none;aspect-ratio:var(--ar);object-fit:contain;margin-inline:auto;display:block}
+.names.n5{grid-template-columns:repeat(6,1fr)}
+.names.n5>li{grid-column:span 2}.names.n5>li:nth-child(-n+2){grid-column:span 3}
+}
+/* small phones: the Call button stays on the first screen, also with a holiday line on top */
+@media(max-width:899px) and (max-height:700px){[data-style=classic] .home .hero.hero .lines{margin:5px 0}[data-style=classic] .home .hero.hero .trade.trade{margin-top:4px}[data-style=classic] .home .hero.hero .h-above{margin-block:4px 6px}}
+.h-above{white-space:pre-line}.p-insurance .under{margin-top:12px}
+@media(max-width:899px){.hero .h-lic{display:none}} /* both names stand further down and at the bottom of every page */
+@media(max-width:899px) and (max-height:700px){[data-style=classic] .home .hero .h-spot{display:none}} /* it's in the hours box and on Hours and directions */
+@media(min-width:900px) and (max-height:800px){.hero .h-lic{display:none}[data-style=classic] .home .hero.hero .h-above{font-size:1rem;margin-block:10px 0}[data-style=classic] .home .hero.hero .frame>.h-above{max-width:520px}}
+/* the hours box: Call in gold, all on one line, Directions second */
+[data-style=classic] .visit .v-find .row{flex-direction:column;align-items:stretch;max-width:340px;margin-inline:auto}
+[data-style=classic] .visit .v-find .btn{flex:none;white-space:nowrap}
+[data-style=classic] .visit .v-find .btn.btn.main{background:var(--btn);color:var(--onbtn);border-color:var(--btn)}

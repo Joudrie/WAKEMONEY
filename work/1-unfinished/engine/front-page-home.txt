@@ -1,0 +1,34 @@
+Two unfinished things for tools/maker/engine, saved December 25, 2026.
+
+1. batch5.patch: written, NOT in the engine yet
+   Put in:  git apply work/1-unfinished/engine/batch5.patch   (from the repo's top folder)
+   Has: warm's piece window 166 px on short phones with its button free, a front page's piece fitted to the style's box by how far it really
+   reaches (site.piece.fit 0 = off), "closest style" list from new.sh --front (writes style), home.head only when it's used, "leads nowhere" only
+   for doing words, a two-sentence spot keeps its period, look.mjs builds first when something is newer and takes a still of a picture that
+   site.json already names, no false "didn't start in 14 seconds".
+   Tested: my copy before the merge built 110 samples and 80 fronts. After the merge with today's repo only 9 sites with --quick, no browser.
+   Tones test on my copy: 4 bad. The three it printed: photo, about on ink, the figcaption has the color of its background. The patch has no
+   figcaption rule in it, but where it comes from wasn't looked up.
+   Still to run after putting it in: all samples, the 80 fronts, tones, parts, live, order tests, check.mjs on three grown sites.
+   Not done from that batch: photo.py saying and logging that it waits for a browser, photo's piece button under the name at 1366,
+   a square logo over a wide piece on photo's phone, the menu opened from the returning bar.
+
+2. The front page itself as the first screen: NOTHING BUILT, only read and planned. Not tried, so check each point.
+   Wanted: a site from new.sh --front opens with that front page (name, piece, line, buttons, then the ride) in every style, "hero": "style" = off.
+   - front.mjs: write site.front.json itself = site.json plus look: { lines, fonts, w, st, ls, lh, ink, on, bg, inks, cls, kind, back, paints,
+     paintBg, tops, ten } from places.mjs. Today build.mjs only reads that file. Older sites without look: lines from the name, ink from piece.
+   - build.mjs: when FRONT && site.hero !== 'style' && the piece moves, home gets its own header and <div class="show"> with .back, a sticky .piece,
+     .scene.hero and one .scene.beat a line. Don't call S.header/S.hero there. The automatic ride (parts/piece.mjs) is then left out.
+     home.rows, hero.above, license and home.photo lose their place on the first screen: put them right after the ride.
+   - css: on that page put the whole sheet in @layer, then a new engine/front.css after it, unlayered: :where(.fr,.fr *:not(svg,svg *)){all:revert}
+     and the hero, beat, quick, back and k-* rules of tools/fronts/front.css as they are. Mind: !important in the styles still wins from a layer.
+   - a small inline script after the hero (the build makes its CSP hash by itself) sizes the lines like fit() in tools/fronts/src/main.js and works out
+     the place of the piece like S.fit in tools/fronts/src/kit.js. The still picture and stage.js use the same numbers.
+   - stage.js: a mode for .show: k = scroll over the show * (bg - 1), colors like color() in main.js (S.tint, paints, dial).
+   - words over the piece: on phones each line's piece goes between the end of its words and the bottom bar. shoot.mjs reach() measures how far it reaches,
+     it would need that for each k.
+   - bulb, shears, hotdog and dryer look for .back, .hero, .name, .cut and [data-top] on the page: they're there again, so bulb's mended imports have to
+     work both ways.
+   - the piece's button in the hero: class "hint", not "piece-hint" (check.mjs expects that one inside a .piece).
+   - share.css needs a card for the show, fields.mjs needs hero: "style", core.js hides .tbar while the show is on a computer's screen.
+   Sample to match: tools/fronts/build.mjs makes it, look at a phone (402x744, 360x640) and a computer (1280x720).

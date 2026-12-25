@@ -1,0 +1,3 @@
+// What to wear, one card for each dance: the shoes out of the moving piece, and her words.
+const L = [['wear-ballet', 'Ballet', 'A leotard and pink tights. Hair in a bun.', 'Miss Odette'], ['wear-tap', 'Tap and jazz', 'Anything you can move in.', 'Miss Renata'], ['wear-hiphop', 'Hip hop', 'Clean sneakers, not the ones from outside.', 'Mr. Calvin']];
+export default { html(site, o, h) { return `<ul class="shoes">${L.map(([f, n, s]) => `<li>${h.pic(f, { alt: `Drawing: ${n.toLowerCase()} shoes`, sizes: '(min-width: 900px) 380px, 120px' })}<div><h3>${h.esc(n)}</h3><p>${h.esc(s)}</p></div></li>`).join('')}</ul>`; } };

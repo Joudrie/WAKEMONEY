@@ -1,4 +1,6 @@
 // Seasonal looks: Christmas, spring, a sale. Colors, a line across the top and small drawings that come and go by date in the visitor's browser. The build calls this once with the finished files.
+// quote#Plowing: the form with that one picked. The same line as in help.mjs, because an older site gets this file without that one
+const aim = (u, q) => !u || /^[a-z]+:/i.test(u) ? u : u.replace(/(#.*)?$/, `?for=${encodeURIComponent(q)}$1`);
 import fs from 'fs'; import crypto from 'crypto'; import { spawnSync } from 'child_process'; import * as C from './color.mjs'; import motifs from './motifs.mjs'; import art, { uri } from './seasons/art.mjs';
 // name for the sheet · usual dates, every year · the line at the top when the owner has no words of their own. A sale has none of these: it all comes from the owner
 export const LOOKS = {
@@ -65,7 +67,7 @@ export default ({ site, kind = {}, files, S, c, vars, warn, notes }) => {
   })(); s.files = made[id]; }
   const head = HEAD(L.map((s, i) => [s.look, s.from, s.until, i, ...s.files])), sum = t => `'sha256-${crypto.createHash('sha256').update(t).digest('base64')}'`;
   for (const [f, html] of files) if (f.endsWith('.html')) {
-    const r = f == '404.html' ? '/' : '../'.repeat(f.split('/').length - 1), text = String(html), go = to => !to ? '' : /^https?:/.test(to) ? to : files.has(`${to}/index.html`) ? `${r}${to}/` : text.match(new RegExp(`href="([^"]+)" data-act="${to}"`))?.[1]?.replace(/&amp;/g, '&') || '';
+    const r = f == '404.html' ? '/' : '../'.repeat(f.split('/').length - 1), text = String(html), go = to => !to ? '' : /^https?:/.test(to) ? to : /.#./.test(to) ? aim(go(to.split('#')[0]), to.slice(to.indexOf('#') + 1)) : files.has(`${to}/index.html`) ? `${r}${to}/` : text.match(new RegExp(`href="([^"]+)" data-act="${to}"`))?.[1]?.replace(/&amp;/g, '&') || '';
     const lines = L.map(s => { const u = go(s.to); if (s.to && !u && f == 'index.html') warn.push(`season: the line for ${s.look} should go to “${s.to}”, and there’s no page or button like that, so it isn’t a link.`); return u ? `<a class="s-say" href="${esc(u)}">${esc(s.say)}</a>` : `<p class="s-say">${esc(s.say)}</p>`; }).join('');
     files.set(f, text.replace(/<\/style>(?=\s*<script type="module")/, m => `${m}<script data-r="${r}">${head}</script>`).replace(/(<a class="skip"[^>]*>[^<]*<\/a>\s*(?:<aside class="notice"[\s\S]*?<\/aside>)?)/, (m) => `${m}<template>${lines}</template><script>${BAND}</script>`));
   }

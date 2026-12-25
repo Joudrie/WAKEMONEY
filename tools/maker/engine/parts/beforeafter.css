@@ -8,9 +8,12 @@
 .ba-line{position:absolute;top:0;bottom:0;left:var(--at);width:4px;margin-left:-2px;background:#fff;pointer-events:none}
 .ba-line::after{content:"";position:absolute;top:50%;left:50%;width:52px;height:52px;translate:-50% -50%;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m8 7-5 5 5 5M16 7l5 5-5 5'/%3E%3C/svg%3E") center/26px no-repeat}
 .ba-box input:focus-visible~.ba-line::after{outline:3px solid #111;box-shadow:0 0 0 6px #fff}
-.ba-tag{position:absolute;left:0;top:0;background:#fff;color:#111;padding:8px 14px;font-weight:600;z-index:1;pointer-events:none;transition:opacity .2s}
-.ba-tag.b{left:auto;right:0}
-.no-before .ba-tag:not(.b),.no-after .ba-tag.b{opacity:0}
-.ba figcaption{padding-top:10px}
+/* the words stand under the picture, never on a face */
+.ba-tags{display:flex;justify-content:space-between;gap:12px;margin:0;padding-top:8px}
+.ba .ba-tag{padding:0;background:none;color:inherit;font-weight:700;transition:opacity .2s}
+[data-style=bold] .ba .ba-tag{font:800 1.25rem/1.2 var(--face)}
+@media (max-width:899px){:is([data-style=classic],[data-style=photo],[data-style=bold]) .ba-tags{padding-inline:var(--pad)}}
+.no-before~.ba-tags .ba-tag:not(.b),.no-after~.ba-tags .ba-tag.b{opacity:.35}
+.ba figcaption{padding-top:6px}
 @media (min-width:900px){.bas:not(.n1){grid-template-columns:1fr 1fr;align-items:start}}
-@media (scripting:none){.ba-box{aspect-ratio:auto;max-height:none;display:grid;gap:4px}.ba-box img{position:static;height:auto;clip-path:none}.ba-before{order:-1}.ba-line,.ba-tag,.ba-box input{display:none}}
+@media (scripting:none){.ba-box{aspect-ratio:auto;max-height:none;display:grid;gap:4px}.ba-box img{position:static;height:auto;clip-path:none}.ba-before{order:-1}.ba-line,.ba-tags,.ba-box input{display:none}}

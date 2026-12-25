@@ -27,3 +27,15 @@
 /* when people can come (site.come), under the hours of that day */
 .w-come{display:block;font-size:1rem;font-weight:600;line-height:1.3}
 [data-style=warm] .hang .is-long{font-size:1.2rem;line-height:1.3}
+
+/* people should rather not call: the first button is the loud one, the number is there but small */
+.v-tel.is-low .tel.tel.tel{font-size:1.2rem;letter-spacing:0}
+.visit .v-first,.t-go .btn{font-size:1.15rem;min-height:60px}
+.t-go{margin-top:26px}
+[data-style=bold] .v-find .row:has(.v-first){grid-auto-flow:row;grid-template-columns:1fr 1fr}[data-style=bold] .v-find .row .v-first{grid-column:1/-1}[data-style=bold] .v-find .row .v-first+.btn{border-left:var(--rule) solid;border-top:0}[data-style=bold] .v-find .row .v-first+.btn:last-child{grid-column:1/-1}
+.v-find .row .v-first{flex:1 1 100%}
+/* clean on a phone: a long number and “Directions” next to each other when they fit, else under each other */
+@media(max-width:899px){[data-style=clean] .v-do{display:flex;flex-wrap:wrap}[data-style=clean] .v-do .btn{flex:1 1 auto}[data-style=clean] .v-do .btn:first-child{flex-basis:100%}}
+.v-off{margin:14px 0 0;font-weight:600}.v-off+.row{margin-top:10px}.v-do .v-off{grid-column:1/-1;flex-basis:100%;margin:4px 0 0}
+/* in classic's dark box the first button has the second color, like on the front */
+[data-style=classic] .p-hours.p-hours .btn.main{background:var(--btn);border-color:var(--btn);color:var(--onbtn)}
