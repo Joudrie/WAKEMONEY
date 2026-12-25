@@ -26,25 +26,27 @@
   "id": "Bil-37",
   "name": "A-CAL COPIERS,INC",
   "open": "probably",
-  "why": "Own site is up with the same phone; BBB profile shown in search (A+, accredited); no 2026-dated item seen",
+  "why": "Own site and BBB listing agree on name, address and phone; nothing dated 2026",
   "phone": "(800) 439-7374",
   "phone_ok": "site",
   "website": "http://www.a-calcopiers.com/",
-  "website_state": "old",
-  "note": "Copier sales, rental and repair. Phones get a separate mobile page that runs a bit wider than the screen; the site is a borderline lead. https also loads.",
+  "website_state": "fine",
+  "note": "Not a lead: phones get a readable mobile page. It slides sideways only slightly. Page file last changed 2019.",
   "skip": "",
-  "ask_for": "",
+  "ask_for": "Anthony Caliendo",
   "stars": "",
   "page": "",
   "source": [
-   "http://www.a-calcopiers.com/mobile.html",
-   "https://prod.bbb.org/us/ma/billerica/profile/copy-services/a-cal-copiers-inc-0021-36445"
+   "http://www.a-calcopiers.com/",
+   "https://www.a-calcopiers.com/mobile.html",
+   "https://prod.bbb.org/us/ma/billerica/profile/copy-services/a-cal-copiers-inc-0021-36445",
+   "http://www.a-calcopiers.com/mobile.html"
   ],
   "date": "2026-12-25",
-  "wrong": "I opened your site on my phone and the page runs off the side of the screen.",
-  "offer": "a button to request copier repair",
-  "hours": "",
-  "looks": 1
+  "wrong": "",
+  "offer": "",
+  "hours": "Mon-Fri 9am-5pm (today is Christmas)",
+  "looks": 2
  },
  {
   "id": "Bil-43",
@@ -193,62 +195,66 @@
   "id": "Bil-245",
   "name": "Bee Curious Children's Learning",
   "open": "probably",
-  "why": "Listings agree; one shows licensing data updated Oct 2025",
+  "why": "Listings agree on address and phone; a directory page updated Mar 2026, no dated sign from the center itself",
   "phone": "(978) 663-1800",
   "phone_ok": "listed",
   "website": "https://www.beecurious.net",
   "website_state": "down",
-  "note": "Licensed child care center. The web address on its listing is now for sale.",
+  "note": "Licensed child care center. The web address on its listings now goes to a domain sales page.",
   "skip": "",
   "ask_for": "",
   "stars": "3.6 (6)",
-  "page": "",
+  "page": "https://www.facebook.com/107656779253838",
   "source": [
-   "https://www.yellowpages.com/billerica-ma/mip/bee-curious-childrens-learning-457115196",
+   "https://bostonvoyager.com/interview/meet-adrienne-anzelmo-bee-curious-childrens-learning-center-northwest/",
+   "https://thedaycarebook.pages.dev/daycare/bee-curious-childrens-learning-center-inc",
    "https://winnie.com/place/bee-curious-childrens-learning-center-billerica-2",
+   "https://www.yellowpages.com/billerica-ma/mip/bee-curious-childrens-learning-457115196",
    "http://www.beecurious.net"
   ],
   "date": "2026-12-25",
   "wrong": "I tried beecurious.net and it goes to a page selling the domain name.",
   "offer": "programs, openings and a tour request",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bil-399",
   "name": "Shea & Dangora Profit Sharing Plan",
   "open": "probably",
-  "why": "Several directory listings agree on the firm, address and phone; none dated",
+  "why": "Several directory listings agree on firm, address and phone; nothing dated from the firm",
   "phone": "(978) 667-2757",
   "phone_ok": "listed",
-  "website": "",
-  "website_state": "none",
-  "note": "The record name is a retirement plan; the business is the law firm Shea, Dangora & Nelson. Ask for the firm by that name.",
+  "website": "https://sdnlaw.net/",
+  "website_state": "ask",
+  "note": "Ask for Shea, Dangora & Nelson. Expertise.com links sdnlaw.net as their website; it timed out for us. Open it before calling.",
   "skip": "",
   "ask_for": "",
   "stars": "4.3 (10)",
   "page": "",
   "source": [
+   "https://www.expertise.com/legal/car-accident-lawyers/massachusetts/billerica",
+   "https://www.yellowpages.com/billerica-ma/mip/shea-dangora-nelson-9540766",
    "https://trustanalytica.org/us/ma/billerica/reviews/shea-dangora-nelson",
-   "https://www.avvo.com/attorneys/01821-ma-stephen-nelson-1435244.html",
-   "https://www.yellowpages.com/billerica-ma/mip/shea-dangora-nelson-9540766"
+   "http://sdnlaw.net/",
+   "https://www.avvo.com/attorneys/01821-ma-stephen-nelson-1435244.html"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find a website for your firm, only directory listings.",
-  "offer": "practice areas and a consultation request",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bil-411",
   "name": "Law Office Of Jarrett Scarpaci Pc",
   "open": "probably",
-  "why": "Avvo, Justia and Yellow Pages show the office on Boston Rd; none dated",
+  "why": "Avvo and Yellow Pages show the office at 655 Boston Rd; none dated",
   "phone": "(978) 584-3988",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Only directory pages found. Justia shows another number, (978) 835-9364, and suite numbers differ between listings.",
+  "note": "Only directory pages found. The first look saw a second number on Justia, (978) 835-9364. Suite numbers differ between listings.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -261,31 +267,32 @@
   "wrong": "I couldn't find a website for your office, only directory listings.",
   "offer": "practice areas and a way to reach you",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bil-435",
   "name": "Lahlaf Geotechnical Consulting, Inc.",
-  "open": "probably",
-  "why": "Own website and several listings agree; site copyright 2020",
+  "open": "yes",
+  "why": "Hiring ad posted Nov 10, 2026, open to Feb 2027 (Wentworth job board)",
   "phone": "(978) 330-5912",
   "phone_ok": "site",
   "website": "https://lgcinc.net",
   "website_state": "old",
-  "note": "Geotechnical engineering firm. The website is a desktop layout that is tiny on a phone.",
+  "note": "Geotechnical engineering firm. Desktop-only site, tiny on a phone, copyright 2020. Number on our record, (781) 771-1933, is not the one on their site.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://lgcinc.net/",
+   "https://coopsandcareers.wit.edu/jobs/lahlaf-geotechnical-consulting-geotechnical-engineer-entry-level/",
    "https://hwy.massdot.state.ma.us/webapps/MHDConsultants/MHD_ConsultantHistory.asp?keyid=3696"
   ],
   "date": "2026-12-25",
   "wrong": "Your site lgcinc.net is tiny on a phone; I had to pinch to read it.",
-  "offer": "show geotechnical services and projects on phones",
+  "offer": "services and projects readable on a phone",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bil-548",
@@ -338,25 +345,26 @@
   "id": "Bil-655",
   "name": "Pleasant Automobile Sales",
   "open": "probably",
-  "why": "Record, localsearch page and Superpages listing agree; no 2026-dated item seen",
+  "why": "Superpages and localsearch agree on name, address and phone; nothing dated 2026",
   "phone": "(978) 528-3188",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Used car dealer. Only a directory-made localsearch page found, no website of their own.",
+  "note": "Used car dealer. Only a directory-made localsearch page found.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://pleasantautosales.localsearch.com/",
+   "https://www.superpages.com/billerica-ma/bpp/pleasant-automobile-sales-462275667",
    "https://www.superpages.com/billerica-ma/dynamic-used-auto"
   ],
   "date": "2026-12-25",
   "wrong": "I looked for your website and only found a directory page on localsearch.",
   "offer": "your cars on the lot with prices",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bil-679",
@@ -433,12 +441,12 @@
   "id": "Bil-746",
   "name": "Butler and Sons Electrical Contractor",
   "open": "probably",
-  "why": "BBB and Angi listings shown in search, same phone as record; nothing dated 2026",
+  "why": "BBB listing shows the same phone, and Angi lists the business in Billerica; nothing dated 2026",
   "phone": "(978) 667-1606",
   "phone_ok": "listed",
   "website": "http://butlersonselectricalcontractor.placeweb.site/",
   "website_state": "down",
-  "note": "Electrician. Their old web address now forwards to an unrelated news site. Directories disagree on the street address.",
+  "note": "Electrician. Old web address forwards to an unrelated news site. Directories disagree on the street address, so don't quote it.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -449,10 +457,10 @@
    "https://angi.com/companylist/us/ma/billerica/butler-and-sons-electrical-contr-reviews-4352449.htm"
   ],
   "date": "2026-12-25",
-  "wrong": "I tried your old placeweb.site web address and it sends people to a random news site.",
+  "wrong": "I tried your old placeweb.site web address and it sends people to an unrelated news site.",
   "offer": "a button to call for electrical work",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bil-769",
@@ -466,18 +474,18 @@
   "note": "Electrician. Their web address shows 'Site not found'.",
   "skip": "",
   "ask_for": "",
-  "stars": "",
+  "stars": "5.0 (2)",
   "page": "",
   "source": [
+   "http://cerulloelectric.net",
    "https://bbb.org/us/ma/billerica/category/electrician",
-   "https://www.bestprosintown.com/ma/billerica/electricians/",
-   "http://cerulloelectric.net"
+   "https://www.bestprosintown.com/ma/billerica/electricians/"
   ],
   "date": "2026-12-25",
   "wrong": "I tried cerulloelectric.net and it says 'Site not found'.",
   "offer": "a tap-to-call button and list of services",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bil-806",
@@ -601,26 +609,26 @@
   "id": "Bil-861",
   "name": "Bassett Glass",
   "open": "probably",
-  "why": "BBB listing and Birdeye profile with the same phone; nothing dated 2026",
+  "why": "BBB listing and Birdeye profile agree on the address; nothing dated 2026",
   "phone": "(978) 663-5771",
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Glass shop, listed for auto glass. No website found; bassettglass.com is a different company.",
+  "note": "Glass business. BBB files it under window glass, Birdeye under auto glass, so ask what they do. No website found.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://reviews.birdeye.com/bassett-glass-inc-156037094361207",
    "https://prod.bbb.org/us/ma/billerica/category/window-glass",
+   "https://reviews.birdeye.com/bassett-glass-inc-156037094361207",
    "https://bassettglass.com/"
   ],
   "date": "2026-12-25",
-  "wrong": "I could not find a website for you, only directory listings.",
+  "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "a button to ask for a glass quote",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bil-863",
@@ -747,50 +755,52 @@
   "id": "Bil-1080",
   "name": "A.J.'s Expert Plumbing & Heating",
   "open": "probably",
-  "why": "Yellow Pages, Superpages and Angi listings agree; nothing dated 2026",
+  "why": "Superpages and Angi listings agree on name and address; nothing dated 2026",
   "phone": "(978) 670-0665",
   "phone_ok": "listed",
   "website": "http://www.ajplumbingandheating.net/",
   "website_state": "down",
-  "note": "Plumbing and heating. Their web address no longer loads. ajplumbingandheating.com is an unrelated company in England.",
+  "note": "Plumbing and heating. Their web address no longer exists.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://www.superpages.com/search?search_terms=A.J.%27s+Expert+Plumbing&geo_location_terms=Billerica%2C+MA",
-   "https://angi.com/companylist/us/ma/north-billerica/a-j%27s-expert-plumbing-and-heating-reviews-4514270.htm"
+   "https://angi.com/companylist/us/ma/north-billerica/a-j%27s-expert-plumbing-and-heating-reviews-4514270.htm",
+   "http://www.ajplumbingandheating.net/"
   ],
   "date": "2026-12-25",
   "wrong": "I tried ajplumbingandheating.net and it does not load.",
   "offer": "a button to call for heating repairs",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bil-1092",
   "name": "The Vacuum Doctor",
   "open": "probably",
-  "why": "Listings agree on name and phone; none dated",
+  "why": "Superpages listing with phone and address; other directory agrees on the address; none dated",
   "phone": "(978) 663-1777",
   "phone_ok": "listed",
   "website": "http://vacuumdoctorbillerica.com",
   "website_state": "down",
-  "note": "Vacuum sales and repair. Listings give 306 Boston Rd, not 295. The listed web address now lands on an unrelated news site.",
+  "note": "Vacuum sales and repair. Listings give 306 Boston Rd, not 295. The listed web address lands on an unrelated news site.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://www.superpages.com/billerica-ma/vacuum-cleaner-repair",
+   "https://www.superpages.com/north-billerica-ma/bpp/the-vacuum-doctor-516090544",
    "http://vacuumdoctorbillerica.com",
-   "https://mapquest.com/us/massachusetts/the-vacuum-doctor-236489"
+   "https://mapquest.com/us/massachusetts/the-vacuum-doctor-236489",
+   "https://www.superpages.com/billerica-ma/vacuum-cleaner-repair"
   ],
   "date": "2026-12-25",
   "wrong": "I tried vacuumdoctorbillerica.com and it sent me to a news site that isn't yours.",
   "offer": "vacuum repair services, hours and directions",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bil-1099",
@@ -845,12 +855,12 @@
   "id": "Bil-1163",
   "name": "Global Masonry & Construction Corporation",
   "open": "probably",
-  "why": "Yellow Pages and BBB listings agree on name and phone; a 2022 state filing; nothing dated 2026",
+  "why": "Yellow Pages and BBB listings agree on name and phone; newest dated item is a 2022 state filing",
   "phone": "(978) 670-0899",
   "phone_ok": "listed",
   "website": "http://www.globalmasonryandconstruction.com/",
   "website_state": "down",
-  "note": "Masonry and construction company. Their web address no longer loads. No 2026 sign of activity, so ask if they are still taking work.",
+  "note": "Masonry and construction company. Web address no longer exists. Nothing recent seen, so ask if they are still taking work.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -858,29 +868,31 @@
   "source": [
    "https://www.yellowpages.com/billerica-ma/mip/global-masonry-construction-corp-474046927",
    "https://bbb.org/us/ma/billerica/category/mason-contractors",
-   "https://business.sos.ri.gov/CORP_DRIVE1/2022/0127/000000000/5463/202208723060_1.pdf"
+   "https://business.sos.ri.gov/CORP_DRIVE1/2022/0127/000000000/5463/202208723060_1.pdf",
+   "http://www.globalmasonryandconstruction.com/"
   ],
   "date": "2026-12-25",
   "wrong": "I tried globalmasonryandconstruction.com and it does not load at all.",
   "offer": "photos of your masonry and construction jobs",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bil-1263",
   "name": "Malvern Furusa Electrician LLC",
   "open": "probably",
-  "why": "Several listings agree (BBB, Angi); newest review seen Nov 2024",
+  "why": "Angi and BBB listings agree on name and phone; newest review seen by the first look Nov 2024",
   "phone": "(978) 490-8478",
   "phone_ok": "listed",
   "website": "https://www.malvernfurusaelectricianllc.com",
   "website_state": "down",
-  "note": "Listings mention generator and EV charger work. Their web address no longer exists.",
+  "note": "Listings mention generator and EV charger work. The web address on our record no longer exists. Street address differs between listings.",
   "skip": "",
   "ask_for": "",
   "stars": "4.43 (14)",
   "page": "",
   "source": [
+   "https://angi.com/companylist/us/ma/billerica/malvern-furusa-electrician-reviews-1.htm",
    "https://angi.com/companylist/us/ma/billerica/malvern-furusa-electrician-llc-reviews-7840618.htm",
    "https://www.malvernfurusaelectricianllc.com/"
   ],
@@ -888,7 +900,7 @@
   "wrong": "I tried malvernfurusaelectricianllc.com and it doesn't load.",
   "offer": "request a generator or EV charger estimate",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bil-1452",

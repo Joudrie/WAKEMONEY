@@ -14,11 +14,11 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | North Andover | 2,848 | 60 | 40 | 8 | 8 |
 | Methuen | 2,873 | 58 | 40 | 14 | 14 |
 | Dracut | 1,600 | 42 | 40 | 18 | 0 |
-| Billerica | 2,658 | 54 | 40 | 13 | 0 |
+| Billerica | 2,658 | 54 | 40 | 11 | 11 |
 | Waltham | 6,627 | 78 | 40 | 13 | 13 |
 | Lexington | 3,063 | 36 | 40 | 5 | 5 |
 | Tewksbury | 2,003 | 46 | 40 | 15 | 0 |
-| **All** | **30,366** | **463** | **400** | **105** | **59** |
+| **All** | **30,366** | **463** | **400** | **103** | **70** |
 
 ## The five best in each town
 
@@ -36,7 +36,7 @@ Best first, only from the ones we looked up.
 
 **Dracut:** LeRiche Electric, (978) 420-6008; Rays Auto Repair Dracut, (978) 674-8448; Dracut Exhaust & Brake, (978) 957-8344; Lee's Custom Exhaust, (978) 455-0842; Annis & Mulligan, (978) 957-7757
 
-**Billerica:** A-CAL COPIERS,INC, (800) 439-7374; Global Masonry & Construction Corporation, (978) 670-0899; Pleasant Automobile Sales, (978) 528-3188; Butler and Sons Electrical Contractor, (978) 667-1606; Bassett Glass, (978) 663-5771
+**Billerica:** Lahlaf Geotechnical Consulting, Inc., (978) 330-5912; Global Masonry & Construction Corporation, (978) 670-0899; Pleasant Automobile Sales, (978) 528-3188; Butler and Sons Electrical Contractor, (978) 667-1606; Bassett Glass, (978) 663-5771
 
 **Waltham:** Valiant Oil Co Inc, (781) 891-1000; Long Life Auto Repair, (781) 891-8680; Skipton Kennel, (781) 899-2800; Royal Wheel and Tire, (781) 907-7181; Prospect Hill Forge, (781) 816-9433
 
