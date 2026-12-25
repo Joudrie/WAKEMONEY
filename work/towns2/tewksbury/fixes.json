@@ -48,27 +48,28 @@
  {
   "id": "Tew-136",
   "name": "Farmer & Dee Funeral Home",
-  "open": "yes",
-  "why": "Named in 2026 by a memorial site as the funeral home",
+  "open": "probably",
+  "why": "Own site and directory listings agree; nothing dated 2026",
   "phone": "(978) 851-7411",
   "phone_ok": "listed",
   "website": "http://www.farmeranddee.com",
   "website_state": "old",
-  "note": "Website is not built for phones: tiny text, copyright 2003, several pictures did not load here.",
+  "note": "Own site says copyright 2003. It showed our test phone a verification screen, so check how it looks on a phone before saying more.",
   "skip": "",
   "ask_for": "Brad Dee",
   "stars": "",
   "page": "https://www.facebook.com/156223597749204",
   "source": [
-   "http://www.farmeranddee.com",
+   "https://www.farmeranddee.com/",
+   "https://www.funeralfinder.com/funeral-homes/farmer-and-dee-funeral-home/11888/",
    "https://www.yellowpages.com/tewksbury-ma/mip/farmer-dee-funeral-home-2649612",
-   "https://www.funeralfinder.com/funeral-homes/farmer-and-dee-funeral-home/11888/"
+   "http://www.farmeranddee.com"
   ],
   "date": "2026-12-25",
-  "wrong": "Your website is tiny on a phone; I had to pinch to read it.",
-  "offer": "obituaries and service times, readable on phones",
+  "wrong": "Your homepage still says copyright 2003.",
+  "offer": "service and planning options, readable on phones",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Tew-163",
@@ -98,36 +99,37 @@
   "id": "Tew-182",
   "name": "A M Automotive",
   "open": "probably",
-  "why": "Checkbook, Birdeye and Superpages agree; no dated 2026 item seen",
+  "why": "Checkbook, Birdeye and Yellow Pages listings agree; no dated 2026 item seen",
   "phone": "(978) 459-8859",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Auto repair at Unit 4. Only a Facebook page and directory listings found.",
+  "note": "Only directory listings found. Yellow Pages lists this number and building under a person's name, not the shop's.",
   "skip": "",
   "ask_for": "",
   "stars": "4.7 (13)",
   "page": "https://www.facebook.com/195267410897233",
   "source": [
    "https://checkbook.org/ma/tewksbury/auto-repair-shops/a-m-automotive/nwo1x",
-   "https://reviews.birdeye.com/d/automotive/tewksbury-ma/?page=3"
+   "https://reviews.birdeye.com/d/automotive/tewksbury-ma/?page=3",
+   "https://www.yellowpages.com/tewksbury-ma/mip/tony-medeiros-517165094"
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "your repair services and a call button",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Tew-216",
   "name": "Boutiette's Auto Body",
   "open": "probably",
-  "why": "Own site, Mapfre repair-shop page and Checkbook agree; no dated 2026 item seen",
+  "why": "Review on MapQuest Sep 2025; own site, Mapfre and Checkbook agree; no 2026 date seen",
   "phone": "(978) 657-7747",
   "phone_ok": "site",
   "website": "http://boutiettesautobody.com/",
   "website_state": "old",
-  "note": "Site is from 2013 and gives two different sets of hours. Mapfre's page shows a minutemancollision.com email, so ask whether ownership changed.",
+  "note": "Own site says copyright 2013, cuts off the left edge of the text on a phone, and gives two sets of hours. Mapfre's page shows a Minuteman Collision email, so ask who runs it now.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -135,61 +137,64 @@
   "source": [
    "http://boutiettesautobody.com/",
    "https://find.mapfreinsurance.com/repair-shops/ma/tewksbury/2115-main-street",
+   "https://startpage.mapquest.com/us/massachusetts/boutiettes-autobody-114241",
    "https://www.checkbook.org/ma/tewksbury/auto-body-shops/boutiette-s-auto-body/koy73"
   ],
   "date": "2026-12-25",
-  "wrong": "Your website lists two different sets of hours, one at the top and one at the bottom.",
+  "wrong": "Your website gives two Thursday closing times, 5pm at the top and 7pm at the bottom.",
   "offer": "how to start an insurance claim repair",
-  "hours": "Fri 8am-12pm",
-  "looks": 1
+  "hours": "Fri 8am-12pm (regular hours; today is Christmas)",
+  "looks": 2
  },
  {
   "id": "Tew-252",
   "name": "Stella's Automotive",
   "open": "probably",
-  "why": "Birdeye shows Google reviews from about a year ago (2025); listings agree",
+  "why": "Newest reviews on Birdeye are about a year old (2025); Yellow Pages and localsearch agree",
   "phone": "(978) 640-3992",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Also listed as Stellauto Service Inc. Superpages shows Tewksbury Gas & Auto Service at the same address.",
+  "note": "Also listed as Stellauto Service Inc. Superpages lists a Tewksbury Gas & Auto Service at the same address, and no 2026 proof turned up.",
   "skip": "",
   "ask_for": "",
   "stars": "4.4 (74)",
   "page": "https://www.facebook.com/466726340190259",
   "source": [
    "https://reviews.birdeye.com/stellas-automotive-156042199738824",
-   "https://www.yellowpages.com/tewksbury-ma/mip/stellauto-service-inc-5099193"
+   "https://www.yellowpages.com/tewksbury-ma/mip/stellauto-service-inc-5099193",
+   "https://stellautoserviceinc.localsearch.com/"
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for you, only directory pages with reviews.",
   "offer": "inspection stickers, repairs and a call button",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Tew-276",
   "name": "Darleene Daycare, Tewksbury Ma  01876",
   "open": "yes",
-  "why": "State family child care license listed as active, issued Oct 2025, checked Oct 2026",
-  "phone": "(978) 851-7206",
+  "why": "State family child care license listed active, issued Oct 2025, last verified Oct 2, 2026",
+  "phone": "(978) 729-8192",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Licensed home daycare under Darleene Flanagan. Another directory shows (978) 729-8192; try that if 851-7206 fails.",
+  "note": "Licensed home daycare under Darleene Flanagan. 851-7206 comes from an older license record, so try it only if 729-8192 fails.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/919648641496450",
   "source": [
    "https://childcarecenter.us/provider_detail/flanagan-darleene-tewksbury-ma",
+   "https://childcarecenter.us/provider_detail/flanagan_darleene_m_tewksbury_ma",
    "https://upwards.com/daycare/darleene-flanagan-daycare"
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for you, only daycare directory pages.",
   "offer": "ages, openings and a contact button",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Tew-420",
@@ -242,12 +247,12 @@
   "id": "Tew-459",
   "name": "Peabody Landscape",
   "open": "probably",
-  "why": "Yelp review on MapQuest June 2025; MapQuest and Yellow Pages agree; no 2026 date seen",
+  "why": "Review on MapQuest June 2025; own site and listings agree; no 2026 date seen",
   "phone": "(978) 851-5405",
   "phone_ok": "site",
   "website": "https://peabodylandscape.net/",
   "website_state": "old",
-  "note": "Own site is desktop-only on a phone, copyright 2013. Some listings give 43 Astle St instead of Whipple Rd.",
+  "note": "Own site is desktop-only on a phone and says copyright 2013. Some listings give a second Tewksbury address.",
   "skip": "",
   "ask_for": "",
   "stars": "4.0 (4)",
@@ -261,7 +266,7 @@
   "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
   "offer": "photos of your yards and stonework",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Tew-468",
@@ -387,7 +392,7 @@
   "id": "Tew-539",
   "name": "M V P Plumbing & Heating",
   "open": "probably",
-  "why": "Yellow Pages, BBB and BestProsInTown agree on name and address; all undated",
+  "why": "Yellow Pages, BBB and BestProsInTown agree; all undated",
   "phone": "(978) 851-5885",
   "phone_ok": "listed",
   "website": "http://www.mvpplumbingandheating.com/",
@@ -407,7 +412,7 @@
   "wrong": "I tried mvpplumbingandheating.com and it just shows an error.",
   "offer": "a click-to-call button for heating and plumbing",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Tew-540",
@@ -456,7 +461,7 @@
   "wrong": "Your website, gathsignco.com, just says it's under development.",
   "offer": "photos of signs you have made",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Tew-548",
@@ -487,26 +492,27 @@
   "id": "Tew-562",
   "name": "Royal Filter Specialists of New England",
   "open": "probably",
-  "why": "BBB listing at this address with the same phone; no dated 2026 item seen",
+  "why": "BBB listing with the same phone, plus Alignable and Superpages; no dated 2026 item seen",
   "phone": "(978) 737-3005",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "BBB lists it at Unit 2 with an A+ rating, and also shows Worcester and Wakefield addresses. Only a Facebook page and directory listings.",
+  "note": "They do kitchen hood filter exchange and duct cleaning, not remodeling. BBB also shows locations in other towns, so ask where they work from.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/816476218468028",
   "source": [
    "https://bbb.org/us/ma/lowell/category/filtering-materials",
+   "https://bbb.org/us/ma/category/machinery-cleaning",
    "https://www.alignable.com/tewksbury-ma/directory",
    "https://www.facebook.com/816476218468028"
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "your filter exchange and cleaning services",
+  "offer": "hood filter and duct cleaning quote requests",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Tew-575",
@@ -677,26 +683,28 @@
   "id": "Tew-662",
   "name": "Duggan Brothers Inc",
   "open": "probably",
-  "why": "Yellow Pages, Superpages and BBB agree on the address; no dated 2026 item seen",
+  "why": "Yellow Pages, Superpages and BBB agree on address and phone; all undated",
   "phone": "(978) 640-1444",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Concrete contractor at Suite 8. BBB also shows a Duggan Brothers Construction Company with an Andover entry. Only directory listings found.",
+  "note": "Concrete contractor. BBB shows the same number and suite for a Form King Co and lists a Duggan Brothers Construction elsewhere, so confirm who answers.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/153345664680219",
   "source": [
    "https://blackfriday.superpages.com/tewksbury-ma/concrete-contractors",
+   "https://yellowpages.com/dunstable-ma/concrete-contractors",
    "https://bbb.org/us/ma/tewksbury/category/concrete-contractors",
+   "https://bbb.org/us/ma/dracut/category/concrete-contractors",
    "http://duggan-brothers-inc.hub.biz/"
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "photos of your concrete work",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Tew-778",
@@ -724,26 +732,27 @@
  {
   "id": "Tew-781",
   "name": "ZP Marble & Granite",
-  "open": "probably",
-  "why": "BBB listing with the same phone, plus the record; no dated 2026 item seen",
+  "open": "unsure",
+  "why": "Only an undated BBB listing and a bare HomeGuide entry; no reviews or dated item",
   "phone": "(781) 528-3126",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "BBB shows 913 East St, not 911, and a second address. No reviews or website found.",
+  "note": "Hardly any trace beyond BBB, which gives a slightly different street number from our record. Confirm they are still working before pitching.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/164783180060577",
   "source": [
    "https://bbb.org/us/ma/tewksbury/category/granite",
+   "https://homeguide.com/ma/worcester/countertop-installation/",
    "https://www.facebook.com/164783180060577"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find a website for you, only a directory listing.",
-  "offer": "photos of your countertop installs",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Tew-791",
@@ -774,12 +783,12 @@
   "id": "Tew-813",
   "name": "Bay-4 Motorsports",
   "open": "probably",
-  "why": "Yelp review on MapQuest April 2025; own site and listings agree; no 2026 date seen",
+  "why": "Review on MapQuest April 2025; own site and listings agree; no 2026 date seen",
   "phone": "(978) 851-3777",
   "phone_ok": "site",
   "website": "https://bay4motorsports.com/",
   "website_state": "old",
-  "note": "bay4motorsports.com is live but desktop-only, copyright 2019. The address on record, bay4ms.net, has expired.",
+  "note": "bay4motorsports.com is live but desktop-only, copyright 2019. The old bay4ms addresses no longer show their site.",
   "skip": "",
   "ask_for": "Rick Geraci",
   "stars": "5.0 (8)",
@@ -792,19 +801,19 @@
   "date": "2026-12-25",
   "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
   "offer": "photos and prices of bikes in stock",
-  "hours": "Fri 9-5",
-  "looks": 1
+  "hours": "Fri 9-5 (regular hours; today is Christmas)",
+  "looks": 2
  },
  {
   "id": "Tew-862",
   "name": "Malas Motors",
   "open": "yes",
-  "why": "Google review shown on Birdeye about 4 weeks ago (late 2026)",
+  "why": "Google review shown on Birdeye as 4 weeks old (late 2026)",
   "phone": "(978) 455-0436",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Only a generated directory page at malasmotors.localsearch.com. Birdeye lists Mon-Fri 9-6.",
+  "note": "Only a generated directory page at malasmotors.localsearch.com. Birdeye lists weekdays 9-6.",
   "skip": "",
   "ask_for": "",
   "stars": "4.7 (15)",
@@ -818,18 +827,18 @@
   "wrong": "I couldn't find a website for you, only a directory page with your address and number.",
   "offer": "a button to book a repair",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Tew-865",
   "name": "Ceramident Dental Laboratory",
   "open": "probably",
-  "why": "BBB and Yellow Pages listings agree on name and address; nothing against it",
+  "why": "BBB and Yellow Pages listings agree; nothing against it; no dated 2026 item seen",
   "phone": "(978) 658-4436",
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Dental lab, so its customers are dentists rather than the public. ceramident.com redirects to a for-sale page and may never have been theirs.",
+  "note": "Dental lab, so their customers are dentists rather than the public. ceramident.com is a parked page and may never have been theirs.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -843,7 +852,7 @@
   "wrong": "I couldn't find a website for your lab, only directory listings.",
   "offer": "what your lab makes, for dentists",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Tew-866",
@@ -945,24 +954,25 @@
   "id": "Tew-1460",
   "name": "LiveWire Electric",
   "open": "yes",
-  "why": "Yelp review on MapQuest dated Dec 7, 2026",
+  "why": "Yelp review shown on MapQuest, dated Dec 7, 2026",
   "phone": "(781) 315-2008",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Only directory listings found. A guessed domain, livewireelectricma.com, refused the request and was not confirmed as theirs, so check it before calling.",
+  "note": "Only directory listings found. livewireelectricma.com now says its website expired; we could not confirm it was ever theirs, and livewireelectric.com is a New York company.",
   "skip": "",
   "ask_for": "",
   "stars": "4.0 (9)",
   "page": "",
   "source": [
    "https://startpage.mapquest.com/us/massachusetts/livewire-electric-422315398",
-   "https://bbb.org/us/ma/tewksbury/category/electrician"
+   "https://bbb.org/us/ma/tewksbury/category/electrician",
+   "https://www.livewireelectricma.com/"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find a website for you, only directory listings like MapQuest.",
+  "wrong": "I couldn't find a website for you, only listings like MapQuest with Yelp reviews.",
   "offer": "generator, remodel and lighting job quotes",
   "hours": "",
-  "looks": 1
+  "looks": 2
  }
 ]
