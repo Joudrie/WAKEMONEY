@@ -13,12 +13,12 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Andover | 3,061 | 37 | 40 | 3 | 3 |
 | North Andover | 2,848 | 60 | 40 | 8 | 8 |
 | Methuen | 2,873 | 58 | 40 | 14 | 14 |
-| Dracut | 1,600 | 42 | 40 | 18 | 0 |
+| Dracut | 1,600 | 42 | 40 | 13 | 13 |
 | Billerica | 2,658 | 54 | 40 | 11 | 11 |
 | Waltham | 6,627 | 78 | 40 | 13 | 13 |
 | Lexington | 3,063 | 36 | 40 | 5 | 5 |
 | Tewksbury | 2,003 | 46 | 40 | 15 | 0 |
-| **All** | **30,366** | **463** | **400** | **103** | **70** |
+| **All** | **30,366** | **463** | **400** | **98** | **83** |
 
 ## The five best in each town
 
@@ -34,7 +34,7 @@ Best first, only from the ones we looked up.
 
 **Methuen:** E&W Auto Body, (978) 423-9147; Law Office of Rachel L. Judkins, (978) 687-9154; Precise Physical Therapy, (978) 455-4254; A Plus Two Autobody Inc, (978) 794-2040; Northeast Nephrology & Internal Medicine, (978) 689-2500
 
-**Dracut:** LeRiche Electric, (978) 420-6008; Rays Auto Repair Dracut, (978) 674-8448; Dracut Exhaust & Brake, (978) 957-8344; Lee's Custom Exhaust, (978) 455-0842; Annis & Mulligan, (978) 957-7757
+**Dracut:** LeRiche Electric, (978) 420-6008; Dracut Exhaust & Brake, (978) 957-8344; Lee's Custom Exhaust, (978) 455-0842; Rays Auto Repair Dracut, (978) 674-8448; Annis & Mulligan, (978) 957-7757
 
 **Billerica:** Lahlaf Geotechnical Consulting, Inc., (978) 330-5912; Global Masonry & Construction Corporation, (978) 670-0899; Pleasant Automobile Sales, (978) 528-3188; Butler and Sons Electrical Contractor, (978) 667-1606; Bassett Glass, (978) 663-5771
 

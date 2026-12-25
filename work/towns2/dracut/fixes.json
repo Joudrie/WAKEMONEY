@@ -8,7 +8,7 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Town list and Birdeye agree on the address and phone. No website of its own found.",
+  "note": "Town list and Birdeye agree on address and phone. Nothing from 2026 found, and no sign of closing.",
   "skip": "",
   "ask_for": "",
   "stars": "4.6 (152)",
@@ -20,9 +20,9 @@
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for you.",
-  "offer": "your services and a tap-to-call button",
+  "offer": "your repair services and tap-to-call",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-75",
@@ -50,27 +50,27 @@
  {
   "id": "Dra-108",
   "name": "Dracut Exhaust & Brake",
-  "open": "probably",
-  "why": "Town business list, Yellow Pages and MapQuest agree; no dated 2026 sign",
+  "open": "yes",
+  "why": "Yelp reviews dated April and May 2026, shown on MapQuest",
   "phone": "(978) 957-8344",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Only directory listings found. The town list shows 15 Victory Ln rather than 25.",
+  "note": "Town list shows 15 Victory Ln; other listings show 25.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://dracutma.gov/CivicAlerts.asp?AID=191",
+   "https://startpage.mapquest.com/us/massachusetts/dracut-exhaust-brake-273397134",
    "https://www.yellowpages.com/dracut-ma/mip/dracut-exhaust-brake-465648655",
-   "https://startpage.mapquest.com/us/massachusetts/dracut-exhaust-brake-273397134"
+   "https://dracutma.gov/CivicAlerts.asp?AID=191"
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "exhaust and brake services with a call button",
+  "offer": "exhaust and brake work, with tap-to-call",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-123",
@@ -122,12 +122,12 @@
   "id": "Dra-145",
   "name": "Katz & Hounds",
   "open": "probably",
-  "why": "Town of Dracut business list, Checkbook (comments to May 2023) and Yellow Pages agree",
+  "why": "Town business list, Checkbook (comments to May 2023) and Yellow Pages agree",
   "phone": "(978) 455-2918",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Grooming and pet supplies. Yellow Pages links to katzsneverkloses.com, which is a Texas restaurant.",
+  "note": "Grooming and pet supplies. Nothing from 2026 found, so check they're still going.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -139,21 +139,21 @@
    "https://katzsneverkloses.com"
   ],
   "date": "2026-12-25",
-  "wrong": "Your Yellow Pages listing links to katzsneverkloses.com, which is a restaurant in Texas.",
-  "offer": "grooming services and a number to book",
+  "wrong": "The website button on your Yellow Pages listing goes to a restaurant in Texas.",
+  "offer": "grooming services and how to book",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-180",
   "name": "Joel's Auto Repair and Sales",
   "open": "probably",
-  "why": "Town business list, Birdeye (reviews to 2024) and Yellow Pages agree on the address",
+  "why": "Town business list and Birdeye (claimed profile, review October 2024) agree; nothing from 2026",
   "phone": "(978) 458-3115",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Town list and Birdeye give 458-3115; Yellow Pages and our record give 705-5064, so try that if needed. The web address on Yellow Pages is dead.",
+  "note": "Call 458-3115 (town list and Birdeye); Yellow Pages has 705-5064. Superpages also shows a Tom's Auto Service at this address, so confirm the name.",
   "skip": "",
   "ask_for": "",
   "stars": "4.5 (51)",
@@ -162,24 +162,25 @@
    "https://dracutma.gov/CivicAlerts.asp?AID=191",
    "https://reviews.birdeye.com/joel-s-auto-repair-and-sales-171163098158207",
    "https://www.yellowpages.com/dracut-ma/mip/joels-auto-repair-453034337",
-   "http://raysautorwc.com"
+   "http://raysautorwc.com",
+   "https://www.iseecars.com/dealer-3134300-joel-s-auto-repair-and-sales-in-dracut-ma"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find a working website for you.",
-  "offer": "cars for sale and a repair call button",
+  "wrong": "The website link on your Yellow Pages listing shows a Wix error page.",
+  "offer": "cars for sale and a repair button",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-184",
   "name": "Annis & Mulligan",
   "open": "probably",
-  "why": "Town business list, Yellow Pages and a directory page agree; no dated 2026 sign",
+  "why": "Town business list and a directory page linked from Yellow Pages agree; no dated 2026 sign",
   "phone": "(978) 957-7757",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Law office of Annis & Mulligan. Some lawyer directories give 1105 Lakeview Ave with the same phone.",
+  "note": "Law office. Some lawyer directories give 1105 Lakeview Ave with the same phone.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -187,14 +188,14 @@
   "source": [
    "https://dracutma.gov/CivicAlerts.asp?AID=106",
    "https://mulliganannismulligan.localsearch.com",
-   "https://www.yellowpages.com/dracut-ma/mip/mulliganannis-mulligan-472804869",
-   "https://lawyers.findlaw.com/profile/view/4270979_1"
+   "https://lawyers.findlaw.com/profile/view/4270979_1",
+   "https://www.yellowpages.com/dracut-ma/mip/mulliganannis-mulligan-472804869"
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for your office, only directory listings.",
   "offer": "your practice areas and a consultation button",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-185",
@@ -298,12 +299,12 @@
   "id": "Dra-349",
   "name": "LeRiche Electric",
   "open": "yes",
-  "why": "Google reviews shown on Birdeye dated May to August 2026",
+  "why": "Google reviews shown on Birdeye, May to August 2026",
   "phone": "(978) 420-6008",
   "phone_ok": "listed",
   "website": "http://www.lericheelectric.com",
   "website_state": "down",
-  "note": "Their listed website, lericheelectric.com, only shows a server's default page.",
+  "note": "The https address wouldn't connect; the plain one shows a Plesk default page.",
   "skip": "",
   "ask_for": "",
   "stars": "4.7 (15)",
@@ -313,10 +314,10 @@
    "http://lericheelectric.com"
   ],
   "date": "2026-12-25",
-  "wrong": "I looked you up and lericheelectric.com only shows a blank server page, not your business.",
+  "wrong": "I looked up lericheelectric.com and it shows a hosting company's default page, not your business.",
   "offer": "a button to request an electrical estimate",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-358",
@@ -416,37 +417,37 @@
  {
   "id": "Dra-385",
   "name": "Lee's Custom Exhaust",
-  "open": "probably",
-  "why": "Town business list, BBB and MapQuest agree; newest review seen 2018",
+  "open": "yes",
+  "why": "Yelp reviews dated May and October 2026, shown on MapQuest",
   "phone": "(978) 455-0842",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Muffler and exhaust shop. No recent dated sign of life found, and no website.",
+  "note": "Exhaust shop that also does state inspections, going by reviews.",
   "skip": "",
   "ask_for": "",
-  "stars": "",
+  "stars": "5.0 (9)",
   "page": "",
   "source": [
-   "https://dracutma.gov/CivicAlerts.asp?AID=191",
-   "https://phoenix.aws.mapquest.com/us/massachusetts/lees-custom-exhaust-420217238"
+   "https://phoenix.aws.mapquest.com/us/massachusetts/lees-custom-exhaust-420217238",
+   "https://dracutma.gov/CivicAlerts.asp?AID=191"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find a website for you.",
-  "offer": "photos of your custom exhaust work",
+  "wrong": "I couldn't find a website for you, only listings like MapQuest.",
+  "offer": "your custom exhaust work and inspections",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-387",
   "name": "Wee Care Pet Sitting",
-  "open": "probably",
-  "why": "Town pet-sitting listing and Care.com agree; no dated 2026 sign",
+  "open": "unsure",
+  "why": "Town pet-care listings are undated or from 2023; its website no longer resolves",
   "phone": "(978) 601-0089",
   "phone_ok": "listed",
   "website": "http://weecarepetsitting.com",
   "website_state": "down",
-  "note": "Home pet sitting. weecarepetsitting.com no longer resolves.",
+  "note": "Home pet sitting. No 2026 sign found, so ask if they're still taking clients.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -454,14 +455,14 @@
   "source": [
    "https://dracutma.gov/CivicAlerts.asp?AID=141",
    "https://dracutma.gov/CivicAlerts.asp?AID=276",
-   "https://www.care.com/pet-sitters/dracut-ma",
-   "http://weecarepetsitting.com"
+   "http://weecarepetsitting.com",
+   "https://www.care.com/pet-sitters/dracut-ma"
   ],
   "date": "2026-12-25",
-  "wrong": "I looked you up and weecarepetsitting.com doesn't load at all.",
-  "offer": "your pet sitting services and walk plans",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-399",
@@ -497,7 +498,7 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Listed for countertops and carpentry. Only directory pages found.",
+  "note": "Listed for countertops and carpentry. No reviews or dated activity found.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -508,10 +509,10 @@
    "https://www.bbb.org/us/ma/dracut/category/cabinets"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find a website for you, only directory listings like Yellow Pages.",
-  "offer": "photos of your countertops and custom woodwork",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "photos of your countertops and woodwork",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-411",
@@ -533,9 +534,9 @@
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for you.",
-  "offer": "truck repair and welding services, tap to call",
+  "offer": "truck repair and welding, tap to call",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-413",
@@ -588,34 +589,37 @@
  {
   "id": "Dra-444",
   "name": "Kids-N-Cribs Learning Center",
-  "open": "probably",
-  "why": "Yellow Pages and childcare directories agree, one updated October 2025",
+  "open": "unsure",
+  "why": "Listings agree but nothing dated 2026 (one updated October 2025); website is disconnected",
   "phone": "(978) 452-7022",
   "phone_ok": "listed",
   "website": "https://www.kidsncribs.net/",
   "website_state": "down",
-  "note": "kidsncribs.net shows a Wix 'connect your domain' error. One MapQuest entry under a similar name says closed, so confirm.",
+  "note": "Daycare. Ask if it's still running; no current license record was seen.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://www.yellowpages.com/dracut-ma/mip/kids-n-cribs-childcare-12781464",
-   "https://www.kidsncribs.net/contact",
+   "https://www.kidsncribs.net/",
+   "https://winnie.com/place/kids-n-cribs-learning-center-dracut-2",
+   "https://startpage.mapquest.com/us/massachusetts/kids-cribs-child-care-352008766",
    "https://beakid.com/ma/dracut/kids-n-cribs-learning-center-dracut-address",
+   "https://www.kidsncribs.net/contact",
    "https://mapquest.com/us/massachusetts/kids-n-cribs-childcare-352008766"
   ],
   "date": "2026-12-25",
-  "wrong": "I looked you up and kidsncribs.net shows a Wix error page instead of your center.",
-  "offer": "your programs and a tour request button",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-494",
   "name": "Community Auto School",
   "open": "probably",
-  "why": "Yellow Pages, its profile page and MapQuest agree; no dated 2026 sign",
+  "why": "Yellow Pages, its profile page and other driving school listings agree; no dated 2026 sign",
   "phone": "(978) 957-9770",
   "phone_ok": "listed",
   "website": "",
@@ -628,13 +632,14 @@
   "source": [
    "https://www.yellowpages.com/dracut-ma/mip/community-auto-school-3370407",
    "https://communityautoschool.localsearch.com/",
+   "https://zutobi.com/us/behind-the-wheel/massachusetts/dracut",
    "https://mapquest.com/us/massachusetts/community-auto-school-274066698"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find your own website, just a bare directory page that Yellow Pages links to.",
+  "wrong": "I couldn't find your own website, only directory pages.",
   "offer": "driver's ed class dates and sign-up",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-509",
@@ -689,12 +694,12 @@
   "id": "Dra-561",
   "name": "Top Carpenters INC.",
   "open": "probably",
-  "why": "Birdeye profile with reviews into 2025 and an Instagram account",
+  "why": "Birdeye profile with a review dated July 2025",
   "phone": "(978) 677-1160",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Finish carpentry; Instagram shows the name Top Finish Carpentry Inc with about 15K followers.",
+  "note": "Finish carpentry. Phone seen only on Birdeye.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (14)",
@@ -704,21 +709,21 @@
    "https://www.instagram.com/top_carpenters/"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find a website for you, only your Instagram.",
-  "offer": "a gallery of your finish carpentry projects",
+  "wrong": "I couldn't find a website for you, only social and review pages.",
+  "offer": "a gallery of your finish carpentry",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-564",
   "name": "Paul Demers Service & 24 HR Towing",
   "open": "probably",
-  "why": "Town business list, Yellow Pages, Superpages and Birdeye agree; no dated 2026 sign",
+  "why": "Town business list, Yellow Pages and Birdeye agree; no dated 2026 sign",
   "phone": "(978) 957-6122",
   "phone_ok": "listed",
   "website": "http://www.pauldemerstowing.com",
   "website_state": "down",
-  "note": "Towing and repair. The listed pauldemerstowing.com no longer resolves.",
+  "note": "Towing and repair. The listed web address no longer resolves.",
   "skip": "",
   "ask_for": "",
   "stars": "4.9 (30)",
@@ -730,10 +735,10 @@
    "http://www.pauldemerstowing.com"
   ],
   "date": "2026-12-25",
-  "wrong": "I looked you up and pauldemerstowing.com doesn't load at all.",
+  "wrong": "I looked you up and pauldemerstowing.com doesn't load.",
   "offer": "a big tap-to-call button for towing",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-585",
@@ -837,28 +842,29 @@
   "id": "Dra-632",
   "name": "R and R Auto Body",
   "open": "probably",
-  "why": "Yellow Pages, BBB, town list and a 2025 insurer shop list agree",
+  "why": "Town business list, Yellow Pages, BBB and insurer shop lists agree; no dated 2026 sign",
   "phone": "(978) 441-1400",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Only directory pages found. rrautobody.com is a different shop in Washington state.",
+  "note": "Auto body. rrautobody.com is a different shop in Washington state.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (12)",
   "page": "",
   "source": [
+   "https://dracutma.gov/CivicAlerts.asp?AID=191",
    "https://www.yellowpages.com/dracut-ma/mip/r-r-auto-body-2951136",
    "https://rrautobody.localsearch.com/",
-   "https://dracutma.gov/CivicAlerts.asp?AID=191",
-   "https://www.mapfreinsurance.com/media/Middlesex_07-25.pdf",
-   "https://www.rrautobody.com/"
+   "https://www.rrautobody.com/",
+   "https://reviews.birdeye.com/d/automotive/dracut-ma/?page=2",
+   "https://www.mapfreinsurance.com/media/Middlesex_07-25.pdf"
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "a button to ask for a repair estimate",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-689",
@@ -887,13 +893,13 @@
  {
   "id": "Dra-696",
   "name": "Chapman Fuel",
-  "open": "probably",
-  "why": "Town of Dracut contractor list and Yellow Pages agree; no dated 2026 sign",
+  "open": "unsure",
+  "why": "Town list and Yellow Pages are undated; website dead; BBB lists another oil company at the address",
   "phone": "(978) 454-8518",
   "phone_ok": "listed",
   "website": "http://chapmanfuel.net",
   "website_state": "down",
-  "note": "Fuel oil company, not a remodeler. Yellow Pages shows (978) 452-9656 as the main number and 454-8518 as a second one. chapmanfuel.net does not resolve.",
+  "note": "Heating oil, not a remodeler. Yellow Pages gives 452-9656 as main and 454-8518 as extra. BBB shows Merrimack Valley Oil at this address, so they may have merged.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -901,24 +907,25 @@
   "source": [
    "https://dracutma.gov/CivicAlerts.asp?AID=134",
    "https://www.yellowpages.com/dracut-ma/mip/chapman-fuel-8131283",
+   "https://www.bbb.org/us/ma/dracut/category/fuel-oil",
    "http://chapmanfuel.net"
   ],
   "date": "2026-12-25",
-  "wrong": "I tried chapmanfuel.net, the web address Yellow Pages gives for you, and nothing loads.",
-  "offer": "a button to order heating oil",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-728",
   "name": "Gomez Landscaping and Tree Removal",
-  "open": "probably",
-  "why": "Yellow Pages agrees with the record on address and phone; no dated 2026 sign",
+  "open": "unsure",
+  "why": "Only one undated Yellow Pages listing confirms address and phone",
   "phone": "(978) 397-8162",
   "phone_ok": "listed",
   "website": "",
-  "website_state": "page",
-  "note": "gomezlandscapinginc.com belongs to a 'Gomez Landscaping & Construction' with a 781 number, serving the North Shore, built from another company's template. Nothing ties it to this business, but ask.",
+  "website_state": "none",
+  "note": "Hardly any trace. gomezlandscapinginc.com is a different company with a 781 number.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -928,10 +935,10 @@
    "https://www.gomezlandscapinginc.com/"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find a website for you, only a Yellow Pages listing.",
-  "offer": "photos of your landscaping and tree jobs",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Dra-729",
@@ -962,26 +969,29 @@
   "id": "Dra-736",
   "name": "Comfort Homes Inc",
   "open": "probably",
-  "why": "Superpages and other builder directories list it; all undated",
+  "why": "Superpages listing and their own website (copyright 2022) agree on address and phone; no dated 2026 sign",
   "phone": "(978) 957-8110",
-  "phone_ok": "listed",
-  "website": "",
-  "website_state": "none",
-  "note": "comforthomesinc.com is a different builder in Kansas. An undated Zillow page names a Comfort Homes with a Dracut sales office for a Newton, NH subdivision.",
+  "phone_ok": "site",
+  "website": "https://www.lussierproperties.com/",
+  "website_state": "fine",
+  "note": "Not a lead: they have a site that fits a phone, under the name Lussier Properties. It is about rental townhomes.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://www.lussierproperties.com/",
+   "https://www.lussierproperties.com/contact-us",
+   "https://www.superpages.com/dracut-ma/bpp/comfort-homes-inc-777202",
    "https://www.superpages.com/dracut-ma/general-contractors",
    "https://www.thebluebook.com/iProView/1581884/comfort-homes/general-contractors/",
    "https://www.zillow.com/community/bels-way/31689726_plid/",
    "https://www.comforthomesinc.com/contact"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "photos of the homes you've built",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  }
 ]
