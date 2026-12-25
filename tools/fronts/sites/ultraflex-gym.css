@@ -1,2 +1,4 @@
 /* on the smallest phones the two buttons under the address were 4 px wider than the screen */
 @media(max-width:360px){.v-find .row .btn{padding-inline:14px}}
+/* on a computer their sign is big enough to fill its corner */
+@media(min-width:900px){[data-style=bold] h1.lh .lh-box.lh-box{--mh:min(290px,31vh)}}

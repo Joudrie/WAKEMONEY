@@ -24,6 +24,7 @@
   "main": "#2f3340",
   "second": "#8bd6ee"
  },
+ "logo": { "big": 1, "file": "name", "plate": 0, "light": 1 },
  "piece": {
   "use": "curls",
   "hint": "Pop the curlers"
@@ -31,8 +32,8 @@
  "social": { "facebook": "https://www.facebook.com/theclassichairdesign/" },
  "home": {
   "say": "Cuts, color, perms and updos on Albion Street in Wakefield.",
-  "photo": "front",
-  "parts": ["do", ["list", { "head": ["What we do"] }], "photos", "about", "hours", ["note", { "line": "Ready for a change?" }]]
+  "photo": "room",
+  "parts": ["do", ["list", { "head": ["What we do"] }], "about", "hours", ["note", { "line": "Ready for a change?" }]]
  },
  "book": { "what": ["Haircut", "Color", "Perm", "Updo"] },
  "first": "book",
@@ -51,7 +52,7 @@
    "items": [
     { "name": "Cuts", "note": "The whole family" },
     { "name": "Highlights" },
-    { "name": "All-over color", "note": "Red and purple too" },
+    { "name": "All-over color", "note": "Red and purple too", "photo": "red" },
     { "name": "Extensions" },
     { "name": "Perms" },
     { "name": "Updos", "note": "Proms and weddings" }
@@ -68,7 +69,7 @@
    "A hair salon at 119 Albion St in Wakefield, for the whole family. Look for the brick front and the blue scissors on the sign.",
    "Wednesdays and Thursdays we’re open until 7:30, so you can come by after work. Got a wedding or a prom? We do updos."
   ],
-  "photo": "sign"
+  "photo": "front"
  },
  "notes": {
   "beats": [

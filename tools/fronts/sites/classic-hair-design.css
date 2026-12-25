@@ -1,2 +1,7 @@
-/* on a computer the round piece goes to the door side, so the real sign shows */
+/* on a computer the round piece goes to the door side, so the chairs show */
 @media(min-width:900px){[data-style=warm] .hero .piece.piece.piece.small{left:auto;right:12px}}
+/* the board is their own sign: the same dark gray with a blue edge, and the name as big as it is over the door */
+[data-style=warm] .hero .board{background:#3b3c45;box-shadow:inset 0 0 0 4px #3b3c45,inset 0 0 0 6px #7dd3ef,var(--e6)}[data-style=warm] .hero .board .trade{color:#fff}
+[data-style=warm] .hero h1.lh .lh-box.lh-box.tall{--mh:172px}
+/* the longest line on the door has room for a space */
+@media(min-width:900px){[data-style=warm] .stick{font-size:1rem}[data-style=warm] .stick th{padding-right:4px;white-space:nowrap}}

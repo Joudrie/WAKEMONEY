@@ -1,0 +1,2 @@
+/* on a computer their logo is big enough to fill its corner */
+@media(min-width:900px){[data-style=bold] h1.lh .lh-box.lh-box{--mh:min(280px,31vh)}}

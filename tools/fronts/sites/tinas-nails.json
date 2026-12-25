@@ -30,6 +30,7 @@
   "use": "nails",
   "hint": "Tap for a new set"
  },
+ "social": { "facebook": "https://www.facebook.com/Tinas-Nails-and-Spa-795266623856106/" },
  "home": {
   "say": "Nails, pedicures and waxing on Main Street in Wakefield. Walk in or call ahead.",
   "photo": "polish",

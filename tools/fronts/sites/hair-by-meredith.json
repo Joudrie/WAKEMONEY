@@ -31,6 +31,12 @@
    ["note", { "line": "Pick your Thursday or Friday" }]
   ]
  },
+ "pages": [
+  {"id": "prices", "nav": "Prices", "head": ["What it costs"], "parts": [["list", {}], ["note", {"line": "Pick your Thursday or Friday"}]]},
+  {"id": "photos", "nav": "Photos", "head": ["Hair Meredith did"], "parts": [["photos", {}], ["note", {"line": "Pick your Thursday or Friday"}]]},
+  {"id": "about", "nav": "About", "head": ["About Meredith"], "parts": [["about", {"head": []}]]},
+  {"id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]]}
+ ],
  "first": "book",
  "second": "call",
  "do": ["bundles", "gift-cards", "photos", "your-time", "reviews", "directions"],

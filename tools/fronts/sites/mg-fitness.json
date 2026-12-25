@@ -13,14 +13,15 @@
  "spot": "North Ave. Plaza",
  "phone": "(781) 246-2252",
  "colors": {
-  "main": "#141417",
-  "second": "#ff3a2f"
+  "main": "#d3201a",
+  "second": "#141417"
  },
  "logo": { "big": 1, "file": "logo", "plate": 1 },
  "piece": {
   "use": "biceps",
   "hint": "Big flex"
  },
+ "social": { "facebook": "https://www.facebook.com/MGFitnessWakefield" },
  "home": {
   "say": "Weights, cardio, yoga and personal training in North Ave. Plaza.",
   "photo": "rack",
@@ -28,11 +29,11 @@
    "do",
    [
     "list",
-    { "head": ["What’s inside"], "index": 0 }
+    { "head": ["On the floor"], "index": 0 }
    ],
    [
     "about",
-    { "head": ["About the gym"], "max": 1 }
+    { "head": ["North Ave.", "Plaza"], "max": 1 }
    ],
    [
     "hours",
@@ -40,7 +41,7 @@
    ],
    [
     "note",
-    { "line": "Come see the place" }
+    { "line": "Ready to sweat?" }
    ]
   ]
  },
@@ -56,7 +57,7 @@
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
  "list": [
-  { "name": "", "items": [{"name": "Free weights"}, {"name": "Cardio machines"}, {"name": "Yoga"}, {"name": "Classes"}, {"name": "Personal training"}] }
+  { "name": "", "items": [{"name": "Free weights"}, {"name": "Cardio machines"}, {"name": "Yoga"}, {"name": "Other classes"}, {"name": "Personal training"}] }
  ],
  "photos": [
   { "file": "rack", "alt": "A row of dumbbells in black and white" },
@@ -74,8 +75,8 @@
   "photo": "ball"
  },
  "pages": [
-  { "id": "services", "nav": "What’s inside", "head": ["What’s inside"], "parts": [["list", {}], ["note", {"line": "Come see the place"}]] },
-  { "id": "about", "nav": "About", "head": ["About the gym"], "parts": [["about", {}], ["note", {"line": "Come see the place"}]] },
+  { "id": "services", "nav": "What’s inside", "head": ["What’s inside"], "parts": [["list", {}], ["note", {"line": "Ready to sweat?"}]] },
+  { "id": "about", "nav": "About", "head": ["About the gym"], "parts": [["about", {}], ["note", {"line": "Ready to sweat?"}]] },
   { "id": "book", "nav": "Join", "head": ["Join the gym"], "parts": [["book", {}], ["hours", {"head": ["Find us"]}]] },
   { "id": "contact", "nav": "Contact", "head": ["Find us"], "parts": [["hours", {}]] }
  ],

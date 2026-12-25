@@ -1,2 +1,6 @@
 /* only spin needs a reservation, so the other classes don't say Call to sign up */
 .p-classes .c-join[href^="tel:"]{display:none}
+/* the hidden words in the group buttons made the phone page 478 px wide */
+.c-groups .chip,.c-days .chip{position:relative}
+/* phone: the bar on the photo says open until and the street, and the quick buttons come right after Call */
+@media(max-width:899px){.home .h-now .hrs,.home .hero .quick{display:none}}

@@ -22,14 +22,14 @@
  },
  "home": {
   "head": ["Day care, grooming", "and training"],
-  "say": "A place for dogs to play, get a bath and learn some manners in Melrose. Monday to Friday, all under one roof.",
+  "say": "Drop your dog off at 162 Tremont St for a day of play, a bath or some training. Monday to Friday, all under one roof.",
   "photo": "trio",
   "parts": [
    "do",
-   ["photos", { "head": ["A day at ABC"], "say": "Inside, out in the yard, and in the pool.", "max": 6 }],
+   ["photos", { "head": ["A day at ABC"], "say": "Out in the yard and in the pool.", "only": ["curls", "tunnel", "splash"] }],
    ["list", { "head": ["What we do"] }],
-   ["about", { "head": ["The place"] }],
-   ["hours", { "head": ["Drop-off and pick-up"] }],
+   ["about", { "head": ["The place"], "photo": "friends" }],
+   ["hours", { "head": ["Drop-off and pick-up"], "photo": "dress" }],
    ["note", { "line": "Want to see if your dog likes it? Call us.", "act": "call" }]
   ]
  },
@@ -57,7 +57,7 @@
   }
  ],
  "photos": [
-  { "file": "trio", "alt": "A golden retriever, a black and white doodle and a Bernese, all smiling in front of a blue wall", "focus": "36% 75%" },
+  { "file": "trio", "alt": "A golden retriever, a black and white doodle and a Bernese, all smiling in front of a blue wall", "focus": "24% 60%" },
   { "file": "pool", "alt": "A golden retriever standing in the splash pool with six dogs around it" },
   { "file": "bench", "alt": "Two dogs in red bandanas sitting on a big wooden bench", "focus": "50% 35%" },
   { "file": "curls", "alt": "A curly red doodle looking up with its mouth open", "focus": "50% 30%" },

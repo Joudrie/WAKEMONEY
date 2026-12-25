@@ -9,11 +9,10 @@
  "name": "Glow Theory",
  "full": "Glow Theory by Emma Grace",
  "what": "Skin, lashes and brows",
- "at": "64 Albion St",
+ "at": "64 Albion St, Suite 3",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
- "spot": "Suite 3",
  "phone": "(931) 307-8481",
  "hours": {
   "mon": ["10:00-19:00"],
@@ -25,18 +24,25 @@
   "sun": []
  },
  "colors": {
-  "main": "#ab4149",
-  "second": "#ffdcd4"
+  "main": "#4d6a58",
+  "second": "#ffd3cc"
  },
+ "logo": { "big": 1, "file": "logo", "plate": 1 },
  "piece": {
   "use": "glow",
   "hint": "Wake it up"
  },
+ "social": { "instagram": "https://www.instagram.com/glowtheory.eg/" },
  "home": {
   "say": "Facials, lashes, brows and waxing on Albion Street in Wakefield.",
-  "parts": ["do", "list", "about", "hours", ["note", { "line": "Ready to glow?" }]]
+  "parts": ["do", "list", ["about", { "head": ["About Glow Theory"] }], "hours", ["note", { "line": "Ready to glow?" }]]
  },
  "ok": { "60": "60 minutes is on the price list in our facts, art.mjs" },
+ "pages": [
+  {"id": "prices", "nav": "Prices", "head": ["What it costs"], "parts": [["list", {}], ["note", {"line": "Ready to glow?"}]]},
+  {"id": "about", "nav": "About", "head": ["About Glow Theory"], "parts": [["about", {"head": []}]]},
+  {"id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]]}
+ ],
  "first": "book",
  "second": "call",
  "do": ["our-work", "which-facial", "before-you-come", "gift-cards", "reviews", "directions"],
@@ -91,7 +97,7 @@
    "Glow Theory is Emma Grace’s place for skin, lashes and brows, in Suite 3 at 64 Albion Street. There are three facials to pick from, starting at $80 for 45 minutes.",
    "The price list says how long everything takes. Pick what you want and book it online, day or night."
   ],
-  "photo": "logo"
+  "photo": "pumpkin"
  },
  "notes": {
   "beats": [

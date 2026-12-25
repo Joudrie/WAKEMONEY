@@ -8,6 +8,7 @@
   "moving": 1
  },
  "name": "All Things Beauty",
+ "full": "All Things Beauty by Brooke",
  "at": "919 Main St",
  "town": "Wakefield",
  "state": "MA",
@@ -19,14 +20,21 @@
  },
  "piece": {
   "use": "eyes",
-  "hint": "Tap for a wink"
+  "hint": "Tap for a wink",
+  "what": "Two big eyes with long black lashes that follow you around",
+  "opt": { "lid": "#e3ae90", "brow": "#2b1c14", "kind": 1, "iris": ["#c98f4e", "#8a5427", "#4a2a12", "#1d0f07"] }
  },
  "social": { "facebook": "https://www.facebook.com/brookeatallthingsbeauty" },
  "home": {
   "say": "Lashes, brows, facials and spray tans on Main Street in Wakefield.",
   "photo": "board",
-  "parts": ["do", ["list", { "head": ["What we do"], "only": [""] }], "about", "hours", ["note", { "line": "Got a big day coming up?" }]]
+  "parts": ["do", ["list", { "head": ["What we do"] }], "about", "hours", ["note", { "line": "Got a big day coming up?" }]]
  },
+ "pages": [
+  {"id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", {"line": "Got a big day coming up?"}]]},
+  {"id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {"head": []}]]},
+  {"id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]]}
+ ],
  "first": "book",
  "second": "call",
  "do": ["prices", "reviews", "our-work", "before-you-come", "gift-cards", "directions"],
@@ -40,14 +48,24 @@
  },
  "list": [
   {
-   "name": "",
+   "name": "Lashes",
    "items": [
     { "name": "Lash sets", "guess": 1 },
-    { "name": "Lash lifts & tints", "guess": 1 },
+    { "name": "Lash lifts & tints", "note": "For the lashes you have", "guess": 1 }
+   ]
+  },
+  {
+   "name": "Brows",
+   "items": [
     { "name": "Brow shaping & wax", "guess": 1 },
-    { "name": "Brow tints", "guess": 1 },
+    { "name": "Brow tints", "guess": 1 }
+   ]
+  },
+  {
+   "name": "Skin and tans",
+   "items": [
     { "name": "Facials", "guess": 1 },
-    { "name": "Spray tans", "guess": 1 }
+    { "name": "Spray tans", "note": "Before a wedding, a prom or the beach", "guess": 1 }
    ]
   }
  ],

@@ -23,6 +23,7 @@
   "use": "violin",
   "hint": "Pluck a string"
  },
+ "social": { "facebook": "https://www.facebook.com/wakefieldmusicMA/" },
  "home": {
   "say": "For kids from age 5, and for adults. The first lesson is free.",
   "photo": "hands",

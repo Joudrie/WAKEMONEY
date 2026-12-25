@@ -31,12 +31,18 @@
    ["note", { "line": "Who’s doing your hair?" }]
   ]
  },
+ "pages": [
+  {"id": "prices", "nav": "Prices", "head": ["What it costs"], "parts": [["list", {}], ["note", {"line": "Who’s doing your hair?"}]]},
+  {"id": "photos", "nav": "Photos", "head": ["Color, curls and updos"], "parts": [["photos", {}], ["note", {"line": "Who’s doing your hair?"}]]},
+  {"id": "people", "nav": "Stylists", "head": ["Kaisha and Jaselyn"], "parts": [["people", {}], ["about", {"head": ["About the studio"]}]]},
+  {"id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]]}
+ ],
  "first": "book-kaisha",
  "second": "book-jaselyn",
  "do": ["curly-cuts", "weddings", "color", "photos", "prices", "directions"],
  "actions": {
-  "book-kaisha": { "label": "Book with Kaisha", "short": "Kaisha", "icon": "calendar-days", "url": "https://kaisharamirez.glossgenius.com" },
-  "book-jaselyn": { "label": "Book with Jaselyn", "short": "Jaselyn", "icon": "calendar-days", "url": "https://jaselynroman.glossgenius.com" },
+  "book-kaisha": { "label": "Book Kaisha", "short": "Kaisha", "icon": "calendar-days", "url": "https://kaisharamirez.glossgenius.com" },
+  "book-jaselyn": { "label": "Book Jaselyn", "short": "Jaselyn", "icon": "calendar-days", "url": "https://jaselynroman.glossgenius.com" },
   "curly-cuts": { "label": "Curly cuts", "icon": "wand-sparkles", "soon": "How a curly cut works, and how to come in with your hair." },
   "weddings": { "label": "Weddings", "icon": "heart", "soon": "They send the date and how many people need hair or makeup." },
   "color": { "label": "Bold color", "icon": "palette", "soon": "They send a photo of the color they want, and one of their hair now." }

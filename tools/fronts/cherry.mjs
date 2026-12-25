@@ -95,3 +95,17 @@ a[href^="tel:"] [data-fact=phone],a[href^="tel:"][data-fact=phone]>span,.tel{whi
 also('styles/clean/style.mjs', "${all ? 'All day' : 'Closed'}</em>", "${all ? 'All day' : site.hours[d] ? 'Closed' : 'Call'}</em>");
 also('styles/classic/client.js', "!o || o.next ? 'Closed' : 'See hours'", "/appointment/i.test(document.querySelector('[data-open]')?.textContent || '') ? 'See hours' : !o || o.next ? 'Closed' : 'See hours'");
 { const p = process.argv[2] + '/styles/bold/style.mjs', k = fs.readFileSync(p, 'utf8'); if (!k.includes('photos: (site, o, h) => { const x = photos.html(site, o, h)')) throw Error('The engine changed, look at cherry.mjs: photos in bold'); fs.writeFileSync(p, k.replace('photos: (site, o, h) => { const x = photos.html(site, o, h)', "photos: (site, o, h) => { if (o.head && !String(o.head).trim()) o = { ...o, head: '' }; const x = photos.html(site, o, h)")); }
+// class chips don't make the page wider than the phone. photo: the picture by the hours isn't one the list already shows. "tag": 0 in home (bold): no price on the photo, for a photo of something else
+also('parts/classes.css', '.c-groups .chip,.c-days .chip{flex:none}', '.c-groups .chip,.c-days .chip{flex:none;position:relative}');
+also('styles/photo/style.mjs', "[...wall(site, h), site.about?.photo, h.here() != 'home'", "[...wall(site, h), site.about?.photo, ...(h.here() == 'home' && shown.get(site) || []), h.here() != 'home'");
+also('styles/bold/style.mjs', "${S[0]?.p ? tag(h, S[0]) : ''}", "${S[0]?.p && site.home.tag !== 0 ? tag(h, S[0]) : ''}");
+// bold: the prices in one list are all the same size
+also('styles/bold/style.mjs', "list: (site, o, h) => { const x = list.html(site, o, h); return x &&", "list: (site, o, h) => { const x = list.html(site, o, h), W = Math.max(0, ...[...x.matchAll(/<span class=\"i-prices\">(.*?)<\\/span>/g)].flatMap(m => [...m[1].matchAll(/>([^<]+)<\\/b>/g)].map(b => b[1].replace(/&\\w+;/g, '&').length))); return x &&");
+also('styles/bold/style.mjs', "n = Math.max(0, ...P.map(p => p.length)); return `<span class=\"i-prices", "n = W; return `<span class=\"i-prices");
+// an order page shows what there is to order right away. Small phones: the dish gets its own line. bold: the bar with the order stays on the screen. classic: a tall logo is big on a computer
+also('parts/order.mjs', '<details class="b-more o-help"><summary>', '<details class="b-more o-help" open><summary>');
+fs.appendFileSync(process.argv[2] + '/fixes.css', `@media(max-width:389px){.order .o-item.o-item{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}.order .o-item>span:first-child{flex:1 0 100%}.order .o-item>b{flex:1}}
+.o-help{margin-top:22px}
+@media(max-width:899px){[data-style=bold] .o-bar.o-bar.o-bar{width:auto;margin:0;font-size:1.25rem;padding:0 16px;min-height:60px;white-space:nowrap}}
+@media(min-width:900px){[data-style=classic] h1.lh .lh-box.tall{--mh:min(240px,30vh)}}
+`);

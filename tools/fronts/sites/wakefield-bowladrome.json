@@ -19,9 +19,11 @@
   "thu": []
  },
  "colors": { "main": "#3b1d10", "second": "#f4b92f" },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": { "use": "pins", "hint": "Tap to bowl" },
+ "social": { "facebook": "https://www.facebook.com/WakefieldBowladrome/", "instagram": "https://www.instagram.com/wakefieldbowl/" },
  "home": {
-  "say": "Candlepin on Water Street in Wakefield since the 1950s. Bring cash.",
+  "say": "Small ball, three tries, and you keep your own score. Open Friday to Sunday. Bring cash.",
   "parts": [
    "do",
    ["list", { "head": ["How to play"], "max": 0 }],
@@ -61,7 +63,7 @@
    "Wakefield Bowladrome is a candlepin alley at 92 Water St in Wakefield, and it’s been here since the 1950s.",
    "We’re open Friday to Sunday. Bring cash."
   ],
-  "photo": "sign"
+  "photo": "pole"
  },
  "pages": [
   { "id": "services", "nav": "How to play", "head": ["How to play"], "parts": [["list", {}], ["note", { "line": "Got a birthday coming up?" }]] },

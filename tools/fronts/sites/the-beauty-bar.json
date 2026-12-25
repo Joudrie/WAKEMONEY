@@ -27,12 +27,18 @@
   "parts": [
    "do",
    ["list", { "head": ["What it costs"], "max": 9 }],
-   ["about", { "head": ["Meet Katie"] }],
+   ["about", { "head": ["Meet Katie"], "more": "More about Katie" }],
    ["hours", { "head": ["Come see us"], "photo": "light" }],
    ["faq", { "head": ["Your first visit"] }],
    ["note", { "line": "Time to lie down" }]
   ]
  },
+ "pages": [
+  {"id": "prices", "nav": "Prices", "head": ["What it costs"], "parts": [["list", {}], ["note", {"line": "Time to lie down"}]]},
+  {"id": "photos", "nav": "Photos", "head": ["The room and the work"], "parts": [["photos", {}], ["note", {"line": "Time to lie down"}]]},
+  {"id": "about", "nav": "About", "head": ["Meet Katie"], "parts": [["about", {"head": [], "photo": "ferns"}]]},
+  {"id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}], ["faq", {"head": ["Good to know"]}]]}
+ ],
  "first": "book",
  "second": "call",
  "do": ["gift-cards", "packages", "first-visit", "spa-parties", "reviews", "directions"],
@@ -54,10 +60,10 @@
    { "name": "Dermaplaning on its own", "price": "$75" }
   ] },
   { "name": "Brows and lashes", "photo": "brow", "items": [
-   { "name": "Brow wax and shaping", "price": "$25+" },
+   { "name": "Brow wax", "note": "And shaping", "price": "$25+" },
    { "name": "Brow wax with hybrid stain", "price": "$50" },
    { "name": "Brow lamination", "price": "$75+" },
-   { "name": "Lash lift and tint", "price": "$80+" },
+   { "name": "Lash lift & tint", "price": "$80+" },
    { "name": "Lash tint", "price": "$30" }
   ] },
   { "name": "Peels and microneedling", "photo": "light", "items": [
@@ -87,9 +93,9 @@
  "photos": [
   { "file": "room", "alt": "The treatment room, with a dark green blanket and a warm lamp", "focus": "60% 60%" },
   { "file": "ferns", "alt": "The treatment table by the fern wallpaper and a round gold mirror" },
-  { "file": "light", "alt": "A curved lamp that turns the whole room purple" },
-  { "file": "brow", "alt": "A shaped and tinted brow, close up" },
   { "file": "party", "alt": "Headbands, brushes and mirrors set out for a spa party" },
+  { "file": "brow", "alt": "A shaped and tinted brow, close up" },
+  { "file": "light", "alt": "A curved lamp that turns the whole room purple" },
   { "file": "towel", "alt": "Clean white towels folded on the table" }
  ],
  "book": { "url": "https://thebeautybar.glossgenius.com/services" },
@@ -97,8 +103,7 @@
   "text": [
    "The Beauty Bar is Katie’s. Katie has been a licensed esthetician since 2018 and opened this studio in 2020.",
    "Katie works with Glymed+, Circadia, Skin Script and Korean skin care, and has more than 12 certifications. There are spa parties and spray tan parties too."
-  ],
-  "photo": "party"
+  ]
  },
  "faq": [
   ["Do you take walk-ins?", "No, it’s by appointment only. There’s a waitlist when it’s full."],

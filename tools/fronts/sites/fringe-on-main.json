@@ -17,6 +17,7 @@
  "colors": { "main": "#8a1f3d", "second": "#ffd3dc" },
  "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": { "use": "fringe", "hint": "Give it a spin" },
+ "social": { "instagram": "https://www.instagram.com/fringeonmain/" },
  "home": {
   "say": "Custom gifts and home decor on Main Street in Wakefield.",
   "photo": "front",
@@ -61,6 +62,7 @@
   { "file": "candles", "alt": "Soy candles tied with checked ribbon" },
   { "file": "boards", "alt": "Wooden boards with lettering burned in" },
   { "file": "shells", "alt": "Hand painted clam shells" },
+  { "file": "glass", "alt": "A glass with Melrose Rocks engraved on it" },
   { "file": "potholders", "alt": "Pink and blue potholders covered in flip-flops" },
   { "file": "front", "alt": "The little pink shop on Main Street, with the Fringe sign over the window", "focus": "50% 42%" }
  ],
@@ -69,7 +71,7 @@
    "We’re the little pink shop at 897 Main St in Wakefield. We put a name, a town or a ZIP code on mugs, pillows, boards and glasses.",
    "Save up your old T-shirts and we’ll make them into a quilt. Gift cards come in any amount."
   ],
-  "photo": "front"
+  "photo": "glass"
  },
  "pages": [
   { "id": "services", "nav": "Our gifts", "head": ["What we make"], "parts": [["list", {}], ["note", { "line": "Need a gift?" }]] },

@@ -119,7 +119,7 @@
  "pages": [
   { "id": "prices", "nav": "Prices", "head": ["Classes and prices"], "say": "Sign up and pay before the first night. Books are not included.", "parts": [["list", {}], ["note", { "line": "Not sure which class you need?" }]] },
   { "id": "docs", "nav": "Forms", "head": ["Forms"], "say": "Print the one you need and fill it out.", "parts": [["docs", {}], ["faq", { "head": ["Good to know"] }]] },
-  { "id": "about", "nav": "About", "head": ["Teaching electricians", "since 1980"], "parts": [["about", {}], ["photos", { "head": ["On the whiteboard"] }]] },
+  { "id": "about", "nav": "About", "head": ["Teaching electricians", "since 1980"], "parts": [["about", {}]] },
   { "id": "contact", "nav": "Contact", "head": ["Call or write"], "parts": [["hours", {}]] }
  ]
 }

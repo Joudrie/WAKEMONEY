@@ -13,6 +13,7 @@
  "colors": { "main": "#4d0410", "second": "#ffd84a" },
  "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": { "use": "castle", "hint": "Raise the flags" },
+ "social": { "facebook": "https://www.facebook.com/pages/Camelot-Tents-Special-Events-Inc/57719726098" },
  "home": {
   "say": "Party tents, tables, chairs, stages and dance floors to rent in Wakefield.",
   "photo": "tent",

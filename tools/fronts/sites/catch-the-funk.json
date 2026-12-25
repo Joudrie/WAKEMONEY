@@ -23,6 +23,7 @@
   "use": "disco",
   "hint": "Spin it"
  },
+ "social": { "facebook": "https://www.facebook.com/p/Catch-The-FUNk-Dance-Studio-100057627393225/" },
  "home": {
   "say": "Dance classes from age two through high school.",
   "parts": [
@@ -34,6 +35,7 @@
    ["note", { "line": "Come try a class" }]
   ]
  },
+ "ask": ["Are these your classes: ballet, tap, jazz, lyrical and hip-hop? Which are missing?"],
  "first": "book",
  "second": "call",
  "do": ["class-schedule", "try-a-class", "what-it-costs", "recital-tickets", "meet-the-teachers", "directions"],

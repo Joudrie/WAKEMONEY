@@ -2,3 +2,6 @@
 .door .stick{display:none}.hang [data-when]{font-size:0}.hang [data-when]::after{content:"By appointment";font-size:.95rem}
 /* two photos: one under the other on a phone */
 @media(max-width:899px){.p-photos .shots{columns:1}.p-photos .shot{width:100%}}
+/* the round one sits on the empty wall, off the cat and its tree */
+@media(max-width:899px){[data-style=warm] .hero .piece.piece.piece.small{inset:10px auto auto 10px;--d:92px}}
+@media(min-width:900px){[data-style=warm] .hero .piece.piece.piece.small{inset:12px auto auto 14px;--d:118px}}

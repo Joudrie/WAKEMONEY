@@ -25,7 +25,7 @@
  "home": {
   "say": "Cuts, color and updos in Greenwood, Wakefield.",
   "photo": "bob",
-  "parts": ["do", ["list", { "head": ["What we do"] }], ["photos", { "max": 3 }], "about", "hours", ["note", { "line": "Time for a change?" }]]
+  "parts": ["do", ["list", { "head": ["What we do"] }], ["photos", { "only": ["updo", "violet"] }], "about", "hours", ["note", { "line": "Time for a change?" }]]
  },
  "pages": [
   { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Time for a change?" }]] },
@@ -58,10 +58,10 @@
   }
  ],
  "photos": [
-  { "file": "violet", "alt": "Long, dark violet hair from behind" },
   { "file": "updo", "alt": "A soft curled updo" },
   { "file": "bob", "alt": "A layered auburn bob, done at the salon" },
-  { "file": "blonde", "alt": "A curled ponytail with blonde ends" }
+  { "file": "blonde", "alt": "A curled ponytail with blonde ends" },
+  { "file": "violet", "alt": "Long, dark violet hair from behind", "focus": "85% 35%" }
  ],
  "book": {
   "url": "https://www.vagaro.com/salon941"

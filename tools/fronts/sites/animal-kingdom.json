@@ -29,6 +29,7 @@
   "use": "dog",
   "hint": "Pet the dog"
  },
+ "social": { "facebook": "https://www.facebook.com/AnimalKingdomWakefield/" },
  "home": {
   "say": "Pet grooming on Main Street in Wakefield, nose to tail.",
   "photo": "front",
@@ -37,7 +38,7 @@
    ["list", { "head": ["What we do"], "max": 0 }],
    ["photos", { "head": ["Fresh out of the tub"], "only": ["black", "schnauzer", "doodle"], "more": "More photos" }],
    ["about", { "head": ["Look for the", "black awning"] }],
-   ["hours", { "head": ["Bring them in"], "photo": "front" }],
+   ["hours", { "head": ["Bring them in"], "photo": "window" }],
    ["note", { "line": "Somebody need a bath?" }]
   ]
  },
@@ -111,6 +112,7 @@
   {
    "id": "about",
    "nav": "About",
+   "photo": "front",
    "head": ["Look for the", "black awning"],
    "parts": [
     ["about", { "head": [] }]
@@ -126,7 +128,7 @@
   }
  ],
  "book": {
-  "what": ["Bath", "Bath and haircut", "Nails", "Something else"],
+  "what": ["Grooming, nose to tail", "Teeth brushing", "Ear cleaning", "Claw trimming"],
   "ask": "What do they need?"
  },
  "notes": {

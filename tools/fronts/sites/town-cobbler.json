@@ -2,7 +2,7 @@
  "kind": "shop",
  "type": "fixit",
  "style": "classic",
- "wants": { "quote": 1, "moving": 1 },
+ "wants": { "quote": 1, "moving": 1},
  "name": "The Town Cobbler",
  "what": "Shoe repair",
  "at": "15 Albion St",
@@ -15,14 +15,14 @@
  "piece": { "use": "boot", "hint": "New color" },
  "home": {
   "say": "Shoes, boots and bags, fixed on Albion Street in Wakefield since 1981.",
-  "photo": "front",
+  "photo": "window",
   "parts": [
    "do",
-   ["list", { "head": ["What we fix"], "max": 0 }],
-   ["photos", { "head": ["Before and after"], "only": ["before", "after"] }],
-   ["about", { "head": ["Since 1981"] }],
-   ["hours", { "head": ["Come by"] }],
-   ["note", { "line": "Don’t throw it out yet" }]
+   ["list", {"head": ["What we fix"], "max": 0}],
+   ["photos", {"head": ["Before and after"], "only": ["before", "after"]}],
+   ["about", {"head": ["Since 1981"]}],
+   ["hours", {"head": ["Come by"]}],
+   ["note", {"line": "Don’t throw it out yet"}]
   ]
  },
  "first": "quote",
@@ -50,6 +50,12 @@
   }
  ],
  "photos": [
+  {
+   "file": "window",
+   "alt": "The shop window on Albion Street: heels repaired while you wait, handbags repaired, fabric shoes and bags dyed",
+   "hide": 1,
+   "focus": "40% 0%"
+  },
   { "file": "before", "alt": "Black boots with worn-out soles", "say": "Before" },
   { "file": "after", "alt": "The same boots with fresh soles and a shine", "say": "After" },
   { "file": "soles", "alt": "The old soles, off for good", "say": "The old soles" },
@@ -60,14 +66,14 @@
    "We’ve been fixing shoes in Wakefield since 1981. New heels go on while you wait, and worn-out soles come off for fresh ones.",
    "We also fix zippers and handbags, and dye fabric shoes and bags. Polish and laces are for sale at the counter."
   ],
-  "photo": "sign"
+  "photo": "soles"
  },
  "pages": [
-  { "id": "services", "nav": "Repairs", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Don’t throw it out yet" }]] },
-  { "id": "photos", "nav": "Photos", "head": ["Before and after"], "parts": [["photos", {}], ["note", { "line": "Don’t throw it out yet" }]] },
-  { "id": "quote", "nav": "Price", "head": ["What’s broken?"], "parts": [["quote", {}]] },
-  { "id": "about", "nav": "About", "head": ["Since 1981"], "parts": [["about", {}]] },
-  { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]] }
+  { "id": "services", "nav": "Repairs", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Don’t throw it out yet" }]]},
+  { "id": "photos", "nav": "Photos", "head": ["Before and after"], "parts": [["photos", {}], ["note", { "line": "Don’t throw it out yet" }]]},
+  { "id": "quote", "nav": "Price", "head": ["What’s broken?"], "parts": [["quote", {}]]},
+  { "id": "about", "nav": "About", "head": ["Since 1981"], "parts": [["about", {}]]},
+  { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]]}
  ],
  "notes": {
   "beats": [
@@ -76,5 +82,6 @@
    "Dye & shine: Fabric shoes and bags dyed, tired leather brought back."
   ],
   "src": "The sign and photos came from your Google page, just to show you how it could look."
- }
+ },
+ "logo": { "big": 1, "file": "sign", "plate": 0}
 }

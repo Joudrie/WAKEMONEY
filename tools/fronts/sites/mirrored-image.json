@@ -31,11 +31,19 @@
   "use": "mirror",
   "hint": "Give it a spin"
  },
+ "social": { "facebook": "https://www.facebook.com/mirroredimagehairdesign", "instagram": "https://www.instagram.com/mirrrored_image/" },
  "home": {
   "say": "Cuts, color and updos on Salem Street, right on the Wakefield and Lynnfield line.",
   "photo": "front",
-  "parts": ["do", ["list", { "head": ["What we do"] }], "photos", "about", ["hours", { "photo": "chairs" }], ["note", { "line": "See yourself" }]]
+  "parts": ["do", ["list", { "head": ["What we do"] }], "about", ["hours", { "photo": "chairs" }], ["note", { "line": "See yourself" }]]
  },
+ "pages": [
+  {"id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", {"line": "See yourself"}]]},
+  {"id": "photos", "nav": "Photos", "head": ["Our work"], "parts": [["photos", {}], ["note", {"line": "See yourself"}]]},
+  {"id": "about", "nav": "About", "head": ["About the salon"], "parts": [["about", {"head": []}]]},
+  {"id": "book", "nav": "Book", "head": ["Pick a time"], "parts": [["book", {}], ["hours", {"head": ["Come see us"]}]]},
+  {"id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]]}
+ ],
  "first": "book",
  "second": "call",
  "do": ["weddings", "photos", "free-color-consult", "meet-the-stylists", "gift-cards", "directions"],
@@ -52,6 +60,7 @@
    "name": "Hair",
    "items": [
     { "name": "Cuts", "note": "Women, men and kids" },
+    { "name": "Updos" },
     { "name": "Wash and blowdry" },
     { "name": "Flat ironing" },
     { "name": "Deep conditioning" },
@@ -60,6 +69,7 @@
   },
   {
    "name": "Color",
+   "photo": "bob",
    "note": "Free consultations by appointment.",
    "items": [
     { "name": "All-over color" },
@@ -71,7 +81,6 @@
    "name": "And more",
    "items": [
     { "name": "Weddings", "note": "Hair and makeup" },
-    { "name": "Updos" },
     { "name": "Waxing" },
     { "name": "Manicures" },
     { "name": "The guys’ side", "note": "Its own space, mustache mirror and all" }

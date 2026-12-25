@@ -2,3 +2,11 @@
 .i-price{position:relative}.i-price .sr{left:0}
 /* on a phone the black bar lay over the last line about allergies */
 @media(max-width:899px){.p-list>header:has(.say)+.list .jump{margin-top:0}}
+/* the order page shows the list to tap right away, not behind a line */
+@supports selector(::details-content){.o-help>summary{display:none}.o-help::details-content{content-visibility:visible;height:auto}}
+/* every price on the menu the same size */
+.i-prices.i-prices .i-price.i-price{font-size:1.9rem}.i-prices.two.two .i-price.i-price{font-size:1.25rem}@media(min-width:900px){.i-prices.i-prices .i-price.i-price{font-size:2.4rem}.i-prices.two.two .i-price.i-price{font-size:1.7rem}}
+.o-help{margin-top:22px}
+@media(max-width:389px){.order .o-item.o-item{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}.order .o-item>span:first-child{flex:1 0 100%}.order .o-item>b{flex:1}}
+/* the bar with the order stays on the screen and on one line */
+@media(max-width:899px){.o-bar.o-bar.o-bar{width:auto;margin:0;font-size:1.25rem;padding:0 16px;min-height:60px;white-space:nowrap}}

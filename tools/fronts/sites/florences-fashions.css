@@ -1,0 +1,2 @@
+/* their own sign is the headline, as big as it can be */
+[data-style] h1.lh .lh-box.tall.tall{--mh:156px}@media(min-width:900px){[data-style] h1.lh .lh-box.tall.tall{--mh:min(260px,32vh)}}

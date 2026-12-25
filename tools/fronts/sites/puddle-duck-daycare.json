@@ -30,13 +30,14 @@
   "use": "duck",
   "hint": "Splash"
  },
+ "social": { "facebook": "https://www.facebook.com/puddleduckdayschool" },
  "home": {
   "say": "Infants through kindergarten, since 1989. Now enrolling.",
   "photo": "yard",
   "parts": [
    "do",
    ["list", { "head": ["A room for", "every age"], "index": 0, "max": 0 }],
-   ["photos", { "head": ["The rooms and the yard"] }],
+   ["photos", { "head": ["The rooms and the yard"], "only": ["table", "ladybug", "pine"] }],
    ["about", { "head": ["How it started"] }],
    ["faq", { "head": ["What parents ask"] }],
    ["hours", { "head": ["Find us"] }],
@@ -76,7 +77,7 @@
  ],
  "about": {
   "text": [
-   "Puddle Duck opened in 1989 because its founder wanted a good place for their own son. The owner today started here as an assistant teacher in 2008.",
+   "Puddle Duck opened in 1989 because its founder wanted a good place for their own son. The owner today has been here since 2008.",
    "It’s licensed for 49 children, small enough for the teachers to get to know each one, and it follows the state’s preschool and kindergarten guidelines so they’re ready for public school."
   ],
   "photo": "duck"

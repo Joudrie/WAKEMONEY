@@ -15,13 +15,15 @@
  "zip": "01880",
  "phone": "(781) 246-2212",
  "colors": {
-  "main": "#1a1410",
-  "second": "#ffd23f"
+  "main": "#2b170c",
+  "second": "#e9a24c"
  },
+ "logo": { "big": 1, "file": "mark", "plate": 0 },
  "piece": {
   "use": "magnet",
   "hint": "Switch it off"
  },
+ "social": { "facebook": "https://www.facebook.com/pages/Animal-Attraction-Pet-Grooming/149193538429627" },
  "home": {
   "say": "Dog and cat grooming on Main Street in Wakefield.",
   "photo": "front",
@@ -51,8 +53,7 @@
     { "name": "Bath & brush", "guess": 1 },
     { "name": "Haircuts", "note": "All over, or just a tidy", "guess": 1 },
     { "name": "Nail clipping", "note": "Dogs and cats", "guess": 1 },
-    { "name": "Cat grooming", "guess": 1 },
-    { "name": "Puppy’s first groom", "guess": 1 }
+    { "name": "Cat grooming" }
    ]
   }
  ],
@@ -64,7 +65,7 @@
    "Animal Attraction is a pet groomer at 403 Main St in Wakefield, for dogs and cats.",
    "Look for the white picket fence in the window. Call to set up a time, and tell us who’s coming in."
   ],
-  "photo": "boards"
+  "photo": "fence"
  },
  "pages": [
   {
@@ -103,7 +104,7 @@
   }
  ],
  "book": {
-  "what": ["Bath", "Bath and haircut", "Nails", "Something else"],
+  "what": ["Bath and brush", "Haircut", "Nail clipping", "Something else"],
   "ask": "What do they need?"
  },
  "notes": {
@@ -112,6 +113,6 @@
    "Haircuts: A trim all over, ears to tail, or just a tidy.",
    "Nails: Nail clipping for dogs and cats. The dog can’t look."
   ],
-  "src": "The storefront photo came from your Google listing and the sign is redrawn from it, just to show you how it could look."
+  "src": "The logo and the storefront photo came from your own pages online, just to show you how it could look."
  }
 }

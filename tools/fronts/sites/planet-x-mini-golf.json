@@ -13,6 +13,7 @@
  "phone": "(520) 305-0242",
  "colors": { "main": "#3a129c", "second": "#b4ff3a" },
  "piece": { "use": "orbit", "hint": "Putt" },
+ "social": { "facebook": "https://www.facebook.com/people/Planet-X-Mini-Golf/100081437529964/" },
  "home": {
   "say": "18 holes under black light, inside Square One Mall in Saugus. Admission covers three rounds.",
   "photo": "room",
@@ -44,9 +45,9 @@
     { "name": "18 glowing holes", "note": "All of them indoors." },
     { "name": "Three rounds of golf", "note": "They come with your admission." },
     { "name": "Four painted space walls", "note": "A solar system, a desert planet, a cave and a spaceship." },
-    { "name": "Military discount", "note": "For active military. Just ask." },
+    { "name": "Military discount", "note": "Ask at the desk." },
     { "name": "Wheelchair access", "note": "At the entrance and in the parking lot." },
-    { "name": "Mall parking", "note": "Free, in the lot or the garage." }
+    { "name": "Mall parking", "note": "Free." }
    ]
   }
  ],

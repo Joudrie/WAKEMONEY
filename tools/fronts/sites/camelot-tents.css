@@ -1,2 +1,5 @@
 /* the other pages: the logo says the whole name already, so not again next to it */
 .top .name:has(.l-top)>span:not(.l-top){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* the castle on the dark grass, off the three peaks */
+@media(max-width:899px){[data-style=photo] .hero .piece.piece.piece.piece.small{inset:auto 14px 96px auto}}
+@media(min-width:900px){[data-style=photo] .hero .piece.piece.piece.piece.small{inset:auto 20px 20px auto}}

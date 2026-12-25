@@ -8,11 +8,10 @@
  },
  "name": "Bare By Tal",
  "what": "Waxing studio",
- "at": "480 Lincoln Ave",
+ "at": "480 Lincoln Ave, Suite 103",
  "town": "Saugus",
  "state": "MA",
  "zip": "01906",
- "spot": "Suite 103",
  "phone": "(617) 394-8711",
  "hours": {
   "mon": ["9:00-15:30"],
@@ -34,11 +33,11 @@
  "home": {
   "say": "Waxing and dermaplaning on Lincoln Avenue in Saugus, one on one. Open Sundays.",
   "photo": "wax",
-  "parts": ["do", ["list", { "only": ["Face", "Arms & legs"], "max": 12 }], ["photos", { "head": ["What we wax"] }], ["about", { "head": ["About Talia"] }], "hours", ["note", { "line": "Ready for smooth skin?" }]]
+  "parts": ["do", ["list", { "only": ["Face", "Arms & legs"], "max": 12 }], ["photos", { "head": ["What Talia waxes"] }], ["about", { "head": ["About Talia"], "more": "More about Talia" }], "hours", ["note", { "line": "Ready for smooth skin?" }]]
  },
  "pages": [
   { "id": "prices", "nav": "Prices", "head": ["What it costs"], "parts": [["list", {}], ["note", { "line": "Ready for smooth skin?" }]] },
-  { "id": "photos", "nav": "What we wax", "head": ["What we wax"], "parts": [["photos", {}], ["note", { "line": "Ready for smooth skin?" }]] },
+  { "id": "photos", "nav": "Waxing areas", "head": ["What Talia waxes"], "parts": [["photos", {}], ["note", { "line": "Ready for smooth skin?" }]] },
   { "id": "about", "nav": "About", "head": ["About Talia"], "parts": [["about", { "head": [] }]] },
   { "id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]] }
  ],

@@ -30,6 +30,7 @@
   "use": "pizza",
   "hint": "Tap to toss"
  },
+ "social": { "facebook": "https://www.facebook.com/Wakefieldhouseofpizza71/" },
  "home": {
   "say": "Pizza and subs on Tuttle Street in Wakefield since 1971.",
   "parts": [

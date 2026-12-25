@@ -1,10 +1,7 @@
 {
  "kind": "restaurant",
  "style": "classic",
- "wants": {
-  "book": 1,
-  "moving": 1
- },
+ "wants": { "book": 1, "moving": 1},
  "name": "Caffe Italia",
  "full": "Caffe Italia Trattoria & Bar",
  "at": "21 Water St",
@@ -22,22 +19,25 @@
   "sat": ["16:00-22:00"],
   "sun": []
  },
- "colors": {
-  "main": "#a3151d",
-  "second": "#17653a"
- },
- "logo": { "big": 1, "file": "logo", "plate": 0 },
- "piece": {
-  "use": "pasta",
-  "hint": "Twirl it"
- },
+ "colors": { "main": "#a3151d", "second": "#17653a" },
+ "logo": { "big": 1, "file": "logo", "plate": 0},
+ "piece": { "use": "pasta", "hint": "Twirl it" },
+ "social": { "facebook": "https://www.facebook.com/caffeitaliawakefield/", "instagram": "https://www.instagram.com/caffeitaliawakefield/" },
  "home": {
   "say": "Italian dinners and a bar on Water Street in Wakefield.",
-  "photo": "room"
+  "photo": "room",
+  "parts": [
+   "do",
+   ["list", {"head": ["From the kitchen"], "only": ["Pasta"], "more": "The whole menu"}],
+   ["photos", {"head": ["The dining room", "and the bar"], "only": ["bar", "table"]}],
+   ["about", {"head": ["The Oliviero family"]}],
+   ["hours", {"head": ["Come eat"]}],
+   ["note", {"line": "Hungry?"}]
+  ]
  },
  "first": "book",
  "second": "call",
- "do": ["order-to-go", "tonight-s-specials", "wine-drinks", "private-parties", "gift-cards", "directions"],
+ "do": ["menu", "order-to-go", "tonight-s-specials", "wine-drinks", "private-parties", "gift-cards"],
  "actions": {
   "book": { "label": "Book a table", "short": "Book" },
   "order-to-go": { "label": "Order to go", "icon": "shopping-bag", "soon": "People order and pay on their phone. You just make it." },
@@ -48,18 +48,23 @@
  },
  "list": [
   {
-   "name": "",
+   "name": "Pasta",
    "items": [
     { "name": "Pappardelle Bolognese", "note": "Ribbon pasta with beef, veal and pork", "photo": "pasta" },
-    { "name": "Seafood", "note": "Shrimp, scallops and mussels", "photo": "seafood" },
-    { "name": "Fresh pasta", "note": "Layered with seafood", "photo": "baked" },
-    { "name": "Salads", "note": "Pears, walnuts and cheese", "photo": "salad" },
-    { "name": "Lollipop lamb chops", "note": "Grilled, over mixed greens" },
+    { "name": "Linguini and meatballs", "note": "Homemade, in tomato sauce" },
     { "name": "Potato gnocchi Sorrentina", "note": "Plum tomato, spinach and mozzarella" },
-    { "name": "Veal Valdostana", "note": "Stuffed with prosciutto and mozzarella" },
     { "name": "Rigatoni Norma", "note": "Roasted eggplant, tomato and basil" },
+    { "name": "Fresh pasta", "note": "Layered with seafood", "photo": "baked" }
+   ]
+  },
+  {
+   "name": "Meat, seafood and salads",
+   "items": [
+    { "name": "Lollipop lamb chops", "note": "Grilled, over mixed greens" },
+    { "name": "Veal Valdostana", "note": "Stuffed with prosciutto and mozzarella" },
     { "name": "Braised short ribs", "note": "Over parmesan risotto" },
-    { "name": "Linguini and meatballs", "note": "Homemade, in tomato sauce" }
+    { "name": "Seafood", "note": "Shrimp, scallops and mussels", "photo": "seafood" },
+    { "name": "Salads", "note": "Pears, walnuts and cheese", "photo": "salad" }
    ]
   }
  ],
@@ -70,14 +75,15 @@
   { "file": "bar", "alt": "The bar" },
   { "file": "salad", "alt": "Salad with pears, walnuts and cheese" },
   { "file": "table", "alt": "Tables set for dinner" },
-  { "file": "baked", "alt": "Fresh pasta with seafood" }
+  { "file": "baked", "alt": "Fresh pasta with seafood" },
+  { "file": "front", "alt": "The Caffe Italia sign over the door, lit up at night" }
  ],
  "about": {
   "text": [
    "Caffe Italia is a trattoria and bar at 21 Water St in Wakefield. The Oliviero family has been at this for over 30 years.",
    "Come in for homemade meatballs over linguini, or bring everybody. We do functions too."
   ],
-  "photo": "pasta"
+  "photo": "front"
  },
  "notes": {
   "beats": [
@@ -86,5 +92,6 @@
    "Private functions: Tell us the date and how many are coming."
   ],
   "src": ""
- }
+ },
+ "book": { "ask": "How many people?" }
 }

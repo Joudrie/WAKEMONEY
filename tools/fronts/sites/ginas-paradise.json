@@ -28,13 +28,19 @@
   "parts": [
    "do",
    ["beforeafter", { "head": ["Before and after"] }],
-   ["list", { "head": ["What it costs"], "max": 8 }],
-   ["about", { "head": ["Want some quiet?"] }],
+   ["list", { "head": ["What it costs"], "only": ["Brows", "Lashes", "Waxing"], "max": 13 }],
+   ["about", { "head": ["Want some quiet?"], "more": "More about Gina" }],
    ["hours", { "head": ["Evenings and Saturdays"] }],
    ["faq", { "head": ["Good to know"] }],
    ["note", { "line": "One brow doesn’t fit all" }]
   ]
  },
+ "pages": [
+  {"id": "prices", "nav": "Prices", "head": ["What it costs"], "parts": [["list", {}], ["note", {"line": "One brow doesn’t fit all"}]]},
+  {"id": "photos", "nav": "Photos", "head": ["Before and after"], "parts": [["beforeafter", {}], ["photos", {}], ["note", {"line": "One brow doesn’t fit all"}]]},
+  {"id": "about", "nav": "About", "head": ["About Gina"], "parts": [["about", {"head": []}]]},
+  {"id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}], ["faq", {"head": ["Good to know"]}]]}
+ ],
  "first": "book",
  "second": "text",
  "do": ["silent", "gift-cards", "membership", "students", "call", "directions"],

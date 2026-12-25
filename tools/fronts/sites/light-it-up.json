@@ -18,6 +18,7 @@
   "use": "bulb",
   "hint": "Pull the chain"
  },
+ "social": { "facebook": "https://www.facebook.com/lightitupbh/" },
  "home": {
   "say": "New outlets, panels and wiring for homes and businesses in Wakefield. Estimates are free.",
   "parts": [

@@ -26,7 +26,7 @@
   "main": "#5e0f48",
   "second": "#ffc4ea"
  },
- "logo": { "file": "wings", "light": 1 },
+ "logo": { "file": "wings-light", "light": 1 },
  "piece": {
   "use": "wings",
   "hint": "Tap the heart"
@@ -34,9 +34,15 @@
  "home": {
   "say": "Lashes, brows and facials on Albion Street in Wakefield.",
   "photo": "full",
-  "parts": ["do", "list", "photos", "about", "hours", ["note", { "line": "Pick your look" }]]
+  "parts": ["do", ["list", { "only": ["Lash sets", "Facials"], "max": 10 }], ["photos", { "only": ["volume", "lift"] }], "about", "hours", ["note", { "line": "Pick your look" }]]
  },
  "ok": { "65": "the lash lift is down as 65 minutes in our facts, art.mjs" },
+ "pages": [
+  {"id": "prices", "nav": "Prices", "head": ["What it costs"], "parts": [["list", {}], ["note", {"line": "Pick your look"}]]},
+  {"id": "photos", "nav": "Photos", "head": ["Our work"], "parts": [["photos", {}], ["note", {"line": "Pick your look"}]]},
+  {"id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {"head": []}]]},
+  {"id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]]}
+ ],
  "first": "book",
  "second": "call",
  "do": ["which-lash-set", "photos", "meet-the-team", "gift-cards", "reviews", "directions"],
@@ -111,7 +117,7 @@
    "Angela and Julia both do lashes, so there are two prices for each set. Pick the one you like and book online.",
    "A signature facial takes an hour. We’re open until 7, Monday to Friday, at 64 Albion St."
   ],
-  "photo": "volume"
+  "photo": "peel"
  },
  "notes": {
   "beats": [

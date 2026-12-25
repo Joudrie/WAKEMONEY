@@ -2,41 +2,31 @@
  "kind": "restaurant",
  "type": "caterer",
  "style": "photo",
- "wants": {
-  "quote": 1,
-  "moving": 1
- },
+ "wants": { "quote": 1, "moving": 1},
  "name": "Harvest Catering",
  "full": "Harvest Catering, Inc.",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
  "phone": "(781) 245-3407",
- "logo": { "file": "logo", "plate": 0 },
- "colors": {
-  "main": "#12361a",
-  "second": "#ffd64d"
- },
- "piece": {
-  "use": "lobster",
-  "hint": "Tip the hat"
- },
+ "logo": { "file": "logo", "plate": 0},
+ "colors": { "main": "#12361a", "second": "#ffd64d" },
+ "piece": { "use": "lobster", "hint": "Tip the hat" },
  "home": {
   "say": "Raw bars, dinners and big parties, catered out of Wakefield.",
   "photo": "fruit",
   "parts": [
    "do",
-   ["list", { "head": ["What we make"], "index": 0 }],
-   ["about", { "head": ["Small dinners,", "big parties"] }],
-   ["note", { "line": "What’s the occasion?" }]
+   ["list", {"head": ["What we make"], "index": 0}],
+   ["about", {"head": ["Small dinners,", "big parties"]}],
+   ["note", {"line": "What’s the occasion?"}]
   ]
  },
  "first": "quote",
  "second": "call",
- "do": ["menus", "the-raw-bar", "office-events", "photos", "where-we-go", "reviews"],
+ "do": ["menu", "the-raw-bar", "office-events", "photos", "where-we-go", "reviews"],
  "actions": {
   "quote": { "label": "Check a date", "short": "Dates", "icon": "calendar-days" },
-  "menus": { "label": "Menus", "icon": "book-open", "soon": "Your menus, easy to read on a phone and easy to forward to a boss." },
   "the-raw-bar": { "label": "The raw bar", "icon": "shell", "soon": "A page just for Upper Crustaceans, boat and all." },
   "office-events": { "label": "Office events", "icon": "building-2", "soon": "They send the day and the head count. You send a price." },
   "where-we-go": { "label": "Where we go", "icon": "map", "soon": "The towns you cover, on a map." },
@@ -44,13 +34,7 @@
   "area": { "url": "quote/" }
  },
  "list": [
-  {
-   "name": "The raw bar",
-   "photo": "buffet",
-   "items": [
-    { "name": "Upper Crustaceans", "note": "Oysters and clams on ice, New England style" }
-   ]
-  },
+  { "name": "Upper Crustaceans", "photo": "buffet", "items": [{ "name": "The raw bar", "note": "Oysters and clams on ice, New England style" }]},
   {
    "name": "At your place",
    "photo": "wings",
@@ -63,10 +47,7 @@
   {
    "name": "Work and big parties",
    "photo": "barrels",
-   "items": [
-    { "name": "Company events", "note": "For the whole office" },
-    { "name": "Big parties", "note": "Two hundred people is fine" }
-   ]
+   "items": [{"name": "Company events", "note": "For the whole office"}, {"name": "Big parties", "note": "Two hundred people is fine"}]
   }
  ],
  "photos": [
@@ -100,35 +81,12 @@
    "nav": "Menu",
    "head": ["What we make"],
    "parts": [
-    ["list", { "say": "Before placing your order, please inform your server if a person in your party has a food allergy." }],
-    ["note", { "line": "What’s the occasion?" }]
+    ["list", {"say": "Before placing your order, please inform your server if a person in your party has a food allergy."}],
+    ["note", {"line": "What’s the occasion?"}]
    ]
   },
-  {
-   "id": "photos",
-   "nav": "Photos",
-   "head": ["Our food"],
-   "parts": [
-    ["photos", { "head": [] }],
-    ["note", { "line": "What’s the occasion?" }]
-   ]
-  },
-  {
-   "id": "quote",
-   "nav": "Dates",
-   "head": ["What’s the", "occasion?"],
-   "say": "Tell us the day, the place and how many people.",
-   "parts": [
-    "quote"
-   ]
-  },
-  {
-   "id": "about",
-   "nav": "About",
-   "head": ["Small dinners,", "big parties"],
-   "parts": [
-    ["about", { "head": [] }]
-   ]
-  }
+  { "id": "photos", "nav": "Photos", "head": ["Our food"], "parts": [["photos", { "head": []}], ["note", { "line": "What’s the occasion?" }]]},
+  { "id": "quote", "nav": "Dates", "head": ["What’s the", "occasion?"], "say": "Tell us the day, the place and how many people.", "parts": ["quote"]},
+  { "id": "about", "nav": "About", "head": ["Small dinners,", "big parties"], "parts": [["about", { "head": []}]]}
  ]
 }

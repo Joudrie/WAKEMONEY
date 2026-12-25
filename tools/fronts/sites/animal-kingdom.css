@@ -1,2 +1,4 @@
 /* the sticker sits under the awning, so the whole sign with the paw prints can be read */
 @media(max-width:899px){[data-style=photo] .hero .piece.piece.piece.small{inset:196px 12px auto auto}}
+/* on a computer it sits under the awning too, on the brick */
+@media(min-width:900px){[data-style=photo] .hero .piece.piece.piece.small{inset:auto auto 20px 20px;--d:min(190px,13vw)}}

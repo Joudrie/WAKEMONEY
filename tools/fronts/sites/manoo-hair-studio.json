@@ -6,11 +6,10 @@
   "moving": 1
  },
  "name": "Manoo Hair Studio",
- "at": "4 Railroad Ave",
+ "at": "4 Railroad Ave, Suite 209",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
- "spot": "Suite 209",
  "phone": "(857) 417-4724",
  "hours": {
   "tue": ["9:30-14:45"],
@@ -30,10 +29,10 @@
   "use": "crown",
   "hint": "Shake it"
  },
- "home": {
-  "say": "Braids, locs, cuts and color on Railroad Avenue in Wakefield.",
-  "photo": "waves",
-  "parts": ["do", "list", "photos", "about", "hours", ["note", { "line": "Who’s next?" }]]
+ "home": { "tag": 0,
+  "say": "Braids, locs, cuts and color at 4 Railroad Ave, Suite 209, in Wakefield.",
+  "photo": "sisterlocks",
+  "parts": ["do", "list", ["photos", { "only": ["waves", "updo"] }], "about", "hours", ["note", { "line": "Who’s next?" }]]
  },
  "pages": [
   { "id": "prices", "nav": "Prices", "head": ["What it costs"], "parts": [["list", {}], ["note", { "line": "Who’s next?" }]] },

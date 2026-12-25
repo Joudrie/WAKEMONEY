@@ -26,10 +26,12 @@
   "main": "#a0185a",
   "second": "#c9b3ea"
  },
+ "logo": { "big": 1, "file": "logo", "plate": 1 },
  "piece": {
   "use": "lacquer",
   "hint": "Next color"
  },
+ "social": { "facebook": "https://www.facebook.com/LoveJoyNailsSaugus" },
  "home": {
   "say": "Nails, waxing and eyelash extensions on Lincoln Avenue in Saugus. Walk in or call.",
   "photo": "fan",
@@ -46,7 +48,7 @@
  "do": ["new-colors", "photos", "book", "lashes-waxing", "gift-cards", "reviews"],
  "actions": {
   "prices": { "label": "Services" },
-  "directions": { "label": "Just walk in", "short": "Directions" },
+  "directions": { "label": "Directions" },
   "new-colors": { "label": "New colors", "icon": "palette", "soon": "A new collection comes in, you post it here, and everybody sees it." },
   "lashes-waxing": { "label": "Lashes & waxing", "icon": "eye", "soon": "What you do, how long it takes and how to get ready." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
@@ -60,7 +62,7 @@
     { "name": "Gel polish", "note": "This one is Sangria", "photo": "sangria" },
     { "name": "Dipping powder nails", "note": "The Lady in Red colors", "photo": "reds" },
     { "name": "Hybrid gel nails", "note": "The Ballerina Collection" },
-    { "name": "Nail art", "note": "Bows, snowflakes, sparkle", "photo": "bows" },
+    { "name": "Nail art", "note": "Bows, snowflakes, sparkle" },
     { "name": "Manicures" },
     { "name": "Pedicures" },
     { "name": "Waxing" },

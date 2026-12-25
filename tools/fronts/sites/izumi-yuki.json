@@ -27,24 +27,33 @@
   "main": "#6b3015",
   "second": "#f3d3a0"
  },
- "logo": { "file": "mark", "plate": 0 },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": {
   "use": "knot",
   "hint": "Pull it loose"
  },
+ "social": { "facebook": "https://www.facebook.com/p/Izumi-Yuki-Massage-Therapy-100050458126917/" },
  "home": {
-  "say": "Massage and reflexology on Richardson Avenue in Wakefield, open seven days.",
+  "say": "Massage and reflexology on the top floor at 15 Richardson Ave in Wakefield. Open seven days.",
   "photo": "lotus",
-  "parts": ["do", ["list", { "head": ["What we do"] }], "about", ["hours", { "photo": "desk" }], ["note", { "line": "Where does it hurt?" }]]
+  "parts": ["do", ["list", { "head": ["What we do"] }], "about", ["hours", { "photo": "chairs" }], ["note", { "line": "Where does it hurt?" }]]
  },
  "ok": { "80": "the Signature Combo is 80 to 90 minutes in our facts, art.mjs", "90": "the same line" },
  "book": { "what": ["Deep tissue massage", "Shiatsu", "Reflexology", "Something else"] },
+ "pages": [
+  {"id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", {"line": "Where does it hurt?"}]]},
+  {"id": "photos", "nav": "Photos", "head": ["The rooms"], "parts": [["photos", {}], ["note", {"line": "Where does it hurt?"}]]},
+  {"id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {"head": [], "photo": "chairs"}]]},
+  {"id": "book", "nav": "Book", "head": ["Pick a time"], "parts": [["book", {}], ["hours", {"head": ["Come see us"]}]]},
+  {"id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]]}
+ ],
  "first": "book",
  "second": "call",
  "do": ["prices", "which-massage", "first-visit", "photos", "gift-cards", "directions"],
  "actions": {
   "prices": { "label": "Services", "short": "Services" },
   "book": { "label": "Book a time", "short": "Book" },
+  "photos": { "label": "The rooms" },
   "which-massage": { "label": "Which massage?", "icon": "circle-help", "soon": "They say where it hurts and it picks one off your list." },
   "first-visit": { "label": "First visit", "icon": "clipboard-list", "soon": "What to wear, when to show up and what to tell us." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
@@ -79,8 +88,7 @@
   "text": [
    "A massage place on the top floor at 15 Richardson Ave in Wakefield. There’s deep tissue, shiatsu, Thai massage, Tui Na, hot bamboo and reflexology.",
    "Prenatal massage and lymphatic drainage are on the list too. Not sure what you need? Call and say where it hurts."
-  ],
-  "photo": "chairs"
+  ]
  },
  "notes": {
   "beats": [

@@ -28,7 +28,7 @@
    "do",
    ["list", { "head": ["What we do"] }],
    ["about", { "head": ["The little white clinic"] }],
-   ["photos", { "head": ["Down the driveway"], "only": ["clinic", "sign", "donkey"] }],
+   ["photos", { "head": ["Down the driveway"], "only": ["donkey", "sign"] }],
    ["hours", { "head": ["Find us"] }],
    ["note", { "line": "Something wrong? Call before you drive over.", "act": "call" }]
   ]

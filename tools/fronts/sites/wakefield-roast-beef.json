@@ -3,10 +3,7 @@
  "type": "sandwich",
  "what": "Roast beef and seafood",
  "style": "clean",
- "wants": {
-  "order": 1,
-  "moving": 1
- },
+ "wants": { "order": 1, "moving": 1},
  "name": "Wakefield Roast Beef",
  "full": "Wakefield Roast Beef & Seafood",
  "at": "650 Main St",
@@ -23,30 +20,25 @@
   "sat": ["11:00-21:00"],
   "sun": []
  },
- "colors": {
-  "main": "#17130f",
-  "second": "#ffd91c"
- },
- "logo": { "file": "mark", "plate": 1 },
- "piece": {
-  "use": "beef",
-  "hint": "Squash it"
- },
+ "colors": { "main": "#17130f", "second": "#ffd91c" },
+ "logo": { "file": "mark", "plate": 1},
+ "piece": { "use": "beef", "hint": "Squash it" },
+ "social": { "facebook": "https://www.facebook.com/p/Wakefield-Roast-Beef-Seafood-61559543113265/" },
  "home": {
   "say": "Subs, salads and rice bowls too. At 650 Main St, Monday to Saturday.",
   "parts": [
    "do",
-   ["list", { "head": ["What’s good"] }],
-   ["about", { "head": ["Call it in,", "or walk in"] }],
-   ["hours", { "head": ["Come eat"] }],
-   ["note", { "line": "Hungry?" }]
+   ["list", {"head": ["On the menu"]}],
+   ["about", {"head": ["Call it in,", "or walk in"]}],
+   ["hours", {"head": ["Come eat"]}],
+   ["note", {"line": "Hungry?"}]
   ]
  },
  "first": "order",
  "second": "call",
  "do": ["menu", "today-s-special", "doordash", "party-platters", "gift-cards", "directions"],
  "actions": {
-  "order": { "label": "Order online", "short": "Order" },
+  "order": { "label": "Order online", "short": "Order", "soon": "People pick their food here and pay on their phone. You just make it." },
   "today-s-special": { "label": "Today’s special", "icon": "tag", "soon": "What’s good today, right up front." },
   "doordash": { "label": "DoorDash", "icon": "bike", "soon": "One tap to your DoorDash page." },
   "party-platters": { "label": "Party platters", "icon": "party-popper", "soon": "They send the date and how many people. You call them back." },
@@ -54,16 +46,11 @@
  },
  "list": [
   {
-   "name": "Start here",
+   "name": "",
    "items": [
     { "name": "King Beef", "note": "Piled high. Come hungry" },
-    { "name": "Fish & Chips Special", "note": "Not in the mood for beef?" }
-   ]
-  },
-  {
-   "name": "Also on the menu",
-   "items": [
     { "name": "Roast beef" },
+    { "name": "Fish & Chips Special", "note": "Not in the mood for beef?" },
     { "name": "Seafood" },
     { "name": "Subs" },
     { "name": "Food off the grill" },
@@ -85,34 +72,12 @@
    "nav": "Menu",
    "head": ["The menu"],
    "parts": [
-    ["list", { "say": "Before placing your order, please inform your server if a person in your party has a food allergy." }],
-    ["note", { "line": "Hungry?" }]
+    ["list", {"say": "Before placing your order, please inform your server if a person in your party has a food allergy."}],
+    ["note", {"line": "Hungry?"}]
    ]
   },
-  {
-   "id": "order",
-   "nav": "Order",
-   "head": ["Order for pickup"],
-   "parts": [
-    "order"
-   ]
-  },
-  {
-   "id": "about",
-   "nav": "About",
-   "head": ["Call it in,", "or walk in"],
-   "parts": [
-    ["about", { "head": [] }]
-   ]
-  },
-  {
-   "id": "contact",
-   "nav": "Contact",
-   "head": ["Come eat"],
-   "parts": [
-    ["hours", {}]
-   ]
-  }
+  { "id": "about", "nav": "About", "head": ["Call it in,", "or walk in"], "parts": [["about", { "head": []}]]},
+  { "id": "contact", "nav": "Contact", "head": ["Come eat"], "parts": [["hours", {}]]}
  ],
  "notes": {
   "beats": [

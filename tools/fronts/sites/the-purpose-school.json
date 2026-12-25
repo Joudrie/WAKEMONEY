@@ -50,8 +50,8 @@
   "photo": "sign",
   "parts": [
    "do",
-   ["photos", { "head": ["The rooms and the yard"], "only": ["blue", "sun", "red"] }],
-   ["list", { "head": ["Five rooms, and what it costs"], "max": 12 }],
+   ["photos", { "head": ["The rooms"], "only": ["blue", "sun", "red"] }],
+   ["list", { "head": ["What it costs"], "only": ["Rates"], "more": "See the five rooms" }],
    ["about", { "head": ["A morning here"] }],
    ["facts", { "head": ["How to sign up"], "steps": 1, "items": [
     { "name": "Come see it", "say": "Call and we’ll find a morning." },

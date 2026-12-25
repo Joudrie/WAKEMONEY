@@ -22,6 +22,7 @@
  "colors": { "main": "#1b120b", "second": "#ffd21f" },
  "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": { "use": "press", "hint": "Spin the press" },
+ "social": { "facebook": "https://www.facebook.com/gregorysgraphicsboston/", "instagram": "https://www.instagram.com/gregorysgraphicsboston/" },
  "home": {
   "say": "Printed shirts, stitched hats, signs and stickers, on Water Street in Wakefield.",
   "photo": "press",

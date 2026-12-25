@@ -2,11 +2,8 @@
  "kind": "restaurant",
  "type": "diner",
  "style": "warm",
- "wants": {
-  "order": 1,
-  "moving": 1
- },
- "name": "North Ave Diner",
+ "wants": { "order": 1, "moving": 1},
+ "name": "North Ave Diner",
  "at": "247 North Ave",
  "town": "Wakefield",
  "state": "MA",
@@ -21,17 +18,20 @@
   "sat": ["6:00-15:00"],
   "sun": ["6:00-13:00"]
  },
- "colors": {
-  "main": "#7a0a14",
-  "second": "#ffdd7a"
- },
- "piece": {
-  "use": "stack",
-  "hint": "Tap to flip"
- },
+ "colors": { "main": "#7a0a14", "second": "#ffdd7a" },
+ "piece": { "use": "stack", "hint": "Tap to flip" },
+ "social": { "facebook": "https://www.facebook.com/NorthAveDiner/", "instagram": "https://www.instagram.com/north.ave.diner247/" },
  "home": {
   "say": "Breakfast all day and lunch on North Avenue in Wakefield.",
-  "photo": "front"
+  "photo": "front",
+  "parts": [
+   "do",
+   ["list", {"head": ["The menu"], "only": ["Breakfast, all day"], "more": "Lunch and the rest"}],
+   ["photos", {"head": ["Lunch, too"], "only": ["burger", "club"]}],
+   ["about", {"head": ["Take a stool"]}],
+   ["hours", {"head": ["Come eat"]}],
+   ["note", {"line": "Hungry?"}]
+  ]
  },
  "first": "order",
  "second": "call",
@@ -45,16 +45,23 @@
  },
  "list": [
   {
-   "name": "",
+   "name": "Breakfast, all day",
    "items": [
     { "name": "Buttermilk pancakes", "note": "Short stack", "price": "$8.49", "photo": "pancakes" },
     { "name": "Fruity Belgian waffle", "price": "$14.99", "photo": "waffle" },
     { "name": "Fruity French toast", "price": "$14.99", "photo": "toast" },
+    { "name": "Omelettes", "note": "Home fries and toast", "price": "$9.39+", "photo": "omelette" },
     { "name": "Steak & eggs", "note": "Home fries and toast", "price": "$18.99", "photo": "steak" },
-    { "name": "Eggs Benedict", "note": "Weekends", "price": "$14.99", "photo": "benedict" },
-    { "name": "Omelettes", "note": "Home fries and toast", "price": "from $9.39", "photo": "omelette" },
+    { "name": "Eggs Benedict", "note": "Weekends", "price": "$14.99", "photo": "benedict" }
+   ]
+  },
+  {
+   "name": "Lunch",
+   "items": [
     { "name": "Club sandwiches", "note": "With fries", "price": "$14.49", "photo": "club" },
-    { "name": "Texas cheeseburger", "note": "Bacon, cheese and BBQ sauce", "price": "$17.99", "photo": "burger" }
+    { "name": "Texas cheeseburger", "note": "Bacon, cheese and BBQ sauce", "price": "$17.99", "photo": "burger" },
+    { "name": "Lobster roll", "note": "On the specials every day" },
+    { "name": "Homemade pie", "note": "Muffins, cookies and rice pudding too" }
    ]
   }
  ],
@@ -67,14 +74,15 @@
   { "file": "benedict", "alt": "Eggs Benedict with home fries" },
   { "file": "omelette", "alt": "Omelette with home fries" },
   { "file": "club", "alt": "Club sandwich with fries" },
-  { "file": "burger", "alt": "Burger with bacon, cheese and fries" }
+  { "file": "burger", "alt": "Burger with bacon, cheese and fries" },
+  { "file": "counter", "alt": "The counter with its red stools, and tables set for breakfast" }
  ],
  "about": {
   "text": [
    "A breakfast and lunch place at 247 North Ave in Wakefield, with pancakes, omelettes and French toast on the grill from 6 in the morning.",
    "Lobster rolls are on the specials every day, and the pies, muffins and cookies are homemade."
   ],
-  "photo": "pancakes"
+  "photo": "counter"
  },
  "notes": {
   "beats": [

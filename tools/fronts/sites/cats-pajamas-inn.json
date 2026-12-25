@@ -22,13 +22,14 @@
   "use": "pajamas",
   "hint": "Say hi"
  },
+ "social": { "facebook": "https://www.facebook.com/p/The-Cats-Pajamas-Inn-100063982382974/" },
  "home": {
   "say": "Boarding for cats, and only cats, right here in Wakefield.",
   "photo": "room",
   "parts": [
    "do",
    ["list", { "head": ["What a stay costs"], "only": ["A day here"], "more": "What’s included" }],
-   ["about", { "head": ["The cat room"] }],
+   ["about", { "head": ["The cat room"], "photo": "nap" }],
    ["hours", { "head": ["When to come"] }],
    ["faq", { "head": ["Before the first stay"] }],
    ["note", { "line": "Going away?" }]
@@ -50,8 +51,8 @@
   {
    "name": "A day here",
    "items": [
-    { "name": "First cat, a day", "price": "$35" },
-    { "name": "Each extra cat, a day", "price": "$33" },
+    { "name": "One cat", "price": "$35" },
+    { "name": "Each extra cat", "price": "$33" },
     { "name": "Longer stays", "note": "Ask about the discount" }
    ]
   },
@@ -77,7 +78,7 @@
  ],
  "about": {
   "text": [
-   "No dogs, just cats. They stay in tall wooden kennels with shelves to climb on, in a room with a stove, a fish tank and a climbing tree.",
+   "The cats stay in tall wooden kennels with shelves to climb on, in a room with a stove, a fish tank and a climbing tree.",
    "Soft music plays all night, and there’s someone here around the clock. The windows look out on a yard full of birds."
   ],
   "photo": "room"
@@ -112,7 +113,7 @@
   },
   {
    "id": "book",
-   "nav": "Dates",
+   "nav": "Book",
    "head": ["Going away?"],
    "parts": [
     ["book", {}],
