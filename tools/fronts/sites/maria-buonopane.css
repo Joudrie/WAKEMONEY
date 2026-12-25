@@ -1,2 +1,0 @@
-/* “Buonopane” is a few px too wide for its frame on big screens */
-@media(min-width:900px){[data-style=classic] .hero h1{letter-spacing:-.028em}}

@@ -30,7 +30,14 @@
   "hint": "Pull the whistle"
  },
  "home": {
-  "say": "Old school barber shop at the old train depot in Wakefield, since 1989."
+  "say": "Old school barber shop at the old train depot in Wakefield, since 1989.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["About the shop"] }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Need a cut this week?" }]
+  ]
  },
  "first": "book",
  "second": "call",

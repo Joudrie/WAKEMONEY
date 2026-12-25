@@ -30,7 +30,14 @@
   "hint": "Make it flap"
  },
  "home": {
-  "say": "Manicures, pedicures and nail art on Lowell Street in Wakefield."
+  "say": "Manicures, pedicures and nail art on Lowell Street in Wakefield.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["About the shop"] }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Time for a new set?" }]
+  ]
  },
  "first": "book",
  "second": "call",

@@ -70,7 +70,7 @@
  "photos": [
   { "file": "blue", "alt": "A long blue house behind a green lawn and pink hydrangeas", "say": "Sold in Middleton" },
   { "file": "yellow", "alt": "A yellow Colonial with black shutters on a deep green lawn", "say": "Sold in Lynnfield" },
-  { "file": "dusk", "alt": "A yellow house at dusk with the windows lit and a pink sky", "say": "Under agreement in Lynnfield" },
+  { "file": "dusk", "alt": "A yellow house at dusk with the windows lit and a pink sky", "say": "Lynnfield at dusk" },
   { "file": "pool", "alt": "A back yard with a pool and an umbrella over the table", "say": "A back yard in Lynnfield" },
   { "file": "living", "alt": "A bright living room with a fireplace and a chandelier", "say": "A living room in Lynnfield" }
  ],

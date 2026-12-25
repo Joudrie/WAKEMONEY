@@ -29,7 +29,14 @@
   "hint": "Surprise them"
  },
  "home": {
-  "say": "Full service nail salon in Wakefield, on the corner of Main and Lincoln."
+  "say": "Full service nail salon in Wakefield, on the corner of Main and Lincoln.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["About the shop"] }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Time for a new set?" }]
+  ]
  },
  "first": "book",
  "second": "call",

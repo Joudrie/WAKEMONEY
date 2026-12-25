@@ -29,7 +29,14 @@
   "hint": "Tap the glass"
  },
  "home": {
-  "say": "Haircuts for men, boys and seniors on Water Street in Wakefield."
+  "say": "Haircuts for men, boys and seniors on Water Street in Wakefield.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["About the shop"] }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Need a cut this week?" }]
+  ]
  },
  "first": "book",
  "second": "call",
