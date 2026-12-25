@@ -61,7 +61,9 @@ Read `engine/SITE.md` (every field), and run `node engine/kinds.mjs <kind>`: one
 `node engine/build.mjs`, and fix what it says. Look right away: `node engine/look.mjs home`.
 
 ## 3. The moving piece
-Only when `wants.moving` is 1. Read [piece.md](piece.md). 10 minutes. With `--front` there's one already: use it.
+Only when `wants.moving` is 1. Read [piece.md](piece.md). 10 minutes. With `--front` there's one already.
+
+**Grown from a front page (`--front`)?** They said yes to THAT page. It's the first screen of the new site as it is: the same big name, the same piece at the same size, the same colors and the ride under it. Don't trade it for a style's own first screen, however pretty. The style is only for what comes after it. Whatever that page said and the site doesn't (a button, a link, "free" parking) goes into one question.
 
 ## 4. Two look-overs, then done
 **First look-over: as a customer on a phone.** `node engine/look.mjs home <page>`, then the other pages, two at a time. Look at the pictures yourself.
@@ -90,6 +92,7 @@ Fix it. Then `node engine/check.mjs`. It opens every page on a phone and a compu
 | Does it talk like them? One person says I, not we. A lawyer doesn't talk like a pizza shop. | rewrite that line |
 | Would it stop fitting if the name were swapped? | more of this owner: their words, prices, street, way of working |
 | Anything here they never said? | out, or into `ask` |
+| Anything they said to Sean and not to customers? ("people never know that", "I'm sick of…") | out |
 
 Fix the worst things, yours and the helper's, run the check once more, and stop.
 
