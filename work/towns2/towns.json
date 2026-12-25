@@ -25,5 +25,11 @@
   "park": "willow st|willow st s|willow st south|flagship dr|holt rd|clark st|orchard hill rd|commerce way|beechwood dr|osgood landing",
   "dir": "north-andover",
   "code": "NAn"
+ },
+ {
+  "n": "Dracut",
+  "busy": "lakeview ave|bridge st|broadway rd|pleasant st|merrimack ave|loon hill rd|nashua rd|mammoth rd|arlington st|chuck dr|mill st|hampson st",
+  "dir": "dracut",
+  "code": "Dra"
  }
 ]
