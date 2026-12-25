@@ -1,0 +1,8 @@
+/* plain dark lettering like the sign over their door, as wide as the board */
+.board h1{text-shadow:none}
+@media(max-width:899px){[data-style=warm] .wall .board h1{font-size:min(4rem,calc(94cqw/(var(--l)*.46)))}}
+/* their pictures are small, so they stay small: a row of prints */
+.shots.shots{display:grid;columns:auto;grid-template-columns:1fr 1fr;gap:30px 14px}.shots .shot.shot{margin:0;top:0}.shots .shot.shot img{aspect-ratio:1}
+@media(min-width:900px){.shots.shots{grid-template-columns:repeat(4,1fr);gap:34px}}
+/* no photo big enough to sit next to them: on a computer the board and the letter fill the row */
+@media(min-width:900px){.p-list .groups,.p-list .group{max-width:none;width:100%;columns:auto}.p-list .items{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}}

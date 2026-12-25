@@ -1,0 +1,316 @@
+{
+ "kind": "builder",
+ "type": "mason",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 0,
+  "beforeafter": 0
+ },
+ "name": "Boston Black Top",
+ "town": "Peabody",
+ "state": "MA",
+ "zip": "01960",
+ "area": [
+  "Peabody, the North Shore and Greater Boston"
+ ],
+ "phone": "(781) 324-1555",
+ "hours": {
+  "mon": [
+   "8:00-20:00"
+  ],
+  "tue": [
+   "8:00-20:00"
+  ],
+  "wed": [
+   "8:00-20:00"
+  ],
+  "thu": [
+   "8:00-20:00"
+  ],
+  "fri": [
+   "8:00-20:00"
+  ],
+  "sat": [
+   "8:00-20:00"
+  ],
+  "sun": [
+   "8:00-20:00"
+  ]
+ },
+ "colors": {
+  "main": "#17181a",
+  "second": "#f5ab1c"
+ },
+ "what": "Paving",
+ "motif": "plain",
+ "home": {
+  "head": [
+   "We pave,",
+   "you save"
+  ],
+  "say": "Driveways, parking lots and sealcoating on the North Shore and around Boston.",
+  "google": "Driveways, parking lots, sealcoating and snow plowing, from Peabody.",
+  "photo": "truck",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Fresh blacktop"
+     ],
+     "only": [
+      "roller",
+      "driveway",
+      "curve"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Over 30 years",
+      "of paving"
+     ],
+     "more": ""
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "How’s your driveway?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "photos",
+  "driveway-size",
+  "send-a-photo",
+  "sealcoating",
+  "parking-lots",
+  "snow"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get a price",
+   "short": "Get a price"
+  },
+  "photos": {
+   "label": "Our work",
+   "short": "Photos"
+  },
+  "driveway-size": {
+   "label": "How big is it?",
+   "icon": "ruler",
+   "soon": "They type how long and how wide, and it does the math."
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "They snap the driveway and send it."
+  },
+  "sealcoating": {
+   "label": "Sealcoating",
+   "icon": "paint-roller",
+   "soon": "A page just for sealcoating, with photos."
+  },
+  "parking-lots": {
+   "label": "Parking lots",
+   "icon": "square-parking",
+   "soon": "A page for shops and offices, with your bigger jobs."
+  },
+  "snow": {
+   "label": "Snow plowing",
+   "icon": "snowflake",
+   "soon": "They ask for a spot on your plowing list."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "New driveways"
+    },
+    {
+     "name": "Driveway repairs"
+    },
+    {
+     "name": "Parking lots"
+    },
+    {
+     "name": "Private roads"
+    },
+    {
+     "name": "Commercial paving"
+    },
+    {
+     "name": "Sealcoating"
+    },
+    {
+     "name": "Snow",
+     "note": "Plowing and removal"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "truck",
+   "alt": "The white Boston Black Top dump truck with the name on the door"
+  },
+  {
+   "file": "roller",
+   "alt": "A yellow roller pressing fresh asphalt beside a house"
+  },
+  {
+   "file": "driveway",
+   "alt": "A wide new driveway, black from edge to edge"
+  },
+  {
+   "file": "curve",
+   "alt": "Half rolled asphalt with a curved edge"
+  },
+  {
+   "file": "wide",
+   "alt": "The yellow roller on a big new driveway"
+  },
+  {
+   "file": "closeup",
+   "alt": "Fresh asphalt up close"
+  }
+ ],
+ "quote": {
+  "ask": [
+   "About how long and how wide is it?",
+   "What town are you in?",
+   "What do you want paved or fixed?"
+  ]
+ },
+ "about": {
+  "text": [
+   "Boston Black Top is locally owned, and the owner runs it. We’ve been paving for over 30 years.",
+   "New driveways and old ones, parking lots, private roads and sealcoating. When it snows, we plow."
+  ],
+  "photo": "wide"
+ },
+ "pages": [
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Our work"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "How’s your driveway?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "How’s your driveway?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Get a price",
+   "head": [
+    "Tell us about the job"
+   ],
+   "say": "A few words is plenty.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Over 30 years",
+    "of paving"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "How’s your driveway?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "When to call"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "How’s your driveway?"
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Driveways: New ones, and repairs to old ones.",
+   "Parking lots: Private roads too.",
+   "Sealcoating: And plowing when it snows."
+  ],
+  "src": ""
+ }
+}

@@ -1,56 +1,162 @@
 {
  "kind": "electrician",
  "style": "warm",
- "wants": { "quote": 1, "moving": 0 },
+ "wants": {
+  "quote": 1,
+  "moving": 0
+ },
  "name": "John Novello Electrician",
  "town": "Woburn",
  "state": "MA",
- "area": ["Woburn and the towns around it"],
+ "area": [
+  "Woburn and the towns around it"
+ ],
  "phone": "(978) 283-7348",
  "email": "info@johnnovelloelectrician.com",
- "license": ["Electrician license 12791"],
- "colors": { "main": "#172756", "second": "#b4232c" },
- "logo": { "file": "logo", "plate": 0, "big": "card" },
+ "license": [
+  "Electrician license 12791"
+ ],
+ "colors": {
+  "main": "#172756",
+  "second": "#b4232c"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 0,
+  "big": "card"
+ },
  "home": {
-  "head": ["Your house,", "treated like his own"],
-  "say": "Outlets, panels, lights and heat for homes and offices in Woburn and the towns around it. Estimates are free.",
+  "head": [
+   "Your house,",
+   "treated like my own"
+  ],
+  "say": "Outlets, panels, lights and heat for homes and offices in Woburn and the towns around it. Emergency calls too. Estimates are free.",
   "photo": "shelves",
   "parts": [
    "do",
-   ["list", { "head": ["What John does"], "max": 8 }],
-   ["about", { "head": ["From old fuses", "to a new panel"], "max": 1, "more": "More from John" }],
-   ["note", { "line": "Something not working? Call", "act": "call" }]
+   [
+    "list",
+    {
+     "head": [
+      "What John does"
+     ],
+     "max": 8
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "John does",
+      "the work"
+     ],
+     "max": 1,
+     "more": "More from John"
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Something not working? Call",
+     "act": "call"
+    }
+   ]
   ]
  },
  "first": "call",
  "second": "quote",
- "do": ["send-a-photo", "old-fuse-box", "book-a-visit", "adding-a-room", "outdoor-lights", "for-offices"],
+ "do": [
+  "send-a-photo",
+  "old-fuse-box",
+  "book-a-visit",
+  "adding-a-room",
+  "outdoor-lights",
+  "for-offices"
+ ],
  "actions": {
-  "call": { "label": "Call John", "short": "Call" },
-  "quote": { "label": "Free estimate", "short": "Estimate" },
-  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the panel or the outlet, so you know before you drive over." },
-  "old-fuse-box": { "label": "Still on fuses?", "icon": "plug-zap", "soon": "A page about changing an old fuse box for a new panel." },
-  "book-a-visit": { "label": "Pick a day", "icon": "calendar-days", "soon": "They pick a day for you to come take a look." },
-  "adding-a-room": { "label": "Adding a room", "icon": "hammer", "soon": "What to think about before the walls close up, for additions and remodels." },
-  "outdoor-lights": { "label": "Outdoor lights", "icon": "lamp", "soon": "Photos of your outdoor jobs, taken after dark." },
-  "for-offices": { "label": "For offices", "icon": "store", "soon": "Lights, wiring and data lines, on a page just for them." }
+  "call": {
+   "label": "Call John",
+   "short": "Call"
+  },
+  "quote": {
+   "label": "Free estimate",
+   "short": "Estimate"
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "They snap the panel or the outlet, so you know before you drive over."
+  },
+  "old-fuse-box": {
+   "label": "Still on fuses?",
+   "icon": "plug-zap",
+   "soon": "A page about changing an old fuse box for a new panel."
+  },
+  "book-a-visit": {
+   "label": "Pick a day",
+   "icon": "calendar-days",
+   "soon": "They pick a day for you to come take a look."
+  },
+  "adding-a-room": {
+   "label": "Adding a room",
+   "icon": "hammer",
+   "soon": "What to think about before the walls close up, for additions and remodels."
+  },
+  "outdoor-lights": {
+   "label": "Outdoor lights",
+   "icon": "lamp",
+   "soon": "Photos of your outdoor jobs, taken after dark."
+  },
+  "for-offices": {
+   "label": "For offices",
+   "icon": "store",
+   "soon": "Lights, wiring and data lines, on a page just for them."
+  }
  },
  "list": [
-  { "name": "", "items": [
-   { "name": "Switches, outlets and fixtures" },
-   { "name": "Panel upgrades and new wiring" },
-   { "name": "Additions and remodels" },
-   { "name": "Kitchens and baths", "note": "Recessed and under cabinet lighting too" },
-   { "name": "Outdoor lighting" },
-   { "name": "Baseboard and wall heaters" },
-   { "name": "Boiler and furnace wiring" },
-   { "name": "Smoke detectors" },
-   { "name": "Data, phone and cable lines" }
-  ] }
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Switches, outlets and fixtures"
+    },
+    {
+     "name": "Panel upgrades and new wiring"
+    },
+    {
+     "name": "Additions and remodels"
+    },
+    {
+     "name": "Kitchens and baths",
+     "note": "Recessed and under cabinet lighting too"
+    },
+    {
+     "name": "Outdoor lighting"
+    },
+    {
+     "name": "Baseboard and wall heaters"
+    },
+    {
+     "name": "Boiler and furnace wiring"
+    },
+    {
+     "name": "Smoke detectors"
+    },
+    {
+     "name": "Data, phone and cable lines"
+    }
+   ]
+  }
  ],
  "photos": [
-  { "file": "shelves", "alt": "Glass display shelves with lights built into the wood" },
-  { "file": "panels", "alt": "Old fuse boxes and two meters on a basement wall" }
+  {
+   "file": "shelves",
+   "alt": "Glass display shelves with lights built into the wood"
+  },
+  {
+   "file": "panels",
+   "alt": "Old fuse boxes and two meters on a basement wall"
+  }
  ],
  "about": {
   "text": [
@@ -60,15 +166,85 @@
   "photo": "panels"
  },
  "quote": {
-  "ask": ["What needs power, or what stopped working?", "What town are you in?", "How soon do you need it?"],
+  "ask": [
+   "What needs power, or what stopped working?",
+   "What town are you in?",
+   "How soon do you need it?"
+  ],
   "label": "Ask for an estimate",
   "photos": 0
  },
  "pages": [
-  { "id": "services", "nav": "Services", "head": ["What John does"], "parts": [["list", {}], ["note", { "line": "Something not working? Call", "act": "call" }]] },
-  { "id": "quote", "nav": "Estimate", "head": ["What needs power?"], "say": "Estimates are free. Say what you need and John will get back to you.", "parts": [["quote", {}]] },
-  { "id": "about", "nav": "About", "head": ["From old fuses", "to a new panel"], "parts": [["about", {}], ["note", { "line": "Something not working? Call", "act": "call" }]] },
-  { "id": "contact", "nav": "Contact", "head": ["Call John"], "say": "Call or email to set up a time.", "parts": [["find", {}]] }
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What John does"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something not working? Call",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "What needs power?"
+   ],
+   "say": "Estimates are free. Say what you need and John will get back to you.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "About John"
+   ],
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something not working? Call",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Call John"
+   ],
+   "say": "Call or email to set up a time. Emergency calls too.",
+   "parts": [
+    [
+     "find",
+     {}
+    ]
+   ]
+  }
  ],
- "notes": { "src": "The logo is redrawn from your own, and the photos came from your listing, just to show you how it could look." }
+ "notes": {
+  "src": "The logo is redrawn from your own, and the photos came from your listing, just to show you how it could look."
+ }
 }

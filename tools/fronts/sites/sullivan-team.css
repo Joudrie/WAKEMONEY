@@ -1,0 +1,3 @@
+/* six short lines: centered like the heading above them */
+.p-list .item{display:block;text-align:center}.p-list .i-name{font-size:1.2rem}
+.p-list .i-dots,.p-list .i-prices{display:none}.p-list .i-name,.p-list .i-note{display:block;margin:0 auto;padding:0;text-align:center}

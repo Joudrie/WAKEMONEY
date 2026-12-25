@@ -1,0 +1,2 @@
+/* six small photos: on a computer three by two, so none is blown up and there's no hole */
+@media(min-width:900px){.page .shots.shots{grid-column:1/-1;display:grid;grid:none/repeat(3,1fr);height:auto}.page .shots .shot.shot{grid-area:auto;height:auto}.page .shots .shot button{display:block;width:100%;height:auto;aspect-ratio:1.15}.page .shots .shot img{width:100%;height:100%;object-fit:cover}}

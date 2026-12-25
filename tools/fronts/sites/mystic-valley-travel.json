@@ -1,0 +1,269 @@
+{
+ "kind": "shop",
+ "style": "warm",
+ "wants": {
+  "gallery": 1,
+  "moving": 0,
+  "quote": 1
+ },
+ "name": "Mystic Valley Travel",
+ "at": "15 Salem Street",
+ "town": "Medford",
+ "state": "MA",
+ "zip": "02155",
+ "phone": "(781) 396-0710",
+ "what": "Travel agency",
+ "colors": {
+  "main": "#8f1d1d",
+  "second": "#f6b93b"
+ },
+ "fonts": [
+  "Cinzel",
+  "Figtree"
+ ],
+ "home": {
+  "head": [
+   "Qui si parla",
+   "italiano"
+  ],
+  "say": "Tours to Italy and the Caribbean, destination weddings and honeymoons, planned on Salem Street in Medford.",
+  "photo": "window",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "Where to?"
+     ],
+     "max": 0
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Wish you were here"
+     ],
+     "only": [
+      "fruit",
+      "castle",
+      "market",
+      "towers"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "On Salem Street"
+     ],
+     "tone": "main"
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come in and talk it over"
+     ],
+     "say": "Call first for today’s hours."
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Ready to pack?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "services",
+  "weddings",
+  "wedding-registry",
+  "photos",
+  "thank-you-notes",
+  "directions"
+ ],
+ "actions": {
+  "services": {
+   "label": "Where to?",
+   "short": "Trips",
+   "icon": "map-pin"
+  },
+  "weddings": {
+   "label": "Weddings",
+   "icon": "heart",
+   "soon": "How a wedding far from home works, start to finish."
+  },
+  "wedding-registry": {
+   "label": "Wedding registry",
+   "icon": "gift",
+   "soon": "Wedding guests chip in for the honeymoon here."
+  },
+  "thank-you-notes": {
+   "label": "Thank-you notes",
+   "icon": "message-circle",
+   "soon": "The notes your travelers send you, on your own page."
+  },
+  "quote": {
+   "label": "Plan a trip",
+   "short": "Plan a trip",
+   "icon": "map"
+  },
+  "photos": {
+   "label": "Italy photos",
+   "short": "Photos"
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Italy",
+     "note": "Escorted tours and vacations"
+    },
+    {
+     "name": "The Caribbean",
+     "note": "Escorted tours and vacations"
+    },
+    {
+     "name": "Destination weddings",
+     "note": "You pick the place, we plan the trip"
+    },
+    {
+     "name": "Honeymoon registry",
+     "note": "Your guests can chip in for the trip"
+    },
+    {
+     "name": "Anywhere else",
+     "note": "Tell us where, we do full travel planning"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "fruit",
+   "alt": "A fruit stand with the prices in euros",
+   "say": "Fruit by the kilo"
+  },
+  {
+   "file": "castle",
+   "alt": "A brick castle tower behind a garden",
+   "say": "A castle garden"
+  },
+  {
+   "file": "market",
+   "alt": "Crates of fruit inside a small food shop",
+   "say": "A little food shop"
+  },
+  {
+   "file": "towers",
+   "alt": "An old stone tower over the rooftops of Florence",
+   "say": "Florence"
+  }
+ ],
+ "about": {
+  "text": [
+   "We speak Italian here. For more than 30 years we’ve planned tours and vacations to Italy, the Caribbean and the rest of the world.",
+   "We’re at 15 Salem Street in Medford. Come in or call, and we’ll plan it together. We take all major credit cards."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Trips",
+   "head": [
+    "Where to?"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Ready to pack?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Wish you were here"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "head": ""
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Ready to pack?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Plan a trip",
+   "head": [
+    "Where would you like to go?"
+   ],
+   "say": "Tell us a little and we’ll call you back with ideas.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come in and talk it over"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ],
+   "say": "Call first for today’s hours."
+  }
+ ],
+ "ok": {
+  "30": "“For more than 30 years”, on their own website"
+ },
+ "notes": {
+  "beats": [
+   "Italy: Escorted tours and vacations.",
+   "The Caribbean: Escorted tours and vacations.",
+   "Weddings: And a registry for the honeymoon."
+  ],
+  "src": "The photos and the luggage labels came from your website."
+ },
+ "quote": {
+  "type": "ask",
+  "ask": [
+   "Where to?",
+   "When, more or less?",
+   "How many of you?"
+  ],
+  "words": "Plan a trip",
+  "message": "Anything else?"
+ }
+}

@@ -1,0 +1,4 @@
+/* the strips are the road itself: black, with the broken line down the middle */
+.band{background:#111 repeating-linear-gradient(90deg,#fff 0 34px,#0000 34px 62px) center/auto 5px repeat-x!important}
+/* black and white like the sign, red stays for the buttons and strips */
+:root{--sign:#fff;--sign2:#fff}

@@ -1,0 +1,6 @@
+/* their photos are small: on a computer none is shown bigger than it can take */
+@media(min-width:900px){.home .m-big .m-pic{left:auto;width:min(100%,600px)}.small:not(.flat) .m-pic{left:auto;width:min(100%,620px)}.group .g-pics{max-width:520px}.group:nth-child(even)>.g-pics{justify-self:end;width:100%}
+.shots{grid:none/repeat(3,1fr);height:auto}.shots .shot{grid-area:auto}.shot button{height:auto;aspect-ratio:1}.shots.n1{grid:none/minmax(0,900px)}.n1 .shot button{aspect-ratio:1.5}
+.page .v-find .btn{width:max-content}.page .visit{min-height:0;grid-template-rows:auto}.page .visit>.v-pic{display:none}.page .visit>.v-find{grid-area:1/1/2/-1}}
+@media(max-width:899px){.page .top .brand .logo{max-height:44px;width:auto}}
+@media(max-width:899px){.home .shots.n1{display:block;height:auto}.home .shots.n1 .shot{width:100%}.home .shots.n1 .shot button{display:block;width:100%;height:auto;aspect-ratio:1.5}}

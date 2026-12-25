@@ -1,0 +1,357 @@
+{
+ "kind": "barber",
+ "style": "bold",
+ "wants": {
+  "book": 1,
+  "gallery": 1,
+  "moving": 1
+ },
+ "name": "Route 38 Barbershop",
+ "at": "900 Main St",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "phone": "(781) 281-0268",
+ "social": {
+  "instagram": "https://www.instagram.com/route38barbershop/",
+  "facebook": "https://www.facebook.com/121008437666100"
+ },
+ "hours": {
+  "mon": [
+   "10:00-19:00"
+  ],
+  "tue": [
+   "10:00-19:00"
+  ],
+  "wed": [
+   "10:00-19:00"
+  ],
+  "thu": [
+   "10:00-19:00"
+  ],
+  "fri": [
+   "10:00-20:00"
+  ],
+  "sat": [
+   "9:00-18:00"
+  ]
+ },
+ "colors": {
+  "main": "#111111",
+  "second": "#d0222e"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 1
+ },
+ "piece": {
+  "use": "pole",
+  "hint": "Spin it"
+ },
+ "home": {
+  "head": [
+   "Pull over for a haircut"
+  ],
+  "say": "Cuts, beards and line ups on Main Street in Woburn. Walk-ins welcome.",
+  "photo": "shop",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What it costs"
+     ],
+     "only": [
+      "Haircuts",
+      "Kids and seniors",
+      "Beards and line ups"
+     ],
+     "max": 9
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Fresh cuts"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Look for the sign"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come by"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Need a cut this week?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "prices",
+  "pick-your-barber",
+  "wait-time",
+  "photos",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "book": {
+   "label": "Book a cut",
+   "short": "Book"
+  },
+  "photos": {
+   "label": "Haircuts"
+  },
+  "pick-your-barber": {
+   "label": "Pick your barber",
+   "icon": "users",
+   "soon": "A photo of each barber and the days they’re in."
+  },
+  "wait-time": {
+   "label": "Wait time",
+   "icon": "hourglass",
+   "soon": "How long the wait is right now."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "url": "https://booksy.com/en-us/1018005_route-38-barbershop_barber-shop_22319_woburn"
+  }
+ },
+ "list": [
+  {
+   "name": "Haircuts",
+   "items": [
+    {
+     "name": "Haircut",
+     "note": "35 minutes",
+     "price": "$40"
+    },
+    {
+     "name": "Haircut and beard",
+     "note": "50 minutes",
+     "price": "$55"
+    },
+    {
+     "name": "Route 38 Special",
+     "note": "55 minutes. Haircut, beard, hot towel, and a wash with Paul Mitchell Tea Tree shampoo and conditioner",
+     "price": "$60"
+    }
+   ]
+  },
+  {
+   "name": "Kids and seniors",
+   "items": [
+    {
+     "name": "Kids cut",
+     "note": "10 and under, 30 minutes",
+     "price": "$35"
+    },
+    {
+     "name": "Seniors haircut",
+     "note": "65 and up, 25 minutes",
+     "price": "$30"
+    },
+    {
+     "name": "Senior haircut with beard",
+     "note": "35 minutes",
+     "price": "$40"
+    }
+   ]
+  },
+  {
+   "name": "Beards and line ups",
+   "items": [
+    {
+     "name": "Beard only",
+     "note": "20 minutes, straight edge razor",
+     "price": "$25"
+    },
+    {
+     "name": "Line up",
+     "note": "20 minutes",
+     "price": "$25"
+    },
+    {
+     "name": "Line up and beard",
+     "note": "25 minutes",
+     "price": "$30"
+    }
+   ]
+  },
+  {
+   "name": "With our apprentice",
+   "note": "Our newest barber, with a master barber watching closely.",
+   "items": [
+    {
+     "name": "Apprentice cut",
+     "note": "35 minutes",
+     "price": "$30"
+    },
+    {
+     "name": "Apprentice cut with beard",
+     "note": "50 minutes",
+     "price": "$40"
+    }
+   ]
+  },
+  {
+   "name": "Add to any cut",
+   "items": [
+    {
+     "name": "Hot towel",
+     "note": "5 minutes",
+     "price": "$5"
+    },
+    {
+     "name": "Shampoo and condition",
+     "note": "5 minutes",
+     "price": "$5"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "twists",
+   "alt": "Short twists with a fade, from behind"
+  },
+  {
+   "file": "side",
+   "alt": "A short cut, tapered at the back"
+  },
+  {
+   "file": "beard",
+   "alt": "A beard with a clean line along the cheek"
+  },
+  {
+   "file": "waves",
+   "alt": "Waves, from behind"
+  },
+  {
+   "file": "swept",
+   "alt": "Longer hair combed back"
+  },
+  {
+   "file": "fade",
+   "alt": "A short cut with a fade, from behind"
+  }
+ ],
+ "book": {
+  "with": "Booksy",
+  "url": "https://booksy.com/en-us/1018005_route-38-barbershop_barber-shop_22319_woburn"
+ },
+ "about": {
+  "text": [
+   "We’re in the brick building at 900 Main St, with the big 38 over the door and a barber pole on each side.",
+   "Walk in, or pick your barber and your time on Booksy."
+  ],
+  "photo": "window"
+ },
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "What it costs"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Need a cut this week?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Fresh cuts"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "head": ""
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Need a cut this week?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Look for the sign"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Pull over for a haircut"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come by"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "ok": {
+  "50": "minutes, from their Booksy price list",
+  "65": "the age for a seniors haircut, from their Booksy price list"
+ },
+ "notes": {
+  "beats": [
+   "Haircut: Forty dollars, 35 minutes.",
+   "Route 38 Special: Haircut, beard, hot towel and a wash for $60.",
+   "Walk-ins welcome: Or pick your time on Booksy."
+  ],
+  "src": "The logo, photos and prices came from your Booksy page, just to show you how it could look."
+ }
+}

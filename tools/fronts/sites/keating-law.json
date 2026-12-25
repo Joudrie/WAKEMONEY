@@ -1,8 +1,11 @@
 {
  "kind": "lawyer",
  "style": "classic",
- "what": "Law office",
- "wants": { "ask-for-a-meeting": 1, "moving": 1 },
+ "what": "Real estate, wills and probate",
+ "wants": {
+  "moving": 1,
+  "quote": 1
+ },
  "name": "Keating Law Office",
  "at": "159 Haven St",
  "town": "Reading",
@@ -10,58 +13,203 @@
  "zip": "01867",
  "phone": "(781) 942-3663",
  "email": "william@keatinglawoffice.com",
- "social": { "facebook": "https://www.facebook.com/keatinglawoffice/" },
- "colors": { "main": "#3a4657", "second": "#e0995a" },
- "logo": { "file": "logo", "plate": 1 },
+ "social": {
+  "facebook": "https://www.facebook.com/keatinglawoffice/"
+ },
+ "colors": {
+  "main": "#3a4657",
+  "second": "#e0995a"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 1
+ },
  "piece": {
   "use": "house",
   "what": "A small white house with a front door that opens",
   "hint": "Open the door",
   "on": 0,
-  "bg": ["#dfe5ec", "#f3e2d0", "#dfe5ec", "#f3e2d0"],
+  "bg": [
+   "#dfe5ec",
+   "#f3e2d0",
+   "#dfe5ec",
+   "#f3e2d0"
+  ],
   "ink": "#3a4657",
-  "opt": { "built": 1, "open": 1, "keys": 3, "shutters": "#3a4657", "colors": { "wall": "#f6f4ee", "wing": "#e6eaee", "roof": "#3a4657", "door": "#cd7f32", "green": "#5c8a5a" } }
+  "opt": {
+   "built": 1,
+   "open": 1,
+   "keys": 3,
+   "shutters": "#3a4657",
+   "colors": {
+    "wall": "#f6f4ee",
+    "wing": "#e6eaee",
+    "roof": "#3a4657",
+    "door": "#cd7f32",
+    "green": "#5c8a5a"
+   }
+  }
  },
  "home": {
-  "head": ["Buying a home,", "making a will"],
-  "say": "A family-owned law office in Reading. Call or email to set up a time to talk.",
+  "head": [
+   "Buying a home?",
+   "Making a will?"
+  ],
+  "say": "A family-owned law office in Reading, for real estate, wills, probate and personal injury. Call or email to set up a time to talk.",
   "parts": [
    "do",
-   ["list", { "head": ["What we handle"], "index": 0 }],
-   ["about", { "head": ["About the office"], "max": 1 }],
-   ["find", { "head": ["Come see us", "by appointment"] }],
-   ["note", { "line": "Not sure where to start? Call and ask", "act": "call" }]
+   [
+    "list",
+    {
+     "head": [
+      "What we handle"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "About the office"
+     ]
+    }
+   ],
+   [
+    "find",
+    {
+     "head": [
+      "Come see us",
+      "by appointment"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Not sure where to start? Call and ask",
+     "act": "call"
+    }
+   ]
   ]
  },
- "first": "ask-for-a-meeting",
+ "first": "quote",
  "second": "call",
- "do": ["buying-a-home", "need-a-will", "after-a-death", "been-hurt", "send-papers", "directions"],
+ "do": [
+  "buying-a-home",
+  "need-a-will",
+  "after-a-death",
+  "been-hurt",
+  "what-to-bring",
+  "directions"
+ ],
  "actions": {
-  "ask-for-a-meeting": { "label": "Ask for a meeting", "short": "Meet", "icon": "calendar-days", "soon": "They say what it’s about and which days work. You call back." },
-  "buying-a-home": { "label": "Buying a home?", "icon": "house", "soon": "Who does what between the offer and the keys, step by step." },
-  "need-a-will": { "label": "Need a will?", "icon": "scroll-text", "soon": "The easy questions, answered at home before you meet." },
-  "after-a-death": { "label": "After a death", "icon": "heart-handshake", "soon": "What probate is, in plain words, and which papers to bring." },
-  "been-hurt": { "label": "Been hurt?", "icon": "message-circle", "soon": "A short private form: what happened, when and where." },
-  "send-papers": { "label": "Send papers", "icon": "upload", "soon": "An offer, a deed or a letter, or a photo of it, before they come in." }
+  "buying-a-home": {
+   "label": "Buying a home?",
+   "icon": "house",
+   "soon": "Who does what between the offer and the keys, step by step."
+  },
+  "need-a-will": {
+   "label": "Need a will?",
+   "icon": "scroll-text",
+   "soon": "The easy questions, answered at home before you meet."
+  },
+  "after-a-death": {
+   "label": "After a death",
+   "icon": "heart-handshake",
+   "soon": "What probate is, in plain words, and which papers to bring."
+  },
+  "been-hurt": {
+   "label": "Been hurt?",
+   "icon": "message-circle",
+   "soon": "A name, a number and a good time to call. Nothing private."
+  },
+  "quote": {
+   "label": "Ask for a meeting",
+   "short": "Meeting",
+   "icon": "calendar-days"
+  },
+  "what-to-bring": {
+   "label": "What to bring",
+   "icon": "file-text",
+   "soon": "A short list of papers for each kind of meeting."
+  }
  },
  "list": [
-  { "name": "", "items": [
-   { "name": "Residential real estate" },
-   { "name": "Estate planning" },
-   { "name": "Probate" },
-   { "name": "Personal injury" }
-  ] }
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Residential real estate",
+     "note": "Buying or selling a home"
+    },
+    {
+     "name": "Estate planning",
+     "note": "Wills and planning ahead"
+    },
+    {
+     "name": "Probate",
+     "note": "After somebody dies"
+    },
+    {
+     "name": "Personal injury",
+     "note": "After you’ve been hurt"
+    }
+   ]
+  }
  ],
  "about": {
   "text": [
-   "Keating Law Office is a family-owned law firm in Reading. The work is residential real estate, estate planning, probate and personal injury.",
-   "The office is on Haven Street. Call or email first, and we’ll set up a time."
+   "Keating Law Office is a family-owned law firm on Haven Street in Reading.",
+   "Call or email first, and we’ll set up a time. You don’t need to know the legal words before you call."
   ]
  },
  "pages": [
-  { "id": "services", "nav": "Services", "head": ["What we handle"], "parts": [["list", {}], ["note", { "line": "Not sure where to start? Call and ask", "act": "call" }]] },
-  { "id": "about", "nav": "About", "head": ["About the office"], "parts": [["about", {}]] },
-  { "id": "contact", "nav": "Contact", "head": ["The office"], "say": "Monday to Friday, by appointment. Please don’t send private details until we’ve talked. Writing to us doesn’t make us your lawyer.", "parts": [["find", {}]] }
+  {
+   "id": "quote",
+   "nav": "Meeting",
+   "head": [
+    "Ask for a meeting"
+   ],
+   "say": "Just the basics, please. Keep the private details for when we talk.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "The office"
+   ],
+   "say": "Monday to Friday, by appointment. Please don’t send private details until we’ve talked. Writing to us doesn’t make us your lawyer.",
+   "parts": [
+    [
+     "find",
+     {}
+    ]
+   ]
+  }
  ],
- "notes": { "src": "The logo is redrawn from your own, and the list of what you handle came from your website, just to show you how it could look." }
+ "notes": {
+  "src": "The logo is redrawn from your own, and the list of what you handle came from your website, just to show you how it could look."
+ },
+ "quote": {
+  "type": "ask",
+  "what": [
+   "Real estate",
+   "A will",
+   "Probate",
+   "An injury"
+  ],
+  "whatAsk": "What is it about?",
+  "message": 0,
+  "ask": [
+   "Which days work for you?"
+  ],
+  "words": "Ask for a meeting"
+ }
 }

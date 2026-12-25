@@ -1,0 +1,353 @@
+{
+ "kind": "builder",
+ "type": "mason",
+ "style": "photo",
+ "wants": {
+  "quote": 1,
+  "moving": 0,
+  "beforeafter": 0
+ },
+ "name": "Boston Chimney & Tower",
+ "full": "Boston Chimney & Tower Co., LLC",
+ "at": "24 Rear Caller St",
+ "town": "Peabody",
+ "state": "MA",
+ "zip": "01960",
+ "area": [
+  "Massachusetts",
+  "Connecticut",
+  "Maine",
+  "New Hampshire",
+  "New Jersey",
+  "New York",
+  "Pennsylvania",
+  "Rhode Island",
+  "Vermont"
+ ],
+ "phone": "(978) 531-6006",
+ "colors": {
+  "main": "#1f4e95",
+  "second": "#d10000"
+ },
+ "what": "Industrial chimneys",
+ "motif": "plain",
+ "logo": {
+  "file": "logo",
+  "big": "card",
+  "plate": 0
+ },
+ "home": {
+  "head": [
+   "Brick and steel,",
+   "up high"
+  ],
+  "say": "We build, reline, repair and take down big chimneys and steel stacks. Since 1937.",
+  "google": "Industrial and commercial chimneys and stacks, from Peabody. Since 1937.",
+  "photo": "tall",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "max": 99
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "On the job"
+     ],
+     "only": [
+      "brick"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Since 1937"
+     ],
+     "more": ""
+    }
+   ],
+   [
+    "area",
+    {
+     "head": [
+      "Nine states"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got a stack to fix?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "photos",
+  "send-drawings",
+  "inspections",
+  "past-jobs",
+  "lights",
+  "area"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Tell us about the job",
+   "short": "Tell us the job"
+  },
+  "photos": {
+   "label": "Photos",
+   "short": "Photos"
+  },
+  "area": {
+   "label": "Where we work"
+  },
+  "send-drawings": {
+   "label": "Send drawings",
+   "icon": "file-text",
+   "soon": "They send you the plans and the site address."
+  },
+  "inspections": {
+   "label": "Inspections",
+   "icon": "search",
+   "soon": "They pick the stack and the week for you to look at it."
+  },
+  "past-jobs": {
+   "label": "Past jobs",
+   "icon": "briefcase",
+   "soon": "Lowell, Salem, Durham and Worcester, each with its story."
+  },
+  "lights": {
+   "label": "Lights & lightning",
+   "icon": "zap",
+   "soon": "A page for obstruction lights and lightning protection."
+  }
+ },
+ "list": [
+  {
+   "name": "Chimneys",
+   "photo": "brick",
+   "items": [
+    {
+     "name": "Chimney repairs"
+    },
+    {
+     "name": "Relining",
+     "note": "Steel and gunite"
+    },
+    {
+     "name": "New chimneys"
+    },
+    {
+     "name": "Historical restoration"
+    },
+    {
+     "name": "Inspections"
+    },
+    {
+     "name": "Demolition"
+    }
+   ]
+  },
+  {
+   "name": "Stacks",
+   "photo": "steel",
+   "items": [
+    {
+     "name": "Smoke stacks"
+    },
+    {
+     "name": "FRP stacks"
+    },
+    {
+     "name": "Generator exhaust stacks"
+    },
+    {
+     "name": "Temporary stacks"
+    },
+    {
+     "name": "Sampling ports"
+    }
+   ]
+  },
+  {
+   "name": "Up top",
+   "photo": "lift",
+   "items": [
+    {
+     "name": "Lightning protection"
+    },
+    {
+     "name": "Obstruction lighting"
+    },
+    {
+     "name": "Platforms and access ladders"
+    },
+    {
+     "name": "Safety climbing systems"
+    },
+    {
+     "name": "Cellular sites"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "tall",
+   "alt": "A tall brick chimney with a steel pipe running up its side",
+   "focus": "50% 0%"
+  },
+  {
+   "file": "plant",
+   "alt": "A plant with a tall steel stack and two red company trucks in front"
+  },
+  {
+   "file": "brick",
+   "alt": "Two masons building a round brick chimney, seen from above"
+  },
+  {
+   "file": "ring",
+   "alt": "A crew on a ring platform at the top of a brick chimney",
+   "focus": "50% 30%"
+  },
+  {
+   "file": "lift",
+   "alt": "A crane lifting a section of steel stack with its platform"
+  },
+  {
+   "file": "steel",
+   "alt": "The end of a big steel stack inside a roof frame"
+  }
+ ],
+ "quote": {
+  "ask": [
+   "Brick or steel, and about how tall?",
+   "Where is it?",
+   "What needs to be done?"
+  ]
+ },
+ "about": {
+  "text": [
+   "We’ve worked on chimneys since 1937. Industrial and commercial, new work and alterations, public and private.",
+   "We design them, install them, inspect them, repair them and take them down. Our shop is on Caller Street in Peabody."
+  ]
+ },
+ "pages": [
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "On the job"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Got a stack to fix?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got a stack to fix?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": 0,
+   "head": [
+    "Tell us about the job"
+   ],
+   "say": "A few words is plenty.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Since 1937"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Got a stack to fix?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Where we are"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ],
+    [
+     "area",
+     {
+      "head": [
+       "Where we work"
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Brick: Repaired, relined or restored.",
+   "Steel: Stacks set in place by crane.",
+   "Up top: Lightning protection, lights and ladders."
+  ],
+  "src": "The logo is redrawn from your own."
+ }
+}

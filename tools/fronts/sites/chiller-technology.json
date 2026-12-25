@@ -3,7 +3,10 @@
  "type": "heating",
  "style": "bold",
  "what": "Commercial HVAC and refrigeration",
- "wants": { "quote": 1, "moving": 1 },
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
  "name": "Chiller Technology",
  "at": "22 Sixth Road",
  "town": "Woburn",
@@ -11,80 +14,250 @@
  "zip": "01801",
  "phone": "(781) 491-0910",
  "hoursNote": "Emergency service 24 hours a day, 365 days a year.",
- "colors": { "main": "#14306b", "second": "#92d400" },
+ "colors": {
+  "main": "#14306b",
+  "second": "#92d400"
+ },
  "motif": "plain",
- "logo": { "file": "logo", "plate": 0, "light": 1 },
+ "logo": {
+  "file": "logo",
+  "plate": 0,
+  "light": 1
+ },
  "piece": {
   "use": "dial",
   "what": "A round thermostat that brings the temperature down",
   "hint": "Turn it",
-  "bg": ["#92d400", "#cfe6ff", "#92d400", "#cfe6ff"],
+  "bg": [
+   "#92d400",
+   "#cfe6ff",
+   "#92d400",
+   "#cfe6ff"
+  ],
   "ink": "#111111"
  },
  "home": {
-  "head": ["Cooling down?", "Call us."],
-  "say": "Emergency service for chillers, HVAC and refrigeration, any hour of any day.",
+  "head": [
+   "Chiller down?",
+   "Call us."
+  ],
+  "say": "Emergency service for commercial chillers, HVAC and refrigeration, any hour of any day. Based in Woburn.",
   "photo": "york",
   "parts": [
    "do",
-   ["list", { "head": ["What we service"], "index": 1 }],
-   ["facts", { "head": ["When you", "call us"], "items": [
-    { "name": "Someone calls back", "say": "Your contact at our local office returns your call right away." },
-    { "name": "We check in and out", "say": "Our technicians see your facilities people when they get there and before they leave." },
-    { "name": "You get it in writing", "say": "What was wrong and how it got fixed, explained in person and in a service report." }
-   ] }],
-   ["photos", { "head": ["In the", "machine room"], "only": ["weld", "pumps", "pipes"] }],
-   ["about", { "head": ["We take them", "apart"], "max": 1 }],
-   ["note", { "line": "Cooling down? Call" }]
+   [
+    "list",
+    {
+     "head": [
+      "What we service"
+     ],
+     "index": 1
+    }
+   ],
+   [
+    "facts",
+    {
+     "head": [
+      "When you",
+      "call us"
+     ],
+     "items": [
+      {
+       "name": "Someone calls back",
+       "say": "Your contact at our local office returns your call right away."
+      },
+      {
+       "name": "We check in and out",
+       "say": "Our technicians see your facilities people when they get there and before they leave."
+      },
+      {
+       "name": "You get it in writing",
+       "say": "What was wrong and how it got fixed, explained in person and in a service report."
+      }
+     ]
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "In the",
+      "machine room"
+     ],
+     "only": [
+      "weld",
+      "pumps",
+      "pipes"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "We take them",
+      "apart"
+     ],
+     "max": 1
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Chiller down? Call"
+    }
+   ]
   ]
  },
  "first": "call",
  "second": "quote",
- "do": ["services", "maintenance-plan", "send-a-photo", "service-reports", "energy-rebates", "directions"],
+ "do": [
+  "services",
+  "maintenance-plan",
+  "send-a-photo",
+  "service-reports",
+  "energy-rebates",
+  "directions"
+ ],
  "actions": {
-  "call": { "label": "Call now" },
-  "quote": { "label": "Ask for a quote", "short": "Quote" },
-  "services": { "label": "What we service" },
-  "maintenance-plan": { "label": "Maintenance plan", "icon": "calendar-days", "soon": "They list their equipment. You send back a plan for the building." },
-  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the nameplate or the alarm, so you know what you’re walking into." },
-  "service-reports": { "label": "Service reports", "icon": "clipboard-list", "soon": "Customers find every written report for their building in one place." },
-  "energy-rebates": { "label": "Energy rebates", "icon": "piggy-bank", "soon": "People will see which tax credits and utility rebates you help with." }
+  "call": {
+   "label": "Call now"
+  },
+  "quote": {
+   "label": "Ask for a quote",
+   "short": "Quote"
+  },
+  "services": {
+   "label": "What we service"
+  },
+  "maintenance-plan": {
+   "label": "Maintenance plan",
+   "icon": "calendar-days",
+   "soon": "They list their equipment. You send back a plan for the building."
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "They snap the nameplate or the alarm, so you know what you’re walking into."
+  },
+  "service-reports": {
+   "label": "Service reports",
+   "icon": "clipboard-list",
+   "soon": "Customers find every written report for their building in one place."
+  },
+  "energy-rebates": {
+   "label": "Energy rebates",
+   "icon": "piggy-bank",
+   "soon": "People will see which tax credits and utility rebates you help with."
+  }
  },
  "list": [
-  { "name": "Repairs", "note": "Any hour, any day", "items": [
-   { "name": "Chillers", "note": "Centrifugal, reciprocating, screw and absorption" },
-   { "name": "HVAC and refrigeration" },
-   { "name": "Cooling towers" },
-   { "name": "Boilers and piping" },
-   { "name": "Steam turbines" },
-   { "name": "Overhauls" }
-  ] },
-  { "name": "New systems", "note": "Cooling and heating, for comfort or for a process", "items": [
-   { "name": "Installations and retrofits" },
-   { "name": "Design and build" }
-  ] },
-  { "name": "Controls", "note": "Designed, programmed, installed and maintained", "items": [
-   { "name": "Building automation systems" },
-   { "name": "DDC and temperature controls", "note": "Non-proprietary" },
-   { "name": "Control wiring and calibration" }
-  ] },
-  { "name": "Maintenance", "note": "A program made for your building", "items": [
-   { "name": "Chillers and absorbers" },
-   { "name": "Pumps and air handlers" },
-   { "name": "Cooling towers and controls" }
-  ] },
-  { "name": "Energy", "note": "Audits and upgrades, and help with utility rebates", "items": [
-   { "name": "Energy audits" },
-   { "name": "Variable speed drives" },
-   { "name": "Energy management systems" }
-  ] }
+  {
+   "name": "Repairs",
+   "note": "Any hour, any day",
+   "items": [
+    {
+     "name": "Chillers",
+     "note": "Centrifugal, reciprocating, screw and absorption"
+    },
+    {
+     "name": "HVAC and refrigeration"
+    },
+    {
+     "name": "Cooling towers"
+    },
+    {
+     "name": "Boilers and piping"
+    },
+    {
+     "name": "Steam turbines"
+    },
+    {
+     "name": "Overhauls"
+    }
+   ]
+  },
+  {
+   "name": "New systems",
+   "note": "Cooling and heating, for comfort or for a process",
+   "items": [
+    {
+     "name": "Installations and retrofits"
+    },
+    {
+     "name": "Design and build"
+    }
+   ]
+  },
+  {
+   "name": "Controls",
+   "note": "Designed, programmed, installed and maintained",
+   "items": [
+    {
+     "name": "Building automation systems"
+    },
+    {
+     "name": "DDC and temperature controls",
+     "note": "Non-proprietary"
+    },
+    {
+     "name": "Control wiring and calibration"
+    }
+   ]
+  },
+  {
+   "name": "Maintenance",
+   "note": "A program made for your building",
+   "items": [
+    {
+     "name": "Chillers and absorbers"
+    },
+    {
+     "name": "Pumps and air handlers"
+    },
+    {
+     "name": "Cooling towers and controls"
+    }
+   ]
+  },
+  {
+   "name": "Energy",
+   "note": "Audits and upgrades, and help with utility rebates",
+   "items": [
+    {
+     "name": "Energy audits"
+    },
+    {
+     "name": "Variable speed drives"
+    },
+    {
+     "name": "Energy management systems"
+    }
+   ]
+  }
  ],
  "photos": [
-  { "file": "york", "alt": "A big York chiller with a Chiller Technology sticker on it", "focus": "50% 45%" },
-  { "file": "weld", "alt": "A welder in a mask with sparks flying" },
-  { "file": "rotor", "alt": "Gloved hands holding a chiller impeller" },
-  { "file": "pumps", "alt": "A row of red pump motors" },
-  { "file": "pipes", "alt": "Big orange pipes marked chilled water" }
+  {
+   "file": "york",
+   "alt": "A big York chiller with a Chiller Technology sticker on it",
+   "focus": "50% 45%"
+  },
+  {
+   "file": "weld",
+   "alt": "A welder in a mask with sparks flying"
+  },
+  {
+   "file": "rotor",
+   "alt": "Gloved hands holding a chiller impeller"
+  },
+  {
+   "file": "pumps",
+   "alt": "A row of red pump motors"
+  },
+  {
+   "file": "pipes",
+   "alt": "Big orange pipes marked chilled water"
+  }
  ],
  "about": {
   "text": [
@@ -93,12 +266,87 @@
   ],
   "photo": "rotor"
  },
- "quote": { "ask": ["What equipment is it?", "What’s the building, and what town is it in?", "Repair, replacement or planned maintenance?"] },
+ "quote": {
+  "ask": [
+   "What equipment is it?",
+   "What’s the building, and what town is it in?",
+   "Repair, replacement or planned maintenance?"
+  ]
+ },
  "pages": [
-  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Cooling down? Call" }]] },
-  { "id": "quote", "nav": "Quote", "head": ["Ask for a quote"], "say": "Tell us about the building. If something is down right now, call.", "parts": [["quote", {}]] },
-  { "id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {}], ["photos", { "only": ["york", "weld", "pumps", "pipes"] }]] },
-  { "id": "contact", "nav": "Contact", "head": ["Call any hour"], "say": "Emergency service 24 hours a day, 365 days a year.", "parts": [["find", {}]] }
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Chiller down? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Quote",
+   "head": [
+    "Ask for a quote"
+   ],
+   "say": "Tell us about the building. If something is down right now, call.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "About us"
+   ],
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "photos",
+     {
+      "only": [
+       "york",
+       "weld",
+       "pumps",
+       "pipes"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Call any hour"
+   ],
+   "say": "Emergency service 24 hours a day, 365 days a year.",
+   "parts": [
+    [
+     "find",
+     {}
+    ]
+   ]
+  }
  ],
- "notes": { "src": "The logo is redrawn from your own, and the photos and services came from your website, just to show you how it could look." }
+ "notes": {
+  "src": "The logo is redrawn from your own, and the photos and services came from your website, just to show you how it could look."
+ }
 }

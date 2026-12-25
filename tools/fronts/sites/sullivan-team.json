@@ -12,7 +12,6 @@
  "town": "Beverly",
  "state": "MA",
  "zip": "01915",
- "spot": "In the Cummings Center",
  "phone": "(781) 771-9949",
  "phones": [
   "(781) 771-9929"
@@ -30,8 +29,8 @@
    "Kathy and Terry",
    "know this coast"
   ],
-  "say": "The Sullivan Team at RE/MAX Beacon has sold real estate on the North Shore since 1985.",
-  "google": "Kathy and Terry Sullivan, RE/MAX Beacon in Beverly, MA. Homes, condos, multi-families and waterfront on the North Shore since 1985.",
+  "say": "Kathy and Terry have sold real estate on the North Shore since 1985. Today they’re with RE/MAX Beacon.",
+  "google": "Kathy and Terry Sullivan sell homes, condos, multi-families and waterfront on the North Shore. RE/MAX Beacon, Beverly, MA.",
   "photo": "rockport",
   "parts": [
    "do",
@@ -110,8 +109,8 @@
   "search",
   "open-houses",
   "sold",
-  "market",
-  "tips",
+  "blog",
+  "login",
   "directions"
  ],
  "actions": {
@@ -125,7 +124,7 @@
   },
   "search": {
    "label": "Search homes",
-   "icon": "key",
+   "icon": "search",
    "url": "https://sullivanteam.com/Properties/Search.php?NewSearch=1"
   },
   "open-houses": {
@@ -138,18 +137,18 @@
    "icon": "house",
    "url": "https://sullivanteam.com/Properties/AgentListings.php?stat=solds"
   },
-  "market": {
-   "label": "How’s the market?",
-   "icon": "trending-up",
-   "soon": "Your monthly Essex County housing report, easy to read on a phone."
-  },
-  "tips": {
-   "label": "Buyer and seller tips",
-   "icon": "list",
-   "soon": "Your tips for buyers and sellers, one short page each."
-  },
   "directions": {
-   "label": "Visit the office"
+   "label": "Directions"
+  },
+  "blog": {
+   "label": "Our blog",
+   "icon": "file-text",
+   "url": "https://sullivanteam.com/blog"
+  },
+  "login": {
+   "label": "Member login",
+   "icon": "key",
+   "url": "https://sullivanteam.com/Admin/Logon.php"
   }
  },
  "list": [
@@ -297,6 +296,7 @@
    "When are you thinking of selling?",
    "When’s a good time to call?"
   ],
-  "words": "What is my home worth?"
+  "words": "What is my home worth?",
+  "message": "Anything else about the house?"
  }
 }

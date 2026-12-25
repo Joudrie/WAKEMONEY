@@ -1,0 +1,339 @@
+{
+ "kind": "builder",
+ "style": "warm",
+ "wants": {
+  "quote": 1,
+  "moving": 1,
+  "gallery": 0,
+  "beforeafter": 0
+ },
+ "name": "McLaughlin Weatherization",
+ "town": "Reading",
+ "state": "MA",
+ "zip": "01867",
+ "area": [
+  "Reading, MA"
+ ],
+ "phone": "(508) 989-9421",
+ "hours": {
+  "mon": [
+   "7:00-19:00"
+  ],
+  "tue": [
+   "7:00-19:00"
+  ],
+  "wed": [
+   "7:00-19:00"
+  ],
+  "thu": [
+   "7:00-19:00"
+  ],
+  "fri": [
+   "7:00-19:00"
+  ],
+  "sat": [
+   "7:00-19:00"
+  ],
+  "sun": []
+ },
+ "colors": {
+  "main": "#232a63",
+  "second": "#f3c81c"
+ },
+ "what": "Insulation",
+ "motif": "plain",
+ "logo": {
+  "file": "logo",
+  "plate": 1
+ },
+ "piece": {
+  "use": "house",
+  "hint": "Spin it",
+  "what": "A small house with its lights on",
+  "opt": {
+   "built": 1,
+   "wing": 0,
+   "colors": {
+    "wall": "#f1d98a",
+    "roof": "#232a63",
+    "trim": "#ffffff",
+    "door": "#232a63",
+    "deck": "#b98a5e"
+   }
+  }
+ },
+ "home": {
+  "head": [
+   "For old houses",
+   "and new ones"
+  ],
+  "say": "Cellulose blown into finished walls, and spray foam between open studs. The estimate is free.",
+  "google": "Blown-in and spray foam insulation in Reading. The estimate is free.",
+  "photo": "foam",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "max": 7
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "No need to open",
+      "the whole wall"
+     ],
+     "more": ""
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Good to know"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "When to call"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Which room is cold?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "drafty-house",
+  "send-a-photo",
+  "attic",
+  "old-or-new",
+  "mass-save",
+  "book"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get a free estimate",
+   "short": "Free estimate"
+  },
+  "drafty-house": {
+   "label": "Drafty house?",
+   "icon": "wind",
+   "soon": "They tap the cold rooms and you see where to look first."
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "They snap the attic or the wall and send it."
+  },
+  "attic": {
+   "label": "Attics",
+   "icon": "house",
+   "soon": "A page just for attic floors, kneewalls and vents."
+  },
+  "old-or-new": {
+   "label": "Old house or new?",
+   "icon": "layers",
+   "soon": "Which insulation goes where, with a drawing of each."
+  },
+  "mass-save": {
+   "label": "Mass Save",
+   "icon": "leaf",
+   "soon": "What to ask about Mass Save, in plain words."
+  },
+  "book": {
+   "label": "Book a visit",
+   "icon": "calendar-days",
+   "soon": "They pick a day for you to come look."
+  }
+ },
+ "list": [
+  {
+   "name": "Insulation",
+   "items": [
+    {
+     "name": "Blown-in cellulose",
+     "note": "For houses that are already built"
+    },
+    {
+     "name": "Spray foam",
+     "note": "For new homes"
+    },
+    {
+     "name": "Closed cell spray foam"
+    },
+    {
+     "name": "Sound deadening",
+     "note": "For a quieter room"
+    }
+   ]
+  },
+  {
+   "name": "Finding the leaks",
+   "items": [
+    {
+     "name": "Air sealing"
+    },
+    {
+     "name": "Blower door testing"
+    },
+    {
+     "name": "Infrared scanning"
+    }
+   ]
+  },
+  {
+   "name": "Where it goes",
+   "items": [
+    {
+     "name": "Attic floors and kneewalls"
+    },
+    {
+     "name": "Exterior walls"
+    },
+    {
+     "name": "Crawl space ceilings"
+    },
+    {
+     "name": "Rim joists"
+    },
+    {
+     "name": "Roof, gable and bath fan vents"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "foam",
+   "alt": "A room with spray foam between all the studs, before the walls go on"
+  }
+ ],
+ "quote": {
+  "ask": [
+   "About how old is the house?",
+   "What town are you in?",
+   "Which room is cold, or which part needs insulation?"
+  ]
+ },
+ "faq": [
+  [
+   "How do you find the drafts?",
+   "With a blower door test and infrared scanning."
+  ],
+  [
+   "What is cellulose made of?",
+   "It’s high in recycled content, with borate as the fire retardant."
+  ],
+  [
+   "How can I pay?",
+   "Visa, Mastercard, Discover, debit or a check."
+  ]
+ ],
+ "about": {
+  "text": [
+   "In a house that’s already built, we blow cellulose into the walls through small openings, some only 5/8 inch wide.",
+   "In a new house, we spray foam between the studs before the walls go on."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Which room is cold?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "Tell us about the house"
+   ],
+   "say": "A few words is plenty. The estimate is free.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "No need to open",
+    "the whole wall"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Good to know"
+      ]
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Which room is cold?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "When to call"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Old houses: Cellulose, blown in through small openings.",
+   "New houses: Spray foam between the studs.",
+   "Drafts: A blower door test and an infrared scan show where the air gets in."
+  ],
+  "src": "The logo is redrawn from your business card."
+ }
+}

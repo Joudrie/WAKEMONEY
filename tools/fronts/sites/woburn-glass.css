@@ -1,0 +1,9 @@
+/* no photo of theirs yet: their logo on its own black is the picture */
+.home.home .hero .h-pic.bare{display:block;background:#000}
+.home.home .hero .bare .m-pic{display:flex;position:absolute;inset:0 0 28px;height:auto;max-width:none;max-height:none;justify-content:center;align-items:center}
+.home .bare .m-pic .logo{height:132px;max-height:none;width:auto;border-radius:0}
+@media(max-width:899px){.home.home .hero .h-pic.bare{height:188px}}
+@media(min-width:900px){.home.home .hero .bare .m-pic{inset:0}.home .bare .m-pic .logo{height:232px}.home .hero:has(.bare) .tool{grid-column:6/-1;margin-left:calc(var(--g)*-1);padding-left:36px}}
+/* Saturday isn't known: the strip would say Closed */
+.strip li[data-days=sat] em{display:none}.strip li[data-days=sat]::after{content:"Call first";writing-mode:vertical-rl;margin:auto}
+@media(min-width:900px){.strip li[data-days=sat]::after{writing-mode:unset;margin:0}}

@@ -1,0 +1,227 @@
+{
+ "kind": "body",
+ "type": "glass",
+ "style": "clean",
+ "wants": {
+  "quote": 0,
+  "moving": 0,
+  "beforeafter": 0,
+  "gallery": 0
+ },
+ "name": "Woburn Glass Company",
+ "at": "243 Main St",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "phone": "(781) 935-0022",
+ "hours": {
+  "mon": [
+   "6:30-16:00"
+  ],
+  "tue": [
+   "6:30-16:00"
+  ],
+  "wed": [
+   "6:30-16:00"
+  ],
+  "thu": [
+   "6:30-16:00"
+  ],
+  "fri": [
+   "6:30-16:00"
+  ],
+  "sun": []
+ },
+ "hoursNote": "Saturday: call first.",
+ "colors": {
+  "main": "#17130f",
+  "second": "#d27b35"
+ },
+ "what": "Glass shop",
+ "motif": "plain",
+ "logo": {
+  "file": "logo",
+  "plate": 1
+ },
+ "home": {
+  "head": [
+   "Glass shop",
+   "in Woburn"
+  ],
+  "say": "Windshields, windows, mirrors and tabletops. Family-owned, at 243 Main Street.",
+  "google": "Windshields, window glass, mirrors and glass tabletops at 243 Main St in Woburn.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Home, shop or car"
+     ],
+     "more": ""
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come by the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "What broke?"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "directions",
+ "do": [
+  "windshields",
+  "tabletop-size",
+  "mirrors",
+  "send-a-photo",
+  "for-businesses",
+  "hours"
+ ],
+ "actions": {
+  "windshields": {
+   "label": "Windshields",
+   "icon": "car",
+   "soon": "A page just for windshields, to repair or replace."
+  },
+  "tabletop-size": {
+   "label": "Size a tabletop",
+   "icon": "ruler",
+   "soon": "They pick the shape, type in the size and send it."
+  },
+  "mirrors": {
+   "label": "Mirrors",
+   "icon": "sparkles",
+   "soon": "They send the size and a photo of the spot."
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "They snap the broken glass and send it."
+  },
+  "for-businesses": {
+   "label": "For businesses",
+   "icon": "building-2",
+   "soon": "One place for shops and offices to ask about glass."
+  },
+  "hours": {
+   "label": "Hours"
+  }
+ },
+ "list": [
+  {
+   "name": "Cars",
+   "items": [
+    {
+     "name": "Windshields",
+     "note": "Repaired or replaced"
+    },
+    {
+     "name": "Other auto glass"
+    }
+   ]
+  },
+  {
+   "name": "Homes and businesses",
+   "items": [
+    {
+     "name": "Mirrors"
+    },
+    {
+     "name": "Glass tabletops",
+     "note": "Circles and other shapes too"
+    },
+    {
+     "name": "Window glass"
+    },
+    {
+     "name": "Insulated glass"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Woburn Glass Company is a family-owned glass shop at 243 Main St. We do glass for homes, businesses and cars.",
+   "A cracked windshield, a foggy window, a mirror or a top for the table: call and tell us the size."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "What broke?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Home, shop or car"
+   ],
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "What broke?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come by the shop"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Windshields: Repaired or replaced.",
+   "Windows: Window glass and insulated glass, for homes and businesses.",
+   "Tabletops & mirrors: Circles and other shapes too."
+  ],
+  "src": ""
+ }
+}

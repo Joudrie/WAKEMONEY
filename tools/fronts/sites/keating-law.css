@@ -1,3 +1,4 @@
 /* four short lines and one paragraph: centered like the headings above them */
 .p-list .item{display:block;text-align:center}.p-list .i-name{font-size:1.2rem}.p-about .words{text-align:center;margin-inline:auto}
 .p-about .more{display:flex;justify-content:center}
+.p-list .i-dots,.p-list .i-prices{display:none}.p-list .i-name,.p-list .i-note{display:block;margin:0 auto;padding:0;text-align:center}
