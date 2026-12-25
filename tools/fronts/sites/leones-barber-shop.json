@@ -25,11 +25,13 @@
   "main": "#c4161f",
   "second": "#1b3aa0"
  },
- "logo": { "big": 1, "file": "logo", "plate": 0 },
+ "logo": { "big": 1, "file": "board", "plate": 0 },
  "piece": {
   "use": "clip",
-  "hint": "Grow it back"
+  "hint": "Grow it back",
+  "opt": { "pole": 1 }
  },
+ "social": { "facebook": "https://www.facebook.com/LeoneBarberShop/", "instagram": "https://www.instagram.com/leones_barber_shop/" },
  "home": {
   "say": "Haircuts in Greenwood, Wakefield. About 20 minutes and you’re done.",
   "photo": "chairs"

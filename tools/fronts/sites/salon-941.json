@@ -21,6 +21,7 @@
   "use": "numbers",
   "hint": "Tap for a new color"
  },
+ "social": { "facebook": "https://www.facebook.com/p/Salon-941-100057071660520/" },
  "home": {
   "say": "Cuts, color and updos in Greenwood, Wakefield.",
   "photo": "bob",

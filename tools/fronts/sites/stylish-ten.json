@@ -6,6 +6,7 @@
   "moving": 1
  },
  "name": "Stylish Ten",
+ "what": "Nail spa",
  "at": "405 Lowell St",
  "town": "Wakefield",
  "state": "MA",
@@ -30,7 +31,7 @@
   "hint": "Make it flap"
  },
  "home": {
-  "say": "Manicures, pedicures and nail art on Lowell Street in Wakefield.",
+  "say": "Manicures, pedicures and nail art at 405 Lowell St in Wakefield.",
   "parts": [
    "do",
    ["list", { "head": ["What we do"] }],
@@ -54,15 +55,15 @@
    "name": "",
    "items": [
     { "name": "Manicure", "guess": 1 },
+    { "name": "Pedicure", "guess": 1 },
     { "name": "Gel manicure", "guess": 1 },
     { "name": "Spa manicure", "guess": 1 },
-    { "name": "Pedicure", "guess": 1 },
     { "name": "Gel mani & pedi", "guess": 1 },
     { "name": "Nail art", "guess": 1 }
    ]
   }
  ],
- "book": { "what": ["Manicure", "Gel manicure", "Spa manicure", "Pedicure", "Gel mani & pedi", "Nail art"] },
+ "book": { "what": ["Manicure", "Pedicure", "Gel manicure", "Spa manicure", "Gel mani & pedi", "Nail art"] },
  "about": {
   "text": [
    "Ten fingers, ten toes, one stop. Come in for your hands, your feet or both, Tuesday to Saturday.",

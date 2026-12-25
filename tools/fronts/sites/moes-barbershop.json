@@ -31,7 +31,7 @@
   "hint": "Give it a spin"
  },
  "home": {
-  "say": "Haircuts and hot towel shaves on Main Street in Wakefield. Walk in or call.",
+  "say": "Haircuts and hot towel shaves at 642 Main St in Wakefield. Walk in or call.",
   "photo": "chairs",
   "parts": [
    "do",
@@ -48,7 +48,7 @@
   "book": { "label": "Book a cut", "short": "Book" },
   "wait-time": { "label": "Wait time", "icon": "hourglass", "soon": "How long the wait is right now." },
   "haircuts": { "label": "Haircuts", "icon": "images", "soon": "Photos of your cuts, so they can point at one." },
-  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your Google reviews, 5.0 stars, on your own page." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
  },
  "list": [
@@ -64,7 +64,7 @@
  ],
  "photos": [
   { "file": "chairs", "alt": "Three blue barber chairs in a row" },
-  { "file": "window", "alt": "The bearded man logo on the shop window" },
+  { "file": "window", "alt": "The bearded man logo on the shop window", "focus": "50% 12%" },
   { "file": "room", "alt": "The whole shop from above" }
  ],
  "book": { "what": ["Haircut", "Hot towel shave", "Beard trim", "Head shave"] },

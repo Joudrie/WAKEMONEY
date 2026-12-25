@@ -20,6 +20,7 @@
   "sat": [],
   "sun": []
  },
+ "sky": "#c9e8f8",
  "colors": {
   "main": "#0b3b74",
   "second": "#a9d6ee"
@@ -43,18 +44,19 @@
    ] }],
    ["about", { "head": ["Dents are", "what we do"] }],
    ["hours", { "head": ["Bring it in"] }],
-   ["faq", { "head": ["Insurance and estimates"] }],
+   ["faq", { "head": ["Good to know"] }],
    ["note", { "line": "Got a dent? Call" }]
   ]
  },
  "first": "quote",
  "second": "call",
- "do": ["damage-photos", "insurance", "plymouth-rock", "is-it-ready", "services", "directions"],
+ "do": ["damage-photos", "insurance", "plymouth-rock", "is-it-ready", "reviews", "directions"],
  "actions": {
   "quote": { "label": "Get an estimate", "short": "Estimate" },
   "damage-photos": { "label": "Send photos", "icon": "camera", "soon": "People will send pictures of the damage from their phone." },
   "insurance": { "label": "Insurance claim", "icon": "shield-check", "soon": "People will send the claim number before they come in." },
   "plymouth-rock": { "label": "Door to door", "icon": "truck", "soon": "Plymouth Rock customers will ask for a pickup here." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
   "is-it-ready": { "label": "Is my car ready?", "icon": "car", "soon": "People will check here instead of calling the shop." }
  },
  "list": [
@@ -86,7 +88,7 @@
   { "id": "quote", "nav": "Estimate", "head": ["What happened", "to the car?"], "say": "A few words is plenty to start.", "parts": [["quote", {}]] },
   { "id": "services", "nav": "Services", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Got a dent? Call" }]] },
   { "id": "about", "nav": "About", "head": ["Dents are", "what we do"], "parts": [["about", {}]] },
-  { "id": "contact", "nav": "Contact", "head": ["Bring it in"], "parts": [["hours", {}], ["faq", { "head": ["Insurance and estimates"] }]] }
+  { "id": "contact", "nav": "Contact", "head": ["Bring it in"], "parts": [["hours", {}], ["faq", { "head": ["Good to know"] }]] }
  ],
  "quote": { "ask": ["Year, make and model?", "What happened?", "Is it going through insurance?"] }
 }

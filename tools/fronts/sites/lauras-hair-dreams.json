@@ -19,7 +19,6 @@
   "fri": ["10:00-17:00"],
   "sat": ["9:00-17:00"]
  },
- "hoursNote": "Sunday, Monday: ask first.",
  "colors": {
   "main": "#3a0a3a",
   "second": "#ffc09a"
@@ -29,16 +28,19 @@
   "use": "braid",
   "hint": "Tap for a color"
  },
+ "social": { "instagram": "https://www.instagram.com/lauras_hairdreams/" },
  "home": {
-  "say": "Color, cuts and extensions, upstairs on Albion Street in Wakefield.",
-  "photo": "blue"
+  "say": "Color, cuts and extensions at 64 Albion St in Wakefield, upstairs, door 6.",
+  "photo": "blue",
+  "parts": ["do", "list", ["photos", { "only": ["green", "copper", "caramel"] }], ["about", {}], ["hours", { "photo": "rainbow" }], "note"]
  },
  "first": "book",
  "second": "call",
- "do": ["free-consultation", "text", "photos", "gift-cards", "reviews", "directions"],
+ "do": ["free-consultation", "text-to-book", "photos", "gift-cards", "reviews", "directions"],
  "actions": {
   "book": { "label": "Book online", "short": "Book" },
   "free-consultation": { "label": "Free consultation", "icon": "sparkles", "soon": "They send a photo of their hair and the color they want." },
+  "text-to-book": { "label": "Text to book", "icon": "message-circle", "soon": "They text a photo, you text back a time." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
@@ -90,7 +92,7 @@
   { "file": "fire", "alt": "Red and orange waves" },
   { "file": "rainbow", "alt": "A braid over hidden rainbow color" },
   { "file": "green", "alt": "Emerald green hair" },
-  { "file": "blonde", "alt": "Long blonde waves" },
+  { "file": "blonde", "alt": "Long blonde waves", "in": ["Smoothing"] },
   { "file": "caramel", "alt": "Dark hair with caramel highlights" },
   { "file": "copper", "alt": "A copper bob" }
  ],

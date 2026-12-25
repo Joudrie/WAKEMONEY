@@ -21,10 +21,12 @@
   "sat": ["9:00-18:00"],
   "sun": ["10:00-16:00"]
  },
+ "sky": "#ffe1ee",
  "colors": {
   "main": "#14235e",
   "second": "#ffb3d6"
  },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": {
   "use": "lacquer",
   "hint": "Next color"

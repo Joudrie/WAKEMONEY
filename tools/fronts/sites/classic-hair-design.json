@@ -28,6 +28,7 @@
   "use": "curls",
   "hint": "Pop the curlers"
  },
+ "social": { "facebook": "https://www.facebook.com/theclassichairdesign/" },
  "home": {
   "say": "Cuts, color, perms and updos on Albion Street in Wakefield.",
   "photo": "front",

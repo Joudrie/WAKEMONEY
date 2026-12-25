@@ -22,6 +22,7 @@
   "use": "dryer",
   "hint": "Tap for more wind"
  },
+ "social": { "facebook": "https://www.facebook.com/PRIMPSALON1188/", "instagram": "https://www.instagram.com/primpsalon1188/" },
  "home": {
   "say": "Cuts, color and wedding hair on Main Street in Wakefield.",
   "photo": "room"
@@ -50,7 +51,7 @@
   {
    "name": "Color",
    "items": [
-    { "name": "Consultation", "price": "Free" },
+    { "name": "Color consultation", "price": "Free" },
     { "name": "Root color", "price": "$75" },
     { "name": "Root color and blowdry", "price": "$100" },
     { "name": "Root color, cut and blowdry", "price": "$135" },
@@ -87,12 +88,12 @@
   }
  ],
  "photos": [
-  { "file": "room", "alt": "Inside the salon, with the chairs on one side and the shelves on the other" },
   { "file": "honey", "alt": "Long honey blonde waves" },
   { "file": "cherry", "alt": "A cherry red bob" },
   { "file": "layers", "alt": "Long dark layers" },
   { "file": "bride", "alt": "A bridal braid with crystals" },
-  { "file": "lights", "alt": "Brunette hair with soft highlights" }
+  { "file": "lights", "alt": "Brunette hair with soft highlights" },
+  { "file": "room", "alt": "Inside the salon, with the chairs on one side and the shelves on the other" }
  ],
  "book": {
   "url": "https://www.vagaro.com/primp70"
@@ -102,7 +103,7 @@
    "A hair salon at 1188 Main St in Wakefield, by appointment. A color consultation is free.",
    "For weddings and proms we do the hair and the makeup. Brides start with a trial."
   ],
-  "photo": "honey"
+  "photo": "bride"
  },
  "notes": {
   "beats": [

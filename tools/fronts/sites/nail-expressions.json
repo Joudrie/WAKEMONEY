@@ -24,10 +24,12 @@
   "main": "#a80d25",
   "second": "#ffe27a"
  },
+ "logo": { "big": 1, "file": "sign", "plate": 0 },
  "piece": {
   "use": "faces",
   "hint": "Surprise them"
  },
+ "social": { "instagram": "https://www.instagram.com/nail_expression416/" },
  "home": {
   "say": "Full service nail salon in Wakefield, on the corner of Main and Lincoln.",
   "parts": [

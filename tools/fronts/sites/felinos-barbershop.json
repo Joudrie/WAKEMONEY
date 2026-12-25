@@ -20,6 +20,7 @@
   "fri": ["10:00-19:00"],
   "sat": ["10:00-19:00"]
  },
+ "hoursNote": "Sundays we open at 10. Call for closing time.",
  "colors": {
   "main": "#14100c",
   "second": "#ffc233"
@@ -28,6 +29,7 @@
   "use": "lion",
   "hint": "Make him roar"
  },
+ "social": { "facebook": "https://www.facebook.com/p/Felinos-Barbershop-100088288795463/", "instagram": "https://www.instagram.com/felinosbarbershop/" },
  "home": {
   "say": "Fades, beard trims and hot towel shaves on Main Street in Wakefield. Walk in.",
   "photo": "front",

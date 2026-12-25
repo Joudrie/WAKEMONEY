@@ -20,6 +20,7 @@
  },
  "social": { "facebook": "https://www.facebook.com/FSGINC1963/" },
  "colors": { "main": "#1b1a1a", "second": "#ff7d4d" },
+ "logo": { "file": "logo", "plate": 1, "big": 1 },
  "piece": { "use": "wheel", "hint": "Spin it" },
  "home": {
   "say": "Brakes, tires, engines and general auto repair in Wakefield, around back at 153R Foundry Street.",
@@ -98,6 +99,6 @@
    "Around the back: We’re the rear building, behind 153 Foundry Street.",
    "Open at 7 AM: Drop it off on your way to work."
   ],
-  "src": ""
+  "src": "The logo is redrawn from the lettering on your own shop shirt."
  }
 }

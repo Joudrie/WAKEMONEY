@@ -1,7 +1,7 @@
 {
  "kind": "garage",
  "type": "tires",
- "style": "warm",
+ "style": "bold",
  "wants": { "quote": 1, "moving": 1 },
  "name": "Bruhm’s Tire",
  "full": "Bruhm’s Tire Service & Auto Repair",
@@ -11,7 +11,8 @@
  "zip": "01906",
  "what": "Tires and auto repair",
  "phone": "(781) 233-2223",
- "colors": { "main": "#b8232a", "second": "#f3e2b8" },
+ "hoursNote": "Open weekdays. Call for today’s hours.",
+ "colors": { "main": "#0d0d0d", "second": "#dd1b2a" },
  "logo": { "file": "logo", "plate": 1, "big": 1 },
  "piece": { "use": "wheel", "hint": "Lift the car" },
  "home": {

@@ -1,5 +1,5 @@
 {
- "kind": "garage",
+ "kind": "body",
  "style": "clean",
  "motif": "race",
  "wants": { "quote": 1, "book": 1, "moving": 1 },
@@ -64,14 +64,14 @@
   { "file": "dusk", "alt": "The old black and white police car outside at dusk" },
   { "file": "inside", "alt": "The same car inside the shop" }
  ],
- "book": { "what": ["Dents and dings", "Collision damage", "Rust", "Bumpers", "Something else"] },
+ "book": { "what": ["A dent", "A big hit", "Some rust", "A bumper", "Something else"] },
  "quote": { "ask": ["Year, make and model?", "What happened?"] },
  "about": {
   "text": [
    "The name says detail, but we’re an auto body shop. We fix dents, collision damage, rust and bumpers.",
    "Come by 1315 Main Street and let us look at it. We’re here Monday to Friday, and Saturdays from 10 to 1."
   ],
-  "photo": "inside"
+  "photo": "dusk"
  },
  "pages": [
   {

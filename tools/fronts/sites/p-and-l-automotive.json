@@ -18,7 +18,7 @@
   "parts": [
    "do",
    ["list", { "head": "We can fix that" }],
-   ["about", { "head": "About P & L", "max": 2, "more": "More about us" }],
+   ["about", { "head": "We do not advertise", "max": 2, "more": "More about us" }],
    ["hours", { "head": "Find the shop" }],
    ["note", { "line": "How bad is it?" }]
   ]

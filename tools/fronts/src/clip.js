@@ -17,8 +17,9 @@ export default (S, D) => {
   // pole caps for the finished ball
   const CAP = [1, -1].map(s => { const o = group(mesh(new THREE.CylinderGeometry(.42, .52, .13, 60), st), mesh(new THREE.CylinderGeometry(.3, .4, .1, 60), st, 0, .1, 0), mesh(new THREE.SphereGeometry(s > 0 ? .17 : .1, 36, 24), s > 0 ? shiny('#ffffff') : st, 0, s > 0 ? .26 : .17, 0)); if (s < 0) o.rotation.x = Math.PI; G.add(o); o.s = s; return o; });
   const sh = blob(3.2, .36, '0,0,30'); S.T.add(sh); sh.position.y = -1.28;
-  let age = 0, q = still ? .5 : .26, hold = 0, grow = 1, spin = 0; S.tap = () => { grow = 0; q = -.1; hold = 0; tint = (tint + 1) % 4; dye(); colr(tint); }; if (still) q = .5;
+  let age = 0, q = still ? .5 : .26, hold = 0, grow = 1, spin = 0; S.tap = () => { grow = 0; q = -.1; hold = 0; tint = (tint + 1) % 4; dye(); colr(tint); }; if (still) q = D.pole ? .92 : .5;
   return (dt, t, k) => {
+    if (D.pole) k = 3; // only the finished pole, with the clippers going round
     age += dt; const inn = still ? 1 : pop(clamp(age * 1.1)), a = hump(k, .2, .6, 1.3, 1.6), b = hump(k, 1.35, 1.78, 2.2, 2.5), c = ss(k, 2.35, 2.8), vis = 1 - Math.max(0, b); G.visible = vis > .01; G.scale.setScalar(Math.max(.01, inn * vis * (1 - c * .14))); grow = Math.min(1, grow + dt * 1.6);
     // one long pass, top to bottom
     if (go && age > 1.1) { if (c > .4) q = Math.min(1.12, q + dt * .55); else if (q < 1.08) q += dt * (a > .5 ? .15 : .1); else { hold += dt; if (hold > 1.6) { hold = 0; q = -.1; grow = 0; tint = (tint + 1) % 4; dye(); colr(tint); } } } const g1 = grow < 1 ? pop(grow) : 1, E = q * (TN + 1); comb(fur, h => { const s = h.s * (TN + 1), v = clamp((s - E) * 9 + .5); h.v = v; return mix(.0, g1, v); }, t); const u = E % 1, th = clamp((E - .5 + 0) / TN, .03, .97) * Math.PI, face1 = q > 0 && q < 1.03; spin = q > 0 && q < 1.05 ? -(E) * TAU : spin - dt * 1.2 * go; BALL.rotation.y = (face1 ? -(E - .5) * TAU + Math.PI * 1.5 - .5 - Math.PI / 2 * 0 : spin) ; BALL.rotation.z = 0;

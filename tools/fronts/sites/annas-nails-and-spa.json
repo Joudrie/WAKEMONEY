@@ -1,6 +1,6 @@
 {
  "kind": "nails",
- "style": "warm",
+ "style": "photo",
  "wants": {
   "book": 1,
   "moving": 1
@@ -29,7 +29,7 @@
   "hint": "Spin the clock"
  },
  "home": {
-  "say": "Manicures, pedicures and waxing on Main Street in Melrose. Open seven days.",
+  "say": "Two nail art designs free with any service. On Main Street in Melrose, open seven days.",
   "photo": "room",
   "parts": [
    "do",
@@ -54,48 +54,48 @@
   {
    "name": "Feet",
    "items": [
-    { "name": "Princess pedicure", "price": "$30" },
-    { "name": "Express pedicure", "price": "$40" },
-    { "name": "Classic pedicure", "price": "$50" },
-    { "name": "Pedicure with a 20-minute massage", "price": "$65" },
-    { "name": "10-minute massage pedicure", "note": "With Dazzle Dry polish", "price": "$65" },
-    { "name": "Queen spa pedicure", "note": "An hour and 15 minutes", "price": "$100" }
+    { "name": "Princess pedicure", "price": "$30+" },
+    { "name": "Express pedicure", "price": "$40+" },
+    { "name": "Classic pedicure", "price": "$50+" },
+    { "name": "Pedicure with a 20-minute massage", "price": "$65+" },
+    { "name": "10-minute massage pedicure", "note": "With Dazzle Dry polish", "price": "$65+" },
+    { "name": "Queen spa pedicure", "note": "An hour and 15 minutes", "price": "$100+" }
    ]
   },
   {
    "name": "Hands",
    "items": [
-    { "name": "Dazzle Dry manicure", "note": "Dries hard in 5 minutes, no UV light", "price": "$35" },
-    { "name": "Gel manicure", "price": "$40" },
-    { "name": "Gel French manicure", "price": "$50" },
-    { "name": "Builder gel manicure", "price": "$50" },
-    { "name": "Dip powder manicure", "price": "$55" },
-    { "name": "Gel X nails, full set", "price": "$80" },
-    { "name": "Gentlemen’s manicure", "price": "$30" },
-    { "name": "Collagen gloves", "note": "Add-on", "price": "$15" }
+    { "name": "Dazzle Dry manicure", "note": "Dries hard in 5 minutes, no UV light", "price": "$35+" },
+    { "name": "Gel manicure", "price": "$40+" },
+    { "name": "Gel French manicure", "price": "$50+" },
+    { "name": "Builder gel manicure", "price": "$50+" },
+    { "name": "Dip powder manicure", "price": "$55+" },
+    { "name": "Gel X nails, full set", "price": "$80+" },
+    { "name": "Gentlemen’s manicure", "price": "$30+" },
+    { "name": "Collagen gloves", "note": "Add-on", "price": "$15+" }
    ]
   },
   {
    "name": "Nail art",
    "items": [
     { "name": "Two nail art designs", "note": "With any service", "price": "Free" },
-    { "name": "Nail art on all ten fingers", "price": "$30" }
+    { "name": "Nail art on all ten fingers", "price": "$30+" }
    ]
   },
   {
    "name": "Packages",
    "items": [
-    { "name": "Massage pedicure and dip manicure", "note": "With a neck and shoulder massage", "price": "$105" },
-    { "name": "Spa pedicure and gel manicure", "note": "With a brow wax", "price": "$110" },
-    { "name": "Dazzle Dry, hands and feet", "note": "With a brow wax", "price": "$90" }
+    { "name": "Massage pedicure and dip manicure", "note": "With a neck and shoulder massage", "price": "$105+" },
+    { "name": "Spa pedicure and gel manicure", "note": "With a brow wax", "price": "$110+" },
+    { "name": "Dazzle Dry, hands and feet", "note": "With a brow wax", "price": "$90+" }
    ]
   },
   {
    "name": "Waxing",
    "items": [
-    { "name": "Brow wax", "price": "$15" },
-    { "name": "Lip wax", "price": "$10" },
-    { "name": "Brow, lip and chin wax", "price": "$35" }
+    { "name": "Brow wax", "price": "$15+" },
+    { "name": "Lip wax", "price": "$10+" },
+    { "name": "Brow, lip and chin wax", "price": "$35+" }
    ]
   }
  ],

@@ -24,11 +24,12 @@
   "main": "#15100e",
   "second": "#f0c25e"
  },
- "logo": { "big": 1, "file": "logo", "plate": 0, "light": 1 },
+ "logo": { "file": "logo", "plate": 0, "light": 1 },
  "piece": {
   "use": "petals",
   "hint": "New color"
  },
+ "social": { "facebook": "https://www.facebook.com/goldennailswakefield/" },
  "home": {
   "say": "Gel, dip powder, acrylics and nail art on Main Street in Wakefield.",
   "photo": "gold",
@@ -42,9 +43,10 @@
  },
  "first": "book",
  "second": "call",
- "do": ["photos", "weddings-prom", "pick-a-color", "prices", "gift-cards", "directions"],
+ "do": ["nail-photos", "weddings-prom", "pick-a-color", "prices", "gift-cards", "directions"],
  "actions": {
   "book": { "label": "Book a time", "short": "Book" },
+  "nail-photos": { "label": "Nail photos", "icon": "images", "soon": "Your best photos, big and easy to swipe." },
   "weddings-prom": { "label": "Weddings & prom", "icon": "heart", "soon": "They send the date and how many people need nails." },
   "pick-a-color": { "label": "Pick a color", "icon": "palette", "soon": "Your colors, so they show up already knowing." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
@@ -65,7 +67,6 @@
  ],
  "pages": [
   { "id": "services", "nav": "Services", "head": ["What we do"], "parts": ["list", ["note", { "line": "Time for a new set?" }]] },
-  { "id": "photos", "nav": "Photos", "head": ["Nails we’ve done"], "parts": [["photos", {}], ["note", { "line": "Time for a new set?" }]] },
   { "id": "book", "nav": "Book", "head": ["Pick a time"], "parts": ["book", "hours"] },
   { "id": "about", "nav": "About", "head": ["About the shop"], "parts": ["about"] },
   { "id": "contact", "nav": "Contact", "head": ["Get in touch"], "parts": ["hours"] }

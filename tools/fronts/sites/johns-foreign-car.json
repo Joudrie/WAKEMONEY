@@ -8,9 +8,9 @@
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
- "what": "Foreign car repair",
+ "what": "Mercedes and BMW repair",
  "phone": "(781) 246-0959",
- "hoursNote": "Open Monday to Friday",
+ "hoursNote": "Open Monday to Friday. Call first.",
  "colors": { "main": "#0b1c4d", "second": "#cfd8e3" },
  "piece": { "use": "engine", "hint": "Tap to rev it" },
  "home": {

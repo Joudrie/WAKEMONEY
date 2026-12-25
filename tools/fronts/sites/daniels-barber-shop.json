@@ -28,6 +28,7 @@
   "use": "jar",
   "hint": "Tap the glass"
  },
+ "social": { "facebook": "https://www.facebook.com/Daniels-barber-SHOP-100543245826620/" },
  "home": {
   "say": "Haircuts for men, boys and seniors on Water Street in Wakefield.",
   "parts": [
@@ -60,6 +61,7 @@
    ]
   }
  ],
+ "book": { "what": ["Haircut", "Boys’ cut", "Senior cut", "Beard trim", "Neck clean up"] },
  "about": {
   "text": [
    "Daniel’s is a barber shop at 436 Water St in Wakefield, open Tuesday to Saturday.",

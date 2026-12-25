@@ -1,6 +1,6 @@
 {
  "kind": "body",
- "style": "photo",
+ "style": "classic",
  "wants": { "quote": 1, "book": 1, "moving": 1 },
  "name": "Stylin’ Line Auto Body",
  "at": "103 Foundry St",
@@ -21,7 +21,7 @@
  "social": { "facebook": "https://www.facebook.com/StylinLineAutoBody/" },
  "colors": { "main": "#0a1a9c", "second": "#f3e9d2" },
  "logo": { "file": "plate", "plate": 1, "big": 1 },
- "piece": { "use": "neon", "hint": "Give it a tap" },
+ "piece": { "bg": "#0a1670", "use": "neon", "hint": "Give it a tap" },
  "home": {
   "say": "Collision repair, rust repair and paint on Foundry Street in Wakefield. Classic cars too.",
   "photo": "coupe",
@@ -29,7 +29,7 @@
    "do",
    ["list", { "head": "What we do" }],
    ["about", { "head": "Paint and body, start to finish", "max": 2, "more": "More about us" }],
-   ["hours", { "head": "Find the shop", "photo": "roadster" }],
+   ["hours", { "head": "Find the shop" }],
    ["note", { "line": "Got hit? Send it our way" }]
   ]
  },

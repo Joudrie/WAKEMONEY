@@ -8,6 +8,7 @@
  "state": "MA",
  "zip": "01880",
  "what": "European auto repair",
+ "hoursNote": "Saturday: call first.",
  "phone": "(339) 219-6393",
  "hours": {
   "mon": ["8:00-17:00"],
@@ -26,7 +27,7 @@
   "photo": "ferrari",
   "parts": [
    "do",
-   ["list", { "head": "What we do" }],
+   ["list", { "head": "What we do", "max": 0 }],
    ["about", { "head": "From oil changes to track prep", "max": 2, "more": "More about us" }],
    ["hours", { "head": "Find the shop" }],
    ["note", { "line": "Time for service?" }]

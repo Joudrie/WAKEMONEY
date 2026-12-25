@@ -31,7 +31,15 @@
  },
  "home": {
   "say": "Towing and road service in Wakefield, any hour of any day.",
-  "photo": "humvee"
+  "photo": "humvee",
+  "parts": [
+   "do",
+   ["list", { "head": ["What", "we tow"], "max": 0 }],
+   ["photos", { "head": ["Our", "trucks"], "only": ["door", "bus", "box", "sidewalk"] }],
+   ["about", { "head": ["Day", "or night"] }],
+   ["hours", { "head": ["Find us"] }],
+   ["note", { "line": "Stuck? Tell us where you are" }]
+  ]
  },
  "first": "send-my-location",
  "second": "call",
@@ -59,11 +67,13 @@
  ],
  "photos": [
   { "file": "humvee", "alt": "A Howe’s flatbed carrying a white Humvee" },
+  { "file": "door", "alt": "A gray car on a Howe’s flatbed" },
   { "file": "van", "alt": "A Howe’s truck towing a big white work van" },
   { "file": "bus", "alt": "A Howe’s truck towing a school bus" },
   { "file": "box", "alt": "A Howe’s truck with a big container on the back" },
   { "file": "sidewalk", "alt": "A Howe’s truck with a school bus on the hook" }
  ],
+ "social": { "facebook": "https://www.facebook.com/HOWESTOWING/" },
  "about": {
   "text": [
    "Howe’s Towing is at 68 North Ave in Wakefield, open 24 hours a day, 365 days a year.",

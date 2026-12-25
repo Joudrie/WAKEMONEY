@@ -1,18 +1,17 @@
 {
  "kind": "salon",
  "type": "spa",
- "style": "bold",
+ "style": "clean",
  "wants": {
   "book": 1,
   "moving": 1
  },
  "name": "Skin Glow Esthetics",
  "what": "Facials and waxing",
- "at": "380 Lowell St",
+ "at": "380 Lowell St, Suite 202B",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
- "spot": "Suite 202B",
  "phone": "(978) 972-9575",
  "hours": {
   "wed": ["11:00-19:00"],
@@ -24,14 +23,15 @@
   "tue": []
  },
  "colors": {
-  "main": "#b0154f",
-  "second": "#ffd9b8"
+  "main": "#4d4b4f",
+  "second": "#eebfb5"
  },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "file": "sign", "plate": 0 },
  "piece": {
   "use": "peach",
   "hint": "Make it blush"
  },
+ "social": { "facebook": "https://www.facebook.com/p/Skin-Glow-Esthetics-100063752942895/" },
  "home": {
   "say": "Facials, dermaplaning and lashes on Lowell Street in Wakefield.",
   "parts": ["do", ["list", { "head": ["What we do"] }], "about", "hours", ["note", { "line": "Glow. Happy. Relax." }]]
@@ -61,6 +61,7 @@
    ]
   }
  ],
+ "book": { "what": ["Facial", "Dermaplaning", "Lashes", "Makeup", "Waxing", "Body scrub", "Body wrap"] },
  "about": {
   "text": [
    "Skin Glow Esthetics is in Suite 202B at 380 Lowell St in Wakefield. The facials take a holistic approach, and dermaplaning takes care of the peach fuzz.",

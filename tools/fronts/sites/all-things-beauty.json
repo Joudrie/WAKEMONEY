@@ -21,6 +21,7 @@
   "use": "eyes",
   "hint": "Tap for a wink"
  },
+ "social": { "facebook": "https://www.facebook.com/brookeatallthingsbeauty" },
  "home": {
   "say": "Lashes, brows, facials and spray tans on Main Street in Wakefield.",
   "photo": "board",

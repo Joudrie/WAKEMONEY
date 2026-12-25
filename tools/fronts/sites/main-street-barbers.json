@@ -11,7 +11,7 @@
  "state": "MA",
  "zip": "01880",
  "phone": "(781) 587-1589",
- "hoursNote": "Closed Tuesdays",
+ "hoursNote": "Closed Tuesdays. Other times are on Booksy.",
  "colors": {
   "main": "#161616",
   "second": "#e8413a"
@@ -22,6 +22,7 @@
   "use": "pole",
   "hint": "Spin it"
  },
+ "social": { "facebook": "https://www.facebook.com/MainStreetBarbersWakefieldMa" },
  "home": {
   "say": "Haircuts, beard trims and hot towel shaves on Princess Street in Wakefield.",
   "rows": [["Haircut, 20 minutes", "$35"]]

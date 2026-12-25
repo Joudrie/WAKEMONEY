@@ -25,12 +25,14 @@
   "main": "#1c5239",
   "second": "#f5c44f"
  },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": {
   "use": "train",
   "hint": "Pull the whistle"
  },
+ "social": { "facebook": "https://www.facebook.com/Depot-Square-Barber-Shop-102606122626472/" },
  "home": {
-  "say": "Old school barber shop at the old train depot in Wakefield, since 1989.",
+  "say": "Old school barber shop at the old train depot in Wakefield, since 1989. Cash only.",
   "parts": [
    "do",
    ["list", { "head": ["What we do"] }],
