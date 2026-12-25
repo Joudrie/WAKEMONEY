@@ -169,25 +169,26 @@
   "id": "Wnc-235",
   "name": "Currie & Associates",
   "open": "probably",
-  "why": "MapQuest listing with a review from 2025 has the same suite and phone",
+  "why": "MapQuest shows a review about a year old at the same suite and phone; nothing dated 2026",
   "phone": "(781) 756-1000",
   "phone_ok": "listed",
-  "website": "",
-  "website_state": "none",
-  "note": "No website found. Avvo shows a different suite (302B) and also a Stoneham office. Real estate and general practice.",
+  "website": "https://www.currieandassociates.net/",
+  "website_state": "down",
+  "note": "Their web address shows only an error page. Also has a Stoneham office; Avvo gives the Winchester suite as 302B, not 205. Real estate and general practice.",
   "skip": "",
   "ask_for": "",
-  "stars": "",
+  "stars": "5.0 (1)",
   "page": "",
   "source": [
    "https://phoenix.aws.mapquest.com/us/massachusetts/currie-associates-369542145",
+   "https://www.currieandassociates.net",
    "https://www.avvo.com/attorneys/01890-ma-douglas-currie-1433463.html"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "what you handle for a home closing",
+  "wrong": "I looked you up and currieandassociates.net only shows an error.",
+  "offer": "how you help with a home closing",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wnc-257",
@@ -243,50 +244,51 @@
   "id": "Wnc-284",
   "name": "Winchester School Of Chinese Culture",
   "open": "probably",
-  "why": "Own site runs its programs and lists the suite; copyright 2004-2024, nothing dated 2026",
+  "why": "Own site lists the suite and phone; newest date seen is its 2025 summer program",
   "phone": "(617) 909-2497",
   "phone_ok": "site",
   "website": "https://wscc-ma.org",
   "website_state": "old",
-  "note": "Non-profit Chinese school. The site does not fit a phone. A second number on the site is 978-223-5051.",
+  "note": "Non-profit Chinese school. The site does not fit a phone. Second number on the site: 978-223-5051.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://wscc-ma.org/",
-   "https://wscc-ma.org/index.php?page=contacts"
+   "https://wscc-ma.org/index.php?page=contacts",
+   "https://wscc-ma.org/index.php?page=summer"
   ],
   "date": "2026-12-25",
-  "wrong": "Your site is tiny on a phone, I had to pinch to read it.",
+  "wrong": "Your website is tiny on a phone, you have to pinch to read it.",
   "offer": "class schedule and sign-up that fit a phone",
   "hours": "Office Fri 2-7pm (today is Christmas)",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wnc-303",
   "name": "Italian with Sabrina",
-  "open": "probably",
-  "why": "Own site with phone is up; newest event on it is April 2019, nothing dated 2026",
+  "open": "unsure",
+  "why": "Own site is up with the phone, but its newest event is April 2019 and it is marked 2015; nothing recent found",
   "phone": "(781) 354-3233",
   "phone_ok": "site",
   "website": "https://www.italianwithsabrina.org",
   "website_state": "old",
-  "note": "Lessons run from a home. The site fits a phone but looks untouched for years, so confirm lessons are still running.",
+  "note": "Site fits a phone but looks untouched for years. Ask first whether lessons are still running.",
   "skip": "",
   "ask_for": "Sabrina Amadei",
   "stars": "",
-  "page": "https://www.facebook.com/ItalianWithSabrina",
+  "page": "https://www.facebook.com/351190941623193",
   "source": [
    "https://www.italianwithsabrina.org/",
    "https://www.italianwithsabrina.org/events",
    "https://www.italianwithsabrina.org/class-schedule"
   ],
   "date": "2026-12-25",
-  "wrong": "The newest thing on your website's events page is from 2019.",
-  "offer": "current class times and a sign-up button",
-  "hours": "Lessons Mon-Thu 9am-9pm",
-  "looks": 1
+  "wrong": "",
+  "offer": "",
+  "hours": "Lessons Mon-Thu 9am-9pm; none listed Friday",
+  "looks": 2
  },
  {
   "id": "Wnc-318",
@@ -393,7 +395,7 @@
   "phone_ok": "listed",
   "website": "https://cjconstantinelaw.com",
   "website_state": "down",
-  "note": "Website is dead: certificate warning on https, Site Not Found on http. No dated 2026 sign seen.",
+  "note": "Website is dead: certificate warning on https, Site not found on http. No dated 2026 sign seen.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -405,10 +407,10 @@
    "http://cjconstantinelaw.com"
   ],
   "date": "2026-12-25",
-  "wrong": "I looked you up and cjconstantinelaw.com shows a Site Not Found page.",
+  "wrong": "I looked you up and cjconstantinelaw.com shows a Site not found page.",
   "offer": "your practice areas and how to reach you",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wnc-402",
@@ -442,22 +444,22 @@
   "phone_ok": "listed",
   "website": "http://spavinslegal.com",
   "website_state": "down",
-  "note": "Estate planning, trusts and probate. Website has expired. No dated 2026 sign seen.",
+  "note": "Estate planning, trusts and probate. Website has expired. Phone seen only on directories. No dated 2026 sign seen.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "http://spavinslegal.com",
    "https://www.avvo.com/estate-planning-lawyer/ma/winchester.html",
    "https://www.martindale.com/estate-planning-lawyers/winchester/massachusetts",
-   "https://beforeattorney.pages.dev/estate-planning-attorney/massachusetts/winchester",
-   "http://spavinslegal.com"
+   "https://beforeattorney.pages.dev/estate-planning-attorney/massachusetts/winchester"
   ],
   "date": "2026-12-25",
   "wrong": "I looked you up and spavinslegal.com says Website Expired.",
   "offer": "your estate planning and probate services",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wnc-415",
@@ -657,26 +659,26 @@
   "id": "Wnc-543",
   "name": "Maffa Construction",
   "open": "probably",
-  "why": "Several directory listings agree on address and phone; nothing dated 2026",
+  "why": "Yellow Pages and other directories agree on address and phone; nothing dated 2026",
   "phone": "(781) 844-8706",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Only directory pages found. Listings mention carpentry and bathroom remodeling.",
+  "note": "Only directory pages seen; the Facebook page on record needs a login. Listed for carpentry work such as sheds, trim and handrails.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/1481619308801057",
   "source": [
-   "https://www.homeyou.com/maffa-construction-suite-717-wi",
    "https://maffaconstruction.localsearch.com/",
-   "https://www.yellowpages.com/winchester-ma/mip/maffa-construction-484810165"
+   "https://www.yellowpages.com/winchester-ma/mip/maffa-construction-484810165",
+   "https://www.homeyou.com/maffa-construction-suite-717-wi"
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for you, only directory listings.",
-  "offer": "photos of your carpentry and remodeling work",
+  "offer": "photos of your carpentry work",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wnc-547",
@@ -729,50 +731,53 @@
   "id": "Wnc-562",
   "name": "Marilyn R. Capek, Md",
   "open": "probably",
-  "why": "Several doctor directories agree on suite 308 and phone and list new patients accepted; undated",
+  "why": "Doctor directories agree on Suite 308 and phone; MapQuest shows a review about a year old; nothing dated 2026",
   "phone": "(781) 729-3150",
   "phone_ok": "listed",
   "website": "http://capekdermatology.com",
   "website_state": "down",
-  "note": "Dermatologist in Suite 308. Website address shows No Such Website.",
+  "note": "Dermatologist in Suite 308. Website says the site was deleted. No retirement or closing notice found.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://www.everydayhealth.care/providers/411179/dr-marilyn-r-capek-md/",
+   "https://capekdermatology.com",
+   "https://www.doximity.com/pub/marilyn-capek-md",
    "https://medifind.com/doctors/marilyn-r-capek/8287350",
-   "https://capekdermatology.com"
+   "https://startpage.mapquest.com/us/massachusetts/capek-marilyn--md-377084089",
+   "https://www.everydayhealth.care/providers/411179/dr-marilyn-r-capek-md/"
   ],
   "date": "2026-12-25",
-  "wrong": "I looked you up and capekdermatology.com just says No Such Website.",
+  "wrong": "I looked you up and capekdermatology.com says the site has been deleted.",
   "offer": "how to book a skin appointment",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wnc-575",
   "name": "Clipco Landscaping",
-  "open": "probably",
-  "why": "Listings agree on the phone; newest review seen is from August 2024",
+  "open": "unsure",
+  "why": "Newest review seen is from 2024 and their web address is disconnected; nothing dated 2026",
   "phone": "(781) 721-2547",
   "phone_ok": "listed",
   "website": "https://www.clipcolandscaping.com",
   "website_state": "down",
-  "note": "Their web address shows a Wix domain error. Nothing dated 2026 found.",
+  "note": "Their web address shows a Wix domain error. Confirm they are still working before pitching.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/207500899354844",
   "source": [
    "https://www.clipcolandscaping.com/",
-   "https://phoenix.aws.mapquest.com/us/massachusetts/clipco-landscaping-378072850"
+   "https://phoenix.aws.mapquest.com/us/massachusetts/clipco-landscaping-378072850",
+   "https://checkbook.org/ma/winchester/landscapers/ratings"
   ],
   "date": "2026-12-25",
-  "wrong": "I looked you up and clipcolandscaping.com just shows a Wix domain error.",
-  "offer": "photos of your lawns and an estimate button",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Wnc-591",

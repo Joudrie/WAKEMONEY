@@ -8,7 +8,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 
 | Town | Places | Green | Looked up | Ready to call | Second look |
 |---|---|---|---|---|---|
-| Winchester | 1,607 | 13 | 40 | 8 | 0 |
+| Winchester | 1,607 | 13 | 40 | 6 | 6 |
 | Burlington | 4,026 | 39 | 40 | 10 | 10 |
 | Andover | 3,061 | 37 | 40 | 3 | 3 |
 | North Andover | 2,848 | 60 | 40 | 8 | 8 |
@@ -18,13 +18,13 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Waltham | 6,627 | 78 | 40 | 13 | 13 |
 | Lexington | 3,063 | 36 | 40 | 5 | 5 |
 | Tewksbury | 2,003 | 46 | 40 | 15 | 0 |
-| **All** | **30,366** | **463** | **400** | **107** | **53** |
+| **All** | **30,366** | **463** | **400** | **105** | **59** |
 
 ## The five best in each town
 
 Best first, only from the ones we looked up.
 
-**Winchester:** Maffa Construction, (781) 844-8706; Clipco Landscaping, (781) 721-2547; Currie & Associates, (781) 756-1000; Winchester School Of Chinese Culture, (617) 909-2497; Marilyn R. Capek, Md, (781) 729-3150
+**Winchester:** Maffa Construction, (781) 844-8706; Currie & Associates, (781) 756-1000; Winchester School Of Chinese Culture, (617) 909-2497; Marilyn R. Capek, Md, (781) 729-3150; Claire Constantine Law, (781) 729-1011
 
 **Burlington:** Highland Dental Studio, (781) 552-5198; Little Steps Child Care, (781) 273-0027; Law Offices of Gary F Romagna & Associates, (781) 229-0077; CCC Seamless Gutters, (781) 933-5011; EASE hair studio, (781) 365-0739
 
