@@ -21,6 +21,8 @@ All the fields are explained in `~/fronts/src/maker/tools/maker/SITE.md`. Copy t
 |---|---|
 | `node page.mjs <slug> …` | builds it into `~/fronts/out/<slug>/` |
 | `bash ~/fronts/engine/slot.sh node see.js x.png <slug> …` | the first phone screens. `--full` the whole page, `--desk` a computer, `--k 1` with the piece moving, `<slug>/menu` another page |
+| `node taken.mjs [word]` | which styles, pieces and colors are taken, by town and trade |
+| `python3 straighten.py photo.jpg out.webp <4 corners>` | a sign or storefront shot at an angle, straight. Makes a bigger difference than anything else |
 | `bash check.sh <slug> …` | phone and computer, every tap, every fact. Must end with `0 bad` |
 | `bash ~/fronts/engine/slot.sh node show.js <slug> …` | the texted picture, the piece by itself and the 10 second clip, in `work/fronts/<slug>/`. About 40 seconds each |
 
@@ -31,12 +33,14 @@ All the fields are explained in `~/fronts/src/maker/tools/maker/SITE.md`. Copy t
 4. **Read every line on every page.** The engine fills in lines for the kind of business ("Who's cooking"). Change or remove what isn't true here.
 5. **Style**: `classic` formal and quiet, `clean` the job right on the first screen, `bold` like the side of a truck, `warm` a shopfront with an OPEN sign, `photo` a wall of pictures (six good ones or more). Two of the same trade in the same town never look alike.
 6. **Colors** from their logo, sign or shop.
-7. **Photos** do more than anything else. Best first, straight, sharp. Only ones the business itself put out. No faces, no kids, no readable plates, no reviewers' photos. Crop so the shop or its sign can be read (`"focus": "50% 40%"`), and keep the moving piece off signs, faces and words. No good photo is better than a poor one: then the piece is the picture.
-8. **Logo**: readable, never stretched, never invented. Tiny or blurry: redraw it with the same words, colors and shapes, and say so in `notes.src`.
+7. **Photos** do more than anything else. Best first, straight, sharp. Only ones the business itself put out. No faces, no kids, no readable plates, no reviewers' photos. Crop so the shop or its sign can be read (`"focus": "50% 40%"`), and keep the moving piece off signs, faces and words. To move it, in `sites/<slug>.css`: `@media(max-width:899px){[data-style] .hero .piece.piece.piece.piece.small{inset:auto auto 12px 12px}}` (top right bottom left). No good photo is better than a poor one: then the piece is the picture.
+8. **Logo**: readable, never stretched, never invented. A long sign may break its words over two lines, so it's readable on a phone. Tiny or blurry: redraw it with the same words, colors and shapes, and say so in `notes.src`.
 
 ## Words
 Plain, short, like a person talking. No exclamation marks, no long dashes, no "elevate", "nestled", "passion". `home.say` is one or two plain sentences with the town.
-**True only.** Everything comes from the fact file. No made-up price, year, review, award, staff, hours or claim such as "licensed", "best", "free", "family owned". Prices only if they published them, and every line in a list makes sense alone ("Full highlights, with a cut").
+**True only.** Everything comes from the fact file. No made-up price, year, review, award, staff, hours or claim such as "licensed", "best", "free", "family owned". No list of services anywhere? Then the plain things every place like this does, each with `"guess": 1`: the bottom of the page says a few details are a best guess, and it goes on Sean's list of things to ask. Never a guess for anything else.
+**Hours**: sources disagree or are missing? Leave `hours` out and put only what they agree on in `hoursNote`, such as "Open Monday to Friday". On the big holidays the page says nothing about open or closed by itself.
+Prices only if they published them, and every line in a list makes sense alone ("Full highlights, with a cut").
 A home address, or one you're not sure about, stays off: leave `at` out and give `area`.
 
 ## The piece

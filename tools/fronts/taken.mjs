@@ -1,0 +1,4 @@
+// Which styles, pieces and colors are taken.   node tools/fronts/taken.mjs [word, such as saugus, barber, bold or dent.js]
+import fs from 'fs'; const d = import.meta.dirname + '/sites/', w = (process.argv[2] || '').toLowerCase(); const { default: P } = await import('./places.mjs');
+const L = fs.readdirSync(d).filter(f => f.endsWith('.json')).map(f => { const s = JSON.parse(fs.readFileSync(d + f, 'utf8')), slug = f.slice(0, -5), use = s.piece ? s.piece.use || P.find(p => p.slug == slug)?.kind || 'own' : 'none'; return [s.town || '', [].concat(s.what || s.kind).join(' '), s.style, use + '.js', Object.values(s.colors || {}).join(' '), slug]; }).filter(r => !w || r.join(' ').toLowerCase().includes(w)).sort((a, b) => (a[1] + a[0]).localeCompare(b[1] + b[0]));
+const n = [0, 1, 2, 3, 4].map(i => Math.min(34, Math.max(...L.map(r => r[i].length)))); for (const r of L) console.log(r.map((x, i) => i < 5 ? x.slice(0, 34).padEnd(n[i]) : x).join('  '));
