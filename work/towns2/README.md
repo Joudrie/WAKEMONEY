@@ -11,14 +11,14 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Winchester | 1,607 | 13 | 0 | 0 | 0 |
 | Burlington | 4,026 | 39 | 0 | 0 | 0 |
 | Andover | 3,061 | 38 | 0 | 0 | 0 |
-| North Andover | 2,848 | 60 | 0 | 0 | 0 |
+| North Andover | 2,848 | 60 | 40 | 13 | 0 |
 | Methuen | 2,873 | 58 | 40 | 16 | 0 |
 | Dracut | 1,600 | 42 | 0 | 0 | 0 |
 | Billerica | 2,658 | 56 | 0 | 0 | 0 |
 | Waltham | 6,627 | 78 | 0 | 0 | 0 |
 | Lexington | 3,063 | 36 | 0 | 0 | 0 |
 | Tewksbury | 2,003 | 47 | 0 | 0 | 0 |
-| **All** | **30,366** | **467** | **40** | **16** | **0** |
+| **All** | **30,366** | **467** | **80** | **29** | **0** |
 
 ## The five best in each town
 
@@ -30,7 +30,7 @@ Best first, only from the ones we looked up.
 
 **Andover:** not looked up yet
 
-**North Andover:** not looked up yet
+**North Andover:** The Lush Group, (978) 880-8095; Bradford Medical Associates, (978) 651-2150; Timothy A. Giard & Son Plumbing & Heating Inc, (978) 689-8336; Oakley O'sullivan And Eaton, (978) 474-4447; Dr. Ian M. Turner Periodontics and Implant Surgery, (978) 975-1233
 
 **Methuen:** Law Office of Rachel L. Judkins, (978) 687-9154; Precise Physical Therapy, (978) 455-4254; A Plus Two Autobody Inc, (978) 794-2040; E&W Auto Body, (978) 423-9147; Carmen R Corsaro Law Offices, (978) 683-8418
 
