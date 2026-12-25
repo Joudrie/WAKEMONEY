@@ -1,0 +1,239 @@
+{
+ "kind": "body",
+ "style": "classic",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Inline Autobody",
+ "at": "94 Foster St",
+ "town": "Peabody",
+ "state": "MA",
+ "zip": "01960",
+ "what": "Auto body shop",
+ "phone": "(978) 531-6762",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "social": {
+  "facebook": "https://www.facebook.com/InlineAutobodyPeabody/"
+ },
+ "colors": {
+  "main": "#1d4a2e",
+  "second": "#dfe3e4"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 0,
+  "big": "card"
+ },
+ "piece": {
+  "use": "car",
+  "hint": "Tap the dent",
+  "what": "A little car with a dent in the door that pops out",
+  "opt": {
+   "paints": [
+    "#d9dde0",
+    "#b3202a",
+    "#2b4f9e",
+    "#2f7d4c"
+   ],
+   "tag": "INLINE"
+  }
+ },
+ "home": {
+  "say": "Auto body work on Foster Street in Peabody. Open weekdays, 8 to 5.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we fix"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Look for the",
+      "green stripe"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Bring it in"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got hit? Call us"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "damage-photos",
+  "insurance",
+  "is-it-ready",
+  "before-after",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get an estimate",
+   "short": "Estimate"
+  },
+  "damage-photos": {
+   "label": "Send photos",
+   "icon": "camera",
+   "soon": "People will send pictures of the damage from their phone."
+  },
+  "insurance": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "People will send the claim number before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "before-after": {
+   "label": "Before & after",
+   "icon": "images",
+   "soon": "Photos of your jobs, before and after."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Collision repair",
+     "note": "After an accident",
+     "guess": 1
+    },
+    {
+     "name": "Dents and scratches",
+     "guess": 1
+    },
+    {
+     "name": "Bumpers",
+     "guess": 1
+    },
+    {
+     "name": "Paint",
+     "note": "One panel or more",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Inline Autobody is at 94 Foster St in Peabody, in the gray building with the green stripe.",
+   "The sign is over the garage doors. Call first, or drive over and show us the damage."
+  ]
+ },
+ "quote": {
+  "label": "Get it ready",
+  "ask": [
+   "Year, make and model?",
+   "What happened?",
+   "Is it going through insurance?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we fix"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "What happened",
+    "to the car?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Look for the",
+    "green stripe"
+   ],
+   "parts": [
+    "about"
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Bring it in"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Got hit: Tell the shop what happened.",
+   "Fixed: Dents out, fresh paint.",
+   "Ready: Pick it up on Foster Street."
+  ],
+  "src": "The logo is redrawn from your sign."
+ }
+}

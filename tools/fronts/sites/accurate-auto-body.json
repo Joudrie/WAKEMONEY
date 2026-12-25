@@ -1,0 +1,238 @@
+{
+ "kind": "body",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Accurate Auto Body",
+ "at": "68 Winn St",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "what": "Auto body shop",
+ "phone": "(781) 935-5010",
+ "hours": {
+  "mon": [
+   "8:00-16:00"
+  ],
+  "tue": [
+   "8:00-16:00"
+  ],
+  "wed": [
+   "8:00-16:00"
+  ],
+  "thu": [
+   "8:00-16:00"
+  ],
+  "fri": [
+   "7:00-12:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "social": {
+  "facebook": "https://www.facebook.com/people/Accurate-Auto-Body/100086946434988/"
+ },
+ "colors": {
+  "main": "#c4212b",
+  "second": "#bcd6f2"
+ },
+ "piece": {
+  "use": "neon",
+  "hint": "Give it a tap",
+  "what": "One line that draws a car, which then gets its paint"
+ },
+ "home": {
+  "say": "Collision repair, frame repair and auto glass on Winn Street in Woburn.",
+  "photo": "shop",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "From mild",
+      "to wild"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Bring it by"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got hit? Call us"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "damage-photos",
+  "insurance",
+  "is-it-ready",
+  "before-after",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get an estimate",
+   "short": "Estimate"
+  },
+  "damage-photos": {
+   "label": "Send photos",
+   "icon": "camera",
+   "soon": "People will send pictures of the damage from their phone."
+  },
+  "insurance": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "People will send the claim number before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "before-after": {
+   "label": "Before & after",
+   "icon": "images",
+   "soon": "Photos of your jobs, before and after."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Collision repair",
+     "note": "After an accident"
+    },
+    {
+     "name": "Frame repair"
+    },
+    {
+     "name": "Color matching",
+     "note": "So the new paint matches the rest"
+    },
+    {
+     "name": "Auto glass replacement"
+    },
+    {
+     "name": "Insurance work"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "shop",
+   "alt": "A green classic car in front of the white Accurate Auto Body building with its red stripe",
+   "focus": "50% 30%"
+  },
+  {
+   "file": "plane",
+   "alt": "The nose of a small white plane with a red propeller cone and red and blue stripes",
+   "focus": "45% 45%"
+  }
+ ],
+ "about": {
+  "text": [
+   "Accurate Auto Body is at 68 Winn St in Woburn, in the white building with the red stripe.",
+   "The goal is to put any vehicle back to the way it was before the accident. The work goes from mild to wild."
+  ],
+  "photo": "plane"
+ },
+ "quote": {
+  "label": "Get it ready",
+  "ask": [
+   "Year, make and model?",
+   "Is it going through insurance?",
+   "What happened?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "What happened",
+    "to the car?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "From mild",
+    "to wild"
+   ],
+   "parts": [
+    "about"
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Bring it by"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Got hit: Tell the shop what happened.",
+   "Fixed: Straight frame, matching color.",
+   "Ready: Pick it up on Winn Street."
+  ],
+  "src": "The photos came from your own Facebook page."
+ }
+}

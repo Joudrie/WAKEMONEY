@@ -1,0 +1,6 @@
+/* the round piece is dark so the drawn line shows, and it stays off the words and the phone number on the sign */
+.hero .piece.piece.piece.small{--dot:#10162e}
+@media(max-width:899px){[data-style=clean] .hero .piece.piece.piece.small{inset:10px 10px auto auto;--d:92px}}
+@media(min-width:900px){[data-style=clean] .hero .piece.piece.piece.small{inset:12px auto auto 12px;--d:112px}}
+/* the still picture keeps its own size: this style's rule for photos stretched it over the sign */
+.home .hero .h-pic .piece.small img.still.still{width:calc(var(--px)*var(--iw));height:auto;object-fit:contain;background:none}

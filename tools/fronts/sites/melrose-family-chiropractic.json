@@ -1,0 +1,91 @@
+{
+ "kind": "clinic",
+ "type": "chiro",
+ "style": "classic",
+ "letters": "large",
+ "wants": { "book": 1, "moving": 0, "docs": 0 },
+ "name": "Melrose Family Chiropractic",
+ "full": "Melrose Family Chiropractic & Sports Injury Centre",
+ "at": "653 Main St",
+ "town": "Melrose",
+ "state": "MA",
+ "zip": "02176",
+ "what": "Chiropractic & sports injury",
+ "phone": "(781) 665-1497",
+ "email": "info@melrosefamilychiropractic.com",
+ "hours": {
+  "mon": ["9:00-12:00", "14:30-18:30"], "tue": ["7:00-12:00", "14:00-17:00"], "wed": ["9:00-12:00", "14:30-18:30"], "thu": ["7:00-11:00", "14:30-19:00"], "fri": ["7:00-13:00"], "sat": [], "sun": []
+ },
+ "social": { "facebook": "https://www.facebook.com/melrosefamchiro/" },
+ "colors": { "main": "#1d1f4d", "second": "#ffcc33" },
+ "motif": "waves",
+ "home": {
+  "say": "Chiropractic care and sports injuries on Main Street in Melrose, with Dr. O’Dwyer and Dr. Swensen.",
+  "photo": "back",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["people", { "head": ["Your two doctors"] }],
+   ["hours", { "head": ["Office hours"] }],
+   ["note", { "line": "Need a visit? Call the office" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["dot-exam", "sports", "massage", "forms", "people", "directions"],
+ "actions": {
+  "book": { "label": "Ask for a visit", "short": "Visit" },
+  "dot-exam": { "label": "DOT exam", "icon": "truck", "soon": "Truck and bus drivers will ask for their DOT medical exam here." },
+  "sports": { "label": "Sports injuries", "icon": "dumbbell", "soon": "A page about how you work with athletes, in your own words." },
+  "massage": { "label": "Massage", "icon": "hand", "soon": "People will ask for a massage time here." },
+  "forms": { "label": "Patient forms", "icon": "file-text", "soon": "Your forms, to print and fill out at home." },
+  "people": { "label": "The doctors" }
+ },
+ "list": [
+  { "name": "Care", "items": [
+   { "name": "Chiropractic care", "note": "For the whole family" },
+   { "name": "Sports injuries", "note": "Athletes of all ages, from beginners up" },
+   { "name": "Massage therapy", "note": "Call the office to set a time" },
+   { "name": "DOT medical exams", "note": "For commercial drivers" }
+  ] },
+  { "name": "Techniques", "items": [
+   { "name": "Graston Technique", "note": "In use here since 2002" },
+   { "name": "Active Isolated Stretching" },
+   { "name": "Corrective exercises" },
+   { "name": "Kinesiotape" }
+  ] },
+  { "name": "Also here", "items": [
+   { "name": "Ultrasound, electric stimulation and cold laser" },
+   { "name": "Orthotics and arch supports" },
+   { "name": "Nutritional supplements" }
+  ] }
+ ],
+ "photos": [
+  { "file": "back", "alt": "The drawing of a back from the office’s own website, white and blue on navy", "focus": "30% 40%" }
+ ],
+ "people": [
+  { "name": "Dr. Deanna O’Dwyer", "job": "Chiropractor", "say": "Studied at UMass Amherst and the Los Angeles College of Chiropractic, with more study in neurology, sports injury, pediatrics and orthopedics. Certified in the Webster Technique." },
+  { "name": "Dr. David Swensen", "job": "Chiropractor", "say": "Studied exercise science at UMass Amherst, then the Los Angeles College of Chiropractic. A fellow of the Academy of Chiropractic Orthopedics, a strength and conditioning specialist and a swimming coach." }
+ ],
+ "about": {
+  "text": [
+   "Dr. Deanna O’Dwyer and Dr. David Swensen have worked with families in Melrose and the towns around it since 1991.",
+   "Care is planned for each person. When you need another kind of help, we send you to the right people."
+  ]
+ },
+ "book": { "lead": 1, "ask": "What do you need?", "what": ["Chiropractic visit", "Sports injury", "Massage", "DOT exam"] },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Need a visit? Call the office" }]] },
+  { "id": "about", "nav": "Doctors", "head": ["Your two doctors"], "parts": [["people", {}], ["about", { "head": ["In Melrose", "since 1991"] }]] },
+  { "id": "book", "nav": "Appointments", "head": ["Ask for a visit"], "parts": [["book", {}], ["hours", { "head": ["Office hours"] }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Find us"], "parts": [["hours", {}]] }
+ ],
+ "ask": [
+  "Are the hours on your old site still right?",
+  "Do you still do DOT exams and massage?",
+  "Your old site says Dr. O’Dwyer also works with horses and dogs. Want that on here?",
+  "Which insurance do you take?"
+ ],
+ "ok": { "2002": "Graston Technique in use since 2002, their own techniques page" },
+ "notes": { "beats": ["Your back: Care planned for each person.", "Your sport: Beginners and athletes of all ages.", "Your doctors: On Main Street in Melrose since 1991."], "src": "The drawing is redrawn from your website." }
+}

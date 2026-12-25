@@ -1,0 +1,4 @@
+/* two doctors without photos: one under the other on a phone, two wide columns on a computer, so the lines aren't three words long */
+.p-people .crew{gap:32px 56px}.p-people .crew li{flex:0 1 100%}@media(min-width:900px){.p-people .crew li{flex-basis:360px}}
+/* two stretches a day: no single number left on its own line */
+.week td{text-wrap:balance}

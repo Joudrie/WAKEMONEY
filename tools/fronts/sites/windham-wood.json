@@ -1,0 +1,303 @@
+{
+ "kind": "builder",
+ "type": "carpenter",
+ "style": "photo",
+ "wants": {
+  "quote": 1
+ },
+ "name": "Windham Wood Interiors",
+ "full": "Windham Wood Interiors Corporation",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "area": [
+  "New England"
+ ],
+ "phone": "(781) 932-8572",
+ "what": "Custom millwork",
+ "colors": {
+  "main": "#1d3b2a",
+  "second": "#e0b27c"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 1
+ },
+ "home": {
+  "say": "Bars, wall panels, counters and cabinets for restaurants, hotels, offices and homes. A family business in Woburn since 1987.",
+  "photo": "bar",
+  "parts": [
+   "do",
+   [
+    "photos",
+    {
+     "head": [
+      "You may have",
+      "sat here"
+     ],
+     "only": [
+      "dining",
+      "licks",
+      "charles",
+      "panels"
+     ]
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "In Woburn",
+      "since 1987"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got drawings?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "photos",
+  "services",
+  "send-drawings",
+  "book",
+  "for-builders",
+  "reviews"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get a quote",
+   "short": "Quote"
+  },
+  "photos": {
+   "label": "Our work",
+   "short": "Photos"
+  },
+  "send-drawings": {
+   "label": "Send drawings",
+   "icon": "upload",
+   "soon": "People will send you the plans, or a sketch with sizes."
+  },
+  "book": {
+   "label": "Book a visit",
+   "icon": "calendar-days",
+   "soon": "People will pick a day for you to come measure."
+  },
+  "for-builders": {
+   "label": "For builders",
+   "icon": "hammer",
+   "soon": "A page for contractors and architects, with its own form."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "What we make",
+   "photo": "counter",
+   "items": [
+    {
+     "name": "Custom millwork"
+    },
+    {
+     "name": "Cabinets and casework"
+    },
+    {
+     "name": "Wall panels"
+    },
+    {
+     "name": "Solid surface countertops"
+    },
+    {
+     "name": "Laminate counters and cabinets"
+    },
+    {
+     "name": "Storefronts"
+    }
+   ]
+  },
+  {
+   "name": "Who it’s for",
+   "photo": "charles",
+   "items": [
+    {
+     "name": "Restaurants and bars"
+    },
+    {
+     "name": "Hotels"
+    },
+    {
+     "name": "Offices and banks"
+    },
+    {
+     "name": "Hospitals",
+     "note": "Cabinets"
+    },
+    {
+     "name": "Libraries and community centers"
+    },
+    {
+     "name": "Homes"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "bar",
+   "alt": "A long bar with a metal top, white stools and a brick wall behind it",
+   "say": "Alta Strada",
+   "focus": "50% 60%"
+  },
+  {
+   "file": "metbar",
+   "alt": "The Met Bar, with red leather stools and bottles lit from behind",
+   "say": "The Met Bar"
+  },
+  {
+   "file": "counter",
+   "alt": "A tall counter of wood blocks with stools on both sides",
+   "say": "Myers + Chang"
+  },
+  {
+   "file": "dining",
+   "alt": "Paneled walls and long benches in a sunny dining room",
+   "say": "Stephanie’s"
+  },
+  {
+   "file": "licks",
+   "alt": "Red counters and chalkboard menus at an ice cream shop",
+   "say": "J.P. Licks"
+  },
+  {
+   "file": "charles",
+   "alt": "A long wall of wood panels and cabinets",
+   "say": "The Charles Hotel"
+  },
+  {
+   "file": "wall",
+   "alt": "A maple wall with a black counter and cabinets",
+   "say": "Conference room"
+  },
+  {
+   "file": "desk",
+   "alt": "A pale wood reception desk with flowers on it",
+   "say": "Art gallery desk"
+  },
+  {
+   "file": "panels",
+   "alt": "White wall panels beside tall windows",
+   "say": "Stephanie’s"
+  }
+ ],
+ "about": {
+  "text": [
+   "Windham Wood is a family business. It has been in Woburn since 1987.",
+   "We make architectural millwork, cabinets and counters, and we work with you from the start of the job until it’s finished."
+  ],
+  "photo": "desk"
+ },
+ "quote": {
+  "label": "Get it ready",
+  "ask": [
+   "What do you need made?",
+   "Where does it go?",
+   "Do you have drawings?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Our work"
+   ],
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got drawings?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got drawings?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Quote",
+   "head": [
+    "Tell us",
+    "about the job"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "In Woburn",
+    "since 1987"
+   ],
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got drawings?"
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "src": "The logo and photos came from your own page online, just to show you how it could look."
+ }
+}

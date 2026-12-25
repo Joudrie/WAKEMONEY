@@ -1,0 +1,242 @@
+{
+ "kind": "garage",
+ "style": "bold",
+ "wants": {
+  "book": 1,
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Burkes Automotive",
+ "at": "71 Main St",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "what": "Auto repair",
+ "phone": "(781) 933-9866",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "social": {
+  "facebook": "https://www.facebook.com/people/Burkes-Automotive/61558293773130/"
+ },
+ "colors": {
+  "main": "#0b0c0d",
+  "second": "#8fabb1"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 0,
+  "big": 1,
+  "light": 1
+ },
+ "piece": {
+  "use": "wheel",
+  "hint": "Spin it",
+  "what": "A car wheel with Burkes Automotive on the tire",
+  "opt": {
+   "words": [
+    "BURKES",
+    "AUTOMOTIVE"
+   ]
+  }
+ },
+ "home": {
+  "say": "Car repair and inspections on Main Street in Woburn. In business since 1951.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Since 1951"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Does yours need a look?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "inspection",
+  "warning-light-on",
+  "quote",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "book": {
+   "label": "Book a repair",
+   "short": "Book",
+   "icon": "calendar-days",
+   "soon": "People will pick a day here. You say yes, or call them with another one."
+  },
+  "inspection": {
+   "label": "Inspection sticker",
+   "icon": "badge-check",
+   "soon": "People will see when you do inspections and what to bring."
+  },
+  "warning-light-on": {
+   "label": "Warning light on?",
+   "icon": "triangle-alert",
+   "soon": "People will tell you the car and which light, before they drive in."
+  },
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Car inspections"
+    },
+    {
+     "name": "Brakes",
+     "guess": 1
+    },
+    {
+     "name": "Oil changes",
+     "guess": 1
+    },
+    {
+     "name": "Check engine light",
+     "note": "Find out what it means",
+     "guess": 1
+    },
+    {
+     "name": "Tires and batteries",
+     "guess": 1
+    },
+    {
+     "name": "Steering and suspension",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Burkes Automotive has been in business since 1951. The shop is at 71 Main St in Woburn.",
+   "Open Monday to Friday, 8 to 5. Call before you come, or stop in."
+  ]
+ },
+ "quote": {
+  "label": "Get it ready",
+  "ask": [
+   "Year, make and model?",
+   "What’s it doing?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Does yours need a look?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What’s it",
+    "doing?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Since 1951"
+   ],
+   "parts": [
+    "about"
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Something’s off: Tell the shop what it’s doing.",
+   "Fixed: On Main Street in Woburn.",
+   "Since 1951: It’s on the logo."
+  ],
+  "src": "The logo came from your own Facebook page."
+ }
+}

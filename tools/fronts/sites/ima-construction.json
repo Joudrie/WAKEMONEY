@@ -1,0 +1,286 @@
+{
+ "kind": "roofer",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "IMA Construction",
+ "full": "IMA Construction Corp.",
+ "town": "Stoneham",
+ "state": "MA",
+ "zip": "02180",
+ "phone": "(857) 540-6399",
+ "what": "Roofing, siding, gutters",
+ "colors": {
+  "main": "#1b1a1c",
+  "second": "#c74f49"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 1
+ },
+ "piece": {
+  "use": "roof",
+  "hint": "Tap the roof",
+  "what": "A roof whose shingles flip to a new color in one wave"
+ },
+ "home": {
+  "say": "A roofing company in Stoneham since 1995. The owner is on hand at every job.",
+  "photo": "truck",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ]
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Up on",
+      "the roof"
+     ],
+     "only": [
+      "crane",
+      "church",
+      "crew"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "The owner",
+      "is on the job"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Roof leaking?",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "send-a-photo",
+  "photos",
+  "storm-damage",
+  "pick-your-shingles",
+  "book",
+  "reviews"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Free estimate",
+   "short": "Estimate"
+  },
+  "photos": {
+   "label": "Our jobs",
+   "short": "Photos"
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "People will send a picture of the roof or the stain on the ceiling."
+  },
+  "storm-damage": {
+   "label": "Storm damage",
+   "icon": "cloud-lightning",
+   "soon": "What to take photos of and who to call first."
+  },
+  "pick-your-shingles": {
+   "label": "Pick your shingles",
+   "icon": "palette",
+   "soon": "People will see each color on a house first."
+  },
+  "book": {
+   "label": "Book a visit",
+   "icon": "calendar-days",
+   "soon": "People will pick a day for you to come look at the roof."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "Roofs",
+   "items": [
+    {
+     "name": "Shingle roofs"
+    },
+    {
+     "name": "Slate roofs"
+    },
+    {
+     "name": "Flat rubber roofs",
+     "note": "EPDM and TPO"
+    },
+    {
+     "name": "Torch down roofs"
+    },
+    {
+     "name": "Roof coatings"
+    },
+    {
+     "name": "Leaks and repairs"
+    }
+   ]
+  },
+  {
+   "name": "The rest of the outside",
+   "items": [
+    {
+     "name": "Siding"
+    },
+    {
+     "name": "Gutters"
+    },
+    {
+     "name": "Decks and porches"
+    },
+    {
+     "name": "Carpentry"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "truck",
+   "alt": "The IMA Construction pickup in front of a new house, with Roofing, Siding, Gutters on the door",
+   "say": "The IMA truck",
+   "focus": "70% 78%"
+  },
+  {
+   "file": "crane",
+   "alt": "A crane lifting supplies onto the roof of a brick building",
+   "say": "A roof by crane"
+  },
+  {
+   "file": "church",
+   "alt": "A lift up at the roof of a brick church",
+   "say": "St. Joseph Church"
+  },
+  {
+   "file": "crew",
+   "alt": "A crew on the roof of a new house",
+   "say": "New house, new roof",
+   "focus": "50% 20%"
+  }
+ ],
+ "about": {
+  "text": [
+   "IMA started in 1995. When you call, the owner is the one who calls you back, and the owner is there on every job.",
+   "We’re GAF certified and work on homes, condos, churches and offices, all over Massachusetts."
+  ],
+  "photo": "crew"
+ },
+ "quote": {
+  "label": "Get it ready",
+  "ask": [
+   "What’s going on with the roof?",
+   "What town are you in?",
+   "About how old is the roof?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Our jobs"
+   ],
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Roof leaking?",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Roof leaking?",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "Tell us",
+    "about the roof"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "The owner",
+    "is on the job"
+   ],
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Roof leaking?",
+      "act": "call"
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Tear it off: Down to the boards.",
+   "Lay it down: Shingle, slate or rubber.",
+   "Done: The owner is there on every job."
+  ],
+  "src": "The logo and photos came from your own pages online, just to show you how it could look."
+ }
+}

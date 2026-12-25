@@ -1,0 +1,321 @@
+{
+ "kind": "builder",
+ "style": "classic",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "E.A. Colangeli Construction",
+ "full": "E.A. Colangeli Construction Co., Inc.",
+ "town": "Malden",
+ "state": "MA",
+ "zip": "02148",
+ "phone": "(781) 324-9093",
+ "what": "General contractor",
+ "colors": {
+  "main": "#4a2414",
+  "second": "#d99a4e"
+ },
+ "piece": {
+  "use": "house",
+  "hint": "Spin it",
+  "what": "A cedar house that gets built, then the lights come on",
+  "opt": {
+   "built": 1,
+   "colors": {
+    "wall": "#c07a3e",
+    "wing": "#b56f37",
+    "roof": "#a98458",
+    "trim": "#7a4526",
+    "door": "#7a3b1c",
+    "deck": "#8a5a34",
+    "brick": "#8a4a34"
+   }
+  }
+ },
+ "home": {
+  "say": "Homes, condos and commercial buildings, from a contractor in Malden since 1978.",
+  "photo": "house",
+  "parts": [
+   "do",
+   [
+    "photos",
+    {
+     "head": [
+      "Houses, condos",
+      "and a car dealer"
+     ],
+     "only": [
+      "kitchen",
+      "dining",
+      "condos",
+      "nissan"
+     ]
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "How we work"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "From carpenter’s",
+      "apprentice"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Planning a job?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "photos",
+  "services",
+  "send-plans",
+  "book",
+  "commercial",
+  "reviews"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Start a project",
+   "short": "Start"
+  },
+  "photos": {
+   "label": "Our projects",
+   "short": "Photos"
+  },
+  "services": {
+   "label": "How we work"
+  },
+  "send-plans": {
+   "label": "Send your plans",
+   "icon": "upload",
+   "soon": "People will send you the drawings, or just a photo of the site."
+  },
+  "book": {
+   "label": "Book a visit",
+   "icon": "calendar-days",
+   "soon": "People will pick a day for you to come look at the site."
+  },
+  "commercial": {
+   "label": "Commercial jobs",
+   "icon": "building-2",
+   "soon": "A page just for owners, architects and property managers."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "What we take on",
+   "photo": "nissan",
+   "items": [
+    {
+     "name": "New homes and remodeling"
+    },
+    {
+     "name": "Condos and apartments"
+    },
+    {
+     "name": "Offices and medical offices"
+    },
+    {
+     "name": "Car dealerships"
+    },
+    {
+     "name": "Industrial buildings"
+    },
+    {
+     "name": "Historic buildings"
+    }
+   ]
+  },
+  {
+   "name": "How we can run it",
+   "photo": "library",
+   "items": [
+    {
+     "name": "General contracting"
+    },
+    {
+     "name": "Design build"
+    },
+    {
+     "name": "Construction management"
+    },
+    {
+     "name": "Preconstruction",
+     "note": "Before the first shovel"
+    },
+    {
+     "name": "Fast-track jobs"
+    },
+    {
+     "name": "Our own carpenters"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "house",
+   "alt": "A big new house covered in cedar shingles, with green garage doors",
+   "say": "Cedar shingle house",
+   "focus": "55% 50%"
+  },
+  {
+   "file": "kitchen",
+   "alt": "A wood kitchen with a butcher block island and an old-style stove",
+   "say": "The kitchen"
+  },
+  {
+   "file": "dining",
+   "alt": "Wood stairs and trim, looking into the dining room",
+   "say": "The stairs"
+  },
+  {
+   "file": "library",
+   "alt": "Built-in bookshelves around a window seat",
+   "say": "The library"
+  },
+  {
+   "file": "bench",
+   "alt": "A built-in bench under a wood arch",
+   "say": "The hall bench"
+  },
+  {
+   "file": "door",
+   "alt": "A wood front door with windows on both sides",
+   "say": "The front door"
+  },
+  {
+   "file": "nissan",
+   "alt": "The gray Colonial Nissan building with red awnings",
+   "say": "Colonial Nissan, Medford"
+  },
+  {
+   "file": "condos",
+   "alt": "A brick condo building with balconies and arches on the roof",
+   "say": "Seville Place condos"
+  },
+  {
+   "file": "plant",
+   "alt": "A long steel plant from the air",
+   "say": "A steel plant"
+  }
+ ],
+ "about": {
+  "text": [
+   "Enrico A. Colangeli Sr. started in construction in the Army Corps of Engineers. He was a carpenter’s apprentice, then a foreman, a supervisor and a project manager, and then he opened his own company.",
+   "Today it has project managers, supervisors and its own carpenters. We work with owners and architects to finish on time and on budget."
+  ],
+  "photo": "dining"
+ },
+ "quote": {
+  "label": "Get it ready",
+  "ask": [
+   "What are you building?",
+   "What town is it in?",
+   "Do you have plans yet?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Our projects"
+   ],
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Planning a job?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "How we work"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Planning a job?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Start",
+   "head": [
+    "Tell us",
+    "about the job"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "From carpenter’s",
+    "apprentice"
+   ],
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Planning a job?"
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Plan it: Owner, architect and builder together.",
+   "Build it: Our own carpenters on the job.",
+   "Hand it over: On time, on budget."
+  ],
+  "src": "The photos came from your own page online, just to show you how it could look."
+ }
+}

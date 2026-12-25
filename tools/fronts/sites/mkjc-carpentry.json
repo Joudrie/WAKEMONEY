@@ -1,0 +1,296 @@
+{
+ "kind": "builder",
+ "type": "carpenter",
+ "style": "photo",
+ "wants": {
+  "quote": 1
+ },
+ "name": "MKJC Carpentry",
+ "full": "MKJC Carpentry Inc.",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "phone": "(857) 236-6817",
+ "what": "Carpenter",
+ "social": {
+  "facebook": "https://www.facebook.com/people/Mkjc-carpentry-photos/100054294531199/"
+ },
+ "colors": {
+  "main": "#1f3a4d",
+  "second": "#e2b98a"
+ },
+ "home": {
+  "say": "Decks, porches, kitchens, baths and basements in Saugus, from frame to finish.",
+  "photo": "steps",
+  "parts": [
+   "do",
+   [
+    "photos",
+    {
+     "head": [
+      "Outside and in"
+     ],
+     "only": [
+      "kitchen",
+      "room"
+     ]
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we build"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Learned from",
+      "a cabinet maker"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "What are we building?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "photos",
+  "send-a-photo",
+  "book",
+  "decks",
+  "before-after",
+  "reviews"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get an estimate",
+   "short": "Estimate"
+  },
+  "photos": {
+   "label": "Our work",
+   "short": "Photos"
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "People will send a picture of the room or the old deck."
+  },
+  "book": {
+   "label": "Book a visit",
+   "icon": "calendar-days",
+   "soon": "People will pick a day for you to come look at the job."
+  },
+  "decks": {
+   "label": "Plan a deck",
+   "icon": "ruler",
+   "soon": "People will pick the size, the boards and the rails before you come out."
+  },
+  "before-after": {
+   "label": "Before & after",
+   "icon": "images",
+   "soon": "Photos of your jobs, before and after."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "Outside",
+   "photo": "porch",
+   "items": [
+    {
+     "name": "Decks and porches",
+     "note": "New, rebuilt or repaired"
+    },
+    {
+     "name": "Stairs and railings"
+    },
+    {
+     "name": "Roofs"
+    },
+    {
+     "name": "Siding"
+    },
+    {
+     "name": "Gutters"
+    },
+    {
+     "name": "Windows and doors"
+    }
+   ]
+  },
+  {
+   "name": "Inside",
+   "photo": "kitchen",
+   "items": [
+    {
+     "name": "Kitchens"
+    },
+    {
+     "name": "Bathrooms"
+    },
+    {
+     "name": "Finished basements"
+    },
+    {
+     "name": "Cabinets, trim and molding"
+    },
+    {
+     "name": "Framing"
+    },
+    {
+     "name": "Drywall and plaster"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "steps",
+   "alt": "White wood stairs and railings over granite steps, up to a black front door",
+   "say": "Front stairs",
+   "focus": "55% 45%"
+  },
+  {
+   "file": "deck",
+   "alt": "A gray deck with white railings, lattice and steps",
+   "say": "Side deck"
+  },
+  {
+   "file": "porch",
+   "alt": "A front porch with white posts and railings on a tan house",
+   "say": "Front porch"
+  },
+  {
+   "file": "room",
+   "alt": "A living room open to the kitchen, with wood floors and a Christmas tree",
+   "say": "Open living room"
+  },
+  {
+   "file": "sink",
+   "alt": "A black counter with metal tile behind the sink",
+   "say": "Kitchen sink"
+  },
+  {
+   "file": "kitchen",
+   "alt": "A gray granite counter and stone tile in a white kitchen",
+   "say": "Counter and tile"
+  },
+  {
+   "file": "boards",
+   "alt": "Dark deck boards inside a white railing",
+   "say": "Deck boards"
+  },
+  {
+   "file": "shower",
+   "alt": "White shower tile with a built-in shelf",
+   "say": "Shower shelf"
+  }
+ ],
+ "about": {
+  "text": [
+   "Stan has been in the trades for more than 25 years, doing everything from frame to finish. His dad was a cabinet maker, and he learned from him at a young age.",
+   "What he took from it: pay attention to detail, give people exactly what they want, and always tell them when something changes."
+  ],
+  "photo": "deck"
+ },
+ "quote": {
+  "label": "Get it ready",
+  "ask": [
+   "What do you want built or fixed?",
+   "What town are you in?",
+   "When would you like it done?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Our work"
+   ],
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "What are we building?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we build"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "What are we building?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "Tell us",
+    "about the job"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Learned from",
+    "a cabinet maker"
+   ],
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "What are we building?"
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "src": "The photos came from your own pages online, just to show you how it could look."
+ }
+}
