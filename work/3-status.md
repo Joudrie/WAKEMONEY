@@ -15,6 +15,7 @@
 **Nothing is online yet.** The command chat checks first.
 
 ## Left, in this order
+0. Gregory's Graphics: on a narrow computer screen the big logo touches "Print shop in Wakefield". Make the logo a little smaller there and make its preview again.
 1. Command chat's remarks on batch 1 and 2.
 2. `work/fronts/five-styles.jpg` once more with `node tools/fronts/five.js`: some of the five changed.
 3. `cards.json` has the 32 newer places. "New Beginnings" goes by First Class Tattoo Removal now; the old address of Adam's (`adams-landscaping`) is replaced by `adams-complete-landscaping`.
