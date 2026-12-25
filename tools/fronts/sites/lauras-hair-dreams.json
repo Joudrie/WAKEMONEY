@@ -39,7 +39,7 @@
  "do": ["free-consultation", "text-to-book", "photos", "gift-cards", "reviews", "directions"],
  "actions": {
   "book": { "label": "Book online", "short": "Book" },
-  "free-consultation": { "label": "Free consultation", "icon": "sparkles", "soon": "They send a photo of their hair and the color they want." },
+  "free-consultation": { "label": "Free consult", "icon": "sparkles", "soon": "They send a photo of their hair and the color they want." },
   "text-to-book": { "label": "Text to book", "icon": "message-circle", "soon": "They text a photo, you text back a time." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }

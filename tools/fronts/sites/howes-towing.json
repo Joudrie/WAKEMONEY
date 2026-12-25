@@ -82,6 +82,7 @@
   "photo": "van"
  },
  "notes": {
+  "heads": { "contact": "Find us", "services": "What we tow", "about": "Day or night" },
   "beats": [
    "Flatbed towing: Your car rides up top, all four wheels off the ground.",
    "Vans and buses: We’ve got a truck for the big ones too.",

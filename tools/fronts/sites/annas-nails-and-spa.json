@@ -28,6 +28,7 @@
   "use": "nails",
   "hint": "Spin the clock"
  },
+ "social": { "facebook": "https://www.facebook.com/AnnasNailsSpa" },
  "home": {
   "say": "Two nail art designs free with any service. On Main Street in Melrose, open seven days.",
   "photo": "room",

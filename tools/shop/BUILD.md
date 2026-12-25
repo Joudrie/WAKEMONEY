@@ -12,6 +12,7 @@ LOOK FIRST at `work/fronts/five-styles.jpg`. That is the bar.
 All the fields are explained in `~/fronts/src/maker/tools/maker/SITE.md`. Copy the shape of two finished ones: `primp-salon.json` and `howes-towing.json`. Photos and the logo go in `tools/fronts/art/<slug>/` (webp, 1200 to 1600 wide for the big one, under 250 KB each). What only samples have:
 - `actions.<id>` with `"soon": "one short sentence"`: a button that isn't built yet. A tap shows the sentence ("People will pick a time here"). Buttons that can really work (call, directions, their own booking page) do.
 - `"logo": { "file": "logo", "big": 1 }`: the logo says the name, so it is the headline and the name isn't written again. `"card"` puts it on a white card, `"dark"` on their main color. Use it whenever the logo is sharp and says the name.
+- `"notes": { "heads": { "contact": "Find us" } }`: another headline on one of the inner pages. `"sky": "#c9e8f8"` (warm only): another color behind the shopfront.
 - `piece.on: 1`, by itself when there's a home photo: their photo big, the moving piece small on it in a circle. `piece.on: 0`: the piece is the picture. Right when no photo is good.
 - `notes`: ours. `notes.src` = one sentence at the bottom about where something came from ("The logo is redrawn from your sign").
 - `sites/<slug>.css`: a few lines for this place only. Last resort.

@@ -1,0 +1,2 @@
+/* their truck photos are small, so on a computer they stand side by side */
+@media(min-width:900px){[data-style=bold] .p-photos .shots.shots{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;grid-column:1/-1;gap:0}[data-style=bold] .p-photos .shot.shot.shot{grid-column:auto;grid-row:auto;height:340px}}
