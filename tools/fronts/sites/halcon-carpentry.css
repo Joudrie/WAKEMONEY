@@ -1,2 +1,0 @@
-/* clean on a phone: next to the photo button the send button was a small block. Both go full width */
-@media(max-width:899px){.hero .quote .btn.main{grid-column:1/-1}.hero .q-pics .q-add{display:none}.hero .q-pics label{flex:1;justify-content:center}.hero .quote .q-pics{grid-column:1/-1}}

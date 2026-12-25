@@ -1,4 +1,2 @@
 /* the photos page already has this headline on top */
 [data-part=title]~.p-photos>header{display:none}
-/* the logo already says the name; next to it the menu ran off a small computer screen */
-@media(min-width:900px){.page .top .name .l-top~span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}

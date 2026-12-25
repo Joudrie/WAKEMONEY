@@ -1,4 +1,0 @@
-/* the photos page said its headline twice */
-.pg-photos .p-photos>header{display:none}
-/* a phone: the logo was taller than the bar it stands in */
-@media(max-width:899px){.page .top .name.lh-only .l-top.l-top .logo.logo{height:50px;width:auto}}
