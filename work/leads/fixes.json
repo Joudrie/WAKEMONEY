@@ -597,24 +597,25 @@
   "name": "Medical Psychology Center",
   "open": "probably",
   "why": "WebMD and Sharecare agree on the phone, WebMD also on Suite 456J; nothing dated 2026",
-  "site": "page",
+  "site": "down",
   "phone": "(978) 921-4000",
   "phone_ok": "listed",
-  "website": "",
+  "website": "https://www.mpc.care",
   "ask_for": "",
   "stars": "",
   "page": "",
   "note": "Group practice in Suite 456J. The web address in their email, medicalpsychologycenter.com, does not open, so email may bounce. medpsychcenter.com has the same name but is a practice in Florida.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory pages like WebMD.",
+  "wrong": "The web address MapQuest has for you, mpc.care, goes to a page for expired web addresses.",
   "offer": "your providers and a new patient form",
   "hours": "",
   "source": [
+   "https://startpage.mapquest.com/us/massachusetts/medical-psychology-center-356280630",
    "https://doctor.webmd.com/practice/medical-psychology-center-llc-58c3f8ad-6b01-46dd-9e08-c0642f0f594f",
    "https://providers.sharecare.com/find-a-doctor/group-profile/ma-massachusetts/beverly/medical-psychology-center-x8dnjf",
    "https://medpsychcenter.com/"
   ],
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "looks": 2
  },
  {
@@ -3717,9 +3718,9 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Law firm, 26 years in business according to Yellow Pages. driscollfreeman.com is only a parked page with ads. Directories list hours as Mon to Fri 9 to 5.",
+  "note": "Law firm, 26 years in business according to Yellow Pages. Directories list hours as Mon to Fri 9 to 5. driscollfreeman.com is parked or shows an error, so don’t have them type it.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory pages, and driscollfreeman.com is just a parked page with ads.",
+  "wrong": "I couldn't find a website for you, only directory pages.",
   "offer": "what cases you take, with a call button",
   "hours": "",
   "source": [
@@ -8729,25 +8730,26 @@
   "name": "Artistic Stoneworks",
   "open": "probably",
   "why": "Two listings agree on phone and address; nothing dated",
-  "site": "page",
+  "site": "down",
   "phone": "(781) 307-8916",
   "phone_ok": "listed",
-  "website": "",
+  "website": "http://www.artistic-stoneworks.com",
   "ask_for": "",
   "stars": "",
   "page": "",
   "note": "Masonry, patios, driveways and retaining walls. Two Yellow Pages entries, one says 13 years in business. artisticstoneworksinc.com is a different business with a Florida phone number.",
   "skip": "",
-  "wrong": "I couldn't find a website for you, only directory listings.",
+  "wrong": "The web address on your Houzz page, artistic-stoneworks.com, doesn't open.",
   "offer": "photos of your patios and stone walls",
   "hours": "",
   "source": [
+   "https://www.houzz.com/professionals/stone-pavers-and-concrete/artistic-stoneworks-pfvwus-pf~849132918",
    "https://www.yellowpages.com/malden-ma/mip/artistic-stoneworks-535189882",
    "https://www.yellowpages.com/malden-ma/mip/artistic-stoneworks-503563327",
    "https://artisticstoneworksma.localsearch.com/",
    "https://www.artisticstoneworksinc.com/"
   ],
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "looks": 2
  },
  {
@@ -11362,7 +11364,7 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "General contractor. omjoza.com is a parked page with nothing on it, and nothing shows it is theirs. Listed hours: Mon to Fri 7 to 5.",
+  "note": "General contractor. omjoza.com is a parked page with nothing on it, and nothing shows it is theirs. Listed hours: Mon to Fri 7 to 5. BuildZoom has another number, (617) 306-7764.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only a Yellow Pages listing.",
   "offer": "project photos and a call button",
@@ -11371,7 +11373,8 @@
    "https://www.yellowpages.com/medford-ma/mip/omjoza-construction-inc-17148601",
    "https://omjozaconstructioninc.localsearch.com/",
    "https://omjoza.com",
-   "http://omjozaconstructioninc.localsearch.com"
+   "http://omjozaconstructioninc.localsearch.com",
+   "https://www.buildzoom.com/contractor/omjoza-construction-inc"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -16047,7 +16050,7 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Only directory pages, including an automatic localsearch.com page. Nothing dated. bostonfoaminsulation.com is not shown to be theirs.",
+  "note": "Only directory pages, including an automatic localsearch.com page. Nothing dated. bostonfoaminsulation.com is not shown to be theirs. One directory puts them in Billerica, and the phone starts like Billerica numbers.",
   "skip": "",
   "wrong": "I couldn't find a website for you, only directory pages.",
   "offer": "a free insulation estimate request form",
@@ -16055,7 +16058,8 @@
   "source": [
    "https://www.yellowpages.com/search?search_terms=boston+foam&geo_location_terms=Peabody%2C+MA",
    "https://www.superpages.com/search?search_terms=Boston+Foam+Insulators&geo_location_terms=Peabody%2C+MA",
-   "https://bostonfoaminsulatorsllc.localsearch.com/"
+   "https://bostonfoaminsulatorsllc.localsearch.com/",
+   "https://www.expertise.com/home-improvement/insulation/massachusetts/boston"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -17440,9 +17444,9 @@
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Pet boarding resort. Its web address now shows an 'expired domain' page. Newest dated review seen is from Oct 2024.",
+  "note": "Pet boarding resort. Its web address now shows a parked page with ads. Newest dated review seen is from Oct 2024. fourseasonspetresort.com is a different one, in Georgia.",
   "skip": "",
-  "wrong": "I went to fourseasonpets.com and it says the domain has expired.",
+  "wrong": "I went to fourseasonpets.com and it's just a parked page with ads, not your business.",
   "offer": "pet boarding details and a booking request",
   "hours": "",
   "source": [
@@ -17450,7 +17454,7 @@
    "https://www.checkbook.org/ma/peabody/pet-sitters/four-seasons-pet-resort/y5q0c",
    "http://www.fourseasonpets.com"
   ],
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "looks": 2
  },
  {
@@ -21606,7 +21610,7 @@
   "ask_for": "",
   "stars": "4.4 (14)",
   "page": "",
-  "note": "Website shows \"Site Unavailable\". The first look saw an older BuildZoom listing with (978) 542-1988.",
+  "note": "Website shows \"Site Unavailable\". The (800) number is the one on Birdeye. If nobody picks up, Yellow Pages has (978) 744-7339 and BuildZoom has (978) 542-1988.",
   "skip": "",
   "wrong": "When I open malonefencecompany.com it says \"Site Unavailable\".",
   "offer": "photos of the fences you have built",
@@ -21614,7 +21618,8 @@
   "source": [
    "http://www.malonefencecompany.com/",
    "https://reviews.birdeye.com/malone-fence-company-148918699736069",
-   "https://www.buildzoom.com/contractor/malone-fence-company-inc"
+   "https://www.buildzoom.com/contractor/malone-fence-company-inc",
+   "https://www.yellowpages.com/search?search_terms=malone+fence&geo_location_terms=Salem%2C+MA"
   ],
   "date": "2026-12-24",
   "looks": 2
@@ -29437,25 +29442,26 @@
   "name": "Di Tullio Joseph DMD",
   "open": "probably",
   "why": "Two directory listings agree on the office and phone; no recent dated review",
-  "site": "down",
+  "site": "fine",
   "phone": "(781) 932-6660",
   "phone_ok": "listed",
-  "website": "https://drjoeditulliodmd.com/",
+  "website": "https://drjoeditullio.com/",
   "ask_for": "",
   "stars": "",
   "page": "",
-  "note": "Solo dentist, Suite 41. Listings disagree on hours and the reviews seen are years old.",
+  "note": "Do not pitch: they have a working website, drjoeditullio.com, with the same address and phone. It fits a phone. The old address, drjoeditulliodmd.com, is dead.",
   "skip": "",
-  "wrong": "The website listed for you, drjoeditulliodmd.com, doesn't load.",
-  "offer": "office hours and a new patient form",
+  "wrong": "",
+  "offer": "",
   "hours": "",
   "source": [
+   "https://drjoeditullio.com/",
    "https://startpage.mapquest.com/us/massachusetts/joseph-ditullio-dmd-91547",
    "https://practicefinder.newpatientsinc.com/dental/dr-joseph-ditullio-dmd-woburn-ma/",
    "https://www.mapquest.com/us/massachusetts/joseph-ditullio-dmd-91547",
    "http://drjoeditulliodmd.com"
   ],
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "looks": 2
  },
  {

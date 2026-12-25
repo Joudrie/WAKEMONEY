@@ -8,7 +8,7 @@
 - *Offer* is the first thing a new website would do for them.
 - Everybody with a day was looked up twice: open, right phone, no good website.
 
-# Sean: 377 names
+# Sean: 375 names
 
 Monday, January 18 is a holiday, so it's skipped. Most of the last two days are places with only old signs of life, so some may be gone.
 
@@ -111,7 +111,7 @@ Monday, January 18 is a holiday, so it's skipped. Most of the last two days are 
 15. **Mcavoy & Mcavoy Llp**, Melrose<br>**781-662-7900**. “I couldn't find a website for your firm, only lawyer directory listings.” *Offer: your practice areas and a call button.*
 16. **Birenbaum & Goldberg**, Malden<br>**781-388-3700**. “I looked you up and birengoldlaw.com just shows a GoDaddy page saying the name is parked.” *Offer: a button for the free first consultation.*
 17. **Ball Bros Adjustment Co.** ✓, Saugus<br>**781-231-2380**. “I couldn't find a website for you, only directory listings.” *Offer: how to get help with a claim.*
-18. **Driscoll Freeman And Ass**, Lynn<br>**781-599-4014**. “I couldn't find a website for you, only directory pages, and driscollfreeman.com is just a parked page with ads.” *Offer: what cases you take, with a call button.*
+18. **Driscoll Freeman And Ass**, Lynn<br>**781-599-4014**. “I couldn't find a website for you, only directory pages.” *Offer: what cases you take, with a call button.*
 19. **Lawton & Lawton**, Woburn<br>**781-933-5070**. “I couldn't find a website for you, only directory listings.” *Offer: your lawyers, practice areas and directions.*
 20. **Levenson Goldberg & Co** ✓, Woburn<br>**781-932-0220**. “Your website shows up tiny on a phone; I had to pinch to read it.” *Offer: what you do and a client login.*
 
@@ -328,7 +328,7 @@ Monday, January 18 is a holiday, so it's skipped. Most of the last two days are 
 
 **Dentists, doctors, health.** Call 10 AM to noon. Ask for the office manager. Say: *“New patients look you up before they call.”*
 
-2. **Medical Psychology Center**, Beverly<br>**978-921-4000**. “I couldn't find a website for you, only directory pages like WebMD.” *Offer: your providers and a new patient form.*
+2. **Medical Psychology Center**, Beverly<br>**978-921-4000**. “The web address MapQuest has for you, mpc.care, goes to a page for expired web addresses.” *Offer: your providers and a new patient form.*
 
 **Lawyers, accountants, insurance, design.** Call 10 AM to noon. Say: *“People look you up before they trust you with something big.”*
 
@@ -373,7 +373,7 @@ Monday, January 18 is a holiday, so it's skipped. Most of the last two days are 
 7. **H K Tailoring** ✓, Medford<br>**781-483-3340**. “I couldn't find a website for your shop, only directory listings like MapQuest.” *Offer: your alterations list and shop hours.*
 8. **It's Raining Pets**, Salem<br>**978-745-2358**. “I couldn't find a website for you, only a directory page on localsearch.com.” *Offer: a button to book boarding.*
 9. **Poodles N' Pals Stylist**, Peabody<br>**978-531-0036**. “I couldn't find a website for you, only directory listings.” *Offer: grooming services, hours and your phone.*
-10. **Four Seasons Pet Resorts**, Peabody<br>**978-531-7213**. “I went to fourseasonpets.com and it says the domain has expired.” *Offer: pet boarding details and a booking request.*
+10. **Four Seasons Pet Resorts**, Peabody<br>**978-531-7213**. “I went to fourseasonpets.com and it's just a parked page with ads, not your business.” *Offer: pet boarding details and a booking request.*
 11. **Roland L. Appleton Inc.**, Lynn<br>**781-592-5523**. “The news box on your website's front page still says your offices are closed on Governor Baker's order.” *Offer: tent and table photos with a quote button.*
 12. **Clean Paws Pet Salon**, Medford<br>**857-312-4012**. “I couldn't find a website for you, only directory listings.” *Offer: a button to book a groom.*
 13. **Uni Auto Rental**, Malden<br>**781-605-0345**. “I couldn't find a website for you, only directory listings.” *Offer: your rental cars and how to reserve one.*
@@ -400,13 +400,13 @@ Monday, January 18 is a holiday, so it's skipped. Most of the last two days are 
 3. **American Chimney Sweeps, Inc** ✓, Peabody<br>**978-532-9200**. “Your site is tiny on a phone; I had to pinch to read it.” *Offer: your stove shop and a sweep request.*
 4. **Leblanc's Overhead Doors**, Peabody<br>**781-233-4646**. “Your website, leblancoverheaddoors.com, just says 'Site Offline'.” *Offer: a button to request garage door service.*
 5. **The Chimney Guys Peabody MA**, Peabody<br>**978-977-9900**. “Your old address, thechimneyguys1ma.com, shows a GoDaddy parking page.” *Offer: a button to book a chimney cleaning.*
-6. **Atlantic Hardwood Flooring**, Danvers<br>**978-777-4295**. “I couldn't find a website for you, only directory listings.” *Offer: before and after photos of refinished floors.*
-7. **WL Pro Construction Inc**, Lynn<br>**781-469-8642**. “Your website says you started in Portland and have over 500 employees.” *Offer: photos of your window and siding jobs.*
-8. **Coelho Contracting**, Medford<br>**781-391-0989**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: photos of your kitchen and bathroom jobs.*
-9. **North Shore Chimneys**, Peabody<br>**978-531-9205**. “I couldn't find a website for you, only Yelp and directory listings.” *Offer: chimney cleaning requests and your stove installs.*
-10. **Essex Seamless Gutters INC.**, Peabody<br>**978-531-5064**. “Your site still has a Google Plus button, and Google Plus shut down in 2019.” *Offer: photos of recent gutter jobs up front.*
-11. **Highland Development**, Medford<br>**781-393-0006**. “Your site is tiny on a phone, I had to pinch to read the menu.” *Offer: photos of your finished building projects.*
-12. **Artistic Stoneworks**, Malden<br>**781-307-8916**. “I couldn't find a website for you, only directory listings.” *Offer: photos of your patios and stone walls.*
+6. **Artistic Stoneworks**, Malden<br>**781-307-8916**. “The web address on your Houzz page, artistic-stoneworks.com, doesn't open.” *Offer: photos of your patios and stone walls.*
+7. **Atlantic Hardwood Flooring**, Danvers<br>**978-777-4295**. “I couldn't find a website for you, only directory listings.” *Offer: before and after photos of refinished floors.*
+8. **WL Pro Construction Inc**, Lynn<br>**781-469-8642**. “Your website says you started in Portland and have over 500 employees.” *Offer: photos of your window and siding jobs.*
+9. **Coelho Contracting**, Medford<br>**781-391-0989**. “Your site is tiny on a phone, I had to pinch to read it.” *Offer: photos of your kitchen and bathroom jobs.*
+10. **North Shore Chimneys**, Peabody<br>**978-531-9205**. “I couldn't find a website for you, only Yelp and directory listings.” *Offer: chimney cleaning requests and your stove installs.*
+11. **Essex Seamless Gutters INC.**, Peabody<br>**978-531-5064**. “Your site still has a Google Plus button, and Google Plus shut down in 2019.” *Offer: photos of recent gutter jobs up front.*
+12. **Highland Development**, Medford<br>**781-393-0006**. “Your site is tiny on a phone, I had to pinch to read the menu.” *Offer: photos of your finished building projects.*
 13. **Boston Masonry Restoration**, Malden<br>**617-417-8517**. “I couldn't find a website of your own, only a directory page on localsearch.com.” *Offer: photos of your brick and stone work.*
 14. **J P Pino General Contracting**, Medford<br>**781-395-3948**. “I couldn't find a website for you, only a Yellow Pages listing.” *Offer: job photos and a call button.*
 15. **Medford Properties**, Medford<br>**781-395-1600**. “I couldn't find a website for you, only a Yellow Pages listing.” *Offer: photos of your design and building work.*
@@ -514,20 +514,20 @@ Monday, January 18 is a holiday, so it's skipped. Most of the last two days are 
 
 13. **Garrity Chiropractic**, Danvers<br>**978-774-5475**. “I looked you up and garritychiropractic.com doesn't open.” *Offer: a button to book an adjustment.*
 14. **Ghada S Massabni Dmd Dds Pc**, Woburn<br>**781-935-2200**. “I looked you up and agapedentist.com shows page not found.” *Offer: a new patient form and appointment request.*
-15. **Di Tullio Joseph DMD**, Woburn<br>**781-932-6660**. “The website listed for you, drjoeditulliodmd.com, doesn't load.” *Offer: office hours and a new patient form.*
 
 **Lawyers, accountants, insurance, design.** Call 10 AM to noon. Say: *“People look you up before they trust you with something big.”*
 
-16. **Waldbaum & Dunn - MA Drunk Driving Defense Only** ✓, Beverly<br>**978-921-4100**, Joseph Waldbaum. “On my phone, your office addresses are white letters on light gray, so they're hard to read.” *Offer: your cases by court, easy to read.*
-17. **Bell & Izzi**, Melrose<br>**781-665-3360**, Louis P. Izzi. “Your website runs off the side of my phone, and with https in front it won't open.” *Offer: real estate and estate planning services.*
+15. **Waldbaum & Dunn - MA Drunk Driving Defense Only** ✓, Beverly<br>**978-921-4100**, Joseph Waldbaum. “On my phone, your office addresses are white letters on light gray, so they're hard to read.” *Offer: your cases by court, easy to read.*
+16. **Bell & Izzi**, Melrose<br>**781-665-3360**, Louis P. Izzi. “Your website runs off the side of my phone, and with https in front it won't open.” *Offer: real estate and estate planning services.*
 
 **Shops, pets, everybody else.** Call 10 AM to noon. Say: *“People check your hours on their phone before they come.”*
 
-18. **Nett Strings Co.**, Woburn<br>**781-935-0726**. “I looked you up and nettstringsco.com shows an error page.” *Offer: stringing prices and drop-off times.*
-19. **TwiceAsNice Photography**, Saugus<br>**781-558-2001**. “Your website still says 2015 at the bottom and has a Google Plus button, which shut down years ago.” *Offer: newborn photos and a session request form.*
+17. **Nett Strings Co.**, Woburn<br>**781-935-0726**. “I looked you up and nettstringsco.com shows an error page.” *Offer: stringing prices and drop-off times.*
+18. **TwiceAsNice Photography**, Saugus<br>**781-558-2001**. “Your website still says 2015 at the bottom and has a Google Plus button, which shut down years ago.” *Offer: newborn photos and a session request form.*
 
 **Gyms, classes, daycares.** Call 12:30 to 2:30 PM, before classes and at nap time. Say: *“Parents and new members look up the schedule before they call.”*
 
+19. **Topacio’s Family Daycare** ✓, Lynn<br>**781-520-8492**. “I couldn't find a website for your daycare, only license directory listings.” *Offer: openings and a way to ask about spots.*
 20. **Chiampa Dance Center**, Lynnfield<br>**781-595-9423**. “Your home page still says you're taking registrations for the 2018-2019 season, and your Classes page says under construction.” *Offer: this year's class schedule and registration.*
 
 ## Day 18, Fri Jan 29: Garages + Dentists + more
@@ -585,21 +585,19 @@ Monday, January 18 is a holiday, so it's skipped. Most of the last two days are 
 6. **Caruso's Auto Repairs**, Lynn<br>**781-581-2202**. “I couldn't find a website of your own, only an automatic listing page and directory entries.” *Offer: your hours and a call button.*
 7. **Bergeron's Automotive**, Salem<br>**978-740-6655**. “I couldn't find a website for your shop, only directory listings.” *Offer: a button to call about a repair.*
 8. **Five Star Auto Repair**, Beverly<br>**978-922-9700**. “I couldn't find a website of your own, only listing pages, and they don't agree on your hours.” *Offer: correct hours and a repair booking button.*
-9. **Al's Auto Repair**, Danvers<br>**978-777-4083**. “I couldn't find a website for your shop, only listing pages.” *Offer: a repair list and tap-to-call button.*
-10. **George's Expert Auto & Marine**, Lynn<br>**781-595-9638**. “I couldn't find a website of your own, only an automatic listing page and Yellow Pages.” *Offer: your auto and marine repair services listed.*
+9. **George's Expert Auto & Marine**, Lynn<br>**781-595-9638**. “I couldn't find a website of your own, only an automatic listing page and Yellow Pages.” *Offer: your auto and marine repair services listed.*
 
 **Lawyers, accountants, insurance, design.** Call 10 AM to noon. Say: *“People look you up before they trust you with something big.”*
 
-11. **Law Offices Of Martin B Schneider, P.c**, Salem<br>**978-745-1028**. “I couldn't find a website for your office, only lawyer directory profiles.” *Offer: a page on workers' comp for employers.*
+10. **Law Offices Of Martin B Schneider, P.c**, Salem<br>**978-745-1028**. “I couldn't find a website for your office, only lawyer directory profiles.” *Offer: a page on workers' comp for employers.*
 
 **Shops, pets, everybody else.** Call 10 AM to noon. Say: *“People check your hours on their phone before they come.”*
 
-12. **John's Pet Grooming**, Danvers<br>**978-777-7404**. “I looked you up and couldn't find a website for you, only directory listings.” *Offer: hours and how to get a grooming time.*
+11. **John's Pet Grooming**, Danvers<br>**978-777-7404**. “I looked you up and couldn't find a website for you, only directory listings.” *Offer: hours and how to get a grooming time.*
 
 **Gyms, classes, daycares.** Call 12:30 to 2:30 PM, before classes and at nap time. Say: *“Parents and new members look up the schedule before they call.”*
 
-13. **Topacio’s Family Daycare** ✓, Lynn<br>**781-520-8492**. “I couldn't find a website for your daycare, only license directory listings.” *Offer: openings and a way to ask about spots.*
-14. **Miniature Adventures Daycare** ✓, Lynn<br>**617-838-4828**. “I couldn't find a website for Miniature Adventures, only a license listing under another name.” *Offer: your daycare's name and a spot request form.*
-15. **Brenda's Childcare** ✓, Lynn<br>**339-206-3099**. “I couldn't find a website for your daycare, and an old listing still shows your old license and number.” *Offer: your current number and open spots.*
-16. **Faith Hope & Love Family Childcare** ✓, Lynn<br>**781-518-3172**. “I couldn't find a website for you, only a licensing directory listing.” *Offer: show openings, ages and how to ask.*
-17. **Yami's Day Care** ✓, Lynn<br>**978-350-2381**. “I couldn't find a website for you, only a licensing directory listing.” *Offer: show openings, ages and how to ask.*
+12. **Miniature Adventures Daycare** ✓, Lynn<br>**617-838-4828**. “I couldn't find a website for Miniature Adventures, only a license listing under another name.” *Offer: your daycare's name and a spot request form.*
+13. **Brenda's Childcare** ✓, Lynn<br>**339-206-3099**. “I couldn't find a website for your daycare, and an old listing still shows your old license and number.” *Offer: your current number and open spots.*
+14. **Faith Hope & Love Family Childcare** ✓, Lynn<br>**781-518-3172**. “I couldn't find a website for you, only a licensing directory listing.” *Offer: show openings, ages and how to ask.*
+15. **Yami's Day Care** ✓, Lynn<br>**978-350-2381**. “I couldn't find a website for you, only a licensing directory listing.” *Offer: show openings, ages and how to ask.*
