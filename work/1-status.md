@@ -43,7 +43,7 @@ Every fault goes into the maker or the check, so the next site can’t have it. 
 | Dance studio | clean, with a moving piece | 14½ | ½ | 7 of 10, fix first | “Try a free class” wasn’t on the first phone screen, the round logo was cut flat, “Closed” was the biggest word |
 | Nail salon | bold, with a moving piece | 16 | 5 | 8 of 10, small fixes first | A grainy photo shown big, the picture that comes with a texted link looked like another shop, no button to the rest of the pictures |
 | Pizza and subs | warm, with a moving piece | 18 | 5 | 8 of 10, small fixes first | All 107 prices right. Named DoorDash though they want nothing to do with it, the catering form took a Monday, no prices on the menu’s first screen |
-| Barber, grown from the front page they said yes to | its own | 15 | 4 | judge has it | None of the five styles kept the look of the front page |
+| Barber, grown from the front page they said yes to | its own | 15 | 4 | 7 of 10, fix first | Still their shop, but the whistle’s cloud was cut off, the ride got lost, the call button ran off phones 360 wide and smaller |
 
 **Changing a finished site:** a fresh chat did five changes from one text message (price, closed days, a new line, Christmas look, a photo off) in under 6 minutes, 0 bad.
 
