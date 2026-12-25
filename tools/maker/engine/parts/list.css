@@ -4,7 +4,9 @@
 :where(.tone-main .jump){background:var(--main)}
 :where(.tone-ink .jump){background:var(--ink)}
 :where(.jump a[aria-current]){box-shadow:inset 0 -4px}
-:where(.group){scroll-margin-top:calc(var(--top,0px) + 80px);min-width:0}
+:where(.group){scroll-margin-top:calc(var(--top,0px) + var(--jump,60px) + 20px);min-width:0}
+/* on a computer nothing in that row is cut off: it takes a second line */
+@media(min-width:900px){.p-list .jump.jump{flex-wrap:wrap;overflow:visible}}
 :where(.group h3:focus){outline:0}
 :where(.i-name,.i-note){overflow-wrap:break-word;min-width:0}
 .item{grid-template-columns:minmax(0,auto) 1fr auto}
@@ -58,3 +60,54 @@
 /* bold's prices leave room for the names on the narrowest phones and where two groups stand next to each other on a small computer */
 @media(max-width:374px){[data-style=bold] [data-cols][data-cols]{--ps:1.35rem;--pg:8px}}
 @media(min-width:900px) and (max-width:1199px){[data-style=bold] [data-cols][data-cols]{--ps:1.6rem;--pg:12px}}
+/* cards: 1. A picture for each thing. A phone has it next to the words, a computer over them, the first ones bigger */
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.k-top{margin:0 0 14px;scroll-margin-top:calc(var(--top,0px) + 80px)}.cards+.k-top{margin-top:36px}
+.item-k{display:grid;grid-template-columns:42% minmax(0,1fr);gap:0 16px;align-items:center;min-width:0}
+.item-k.no-pic{grid-template-columns:minmax(0,1fr)}
+.k-pic{margin:0;min-width:0;align-self:stretch;display:grid;align-items:center}
+.k-pic img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--rad);background:none}
+.is-small>.k-pic img{max-width:var(--px);margin-inline:auto}
+.k-in{min-width:0}
+.k-in .i-name{margin:0;font-size:1.35rem;line-height:1.12;overflow-wrap:break-word}
+.k-in p{margin:.35em 0 0;line-height:1.4}
+.k-price{display:flex;flex-wrap:wrap;gap:2px 16px;font-weight:600}.k-price b{font-variant-numeric:tabular-nums;font-size:1.15em}
+@media(min-width:900px){
+.cards{grid-template-columns:repeat(6,minmax(0,1fr));gap:36px 28px}
+.item-k,.item-k.no-pic{grid-column:span 2;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;gap:16px 0;align-items:start}
+.item-k.w2{grid-column:span 3}.item-k.w2 .k-pic img{aspect-ratio:16/10}
+.item-k.w1:not(.no-pic){grid-column:1/-1;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto;gap:0 40px;align-items:center}.item-k.w1.no-pic{grid-column:1/-1}.item-k.w1 .k-pic img{aspect-ratio:16/10}
+.is-small>.k-pic img{max-width:calc(var(--px)/1.3)}
+.k-in .i-name{font-size:1.6rem}:is(.w1,.w2) .k-in .i-name{font-size:1.9rem}.k-in p{font-size:1.1rem}
+}
+@media print{.cards{columns:2;display:block}.item-k{break-inside:avoid;margin-bottom:14px}.k-pic{display:none}}
+/* bold: one drawn frame around all of them, lines between */
+[data-style=bold] .cards{margin:0 var(--out);gap:0;border-top:var(--k) var(--ink)}
+[data-style=bold] .item-k{border-bottom:var(--k) var(--ink);gap:0;min-height:128px;background:var(--bg);color:var(--ink)}
+[data-style=bold] .k-pic img{height:100%;border-right:var(--k) var(--ink)}
+[data-style=bold] .k-in{padding:14px var(--pad) 16px 14px}[data-style=bold] .no-pic .k-in{padding-left:var(--pad)}
+[data-style=bold] .k-in .i-name{font-size:1.75rem;line-height:1}
+@media(min-width:900px){[data-style=bold] .cards{margin:0;border-left:var(--k) var(--ink)}[data-style=bold] .item-k{border-right:var(--k) var(--ink)}[data-style=bold] .item-k:not(.w1) .k-pic img{border-right:0;border-bottom:var(--k) var(--ink);height:auto}[data-style=bold] .k-in,[data-style=bold] .no-pic .k-in{padding:20px 24px 28px}[data-style=bold] .k-in .i-name{font-size:2.3rem}}
+/* classic: a thin line over each one */
+[data-style=classic] .cards{gap:0}[data-style=classic] .item-k{padding:18px 0;border-top:1px solid var(--line)}[data-style=classic] .k-in .i-name{color:var(--head)}
+@media(min-width:900px){[data-style=classic] .cards{gap:0 40px}[data-style=classic] .item-k{padding:28px 0 36px}}
+/* photo: tiles against each other */
+[data-style=photo] .cards{gap:var(--g)}[data-style=photo] .item-k{background:var(--light);color:var(--ink);gap:0}[data-style=photo] .k-in{padding:14px var(--pad) 14px 16px}[data-style=photo] .no-pic .k-in{padding:18px var(--pad)}
+[data-style=photo] .k-pic img{height:100%}[data-style=photo] .k-top{padding-inline:var(--pad)}
+@media(min-width:900px){[data-style=photo] .k-in,[data-style=photo] .no-pic .k-in{padding:18px 24px 26px}[data-style=photo] .item-k:not(.w1) .k-pic img{height:auto}}
+/* warm: a print with its words under it, on paper */
+[data-style=warm] .item-k{background:#fff;color:var(--dk);border-radius:8px;box-shadow:var(--e);padding:10px}[data-style=warm] .k-pic img{border-radius:4px}[data-style=warm] .no-pic .k-in{padding:8px 10px}
+@media(min-width:900px){[data-style=warm] .cards{gap:24px}[data-style=warm] .item-k{padding:12px}[data-style=warm] .item-k:not(.w1) .k-in{padding:0 8px 12px}}
+@media(min-width:900px){[data-style=bold] .p-list:has(.cards){display:block}[data-style=bold] .p-list:has(.cards)>header{position:static;margin-bottom:36px}}
+/* a row or a card that goes somewhere: all of it is the link, with an arrow */
+.is-to{position:relative}
+.i-go{color:inherit;text-decoration:none}
+.i-go::after{content:"";position:absolute;inset:0;border-radius:var(--rad)}
+.i-go:focus-visible{outline:0}.i-go:focus-visible::after{outline:3px solid var(--focus,currentColor);outline-offset:2px}
+@media(hover:hover){.is-to:hover .i-go{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}}
+.i-to{white-space:nowrap}.i-to .ic{width:1.05em;height:1.05em;vertical-align:-.16em}
+.k-in .i-to{margin-left:.4em}
+.item.is-to{padding-right:40px}.item.is-to .i-dots{visibility:hidden}.item.is-to .i-to{position:absolute;right:4px;top:50%;translate:0 -50%;font-size:1.2rem;font-weight:600;letter-spacing:0;text-transform:none}
+.i-price .i-call{position:relative;z-index:1}
+.item.is-paid{padding-right:0}.item.is-paid .i-dots{visibility:visible}.item.is-paid .i-to{position:static;translate:none;margin-left:.4em;font-size:1em}
+.l-do{margin-top:36px}[data-style=classic] .l-do{justify-content:center}[data-style=photo] .l-do{padding:0 var(--pad) 56px}

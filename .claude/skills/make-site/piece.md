@@ -29,7 +29,8 @@ export default (S, D) => {                 // D.main D.second (their two colors)
 - `still` is true for people who turned motion off: it has to look finished then.
 - It has to fill its box, read at 340 pixels wide, and stand out from the color behind it.
 - Behind it (`D.back`): the main color in classic and bold, a dark version of it in warm, a very light gray or tint in photo and clean. So in classic and bold nothing big in `D.pop` or `D.main`: that part is gone.
-- `S.span` = how much of the box's width it may take (0.84), `S.tall` = its height for one width (a standing figure 1.3, a truck 0.6). On a phone the box is about 245 high and the button sits in its bottom right corner.
+- `S.span` = how much of the box's width it may take (0.84), `S.tall` = its height for one width (a standing figure 1.3, a truck 0.6). The room it gets, wide x high, on a phone (402x744) and a computer (1280x720): bold 402x190 and 791x342, classic 402x190 and 629x606, clean 402x190 and 526x280, photo about 264x150 and 470x329, warm 192x166 (next to the sign) and 432x196. The button is under it, in warm and photo on a phone right of it.
+- When it comes into view it plays its story once by itself, about 6 seconds, and ends in `S.best` (the k that looks best, 0 to 3). With motion off it stands still there.
 - A tap that plays longer than 4 seconds: `S.show = 6400` (ms) keeps the button away that long, or say it yourself with `S.busy = true` and `false`. `S.here = 1`: it plays right where it is, else it goes back to the start first.
 - Under 150 draws and 250,000 triangles.
 

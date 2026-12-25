@@ -1,0 +1,14 @@
+// “Which one is yours?”: tap a size, get its price. ["pick", { head, say, only: ["By size", "By coat"], draw: "dogs", act: "book", label }]. Names, prices and notes come from site.list. draw: "dogs" or "cars" goes by the names (small, large, doodle; car, SUV, truck), or { "Medium": "dog-medium" }. Without it: big buttons. Script: client/pick.js
+import { groups, once, tell, me } from './lib.mjs';
+import { art, drawing } from './drawn.mjs';
+export default { js: 1, prep: once, html(site, o, h) {
+  const all = groups(site), G = o.only ? groups(site, { only: o.only }) : [all.find(g => g.items.filter(x => x.p.length).length > 1)].filter(Boolean), L = G.flatMap(g => g.items.map(x => ({ ...x, cols: g.cols }))).filter(x => x.p.some(Boolean)); if (L.length < 2) { tell('pick: it needs two things or more with a price in the list.'); return ''; }
+  const id = h.uid(), D = o.draw ? drawing(L.map(x => x.name), o.draw) : [], act = o.act ?? ['book', 'quote', 'order'].find(a => h.href(a)), long = Math.max(...L.flatMap(x => x.name.split(/[\s-]+/)).map(w => w.length)), fit = w => Math.max(2, Math.min(L.length, Math.floor(w / Math.max(56, long * 8.9 + 2)))), even = c => L.length <= c ? L.length : Math.ceil(L.length / Math.ceil(L.length / c));
+  if (o.draw && D.some(d => !d)) tell(`pick: no drawing for ${L.filter((x, i) => !D[i]).map(x => x.name).join(', ')}. Say which: "draw": { "${L.find((x, i) => !D[i]).name}": "${Object.keys(art)[0]}" }. There is: ${Object.keys(art).join(', ')}.`); const pics = D.length && D.every(Boolean);
+  const card = (x, i) => {
+    const P = x.p.map((p, k) => [x.p.length > 1 ? x.cols?.[k] : '', p]).filter(([, p]) => p), ask = P.every(([, p]) => /^\s*(call|ask)\b/i.test(p));
+    const go = ask ? h.act('call', { cls: 'btn main', label: `Call ${site.phone}` }) || h.act('email', { cls: 'btn main' }) : act ? h.act(`${act}#${x.name}`, { cls: 'btn main', label: o.label }) : '';
+    return `<div class="z-card" id="${id}-${i}"><h3>${h.esc(x.name)}</h3>${x.note ? `<p class="z-note">${h.esc(x.note)}</p>` : ''}${P.map(([c, p]) => `<p class="z-row${c ? '' : ' is-one'}">${c ? `<span>${h.esc(c)}</span>` : ''}<b data-fact="price">${h.esc(p)}</b></p>`).join('')}${go ? `<div class="row">${go}</div>` : ''}</div>`;
+  };
+  return `<div class="z${pics ? ' has-art' : ''}" style="--c:${even(fit(327))};--s:${even(fit(272))};--w:${even(Math.min(L.length, pics ? 6 : 3))}"><div class="z-row1" role="group" aria-label="${h.esc([].concat(o.head || me(site, 'Pick one')).join(' '))}">${L.map((x, i) => `<button type="button" class="z-one" aria-pressed="false" aria-controls="${id}-${i}">${pics ? art[D[i]] : ''}<span>${h.esc(x.name).replace(/(\d) (?=[a-z]{1,3}$)/i, '$1&nbsp;')}</span></button>`).join('')}</div><div class="z-cards" aria-live="polite">${L.map(card).join('')}</div></div>`;
+} };

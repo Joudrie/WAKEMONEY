@@ -3,7 +3,7 @@ import { whole, once, size, soft, dots } from './lib.mjs';
 import { goes } from './send.mjs';
 const arr = x => x == null || x === '' ? [] : [].concat(x);
 export default { prep: once, html(site, o, h) {
-  const a = { ...site.about, ...o }, all = arr(a.text), go = goes(site, h, a); if (!all.length) return ''; const more = o.max && all.length > o.max || o.more ? whole(h, 'about', o.more || 'More about us') : '', T = more && o.max ? all.slice(0, o.max) : all;
+  const a = { ...site.about, ...o }, all = arr(a.text), go = goes(site, h, a); if (!all.length) return ''; const to = x => /href="([^"]*)"/.exec(x)?.[1], rest = o.max && all.length > o.max || o.more ? whole(h, 'about', o.more || 'More about us') : '', more = go && to(go) == to(rest) ? '' : rest, T = o.max && all.length > o.max && whole(h, 'about', 'x') ? all.slice(0, o.max) : all;
   const img = a.photo ? h.pic(a.photo, { sizes: 'auto, (min-width: 900px) 45vw, 100vw' }) : '', w = img ? size(img)[0] : 0, small = img && (w < 640 || soft(site, a.photo));
   return `<div class="who${img ? '' : ' nopic'}${small ? ' is-small' : ''}"${small ? ` style="--px:${dots(site, a.photo, w)}px"` : ''}>${img ? `<figure>${img}${a.caption ? `<figcaption>${h.esc(a.caption)}</figcaption>` : ''}</figure>` : ''}<div class="words">${T.map(p => `<p>${h.esc(p)}</p>`).join('')}${a.sign ? `<p class="sign">${h.esc(a.sign)}</p>` : ''}${go ? `<div class="row">${go}</div>` : ''}${more}</div></div>`;
 } };

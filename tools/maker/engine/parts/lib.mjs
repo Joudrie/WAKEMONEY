@@ -13,6 +13,20 @@ export const groups = (site, { only, max } = {}) => {
   const R = L.filter(g => (!names || names.includes(g.name)) && (g.items.length || g.note)).map(g => { const items = some(g); return { ...g, items, cut: g.items.length - items.length }; }).filter(g => g.items.length || (!max && g.note)); if (names || !max) return R;
   let n = 0; return R.filter((g, i) => { const k = Math.min(g.items.length, max), fits = !i || n + k <= max * 2; n = fits ? n + k : 1e9; return fits; });
 };
+// A phone number, an email or a web address in somebody's words is a link. Not inside a link, a button, a headline or the words of a message, not a fax, and not under a button that calls it already
+const NUM = /(?<![\w-])(?:\(\d{3}\)[ \u00a0]?|\d{3}[-. ])\d{3}[-. ]\d{4}(?![\w-])|(?<![\w.@/-])[\w.+-]+@[\w-]+(?:\.[\w-]+)+|(?<![\w@./-])(?:https?:\/\/)?(?:[a-z0-9-]+\.)+(?:com|net|org|gov|edu|us|shop|info|biz|store)(?:\/[^\s<,;)”]*)?(?![\w@-])/gi, HOLD = /^(a|button|label|summary|legend|script|style|template|textarea|svg|h[1-6]|select|title)$/;
+export const taps = html => { const L = [], near = {}; return String(html).split(/(<[^>]+>)/).map((t, at) => {
+  const m = /^<(\/?)([a-z][a-z0-9]*)/i.exec(t); if (m) { const n = m[2].toLowerCase(), tel = /href="(tel:[^"]+)/.exec(t); if (tel) near[tel[1]] = at; if (m[1]) { if (L.at(-1) == n) L.pop(); } else if (!/\/>$/.test(t) && (HOLD.test(n) || L.at(-1) == n || /\b(b-say|q-far|q-no)\b/.test(t))) L.push(n); return t; }
+  return L.length ? t : t.replace(NUM, (w, i) => { const x = w.replace(/[.]+$/, ''), end = w.slice(x.length); if (/\bfax:?\s*$/i.test(t.slice(0, i))) return w; const u = /@/.test(x) ? `mailto:${x}` : /^[(\d][\d() .\u00a0-]+$/.test(x) ? `tel:+1${x.replace(/\D/g, '')}` : /^http/i.test(x) ? x : `https://${x}`; if (at - near[u] < 14) return w; return `<a class="in-say" href="${u}"${/^http/i.test(u) ? ' target="_blank" rel="noopener"' : ''}>${x}</a>${end}`; });
+}).join(''); };
+// One page, one name: the button, the menu and the title of a page say the same thing. What doesn't, in words for whoever builds the site
+const root = s => new Set(bare(String([].concat(s || []).join(' '))) && [].concat(s || []).join(' ').toLowerCase().replace(/[’']s?\b/g, '').split(/[^a-z]+/).filter(w => w.length > 2 && !/^(the|and|our|your|you|for|with|from|what|get|here|all|how|who|are|can)$/.test(w)).map(w => w.replace(/(ing|es|s|e)$/, '')));
+export const names = (site, pages, h) => ['quote', 'book', 'order'].flatMap(a => {
+  const A = site.actions?.[a], to = (h?.href(a) || '').split(/[#?]/)[0].replace(/^(\.{0,2}\/)+|\/$/g, ''), p = pages.find(p => p.id != 'home' && p.id == to), said = [...new Set([A?.label, A?.short].filter(Boolean))], url = site[a]?.url; if (!said.length || url) return []; const pic = said.find(s => /^(our |the )?(pictures?|photos?|pics|gallery|our work)$/i.test(s.trim())); if (pic) return [`The button “${pic}” goes to a form, and people expect pictures there. Say what it does: “Send pictures”.`];
+  if (!p) return []; const L = [['the button', said.join(' or ')], ['the menu', p.nav], ['the title', p.head]].filter(x => root(x[1]).size), off = L.some(([, x], i) => L.some(([, y], k) => k > i && ![...root(x)].some(w => root(y).has(w)))); return off ? [`One page, one name: ${L.map(([w, x]) => `${w} says “${[].concat(x).join(' ')}”`).join(', ')}.`] : [];
+});
+// The way to a page is in the menu once: an entry that goes where the button next to it goes, under another name, isn't there
+export const oneWay = x => x.replace(/<header class="top[\s\S]*?<\/header>|<div class="tbar[\s\S]*?<\/div>/g, H => { const b = [...H.matchAll(/<a class="btn main" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].map(m => [m[1], bare(m[2]).toLowerCase()]); return !b.length ? H : H.replace(/(<nav[^>]*>)([\s\S]*?)(<\/nav>)/, (_, o, n, c) => o + n.replace(/<a (?:aria-current="page" )?href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g, (m, u, w) => b.some(([v, l]) => v == u && l != bare(w).toLowerCase()) && !m.startsWith('<a class') && !/^(#|\.\/$)/.test(u) ? '' : m) + c); });
 // One headline: a section that would say the page's title again has none. prep: once, or once(site, o, h) inside a prep
 const said = s => [].concat(s || []).join(' ').replace(/\s+/g, ' ').trim().toLowerCase();
 export const title = h => { const id = h.here?.() ?? 'home', p = id != 'home' && h.pages?.find(p => p.id == id); return p ? said(p.head || p.nav || p.id) : ''; };
@@ -30,16 +44,24 @@ const DOES = /^(plow|mow|tow|haul|paint|clean|wash|groom|board|walk|sand|install
 export const justIn = (site, W, then = {}) => Object.fromEntries(W.map(w => {
   const n = Array.isArray(w) ? w[0] : w?.name || w, only = onlyOf(site, w), own = then?.[n]?.say ?? (typeof then?.[n] == 'string' ? then[n] : ''), v = DOES.exec(n)?.[1]; let r = /\b(not|except|no)\b/i.test(only) ? '' : only;
   const IN = [...new Set([...[].concat(site.area || []), site.town].filter(Boolean).map(String))].sort((a, b) => b.length - a.length).filter(t => { const x = r.replace(new RegExp(`\\b${t.replace(/[^\w ]/g, '.')}\\b`, 'i'), ' '), hit = x != r; r = x; return hit; });
-  return [n, IN.length && { in: IN, say: IN.some(t => own.includes(t)) ? own : me(site, v ? `We only ${v.toLowerCase()} in ${and(IN)}.` : `${n}: only in ${and(IN)}.`) }];
+  return [n, IN.length && { in: IN, say: IN.some(t => own.includes(t)) ? own : me(site, v ? `We only ${v.toLowerCase()} in ${and(IN.map(mid))}.` : `${n}: only in ${and(IN.map(mid))}.`) }];
 }).filter(x => x[1]));
 // A photo that isn't for the full width: small: 1 in site.json, or “no” in photos/look.txt (soft, hazy). few = too few dots by itself. How many pixels it may be drawn from
 let LOOK; export const soft = (site, f) => { const n = String(f).replace(/\.(webp|jpe?g|png)$/i, ''); LOOK ??= looks(process.cwd()) || {}; return !!LOOK[n]?.small || (site.photos || []).some(p => p?.small && p.file == n); };
+// A style that picks a photo by itself (photo, next to a form or the hours) gets only sharp ones, and never the one in the title again. words = what it should show
+export const sharp = (site, h, o, words = '') => {
+  if (h.style != 'photo' || o.photo || !(site.photos || []).some(p => !p.hide && soft(site, p.file))) return site; const W = words.toLowerCase().split(/[^a-z]+/).filter(w => w.length > 3), there = f => String(h.first || '').includes(/data-full="([^"]+)"/.exec(h.pic(f))?.[1] || '\0');
+  const L = site.photos.filter(p => !p.hide && !soft(site, p.file) && p.file != site.about?.photo && !there(p.file)), s = p => W.filter(w => `${p.say} ${p.alt} ${p.file}`.toLowerCase().includes(w)).length * 3 + (h.shape(p.file) == 'tall'); const one = [...L].sort((a, b) => s(b) - s(a))[0]; if (one && 'hours' in (site || {}) && words == ROOM) o.photo = one.file; return { ...site, photos: one ? [one] : [] };
+};
+export const ROOM = 'shop place room front office building table';
 export const dots = (site, f, w) => soft(site, f) ? Math.min(w, 640) : w;
 // Something to tell whoever builds the site, once
 const told = new Set(); export const tell = s => { if (!told.has(s)) { told.add(s); console.log('Look at: ' + s); } };
 export const slug = s => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'x';
 export const guess = (x, words, h) => x?.guess ? ` data-guess="${h.esc(words)}"` : '';
 export const sr = s => `<span class="sr">${s}</span>`;
+// A place in the middle of a sentence: “About 20 minutes around” gets a small letter, “North Reading” keeps its big one
+export const mid = t => /^(About|Around|Within|Up|Anywhere|Everywhere|Anything|All|Any|Most|Mostly|Some|The|A|An|Nearby|Near|Close|Towns?|Other|More|Just|Also|Beyond|Past|From|Between|Every|And|In|By|(North|South|East|West) of)\b/.test(t) ? t[0].toLowerCase() + t.slice(1) : t;
 export const and = (L, w = 'and') => L.length < 2 ? L.join('') : `${L.slice(0, -1).join(', ')} ${w} ${L.at(-1)}`;
 // The size a picture really is, read from the finished <img>
 export const size = img => { const g = k => +(new RegExp(`\\s${k}="(\\d+)"`).exec(img) || [])[1] || 0; return [g('width') || 4, g('height') || 3]; };
@@ -53,7 +75,7 @@ export const spots = L => { const n = {}; return L.map(g => { const s = 'l-' + (
 export const spot = (site, h, name) => { const L = groups(site), i = L.findIndex(g => g.name && g.name == name), u = h.href(h.kind?.list || 'services'); return i < 0 || !u ? '' : u.split('#')[0] + '#' + spots(L)[i]; };
 // Lines that each go somewhere, with an arrow: [{ name, say, to }]. to = a group of the list, a page, a button of the site, or 'page#spot'. A page that has the list, and a group with this name: straight to that group
 export const lines = (site, h, L) => {
-  const list = (h.href(h.kind?.list || 'services') || '').split('#')[0], find = x => { const [p, s] = String(x.to).split('#'), u = s ? h.page(p) && `${h.page(p).split('#')[0]}#${s}` : spot(site, h, x.to) || h.page(p) || h.href(p); if (!u) throw Error(`“${x.to}” isn’t a group of the list, a page or a button.`); return !s && u.split('#')[0] == list && spot(site, h, x.name) || u; };
+  const list = (h.href(h.kind?.list || 'services') || '').split('#')[0], find = x => { const [p, s] = String(x.to).split('#'), u = s && ['quote', 'book'].includes(p) && h.href(p) ? h.href(x.to) : s ? h.page(p) && `${h.page(p).split('#')[0]}#${s}` : spot(site, h, x.to) || h.page(p) || h.href(p); if (!u) throw Error(`“${x.to}” isn’t a group of the list, a page or a button.`); return !s && u.split('#')[0] == list && spot(site, h, x.name) || u; };
   return `<ul class="goes">${L.map(x => { const u = x.to && find(x), T = u ? 'a' : 'div'; return `<li><${T}${u ? ` href="${h.esc(u)}"` : ''}><span class="g-t">${h.esc(x.name)}</span>${x.say ? `<span class="g-s">${h.esc(x.say)}</span>` : ''}${u ? h.icon('arrow-right') : ''}</${T}></li>`; }).join('')}</ul>`;
 };
 // The week, days with the same hours together, days nobody told us about too: [{ days, name, spans, appt }]. spans: null = we don't know, appt = by appointment

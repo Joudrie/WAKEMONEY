@@ -2,10 +2,8 @@
 import { finish, slides, keep, carry, realPhone, realMail } from './send.js';
 import { now, add, date, dayHours, there, NAME } from './when.js';
 import trial from './try.js';
-// The question in one word, for the message: “What town are you in?” → “Town:”. A question that isn't about one thing stays as it is
-const cap = s => s[0].toUpperCase() + s.slice(1), VERB = /^(do|does|did|is|are|was|were|can|could|should|would|will|happen\w*|else|need\w*|time|if|about|makes?|we|you|i)$/i, REST = "( (is|are|was|do|does|did|will|would|should|can|in|you|we|it)\\b.*)?$";
-export const label = q => { const s = q.trim().replace(/\s*\?$/, ''); let m; if (/^anything else\b/i.test(s)) return 'Also:'; if (/^what do you need( done)?$/i.test(s)) return 'I need:'; if (m = /^(when|where)\b/i.exec(s)) return cap(m[1].toLowerCase()) + ':';
-  m = new RegExp(`^(?:what|which)(?: (?:kind|type|sort) of)? ([a-z]+(?: and [a-z]+)?)${REST}`, 'i').exec(s) || /^what(?:[’']s| is| are) (?:the|your) ([a-z]+(?:,? (?:and )?[a-z]+){0,3})$/i.exec(s) || new RegExp(`^how many ([a-z]+)${REST}`, 'i').exec(s); return m && !VERB.test(m[1]) ? cap(m[1]) + ':' : /[?:.!]$/.test(q.trim()) ? q.trim() : q.trim() + ':'; };
+import { label } from './label.js';
+export { label };
 export const words = v => [`Hi${v.name ? `, this is ${v.name}` : ''}. ${v.first || v.price || 'Can I get a price?'}`, v.what && `${v.first ? 'It’s about' : 'For'}: ${v.what}`, ...v.a.filter(([, a]) => a).map(([q, a]) => `${label(q)} ${a}`), v.phone && `My number: ${v.phone}`, v.reach && `My ${/@/.test(v.reach) ? 'email' : 'number'}: ${v.reach}`, v.note && `Message: ${v.note}`, v.photos && 'Photos are with this message.'].filter(Boolean).join('\n');
 // A phone number or an email somebody can answer to
 export const real = s => realMail(s) || realPhone(s);
@@ -24,19 +22,19 @@ export const count = (q, v, alone) => { const m = /^how many ([a-z]+)/i.exec(q);
 const none = { get: () => null, set: () => {}, clear: () => {} };
 export default (el, _, t) => {
   const { $, $$ } = t, f = $('form.quote', el); if (!f) return; if (f.matches('.q-try')) return trial(f, t);
-  const lead = f.dataset.first || '', mem = lead ? none : keep('quote'), again = $('.q-again', f), box = $('[name=photos]', f), Q = $$('[data-q]', f), F = $$('.field', f), R = $$('input[type=radio]', f), key = x => x.name.replace(/u\d+$/, ''), kinds = $('.b-what:not(.q-one)', f), no = $('.q-no', f);
-  const val = x => x.matches('fieldset') ? $('input:checked', x)?.value || '' : x.type == 'date' ? x.value && date(x.value) : x.value.trim(), one = n => $(`.field[name=${n}]`, f), got = n => one(n)?.value.trim() || '', what = () => kinds && $('input:checked', kinds), v = () => ({ first: lead, price: f.dataset.price == 'Can you come look?' && what()?.hasAttribute('data-set') ? 'Can you fit me in?' : f.dataset.price, name: got('name'), phone: got('phone'), reach: got('reach'), note: got('note'), what: what()?.value, a: Q.map(x => [x.dataset.q, val(x)]), photos: box?.checked });
+  const lead = f.dataset.first || '', mem = lead ? none : keep('quote'), again = $('.q-again', f), box = $('[name=photos]', f), Q = $$('[data-q]', f), F = $$('.field', f), R = $$('input[type=radio],.q-many input', f), key = x => x.name.replace(/u\d+$/, ''), kinds = $('.b-what:not(.q-one)', f), no = $('.q-no', f);
+  const val = x => x.matches('fieldset') ? $('input:checked', x)?.value || '' : x.type == 'date' ? x.value && date(x.value) : x.value.trim(), one = n => $(`.field[name=${n}]`, f), got = n => one(n)?.value.trim() || '', whats = () => kinds ? $$('input:checked', kinds) : [], what = () => whats()[0], v = () => ({ first: lead, price: f.dataset.price == 'Can you come look?' && what() && whats().every(r => r.hasAttribute('data-set')) ? 'Can you fit me in?' : f.dataset.price, name: got('name'), phone: got('phone'), reach: got('reach'), note: got('note'), what: whats().filter(r => !r.hasAttribute('data-no')).map(r => r.value).join(', '), a: Q.map(x => [x.dataset.q, val(x)]), photos: box?.checked });
   const start = R.filter(r => r.defaultChecked);
-  const old = mem.get(); if (old) { let any = 0; F.forEach(x => { if (old[key(x)]) { x.value = old[key(x)]; any = 1; } }); if (any) R.forEach(r => { if (old[key(r)] == r.value) r.checked = true; }); if (box) box.checked = !!old.photos; again.hidden = !any; }
+  const old = mem.get(); if (old) { let any = 0; F.forEach(x => { if (old[key(x)]) { x.value = old[key(x)]; any = 1; } }); if (any) R.forEach(r => { if ([].concat(old[key(r)] ?? []).includes(r.value)) r.checked = true; }); if (box) box.checked = !!any && !!old.photos; again.hidden = !any; }
   carry(kinds, t);
   // never behind the bar at the bottom of a phone
   const reveal = e => { const bar = $$('.dock.on,.tbar.on').find(x => x.getClientRects().length), b = e.getBoundingClientRect(), end = bar ? bar.getBoundingClientRect().top : innerHeight; if (b.height && (b.bottom > end - 8 || b.top < 0)) scrollBy({ top: b.top < 0 ? b.top - 90 : Math.min(b.bottom - end + 20, b.top - 90), behavior: t.still ? 'instant' : 'smooth' }); };
   // an answer that needs something else first: the words for it, right under it
-  const H = $$('.q-then [data-if]', f), at = new Map(H.map(e => [e, e.closest('fieldset')])), then = show => H.forEach(e => { const on = at.get(e).querySelector('input:checked')?.value == e.dataset.if; if (e.hidden == !on) return; e.hidden = !on; if (on && show) reveal(e); }); if (H.length) { f.addEventListener('change', () => then(1)); then(); for (const s of new Set(at.values())) if (slides(s)) s.after($('.q-then', s)); }
+  const H = $$('.q-then [data-if]', f), at = new Map(H.map(e => [e, e.closest('fieldset')])), then = show => H.forEach(e => { const on = $$('input:checked', at.get(e)).some(r => r.value == e.dataset.if); if (e.hidden == !on) return; e.hidden = !on; if (on && show) reveal(e); }); if (H.length) { f.addEventListener('change', () => then(1)); then(); for (const s of new Set(at.values())) if (slides(s)) s.after($('.q-then', s)); }
   // something they don't take: say so and stop, there's nothing left to fill in or send
-  const stop = () => { const r = what(), off = !!r?.hasAttribute('data-no'), was = off ? r.value : ''; if (no.dataset.was === was) return; no.dataset.was = was; no.textContent = ''; if (off) { const b = document.createElement('b'); b.textContent = no.dataset.sorry; no.append(b, r.dataset.no || no.dataset.say); } for (const c of f.children) if (c != kinds && c != again) c.hidden = off; if (off) reveal(no); };
+  const stop = () => { const r = whats().find(r => r.hasAttribute('data-no')), said = !!r, off = said && whats().every(r => r.hasAttribute('data-no')), was = said ? r.value + off : ''; if (no.dataset.was === was) return; no.dataset.was = was; no.textContent = ''; if (said && r.dataset.no) no.append(r.dataset.no); else if (said) { const b = document.createElement('b'); b.textContent = no.dataset.sorry; no.append(b, no.dataset.say); } for (const c of f.children) if (c != kinds && c != again) c.hidden = off; if (said) reveal(no); };
   if (no) { f.addEventListener('change', stop); stop(); }
-  const save = () => mem.set({ ...Object.fromEntries(F.map(x => [key(x), x.value.trim()])), ...Object.fromEntries(R.filter(r => r.checked).map(r => [key(r), r.value])), photos: box?.checked });
+  const save = () => mem.set({ ...Object.fromEntries(F.map(x => [key(x), x.value.trim()])), ...R.filter(r => r.checked).reduce((o, r) => ({ ...o, [key(r)]: r.type == 'checkbox' ? [...o[key(r)] || [], r.value] : r.value }), {}), photos: box?.checked });
   // said right away, before anything is sent
   const D = $$('[data-notice]', f), late = x => soon(t.site, x.value, +x.dataset.notice, now(), x.dataset.any != null, x.dataset.closed), soonAt = x => $('.q-soon', x.closest('p')); D.forEach(x => { x.min = first(t.site, +x.dataset.notice, now(), x.dataset.any != null); x.addEventListener('change', () => { soonAt(x).textContent = late(x); }); });
   // a town they don't usually go to: said kindly, and it can still be sent
@@ -44,7 +42,7 @@ export default (el, _, t) => {
     const D = x.dataset, p = x.closest('p'), say = $('.q-far', p), L = k => (D[k] || '').split('|').filter(Boolean), no = L('never'), yes = L('towns'), J = JSON.parse(D.just || '{}'), all = [...no, ...yes, ...Object.values(J).flatMap(j => j.in)], has = (v, w) => ` ${flat(v)} `.includes(` ${flat(w)} `);
     // “North Reading” isn't “Reading”
     const hit = (v, T) => T.find(w => has(v, w) && !all.some(a => flat(a) != flat(w) && has(a, w) && has(v, a)));
-    const see = () => { const v = x.value, j = J[what()?.value], off = hit(v, no); say.textContent = !flat(v) ? '' : off ? D.noSay.replace('{}', off) : j ? hit(v, j.in) ? '' : j.say : yes.length && !yes.some(w => flat(v).includes(flat(w))) ? D.far : ''; $('.q-area', p).hidden = !!j || !!say.textContent; };
+    const see = () => { const v = x.value, js = whats().map(w => J[w.value]).filter(Boolean), j = js.find(j => !hit(v, j.in)) || js[0], off = hit(v, no); say.textContent = !flat(v) ? '' : off ? D.noSay.replace('{}', off) : j ? hit(v, j.in) ? '' : j.say : yes.length && !yes.some(w => flat(v).includes(flat(w))) ? D.far : ''; $('.q-area', p).hidden = !!j || !!say.textContent; };
     x.addEventListener('change', see); x.addEventListener('input', () => { if (say.textContent) see(); }); kinds?.addEventListener('change', see); see(); });
   const many = Q.filter(x => /^how many\b/i.test(x.dataset.q)), few = x => x.matches('.field') ? count(x.dataset.q, x.value, many.length == 1) : '';
   const wrong = () => { const l = D.find(x => x.value && late(x)), c = many.find(few); if (l) { soonAt(l).textContent = ''; return [l.closest('p'), late(l)]; } return c ? [c.closest('p'), few(c)] : null; };
@@ -56,6 +54,8 @@ export default (el, _, t) => {
     return lead && !kinds && m && !m.value.trim() ? [m.closest('p'), 'Say what it’s about.'] : null;
   };
   const { draw } = finish(f, t, { words: () => words(v()), subject: () => lead ? [v().what || 'A question', v().name].filter(Boolean).join(', ') : `Asking for a price${v().name ? ', ' + v().name : ''}`, photos: () => box?.checked, sent: () => { if (again) again.hidden = true; }, missing, wrong });
+  // the camera button says what comes next, right there
+  if (box) { const add = $('.q-add', f), say = () => { add.textContent = box.checked ? add.dataset.add : ''; }; box.addEventListener('change', say); say(); f.addEventListener('click', e => { if (e.target.closest('.b-clear')) setTimeout(say); }); }
   f.addEventListener('input', save);
   $('.b-clear', f)?.addEventListener('click', () => { F.forEach(x => { x.value = ''; }); R.forEach(r => { r.checked = start.includes(r); }); if (box) box.checked = false; mem.clear(); again.hidden = true; draw(); F[0].focus(); });
 };

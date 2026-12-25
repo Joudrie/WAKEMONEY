@@ -20,3 +20,20 @@
 .steps p{align-self:start}
 }
 @media print{.facts li{break-inside:avoid}.facts .btn{display:none}}
+
+/* how a job goes: stops on a line, from gray to the shop's own color */
+.track{border:0;margin-top:8px}
+.facts.track li{--c:color-mix(in srgb,var(--go) calc(var(--n)*100%/var(--of)),#aab0b6);--d:color-mix(in srgb,var(--go) calc((var(--n) + 1)*100%/var(--of)),#aab0b6);position:relative;border:0;padding:0 0 28px 52px;gap:4px}
+.track li::after{content:"";position:absolute;left:0;top:0;width:30px;height:30px;box-sizing:border-box;border:4px solid var(--c);border-radius:50%;background:radial-gradient(var(--c) 55%,var(--bg) 58%)}
+.track li:not(:last-child)::before{content:"";position:absolute;left:10px;top:28px;bottom:-2px;width:10px;background:linear-gradient(var(--c),var(--d))}
+.track li:last-child{padding-bottom:4px}
+@media (min-width:900px){
+.facts.facts.track{grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));column-gap:0;margin-top:20px}
+.track:is(.n2,.n4){--cols:2}.track.n4{--cols:4}.track.n5{--cols:5}.track.n6{--cols:6}
+.facts.track li{padding:52px 24px 0 0}
+.track li:not(:last-child)::before{left:28px;right:2px;top:10px;bottom:auto;width:auto;height:10px;background:linear-gradient(90deg,var(--c),var(--d))}
+.track .f-t{font-size:1.5rem}
+/* more than six don't fit next to each other */
+.facts.track:is(.n7,.n8,.n9){grid-template-columns:minmax(0,1fr)}.track:is(.n7,.n8,.n9) li{padding:0 0 28px 60px}.track:is(.n7,.n8,.n9) li:not(:last-child)::before{left:10px;right:auto;top:28px;bottom:-2px;width:10px;height:auto;background:linear-gradient(var(--c),var(--d))}
+}
+@media(min-width:900px){[data-style=bold] .p-facts.p-facts:has(>.track){display:block}[data-style=bold] .p-facts:has(>.track)>header{margin-bottom:36px}[data-style=bold] .p-facts.p-facts:has(>header) .facts.facts.track:not(.steps):not(.n7,.n8,.n9){grid-template-columns:repeat(var(--cols,3),minmax(0,1fr))}}

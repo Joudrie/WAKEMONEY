@@ -1,8 +1,8 @@
 // Book a time. With book.url: one button to what the shop already uses. Without: pick what, a day they're open and a time, and it writes the text or email that asks for it. Script: client/book.js.
-import { groups, me, once } from './lib.mjs';
+import { groups, me, once, sharp } from './lib.mjs';
 import { ends, field, picks, out } from './send.mjs';
 import { beside } from './beside.mjs';
-export default { prep: once, js: 1, html(site, o, h) {
+export default { prep: (site, o, h) => sharp(once(site, o, h), h, o, JSON.stringify(site.book?.what || '')), js: 1, html(site, o, h) {
   const b = site.book; if (!b) return ''; if (/^https?:/.test(b.url || '')) return out(site, h, 'book', b.with ? `Book on ${b.with}` : h.label('book'), b.how);
   if (!site.text && !site.email && !site.phone) return ''; const own = [].concat(b.what || []), all = own.length ? own : groups(site).flatMap(g => g.items.map(x => x.p.length == 1 ? [x.name, x.p[0]] : x.name)), W = own.length || all.length < 13 ? all : [], n = h.uid(), go = !site.at && !!site.area?.length, ask = b.ask || (go ? 'What do you need done?' : 'What do you need?');
   const line = b.how || !(site.text || site.email) ? '' : me(site, `This writes ${site.text ? 'a text' : 'an email'} to us.`), how = b.how || me(site, 'It’s only a question until we say yes.');

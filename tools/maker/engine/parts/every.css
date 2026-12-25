@@ -58,6 +58,8 @@ a.n-say:hover{text-decoration:underline;text-underline-offset:.25em}
 .b-say{padding:14px 16px;border:1.5px solid var(--line);border-radius:var(--rad);white-space:pre-line;overflow-wrap:anywhere}
 .sendit p+.row,.sendit .field+.row{margin-top:18px}
 .pick .p-no{font-size:1rem;font-weight:400;text-align:right}
+/* on a phone it goes under the choice in one line, not next to it in three */
+@media(max-width:899px){.pick span:has(>.p-no){flex-wrap:wrap;gap:2px 12px}.pick .p-no{text-align:left}}
 .s-to{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-bottom:16px}
 .s-to span{flex-basis:100%}
 .s-to b{font-size:1.45rem;line-height:1.2;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
@@ -83,9 +85,10 @@ main:has(>.p-hours:last-child)~.foot .week{display:none}
 .plain-rows span{flex:0 1 auto;max-width:60%;text-align:right}
 @media (min-width:900px){.plain-rows{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}.plain-rows li{padding:18px 0;font-size:1.25rem}.plain-rows li:only-child{grid-column:1/-1}}
 /* languages they speak: one quiet line */
-.speaks{margin:0;padding:14px var(--pad);font-size:1.0625rem;font-weight:600;line-height:1.4;text-wrap:balance}
+.speaks{margin:0;padding:16px var(--pad);font-size:1.2rem;font-weight:600;line-height:1.4;text-wrap:balance}
 main>.speaks{border-bottom:1px solid var(--line)}
 .foot .speaks{padding-inline:0;grid-column:1/-1}
+[data-style=classic] .speaks{text-align:center}[data-style=classic] main>.speaks{font-size:1.35rem}
 /* the towns they go to, under the question for the town */
 .q-area,.q-far{display:block;margin-top:6px;font-size:1rem;line-height:1.35}.q-far{font-weight:600}.q-far:empty{display:none}
 /* what an answer means for them, under the choices */
@@ -101,3 +104,5 @@ main>.speaks{border-bottom:1px solid var(--line)}
 .q-before{margin:0 0 18px;font-weight:600}.s-num{margin:0 0 12px}.s-num label{display:block;margin-bottom:6px;font-weight:600}.sendit .s-warn{margin:0 0 10px;font-weight:600}.sendit p:has(>.s-form){margin:16px 0 20px}.s-to b,.v-mail a{font-variant-numeric:normal}
 /* a row that stays at the top stands under the bar that comes down on a computer */
 @media(min-width:900px){body:has(>.tbar) .part{--top:60px}}
+/* a number, an email or an address in somebody's words */
+.in-say{padding-block:11px;color:inherit;font-weight:600;overflow-wrap:anywhere}.is-to .in-say{position:relative;z-index:1}

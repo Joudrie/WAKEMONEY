@@ -78,6 +78,67 @@ def post():  # a post saved off a phone: a line of words above, the photo with a
     im = Image.new('RGB', (738, 1600), 'white'); d = ImageDraw.Draw(im); d.text((40, 24), '9:26', fill='black', font=font(30)); [d.rectangle((590 + i * 14, 52 - i * 6, 600 + i * 14, 56), fill='black') for i in range(4)]; d.rectangle((660, 30, 700, 54), fill='black'); d.text((60, 110), 'Pretend Pizza', fill='black', font=font(36)); d.text((30, 220), 'another one out the door', fill='black', font=font(30))
     q = demo('hcut').resize((738, 560)); q.paste('#dfe9f4', (0, 0, 738, 130)); im.paste(q, (0, 320)); d.text((30, 892), '41 likes', fill='#555', font=font(28)); d.text((430, 892), '6 comments   2 shares', fill='#555', font=font(28)); return im
 
+def two(a, b, gap=0, border=0, color='white', side=0):  # before and after in one file
+    w, h = 900, 640; im = Image.new('RGB', (w * (1 + side) + gap * side + 2 * border, h * (2 - side) + gap * (1 - side) + 2 * border), color)
+    for n, (x, y) in ((a, (0, 0)), (b, ((w + gap) * side, (h + gap) * (1 - side)))): im.paste(demo(n).resize((w, h)), (border + x, border + y))
+    return im
+
+SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}">{t}<rect x="0" y="0" width="{w}" height="{h}" fill="#1d4f55"/><circle cx="{x}" cy="{x}" r="60" fill="#ffcf1f"/><image href="http://pretend.invalid/x.png" width="9" height="9"/><script>document.title="no"</script></svg>'
+def small(c, files):  # a customer's folder of its own, a few files in it, photo.py done
+    d = tempfile.TemporaryDirectory(); c.addCleanup(d.cleanup); os.makedirs(f'{d.name}/photos/in')
+    for n, x in files.items():
+        if isinstance(x, str):
+            with open(f'{d.name}/photos/in/{n}', 'w', encoding='utf-8') as f: f.write(x)
+        else: x.save(f'{d.name}/photos/in/{n}', quality=92, exif=camera())
+    def run(*a, tool='photo.py', ok=True):
+        r = subprocess.run([sys.executable if tool.endswith('py') else 'node', *(['-B'] if tool.endswith('py') else []), os.path.join(os.path.dirname(TOOL), tool), *a], cwd=d.name, capture_output=True, text=True)
+        if ok and r.returncode or 'Traceback' in r.stderr: raise AssertionError(r.stdout + r.stderr)
+        return r.stdout + r.stderr
+    def pic(n):
+        with Image.open(f'{d.name}/photos/{n}.webp') as im: im.load(); return im.convert('RGB')
+    return d.name, run, pic
+def text_(f):
+    with open(f, encoding='utf-8') as o: return o.read()
+
+class More(unittest.TestCase):
+    def test_clear(self):  # only when somebody says so. It gets the haze off and leaves what's white white
+        plate = haze('p4').copy(); ImageDraw.Draw(plate).rectangle((0, 0, 260, 200), fill='#fbfbfa'); d, run, pic = small(self, {'haze.jpg': plate}); out = run(); row = next(l for l in out.splitlines() if l.startswith('haze ')); self.assertIn('small only', row); self.assertIn('try  clear', row); self.assertNotIn('clear', text_(f'{d}/photos/edits.json') if os.path.exists(f'{d}/photos/edits.json') else '')
+        out = run('set', 'haze', 'clear'); row = next(l for l in out.splitlines() if l.startswith('haze ')); self.assertIn(' big', row); self.assertNotIn('looks hazy', row); im = pic('haze'); self.assertGreater(max(im.size), 1000)
+        far = lambda im: (lambda L: next(i for i in range(256) if sum(L[:i + 1]) > sum(L) * .97) - next(i for i in range(256) if sum(L[:i + 1]) > sum(L) * .03))(im.convert('L').histogram()); self.assertGreater(far(im), far(plate) * 1.25); k = im.width / plate.width; self.assertGreater(min(im.getpixel((round(120 * k), round(90 * k)))), 238)
+        out = run('set', 'haze', 'clear', 'off'); self.assertIn('small only', next(l for l in out.splitlines() if l.startswith('haze ')))
+
+    def test_split(self):  # the seam and the border are found, and it's only two edits: running it again changes nothing
+        near = lambda a, b: sum(ImageStat.Stat(ImageChops.difference(a.convert('RGB').resize((60, 40)), b.resize((60, 40)))).mean) / 3
+        d, run, pic = small(self, {'one.jpg': two('hcut', 'p4', 14, 24), 'side.jpg': two('hcut', 'p4', side=1), 'dark.jpg': two('hcut', 'p4', 10, 30, '#111111'), 'single.jpg': demo('p4')}); run()
+        for n in ('one', 'side', 'dark'):
+            for _ in range(2): run('split', n if _ == 0 else n + '-before', n + '-before', n + '-after')
+            a, b = pic(n + '-before'), pic(n + '-after')
+            for im, was in ((a, 'hcut'), (b, 'p4')): self.assertLess(near(im, demo(was)), 26, n + was); self.assertLess(near(im, demo(was)), near(im, demo('p4' if was == 'hcut' else 'hcut')) * .7); self.assertAlmostEqual(im.width / im.height, 900 / 640, delta=.06)
+            for im in (a, b):  # no line of the border left
+                for e in ((0, 0, im.width, 2), (0, im.height - 2, im.width, im.height), (0, 0, 2, im.height), (im.width - 2, 0, im.width, im.height)): g = ImageStat.Stat(im.crop(e).convert('L')); self.assertFalse(g.stddev[0] < 4 and (g.mean[0] > 235 or g.mean[0] < 25), (n, e))
+        no = run('split', 'single', 'a', 'b', ok=False); self.assertIn('No seam found', no); self.assertIn('also b crop', no); self.assertIn('two names', run('split', 'single', 'a', 'a', ok=False))
+
+    def test_drawings(self):  # an .svg is a picture like the others: drawn once, big, its line in look.txt filled in, nothing asked
+        one = SVG.format(w=400, h=300, x=100, t='<title>Two mittens &amp; a hat</title>'); d, run, pic = small(self, {'mittens.svg': one, 'tall tree.svg': SVG.format(w=300, h=900, x=100, t=''), 'broken.svg': '<svg><no', 'good.jpg': demo('meatballs')}); out = run()
+        row = next(l for l in out.splitlines() if l.startswith('mittens ')); self.assertIn(' big', row); self.assertIn('never under “our work”', row); [self.assertNotIn(w, row) for w in ('logo', 'soft', 'blurry', 'grainy', 'same as')]; self.assertIn('broken.svg: ', out); self.assertNotIn('mittens', ''.join(l for l in out.splitlines() if l.startswith('WHICH WAY')))
+        im = pic('mittens'); self.assertEqual(im.size, (1600, 1200)); self.assertEqual(pic('tall-tree').size, (533, 1600)); self.assertTrue(all(abs(a - b) < 9 for a, b in zip(im.getpixel((400, 400)), (255, 207, 31)))); self.assertTrue(all(abs(a - b) < 9 for a, b in zip(im.getpixel((1500, 1100)), (29, 79, 85))))
+        t = text_(f'{d}/photos/look.txt'); self.assertIn('mittens: Drawing: two mittens & a hat | drawn upright | yes | -', t); self.assertIn('tall-tree: Drawing: tall tree | ', t)
+        png = sorted(os.listdir(f'{d}/.cache/drawings')); at = [os.stat(f'{d}/.cache/drawings/{f}').st_mtime_ns for f in png]; run(); self.assertEqual(at, [os.stat(f'{d}/.cache/drawings/{f}').st_mtime_ns for f in png])
+        js = "import { looks, drawings, notLooked } from '%s'; const s = { photos: ['good', { file: 'tall-tree.svg', alt: 'A tree' }] }; drawings('.', s); console.log(JSON.stringify([s.photos, looks('.').good.drawn, notLooked('.', ['mittens'], ['mittens']), drawings('.', { photos: [{ file: 'mittens', alt: 'Drawing: x', hide: 0 }, 'tall-tree'] }).photos]))" % os.path.join(os.path.dirname(TOOL), 'looks.mjs')
+        a, no, w, b = json.loads((lambda r: r.stdout.replace('undefined', 'null') or self.fail(r.stderr))(subprocess.run(['node', '--input-type=module', '-e', js], cwd=d, capture_output=True, text=True)))
+        self.assertEqual(a, ['good', {'hide': 1, 'file': 'tall-tree.svg', 'alt': 'Drawing: a tree'}, {'hide': 1, 'file': 'mittens', 'alt': 'Drawing: two mittens & a hat'}]); self.assertIsNone(no); self.assertEqual(w, []); self.assertEqual(b, [{'hide': 0, 'file': 'mittens', 'alt': 'Drawing: x'}, {'hide': 1, 'file': 'tall-tree', 'alt': 'Drawing: tall tree'}])
+
+    def test_ready_drawings(self):  # one for every kind it knows, in the site's own colors, no words in them
+        d, run, pic = small(self, {}); no = run(tool='draw.mjs', ok=False); self.assertIn('site.json', no)
+        def site(**k):
+            with open(f'{d}/site.json', 'w') as f: json.dump(k, f)
+        site(kind='plumber', colors={'main': '#1b5e38', 'second': '#ffc527'}); out = run(tool='draw.mjs'); self.assertIn('photos/in/pipe.svg', out); self.assertEqual(sorted(os.listdir(f'{d}/photos/in')), ['faucet.svg', 'heater.svg', 'pipe.svg'])
+        self.assertIn('no drawing for “spaceship”', run('spaceship', tool='draw.mjs', ok=False)); kinds = [w.split(' (')[0] for w in run('spaceship', tool='draw.mjs', ok=False).split('There is: ')[1].split('), ')]; self.assertGreater(len(kinds), 7); run(*kinds, tool='draw.mjs'); F = sorted(os.listdir(f'{d}/photos/in')); self.assertGreater(len(F), 17)
+        for f in F: t = text_(f'{d}/photos/in/{f}'); self.assertIn('<title>', t); self.assertNotIn('<text', t); self.assertNotRegex(t, r'NaN|undefined|null'); self.assertRegex(t, r'(?i)#1b5e38|#ffc527'); self.assertLess(len(t), 16000)
+        self.assertEqual(kinds, [k for k in kinds if k in json.loads(subprocess.run(['node', '--input-type=module', '-e', f"import K from '{os.path.join(os.path.dirname(TOOL), 'kinds.mjs')}'; console.log(JSON.stringify(Object.keys(K)))"], capture_output=True, text=True).stdout)])
+        with open(f'{d}/photos/in/saw.svg', 'w') as f: f.write('<svg xmlns="http://www.w3.org/2000/svg"/>')
+        self.assertIn('left alone', run('saw', tool='draw.mjs')); self.assertEqual(text_(f'{d}/photos/in/saw.svg'), '<svg xmlns="http://www.w3.org/2000/svg"/>'); site(kind='plumber'); self.assertIn('Pick the colors', run(tool='draw.mjs', ok=False))
+
 class Photo(unittest.TestCase):
     @classmethod
     def setUpClass(c):
@@ -157,7 +218,7 @@ class Photo(unittest.TestCase):
     def list_(self): return {l.split(':')[0]: [x.strip() for x in l.split(':', 1)[1].split('|')] for l in self.read_().splitlines() if not l.startswith('#') and ':' in l}
     def test_the_list_to_fill_in(self):
         f = f'{self.dir}/photos/look.txt'; L = self.list_(); t = self.read_(); self.assertEqual(L['good'], ['', '', '', '']); self.assertEqual(L['haze'][2], 'no: hazy'); self.assertEqual(L['moved'][2], 'no: blurry'); self.assertIn('what hangs, hangs down', t); self.assertIn('Then fill in photos/look.txt', self.out)
-        self.assertIn('7001', L['marked-7001'][3]); self.assertIn('# > Rex is the gray one, hes 11', t); self.assertIn('# > the white kitchen is NOT OURS', t); self.assertIn('# > rest is whatever', t); self.assertNotIn('0164', t); self.assertNotIn('coming', t)
+        self.assertIn('7001', L['marked-7001'][3]); self.assertIn('the camera held it upright', L['marked-7001'][1]); self.assertIn('the camera', L['img-1'][1]); self.assertIn('with a ? behind it', t); self.assertIn('# > Rex is the gray one, hes 11', t); self.assertIn('# > the white kitchen is NOT OURS', t); self.assertIn('# > rest is whatever', t); self.assertNotIn('0164', t); self.assertNotIn('coming', t)
         def warn(used, big=()): return json.loads(subprocess.run(['node', '--input-type=module', '-e', f'import {{ notLooked }} from "{os.path.join(HERE, "..", "engine", "looks.mjs")}"; console.log(JSON.stringify(notLooked({json.dumps(self.dir)}, {json.dumps(list(used))}, {json.dumps(list(big))})))'], capture_output=True, text=True).stdout)
         w = warn(['good', 'logo']); self.assertEqual(len(w), 1); self.assertIn('which way is up', w[0])
         with open(f, 'w', encoding='utf-8') as o: o.write(t.replace('good:  |  |  | ', 'good: a plate of meatballs | the plate lies flat | yes | -'))
@@ -194,8 +255,8 @@ class Photo(unittest.TestCase):
                 self.run_(); t = self.read_().splitlines(); [self.assertIn(x, t) for x in (*mine.values(), '# ask about the truck', 'the red one is not theirs', 'gone-photo: the old sign | right way up | yes | -')]; self.assertNotIn('gone-too:  |  |  | ', t)
                 self.assertEqual(sum(l.startswith('# Look at each') for l in t), 1); self.assertEqual(sum('Rex is the gray one' in l for l in t if l.startswith('#')), 1); [self.assertIn(before[n], t) for n in before if n not in mine]
             self.run_('set', 'good', 'as', 'dinner'); self.assertEqual(self.list_()['dinner'][:3], ['a plate', 'right way up', 'no: grainy']); self.assertIn('off | the site', self.read_()); self.run_('set', 'dinner', 'as', 'good')
-            own = next(n for n in L if L[n][2] == 'no: too small' or L[n][2].startswith('no: ') and n not in mine); r = said(); self.assertIsNone(r['good'][0]); self.assertEqual(r[own][0], L[own][2])
-            r[own][0] = 'no: soft as butter'; open_ = open(note, 'w'); json.dump(r, open_); open_.close(); write(self.read_().replace(before[own], before[own].replace(L[own][2], 'no: soft as butter'))); self.run_(); self.assertEqual(self.list_()[own][2], L[own][2])  # its own word from last time does change
+            own = next(n for n in L if L[n][2] == 'no: too small' or L[n][2].startswith('no: ') and n not in mine); r = said(); self.assertIsNone(r['good'][2]); self.assertEqual(r[own][2], L[own][2])
+            r[own] = ['no: soft as butter', r[own][3]]; open_ = open(note, 'w'); json.dump(r, open_); open_.close(); write(self.read_().replace(before[own], before[own].replace(L[own][2], 'no: soft as butter'))); self.run_(); self.assertEqual(self.list_()[own][2], L[own][2])  # its own word from last time does change, also from a list of before it had four spots
             os.remove(note); write(self.read_().replace(before[own], before[own].replace(L[own][2], 'no: hmm'))); self.run_(); self.assertEqual(self.list_()[own][2], 'no: hmm')  # not known who wrote it: it stays
         finally: write(was); os.path.exists(note) and os.remove(note)
 

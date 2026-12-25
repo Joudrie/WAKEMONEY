@@ -1,7 +1,9 @@
-// Short facts, or numbered steps, each with a title: why this shop, what to do after a crash. items: ['A fact', { name, say, act, tel, words, url, label }]. steps: 1 = numbered. to: the whole line goes there ('page', 'page#spot', or a group of the list). more: ['page id', 'words on the button']
-import { goes } from './send.mjs';
+// Short facts, or steps, each with a title: why this shop, what to do after a crash, how a job goes. items: ['A fact', { name, say, act, tel, words, url, label }]. steps: 1 = numbered, steps: 'line' = stops on a line that turns from gray to the shop's color. Facts that are all jobs from the form (quote.what) open it with that one picked. to: the whole line goes there ('page', 'page#spot', or a group of the list). more: ['page id', 'words on the button']
+import { goes, formPick } from './send.mjs';
+import { contrast, clean } from '../color.mjs';
 import { lines } from './lib.mjs';
 export default { html(site, o, h) {
-  const L = (o.items || []).map(x => typeof x == 'string' ? { name: x } : x).filter(x => x?.name); if (!L.length) return ''; const more = o.more ? `<p class="more">${h.act(o.more[0], { cls: 'btn', label: o.more[1] })}</p>` : ''; if (L.some(x => x.to)) return lines(site, h, L) + more; const T = o.steps ? 'ol' : 'ul', titled = [].concat(o.head || []).length, H = titled ? 'h3' : 'h2';
-  return `<${T} class="facts n${Math.min(L.length, 9)}${o.steps ? ' steps' : ''}">${L.map(x => `<li><${H} class="f-t">${h.esc(x.name)}</${H}>${x.say ? `<p>${h.esc(x.say)}</p>` : ''}${goes(site, h, x)}</li>`).join('')}</${T}>${more}`;
+  let L = (o.items || []).map(x => typeof x == 'string' ? { name: x } : x).filter(x => x?.name); const job = x => !['act', 'tel', 'words', 'url', 'to'].some(k => x[k]) && formPick(site, h, x.name);
+  if (!o.steps && L.length > 1 && L.every(job)) L = L.map(x => ({ ...x, to: `quote#${job(x)}` })); if (!L.length) return ''; const more = o.more ? `<p class="more">${h.act(o.more[0], { cls: 'btn', label: o.more[1] })}</p>` : ''; if (L.some(x => x.to)) return lines(site, h, L) + more; const T = o.steps ? 'ol' : 'ul', line = o.steps == 'line', C = site.colors || {}, hue = ['main', 'ink'].includes(o.tone) ? 'currentColor' : ['main', 'second'].find(k => clean(C[k]) && contrast(clean(C[k]), '#ffffff') >= 3), titled = [].concat(o.head || []).length, H = titled ? 'h3' : 'h2';
+  return `<${T} class="facts n${Math.min(L.length, 9)}${line ? ' track' : o.steps ? ' steps' : ''}"${line ? ` style="--of:${L.length - 1};--go:${hue == 'currentColor' ? hue : `var(--${hue || 'ink'})`}"` : ''}>${L.map((x, i) => `<li${line ? ` style="--n:${i}"` : ''}><${H} class="f-t">${h.esc(x.name)}</${H}>${x.say ? `<p>${h.esc(x.say)}</p>` : ''}${goes(site, h, x)}</li>`).join('')}</${T}>${more}`;
 } };

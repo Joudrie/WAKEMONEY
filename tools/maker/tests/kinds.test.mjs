@@ -34,7 +34,7 @@ for (const [k, t] of ALL) {
   const L = p.actions[p.list]; ok(/^[A-Z][a-z]+$/.test(L.label) && [undefined, L.label].includes(p.pages.find(x => x.id == p.list)?.nav), `${w}: the list’s button has to be one plain word, the same as in the menu bar (${L.label})`);
   // the way chat 5's build and styles ask
   const o = kindOf({ ...full, kind: k, type: t }); ok(typeof o.says == 'string' && typeof o.pages == 'function', `kindOf(site) ${w}`); ok(o.says ? /^[A-Z][\w’ ]+$/.test(o.says) : ['office', 'stay'].includes(w), `${w}: “${o.says} in Saugus” doesn’t read right`); same(o.pages({ ...full }).length, p.pages.length, `${w}: pages with everything filled in`);
-  const few = o.pages({ name: 'x', town: 'y' }).map(x => x.id); same(few.join(), 'contact', `${w}: pages with nothing filled in`); ok(!o.pages({ ...full, wants: { quote: 0, book: 0, gallery: 0 } }).some(x => ['quote', 'book', 'photos'].includes(x.id)), `${w}: a no doesn’t take the page off`);
+  const few = o.pages({ name: 'x', town: 'y' }).map(x => x.id); same(few.join(), 'contact', `${w}: pages with nothing filled in`); ok(!o.pages({ ...full, wants: { quote: 0, book: 0, gallery: 0, beforeafter: 0 } }).some(x => ['quote', 'book', 'photos'].includes(x.id)), `${w}: a no doesn’t take the page off`);
   for (const [x] of p.home) if (x != 'note') ok(headOf(x, { kind: k, type: t, at: 1 }), `${w}: headOf ${x}`);
 }
 ok(new Set(Object.values(K).map(k => k.pages.map(p => p.id + p.head).join())).size == Object.keys(K).length, 'two kinds have the very same pages'); ok(new Set(Object.values(K).map(k => k.home.map(x => x[0]).join())).size >= 12, 'too many front pages are the same');
