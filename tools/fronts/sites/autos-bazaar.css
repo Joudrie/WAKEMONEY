@@ -1,0 +1,7 @@
+
+/* the still picture keeps its own size, and the piece stays above the card */
+.home .hero .h-pic .piece .spin .still.still{width:calc(var(--px)*var(--iw));height:auto;object-fit:contain;background:none}
+@media(max-width:899px){.home .hero .h-pic .piece.piece:not(.small){height:290px;max-height:none}.home .hero .h-pic .piece:not(.small) .spin{bottom:44px}[data-style=clean].home .hero .h-pic,[data-style=clean] .home .hero .h-pic{height:290px;min-height:290px}}
+@media(max-width:899px){.home .hero .piece:not(.small) .spin{top:30px}}
+/* the finished words show whole */
+textarea[readonly]{field-sizing:content;min-height:9em}

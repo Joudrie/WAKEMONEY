@@ -1,0 +1,233 @@
+{
+ "kind": "body",
+ "style": "warm",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Pasquale Auto Body",
+ "full": "Pasquale Brothers Auto Body Inc.",
+ "at": "364 Boston Ave",
+ "town": "Medford",
+ "state": "MA",
+ "zip": "02155",
+ "what": "Auto body shop",
+ "phone": "(781) 391-3663",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-16:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#b3133f",
+  "second": "#ffffff"
+ },
+ "piece": {
+  "use": "dent",
+  "hint": "Dent it",
+  "what": "A car door that gets a dent and loses it again",
+  "opt": {
+   "paint": "#1c3f8f"
+  }
+ },
+ "home": {
+  "say": "Collision repair and paint on Boston Avenue in Medford. Open weekdays from 8.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we fix"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The red awning, the shop, a finished car.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Look for the",
+      "red awning"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Bring it by"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got hit? Call us"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "damage-photos",
+  "insurance",
+  "is-it-ready",
+  "before-after",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get an estimate",
+   "short": "Estimate"
+  },
+  "damage-photos": {
+   "label": "Send photos",
+   "icon": "camera",
+   "soon": "People will send pictures of the damage from their phone."
+  },
+  "insurance": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "People will send the claim number before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "before-after": {
+   "label": "Before & after",
+   "icon": "images",
+   "soon": "Photos of your jobs, before and after."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Collision repair"
+    },
+    {
+     "name": "Frame straightening"
+    },
+    {
+     "name": "Dents without repainting"
+    },
+    {
+     "name": "Paint"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Pasquale Auto Body is at 364 Boston Ave in Medford. Look for the red awning.",
+   "We’re one of MAPFRE’s CAR EZ repair shops, so with MAPFRE insurance they pay us directly."
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "Is it going through insurance?",
+   "What happened?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we fix"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "What happened",
+    "to the car?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Look for the",
+    "red awning"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Bring it by"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Got hit: Tell the shop what happened.",
+   "Fixed: Frame straight, dents out, fresh paint.",
+   "Ready: Pick it up on Boston Avenue."
+  ],
+  "src": ""
+ }
+}

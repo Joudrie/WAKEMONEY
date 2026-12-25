@@ -1,0 +1,223 @@
+{
+ "kind": "cars",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Autos Bazaar",
+ "at": "356 Broadway",
+ "town": "Everett",
+ "state": "MA",
+ "zip": "02149",
+ "what": "Used cars",
+ "phone": "(617) 817-6406",
+ "social": {
+  "facebook": "https://www.facebook.com/autoosbazaar/"
+ },
+ "colors": {
+  "main": "#17181b",
+  "second": "#ffd9d6"
+ },
+ "logo": {
+  "file": "logo"
+ },
+ "piece": {
+  "use": "neon",
+  "hint": "Give it a tap",
+  "what": "One line that draws a car, which then gets its paint"
+ },
+ "home": {
+  "say": "Used cars, trucks and SUVs on Broadway in Everett. We help with financing.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "How we help"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "From our",
+      "Facebook page"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Good credit",
+      "or bad credit"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come take a look"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "See one you like? Call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "cars-now",
+  "financing",
+  "trade-in",
+  "portugues",
+  "facebook",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Ask about a car",
+   "short": "Ask us"
+  },
+  "cars-now": {
+   "label": "Cars on the lot",
+   "icon": "car",
+   "soon": "Every car you have right now, with photos, miles and the price."
+  },
+  "financing": {
+   "label": "Get financing",
+   "icon": "credit-card",
+   "soon": "People will start their loan application here."
+  },
+  "trade-in": {
+   "label": "Trade in a car",
+   "icon": "repeat",
+   "soon": "People will send photos of the car they want to trade."
+  },
+  "portugues": {
+   "label": "Em português",
+   "icon": "languages",
+   "soon": "The same website, in Portuguese."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Cars, trucks and SUVs"
+    },
+    {
+     "name": "Financing"
+    },
+    {
+     "name": "First-time buyers"
+    },
+    {
+     "name": "ITIN or Social Security",
+     "note": "Either one is fine"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "honda",
+   "alt": "A dark Honda SUV with its lights on, parked on pavement",
+   "say": "A Honda we posted",
+   "focus": "50% 50%"
+  }
+ ],
+ "about": {
+  "text": [
+   "Autos Bazaar sells used cars at 356 Broadway in Everett.",
+   "Good credit, bad credit or a first car, call and tell us what you’re looking for. Falamos português."
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "About how much do you want to spend?",
+   "What day suits you?",
+   "What kind of car do you want?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "How we help"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "See one you like? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Ask us",
+   "head": [
+    "What are you",
+    "looking for?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Good credit",
+    "or bad credit"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "See one you like? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come take a look"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Look: Every car, with photos.",
+   "Finance: Good credit or bad credit.",
+   "Drive: 356 Broadway, Everett."
+  ],
+  "src": "The logo is from your Facebook page."
+ }
+}

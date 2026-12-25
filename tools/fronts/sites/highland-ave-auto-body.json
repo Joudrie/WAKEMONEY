@@ -1,0 +1,245 @@
+{
+ "kind": "body",
+ "style": "classic",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Highland Ave Auto Body",
+ "at": "455 Highland Ave",
+ "town": "Salem",
+ "state": "MA",
+ "zip": "01970",
+ "what": "Auto body shop",
+ "phone": "(978) 745-8950",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [
+   "10:00-13:00"
+  ],
+  "sun": []
+ },
+ "colors": {
+  "main": "#7a1016",
+  "second": "#e9e2d6"
+ },
+ "piece": {
+  "use": "tow",
+  "hint": "Tip the bed",
+  "what": "A flatbed tow truck that picks up a car"
+ },
+ "home": {
+  "say": "Family owned collision repair on Highland Avenue in Salem. Estimates are free.",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>5.0</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>19 reviews on Google</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The shop, the paint room, the sign.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "A family shop"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Bring it by"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got hit? Call us"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "damage-photos",
+  "insurance",
+  "need-a-tow",
+  "rental",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get a free estimate",
+   "short": "Estimate"
+  },
+  "damage-photos": {
+   "label": "Send photos",
+   "icon": "camera",
+   "soon": "People will send pictures of the damage from their phone."
+  },
+  "insurance": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "People will send the claim number before they come in."
+  },
+  "need-a-tow": {
+   "label": "Need a tow?",
+   "icon": "truck",
+   "soon": "People will send where the car is."
+  },
+  "rental": {
+   "label": "Rental car",
+   "icon": "key",
+   "soon": "People will ask for a rental while the car is in the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Collision repair"
+    },
+    {
+     "name": "Frame repair",
+     "note": "On our own frame machine"
+    },
+    {
+     "name": "Paint",
+     "note": "Mixed here to match your color"
+    },
+    {
+     "name": "Glass",
+     "note": "Repaired or replaced"
+    },
+    {
+     "name": "Towing"
+    },
+    {
+     "name": "Rental cars",
+     "note": "Picked up here at the shop"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Highland Ave Auto Body is a family owned and operated shop at 455 Highland Ave in Salem.",
+   "We help with the whole insurance claim, we can tow the car in, and there are rental cars here at the shop."
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "Is it going through insurance?",
+   "What happened?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "What happened",
+    "to the car?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "A family shop"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Bring it by"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Towed in: Call and tell us where it is.",
+   "Fixed: Frame, metal, glass and paint.",
+   "5.0 stars: 19 reviews on Google."
+  ],
+  "src": ""
+ }
+}

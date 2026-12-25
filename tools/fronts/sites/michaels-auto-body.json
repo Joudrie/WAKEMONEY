@@ -1,0 +1,257 @@
+{
+ "kind": "body",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Michael’s Auto Body",
+ "at": "2 School St",
+ "town": "Beverly",
+ "state": "MA",
+ "zip": "01915",
+ "what": "Auto body shop",
+ "phone": "(978) 927-4964",
+ "hours": {
+  "mon": [
+   "9:00-18:00"
+  ],
+  "tue": [
+   "9:00-18:00"
+  ],
+  "wed": [
+   "9:00-18:00"
+  ],
+  "thu": [
+   "9:00-18:00"
+  ],
+  "fri": [
+   "9:00-18:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "social": {
+  "facebook": "https://www.facebook.com/people/Michaels-Auto-Body/100063462613809/"
+ },
+ "colors": {
+  "main": "#0c5fa8",
+  "second": "#ffe27a"
+ },
+ "piece": {
+  "use": "car",
+  "hint": "Tap the dent",
+  "what": "A little car with a dent in the door that pops out",
+  "opt": {
+   "paints": [
+    "#1477c9",
+    "#e23b36",
+    "#f6d32d",
+    "#4bb04a"
+   ],
+   "tag": "BEVERLY"
+  }
+ },
+ "home": {
+  "say": "A family body shop on School Street in Beverly. Open weekdays, 9 to 6.",
+  "photo": "truck",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>4.8</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>188 reviews on Google and Facebook</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we fix"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "You may know",
+      "our truck"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Bring it by"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got hit? Call us"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "damage-photos",
+  "insurance",
+  "is-it-ready",
+  "before-after",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get an estimate",
+   "short": "Estimate"
+  },
+  "damage-photos": {
+   "label": "Send photos",
+   "icon": "camera",
+   "soon": "People will send pictures of the damage from their phone."
+  },
+  "insurance": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "People will send the claim number before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "before-after": {
+   "label": "Before & after",
+   "icon": "images",
+   "soon": "Photos of your jobs, before and after."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Collision repair",
+     "note": "Our specialty"
+    },
+    {
+     "name": "Paint"
+    },
+    {
+     "name": "Dents and scrapes",
+     "guess": 1
+    },
+    {
+     "name": "Bumpers"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "truck",
+   "alt": "The white Michael’s Auto Body pickup with bright puzzle pieces down its side",
+   "focus": "45% 55%"
+  },
+  {
+   "file": "tailgate",
+   "alt": "The truck’s tailgate: Autism Awareness, solving the puzzle one piece at a time",
+   "focus": "50% 60%"
+  }
+ ],
+ "about": {
+  "text": [
+   "Michael’s is a full service body shop at 2 School St in Beverly, and we’re truly a family business.",
+   "You may have seen our truck around town. The puzzle pieces are for autism awareness."
+  ],
+  "photo": "tailgate"
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "Is it going through insurance?",
+   "What happened?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we fix"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "What happened",
+    "to the car?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "You may know",
+    "our truck"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Bring it by"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Got hit: Tell the shop what happened.",
+   "Fixed: Dents out, fresh paint.",
+   "4.8 stars: 188 reviews."
+  ],
+  "src": ""
+ }
+}

@@ -1,0 +1,20 @@
+/* the empty spot for their own photos, and their stars */
+.yp{display:grid;justify-items:center;align-content:center;gap:10px;min-height:260px;padding:32px 24px;text-align:center;color:var(--ink);background:color-mix(in srgb,var(--second) 22%,#fff);border:3px solid var(--main);box-shadow:inset 0 0 0 10px #fff}
+.yp svg{width:54px;height:54px;fill:none;stroke:var(--main);stroke-width:1.5}
+.yp b{font:var(--w,700) clamp(1.7rem,6vw,2.6rem)/1.1 var(--face,inherit)}
+.yp span{font-size:1.06rem}
+.rv{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;margin:0;font-size:1.15rem}
+.rv b{font:var(--w,700) 2.6rem/1 var(--face,inherit)}
+.rv .st{color:#d99a00;letter-spacing:3px;font-size:1.5rem}
+@media(min-width:900px){.yp{min-height:340px}}
+
+/* 4.8: the last star isn't full */
+.rv .st{background:linear-gradient(90deg,#d99a00 96%,#cfd3da 96%);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* the still picture keeps its own size: this style's rule for photos stretched it over the photo */
+.home .hero .h-pic .piece.small img.still.still{width:calc(var(--px)*var(--iw));height:auto;object-fit:contain;background:none}
+/* the round piece sits over the sky, off the truck */
+@media(min-width:900px){[data-style=clean] .hero .piece.piece.piece.small{inset:12px auto auto 12px;--d:120px}}
+/* room for the truck on short phones */
+@media(max-width:899px){[data-style=clean].home .hero .h-pic,[data-style=clean] .home .hero .h-pic{height:300px;min-height:300px}[data-style=clean] .hero .piece.piece.piece.small{inset:10px 10px auto auto;--d:92px}}
+/* the finished words show whole */
+textarea[readonly]{field-sizing:content;min-height:9em}

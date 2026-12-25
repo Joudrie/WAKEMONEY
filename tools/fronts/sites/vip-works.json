@@ -1,0 +1,279 @@
+{
+ "kind": "garage",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "VIP Works Auto Center",
+ "at": "22 Bennett St",
+ "town": "Lynn",
+ "state": "MA",
+ "zip": "01905",
+ "what": "Auto repair & auto body",
+ "phone": "(339) 440-4680",
+ "hours": {
+  "mon": [
+   "8:00-18:00"
+  ],
+  "tue": [
+   "8:00-18:00"
+  ],
+  "wed": [
+   "8:00-18:00"
+  ],
+  "thu": [
+   "8:00-18:00"
+  ],
+  "fri": [
+   "8:00-18:00"
+  ],
+  "sat": [
+   "8:00-15:00"
+  ],
+  "sun": []
+ },
+ "social": {
+  "facebook": "https://www.facebook.com/vipwroks/"
+ },
+ "colors": {
+  "main": "#131416",
+  "second": "#e0dc3c"
+ },
+ "logo": {
+  "file": "logo",
+  "big": 1,
+  "plate": 1
+ },
+ "piece": {
+  "use": "wheel",
+  "hint": "Spin it",
+  "what": "A car wheel that comes apart",
+  "opt": {
+   "words": [
+    "VIP WORKS",
+    "LYNN"
+   ],
+   "pop": "#d3122c"
+  }
+ },
+ "home": {
+  "say": "On Bennett Street in Lynn, open Monday to Saturday. Everybody is VIP to us.",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>4.7</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>23 reviews on Google</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "In the shop"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Everybody is",
+      "VIP to us"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Something sound wrong? Call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "damage-photos",
+  "book-a-drop-off",
+  "warning-light",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "damage-photos": {
+   "label": "Send photos",
+   "icon": "camera",
+   "soon": "People will send pictures of the damage from their phone."
+  },
+  "book-a-drop-off": {
+   "label": "Book a drop-off",
+   "icon": "calendar-days",
+   "soon": "People will pick a day to leave the car."
+  },
+  "warning-light": {
+   "label": "Warning light on",
+   "icon": "triangle-alert",
+   "soon": "People will send a photo of the light before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Auto repair"
+    },
+    {
+     "name": "Auto body"
+    },
+    {
+     "name": "Brakes"
+    },
+    {
+     "name": "Suspension"
+    },
+    {
+     "name": "Air ride"
+    },
+    {
+     "name": "Headlights"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "air-ride",
+   "alt": "A red air tank with two chrome compressors in the trunk of a car",
+   "say": "Air ride, tank and compressors",
+   "focus": "50% 45%"
+  },
+  {
+   "file": "brakes",
+   "alt": "A shiny brake disc on a car with the wheel off",
+   "say": "Brakes",
+   "focus": "50% 60%"
+  },
+  {
+   "file": "headlight",
+   "alt": "A white car with one bright headlight on and the hood up",
+   "say": "Headlights",
+   "focus": "55% 60%"
+  }
+ ],
+ "about": {
+  "text": [
+   "VIP Works Auto Center is at 22 Bennett St in Lynn. We do auto repair and auto body under one roof.",
+   "We’re here to give you the best quality work at the best price."
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "Repair or body work?",
+   "What’s wrong with it?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something sound wrong? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What’s it doing?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Everybody is",
+    "VIP to us"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Something sound wrong? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Repair: Brakes, suspension, headlights.",
+   "Body: Under the same roof.",
+   "4.7 stars: 23 reviews on Google."
+  ],
+  "src": "The logo is redrawn from your business card."
+ }
+}

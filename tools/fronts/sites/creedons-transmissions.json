@@ -1,0 +1,253 @@
+{
+ "kind": "garage",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Creedon’s Transmissions",
+ "at": "75 Canal St",
+ "town": "Salem",
+ "state": "MA",
+ "zip": "01970",
+ "what": "Transmission repair",
+ "phone": "(978) 744-0647",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "social": {
+  "facebook": "https://www.facebook.com/creedonstransmissions/"
+ },
+ "colors": {
+  "main": "#0c0c0d",
+  "second": "#fdd95a"
+ },
+ "logo": {
+  "file": "logo",
+  "big": 1,
+  "plate": 1
+ },
+ "piece": {
+  "use": "shifter",
+  "hint": "Shift it",
+  "what": "A gear shifter that goes up through the gears",
+  "opt": {
+   "pop": "#fdd95a",
+   "knob": "#0c0c0d"
+  }
+ },
+ "home": {
+  "say": "Transmission specialists on Canal Street in Salem. Family owned, and here for over 100 years.",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>4.7</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>61 reviews on Google and other sites</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we fix"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The shop, the lift, a transmission on the bench.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Over 100 years",
+      "in Salem"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Slipping or grinding? Call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "warning-light",
+  "slipping",
+  "book-a-drop-off",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "warning-light": {
+   "label": "Warning light on",
+   "icon": "triangle-alert",
+   "soon": "People will send a photo of the light before they come in."
+  },
+  "book-a-drop-off": {
+   "label": "Book a drop-off",
+   "icon": "calendar-days",
+   "soon": "People will pick a day to leave the car."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  },
+  "slipping": {
+   "label": "What’s it doing?",
+   "icon": "gauge",
+   "soon": "People will tap slipping, grinding, leaking or stuck."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Transmission rebuilds",
+     "note": "Foreign and domestic"
+    },
+    {
+     "name": "Clutches"
+    },
+    {
+     "name": "Transfer cases"
+    },
+    {
+     "name": "Differentials"
+    },
+    {
+     "name": "Fleet service"
+    },
+    {
+     "name": "General auto repair"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Creedon’s has served Salem and the towns around it for over 100 years. The shop is family owned and run by Mark Drillis.",
+   "We’re transmission specialists, and we do general repairs too, on all makes and models."
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "Is it slipping, grinding or leaking?",
+   "Automatic or stick?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we fix"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Slipping or grinding? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What’s it doing?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Over 100 years",
+    "in Salem"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Slipping or grinding? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Slipping: Tell the shop what it’s doing.",
+   "Rebuilt: Foreign and domestic.",
+   "Salem: For over 100 years."
+  ],
+  "src": "The logo is redrawn from your own."
+ }
+}

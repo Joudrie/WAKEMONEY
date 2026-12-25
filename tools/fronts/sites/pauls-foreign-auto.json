@@ -1,0 +1,263 @@
+{
+ "kind": "garage",
+ "style": "clean",
+ "name": "Paul’s Foreign Auto Repair",
+ "at": "149 Ferry St",
+ "town": "Malden",
+ "zip": "02148",
+ "what": "Foreign car repair",
+ "phone": "(781) 397-9020",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#7a1f2b",
+  "second": "#dfe9f2"
+ },
+ "piece": {
+  "use": "engine",
+  "hint": "Tap to rev it",
+  "what": "A straight six engine that revs when it’s tapped"
+ },
+ "home": {
+  "say": "Foreign and American car repair on Ferry Street in Malden, since 1980. Open weekdays, 8 to 5.",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>4.4</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>130 reviews on Birdeye</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we fix"
+     ],
+     "max": 8
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The shop, the lift, the sign.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Since 1980"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Something sound wrong? Call"
+    }
+   ]
+  ]
+ },
+ "actions": {
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "drop-off": {
+   "label": "Book a drop-off",
+   "icon": "calendar-days",
+   "soon": "People will pick a day to leave the car."
+  },
+  "warning-light": {
+   "label": "Warning light on",
+   "icon": "triangle-alert",
+   "soon": "People will send a photo of the light before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Factory scheduled maintenance"
+    },
+    {
+     "name": "Tune ups"
+    },
+    {
+     "name": "Oil, filter and lube"
+    },
+    {
+     "name": "Brake repair"
+    },
+    {
+     "name": "Clutch repair"
+    },
+    {
+     "name": "Engine repair"
+    },
+    {
+     "name": "Timing belts and water pumps"
+    },
+    {
+     "name": "A/C repair and recharge"
+    },
+    {
+     "name": "Radiators"
+    },
+    {
+     "name": "Alternators and starters"
+    },
+    {
+     "name": "Electrical repair"
+    },
+    {
+     "name": "Batteries"
+    },
+    {
+     "name": "Exhaust repair"
+    },
+    {
+     "name": "Emission repair"
+    },
+    {
+     "name": "Steering and suspension"
+    },
+    {
+     "name": "Shocks and struts"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "What day suits you?",
+   "What’s it doing?"
+  ]
+ },
+ "state": "MA",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "quote",
+  "drop-off",
+  "warning-light",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "about": {
+  "text": [
+   "Paul’s Foreign Auto Repair started in 1980. The shop is at 149 Ferry St in Malden, and we fix foreign and American cars.",
+   "People come to us from Malden, Everett, Medford, Melrose, Revere and Chelsea."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we fix"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something sound wrong? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What’s it doing?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Since 1980"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Something sound wrong? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Foreign: And American cars too.",
+   "Since 1980: On Ferry Street.",
+   "4.4 stars: 130 reviews."
+  ],
+  "src": ""
+ }
+}

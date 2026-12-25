@@ -1,0 +1,228 @@
+{
+ "kind": "body",
+ "style": "bold",
+ "name": "Finishline Auto Body",
+ "full": "Finishline Auto Body and Repair",
+ "at": "497 Broadway",
+ "town": "Malden",
+ "zip": "02148",
+ "what": "Body work and repair",
+ "phone": "(781) 605-2281",
+ "colors": {
+  "main": "#141414",
+  "second": "#f4c20d"
+ },
+ "piece": {
+  "use": "car",
+  "hint": "Tap the dent",
+  "what": "A little car with a dent in the door that pops out",
+  "opt": {
+   "paints": [
+    "#f4c20d",
+    "#c8202a",
+    "#2a5caa",
+    "#e6e8ea"
+   ],
+   "tag": "FINISH"
+  }
+ },
+ "home": {
+  "say": "Auto body work and car repair at 497 Broadway in Malden. Call, or write down what happened.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The shop, the sign, a before and after.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Body work",
+      "and repair"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got hit? Call us"
+    }
+   ]
+  ]
+ },
+ "actions": {
+  "quote": {
+   "label": "Get an estimate",
+   "short": "Estimate"
+  },
+  "damage-photos": {
+   "label": "Send photos",
+   "icon": "camera",
+   "soon": "People will send pictures of the damage from their phone."
+  },
+  "insurance": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "People will send the claim number before they come in."
+  },
+  "drop-off": {
+   "label": "Book a drop-off",
+   "icon": "calendar-days",
+   "soon": "People will pick a day to leave the car."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Auto body work"
+    },
+    {
+     "name": "Car repair"
+    },
+    {
+     "name": "Collision repair"
+    },
+    {
+     "name": "Paint",
+     "guess": 1
+    },
+    {
+     "name": "Dents and scrapes",
+     "guess": 1
+    },
+    {
+     "name": "Bumpers",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "What happened?",
+   "Is it going through insurance?",
+   "What day suits you?"
+  ]
+ },
+ "state": "MA",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "damage-photos",
+  "insurance",
+  "drop-off",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "about": {
+  "text": [
+   "Finishline Auto Body and Repair is at 497 Broadway in Malden.",
+   "Call and tell us what happened to the car."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "What happened to the car?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "On Broadway in Malden"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Got hit: Send a picture of the damage.",
+   "Fixed: At 497 Broadway.",
+   "Malden: 497 Broadway."
+  ],
+  "src": ""
+ }
+}

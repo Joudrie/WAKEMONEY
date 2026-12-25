@@ -1,0 +1,248 @@
+{
+ "kind": "body",
+ "style": "clean",
+ "name": "Peterson’s Automotive",
+ "at": "114 Newbury St",
+ "spot": "On Route 1 South",
+ "town": "Peabody",
+ "zip": "01960",
+ "what": "Auto body repair",
+ "phone": "(978) 535-0741",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#14406b",
+  "second": "#ffd9a0"
+ },
+ "piece": {
+  "use": "dent",
+  "hint": "Dent it",
+  "what": "A blue car door that gets a dent and loses it again",
+  "opt": {
+   "paint": "#1c5a96"
+  }
+ },
+ "home": {
+  "say": "Full service auto body repair on Route 1 South in Peabody, since 1978. Stop by any time, or call for a quote.",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>4.8</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>24 reviews on Google</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The shop, the sign, a before and after.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Since 1978"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got hit? Call us"
+    }
+   ]
+  ]
+ },
+ "actions": {
+  "quote": {
+   "label": "Get an estimate",
+   "short": "Estimate"
+  },
+  "damage-photos": {
+   "label": "Send photos",
+   "icon": "camera",
+   "soon": "People will send pictures of the damage from their phone."
+  },
+  "insurance": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "People will send the claim number before they come in."
+  },
+  "drop-off": {
+   "label": "Book a drop-off",
+   "icon": "calendar-days",
+   "soon": "People will pick a day to leave the car."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Auto body repair"
+    },
+    {
+     "name": "Insurance work",
+     "note": "We deal with your insurance company"
+    },
+    {
+     "name": "Dents and scrapes",
+     "guess": 1
+    },
+    {
+     "name": "Paint",
+     "guess": 1
+    },
+    {
+     "name": "Bumpers",
+     "guess": 1
+    },
+    {
+     "name": "Collision repair",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "Is it going through insurance?",
+   "What day suits you?",
+   "What happened?"
+  ]
+ },
+ "state": "MA",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "damage-photos",
+  "insurance",
+  "drop-off",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "about": {
+  "text": [
+   "Peterson’s Automotive has done auto body repair on the North Shore since 1978. The shop is at 114 Newbury St, Route 1 South, in Peabody.",
+   "Stop by any time, make an appointment, or get a quote on your next repair. We’re a Safety Insurance referral shop."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "What happened to the car?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Since 1978"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Got hit: Send a picture of the damage.",
+   "Since 1978: On Route 1 South.",
+   "4.8 stars: 24 reviews on Google."
+  ],
+  "src": ""
+ }
+}

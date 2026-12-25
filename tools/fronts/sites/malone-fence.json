@@ -1,0 +1,264 @@
+{
+ "kind": "builder",
+ "style": "warm",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Malone Fence Company",
+ "at": "471 Highland Ave",
+ "town": "Salem",
+ "state": "MA",
+ "zip": "01970",
+ "what": "Fences and gates",
+ "phone": "(800) 649-7339",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [
+   "8:00-13:00"
+  ],
+  "sun": []
+ },
+ "colors": {
+  "main": "#1f4d38",
+  "second": "#f0c987"
+ },
+ "piece": {
+  "use": "house",
+  "hint": "Tap the house",
+  "what": "A house that lights up in the evening",
+  "opt": {
+   "built": 1,
+   "colors": {
+    "roof": "#33483d",
+    "door": "#1f4d38",
+    "wall": "#fbf7ec",
+    "wing": "#e6ecdf"
+   },
+   "shutters": "#1f4d38",
+   "flowers": "#e2574c"
+  }
+ },
+ "home": {
+  "say": "Custom wood, vinyl, aluminum and chain link fences, on Highland Avenue in Salem.",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>4.4</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>14 reviews on Birdeye</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we build"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>Your fences, the gates, the trucks.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Homes and",
+      "businesses"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come see us"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Need a fence? Call"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "send-the-yard",
+  "pick-a-fence",
+  "gates",
+  "reviews",
+  "hours",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get an estimate",
+   "short": "Estimate"
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  },
+  "send-the-yard": {
+   "label": "Send yard photos",
+   "icon": "camera",
+   "soon": "People will send a few pictures of the yard."
+  },
+  "pick-a-fence": {
+   "label": "Pick a fence",
+   "icon": "fence",
+   "soon": "People will look through your fences and save the ones they like."
+  },
+  "gates": {
+   "label": "Fix a gate",
+   "icon": "key",
+   "soon": "People will tell you what the gate is doing."
+  }
+ },
+ "list": [
+  {
+   "name": "Fences",
+   "items": [
+    {
+     "name": "Custom wood"
+    },
+    {
+     "name": "Vinyl"
+    },
+    {
+     "name": "Ornamental aluminum"
+    },
+    {
+     "name": "Chain link",
+     "note": "With privacy slats if you want them"
+    },
+    {
+     "name": "Security fences"
+    }
+   ]
+  },
+  {
+   "name": "Gates and yards",
+   "items": [
+    {
+     "name": "Gates"
+    },
+    {
+     "name": "Gate operators"
+    },
+    {
+     "name": "Pergolas"
+    },
+    {
+     "name": "Arbors"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Malone Fence Company is at 471 Highland Ave in Salem. We build fences for homes and for businesses.",
+   "Wood, vinyl, aluminum or chain link. Call and tell us how long it runs and what it’s for."
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Wood, vinyl, aluminum or chain link?",
+   "About how many feet?",
+   "Is there an old fence to take down?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we build"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Need a fence? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "Tell us about",
+    "the fence"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Homes and",
+    "businesses"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Need a fence? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come see us"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Wood: Built to fit the yard.",
+   "Gates: With an operator if you want one.",
+   "Salem: 471 Highland Ave."
+  ],
+  "src": ""
+ }
+}

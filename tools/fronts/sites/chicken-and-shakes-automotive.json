@@ -1,0 +1,240 @@
+{
+ "kind": "garage",
+ "style": "classic",
+ "name": "Chicken and Shakes Automotive",
+ "at": "78 Swan St",
+ "town": "Medford",
+ "zip": "02155",
+ "what": "Car repair",
+ "phone": "(617) 628-6622",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "social": {
+  "facebook": "https://www.facebook.com/people/Chicken-and-Shakes-Automotive/100067848540500/"
+ },
+ "colors": {
+  "main": "#0d5560",
+  "second": "#ffcf5c"
+ },
+ "piece": {
+  "use": "wheel",
+  "hint": "Spin it",
+  "what": "A car wheel with Chicken and Shakes on the tire",
+  "opt": {
+   "words": [
+    "CHICKEN & SHAKES",
+    "AUTOMOTIVE"
+   ],
+   "wall": "#f6efe0"
+  }
+ },
+ "home": {
+  "say": "Car repair on Swan Street in Medford, from a flat tire to a check engine light. Open weekdays, 8 to 5.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we fix"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The two of you, the shop, the sign.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "All your",
+      "car needs"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got a flat? Call"
+    }
+   ]
+  ]
+ },
+ "actions": {
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "drop-off": {
+   "label": "Book a drop-off",
+   "icon": "calendar-days",
+   "soon": "People will pick a day to leave the car."
+  },
+  "warning-light": {
+   "label": "Warning light on",
+   "icon": "triangle-alert",
+   "soon": "People will send a photo of the light before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Flat tires"
+    },
+    {
+     "name": "Check engine light",
+     "note": "We find out what it means"
+    },
+    {
+     "name": "Brakes"
+    },
+    {
+     "name": "Oil changes"
+    },
+    {
+     "name": "Body work"
+    },
+    {
+     "name": "Batteries",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "What’s it doing?",
+   "What day suits you?"
+  ]
+ },
+ "state": "MA",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "quote",
+  "drop-off",
+  "warning-light",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "about": {
+  "text": [
+   "Chicken and Shakes Automotive is at 78 Swan St in Medford.",
+   "We can take care of all your car needs, from a flat tire to a check engine light. Give us a call."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we fix"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got a flat? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What’s it doing?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "All your car needs"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Got a flat? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Flat tire: Bring it to Swan Street.",
+   "Check engine: We find out why.",
+   "Weekdays: Open 8 to 5."
+  ],
+  "src": ""
+ }
+}

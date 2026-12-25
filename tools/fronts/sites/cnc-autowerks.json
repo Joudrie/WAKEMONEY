@@ -1,0 +1,238 @@
+{
+ "kind": "garage",
+ "style": "clean",
+ "name": "CNC Autowerks",
+ "at": "483 Highland Ave",
+ "town": "Salem",
+ "zip": "01970",
+ "what": "Mercedes-Benz repair",
+ "phone": "(978) 741-0511",
+ "hours": {
+  "mon": [
+   "9:00-17:00"
+  ],
+  "tue": [
+   "9:00-17:00"
+  ],
+  "wed": [
+   "9:00-17:00"
+  ],
+  "thu": [
+   "9:00-17:00"
+  ],
+  "fri": [
+   "9:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#1d2733",
+  "second": "#c9d1d9"
+ },
+ "piece": {
+  "use": "engine",
+  "hint": "Tap to rev it",
+  "what": "A straight six engine that revs when it’s tapped"
+ },
+ "home": {
+  "say": "Mercedes-Benz repair and service on Highland Avenue in Salem, right by the Lynn line. Open weekdays, 9 to 5.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>5.0</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>6 reviews on Yelp</span></p>"
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The sign, the lifts, a car you’re proud of.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Mercedes-Benz,",
+      "that’s the job"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Something sound wrong? Call"
+    }
+   ]
+  ]
+ },
+ "actions": {
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "drop-off": {
+   "label": "Book a drop-off",
+   "icon": "calendar-days",
+   "soon": "People will pick a day to leave the car."
+  },
+  "warning-light": {
+   "label": "Warning light on",
+   "icon": "triangle-alert",
+   "soon": "People will send a photo of the light before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Mercedes-Benz repair"
+    },
+    {
+     "name": "A service",
+     "note": "The regular one your dash asks for"
+    },
+    {
+     "name": "Brakes"
+    },
+    {
+     "name": "Electrical",
+     "guess": 1
+    },
+    {
+     "name": "B service",
+     "guess": 1
+    },
+    {
+     "name": "Check engine light",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "What day suits you?",
+   "What’s it doing?"
+  ]
+ },
+ "state": "MA",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "quote",
+  "drop-off",
+  "warning-light",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "about": {
+  "text": [
+   "CNC Autowerks is at 483 Highland Ave in Salem, right by the Lynn line. The sign says it: Mercedes-Benz repair specialists.",
+   "Call and tell us the model and what it’s doing."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something sound wrong? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What’s it doing?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Mercedes-Benz, that’s the job"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Something sound wrong? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Mercedes-Benz: It’s what we do.",
+   "Weekdays: Open 9 to 5.",
+   "5.0 stars: 6 reviews on Yelp."
+  ],
+  "src": ""
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "kind": "garage",
+ "type": "towing",
+ "style": "warm",
+ "name": "Pudgy’s Towing & Auto Repair",
+ "at": "135 Pleasant St",
+ "town": "Lynn",
+ "zip": "01901",
+ "what": "Towing and car repair",
+ "phone": "(781) 595-8999",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#123f7a",
+  "second": "#ffc93c"
+ },
+ "piece": {
+  "use": "tow",
+  "hint": "Tap the lights",
+  "what": "A flatbed tow truck that picks up a car and drives off"
+ },
+ "home": {
+  "say": "Towing, car repair and body work at 135 Pleasant Street in Lynn. The shop is open weekdays, 8 to 5.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>4.5</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>13 reviews on Yelp</span></p>"
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The trucks, the shop, the crew’s best work.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Tow it, fix it,",
+      "one place"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Car won’t move? Call"
+    }
+   ]
+  ]
+ },
+ "actions": {
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "send-location": {
+   "label": "Send my location",
+   "icon": "map-pin",
+   "soon": "People will share where the car is, so you can find it."
+  },
+  "insurance": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "People will send the claim number before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Towing"
+    },
+    {
+     "name": "Car repair"
+    },
+    {
+     "name": "Body work"
+    },
+    {
+     "name": "Flat tires",
+     "guess": 1
+    },
+    {
+     "name": "Exhaust",
+     "guess": 1
+    },
+    {
+     "name": "Brakes",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "Where is the car?",
+   "What’s it doing?"
+  ]
+ },
+ "state": "MA",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "send-location",
+  "quote",
+  "insurance",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "about": {
+  "text": [
+   "Pudgy’s is at 135 Pleasant St in Lynn. We tow it, and we fix it in the same place.",
+   "We’re a registered body shop and a Safety Insurance referral shop."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Car won’t move? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What’s it doing?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Tow it, fix it, one place"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Car won’t move? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Stuck: We come with the truck.",
+   "Fixed: Same place, Pleasant Street.",
+   "4.5 stars: 13 reviews on Yelp."
+  ],
+  "src": ""
+ }
+}

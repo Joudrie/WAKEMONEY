@@ -1,0 +1,317 @@
+{
+ "kind": "body",
+ "style": "bold",
+ "name": "Tanner City Auto Body",
+ "full": "Tanner City Auto Body Repair",
+ "at": "88 Walnut St",
+ "town": "Peabody",
+ "zip": "01960",
+ "what": "Auto body repair",
+ "phone": "(978) 532-3212",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "hoursNote": "You can drop the car off at night",
+ "license": [
+  "Repair shop RS 289"
+ ],
+ "social": {
+  "facebook": "https://www.facebook.com/people/Tanner-City-Auto-Body-Repair/100063490544562/"
+ },
+ "colors": {
+  "main": "#8f1218",
+  "second": "#f3ede2"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 1,
+  "big": "card"
+ },
+ "piece": {
+  "use": "wheel",
+  "hint": "Spin it",
+  "what": "An old-time whitewall wheel with Tanner City on the tire",
+  "opt": {
+   "words": [
+    "TANNER CITY",
+    "AUTO BODY REPAIR"
+   ],
+   "wall": "#f7f3ea"
+  }
+ },
+ "home": {
+  "say": "Auto body and collision repair on Walnut Street in Peabody. A family business with free estimates, established 1979.",
+  "parts": [
+   "do",
+   [
+    "beforeafter",
+    {
+     "head": [
+      "Before and after"
+     ]
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Out front"
+     ]
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>5.0</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>33 reviews</span></p>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Family owned.",
+      "Since 1979"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Bring it by"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got hit? Call us"
+    }
+   ]
+  ]
+ },
+ "actions": {
+  "quote": {
+   "label": "Get an estimate",
+   "short": "Estimate"
+  },
+  "photos": {
+   "label": "Photos"
+  },
+  "damage-photos": {
+   "label": "Send photos",
+   "icon": "camera",
+   "soon": "People will send pictures of the damage from their phone."
+  },
+  "insurance": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "People will send the claim number before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "car",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Auto body repair and painting"
+    },
+    {
+     "name": "Frame and unibody straightening"
+    },
+    {
+     "name": "Color matching"
+    },
+    {
+     "name": "Body rebuilding"
+    },
+    {
+     "name": "Foreign and domestic cars"
+    },
+    {
+     "name": "Free computerized estimates"
+    },
+    {
+     "name": "Insurance work",
+     "note": "All insurance companies accepted"
+    },
+    {
+     "name": "Night drop-off"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "cruiser",
+   "alt": "A yellow Toyota Land Cruiser in front of the shop’s green sign",
+   "say": "Land Cruiser, out front"
+  },
+  {
+   "file": "buick",
+   "alt": "A blue classic car with a shining hood",
+   "say": "Shining in the sun"
+  },
+  {
+   "file": "shop",
+   "alt": "The brick shop with its green Tanner City Auto Body Repair sign over the garage door",
+   "say": "88 Walnut Street"
+  }
+ ],
+ "beforeAfter": [
+  {
+   "before": "before",
+   "after": "after",
+   "say": "White Lexus, front corner"
+  }
+ ],
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "What happened?",
+   "Is it going through insurance?",
+   "What day suits you?"
+  ]
+ },
+ "state": "MA",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "damage-photos",
+  "insurance",
+  "photos",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "about": {
+  "text": [
+   "Tanner City Auto Body Repair opened in 1979. It’s a family business, owned by Rogerio Coimbra and his brother Tony.",
+   "The shop is at 88 Walnut St in Peabody. We’re open five days a week, and you can drop the car off at night."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Before and after"
+   ],
+   "parts": [
+    "beforeafter",
+    [
+     "photos",
+     {
+      "head": [
+       "Out front"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "What happened to the car?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Family owned. Since 1979"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Got hit? Call us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Bring it by"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Got hit: The estimate is free.",
+   "Fixed: Frame, body and paint.",
+   "Since 1979: A family business in Peabody."
+  ],
+  "src": "The logo and the photos came from your own website and Facebook page."
+ }
+}

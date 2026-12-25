@@ -1,0 +1,299 @@
+{
+ "kind": "garage",
+ "style": "warm",
+ "name": "781 Motorsports",
+ "at": "45 Jefferson Ave",
+ "town": "Salem",
+ "zip": "01970",
+ "what": "Repair and performance",
+ "phone": "(781) 656-4097",
+ "hours": {
+  "mon": [
+   "9:00-13:30"
+  ],
+  "tue": [
+   "9:00-13:30"
+  ],
+  "wed": [
+   "9:00-13:30"
+  ],
+  "thu": [
+   "9:00-13:30"
+  ],
+  "fri": [
+   "9:00-13:30"
+  ],
+  "sat": [
+   "9:00-18:00"
+  ],
+  "sun": [
+   "9:30-16:30"
+  ]
+ },
+ "social": {
+  "facebook": "https://www.facebook.com/people/781motorsports/61557065175447/",
+  "instagram": "https://www.instagram.com/781_motorspotrs"
+ },
+ "colors": {
+  "main": "#17181b",
+  "second": "#d8232a"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 1,
+  "big": 1
+ },
+ "piece": {
+  "use": "gauge",
+  "hint": "Tap to rev it",
+  "what": "A rev counter that climbs as you go",
+  "opt": {
+   "dial": [
+    "781",
+    "MOTORSPORTS"
+   ],
+   "top": 8,
+   "steps": 8,
+   "zones": [
+    "#1f9d55",
+    "#ffc21a",
+    "#d3202c"
+   ]
+  }
+ },
+ "home": {
+  "say": "Car repair, maintenance and performance work on Jefferson Avenue in Salem. 20 years of experience.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "max": 6
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "On the bench"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>5.0</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>29 reviews on Google</span></p>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "20 years",
+      "at it"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Something sound wrong? Call"
+    }
+   ]
+  ]
+ },
+ "actions": {
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "drop-off": {
+   "label": "Book a drop-off",
+   "icon": "calendar-days",
+   "soon": "People will pick a day to leave the car."
+  },
+  "warning-light": {
+   "label": "Warning light on",
+   "icon": "triangle-alert",
+   "soon": "People will send a photo of the light before they come in."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Repair"
+    },
+    {
+     "name": "Maintenance"
+    },
+    {
+     "name": "Performance work"
+    },
+    {
+     "name": "Brakes",
+     "note": "Pads and rotors"
+    },
+    {
+     "name": "Engine work",
+     "guess": 1
+    },
+    {
+     "name": "Check engine light",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "engine",
+   "alt": "A clean engine under an open hood",
+   "say": "Under the hood"
+  },
+  {
+   "file": "axle",
+   "alt": "An axle shaft going back into its hub",
+   "say": "Axle and hub"
+  },
+  {
+   "file": "duramax",
+   "alt": "A new sensor laid on a Duramax 2.8 engine",
+   "say": "Duramax 2.8 sensor"
+  },
+  {
+   "file": "sensor",
+   "alt": "A new sensor screwed into an exhaust pipe",
+   "say": "And in it goes"
+  },
+  {
+   "file": "actuator",
+   "alt": "A gloved hand holding a new hub part by the tool cart",
+   "say": "New part, ready to go in"
+  }
+ ],
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Year, make and model?",
+   "What’s it doing?",
+   "What day suits you?"
+  ]
+ },
+ "state": "MA",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "quote",
+  "drop-off",
+  "warning-light",
+  "photos",
+  "reviews",
+  "directions"
+ ],
+ "about": {
+  "text": [
+   "781 Motorsports is at 45 Jefferson Ave in Salem. We do repair, maintenance and performance work, with 20 years of experience.",
+   "Call and tell us what the car is doing, or what you want it to do."
+  ],
+  "photo": "actuator"
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something sound wrong? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "On the bench"
+   ],
+   "parts": [
+    "photos"
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What’s it doing?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "20 years at it"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Something sound wrong? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Repair: Find it and fix it.",
+   "Performance: Make it quicker.",
+   "5.0 stars: 29 reviews on Google."
+  ],
+  "src": "The logo and the photos came from your own Facebook page."
+ }
+}

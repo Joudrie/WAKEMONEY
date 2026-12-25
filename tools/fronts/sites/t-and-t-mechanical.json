@@ -1,0 +1,244 @@
+{
+ "kind": "plumber",
+ "type": "heating",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "T & T Mechanical",
+ "full": "T & T Mechanical Inc",
+ "town": "Lynn",
+ "state": "MA",
+ "zip": "01905",
+ "area": [
+  "Lynn and nearby towns"
+ ],
+ "what": "Heating and cooling",
+ "phone": "(781) 586-0364",
+ "colors": {
+  "main": "#123a5c",
+  "second": "#ffb25c"
+ },
+ "piece": {
+  "use": "dial",
+  "hint": "Turn it",
+  "what": "A round thermostat that goes from cold to hot"
+ },
+ "home": {
+  "say": "Heat pumps, cooling, boilers and ductwork, from Lynn.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The trucks, a heat pump, the ducts.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "New houses,",
+      "old houses"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Too hot, too cold? Call"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "services",
+  "send-a-photo",
+  "book-a-visit",
+  "reviews",
+  "about",
+  "pay-a-bill"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  },
+  "services": {
+   "label": "What we do"
+  },
+  "about": {
+   "label": "About us"
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "People will send a picture of the old system, so you know what to bring."
+  },
+  "book-a-visit": {
+   "label": "Book a visit",
+   "icon": "calendar-days",
+   "soon": "People will pick a day for you to come look."
+  },
+  "pay-a-bill": {
+   "label": "Pay a bill",
+   "icon": "credit-card",
+   "soon": "People will pay by card here."
+  }
+ },
+ "list": [
+  {
+   "name": "Heating",
+   "items": [
+    {
+     "name": "Heat pumps",
+     "note": "Cold climate models"
+    },
+    {
+     "name": "Radiant heat"
+    },
+    {
+     "name": "Boilers"
+    },
+    {
+     "name": "Water heaters"
+    }
+   ]
+  },
+  {
+   "name": "Cooling and air",
+   "items": [
+    {
+     "name": "Ductless units"
+    },
+    {
+     "name": "Ducted cooling"
+    },
+    {
+     "name": "Bath and kitchen venting"
+    },
+    {
+     "name": "Fresh air systems",
+     "note": "For the whole house"
+    }
+   ]
+  },
+  {
+   "name": "Sheet metal",
+   "items": [
+    {
+     "name": "Ductwork",
+     "note": "New houses and remodels"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "T & T Mechanical is a heating and cooling company in Lynn.",
+   "We put in heating and cooling for new houses, remodels, and places people work. Call and tell us about the job."
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "House or business, and what town?",
+   "What day suits you?",
+   "No heat, no cooling, or a new system?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Too hot, too cold? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What do you",
+    "need done?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "New houses,",
+    "old houses"
+   ],
+   "parts": [
+    "about",
+    [
+     "note",
+     {
+      "line": "Too hot, too cold? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Call us"
+   ],
+   "parts": [
+    [
+     "find",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Too hot, too cold? Call"
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Cold: Heat pumps, boilers and radiant heat.",
+   "Hot: Ductless units and ducted cooling.",
+   "Call: T & T Mechanical, in Lynn."
+  ],
+  "src": ""
+ }
+}
