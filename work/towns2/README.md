@@ -11,14 +11,14 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Winchester | 1,607 | 13 | 0 | 0 | 0 |
 | Burlington | 4,026 | 39 | 40 | 10 | 10 |
 | Andover | 3,061 | 38 | 40 | 7 | 0 |
-| North Andover | 2,848 | 60 | 40 | 13 | 0 |
+| North Andover | 2,848 | 60 | 40 | 8 | 8 |
 | Methuen | 2,873 | 58 | 40 | 14 | 14 |
 | Dracut | 1,600 | 42 | 0 | 0 | 0 |
 | Billerica | 2,658 | 56 | 40 | 13 | 0 |
 | Waltham | 6,627 | 78 | 40 | 14 | 0 |
 | Lexington | 3,063 | 36 | 40 | 7 | 0 |
 | Tewksbury | 2,003 | 47 | 0 | 0 | 0 |
-| **All** | **30,366** | **467** | **280** | **78** | **24** |
+| **All** | **30,366** | **467** | **280** | **73** | **32** |
 
 ## The five best in each town
 
@@ -30,7 +30,7 @@ Best first, only from the ones we looked up.
 
 **Andover:** Schwartz Hannum PC, (978) 623-0900; Praful Thakkar, (508) 314-1640; Yvonne Rosario, (978) 994-5940; Nicolosi Auto Repair, (978) 662-0232; Jamie James, Esquire, (978) 470-3600
 
-**North Andover:** The Lush Group, (978) 880-8095; Bradford Medical Associates, (978) 651-2150; Timothy A. Giard & Son Plumbing & Heating Inc, (978) 689-8336; Oakley O'sullivan And Eaton, (978) 474-4447; Dr. Ian M. Turner Periodontics and Implant Surgery, (978) 975-1233
+**North Andover:** The Lush Group, (978) 880-8095; Timothy A. Giard & Son Plumbing & Heating Inc, (978) 689-8336; Oakley O'sullivan And Eaton, (978) 474-4447; Steven J Harris Md Pc, (978) 685-9600; Lucky Nails, (978) 686-7665
 
 **Methuen:** E&W Auto Body, (978) 423-9147; Law Office of Rachel L. Judkins, (978) 687-9154; Precise Physical Therapy, (978) 455-4254; A Plus Two Autobody Inc, (978) 794-2040; Northeast Nephrology & Internal Medicine, (978) 689-2500
 
