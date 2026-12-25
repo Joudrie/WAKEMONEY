@@ -1,0 +1,96 @@
+/* Always sent, after base.css: the notice people can close, and the small bits every form shares. A style can change all of it. */
+.chip{min-height:48px;min-width:52px;padding:8px 14px;border:1.5px solid var(--line);border-radius:var(--rad);background:none;color:inherit;font-weight:600;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--main);border-color:var(--main);color:var(--on)}
+.tone-main .chip[aria-pressed=true]{background:var(--on);color:var(--main)}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.notice{position:relative;padding-left:14px;padding-right:50px}
+.n-say{display:block;color:inherit;text-decoration:none;text-wrap:balance}
+.notice:has(.n-shut){padding-right:50px}
+@media (min-width:900px){.notice{padding-left:50px}}
+a.n-say{padding-block:13px;margin-block:-13px}
+a.n-say:hover{text-decoration:underline;text-underline-offset:.25em}
+.n-shut{position:absolute;right:1px;top:50%;width:48px;height:48px;margin-top:-24px;padding:0;border:0;background:none;color:inherit;display:grid;place-items:center;cursor:pointer}
+:where(.tone-main) .pick input:checked+span{background:var(--on);border-color:var(--on);color:var(--main)}
+:where(.tone-main,.tone-ink) :is(.i-note,.asof,.b-how,.spot,.h-note,.c-who,.d-size,.o-note){opacity:1}
+:where(.tone-main,.tone-ink) :is(.says footer,.o-item i){opacity:1}
+:where(.days:empty){min-height:72px}
+:where(.times:empty){min-height:60px}
+.goes{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--line)}
+.goes li{border-bottom:1.5px solid var(--line)}
+.goes li>*{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;align-items:center;min-height:64px;padding:18px 0;color:inherit;text-decoration:none}
+.g-t{grid-column:1;font:var(--w) 1.5rem/1.15 var(--face),serif;letter-spacing:var(--ls)}
+.g-s{grid-column:1;font-size:1.1rem}
+.goes .ic{grid-area:1/2/span 2;width:28px;height:28px;transition:transform .15s}
+.g-t:nth-last-child(2)~.ic{grid-row:1}
+.goes a:hover .ic{transform:translateX(6px)}
+.goes a:hover .g-t{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.18em}
+@media (min-width:900px){.goes li>*{grid-template-columns:minmax(0,5fr) minmax(0,6fr) auto;gap:32px;padding:24px 0}.g-t{font-size:1.9rem}.g-s{grid-area:1/2}.goes .ic{grid-area:1/3}}
+.v-find .spot{margin:14px 0 6px;color:inherit;opacity:1;font-size:1.1rem}
+.v-find .spot b{display:block;font:var(--w) 1.7rem/1.15 var(--face),serif;letter-spacing:var(--ls);text-wrap:balance}
+.v-find.has-spot address,.v-find.has-spot address b{font-size:1.25rem;line-height:1.35}
+[data-style=photo] .p-list .goes li>*{padding-inline:var(--pad)}
+/* a colored band: these styles have no words or buttons for it, so they'd be the color of the band */
+[data-style=classic] :is(.tone-main,.tone-ink) :is(h2,h3){color:inherit}
+:is([data-style=classic],[data-style=clean],[data-style=photo]) :is(.tone-main,.tone-ink) :is(.facts,.more) .btn:not(.main){background:none;color:inherit;border:1.5px solid currentColor}
+.v-big{font:var(--w) clamp(1.7rem,6.4vw,2.6rem)/1.12 var(--face),serif;letter-spacing:var(--ls);text-wrap:balance}
+.v-also{margin:14px 0}
+.v-also p{padding:6px 0}
+.v-also p>span{display:block}
+.v-also .btn{margin:8px 0}
+.v-num2{font-weight:600;font-variant-numeric:tabular-nums}
+.beside{display:grid;grid-template-columns:minmax(0,1fr)}
+.b-side{display:none}
+@media (min-width:900px){.beside{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:72px;align-items:start}.b-side{display:grid;gap:16px;position:sticky;top:32px}.b-side img{width:100%;max-height:640px;border-radius:var(--rad)}.b-side .v-big{font-size:2.2rem}.b-side .now{font-size:1.25rem}}
+.slides:not(:has(.j-do)){-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),#0000);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),#0000)}
+.b-told{font-weight:600}
+.b-told:empty{display:none}
+.b-opt{font-weight:400;opacity:.85}
+.b-miss{display:block;margin-top:10px;padding-left:12px;border-left:4px solid currentColor;font-weight:600}
+:where(.is-miss) .field{border-color:currentColor}
+.b-how>p+.b-more{margin-top:4px}
+.b-ways{display:flex;margin-top:6px;flex-wrap:wrap;gap:0 22px}
+.b-ways a,.b-ways button,.b-clear,.v-copy{display:inline-flex;align-items:center;min-height:48px;padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
+.b-more summary{display:flex;align-items:center;gap:10px;min-height:48px;font-weight:600;list-style:none;cursor:pointer}
+.b-more summary::-webkit-details-marker{display:none}
+.b-more summary::before{content:"+";width:.7em;font-size:1.3em;line-height:1;font-weight:400}
+.b-more[open] summary::before{content:"–"}
+.b-lead{font-weight:700;margin-bottom:8px}
+.b-say{padding:14px 16px;border:1.5px solid var(--line);border-radius:var(--rad);white-space:pre-line;overflow-wrap:anywhere}
+.sendit p+.row,.sendit .field+.row{margin-top:18px}
+.pick .p-no{font-size:1rem;font-weight:400;text-align:right}
+.s-to{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-bottom:16px}
+.s-to span{flex-basis:100%}
+.s-to b{font-size:1.45rem;line-height:1.2;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.sendit textarea.field{resize:vertical}
+/* on a low screen the words give way, never a button */
+.sendit[open]{display:flex;flex-direction:column;max-height:calc(100dvh - 24px);overflow:auto}
+.sendit>*{flex:none}
+.sendit>textarea.field{flex:0 1 auto;min-height:5.6rem}
+[data-while]:not(.is-set){visibility:hidden}
+.b-only{font-weight:600}
+.b-only:not(:empty){margin-top:10px;flex-basis:100%;grid-column:1/-1}
+/* the page already ends with the whole week, so the footer doesn't say it again */
+main:has(>.p-hours:last-child)~.foot .week{display:none}
+.sendit .b-told:not(:empty){margin-top:14px}
+@media (min-width:900px){.days,.times{flex-wrap:wrap}}
+@media (scripting:none){.b-day,.b-time,.book [type=submit],.quote [type=submit],.order [type=submit],.b-ways button,.count{display:none!important}}
+@media print{.b-ways,.book [type=submit],.v-copy{display:none!important}}
+/* plain lines with the answer on the right: the insurance plans, and people who are only a name and a job */
+.plain-rows{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--line);text-align:left}
+.plain-rows li{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:14px 0;border-bottom:1.5px solid var(--line);font-size:1.15rem}
+.plain-rows b{font-weight:600}
+.plain-rows span{flex:0 1 auto;max-width:60%;text-align:right}
+@media (min-width:900px){.plain-rows{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}.plain-rows li{padding:18px 0;font-size:1.25rem}.plain-rows li:only-child{grid-column:1/-1}}
+/* languages they speak: one quiet line */
+.speaks{margin:0;padding:14px var(--pad);font-size:1.0625rem;font-weight:600;line-height:1.4;text-wrap:balance}
+main>.speaks{border-bottom:1px solid var(--line)}
+.foot .speaks{padding-inline:0;grid-column:1/-1}
+/* the towns they go to, under the question for the town */
+.q-area,.q-far{display:block;margin-top:6px;font-size:1rem;line-height:1.35}.q-far{font-weight:600}.q-far:empty{display:none}
+/* what an answer means for them, under the choices */
+.q-then>div:not([hidden]){display:grid;justify-items:start;gap:10px;margin-top:12px;font-weight:600}.q-then p{margin:0}
+/* clean leaves name and number out of the form at the top on a phone: one that has to be filled in stays */
+@media(max-width:899px){[data-style=clean] .hero .b-reach{display:block}
+/* and its row of choices slides, which cut the question over it in half: the question is a line of the grid */
+[data-style=clean] .hero .quote .b-what{display:grid;grid-auto-flow:column;justify-content:start;row-gap:8px}[data-style=clean] .hero .quote .b-what>legend{float:left;grid-area:1/1;width:0;margin:0;white-space:nowrap}[data-style=clean] .hero .quote .b-what>:not(legend){grid-row:2}}
+.q-before{margin:0 0 18px;font-weight:600}.s-num{margin:0 0 12px}.s-num label{display:block;margin-bottom:6px;font-weight:600}.sendit .s-warn{margin:0 0 10px;font-weight:600}.sendit p:has(>.s-form){margin:16px 0 20px}.s-to b,.v-mail a{font-variant-numeric:normal}

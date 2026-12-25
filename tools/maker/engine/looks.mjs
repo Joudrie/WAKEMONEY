@@ -1,0 +1,10 @@
+// Reads photos/look.txt, the list the builder fills in after looking at the photos: name: what it shows | which way is up | sharp enough for full width | who or what it is
+import fs from 'node:fs';
+const PIC = /\.(?:webp|jpe?g|png|gif|avif)$/i, IN = /\.(?:jpe?g|jfif|png|webp|heic|heif|gif|tiff?|bmp|avif|mpo|hif)$/i, bare = x => String(x).split('/').pop().replace(PIC, '');
+// { 'img-2266': { shows, up, sharp, who, small } }   small = not sharp enough for full width
+export const looks = root => { const f = `${root}/photos/look.txt`; if (!fs.existsSync(f)) return null; const L = {}; for (const l of fs.readFileSync(f, 'utf8').split('\n')) { const m = !l.startsWith('#') && l.match(/^([^:|]+):(.*)$/); if (m) { const [shows = '', up = '', sharp = '', who = ''] = m[2].split('|').map(x => x.trim()); L[m[1].trim()] = { shows, up, sharp, who, small: /^no\b/i.test(sharp) }; } } return L; };
+// used: names of the photos on the site   big: names of the ones shown over the full width. Gives warnings, [] when all is well
+export const notLooked = (root, used, big = []) => {
+  const here = fs.existsSync(`${root}/photos/in`) && fs.readdirSync(`${root}/photos/in`).some(f => IN.test(f)), L = looks(root), U = [...new Set([...used].map(bare))].filter(n => n != 'logo'); if (!here || !U.length) return []; if (!L) return ['photos/look.txt isn’t there: run python3 engine/photo.py, look at shots/photos.jpg and fill it in'];
+  const asks = /^# > /m.test(fs.readFileSync(`${root}/photos/look.txt`, 'utf8')), out = []; for (const n of U) { const x = L[n]; if (!x) continue; const no = [!x.shows && 'what it shows', !x.up && 'which way is up', !x.sharp && 'sharp enough for full width', asks && !x.who && 'who or what it is (- = the answers don’t say)'].filter(Boolean); if (no.length) out.push(`${n} is on the site, but nobody wrote down in photos/look.txt: ${no.join(', ')}. Look at shots/photos.jpg first`); }
+  for (const n of new Set([...big].map(bare))) if (L[n]?.small) out.push(`${n} fills the full width, but photos/look.txt says ${L[n].sharp}: pick another one or show it small`); return out; };

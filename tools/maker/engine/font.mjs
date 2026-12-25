@@ -1,0 +1,7 @@
+// node font.mjs "Family" "wght@400..800"   gets one lettering (Google Fonts, open license) into fonts/ and writes it in fonts.json
+import fs from 'fs'; import path from 'path'; import { execFileSync } from 'child_process';
+const D = path.dirname(new URL(import.meta.url).pathname) + '/fonts', [name, axis = 'wght@400'] = process.argv.slice(2), get = (u, bin) => execFileSync('curl', ['-sf', '-m', '30', '-A', 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36', u], { maxBuffer: 1e8, encoding: bin ? 'buffer' : 'utf8' });
+const css = get(`https://fonts.googleapis.com/css2?family=${name.replace(/ /g, '+')}:${axis}&display=swap`), J = fs.existsSync(D + '/fonts.json') ? JSON.parse(fs.readFileSync(D + '/fonts.json')) : {}, id = name.replace(/ /g, '');
+const F = [...css.matchAll(/\/\* latin \*\/\s*@font-face \{([^}]+)\}/g)].map((m, i) => { const g = k => m[1].match(new RegExp(k + ':\\s*([^;]+);'))?.[1], u = m[1].match(/url\(([^)]+)\)/)[1]; return { u, weight: g('font-weight'), style: g('font-style'), stretch: g('font-stretch') }; }), seen = {};
+J[name] = F.map(f => { if (!seen[f.u]) { seen[f.u] = `${id}${Object.keys(seen).length || ''}.woff2`; fs.writeFileSync(`${D}/${seen[f.u]}`, get(f.u, 1)); } const { u, ...r } = f; return { file: seen[u], ...r }; });
+fs.writeFileSync(D + '/fonts.json', JSON.stringify(J, null, 1)); console.log(name, J[name].map(f => `${f.file} ${f.weight} ${f.style} ${f.stretch || ''} ${Math.round(fs.statSync(D + '/' + f.file).size / 1024)}kB`).join(', '));

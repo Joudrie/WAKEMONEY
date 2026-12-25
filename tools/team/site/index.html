@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#ffffff">
+<title>WAKEMONEY</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2315121c'/%3E%3Cpath d='M6 12h20v14H6z' fill='%2319b36b'/%3E%3Cpath d='M6 17h20v9H6z' fill='%23ffd02e'/%3E%3Cpath d='M6 22h20v4H6z' fill='%23b69bff'/%3E%3C/svg%3E">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('wm-theme')=='dark'?'dark':'light';if(localStorage.getItem('wm-start')||localStorage.getItem('wm-log')||localStorage.getItem('wm-calls'))document.documentElement.dataset.old=1}catch(e){document.documentElement.dataset.theme='light'}window.WMV=__V__;if(location.hash.length>1)document.documentElement.dataset.in=1</script>
+<style>/*HOME*/</style>
+<link rel="preload" href="team/font.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="team/core.json?__CORE__" as="fetch" crossorigin><link rel="preload" href="team/leads.json?__LEADS__" as="fetch" crossorigin>
+<link rel="stylesheet" href="team/app.css?__CSS__" media="print" onload="this.media='all'">
+<script defer src="team/app.js?__JS__"></script>
+</head><body>
+<nav id="home" aria-label="Home">
+<h1>What do you need?</h1>
+<a id="hstart" href="#start"><b>New? Start here</b><span>5 minutes</span></a>
+<a class="fd" style="--f:#19b36b" href="#leads"><b>Leads</b><span id="hl">Who to call</span></a>
+<a class="fd" style="--f:#4db8ff" href="#map"><b>Map</b><span>Who has which town</span></a>
+<a class="fd" style="--f:#ffd02e" href="#prices"><b>Prices</b><span>$800 with photos</span></a>
+<a class="fd" style="--f:#ff8fb8" href="#call"><b>On a call</b><span>What to say</span></a>
+<a class="fd" style="--f:#ff7a45" href="#papers"><b>Papers</b><span>Agreement, receipt</span></a>
+<a class="fd" style="--f:#b69bff" href="#how"><b>How do I...?</b><span>Step by step</span></a>
+<a id="hfind" href="#find"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>Find anything</a>
+</nav>
+<div id="app" hidden><header id="top"><h1 id="tt"></h1><button id="x" aria-label="Back"></button></header>
+<main id="v"></main>
+<div id="e" hidden><nav id="tabs" hidden></nav><div id="bar"><button id="back" hidden></button><h2 id="ttl" hidden></h2><input id="q" type="search" placeholder="Search" aria-label="Search name, type or street"></div>
+<p id="cnt" role="status"></p><div id="tools"></div><div id="sh"></div>
+<table id="list"><thead><tr id="hd"></tr></thead><tbody id="tb"></tbody></table><button id="more">Show 200 more</button>
+<div id="doc"></div>
+<div id="pp"><div id="pf" class="two"></div><div id="pr"><button id="cp">Copy it</button><span id="cs" role="status">Paste it into any Claude chat and fill in the top.</span></div><textarea id="pt" readonly aria-label="Price prompt"></textarea></div>
+<button id="mode" hidden></button></div></div>
+<p id="msg" role="status" hidden></p>
+<script>addEventListener('hashchange',function(){if(!window.WMR&&location.hash.length>1){var m=document.getElementById('msg');m.textContent='Loading…';m.hidden=false}})</script>
+</body></html>

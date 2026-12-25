@@ -1,0 +1,8 @@
+// Stands in until there's a piece: their name painted on a thick sign that turns.
+import { THREE, group, mesh, paint, shiny, chrome, lit, blob } from './kit.js'; import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
+export default (S, D) => {
+  S.size = 1.5; S.tilt = .1; S.idle = .6; lit(S, { env: .7 }); const G = group(); S.R.add(G); const L = D.name.split(' ').reduce((a, w) => { const l = a.at(-1); if (l && (l + ' ' + w).length < 11) a[a.length - 1] = l + ' ' + w; else a.push(w); return a; }, []).slice(0, 4);
+  const face = paint(1024, 700, (g, w, h) => { g.fillStyle = D.pop; g.fillRect(0, 0, w, h); g.fillStyle = D.on; g.textAlign = 'center'; g.textBaseline = 'middle'; const s = Math.min(240, (h - 140) / L.length, ...L.map(l => { g.font = `700 100px ${D.face}`; return (w - 170) / g.measureText(l).width * 100; })); g.font = `700 ${s}px ${D.face}`; L.forEach((l, i) => g.fillText(l, w / 2, h / 2 + (i - (L.length - 1) / 2) * s * .98)); g.strokeStyle = D.on; g.lineWidth = 14; g.strokeRect(36, 36, w - 72, h - 72); });
+  const slab = mesh(new RoundedBoxGeometry(2.6, 1.78, .24, 5, .07), shiny(D.ink)), pl = new THREE.PlaneGeometry(2.48, 1.66), a = mesh(pl, shiny('#fff', { map: face }), 0, 0, .125), b = mesh(pl, shiny('#fff', { map: face }), 0, 0, -.125); b.rotation.y = Math.PI; G.add(slab, a, b, mesh(new THREE.CylinderGeometry(.05, .05, .6, 24), chrome(), 0, -1.1, 0)); const s = blob(2.8, .3); s.position.y = -1.4; S.T.add(s); let v = 0; S.tap = () => { S.v = 10; v = 1; };
+  return (dt, t, k) => { v = Math.max(0, v - dt); G.position.y = Math.sin(t * 1.4) * .04; G.rotation.x = k * .08; };
+};

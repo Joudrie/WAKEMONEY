@@ -1,0 +1,13 @@
+.homes{display:grid;gap:30px}
+.homes a:not(.btn),.homes li>div{display:grid;gap:2px;text-decoration:none}
+.home-pic{position:relative;display:block;margin-bottom:10px}
+.home-pic img{width:100%;aspect-ratio:3/2;border-radius:var(--rad)}
+.home-pic.none{display:grid;place-items:center;aspect-ratio:3/2;border-radius:var(--rad);background:var(--tint)}
+.home-pic.none .ic{width:64px;height:64px;opacity:.5}
+.home-tag{position:absolute;left:0;top:0;background:var(--main);color:var(--on);padding:8px 14px}
+.sold .home-tag{background:var(--ink);color:var(--bg)}
+.sold .home-pic img{filter:grayscale(1);opacity:.75}
+.home-price{font:var(--w) 1.8rem/1.1 var(--face),serif}
+.home-at{font-weight:600}
+.home-ask{margin-top:14px}
+@media (min-width:900px){.homes{grid-template-columns:1fr 1fr;gap:48px 32px}}
