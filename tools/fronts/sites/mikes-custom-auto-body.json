@@ -88,7 +88,8 @@
      "note": "The whole job"
     },
     {
-     "name": "Towing"
+     "name": "Towing",
+     "guess": 1
     },
     {
      "name": "Insurance claims",
@@ -124,7 +125,7 @@
   "moving": 1
  },
  "home": {
-  "say": "Collision repair and towing at 100 Birney Street in Peabody. We deal with your insurance company too.",
+  "say": "At 100 Birney Street in Peabody. We deal with your insurance company too.",
   "parts": [
    "do",
    [

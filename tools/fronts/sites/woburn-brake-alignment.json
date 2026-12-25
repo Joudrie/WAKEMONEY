@@ -31,9 +31,15 @@
   "second": "#e8b54a"
  },
  "piece": {
-  "use": "shifter",
-  "hint": "Shift it",
-  "what": "A car’s gear shifter that goes through the gears"
+  "use": "wheel",
+  "hint": "Spin it",
+  "what": "A car wheel with Woburn Brake & Alignment on the tire",
+  "opt": {
+   "words": [
+    "WOBURN BRAKE",
+    "& ALIGNMENT"
+   ]
+  }
  },
  "first": "call",
  "second": "quote",
@@ -82,10 +88,6 @@
      "name": "Wheel alignment"
     },
     {
-     "name": "Brake pads and rotors",
-     "guess": 1
-    },
-    {
      "name": "Steering and suspension",
      "guess": 1
     }
@@ -95,7 +97,7 @@
  "about": {
   "text": [
    "Woburn Brake & Alignment is at 100 Winn St in Woburn.",
-   "Open Monday to Friday, 8 to 2. Call and tell us what the car is doing."
+   "Open Monday to Friday, 8 to 2. Call if the brakes squeak, or if the car pulls to one side."
   ]
  },
  "notes": {

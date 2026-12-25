@@ -5,7 +5,7 @@
  "at": "55R Walnut St",
  "town": "Peabody",
  "zip": "01960",
- "what": "Auto body shop",
+ "what": "Collision and restoration",
  "phone": "(781) 244-7691",
  "hours": {
   "mon": [
@@ -62,7 +62,7 @@
   },
   "restoration": {
    "label": "Restore a car",
-   "icon": "key",
+   "icon": "palette",
    "soon": "People will tell you what they have and what they want it to be."
   },
   "is-it-ready": {
@@ -84,14 +84,14 @@
      "name": "Collision repair"
     },
     {
+     "name": "Towing",
+     "note": "We pick up anywhere in Massachusetts"
+    },
+    {
      "name": "Car restoration"
     },
     {
      "name": "Custom projects"
-    },
-    {
-     "name": "Towing",
-     "note": "We pick up anywhere in Massachusetts"
     },
     {
      "name": "Domestic and foreign cars"
