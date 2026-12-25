@@ -12,7 +12,7 @@ Ask the owner: “Do you have a web address, like theirname.com, and can you sig
 The buttons are from each company’s own help pages, read December 24, 2026. Nobody has tapped them for real yet.
 
 ## Practice run
-A pretend garage, before January 5. No owner, no money, no web address.
+A pretend garage. Do it by January 2: in its first 48 hours, a new account can only make a few websites. No owner, no money, no web address.
 **Bring:** a computer, and your phone.
 **It takes:** about 30 minutes, all in one chat.
 
@@ -95,7 +95,7 @@ Your account holds 100 websites, so practice ones don’t stay.
 
 **The best rehearsal:** buy the web address for your own website with Path 1 and Path 2. Nobody’s email is on it.
 
-*From: [two-step login](https://developers.cloudflare.com/fundamentals/user-profiles/2fa/), [where My Profile is](https://developers.cloudflare.com/fundamentals/user-profiles/), [uploading](https://developers.cloudflare.com/pages/get-started/direct-upload/), [going back](https://developers.cloudflare.com/pages/configuration/rollbacks/).*
+*From: [the first 48 hours](https://developers.cloudflare.com/pages/platform/limits/#projects), [two-step login](https://developers.cloudflare.com/fundamentals/user-profiles/2fa/), [where My Profile is](https://developers.cloudflare.com/fundamentals/user-profiles/), [uploading](https://developers.cloudflare.com/pages/get-started/direct-upload/), [going back](https://developers.cloudflare.com/pages/configuration/rollbacks/).*
 
 ## First, for every owner: the practice link
 The finished website, on a link only you and the owner have. Their web address isn’t touched yet.
@@ -242,7 +242,7 @@ Print it **with** the www. At Namecheap, https://theirname.com without www doesn
 ### Squarespace
 1. In the private window, they open squarespace.com/login. It came from Google Domains? They tap **Continue with Google**, and pick the Google account they had there.
 2. Open **Domains**, and tap their address.
-3. Tap **DNS**, then **DNS settings**. Take the picture.
+3. Tap **DNS**, then **DNS settings**. Take the picture. The rows can’t be changed? The address is being forwarded: tap **Website**, take a picture of **Domain Forwarding Rules**, tap the red trash can next to each rule, and come back.
 4. Is there a part called **Squarespace Defaults**? Tap its red trash can. There isn’t one? Skip this. **Never the trash can on the Google part: that’s their email.**
 5. Under **Custom Records**, is there a row named www? Take that one out.
 6. Tap **Add Record**, and pick **CNAME**.
@@ -250,13 +250,13 @@ Print it **with** the www. At Namecheap, https://theirname.com without www doesn
 8. In **Data**, type the .pages.dev address Claude gave you, without https://.
 9. Tap **Save**.
 10. Tell Claude “done”, and send a picture of the new row. You’ll see: if it’s spelled right.
-11. **Claude didn’t send the forwarding? Go to 18.** Claude names old rows with @? Tap the red trash can next to those, and only those. Tell Claude “done”.
+11. **Claude didn’t send the forwarding? Go to 18.** Took out a rule? Add it again now, like in the picture. Not one for www. **Claude did send it?** It names old rows with @? Tap the red trash can next to those, and only those. Tell Claude “done”.
 12. Tap **Website**, and scroll down to **Domain Forwarding Rules**.
 13. Tap **Add rule**. Squarespace checks again that it’s them. The owner does that part.
 14. In **Subdomain**, type @.
 15. In **Website URL**, type www.theirname.com, without https://.
 16. Pick **Permanent Redirect (301)** and **Maintain paths**.
-17. Tap **Save**. It says “Unable to save this domain forwarding rule”? In DNS settings, take out the rows with @ that are type A or AAAA. Never MX or TXT. Then add the rule again. Tell Claude “done”, and send a picture of it.
+17. Tap **Save**. It says “Unable to save this domain forwarding rule”? In DNS settings, take out the rows with @ that are type A or AAAA. Never MX or TXT. Then add the rule again. Was there a rule for something else, like order.theirname.com? Add that one again too. Tell Claude “done”, and send a picture of it.
 18. On the address’s page, see that **Auto-renew** is on. Say: “If this bill isn’t paid, your website and your email go off.”
 19. Close the private window, and tell Claude “done”. Next: [Then you wait](#then-you-wait).
 
@@ -438,7 +438,7 @@ Say: “Your new website’s done. We’re only waiting on your login. Nothing b
 Fix this before anything else.
 1. Tell Claude “their email stopped”. You’ll see: exactly which rows to put back, and what to type.
 2. The owner signs in at the company again.
-3. Put back the rows Claude names, **MX** and **TXT** first. Hold them against the picture you took.
+3. Put back the rows Claude names, **MX** and **TXT** first. Hold them against the picture you took. At Squarespace, first take a picture of **Domain Forwarding Rules**, and take out each rule. While it forwards, no row can be changed. Add the forwarding again after.
 4. Tell Claude “done”. You’ll see: that they’re back, or which ones are still missing.
 5. Send them a test email. It can take an hour. It comes? Stop there. The website can stay.
 6. It doesn’t come? Tell Claude “still no email”. You’ll see: the rest to put back. Then the old website is back too.
@@ -464,7 +464,7 @@ Normal in the first hour. Type it with the www, on another phone, with the wifi 
 
 **“Do I keep paying for my old website?”** Say: “Keep it one more month. Then ask them: if I cancel this, do my email and my web address keep working? Only cancel on a yes.” At Wix and Network Solutions, [move the address](#moving-an-address-to-porkbun) first. Is their email part of the old plan? Then they can’t cancel it.
 
-**“Can I buy it somewhere else?”** Yes. Look for “renews at” before they pay. [Network Solutions](https://www.networksolutions.com/domains) is about $10 to $12 the first year and $34.99 a year after that. We couldn’t read GoDaddy’s, Namecheap’s or Wix’s prices. Anything that isn’t the web address itself is an extra. Say no.
+**“Can I buy it somewhere else?”** Yes. Look for “renews at” before they pay. [Network Solutions](https://www.networksolutions.com/domains) is about $10 to $12 the first year and $34.99 a year after that. Anything that isn’t the web address itself is an extra. Say no.
 
 **“Does the price go up?”** A little. It was [$11.81 a year](https://porkbun.com/tld/com) for a .com on December 24, 2026, and the same to renew. Porkbun expects [about 7% more a year until 2030](https://kb.porkbun.com/article/201-why-did-com-prices-go-up-and-how-high-will-they-go).
 
@@ -502,7 +502,7 @@ Never touch their web address, their email or their old website.
 **Bring:** your computer, and theirs if they have one. No? They sign in on yours, in a private window. They need their phone, their email, and their login for the web address.
 **It takes:** about 30 minutes together. The website’s down for a few of them.
 1. Tell Claude “paid in full, no plan, hand it over”.
-2. The day before: at their company, set the **TTL** of the www row to the shortest. Then the gap is minutes and not an hour.
+2. The day before: at their company, set the **TTL** of the www row to the shortest. Then the gap is minutes and not an hour. At Squarespace, the forwarding goes out first and back in after, here and in step 11.
 3. The owner opens [dash.cloudflare.com/sign-up](https://dash.cloudflare.com/sign-up). Their email, their password. Say: “This is where your website lives from now on. It’s free, and it’s yours.”
 4. The owner turns on two-step login, like you did in [Lock it](#2-lock-it).
 5. In their account: **Workers & Pages**, **Create application**, **Get started**, **Drag and drop your files**.
@@ -557,7 +557,7 @@ Your free account holds [100 websites](https://developers.cloudflare.com/pages/p
 
 **Still full? What I’d pick:** the next customer on a plan opens their own free Cloudflare account, and [adds you as a member](https://developers.cloudflare.com/fundamentals/manage-members/manage/). You look after it the same way. Free, theirs, and no bill in your name. Nobody has tried that part yet.
 
-**The other ways:** [$5 a month](https://developers.cloudflare.com/workers/platform/pricing/) gets you 500, but every owner’s settings have to [move to Cloudflare first](https://developers.cloudflare.com/workers/static-assets/migration-guides/migrate-from-pages/#compatibility-matrix), email too. [$25 a month](https://developers.cloudflare.com/cloudflare-for-platforms/workers-for-platforms/reference/pricing/) has no limit, but it’s a lot of work.
+**The other way:** [$5 a month](https://developers.cloudflare.com/workers/platform/pricing/) gets you 500, but every owner’s settings have to [move to Cloudflare first](https://developers.cloudflare.com/workers/static-assets/migration-guides/migrate-from-pages/#compatibility-matrix), email too.
 
 **Don’t open a second free account for yourself.** Their [terms](https://www.cloudflare.com/terms/) forbid getting around a limit, and they can close an account for that.
 
