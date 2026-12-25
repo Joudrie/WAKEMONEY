@@ -1,0 +1,283 @@
+{
+ "kind": "dance",
+ "style": "classic",
+ "wants": {
+  "book": 0,
+  "quote": 1,
+  "gallery": 0,
+  "moving": 0
+ },
+ "name": "Karen’s Ballroom Dancing & Fitness",
+ "at": "119 Foster St",
+ "spot": "Building 13",
+ "town": "Peabody",
+ "state": "MA",
+ "zip": "01960",
+ "what": "Dance studio",
+ "phone": "(781) 502-1642",
+ "text": "(781) 502-1642",
+ "social": {
+  "facebook": "https://www.facebook.com/people/Karens-Ballroom-Dancing-Fitness/100049841175748/"
+ },
+ "hours": {
+  "mon": [
+   "12:00-21:00"
+  ],
+  "tue": [
+   "12:00-21:00"
+  ],
+  "wed": [
+   "12:00-21:00"
+  ],
+  "thu": [
+   "12:00-21:00"
+  ],
+  "fri": [
+   "12:00-21:00"
+  ],
+  "sat": [
+   "12:00-17:00"
+  ],
+  "sun": [
+   "12:00-17:00"
+  ]
+ },
+ "colors": {
+  "main": "#5a1f6e",
+  "second": "#e3bfcb"
+ },
+ "home": {
+  "say": "Wedding dances, private lessons and group classes in Peabody. Come with a partner or on your own.",
+  "photo": "studio",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What you can learn"
+     ],
+     "max": 0
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Dance, and get",
+      "a workout too"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Before you come"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the studio"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "head": [],
+     "line": "Shall we dance? Text us"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "quote",
+  "services",
+  "monthly-dance",
+  "class-times",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Ask about lessons",
+   "short": "Ask"
+  },
+  "services": {
+   "label": "Lessons and dances",
+   "short": "Lessons"
+  },
+  "monthly-dance": {
+   "label": "Reserve a table",
+   "icon": "ticket",
+   "soon": "People will reserve a table for the monthly dance here."
+  },
+  "class-times": {
+   "label": "This week’s classes",
+   "icon": "calendar-days",
+   "soon": "This week’s classes by day, easy to read on a phone."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Wedding first dance, in a group",
+     "note": "Five weeks, for a couple",
+     "price": "$150"
+    },
+    {
+     "name": "Monthly dance night",
+     "note": "A half hour lesson, then dancing. Per person",
+     "price": "$20"
+    },
+    {
+     "name": "Private lessons",
+     "note": "For weddings, for parties or just for fun"
+    },
+    {
+     "name": "Group dance classes",
+     "note": "For beginners and for dancers who want more"
+    },
+    {
+     "name": "Fitness classes"
+    },
+    {
+     "name": "Technique workshops"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "studio",
+   "alt": "The studio: a shining wood floor, wooden beams and long white curtains",
+   "focus": "55% 60%"
+  },
+  {
+   "file": "room",
+   "alt": "The other side of the studio, with high wooden beams, hanging lamps and a wall of pictures"
+  }
+ ],
+ "about": {
+  "text": [
+   "Karen teaches all ages, for weddings, for parties and just for fun. Every lesson is a workout too.",
+   "The studio is in Building 13 at 119 Foster St. The monthly dance is at the Knights of Columbus in Peabody."
+  ],
+  "photo": "room"
+ },
+ "faq": [
+  [
+   "Do I need a partner?",
+   "Not for the monthly dance. It’s open to couples and singles."
+  ],
+  [
+   "I’ve never danced. Is that OK?",
+   "Yes, there are classes for beginners."
+  ],
+  [
+   "Can I bring drinks to the monthly dance?",
+   "No outside drinks, please."
+  ]
+ ],
+ "quote": {
+  "type": "ask",
+  "message": 0,
+  "label": "Write my message",
+  "words": "I’d like to ask about lessons.",
+  "ask": [
+   "Is it for a wedding? What’s the date?",
+   "What day suits you?",
+   "What do you want to learn?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Lessons",
+   "head": [
+    "What you can learn"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "head": [],
+      "line": "Shall we dance? Text us"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Ask us",
+   "head": [
+    "Ask about lessons"
+   ],
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Dance, and get",
+    "a workout too"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before you come"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the studio"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "ok": {
+  "13": "the building number, on their Facebook page"
+ },
+ "notes": {
+  "beats": [
+   "Your first dance: Five weeks in a group, $150 a couple.",
+   "Monthly dance: A lesson, then the floor is yours.",
+   "No partner? Couples and singles both come."
+  ],
+  "src": "The photos and prices came from your own Facebook posts."
+ }
+}

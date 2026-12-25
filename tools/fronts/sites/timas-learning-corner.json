@@ -1,0 +1,298 @@
+{
+ "kind": "daycare",
+ "style": "warm",
+ "wants": {
+  "book": 0,
+  "quote": 1,
+  "gallery": 0,
+  "moving": 1
+ },
+ "name": "Tima’s Learning Corner",
+ "town": "Malden",
+ "state": "MA",
+ "zip": "02148",
+ "what": "Home day care",
+ "phone": "(781) 346-2827",
+ "social": {
+  "facebook": "https://www.facebook.com/people/Timas-Learning-Corner/61565851137760/",
+  "instagram": "https://www.instagram.com/timaslearningcorner"
+ },
+ "hours": {
+  "mon": [
+   "7:00-17:00"
+  ],
+  "tue": [
+   "7:00-17:00"
+  ],
+  "wed": [
+   "7:00-17:00"
+  ],
+  "thu": [
+   "7:00-17:00"
+  ],
+  "fri": [
+   "7:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#6b3fa8",
+  "second": "#ffd24a"
+ },
+ "logo": {
+  "file": "logo",
+  "big": 1,
+  "plate": 0
+ },
+ "piece": {
+  "use": "blocks",
+  "hint": "Stack them",
+  "what": "Three wooden blocks with the letters T, L and C",
+  "on": 1,
+  "opt": {
+   "letters": [
+    "T",
+    "L",
+    "C"
+   ],
+   "inks": [
+    "#ef6a3a",
+    "#12949b",
+    "#6b3fa8"
+   ]
+  }
+ },
+ "home": {
+  "say": "A home day care in Malden for babies to preschoolers, in English and Arabic.",
+  "photo": "room",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "Full time,",
+      "five days a week"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Helping children",
+      "discover the fun"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "What parents ask"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "When we’re open"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "head": [],
+     "line": "Come see the room"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "dock": [
+  "prices",
+  "quote",
+  "call"
+ ],
+ "do": [
+  "quote",
+  "prices",
+  "any-spots",
+  "our-day",
+  "closed-today",
+  "instagram"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Plan a visit",
+   "short": "Visit"
+  },
+  "services": {
+   "label": "Weekly rates",
+   "short": "Rates"
+  },
+  "prices": {
+   "label": "Weekly rates",
+   "short": "Rates"
+  },
+  "any-spots": {
+   "label": "Any spots?",
+   "icon": "baby",
+   "soon": "They send the age and the start date. You see it all before you answer."
+  },
+  "our-day": {
+   "label": "Our day",
+   "icon": "clock",
+   "soon": "What a day looks like, from drop-off to pickup."
+  },
+  "closed-today": {
+   "label": "Closed today?",
+   "icon": "calendar-x",
+   "soon": "Your days off for the year, and snow days the minute you decide."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "1 to 23 months",
+     "note": "Monday to Friday, 7 to 5",
+     "price": "$400 a week"
+    },
+    {
+     "name": "2 to 5 years",
+     "note": "Monday to Friday, 7 to 5",
+     "price": "$300 a week"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "room",
+   "alt": "The playroom: a paper tree with colored hearts over the fireplace, art supplies, and a blue play table with a smiling sun",
+   "focus": "60% 60%"
+  }
+ ],
+ "about": {
+  "text": [
+   "Every day is a new adventure here. We mix learning and playing, with Montessori-inspired activities.",
+   "There’s an art area, a reading area, a nap room and a backyard. The teacher has worked with children for more than 20 years."
+  ]
+ },
+ "faq": [
+  [
+   "Is food included?",
+   "Yes, lunch and snacks."
+  ],
+  [
+   "Do you help with potty training?",
+   "Yes."
+  ],
+  [
+   "Which languages do you speak?",
+   "English and Arabic. There’s a program in Arabic too."
+  ],
+  [
+   "Do you take subsidies?",
+   "Yes, we accept child care subsidies."
+  ]
+ ],
+ "quote": {
+  "type": "ask",
+  "message": 0,
+  "label": "Write my message",
+  "words": "I’d like to come see the day care.",
+  "ask": [
+   "How old is your child?",
+   "When do you want to start?",
+   "What day suits you for a visit?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Rates",
+   "head": [
+    "Full time,",
+    "five days a week"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "head": [],
+      "line": "Come see the room"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Come visit",
+   "head": [
+    "Come see",
+    "the room"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Helping children",
+    "discover the fun"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "What parents ask"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "When we’re open"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "ok": {
+  "20": "more than 20 years, on their own Upwards page",
+  "23": "months, on their own Upwards page"
+ },
+ "notes": {
+  "beats": [
+   "Two languages: English and Arabic.",
+   "Lunch is included: Snacks too.",
+   "A nap room, an art area and a backyard."
+  ],
+  "src": "The logo and the photo came from your Facebook page, the rates from your page on Upwards."
+ }
+}

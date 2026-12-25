@@ -1,0 +1,4 @@
+/* the second photo is a small file: a computer shows it at its real size, in a frame */
+@media(min-width:900px){.p-about figure{display:grid;place-items:center;background:var(--main);min-height:470px!important}.p-about figure img{position:static!important;width:414px!important;height:356px!important;min-height:0!important;max-width:86%;object-fit:cover;outline:1px solid var(--second);outline-offset:12px}}
+/* the finished message shows whole, phone number and all */
+textarea[readonly]{field-sizing:content;min-height:9em}

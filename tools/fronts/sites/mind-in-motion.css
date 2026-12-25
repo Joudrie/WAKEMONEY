@@ -1,0 +1,4 @@
+/* room under the big headline, so no y or g is cut off */
+body:not(.home) .hero.small .hd,body:not(.home) .hero.small h1{padding-bottom:.16em}
+/* the finished message shows whole, phone number and all */
+textarea[readonly]{field-sizing:content;min-height:9em}

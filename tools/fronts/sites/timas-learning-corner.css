@@ -1,0 +1,6 @@
+/* the still picture keeps its own size while the piece loads */
+.home .hero .piece.small .spin img.still.still{width:calc(var(--px)*var(--iw))!important;height:auto!important;min-height:0;object-fit:contain;background:none}
+/* the logo says the name, so the name isn't written again beside it */
+.top .name .decal~span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* the finished message shows whole, phone number and all */
+textarea[readonly]{field-sizing:content;min-height:9em}

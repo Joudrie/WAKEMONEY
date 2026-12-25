@@ -1,0 +1,286 @@
+{
+ "kind": "daycare",
+ "style": "clean",
+ "wants": {
+  "book": 0,
+  "quote": 1,
+  "gallery": 0,
+  "moving": 1
+ },
+ "name": "Miss Diane’s Family Day Care",
+ "town": "Peabody",
+ "state": "MA",
+ "zip": "01960",
+ "what": "Home day care",
+ "phone": "(978) 538-0154",
+ "social": {
+  "facebook": "https://www.facebook.com/people/Miss-Dianes-Family-Daycare-Child-care/100053614064933/"
+ },
+ "hours": {
+  "mon": [
+   "7:30-17:00"
+  ],
+  "tue": [
+   "7:30-17:00"
+  ],
+  "wed": [
+   "7:30-17:00"
+  ],
+  "thu": [
+   "7:30-17:00"
+  ],
+  "fri": [
+   "7:30-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#1f5f3a",
+  "second": "#ffd95a"
+ },
+ "piece": {
+  "use": "duck",
+  "hint": "Splash",
+  "what": "A yellow duck in red rain boots that jumps in a puddle",
+  "on": 1
+ },
+ "home": {
+  "say": "A warm home in Peabody with a big fenced yard, just off Route 128 and Route 114. For ages 8 weeks to 6.",
+  "photo": "yard",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What’s here"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Since 1996"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "What parents ask"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "When we’re open"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "head": [],
+     "line": "Come see the yard"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "dock": [
+  "services",
+  "quote",
+  "call"
+ ],
+ "do": [
+  "quote",
+  "any-spots",
+  "tuition",
+  "closed-today",
+  "what-parents-say",
+  "facebook"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Plan a visit",
+   "short": "Visit"
+  },
+  "services": {
+   "label": "What’s here",
+   "short": "Our day"
+  },
+  "any-spots": {
+   "label": "Any spots?",
+   "icon": "baby",
+   "soon": "They send the age and the start date. You see it all before you answer."
+  },
+  "tuition": {
+   "label": "Tuition",
+   "icon": "tag",
+   "soon": "Your rates, or a short form to ask for them. You choose."
+  },
+  "closed-today": {
+   "label": "Closed today?",
+   "icon": "calendar-x",
+   "soon": "Your days off for the year, and snow days the minute you decide."
+  },
+  "what-parents-say": {
+   "label": "What parents say",
+   "icon": "heart",
+   "soon": "Kind words from your families, easy to find."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Learning through play",
+     "note": "With a routine every day"
+    },
+    {
+     "name": "A fenced backyard",
+     "note": "Slides, swings and lots of toys"
+    },
+    {
+     "name": "Meals included"
+    },
+    {
+     "name": "Before and after school"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "yard",
+   "alt": "The fenced backyard under a big tree, with slides, swings, a red toy car and a climbing castle",
+   "focus": "60% 70%"
+  },
+  {
+   "file": "room",
+   "alt": "The playroom table, with an alphabet chart and paper fish on a purple board"
+  }
+ ],
+ "about": {
+  "text": [
+   "Miss Diane has cared for children in her home since 1996. She keeps it small and warm, like the home they come from.",
+   "Children learn through play here, with a routine they can count on."
+  ],
+  "photo": "room"
+ },
+ "faq": [
+  [
+   "What ages do you take?",
+   "8 weeks to 6 years."
+  ],
+  [
+   "Is there a yard?",
+   "Yes, and it’s fenced in all the way around."
+  ],
+  [
+   "Do you do before and after school?",
+   "Yes, both."
+  ],
+  [
+   "Are meals included?",
+   "Yes."
+  ]
+ ],
+ "quote": {
+  "type": "ask",
+  "message": 0,
+  "label": "Write my message",
+  "words": "I’d like to come see the day care.",
+  "ask": [
+   "When do you want to start?",
+   "What day suits you for a visit?",
+   "How old is your child?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Our day",
+   "head": [
+    "What’s here"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "head": [],
+      "line": "Come see the yard"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Come visit",
+   "head": [
+    "Come see",
+    "the yard"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Since 1996"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "What parents ask"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "When we’re open"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "ok": {
+  "128": "Route 128, on her own website",
+  "114": "Route 114, on her own website"
+ },
+ "notes": {
+  "beats": [
+   "Out in the yard: Slides, swings and shade.",
+   "Since 1996: In Miss Diane’s own home.",
+   "8 weeks to 6 years: Before and after school too."
+  ],
+  "src": "The photos came from your own website."
+ }
+}

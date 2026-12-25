@@ -1,0 +1,292 @@
+{
+ "kind": "shop",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "gallery": 0,
+  "moving": 1
+ },
+ "name": "customtees.biz",
+ "full": "Custom Tees",
+ "at": "407R Mystic Ave",
+ "town": "Medford",
+ "state": "MA",
+ "zip": "02155",
+ "what": "Custom shirts",
+ "phone": "(781) 910-0736",
+ "social": {
+  "facebook": "https://www.facebook.com/customteesma"
+ },
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-17:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-17:00"
+  ],
+  "fri": [
+   "8:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#144a06",
+  "second": "#f5f22c"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 0
+ },
+ "piece": {
+  "use": "press",
+  "hint": "Spin the press",
+  "what": "A screen printing press that prints a shirt one color at a time"
+ },
+ "home": {
+  "say": "Shirts, hats and jackets with your logo on them, printed or embroidered. The smallest order is 12 pieces.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we put",
+      "your logo on"
+     ]
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The press, the shop, shirts you’ve made.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Over 40 years",
+      "of printing"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Good to know"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find us"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "head": [],
+     "line": "Need shirts?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "quote",
+  "send-your-logo",
+  "promo",
+  "see-the-colors",
+  "order-again",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get a free quote",
+   "short": "Quote"
+  },
+  "send-your-logo": {
+   "label": "Send your logo",
+   "icon": "upload",
+   "soon": "People will send their logo or drawing from their phone."
+  },
+  "promo": {
+   "label": "Pens and mugs",
+   "icon": "gift",
+   "soon": "The promotional items, easy to look through on a phone."
+  },
+  "see-the-colors": {
+   "label": "Shirts and colors",
+   "icon": "shirt",
+   "soon": "People will pick a shirt and a color before they ask."
+  },
+  "order-again": {
+   "label": "Order again",
+   "icon": "repeat",
+   "soon": "Last time’s order again, with new sizes."
+  }
+ },
+ "list": [
+  {
+   "name": "Two ways to do it",
+   "items": [
+    {
+     "name": "Screen printing",
+     "note": "On the front, the back or both. Up to 6 colors a side"
+    },
+    {
+     "name": "Embroidery",
+     "note": "Stitched on hats, polos, jackets and bags"
+    }
+   ]
+  },
+  {
+   "name": "On what",
+   "items": [
+    {
+     "name": "T-shirts and tank tops"
+    },
+    {
+     "name": "Sweatshirts and hoodies"
+    },
+    {
+     "name": "Polos and sport shirts"
+    },
+    {
+     "name": "Hats"
+    },
+    {
+     "name": "Jackets"
+    },
+    {
+     "name": "Bags, aprons and golf towels"
+    },
+    {
+     "name": "Pens, coffee cups and golf balls",
+     "note": "And other giveaways with your name on them"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Custom Tees is in Medford. We’ve been screen printing and embroidering for over 40 years, for small companies and large ones.",
+   "Tell us what it’s for and how many you need, and we’ll help you pick the shirt."
+  ]
+ },
+ "faq": [
+  [
+   "What’s the smallest order?",
+   "12 pieces of the same design, printed or embroidered."
+  ],
+  [
+   "Does a quote cost anything?",
+   "No, quotes are free."
+  ],
+  [
+   "Which files can you use?",
+   "GIF, JPEG, CDR, PDF and EPS, or camera-ready artwork."
+  ]
+ ],
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Printed or embroidered?",
+   "How many, and which sizes?",
+   "What are you making?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "What we do",
+   "head": [
+    "What we put",
+    "your logo on"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "head": [],
+      "line": "Need shirts?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Quote",
+   "head": [
+    "Get a",
+    "free quote"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Over 40 years",
+    "of printing"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Good to know"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find us"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "ok": {
+  "40": "over 40 years, on their own website",
+  "6": "colors a side, in their own quote form"
+ },
+ "notes": {
+  "beats": [
+   "12 and up: The smallest order is 12 pieces.",
+   "Printed or stitched: Shirts, hats, jackets, bags.",
+   "40 years: Printing and embroidery."
+  ],
+  "src": "The logo is redrawn from the one on your website."
+ }
+}

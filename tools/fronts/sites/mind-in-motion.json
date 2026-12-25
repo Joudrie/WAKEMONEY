@@ -1,0 +1,363 @@
+{
+ "kind": "gym",
+ "style": "clean",
+ "wants": {
+  "book": 0,
+  "quote": 1,
+  "gallery": 0,
+  "moving": 0
+ },
+ "name": "Mind In Motion Pilates",
+ "at": "70B Union St",
+ "town": "Medford",
+ "state": "MA",
+ "zip": "02155",
+ "what": "Pilates studio",
+ "phone": "(781) 391-8883",
+ "email": "info@mimpilates.com",
+ "social": {
+  "facebook": "https://www.facebook.com/mimpilates"
+ },
+ "hours": {
+  "mon": [
+   "11:00-20:30"
+  ],
+  "tue": [
+   "11:00-20:30"
+  ],
+  "wed": [
+   "11:00-20:30"
+  ],
+  "thu": [
+   "11:00-20:30"
+  ],
+  "fri": [
+   "11:00-17:00"
+  ],
+  "sat": [
+   "11:00-15:00"
+  ],
+  "sun": []
+ },
+ "colors": {
+  "main": "#2f3a48",
+  "second": "#d9e3e6"
+ },
+ "motif": "plain",
+ "notice": {
+  "say": "Full right now. Join the waiting list",
+  "to": "quote"
+ },
+ "home": {
+  "say": "Classical Pilates, one on one or in pairs, a few steps from Medford Square. By appointment.",
+  "photo": "reformer",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What it costs"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "The original",
+      "method, since 2006"
+     ]
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "Who you’ll",
+      "work with"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Before you come"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the studio"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "head": [],
+     "line": "Full right now. Join the list"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "dock": [
+  "prices",
+  "directions",
+  "quote"
+ ],
+ "do": [
+  "quote",
+  "prices",
+  "new-client-form",
+  "reviews",
+  "gift-cards",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Join the waiting list",
+   "short": "Join list"
+  },
+  "prices": {
+   "label": "Prices",
+   "short": "Prices"
+  },
+  "new-client-form": {
+   "label": "New client form",
+   "icon": "file-text",
+   "soon": "New clients fill it in on their phone before they come."
+  },
+  "gift-cards": {
+   "label": "Gift cards",
+   "icon": "gift",
+   "soon": "Sessions as a present, bought on a phone."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "For new clients",
+   "items": [
+    {
+     "name": "Intro package",
+     "note": "3 private sessions, one time only",
+     "price": "$250"
+    }
+   ]
+  },
+  {
+   "name": "Private sessions",
+   "note": "55 minutes, one on one",
+   "cols": [
+    "Li",
+    "Lily"
+   ],
+   "items": [
+    {
+     "name": "1 session",
+     "price": [
+      "$115",
+      "$95"
+     ]
+    },
+    {
+     "name": "5 sessions",
+     "price": [
+      "$550",
+      "$450"
+     ]
+    },
+    {
+     "name": "10 sessions",
+     "price": [
+      "$1,050",
+      "$850"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Duets",
+   "note": "55 minutes, two people. Price for each person",
+   "cols": [
+    "Li",
+    "Lily"
+   ],
+   "items": [
+    {
+     "name": "1 duet",
+     "price": [
+      "$75",
+      "$65"
+     ]
+    },
+    {
+     "name": "5 duets",
+     "price": [
+      "$350",
+      "$300"
+     ]
+    },
+    {
+     "name": "10 duets",
+     "price": [
+      "$650",
+      "$550"
+     ]
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "reformer",
+   "alt": "A client seen from behind on a Pilates reformer by the studio windows",
+   "focus": "45% 50%"
+  }
+ ],
+ "about": {
+  "text": [
+   "Mind In Motion opened in 2006 to teach Joseph Pilates’ original method. It’s about moving well in everything else you do.",
+   "The teachers are classically trained, and every session is planned around you."
+  ]
+ },
+ "people": [
+  {
+   "name": "Li Ma-Scholz",
+   "job": "Founder, principal instructor",
+   "say": "Certified in Romana’s Pilates in 2002. She started dancing at five."
+  },
+  {
+   "name": "Lily Chang",
+   "job": "Instructor",
+   "say": "Trained with Li for two years, and at Real Pilates in New York."
+  }
+ ],
+ "faq": [
+  [
+   "Do you have open spots?",
+   "Not right now. We’re happy to put you on the waiting list."
+  ],
+  [
+   "Where do I park?",
+   "There are 3 spots at the studio, and free street parking on Union St, Main St and Mystic Ave."
+  ],
+  [
+   "Can I come by bus?",
+   "Yes. The 94, 95, 96, 101 and 134 stop nearby."
+  ],
+  [
+   "What if I can’t make it?",
+   "Tell us at least 24 hours ahead, or you pay for the session."
+  ],
+  [
+   "How long is a package good for?",
+   "12 months."
+  ]
+ ],
+ "quote": {
+  "type": "ask",
+  "message": 0,
+  "label": "Write my email",
+  "words": "Please put me on the waiting list.",
+  "ask": [
+   "Private, or a duet?",
+   "Have you done Pilates before?",
+   "Which days and times would suit you?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "What it costs"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "head": [],
+      "line": "Full right now. Join the list"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Waiting list",
+   "head": [
+    "Join the",
+    "waiting list"
+   ],
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "The original",
+    "method, since 2006"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Who you’ll",
+       "work with"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the studio"
+   ],
+   "parts": [
+    "hours",
+    [
+     "faq",
+     {
+      "head": [
+       "Before you come"
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Join the list: They pick private or a duet.",
+   "New clients: 3 private sessions for $250.",
+   "Since 2006: The original method."
+  ],
+  "src": "The photo, the prices and the hours came from your own website."
+ }
+}

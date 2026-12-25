@@ -1,0 +1,231 @@
+{
+ "kind": "gym",
+ "style": "bold",
+ "wants": {
+  "book": 0,
+  "quote": 1,
+  "gallery": 0,
+  "moving": 0
+ },
+ "name": "DJ’s Martial Arts Center",
+ "at": "50 Willow St",
+ "town": "Malden",
+ "state": "MA",
+ "zip": "02148",
+ "what": "Martial arts school",
+ "phone": "(857) 266-2787",
+ "social": {
+  "facebook": "https://www.facebook.com/people/DJs-Martial-Arts-Center/100076076651938/"
+ },
+ "hoursNote": "Classes are Monday to Thursday, in the evening",
+ "colors": {
+  "main": "#d80f16",
+  "second": "#0f3f96"
+ },
+ "logo": {
+  "file": "logo",
+  "big": 1,
+  "plate": 0
+ },
+ "home": {
+  "say": "Kung fu, tai chi and kickboxing on Willow Street in Malden, for kids, teens and adults.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we teach"
+     ],
+     "max": 0
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The mats, the dragon on the wall, a class.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Kids, teens",
+      "and adults"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the school"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "head": [],
+     "line": "Want to try it?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "dock": [
+  "services",
+  "directions",
+  "call"
+ ],
+ "do": [
+  "services",
+  "class-times",
+  "quote",
+  "meet-the-teachers",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Ask about a class",
+   "short": "Ask"
+  },
+  "services": {
+   "label": "What we teach",
+   "short": "Classes"
+  },
+  "class-times": {
+   "label": "Class times",
+   "icon": "calendar-days",
+   "soon": "Every class by day and age, easy to read on a phone."
+  },
+  "meet-the-teachers": {
+   "label": "The teachers",
+   "icon": "users",
+   "soon": "A photo and a few words about each teacher."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Traditional kung fu"
+    },
+    {
+     "name": "Modern wushu"
+    },
+    {
+     "name": "Tai chi"
+    },
+    {
+     "name": "Shuai jiao",
+     "note": "Chinese wrestling"
+    },
+    {
+     "name": "Kickboxing"
+    },
+    {
+     "name": "MMA"
+    },
+    {
+     "name": "Self-defense"
+    },
+    {
+     "name": "Weapons"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "DJ’s Martial Arts Center is at 50 Willow St in Malden. There are programs for kids, for teens and for adults.",
+   "Call and tell us who it’s for and what they want to learn."
+  ]
+ },
+ "quote": {
+  "type": "ask",
+  "message": 0,
+  "label": "Write my message",
+  "words": "I’d like to ask about a class.",
+  "ask": [
+   "Who is it for, and how old are they?",
+   "What do you want to learn?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Classes",
+   "head": [
+    "What we teach"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "head": [],
+      "line": "Want to try it?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Ask us",
+   "head": [
+    "Ask about",
+    "a class"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Kids, teens",
+    "and adults"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the school"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Eight things to learn: From kung fu to kickboxing.",
+   "Any age: Kids, teens and adults.",
+   "Evenings: Monday to Thursday."
+  ],
+  "src": "The logo came from your Facebook page."
+ }
+}
