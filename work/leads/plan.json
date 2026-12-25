@@ -37,7 +37,7 @@
    "max": 1000,
    "per_day": 20,
    "start": "2027-01-05",
-   "note": "Monday, January 18 is a holiday, so it's skipped. Most of the last two days are places with only old signs of life, so some may be gone."
+   "note": "Monday, January 18 is a holiday, so it's skipped. No ✓ means no fresh proof they're open. After January 19 that's most of the names, so a few may be gone."
   }
  ],
  "next": "These were looked up once, so check their website on your phone before you dial.",
@@ -62,7 +62,10 @@
   "Lnn-1118": "Two phone numbers, 346-7049 on Checkbook and 599-3868 on a directory page. Neither is proven.",
   "Lnn-1669": "Two phone numbers: Birdeye has (617) 512-8964, Yellow Pages has (781) 592-3339. A search on December 24 proved neither.",
   "Sal-375": "Two phone numbers: Birdeye has (508) 405-5385, Yellow Pages has (978) 744-1010. A search on December 24 proved neither.",
-  "Lnn-1936": "Only one listing has (781) 844-1069. William Trahant Roofing in Lynn has other numbers, and we can’t tell if it’s the same company."
+  "Lnn-1936": "Only one listing has (781) 844-1069. William Trahant Roofing in Lynn has other numbers, and we can’t tell if it’s the same company.",
+  "Mal-1378": "A company with the same full name has a good website, jcplumbingandheatinginc.com, but in Saugus with another phone. Our number, (781) 480-3267, isn’t on it, and may belong to another plumber.",
+  "Dan-898": "Two shops share 118 Holten St. Yellow Pages gives (978) 777-4083 to Al’s, the BBB gives it to Webb’s Auto Electric and gives Al’s (978) 777-9217. Not settled which one is right.",
+  "Rea-473": "No proof the office on Haven St is still going. FindLaw lists a William F Crowley at another firm in North Reading, Favaloro & Associates."
  },
  "late": {
   "Med-2092": "Newest review is from 2012, the web address is gone.",

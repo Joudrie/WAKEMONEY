@@ -15,7 +15,7 @@ Read `chats/0-rules.md` and `chats/orders.md` first. They win over this file. Ne
 ```
 git fetch origin && git status          # your own branch, started from the one README.md names
 node tools/site.mjs open                # puts the working files in private/
-S=.claude/skills/add-town; mkdir -p ~/leads/in ~/leads/out ~/towns; cp $S/{lookup,first,check,direct,again,one,proof}.md $S/open.{js,sh} ~/leads/
+S=.claude/skills/add-town; mkdir -p ~/leads/in ~/leads/out ~/towns; cp $S/{lookup,first,check,direct,again,one,proof,hunt}.md $S/open.{js,sh} ~/leads/
 ```
 Look in `work/leads/towns.json`, `work/towns/` and `private/towns.json`. If the town is already in, this is a refresh: skip to step 4.
 
@@ -96,6 +96,8 @@ Days that are already set stay put. When a name drops out, `plan.py` puts the be
 Two more lists live in `work/leads/`. `no-mail.json` holds businesses whose only email looked personal: `apply.mjs` empties it and keeps the phone. Make it with `mail.py`. `no-address.json` holds places whose street address we don't print.
 
 Read the first day out loud. If a line sounds like a computer wrote it, fix it in `fixes.json` and run `plan.py` again. Once a plan is in use, don't shuffle it under Sean: put the called IDs in `done` and set `start` to the next free day.
+
+**Hunt for the websites both looks missed.** Do this before the first call, on every name we say has no working website. Two looks still missed 11 of about 300, and neither step below finds all of them alone. Run `python3 -I $S/probe.py --wide ~/leads/wide2.json` in the background, about 40 minutes, no searches. Then pile those names, 15 to 20 each, with their phone, what we say to them, the address we have and the pages already seen. Agents: "Read /root/leads/hunt.md and do what it says. Your pile is hu1. Today is [date]." One search a name. Open every hit yourself before you take a name off. Good website: `site` is `fine` in `fixes.json`. Wrong or doubtful phone: `hold`.
 
 Run `verify.js` again the day before the first call. Websites change. It takes about 5 minutes. A site that shows it a robot check needs a look on a real phone.
 
