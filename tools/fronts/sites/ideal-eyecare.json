@@ -19,7 +19,7 @@
  "logo": { "big": 1, "file": "logo", "plate": 0 },
  "piece": {
   "use": "eyes",
-  "on": 0,
+  "on": 1,
   "hint": "",
   "what": "Two eyes behind round glasses that look at your finger",
   "opt": { "glasses": "#280f0b", "lid": "#e2b08c", "brow": "#3a1d14", "lash": 0.35, "kind": 1, "iris": ["#8fd0ee", "#3f8fc4", "#1d4f86", "#0c2140"] }
@@ -29,12 +29,19 @@
   "parts": [
    "do",
    ["list", { "head": ["What we do"] }],
-   ["photos", { "head": ["Glasses for what you do"] }],
-   ["about", { "head": ["Your eye doctor"], "more": "" }],
+   [
+    "about",
+    {
+     "head": ["Your eye doctor"],
+     "text": ["Dr. John McHale is an optometrist with over 30 years of patient care. Dr. McHale takes the time to explain what an exam shows.", "Fishing, golf, shooting, swimming or skiing? There are glasses made for that, and Dr. McHale can help you pick."],
+     "more": ""
+    }
+   ],
    ["hours", { "head": ["When we’re open"] }],
    ["faq", { "head": ["Good to know"] }],
    ["note", { "line": "Time for an eye exam?" }]
-  ]
+  ],
+  "photo": "frames"
  },
  "first": "book",
  "second": "call",
@@ -48,38 +55,38 @@
   "insurance": { "label": "Insurance", "icon": "shield-check", "soon": "You take VSP. People will check their plan here before they call." }
  },
  "list": [
-  { "name": "Eye exams", "items": [
-   { "name": "Full eye exam", "note": "With checks for glaucoma, cataracts and macular degeneration" },
-   { "name": "Diabetic eye exam" },
-   { "name": "Dry, red or itchy eyes" },
-   { "name": "Tired eyes from a screen" },
-   { "name": "Forms for the RMV, school or the military" }
-  ] },
-  { "name": "Glasses and contacts", "items": [
-   { "name": "Frames for grown-ups and kids" },
-   { "name": "Contact lens fitting", "note": "All types" },
-   { "name": "Sports and safety glasses" },
-   { "name": "Glasses that just aren’t right", "note": "Bring them in" }
-  ] },
-  { "name": "More help", "items": [
-   { "name": "Low vision exam" },
-   { "name": "Laser surgery advice", "note": "And the visits afterward" }
-  ] }
+  {
+   "name": "Eye exams",
+   "items": [
+    { "name": "Full eye exam", "note": "With checks for glaucoma, cataracts and macular degeneration" },
+    { "name": "Diabetic eye exam" },
+    { "name": "Dry, red or itchy eyes" },
+    { "name": "Tired eyes from a screen" },
+    { "name": "Forms for the RMV, school or the military" }
+   ]
+  },
+  {
+   "name": "Glasses and contacts",
+   "items": [
+    { "name": "Frames for grown-ups and kids" },
+    { "name": "Contact lens fitting", "note": "All types" },
+    { "name": "Sports and safety glasses" },
+    { "name": "Glasses that just aren’t right", "note": "Bring them in" }
+   ]
+  },
+  {
+   "name": "More help",
+   "items": [{ "name": "Low vision exam" }, { "name": "Laser surgery advice", "note": "And the visits afterward" }]
+  }
  ],
  "photos": [
-  { "file": "river", "alt": "A person fly fishing in a river" , "say": "Polarized lenses for fishing" },
+  { "file": "river", "alt": "A person fly fishing in a river", "say": "Polarized lenses for fishing" },
   { "file": "frames", "alt": "Glasses and sunglasses on the frame wall", "say": "No appointment needed to look at frames" }
  ],
- "book": {
-  "lead": 1,
-  "ask": "What do you need?",
-  "what": ["Eye exam", "Contact lens fitting", "New glasses", "Something else"]
- },
+ "book": { "lead": 1, "ask": "What do you need?", "what": ["Eye exam", "Contact lens fitting", "New glasses", "Something else"] },
  "about": {
-  "text": [
-   "Dr. John McHale is an optometrist with over 30 years of patient care. Dr. McHale takes the time to explain what an exam shows.",
-   "Fishing, golf, shooting, swimming or skiing? There are glasses made for that, and Dr. McHale can help you pick."
-  ]
+  "text": ["Dr. John McHale is an optometrist with over 30 years of patient care. Dr. McHale takes the time to explain what an exam shows.", "Fishing, golf, shooting, swimming or skiing? There are glasses made for that, and Dr. McHale can help you pick."],
+  "photo": "river"
  },
  "faq": [
   ["Can I just come look at frames?", "Yes, you don’t need an appointment for that."],
@@ -87,18 +94,16 @@
   ["Is it easy to get in with a wheelchair?", "Yes. There’s a ramp, an elevator, reserved parking and an exam room with space for a wheelchair."]
  ],
  "pages": [
-  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["faq", { "head": ["Good to know"] }], ["note", { "line": "Time for an eye exam?" }]] },
-  { "id": "about", "nav": "Doctor", "head": ["Your eye doctor"], "parts": [["about", {}], ["photos", { "head": ["Glasses for what you do"] }], ["note", { "line": "Time for an eye exam?" }]] },
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we do"],
+   "parts": [["list", {}], ["faq", { "head": ["Good to know"] }], ["note", { "line": "Time for an eye exam?" }]]
+  },
   { "id": "book", "nav": "Eye exam", "head": ["Ask for an eye exam"], "parts": [["book", {}], ["hours", { "head": ["When we’re open"] }]] },
   { "id": "contact", "nav": "Contact", "head": ["Find us"], "parts": [["hours", {}]] }
  ],
- "ask": [
-  "Is it Suite 201 or 202?",
-  "Your site and other listings show different hours. Are yours right?",
-  "Besides VSP, which insurance do you take?",
-  "The bio on your site jokes about your Dorchester accent. Want that on the new page too?",
-  "The form on your site asks for the last 4 digits of a Social Security number. Can that go?"
- ],
+ "ask": ["Is it Suite 201 or 202?", "Your site and other listings show different hours. Are yours right?", "Besides VSP, which insurance do you take?", "The bio on your site jokes about your Dorchester accent. Want that on the new page too?", "The form on your site asks for the last 4 digits of a Social Security number. Can that go?"],
  "ok": { "30": "over 30 years of patient care, their own site" },
  "notes": { "src": "" }
 }

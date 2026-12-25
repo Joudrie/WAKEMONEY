@@ -1,2 +1,2 @@
-/* the round one stays off the Lamacchia Realty sign in the photo */
-@media(max-width:899px){[data-style=clean] .hero .piece.piece.piece.small{inset:84px 12px auto auto;--d:112px}}
+/* the round one stays off the Lamacchia Realty sign in the photo. The list isn’t shown twice on a phone */
+@media(max-width:899px){[data-style=clean] .hero .piece.piece.piece.small{inset:84px 12px auto auto;--d:112px}.home .tool .quick{display:none}}

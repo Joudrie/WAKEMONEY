@@ -1,7 +1,7 @@
 {
  "kind": "plumber",
  "type": "heating",
- "style": "bold",
+ "style": "warm",
  "what": "Plumbing and heating",
  "wants": {
   "quote": 1,
@@ -12,7 +12,7 @@
  "town": "Melrose",
  "state": "MA",
  "zip": "02176",
- "area": ["Melrose"],
+ "area": ["Melrose", "Wakefield", "Stoneham", "Winchester", "Saugus", "Reading", "Medford", "Malden", "Lynnfield"],
  "phone": "(781) 665-3919",
  "colors": {
   "main": "#a30d12",
@@ -24,11 +24,12 @@
   "hint": "Turn it up",
   "bg": ["#9fd3e6", "#f3b7a6", "#9fd3e6", "#f3b7a6"],
   "ink": "#241a1b",
-  "opt": { "cooling": 0 }
+  "opt": { "cooling": 0, "old": 1 }
  },
  "home": {
   "head": ["No heat?", "Call us."],
-  "say": "Plumbing and heating in Melrose, family owned since 1984. From 100 year old steam to new radiant floors.",
+  "say": "Boilers, water heaters, drains and frozen pipes. Family owned since 1984, with emergency service day and night.",
+  "google": "Plumbing and heating in Melrose, family owned since 1984. Emergency service day and night.",
   "parts": [
    "do",
    ["list", { "head": ["What we fix"] }],
@@ -37,8 +38,12 @@
     { "name": "Faces you know", "say": "The average person here has stayed well over 10 years. Half of us have over 25." },
     { "name": "Day or night", "say": "Emergency service 24 hours a day, 7 days a week." }
    ] }],
-   ["about", { "head": ["Who shows up", "at your door"] }],
-   ["faq", { "head": ["Good to know"] }],
+   ["about", { "head": ["In Melrose", "since 1984"] }],
+   ["faq", { "head": ["Good to know"], "items": [
+    ["Which towns do you go to?", "Melrose, Wakefield, Stoneham, Winchester, Saugus, Reading, Medford, Malden and Lynnfield."],
+    ["Can you help with rebates?", "Yes. We help people get gas company rebates on high-efficiency systems."],
+    ["Do you take cards?", "Yes, Visa and MasterCard."]
+   ] }],
    ["note", { "line": "Can’t wait? Call" }]
   ]
  },
@@ -104,8 +109,8 @@
  "pages": [
   { "id": "services", "nav": "Services", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Can’t wait? Call" }]] },
   { "id": "quote", "nav": "Ask us", "head": ["What’s going on?"], "say": "Say what’s wrong and we’ll take it from there.", "parts": [["quote", {}]] },
-  { "id": "about", "nav": "About", "head": ["Who shows up", "at your door"], "parts": [["about", {}]] },
-  { "id": "contact", "nav": "Contact", "head": ["Call us"], "parts": [["find", {}], ["faq", { "head": ["Good to know"] }]] }
+  { "id": "about", "nav": "About", "head": ["In Melrose", "since 1984"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Call us"], "parts": [["find", {}], ["area", { "head": ["Where we work"] }], ["faq", { "head": ["Good to know"] }]] }
  ],
  "quote": { "ask": ["Heat, hot water, or a leak?", "Steam, hot water or warm air?", "What town are you in?"] }
 }

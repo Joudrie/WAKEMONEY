@@ -1,6 +1,6 @@
 {
  "kind": "builder",
- "style": "clean",
+ "style": "bold",
  "wants": {
   "quote": 1,
   "moving": 1
@@ -11,19 +11,21 @@
  "zip": "01880",
  "phone": "(508) 989-8486",
  "colors": {
-  "main": "#1a6cbf",
-  "second": "#1d2a5e"
+  "main": "#1158a8",
+  "second": "#cfe4fa"
  },
  "what": "Home remodeling",
+ "logo": { "big": 1, "file": "logo", "light": 1 },
  "piece": {
   "use": "house",
   "hint": "Spin it",
   "opt": { "built": 1 }
  },
+ "social": { "facebook": "https://www.facebook.com/WeBuildAmazingThings/" },
  "home": {
   "say": "Kitchens, baths, basements, decks and additions.",
   "google": "Home remodeling in Wakefield. Kitchens, baths, basements, decks and additions.",
-  "parts": ["do", ["list", { "head": ["What we do"], "index": 0 }], ["about", { "head": ["Endless possibilities"], "more": "" }], ["note", { "line": "Which room is first?" }]]
+  "parts": ["do", ["list", { "head": ["What we do"], "index": 0 }], ["about", { "head": ["Endless", "possibilities"], "photo": "", "more": "" }], ["note", { "line": "Which room is first?" }]]
  },
  "first": "quote",
  "second": "call",

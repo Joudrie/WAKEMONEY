@@ -1,2 +1,4 @@
-/* on a phone the glasses stay above the card with the hours */
-@media(max-width:899px){.home .hero .piece:not(.small) .spin{bottom:34px}}
+/* on a day by appointment it says so once, not twice */
+.h-open .hrs [data-days*=wed],.h-open .hrs [data-days*=fri]{display:none!important}
+/* computer: the eyes sit at the top, so they are on the first screen */
+@media(min-width:900px){[data-style=clean] .hero .piece.piece.piece.small{inset:24px 24px auto auto}}

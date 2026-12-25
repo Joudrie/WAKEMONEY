@@ -2,7 +2,7 @@
  "kind": "shop",
  "type": "fixit",
  "style": "warm",
- "wants": { "quote": 1, "moving": 1 },
+ "wants": { "quote": 1, "moving": 1},
  "name": "Main Street Shoe Repair",
  "what": "Shoe, boot and bag repair",
  "at": "399 Main St",
@@ -10,22 +10,17 @@
  "state": "MA",
  "zip": "01880",
  "phone": "(781) 246-1499",
- "hours": {
-  "wed": ["10:00-17:00"],
-  "thu": ["10:00-17:00"],
-  "fri": ["10:00-17:00"],
-  "sat": ["9:30-14:30"]
- },
+ "hours": { "wed": ["10:00-17:00"], "thu": ["10:00-17:00"], "fri": ["10:00-17:00"], "sat": ["9:30-14:30"]},
  "colors": { "main": "#0b3a22", "second": "#ffb072" },
  "piece": { "use": "cobbler", "hint": "Wind it up" },
  "home": {
   "say": "New heels, new soles, zippers and stretching, on Main Street in Wakefield.",
   "parts": [
    "do",
-   ["list", { "head": ["What we fix"], "max": 0 }],
-   ["about", { "head": ["About the shop"] }],
-   ["hours", { "head": ["Come by"] }],
-   ["note", { "line": "Don’t throw it out yet" }]
+   ["list", {"head": ["What we fix"], "max": 0}],
+   ["about", {"head": ["About the shop"]}],
+   ["hours", {"head": ["Come by"]}],
+   ["note", {"line": "Don’t throw it out yet"}]
   ]
  },
  "first": "quote",
@@ -54,15 +49,15 @@
  ],
  "about": {
   "text": [
-   "A shoe repair shop at 399 Main St in Wakefield, open Wednesday to Saturday.",
+   "A shoe repair shop at 399 Main St in Wakefield. Look for the little cobbler in the window.",
    "We put on new heels and soles, fix zippers and stretch tight shoes. Handbags, belts and other leather goods get fixed here too."
   ]
  },
  "pages": [
-  { "id": "services", "nav": "Repairs", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Don’t throw it out yet" }]] },
-  { "id": "quote", "nav": "Quote", "head": ["What’s broken?"], "parts": [["quote", {}]] },
-  { "id": "about", "nav": "About", "head": ["About the shop"], "parts": [["about", {}]] },
-  { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]] }
+  { "id": "services", "nav": "Repairs", "head": ["What we fix"], "parts": [["list", {}], ["note", { "line": "Don’t throw it out yet" }]]},
+  { "id": "quote", "nav": "Quote", "head": ["What’s broken?"], "parts": [["quote", {}]]},
+  { "id": "about", "nav": "About", "head": ["About the shop"], "parts": [["about", {}]]},
+  { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]]}
  ],
  "notes": {
   "beats": [

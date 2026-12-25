@@ -1,0 +1,6 @@
+/* their banner stands in the middle of the frame. The name .plate already has room around it in this style */
+[data-style=classic] .hero .lh-box.plate{padding:0;display:block}
+/* phone: the address fits on one line */
+@media(max-width:899px){.p-hours address b{font-size:1.72rem}}
+/* the smallest phones: the suite number stays with the word */
+@media(max-width:359px){.hero .line{font-size:.92rem;letter-spacing:-.01em}.p-hours address b{font-size:1.45rem}}

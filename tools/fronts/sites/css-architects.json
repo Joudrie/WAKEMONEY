@@ -6,26 +6,19 @@
  "name": "CSS Architects",
  "full": "CSS Architects Inc.",
  "what": "Architects",
- "at": "107 Audubon Rd",
+ "at": "107 Audubon Rd, Suite 300",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
- "spot": "Building 2, Suite 300",
+ "spot": "Building 2",
  "phone": "(781) 245-8400",
- "hours": {
-  "mon": ["9:00-17:00"],
-  "tue": ["9:00-17:00"],
-  "wed": ["9:00-17:00"],
-  "thu": ["9:00-17:00"],
-  "fri": ["9:00-17:00"],
-  "sat": [],
-  "sun": []
- },
+ "hours": { "mon": ["9:00-17:00"], "tue": ["9:00-17:00"], "wed": ["9:00-17:00"], "thu": ["9:00-17:00"], "fri": ["9:00-17:00"], "sat": [], "sun": [] },
  "colors": { "main": "#10254f", "second": "#ffc928" },
- "logo": { "file": "logo", "plate": 0 },
+ "logo": { "big": 1, "file": "sign", "plate": 1 },
  "piece": { "use": "blocks", "hint": "Spin them" },
+ "social": { "instagram": "https://www.instagram.com/css_architects_inc/" },
  "home": {
-  "say": "Architecture, planning and interior design from Wakefield, since 1980.",
+  "say": "We design public buildings, housing and family homes. In Wakefield since 1980.",
   "photo": "dpw",
   "head": ["From town halls", "to family homes"],
   "parts": [
@@ -74,24 +67,17 @@
   { "file": "dps", "alt": "The Newburyport DPS entrance, blue siding with white lettering", "say": "Public Services, Newburyport" }
  ],
  "about": {
-  "text": [
-   "We design public works buildings, housing, offices and homes. Some are brand new, and some are a lot older than we are. We’re certified as a Women’s Business Enterprise.",
-   "Not sure the site or the budget will work? We do feasibility studies, so you find out before anyone starts drawing."
-  ],
+  "text": ["We design public works buildings, housing, offices and homes. Some are brand new, and some are a lot older than we are. We’re certified as a Women’s Business Enterprise.", "Not sure the site or the budget will work? We do feasibility studies, so you find out before anyone starts drawing."],
   "photo": "river"
  },
  "pages": [
   { "id": "photos", "nav": "Projects", "head": ["Our work"], "parts": [["photos", {}], ["note", { "line": "Got a project?" }]] },
   { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Got a project?" }]], "photo": "capen" },
   { "id": "about", "nav": "About", "head": ["Since 1980"], "parts": [["about", {}]], "photo": "hall" },
-  { "id": "contact", "nav": "Contact", "head": ["The office"], "parts": [["hours", { "photo": "dps" }]], "photo": "dpw" }
+  { "id": "contact", "nav": "Contact", "head": ["Hours and", "address"], "parts": [["hours", {  }]], "photo": "hall" }
  ],
  "notes": {
-  "beats": [
-   "From scratch: Town garages, housing, offices and homes, drawn from the ground up.",
-   "Good as new: Renovation for towns, schools, housing and the National Guard.",
-   "Still ticking: Historic preservation, so the old ones outlast us all."
-  ],
+  "beats": ["From scratch: Town garages, housing, offices and homes, drawn from the ground up.", "Good as new: Renovation for towns, schools, housing and the National Guard.", "Still ticking: Historic preservation, so the old ones outlast us all."],
   "src": "The logo is redrawn from your own, and the project pictures and services came from your website, just to show you how it could look."
  }
 }

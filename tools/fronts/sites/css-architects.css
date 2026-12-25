@@ -1,2 +1,7 @@
 /* the smallest phones: "Newburyport" under a narrow photo pushed the page 13px too wide */
 @media(max-width:359px){.p-photos .shot{min-width:0}.p-photos figcaption{padding-inline:3px}}
+/* and "Suite 300" stays in one piece there */
+@media(max-width:359px){.t-find b{font-size:1.1rem}.v-find address{font-size:1.45rem}}
+/* the logo in the bar of the other pages: bigger, without its white edge and the smallest line, so it reads */
+.page .l-top .logo{clip-path:inset(8% 4% 25% 4%);transform:translateY(6px) scale(1.55);transform-origin:0 50%;mix-blend-mode:multiply}
+@media(min-width:900px){.page .l-top{margin-right:72px}}

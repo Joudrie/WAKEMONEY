@@ -6,11 +6,11 @@
   "moving": 1
  },
  "name": "Mitrano Hair Salon",
- "at": "56 General Way",
+ "at": "56 General Way, Studio 4",
  "town": "Reading",
  "state": "MA",
  "zip": "01867",
- "spot": "Studio 4, inside Sola Salons",
+ "spot": "Inside Sola Salons",
  "phone": "(781) 213-9906",
  "colors": {
   "main": "#0d2a94",
@@ -20,11 +20,18 @@
   "use": "shears",
   "hint": "Tap to snip"
  },
+ "social": { "facebook": "https://www.facebook.com/MitranoHairSalon/" },
  "home": {
   "say": "Cuts, color and keratin for the whole family, on General Way in Reading.",
   "parts": ["do", ["list", { "head": ["What we do"] }], "about", "hours", ["note", { "line": "Take a seat" }]]
  },
  "book": { "what": ["Haircut", "Color", "Keratin", "Something else"] },
+ "pages": [
+  {"id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", {"line": "Take a seat"}]]},
+  {"id": "about", "nav": "About", "head": ["About the salon"], "parts": [["about", {"head": []}]]},
+  {"id": "book", "nav": "Book", "head": ["Pick a time"], "parts": [["book", {}], ["hours", {"head": ["Come see us"]}]]},
+  {"id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]]}
+ ],
  "first": "book",
  "second": "call",
  "do": ["show-us", "photos", "prices", "gift-cards", "reviews", "directions"],

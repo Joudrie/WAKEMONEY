@@ -109,3 +109,11 @@ fs.appendFileSync(process.argv[2] + '/fixes.css', `@media(max-width:389px){.orde
 @media(max-width:899px){[data-style=bold] .o-bar.o-bar.o-bar{width:auto;margin:0;font-size:1.25rem;padding:0 16px;min-height:60px;white-space:nowrap}}
 @media(min-width:900px){[data-style=classic] h1.lh .lh-box.tall{--mh:min(240px,30vh)}}
 `);
+// clean: "By appointment today" is said once
+also('styles/clean/style.mjs', "h.week().filter(d => d.say != 'Closed').map", "h.week().filter(d => d.say != 'Closed' && !/appoint/i.test(d.say)).map");
+// bold and clean: the still picture stands exactly where the 3D will, so nothing jumps and it's right when there is no 3D. bold: the little button stays off the piece, a logo as the headline is big on a computer. clean: the card with the address stays off a big piece. photo: a notice on top doesn't push the first screen under the fold
+fs.appendFileSync(process.argv[2] + '/fixes.css', `.hero .still.still.still.still{width:calc(var(--iw)*var(--px));height:auto}
+[data-style=bold] .hero .hint{top:6px;right:8px;bottom:auto}
+@media(min-width:900px){[data-style=bold] h1.lh .lh-box.lh-box{--mh:min(250px,29vh)}.notice:not([hidden])~main .wall.wall{height:clamp(620px,calc(100svh - 142px),940px)}}
+@media(max-width:899px){[data-style=clean] .home .hero .h-pic .piece:not(.small),[data-style=clean].home .hero .h-pic .piece:not(.small){height:calc(100% - 26px)}}
+`);

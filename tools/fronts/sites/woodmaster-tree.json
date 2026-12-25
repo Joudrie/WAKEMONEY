@@ -2,28 +2,17 @@
  "kind": "yard",
  "type": "tree",
  "style": "bold",
- "wants": {
-  "quote": 1,
-  "moving": 1
- },
+ "wants": { "quote": 1, "moving": 1 },
  "name": "Woodmaster Tree Service",
  "at": "64 North Ave",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
  "phone": "(781) 246-8733",
- "colors": {
-  "main": "#17100a",
-  "second": "#ff8f1f"
- },
- "logo": { "big": 1,
-  "file": "logo",
-  "plate": 1
- },
- "piece": {
-  "use": "tree",
-  "hint": "Shake it"
- },
+ "colors": { "main": "#17100a", "second": "#ff8f1f" },
+ "logo": { "big": 1, "file": "logo", "plate": 1 },
+ "piece": { "use": "tree", "hint": "Shake it" },
+ "social": { "facebook": "https://www.facebook.com/p/Woodmaster-Tree-Service-100092437124890/", "instagram": "https://www.instagram.com/woodmastertreeservice/" },
  "home": {
   "say": "Trees trimmed, taken down and cleaned up. We clear whole lots too.",
   "google": "Trees trimmed, taken down and cleaned up in Wakefield.",
@@ -32,7 +21,14 @@
    "do",
    ["list", { "head": ["What we do"], "index": 0 }],
    ["photos", { "head": ["On the job"], "only": ["tree", "branch"] }],
-   ["about", { "head": ["Not sure", "what it needs?"], "more": "" }],
+   [
+    "about",
+    {
+     "head": ["Not sure", "what it needs?"],
+     "text": ["Send a photo or give us a call. We prune trees, take them down, grind the stump and clear whole lots."],
+     "more": ""
+    }
+   ],
    ["note", { "line": "Tree down?", "act": "call" }]
   ]
  },
@@ -69,22 +65,16 @@
   "ask": ["How tall is it, and is it near a house or wires?", "What town is it in?", "What do you need done?"]
  },
  "about": {
-  "text": ["A tree service on North Ave in Wakefield. We prune trees, take them down, grind the stump and clear whole lots.", "Not sure what your tree needs? Send a photo or give us a call."],
-  "photo": "card"
+  "text": ["A tree service on North Ave in Wakefield. We prune trees, take them down, grind the stump and clear whole lots.", "Not sure what your tree needs? Send a photo or give us a call."]
  },
  "pages": [
   { "id": "photos", "nav": "Photos", "head": ["On the job"], "parts": [["photos", { "head": [] }], ["note", { "line": "Tree down?", "act": "call" }]] },
-  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {  }], ["note", { "line": "Tree down?", "act": "call" }]] },
-  { "id": "quote", "nav": "Quote", "head": ["Tell us about the tree"], "say": "How tall it is and what it’s next to.", "parts": [["quote", {  }]] },
-  { "id": "about", "nav": "About", "head": ["A tree service on North Ave"], "parts": [["about", {  }], ["note", { "line": "Tree down?", "act": "call" }]] },
-  { "id": "contact", "nav": "Contact", "head": ["Where we are"], "parts": [["hours", {  }], ["area", { "head": ["Where we work"] }]] }
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Tree down?", "act": "call" }]] },
+  { "id": "quote", "nav": "Quote", "head": ["Tell us about the tree"], "say": "How tall it is and what it’s next to.", "parts": [["quote", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Where we are"], "parts": [["hours", {}], ["area", { "head": ["Where we work"] }]] }
  ],
  "notes": {
-  "beats": [
-   "Trimmed: The dead wood and the wild branches come off. The tree stays.",
-   "Taken down: Big ones come out piece by piece, by crane when the spot is tight.",
-   "Stump gone: Ground down flat and raked up."
-  ],
+  "beats": ["Trimmed: The dead wood and the wild branches come off. The tree stays.", "Taken down: Big ones come out piece by piece, by crane when the spot is tight.", "Stump gone: Ground down flat and raked up."],
   "src": "The logo is redrawn from your crew shirts and the photos came from your Google page, just to show you how it could look."
  }
 }

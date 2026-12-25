@@ -1,0 +1,2 @@
+/* phone, after hours: "Opens tomorrow at 9:30 am" fits on one line */
+@media(max-width:899px){.h-open .now{letter-spacing:-.03em;gap:.4em}.h-now .ring{padding:0 13px}}

@@ -5,11 +5,10 @@
  "wants": { "quote": 1, "moving": 1 },
  "name": "Joseph Pinto Insurance",
  "full": "Joseph Pinto Insurance Agency",
- "at": "7 Lincoln St",
+ "at": "7 Lincoln St, Suite 204",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
- "spot": "Suite 204",
  "phone": "(781) 224-0503",
  "colors": { "main": "#1b75bc", "second": "#f3e9d2" },
  "piece": { "use": "umbrella", "hint": "Spin it dry" },
@@ -18,7 +17,6 @@
   "parts": [
    "do",
    ["list", { "head": ["What we cover"], "max": 0 }],
-   ["about", { "head": ["About the office"], "tone": "tint" }],
    ["hours", { "head": ["The office"] }],
    ["note", { "line": "Policy running out soon?", "tone": "plain" }]
   ]
@@ -35,35 +33,27 @@
   "meet-the-team": { "label": "Meet the team", "icon": "users", "soon": "A photo and a few words about each person will go here." }
  },
  "list": [
-  { "name": "", "items": [{ "name": "Car insurance" }, { "name": "Home insurance" }, { "name": "Business insurance" }] },
+  {
+   "name": "",
+   "items": [{ "name": "Car insurance" }, { "name": "Home insurance" }, { "name": "Business insurance" }]
+  },
   {
    "name": "Have this ready for a quote",
    "items": [
-    { "name": "Your current policy", "guess": 1 },
+    { "name": "Your current policy", "note": "So you can compare the two side by side", "guess": 1 },
     { "name": "Your car’s details", "note": "Year, model and the VIN on the dash", "guess": 1 },
     { "name": "Everyone’s license numbers", "note": "For all the drivers in the house", "guess": 1 },
     { "name": "Your home’s details", "note": "The address, and how old the roof is", "guess": 1 }
    ]
   }
  ],
- "about": {
-  "text": [
-   "An insurance agency at 7 Lincoln St, Suite 204, just off Main Street in Wakefield.",
-   "Have your policy handy when you ask for a quote. That way you can compare the two side by side."
-  ]
- },
  "pages": [
   { "id": "services", "nav": "Services", "head": ["What we cover"], "parts": [["list", {}], ["note", { "line": "Policy running out soon?" }]] },
   { "id": "quote", "nav": "Quote", "head": ["Get a quote"], "parts": [["quote", {}]] },
-  { "id": "about", "nav": "About", "head": ["About the office"], "parts": [["about", {}]] },
   { "id": "contact", "nav": "Contact", "head": ["The office"], "parts": [["hours", {}]] }
  ],
  "notes": {
-  "beats": [
-   "Your car: Auto insurance. Ask us for a quote.",
-   "Your home: Home insurance, from the roof down.",
-   "Your business: Run a shop? Ask for a quote on that too."
-  ],
+  "beats": ["Your car: Auto insurance. Ask us for a quote.", "Your home: Home insurance, from the roof down.", "Your business: Run a shop? Ask for a quote on that too."],
   "src": ""
  }
 }

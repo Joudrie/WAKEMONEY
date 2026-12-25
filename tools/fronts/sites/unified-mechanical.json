@@ -31,8 +31,9 @@
   "use": "dial",
   "hint": "Turn it up"
  },
+ "social": { "facebook": "https://www.facebook.com/unifiedmech/" },
  "home": {
-  "say": "The furnace, the air conditioner, the water heater and the pipes. In business since 1996.",
+  "say": "The furnace, the air conditioner, the water heater and the pipes. At 6 Greenwood St. In business since 1996.",
   "parts": [
    "do",
    [
@@ -41,7 +42,7 @@
    ],
    [
     "about",
-    { "head": ["About us"], "max": 1 }
+    { "head": ["One number", "for all of it"], "max": 1 }
    ],
    [
     "note",
@@ -51,10 +52,11 @@
  },
  "first": "quote",
  "second": "call",
- "do": ["book-a-visit", "send-a-photo", "where-we-work", "pay-a-bill", "reviews", "directions"],
+ "do": ["book-a-visit", "no-heat", "send-a-photo", "where-we-work", "pay-a-bill", "reviews"],
  "actions": {
   "quote": { "label": "Get a quote", "short": "Quote" },
   "book-a-visit": { "label": "Book a visit", "icon": "calendar-days", "soon": "People will pick a day and a time here." },
+  "no-heat": { "label": "No heat?", "icon": "flame", "soon": "What to check first, and one tap to call you." },
   "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the furnace or the leak, so you know what to bring." },
   "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." },
   "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
@@ -79,14 +81,14 @@
  },
  "about": {
   "text": [
-   "Unified Mechanical is a heating, cooling and plumbing company at 6 Greenwood St in Wakefield. We started in 1996.",
-   "The furnace, the air conditioner, the water heater and the pipes all go to one number. We’re open Monday to Friday, 9 to 6."
+   "Heating, cooling and plumbing from one company. When something quits, there’s one place to call.",
+   "Unified Mechanical started in 1996. We’re at 6 Greenwood St in Wakefield, open Monday to Friday, 9 to 6."
   ]
  },
  "pages": [
   { "id": "services", "nav": "Services", "head": ["What we fix"], "parts": [["list", {}], ["note", {"line": "No heat? Call", "act": "call"}]] },
   { "id": "quote", "nav": "Quote", "head": ["What’s going on?"], "say": "Say what’s wrong and we’ll call you back.", "parts": [["quote", {}]] },
-  { "id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {}], ["note", {"line": "No heat? Call", "act": "call"}]] },
+  { "id": "about", "nav": "About", "head": ["Since 1996"], "parts": [["about", {}], ["note", {"line": "No heat? Call", "act": "call"}]] },
   { "id": "contact", "nav": "Contact", "head": ["Hours and address"], "parts": [["hours", {}]] }
  ],
  "notes": {

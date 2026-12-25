@@ -12,7 +12,7 @@
  "town": "Woburn",
  "state": "MA",
  "zip": "01801",
- "area": ["Woburn"],
+ "area": ["Homes and businesses"],
  "phone": "(781) 932-3291",
  "email": "info@doughtyandsonsinc.com",
  "colors": {
@@ -21,17 +21,20 @@
  },
  "logo": { "big": 1, "file": "logo", "light": 1 },
  "piece": {
-  "use": "pipes",
-  "what": "Copper pipes with a red valve you can turn",
-  "hint": "Turn it"
+  "use": "gauge",
+  "what": "A round boiler gauge with a red needle that climbs",
+  "hint": "Tap it",
+  "opt": { "dial": ["BOILER", "PSI"], "top": 30, "steps": 6, "zones": ["#7fb2e8", "#1f9d55", "#d3202c"] }
  },
  "home": {
-  "say": "Plumbing, heating, cooling and remodeling in Woburn. A second generation of master plumbers, since 1980.",
+  "say": "Boilers, water heaters, cooling and remodeling. A second generation of master plumbers, since 1980.",
+  "google": "Plumbing, heating, cooling and remodeling in Woburn. A second generation of master plumbers, since 1980.",
+  "photo": "copper",
   "parts": [
    "do",
-   ["photos", { "head": ["Our work"], "only": ["boiler", "copper", "silver", "tank"] }],
+   ["photos", { "head": ["Our work"], "only": ["boiler", "silver", "tank"] }],
    ["list", { "head": ["What we do"] }],
-   ["about", { "head": ["Who shows up at your door"] }],
+   ["about", { "head": ["The second generation"] }],
    ["faq", { "head": ["Good to know"] }],
    ["note", { "line": "Is the old boiler tired?" }]
   ]
@@ -106,7 +109,7 @@
   { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Is the old boiler tired?" }]] },
   { "id": "photos", "nav": "Photos", "head": ["Our work"], "parts": [["photos", {}], ["note", { "line": "Is the old boiler tired?" }]] },
   { "id": "quote", "nav": "Quote", "head": ["What’s going on?"], "say": "Say what you need and send a photo if you can.", "parts": [["quote", {}]] },
-  { "id": "about", "nav": "About", "head": ["Who shows up", "at your door"], "parts": [["about", {}]] },
+  { "id": "about", "nav": "About", "head": ["The second generation"], "parts": [["about", {}]] },
   { "id": "contact", "nav": "Contact", "head": ["Call or write"], "parts": [["find", {}], ["faq", { "head": ["Good to know"] }]] }
  ],
  "quote": { "ask": ["Heat, hot water, plumbing or a remodel?", "Gas or oil?", "What town are you in?"], "photos": 1 }

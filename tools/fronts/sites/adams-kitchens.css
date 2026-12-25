@@ -1,0 +1,2 @@
+/* the note on top counts too, so the first screen on a computer ends with the phone number */
+@media(min-width:900px){.notice:not([hidden])~main .wall.wall{height:clamp(620px,calc(100svh - 142px),940px)}}

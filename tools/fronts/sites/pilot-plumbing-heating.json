@@ -20,7 +20,8 @@
   "hint": "Turn the valve"
  },
  "home": {
-  "say": "Leaks, boilers, furnaces and water heaters in Wakefield.",
+  "say": "Leaks, boilers, furnaces and water heaters. Call and tell us what it’s doing.",
+  "google": "Plumbing and heating in Wakefield. Leaks, boilers, furnaces and water heaters.",
   "parts": [
    "do",
    [
@@ -29,7 +30,7 @@
    ],
    [
     "about",
-    { "head": ["About us"], "max": 1 }
+    { "head": ["Before you call"], "text": ["It helps to know the make of the boiler or furnace, and about how old it is. A photo of the label works too."], "more": "" }
    ],
    [
     "note",

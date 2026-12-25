@@ -1,11 +1,7 @@
 {
  "kind": "pets",
  "style": "clean",
- "wants": {
-  "book": 1,
-  "gallery": 0,
-  "moving": 1
- },
+ "wants": { "book": 1, "gallery": 0, "moving": 1},
  "name": "Lefty’s Place",
  "what": "Dog groomer",
  "at": "85 Albion St",
@@ -13,22 +9,17 @@
  "state": "MA",
  "zip": "01880",
  "phone": "(978) 417-2953",
- "colors": {
-  "main": "#3a0f52",
-  "second": "#35d6c8"
- },
- "piece": {
-  "use": "paw",
-  "hint": "High five"
- },
+ "colors": { "main": "#3a0f52", "second": "#35d6c8" },
+ "piece": { "use": "paw", "hint": "High five" },
+ "social": { "facebook": "https://www.facebook.com/leftysplace85/" },
  "home": {
-  "say": "On Albion Street, one dog at a time.",
+  "say": "Baths, nail trims and coat care on Albion Street, one dog at a time.",
   "parts": [
    "do",
-   ["list", { "head": ["What we do"], "index": 0, "max": 0 }],
-   ["about", { "head": ["One dog", "at a time"] }],
-   ["hours", { "head": ["Bring them in"] }],
-   ["note", { "line": "Somebody need a bath?" }]
+   ["list", {"head": ["What we do"], "index": 0, "max": 0}],
+   ["about", {"head": ["One dog", "at a time"]}],
+   ["hours", {"head": ["Bring them in"]}],
+   ["note", {"line": "Somebody need a bath?"}]
   ]
  },
  "first": "book",
@@ -36,7 +27,7 @@
  "do": ["prices-by-size", "nervous-dog", "send-a-photo", "first-visit", "gift-cards", "directions"],
  "actions": {
   "book": { "label": "Ask for a spot", "short": "Book" },
-  "prices-by-size": { "label": "Prices by size", "icon": "tag", "soon": "Small dog, big dog, extra fluffy dog." },
+  "prices-by-size": { "label": "Prices by size", "icon": "tag", "soon": "Small dog, big dog, extra fluffy dog, each with a price." },
   "nervous-dog": { "label": "Nervous dog?", "icon": "heart", "soon": "They tell you what scares the dog before they walk in." },
   "first-visit": { "label": "First visit", "icon": "clipboard-list", "soon": "What to bring and what to tell you about the dog." },
   "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
@@ -60,45 +51,12 @@
   ]
  },
  "pages": [
-  {
-   "id": "services",
-   "nav": "Services",
-   "head": ["What we do"],
-   "parts": [
-    ["list", {}],
-    ["note", { "line": "Somebody need a bath?" }]
-   ]
-  },
-  {
-   "id": "book",
-   "nav": "Book",
-   "head": ["Ask for a spot"],
-   "parts": [
-    ["book", {}],
-    ["hours", { "head": ["Bring them in"] }]
-   ]
-  },
-  {
-   "id": "about",
-   "nav": "About",
-   "head": ["One dog", "at a time"],
-   "parts": [
-    ["about", { "head": [] }]
-   ]
-  },
-  {
-   "id": "contact",
-   "nav": "Contact",
-   "head": ["Bring them in"],
-   "parts": [
-    ["hours", {}]
-   ]
-  }
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Somebody need a bath?" }]]},
+  { "id": "book", "nav": "Book", "head": ["Ask for a spot"], "parts": [["book", {}], ["hours", { "head": ["Bring them in"]}]]},
+  { "id": "about", "nav": "About", "head": ["One dog", "at a time"], "parts": [["about", { "head": []}]]},
+  { "id": "contact", "nav": "Contact", "head": ["Bring them in"], "parts": [["hours", {}]]}
  ],
- "book": {
-  "what": ["Dog grooming", "Bathing", "Nail trimming", "Coat care"],
-  "ask": "What does your dog need?"
- },
+ "book": { "what": ["Dog grooming", "Bathing", "Nail trimming", "Coat care"], "ask": "What does your dog need?" },
  "notes": {
   "beats": [
    "Bath: Washed and rinsed, right down between the toes.",

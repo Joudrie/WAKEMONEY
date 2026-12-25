@@ -24,7 +24,7 @@
  "home": {
   "say": "52 years at it, and small repairs are welcome.",
   "google": "Brick, stone, tile and concrete in Wakefield. 52 years at it.",
-  "parts": ["do", ["list", { "head": ["What I fix"], "index": 0, "max": 9 }], ["about", { "head": ["About Tony"], "more": "" }], ["note", { "line": "What cracked?" }]]
+  "parts": ["do", ["list", { "head": ["What I fix"], "index": 0, "max": 9 }], ["about", { "head": ["About Tony"], "more": "More about Tony" }], ["note", { "line": "What cracked?" }]]
  },
  "first": "quote",
  "second": "call",

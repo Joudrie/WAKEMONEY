@@ -1,2 +1,3 @@
-/* six short names in two columns */
-@media(max-width:899px){.home .p-list .items{grid:none/1fr 1fr;gap:4px 16px}}
+/* six short names in two columns. The tooth stands above the card */
+@media(max-width:899px){.home .p-list .items{grid:none/1fr 1fr;gap:4px 16px}.home .hero .piece:not(.small) .spin{bottom:34px}}
+.h-open .hrs [data-days*=fri]{display:none!important}

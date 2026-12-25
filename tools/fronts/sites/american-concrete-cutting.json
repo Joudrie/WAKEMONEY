@@ -15,16 +15,18 @@
   "main": "#c4161f",
   "second": "#1d3b75"
  },
- "motif": "blocks",
+ "motif": "plain",
  "what": "Concrete cutting",
+ "logo": { "big": 1, "file": "print", "light": 1 },
  "piece": {
   "use": "blade",
   "hint": "Spin it"
  },
+ "social": { "facebook": "https://www.facebook.com/people/American-Concrete-Cutting/100057579124127/" },
  "home": {
   "say": "Walls, floors and slabs, cut where you need them.",
   "google": "Concrete cutting in Wakefield. Walls, floors and slabs, cut where you need them.",
-  "parts": ["do", ["list", { "head": ["What we cut"], "index": 0 }], ["about", { "head": ["What has", "to fit through it?"], "more": "" }], ["note", { "line": "Wall in the way?" }]]
+  "parts": ["do", ["list", { "head": ["What we cut"], "index": 0 }], ["about", { "head": ["What has", "to fit through it?"], "photo": "", "more": "" }], ["note", { "line": "Wall in the way?" }]]
  },
  "first": "quote",
  "second": "call",

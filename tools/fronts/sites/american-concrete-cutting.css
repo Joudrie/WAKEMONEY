@@ -1,0 +1,6 @@
+/* the button on the piece stays off it */
+.hero .hint{top:6px;right:8px;bottom:auto}
+/* the shirt print as wide as the page allows on a phone */
+@media(max-width:899px){[data-style=bold] h1.lh .lh-box.lh-box{--mh:218px;margin:0 auto}}
+/* on a computer the logo as big as a headline */
+@media(min-width:900px){[data-style=bold] h1.lh .lh-box.lh-box{--mh:270px}.home .hero.has-piece .a-pic,.home .has-piece .a-pic{min-height:390px}}

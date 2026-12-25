@@ -7,11 +7,11 @@
  },
  "name": "Steven Vinci Electrical",
  "full": "Steven Vinci Electrical Contractors, Inc.",
- "at": "591 North Ave",
+ "at": "591 North Ave, Suite 2-3",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
- "spot": "Suite 2-3, Lakeside Office Park",
+ "spot": "Lakeside Office Park",
  "phone": "(781) 587-1954",
  "hours": {
   "mon": ["8:00-17:00"],
@@ -20,7 +20,6 @@
   "thu": ["8:00-17:00"],
   "fri": ["8:00-17:00"]
  },
- "hoursNote": "Saturday, Sunday: call first.",
  "colors": {
   "main": "#4a2fbd",
   "second": "#ffd447"
@@ -29,8 +28,10 @@
   "use": "invention",
   "hint": "Crank it"
  },
+ "social": { "facebook": "https://www.facebook.com/p/Steven-Vinci-Electrical-Contractors-Inc-100063504555859/" },
  "home": {
-  "say": "New homes, renovations, lighting and security alarms, from our office on North Avenue.",
+  "say": "Panels, lighting, renovations, new homes and security alarms. Find us at 591 North Ave, Suite 2⁠-⁠3.",
+  "google": "Panels, lighting, renovations, new homes and security alarms. Find us at 591 North Ave, Suite 2-3.",
   "parts": [
    "do",
    [
@@ -39,7 +40,7 @@
    ],
    [
     "about",
-    { "head": ["About us"], "max": 1 }
+    { "head": ["Houses, shops", "and offices"], "max": 1 }
    ],
    [
     "note",
@@ -62,11 +63,11 @@
   {
    "name": "",
    "items": [
-    { "name": "Wiring for new homes", "guess": 1 },
-    { "name": "Wiring for renovations", "guess": 1 },
-    { "name": "Lighting", "note": "Lutron dimmers and controls", "guess": 1 },
-    { "name": "Security alarms", "guess": 1 },
     { "name": "Panels & outlets", "guess": 1 },
+    { "name": "Lighting", "note": "Lutron dimmers and controls", "guess": 1 },
+    { "name": "Wiring for renovations", "guess": 1 },
+    { "name": "Wiring for new homes", "guess": 1 },
+    { "name": "Security alarms", "guess": 1 },
     { "name": "Wiring for shops & offices", "guess": 1 }
    ]
   }

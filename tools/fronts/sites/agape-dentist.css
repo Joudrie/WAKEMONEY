@@ -1,0 +1,2 @@
+/* phone: a day and its hours stay on one line */
+@media(min-width:380px) and (max-width:899px){.p-hours .week :is(th,td){white-space:nowrap;font-size:1rem;letter-spacing:-.02em;padding-inline:0}}

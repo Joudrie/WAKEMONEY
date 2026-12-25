@@ -40,7 +40,7 @@
  "list": [
   {
    "name": "",
-   "items": [{ "name": "Whole new roofs" }, { "name": "Flat rubber roofs", "note": "Leaks found and fixed" }, { "name": "Skylights" }, { "name": "Storm damage" }, { "name": "Gutters" }]
+   "items": [{ "name": "Leaks & storm damage", "note": "On shingles or flat rubber" }, { "name": "Whole new roofs" }, { "name": "Flat rubber roofs" }, { "name": "Skylights" }, { "name": "Gutters" }]
   }
  ],
  "quote": {

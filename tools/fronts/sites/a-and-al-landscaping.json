@@ -29,7 +29,7 @@
   "photo": "leaves",
   "parts": [
    "do",
-   ["photos", { "head": ["Yards we’ve done"], "only": ["lawn", "patio", "daffodils", "stone", "red"] }],
+   ["photos", { "head": ["Yards we’ve done"], "only": ["lawn", "patio", "daffodils", "driveway", "red"] }],
    ["list", { "head": ["What we do"], "index": 0 }],
    ["about", { "head": ["One crew,", "four seasons"], "more": "" }],
    ["note", { "line": "What does your yard need?" }]
@@ -68,9 +68,9 @@
   { "file": "lawn", "alt": "A striped lawn with a round red mulch bed and a white fence" },
   { "file": "patio", "alt": "A paver patio with two wooden chairs" },
   { "file": "daffodils", "alt": "Daffodils in fresh mulch beds" },
-  { "file": "stone", "alt": "A green lawn with a brick edge and a stone bed" },
-  { "file": "red", "alt": "A fresh mulch bed along a red house" },
   { "file": "walk", "alt": "A new paver walk with the A & AL sign next to it" },
+  { "file": "red", "alt": "A fresh mulch bed along a red house" },
+  { "file": "stone", "alt": "A green lawn with a brick edge and a stone bed" },
   { "file": "leaves", "alt": "A big yellow leaf vacuum sucking a long pile of maple leaves into a dump truck" },
   { "file": "driveway", "alt": "A paver driveway next to a house" },
   { "file": "wet", "alt": "A gray paver patio, still wet" },

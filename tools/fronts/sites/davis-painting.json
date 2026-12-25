@@ -28,7 +28,7 @@
   "say": "Rooms, trim, cabinets and murals, by an artist with more than 25 years at it.",
   "google": "Inside painting and murals in Wakefield, by an artist with more than 25 years at it.",
   "photo": "mountains",
-  "parts": ["do", ["list", { "head": ["What I paint"], "index": 0 }], ["about", { "head": ["Painter and artist"], "more": "" }], ["note", { "line": "What are we painting?" }]]
+  "parts": ["do", ["list", { "head": ["What I paint"], "index": 0 }], ["about", { "head": ["Painter and artist"], "more": "More about Gary" }], ["note", { "line": "What are we painting?" }]]
  },
  "first": "quote",
  "second": "call",
@@ -41,16 +41,18 @@
   "book": { "label": "Book a look", "icon": "calendar-days", "soon": "They pick a day for you to come see the rooms." },
   "houzz": { "label": "More on Houzz", "icon": "house", "url": "https://www.houzz.com/pro/besthousepainter" },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "about": { "label": "More about Gary", "short": "About" },
   "contact": { "url": "tel:+15083958350" }
  },
  "list": [
   {
    "name": "",
+   "photo": "studio",
    "items": [
     { "name": "Room painting", "note": "One, or the whole house" },
     { "name": "Kids’ murals", "note": "Mountains, soccer, stripes" },
-    { "name": "Studios and offices", "photo": "studio" },
-    { "name": "Doors and trim", "photo": "entry" },
+    { "name": "Studios and offices" },
+    { "name": "Doors and trim" },
     { "name": "Kitchen cabinets" },
     { "name": "Wallpaper removal and patching" },
     { "name": "Help picking colors" }

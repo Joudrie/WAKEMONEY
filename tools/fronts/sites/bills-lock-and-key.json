@@ -2,65 +2,39 @@
  "kind": "plumber",
  "type": "locksmith",
  "style": "classic",
- "wants": {
-  "call": 1,
-  "moving": 1
- },
+ "wants": { "call": 1, "moving": 1},
  "name": "Bill’s Lock & Key",
- "at": "383R Lowell St",
+ "at": "383R Lowell St, Suite 3",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
- "spot": "Suite 3, around back",
+ "spot": "Around back, by the blue awning",
  "phone": "(781) 246-0544",
- "hours": {
-  "mon": ["9:00-17:00"],
-  "tue": ["9:00-17:00"],
-  "wed": ["9:00-17:00"],
-  "thu": ["9:00-17:00"],
-  "fri": ["9:00-17:00"]
- },
- "hoursNote": "Any other time: emergency calls.",
- "colors": {
-  "main": "#1a2766",
-  "second": "#ffd834"
- },
- "piece": {
-  "use": "padlock",
-  "hint": "Snap it shut"
- },
+ "hours": { "mon": ["9:00-17:00"], "tue": ["9:00-17:00"], "wed": ["9:00-17:00"], "thu": ["9:00-17:00"], "fri": ["9:00-17:00"]},
+ "hoursNote": "Nights and weekends, call for an emergency.",
+ "colors": { "main": "#1a2766", "second": "#ffd834" },
+ "piece": { "use": "padlock", "hint": "Snap it shut" },
  "home": {
   "say": "Locksmiths for homes and businesses, on Lowell Street in Wakefield since 1967.",
   "parts": [
    "do",
-   [
-    "list",
-    { "head": ["What we do"], "index": 0 }
-   ],
-   [
-    "about",
-    { "head": ["About the shop"], "max": 1 }
-   ],
-   [
-    "hours",
-    { "head": ["Find the shop"] }
-   ],
-   [
-    "note",
-    { "line": "Need a lock or a key?" }
-   ]
+   ["list", {"head": ["What we do"], "index": 0}],
+   ["about", {"head": ["About the shop"], "max": 1}],
+   ["hours", {"head": ["Find the shop"]}],
+   ["note", {"line": "Need a lock or a key?"}]
   ]
  },
  "first": "call",
  "second": "directions",
- "do": ["send-a-photo", "copy-a-key", "just-moved-in", "shops-offices", "high-security", "directions"],
+ "do": ["send-a-photo", "copy-a-key", "get-a-price", "just-moved-in", "shops-offices", "high-security"],
  "actions": {
   "call": { "label": "Locked out? Call", "short": "Call" },
   "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the lock, so you bring the right parts." },
   "copy-a-key": { "label": "Copy a key", "icon": "key-round", "soon": "They ask if you have the blank before they drive over." },
   "just-moved-in": { "label": "Just moved in?", "icon": "house", "soon": "How re-keying works, so the old keys stop working." },
   "shops-offices": { "label": "Shops & offices", "icon": "building-2", "soon": "Lots of doors, lots of keys. A page just for businesses." },
-  "high-security": { "label": "High security", "icon": "shield-check", "soon": "What a Medeco lock does, and why it’s hard to copy." }
+  "high-security": { "label": "High security", "icon": "shield-check", "soon": "What a Medeco lock does, and why it’s hard to copy." },
+  "get-a-price": { "label": "Get a price", "icon": "file-text", "soon": "They say what’s locked or broken. You send back a price." }
  },
  "list": [
   {
@@ -84,9 +58,9 @@
   ]
  },
  "pages": [
-  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", {"line": "Need a lock or a key?"}]] },
-  { "id": "about", "nav": "About", "head": ["About the shop"], "parts": [["about", {}], ["note", {"line": "Need a lock or a key?"}]] },
-  { "id": "contact", "nav": "Contact", "head": ["Find the shop"], "parts": [["hours", {}]] }
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Need a lock or a key?" }]]},
+  { "id": "about", "nav": "About", "head": ["About the shop"], "parts": [["about", {}], ["note", { "line": "Need a lock or a key?" }]]},
+  { "id": "contact", "nav": "Contact", "head": ["Find the shop"], "parts": [["hours", {}]]}
  ],
  "notes": {
   "beats": [

@@ -1,27 +1,30 @@
 {
  "kind": "yard",
  "style": "warm",
- "wants": {
-  "quote": 1,
-  "moving": 1
- },
+ "wants": { "quote": 1, "moving": 1 },
  "name": "Roberto Landscaping",
  "town": "Wakefield",
  "state": "MA",
  "phone": "(617) 799-3695",
- "colors": {
-  "main": "#0b3a1e",
-  "second": "#ffd83a"
- },
+ "colors": { "main": "#0b3a1e", "second": "#ffd83a" },
  "what": "Landscaper",
- "piece": {
-  "use": "planet",
-  "hint": "Floor it"
- },
+ "piece": { "use": "planet", "hint": "Floor it" },
  "home": {
   "say": "Lawn mowing, yard cleanups, bushes and trees.",
   "google": "Lawn mowing, yard cleanups, bushes and trees in Wakefield.",
-  "parts": ["do", ["list", { "head": ["What we do"], "index": 0 }], ["about", { "head": ["Your yard, looked after"], "more": "" }], ["note", { "line": "What does your yard need?" }]]
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"], "index": 0 }],
+   [
+    "about",
+    {
+     "head": ["Your yard,", "looked after"],
+     "text": ["We cut lawns, rake out leaves, clear wild bushes and trim trees in Wakefield.", "Call and tell us where the yard is and what it needs."],
+     "more": ""
+    }
+   ],
+   ["note", { "line": "What does your yard need?" }]
+  ]
  },
  "first": "quote",
  "second": "call",
@@ -56,16 +59,11 @@
   "text": ["We cut lawns, rake out leaves, clear wild bushes and trim trees in Wakefield.", "Call and tell us where the yard is and what it needs."]
  },
  "pages": [
-  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {  }], ["note", { "line": "What does your yard need?" }]] },
-  { "id": "quote", "nav": "Quote", "head": ["What does it need?"], "say": "The town and a few words.", "parts": [["quote", {  }]] },
-  { "id": "about", "nav": "About", "head": ["Your yard, looked after"], "parts": [["about", {  }], ["note", { "line": "What does your yard need?" }]] }
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "What does your yard need?" }]] },
+  { "id": "quote", "nav": "Quote", "head": ["What does it need?"], "say": "The town and a few words.", "parts": [["quote", {}]] }
  ],
  "notes": {
-  "beats": [
-   "Fresh stripes: The lawn gets cut, and you get your Saturday back.",
-   "Leaves? What leaves?: Spring and fall cleanups. The whole yard, raked out.",
-   "A little off the top: Wild bushes cleared, trees trimmed. The bunny is up to you."
-  ],
+  "beats": ["Fresh stripes: The lawn gets cut, and you get your Saturday back.", "Leaves? What leaves?: Spring and fall cleanups. The whole yard, raked out.", "A little off the top: Wild bushes cleared, trees trimmed. The bunny is up to you."],
   "src": "",
   "left": "30 Summer St, Suite 4 may be a home, so it’s not on the page."
  }

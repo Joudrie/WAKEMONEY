@@ -32,9 +32,14 @@
  },
  "home": {
   "say": "Facials, peels, lashes and brows on Albion Street in Wakefield.",
-  "parts": ["do", "list", "about", "hours", ["note", { "line": "Treat yourself" }]]
+  "parts": ["do", ["list", { "max": 0 }], "about", "hours", ["note", { "line": "Treat yourself" }]]
  },
  "ok": { "40": "the times are on the price list in our facts, art.mjs", "50": "the times are on the price list in our facts, art.mjs", "60": "the times are on the price list in our facts, art.mjs", "90": "the times are on the price list in our facts, art.mjs" },
+ "pages": [
+  {"id": "prices", "nav": "Prices", "head": ["What it costs"], "parts": [["list", {}], ["note", {"line": "Treat yourself"}]]},
+  {"id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {"head": []}]]},
+  {"id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]]}
+ ],
  "first": "book",
  "second": "call",
  "do": ["which-facial", "free-skin-analysis", "before-after", "gift-cards", "reviews", "directions"],
@@ -48,16 +53,26 @@
  },
  "list": [
   {
-   "name": "",
+   "name": "Facials and peels",
    "items": [
-    { "name": "Skin analysis", "note": "15 minutes", "price": "Free" },
     { "name": "Signature facial", "note": "60 minutes", "price": "$125+" },
     { "name": "5 Star Facial", "note": "90 minutes", "price": "$225" },
     { "name": "Pumpkin Peel", "note": "40 minutes", "price": "$175" },
     { "name": "Microneedling", "note": "40 minutes", "price": "$275" },
+    { "name": "Skin analysis", "note": "15 minutes", "price": "Free" }
+   ]
+  },
+  {
+   "name": "Lashes",
+   "items": [
     { "name": "Lash lift & tint", "note": "50 minutes", "price": "$85" },
     { "name": "Hybrid lash extensions", "price": "$185+" },
-    { "name": "Volume lash extensions", "price": "$215+" },
+    { "name": "Volume lash extensions", "price": "$215+" }
+   ]
+  },
+  {
+   "name": "Brows",
+   "items": [
     { "name": "Brow wax", "note": "15 minutes", "price": "$25" }
    ]
   }

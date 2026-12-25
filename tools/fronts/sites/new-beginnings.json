@@ -1,10 +1,7 @@
 {
  "kind": "clinic",
  "style": "clean",
- "wants": {
-  "book": 1,
-  "moving": 0
- },
+ "wants": { "book": 1, "moving": 0 },
  "name": "First Class Tattoo Removal",
  "at": "607 North Ave",
  "town": "Wakefield",
@@ -12,41 +9,18 @@
  "zip": "01880",
  "what": "Laser tattoo removal",
  "phone": "(339) 999-1200",
- "hours": {
-  "mon": ["9:30-18:00"],
-  "tue": ["9:30-18:00"],
-  "wed": ["9:30-18:00"],
-  "thu": ["9:30-18:00"],
-  "fri": ["9:30-18:00"],
-  "sat": ["10:00-17:00"],
-  "sun": []
- },
- "colors": {
-  "main": "#1b1a44",
-  "second": "#d59a6f"
- },
+ "hours": { "mon": ["9:30-18:00"], "tue": ["9:30-18:00"], "wed": ["9:30-18:00"], "thu": ["9:30-18:00"], "fri": ["9:30-18:00"], "sat": ["10:00-17:00"], "sun": [] },
+ "colors": { "main": "#1b1a44", "second": "#d59a6f" },
  "motif": "waves",
  "home": {
   "say": "Changed your mind about a tattoo? We take it off with a laser, on North Avenue in Wakefield.",
   "photo": "laser",
   "parts": [
    "do",
-   [
-    "list",
-    { "head": ["How it works"], "index": 0 }
-   ],
-   [
-    "about",
-    { "head": ["About us"], "max": 1 }
-   ],
-   [
-    "hours",
-    { "head": ["Find us"] }
-   ],
-   [
-    "note",
-    { "line": "Ready to let it go?" }
-   ]
+   ["list", { "head": ["How it works"], "index": 0 }],
+   ["about", { "head": ["How many visits", "will it take?"] }],
+   ["hours", { "head": ["Find us"] }],
+   ["note", { "line": "Ready to let it go?" }]
   ]
  },
  "first": "book",
@@ -70,33 +44,27 @@
    ]
   }
  ],
- "photos": [
-  { "file": "laser", "alt": "Gloved hands holding a laser over a tattoo" }
- ],
- "book": {
-  "ask": "What is it about?",
-  "what": ["First look", "Laser visit", "Just a question"]
- },
+ "photos": [{ "file": "laser", "alt": "Gloved hands holding a laser over a tattoo" }],
+ "book": { "ask": "What is it about?", "what": ["First look", "Laser visit", "Just a question"] },
  "about": {
-  "text": [
-   "We take off tattoos with a laser, at 607 North Ave in Wakefield.",
-   "How many visits it takes depends on the size, the colors and how deep the ink is. Call and tell us about yours."
-  ]
+  "text": ["It depends on the size, the colors and how deep the ink is. Call and tell us about yours."]
  },
  "pages": [
-  { "id": "services", "nav": "How it works", "head": ["How it works"], "parts": [["list", {}], ["note", {"line": "Ready to let it go?"}]] },
-  { "id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {}], ["note", {"line": "Ready to let it go?"}]] },
-  { "id": "book", "nav": "Book", "head": ["Book a visit"], "parts": [["book", {}], ["hours", {"head": ["Find us"]}]] },
+  { "id": "services", "nav": "How it works", "head": ["How it works"], "parts": [["list", {}], ["note", { "line": "Ready to let it go?" }]] },
+  { "id": "book", "nav": "Book", "head": ["Book a visit"], "parts": [["book", {}], ["hours", { "head": ["Find us"] }]] },
   { "id": "contact", "nav": "Contact", "head": ["Find us"], "parts": [["hours", {}]] }
+ ],
+ "ask": [
+  "Is it still number 17 at 607 North Ave? We’ll put it on the page so people find the door.",
+  "Which name goes on the website, First Class Tattoo Removal or New Beginnings?",
+  "What does a visit cost, and is the first look free?",
+  "Who does the laser work, and which license do they have?",
+  "Do you have before and after photos we can use, with the customer’s OK?"
  ],
  "notes": {
   "was": "formerly New Beginnings",
   "from": "Name, address, phone and hours: their Fresha page, read Dec 24, 2026. It lists no prices and no booking link, only call to book.",
-  "beats": [
-   "It breaks up the ink: The laser turns it into bits small enough for your body to clear.",
-   "It fades: Lighter and lighter, over a number of visits.",
-   "Room for something new: Some people want it gone. Some want the space for a better one."
-  ],
+  "beats": ["It breaks up the ink: The laser turns it into bits small enough for your body to clear.", "It fades: Lighter and lighter, over a number of visits.", "Room for something new: Some people want it gone. Some want the space for a better one."],
   "src": ""
  }
 }

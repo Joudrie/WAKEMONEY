@@ -1,0 +1,2 @@
+/* on a phone the whole picture stands above the card with the phone button */
+@media(max-width:899px){[data-style=clean].home .hero .h-pic .piece,[data-style=clean] .home .hero .h-pic .piece{height:calc(100% - 26px)}}

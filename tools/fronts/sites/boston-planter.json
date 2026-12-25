@@ -13,6 +13,7 @@
  "colors": { "main": "#07502a", "second": "#ffe58f" },
  "logo": { "file": "logo", "plate": 0 },
  "piece": { "use": "arch", "hint": "Spin it" },
+ "social": { "facebook": "https://www.facebook.com/bostonplanter/" },
  "home": {
   "say": "Planters, wedding arches and tables to rent for your event, from Main Street in Wakefield.",
   "photo": "row",
@@ -20,7 +21,14 @@
    "do",
    ["list", { "head": ["What’s for rent"], "max": 0 }],
    ["photos", { "head": ["More we do"], "only": ["office", "nature", "seeking"] }],
-   ["about", { "head": ["Made in Wakefield"] }],
+   [
+    "about",
+    {
+     "head": ["Made in Wakefield"],
+     "text": ["We make garden and patio furniture right here in Wakefield.", "Getting married, or throwing a party? Rent two planters for the door, an arch for the ceremony, or tables, benches and a portable bar for the guests."],
+     "more": ""
+    }
+   ],
    ["hours", { "head": ["Find us"] }],
    ["note", { "line": "Got a date in mind?" }]
   ]
@@ -53,30 +61,22 @@
  "photos": [
   { "file": "row", "alt": "Black wooden planters full of flowers along a patio" },
   { "file": "made", "alt": "Flyer: Made in Wakefield, MA. Garden and patio furniture" },
-  { "file": "seeking", "alt": "Flyer: Desperately seeking planters?" },
   { "file": "office", "alt": "Flyer: Office gardens. Bring it in" },
-  { "file": "nature", "alt": "Flyer: Therapeutic horticulture. Nature made accessible" }
+  { "file": "nature", "alt": "Flyer: Therapeutic horticulture. Nature made accessible" },
+  { "file": "seeking", "alt": "Flyer: Desperately seeking planters?" }
  ],
  "about": {
-  "text": [
-   "Getting married, or throwing a party? Rent two planters for the door, an arch for the ceremony, or tables, benches and a portable bar for the guests.",
-   "We make garden and patio furniture right here in Wakefield, too."
-  ],
+  "text": ["We make garden and patio furniture right here in Wakefield.", "Getting married, or throwing a party? Rent two planters for the door, an arch for the ceremony, or tables, benches and a portable bar for the guests."],
   "photo": "made"
  },
  "pages": [
   { "id": "services", "nav": "Rentals", "head": ["What’s for rent"], "parts": [["list", {}], ["note", { "line": "Got a date in mind?" }]] },
   { "id": "photos", "nav": "Photos", "head": ["Planters and more"], "parts": [["photos", {}], ["note", { "line": "Got a date in mind?" }]] },
   { "id": "quote", "nav": "Quote", "head": ["What’s the occasion?"], "parts": [["quote", {}]] },
-  { "id": "about", "nav": "About", "head": ["Made in Wakefield"], "parts": [["about", {}]] },
   { "id": "contact", "nav": "Contact", "head": ["Find us"], "parts": [["hours", {}]] }
  ],
  "notes": {
-  "beats": [
-   "Planters: Rent two for the door, or enough to fill the room.",
-   "Wedding arches: Flower pedestals and wine barrels too.",
-   "Tables and a bar: Tables, benches and a portable bar."
-  ],
+  "beats": ["Planters: Rent two for the door, or enough to fill the room.", "Wedding arches: Flower pedestals and wine barrels too.", "Tables and a bar: Tables, benches and a portable bar."],
   "src": "The logo and pictures are your own, just to show you how it could look."
  }
 }

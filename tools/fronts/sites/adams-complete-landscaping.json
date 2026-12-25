@@ -1,10 +1,7 @@
 {
  "kind": "yard",
  "style": "photo",
- "wants": {
-  "quote": 1,
-  "moving": 1
- },
+ "wants": { "quote": 1, "moving": 1 },
  "name": "Adam’s Complete Landscaping",
  "full": "Adam’s Complete Landscaping, Masonry & Tree Service",
  "town": "Saugus",
@@ -13,28 +10,19 @@
  "area": ["Saugus", "Peabody", "Tewksbury", "Lowell", "Haverhill", "Newburyport"],
  "phone": "(781) 346-4826",
  "text": "(781) 346-4826",
- "colors": {
-  "main": "#d9673a",
-  "second": "#ffdf6b"
- },
+ "colors": { "main": "#d9673a", "second": "#ffdf6b" },
  "what": "Landscaping and tree service",
- "logo": { "big": 1,
-  "file": "logo",
-  "plate": 1
- },
- "piece": {
-  "use": "tree",
-  "hint": "Shake it"
- },
+ "logo": { "big": 1, "file": "logo", "plate": 1 },
+ "piece": { "use": "tree", "hint": "Shake it" },
  "home": {
-  "say": "Trees, stone and yards, by one crew. Se habla español.",
+  "say": "Trees, stone and yards, by one crew. Se habla español.",
   "google": "Tree work, stone work and yards, out of Saugus. Se habla español.",
   "photo": "adams",
   "parts": [
    "do",
    ["list", { "head": ["What we do"], "index": 0 }],
    ["beforeafter", { "head": ["Before and after"] }],
-   ["photos", { "head": ["Jobs we’ve done"], "only": ["steps", "logs", "edge", "tall", "pool"] }],
+   ["photos", { "head": ["Jobs we’ve done"], "only": ["logs", "walk", "tall", "pool", "picket"] }],
    ["about", { "head": ["Trees and stone"], "more": "" }],
    ["area", { "head": ["Where we work"] }],
    ["note", { "line": "Tree, stone or yard?" }]
@@ -86,33 +74,29 @@
   { "file": "bucket", "alt": "Two of the crew on the ground, seen from up in the bucket" },
   { "file": "steps1", "alt": "After: granite steps and a paver landing" }
  ],
- "beforeAfter": [
-  { "before": "walk0", "after": "walk1", "say": "Loose stones, then a real walk with granite steps" }
- ],
+ "beforeAfter": [{ "before": "walk0", "after": "walk1", "say": "Loose stones, then a real walk with granite steps" }],
  "quote": {
   "ask": ["Tree, stone, driveway or yard?", "What town are you in?", "What needs doing?"],
   "photos": 1
  },
  "about": {
-  "text": [
-   "One crew for trees and stone. We take down the giants, grind the stump, and lay the granite steps, the paver walk or the new driveway.",
-   "We show up with a bucket truck, a dump truck and a chipper. Estimates are free, and we take emergency calls. Se habla español."
-  ],
+  "text": ["One crew for trees and stone. We take down the giants, grind the stump, and lay the granite steps, the paver walk or the new driveway.", "We show up with a bucket truck, a dump truck and a chipper. Estimates are free, and we take emergency calls. Se habla español."],
   "photo": "saw"
  },
  "pages": [
-  { "id": "photos", "nav": "Photos", "head": ["Jobs we’ve done"], "parts": [["beforeafter", {  }], ["photos", { "head": ["More jobs"] }], ["note", { "line": "Tree, stone or yard?" }]] },
-  { "id": "services", "nav": "Services", "head": ["What we do"], "photo": "logs", "parts": [["list", {  }], ["note", { "line": "Tree, stone or yard?" }]] },
-  { "id": "quote", "nav": "Estimate", "head": ["Tell us what it needs"], "photo": "edge", "say": "A few words and a photo is plenty.", "parts": [["quote", {  }]] },
-  { "id": "about", "nav": "About", "head": ["Trees and stone"], "parts": [["about", {  }], ["note", { "line": "Tree, stone or yard?" }]] },
-  { "id": "contact", "nav": "Contact", "head": ["Where we work"], "photo": "drive1", "parts": [["area", {  }]] }
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": ["Jobs we’ve done"],
+   "parts": [["beforeafter", {}], ["photos", { "head": ["More jobs"] }], ["note", { "line": "Tree, stone or yard?" }]]
+  },
+  { "id": "services", "nav": "Services", "head": ["What we do"], "photo": "logs", "parts": [["list", {}], ["note", { "line": "Tree, stone or yard?" }]] },
+  { "id": "quote", "nav": "Estimate", "head": ["Tell us what it needs"], "photo": "edge", "say": "A few words and a photo is plenty.", "parts": [["quote", {}]] },
+  { "id": "about", "nav": "About", "head": ["Trees and stone"], "parts": [["about", {}], ["note", { "line": "Tree, stone or yard?" }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Where we work"], "photo": "drive", "parts": [["area", {}]] }
  ],
  "notes": {
-  "beats": [
-   "Too tall?: The bucket truck goes up and the tree comes down in pieces.",
-   "Stump gone: We grind it down, so there’s nothing left to mow around.",
-   "Then the stone: Granite steps, paver walks and cobblestone edges."
-  ],
+  "beats": ["Too tall?: The bucket truck goes up and the tree comes down in pieces.", "Stump gone: We grind it down, so there’s nothing left to mow around.", "Then the stone: Granite steps, paver walks and cobblestone edges."],
   "src": "The logo is redrawn from your truck door and the photos came from your own pages online, just to show you how it could look."
  }
 }

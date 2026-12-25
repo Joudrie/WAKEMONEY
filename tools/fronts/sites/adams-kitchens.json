@@ -14,13 +14,15 @@
  "phone": "(781) 438-5065",
  "notice": { "say": "We moved to 440 Main Street in Stoneham. Great discounts on existing displays." },
  "social": { "facebook": "https://www.facebook.com/people/Adams-Kitchens-Inc/100057628232850/" },
+ "motif": "tiles",
  "colors": {
   "main": "#8a2f7c",
   "second": "#b2d234"
  },
  "logo": { "big": 1, "file": "logo", "plate": 1 },
  "home": {
-  "say": "Kitchens, baths and built-ins in Stoneham since 1970. We plan it with you, order it and can build it.",
+  "say": "Kitchens, baths and built-ins since 1970. We plan it with you, order it and can build it.",
+  "google": "Kitchens, baths and built-ins in Stoneham since 1970. We plan it with you, order it and can build it.",
   "photo": "doors",
   "parts": [
    "do",
@@ -33,19 +35,20 @@
     { "name": "We order and schedule", "say": "The products show up when you’re ready." },
     { "name": "The job gets done", "say": "“A great day all around.”" }
    ] }],
-   ["list", { "head": ["What we do"] }],
+   ["list", { "head": ["What we do"], "only": ["Rooms", "As much help as you want"], "more": "Cabinets and countertops" }],
    ["about", { "head": ["In Stoneham", "since 1970"] }],
-   ["hours", { "head": ["Come see", "the doors"], "photo": "faucet" }],
+   ["hours", { "head": ["Come see", "the doors"], "say": "Call for showroom hours.", "photo": "faucet" }],
    ["note", { "line": "Ready when you are" }]
   ]
  },
  "first": "quote",
  "second": "call",
- "do": ["visit", "directions", "photos", "door-styles", "display-sale", "for-the-trade"],
+ "do": ["visit", "photos", "reviews", "door-styles", "display-sale", "for-the-trade"],
  "actions": {
   "quote": { "label": "Plan your kitchen", "short": "Plan it" },
   "photos": { "label": "Kitchens and baths", "short": "Photos" },
   "visit": { "label": "Visit the showroom", "icon": "calendar-days", "soon": "People will pick a time to come in." },
+  "reviews": { "label": "What people say", "icon": "star", "soon": "The kind words on your website now, on their own page." },
   "door-styles": { "label": "Pick a door style", "icon": "palette", "soon": "People will flip through the doors and colors and save the ones they like." },
   "display-sale": { "label": "Displays for sale", "icon": "tag", "soon": "Each display you’re selling, with a photo and the price." },
   "for-the-trade": { "label": "Builders & designers", "icon": "hammer", "soon": "A page for contractors, designers and architects, with its own form." }
@@ -117,7 +120,7 @@
   { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Ready when you are" }]] },
   { "id": "quote", "nav": 0, "head": ["Plan your kitchen"], "say": "A few words is plenty to start.", "parts": [["quote", {}]] },
   { "id": "about", "nav": "About", "head": ["In Stoneham", "since 1970"], "parts": [["about", {}]] },
-  { "id": "contact", "nav": "Contact", "head": ["Come see", "the doors"], "parts": [["hours", {}]] }
+  { "id": "contact", "nav": "Contact", "head": ["Come see", "the doors"], "say": "Call for showroom hours.", "parts": [["hours", {}]] }
  ],
  "quote": { "ask": ["Kitchen, bath or built-ins?", "What town are you in?", "When would you like it done?"] }
 }

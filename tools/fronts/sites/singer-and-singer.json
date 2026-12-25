@@ -1,46 +1,31 @@
 {
  "kind": "lawyer",
  "style": "classic",
- "wants": {
-  "book": 1,
-  "moving": 1
- },
+ "wants": { "book": 1, "moving": 1 },
  "name": "Singer & Singer",
  "full": "Singer & Singer, P.C.",
- "at": "607 North Ave",
+ "at": "607 North Ave, Suite 17-1",
  "town": "Wakefield",
  "state": "MA",
  "zip": "01880",
- "spot": "Suite 17-1",
  "phone": "(781) 245-4560",
- "colors": {
-  "main": "#4a0a1c",
-  "second": "#ffd24a"
- },
- "piece": {
-  "use": "typewriter",
-  "hint": "Type fast"
- },
+ "colors": { "main": "#4a0a1c", "second": "#ffd24a" },
+ "piece": { "use": "typewriter", "hint": "Type fast" },
  "home": {
   "say": "A general law practice on North Avenue in Wakefield, since 1928.",
   "parts": [
    "do",
-   [
-    "list",
-    { "head": ["What we handle"], "index": 0 }
-   ],
+   ["list", { "head": ["What we handle"], "index": 0 }],
    [
     "about",
-    { "head": ["About the office"], "max": 1 }
+    {
+     "head": ["Since 1928"],
+     "text": ["A will, a house closing, an adoption, a business deal gone wrong or a day in court. It can all start in the same office.", "That office goes back to 1928. Not sure what kind of lawyer you need? Call and tell us what’s going on."],
+     "more": ""
+    }
    ],
-   [
-    "hours",
-    { "head": ["The office"] }
-   ],
-   [
-    "note",
-    { "line": "Not sure if you need a lawyer? Call and ask" }
-   ]
+   ["hours", { "head": ["The office"] }],
+   ["note", { "line": "Not sure if you need a lawyer? Call and ask" }]
   ]
  },
  "first": "book",
@@ -69,18 +54,21 @@
   }
  ],
  "about": {
-  "text": [
-   "A will, a house closing, an adoption, a business deal gone wrong or a day in court. It can all start in the same office.",
-   "That office goes back to 1928. Not sure what kind of lawyer you need? Call and tell us what’s going on."
-  ],
-  "photo": "sign"
+  "text": ["A will, a house closing, an adoption, a business deal gone wrong or a day in court. It can all start in the same office.", "That office goes back to 1928. Not sure what kind of lawyer you need? Call and tell us what’s going on."]
  },
  "notes": {
-  "beats": [
-   "Good will: Wills, trusts and probate, signed and sealed.",
-   "Your keys: Real estate, for a home or a storefront. Buying or selling.",
-   "Family matters: Adoption, custody, divorce and prenups."
-  ],
+  "beats": ["Good will: Wills, trusts and probate, signed and sealed.", "Your keys: Real estate, for a home or a storefront. Buying or selling.", "Family matters: Adoption, custody, divorce and prenups."],
   "src": "The banner is redrawn from your own website and the list of services came from there too, just to show you how it could look."
- }
+ },
+ "logo": { "big": 1, "file": "sign", "plate": 1 },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we handle"],
+   "parts": [["list", {}], ["note", { "line": "Not sure if you need a lawyer? Call and ask", "act": "call" }]]
+  },
+  { "id": "book", "nav": "Meet", "head": ["Set up a meeting"], "parts": [["book", {}], ["hours", { "head": ["The office"] }]] },
+  { "id": "contact", "nav": "Contact", "head": ["The office"], "say": "Please don’t send private details until we’ve talked. Writing to us doesn’t make us your lawyer.", "parts": [["hours", {}]] }
+ ]
 }

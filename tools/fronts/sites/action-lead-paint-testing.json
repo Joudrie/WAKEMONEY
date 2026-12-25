@@ -12,7 +12,8 @@
  "colors": { "main": "#04303f", "second": "#ffb45e" },
  "piece": { "use": "layers", "hint": "Scan it" },
  "home": {
-  "say": "Lead paint inspections in Wakefield and most of Massachusetts.",
+  "say": "Buying, renting out or fixing up an older place? We test it and put what we find in writing.",
+  "google": "Lead paint inspections in Wakefield and most of Massachusetts.",
   "parts": [
    "do",
    ["list", { "head": ["What we do"], "max": 0 }],
@@ -26,6 +27,7 @@
  "do": ["faq", "which-test", "price-it", "my-report", "where-we-work", "reviews"],
  "actions": {
   "book": { "label": "Book a test", "short": "Book" },
+  "call": { "label": "Call" },
   "faq": { "label": "Kids under 6?", "icon": "baby" },
   "which-test": { "label": "Which test?", "icon": "circle-help", "soon": "Buying, renting or fixing up. It will point people to the right one." },
   "price-it": { "label": "Get a price", "icon": "tag", "soon": "People will say how many rooms, and you send a price." },
@@ -38,11 +40,11 @@
    "name": "",
    "items": [
     { "name": "Full lead inspection", "note": "The first one, with a written report and advice on your options" },
-    { "name": "Post compliance check", "note": "Also called PCAD" },
+    { "name": "Letter of compliance", "note": "The paper that says it’s done" },
+    { "name": "Letter of interim control", "note": "Fix the urgent spots now, the rest later" },
     { "name": "Re-occupancy inspection", "note": "Before anyone moves back in" },
     { "name": "Risk assessment", "note": "What needs fixing first" },
-    { "name": "Letter of interim control", "note": "Fix the urgent spots now, the rest later" },
-    { "name": "Letter of compliance", "note": "The paper that says it’s done" }
+    { "name": "Post compliance check", "note": "Also called PCAD" }
    ]
   }
  ],

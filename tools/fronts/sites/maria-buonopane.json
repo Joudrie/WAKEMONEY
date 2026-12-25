@@ -22,6 +22,7 @@
   "on": 0,
   "opt": { "built": 1, "open": 1, "wreath": "#9c86dc", "shutters": "#2f3238", "flowers": "#a792e2", "colors": { "wall": "#f4efe4", "wing": "#e9e2d2", "roof": "#4a4e57", "door": "#b8252c", "green": "#4d8a52" } }
  },
+ "social": { "facebook": "https://www.facebook.com/mariabuonopanerealtor/" },
  "home": {
   "head": ["Buy, sell or rent", "a home"],
   "say": "Help with houses, condos and apartments in Stoneham and the towns nearby.",

@@ -3,9 +3,7 @@
  "type": "truck",
  "what": "Hot dog truck",
  "style": "warm",
- "wants": {
-  "moving": 1
- },
+ "wants": { "moving": 1},
  "name": "Fred’s Franks",
  "at": "Quannapowitt Pkwy",
  "town": "Wakefield",
@@ -14,23 +12,18 @@
  "spot": "At Lowell Street, on the grass by the lake. Cash or Venmo.",
  "phone": "(978) 818-0861",
  "hoursNote": "Monday to Saturday, from 10:30 AM. Closed Sunday. In bad weather, call first.",
- "colors": {
-  "main": "#7c0f12",
-  "second": "#ffcf2e"
- },
- "piece": {
-  "use": "hotdog",
-  "hint": "Tap for toppings"
- },
+ "colors": { "main": "#7c0f12", "second": "#ffcf2e" },
+ "piece": { "use": "hotdog", "hint": "Tap for toppings" },
+ "social": { "facebook": "https://www.facebook.com/fredsfranks/" },
  "home": {
-  "say": "Hot dogs and sausages grilled over charcoal, by the lake in Wakefield.",
+  "say": "Hot dogs and sausages grilled over charcoal, by the lake in Wakefield. Monday to Saturday from 10:30 AM.",
   "parts": [
    "do",
-   ["list", { "head": ["Straight off", "the board"], "only": ["The Shnurble", "Hot dogs"], "more": "The whole menu" }],
-   ["about", { "head": ["Down by the lake"] }],
-   ["hours", { "head": ["Where the truck is"] }],
-   ["faq", { "head": ["Good to know"] }],
-   ["note", { "line": "See you by the lake" }]
+   ["list", {"head": ["Straight off", "the board"], "only": ["The Shnurble", "Hot dogs"], "more": "The whole menu"}],
+   ["about", {"head": ["Down by the lake"]}],
+   ["hours", {"head": ["Where the truck is"]}],
+   ["faq", {"head": ["Good to know"]}],
+   ["note", {"line": "See you by the lake"}]
   ]
  },
  "first": "contact",
@@ -57,26 +50,26 @@
   {
    "name": "Hot dogs",
    "note": "Pearl, all beef, natural casing.",
-   "items": [
-    { "name": "Regular hot dog", "price": "$5" },
-    { "name": "Jumbo hot dog", "price": "$8" },
-    { "name": "Monster hot dog", "price": "$12" }
-   ]
+   "items": [{"name": "Regular hot dog", "price": "$5"}, {"name": "Jumbo hot dog", "price": "$8"}, {"name": "Monster hot dog", "price": "$12"}]
   },
   {
    "name": "Off the grill",
    "cols": ["Small", "Large"],
    "items": [
-    { "name": "Shaggy Dog", "note": "A hot dog with pastrami", "price": ["$8", "$12"] },
-    { "name": "Linguica, kielbasa, chourico or bratwurst", "price": ["$8", "$12"] },
-    { "name": "Chicken tenderloin sandwich", "price": ["$8", "$12"] }
+    { "name": "Shaggy Dog", "note": "A hot dog with pastrami", "price": ["$8", "$12"]},
+    { "name": "Linguica, kielbasa, chourico or bratwurst", "price": ["$8", "$12"]},
+    { "name": "Chicken tenderloin sandwich", "price": ["$8", "$12"]}
    ]
   },
   {
    "name": "Sausages",
    "note": "Peppers and onions are $1 more.",
    "items": [
-    { "name": "Any sausage", "note": "Sweet, hot, Chinese, sweet basil, garlic and cheese, broccoli and cheese, spicy chicken and gorgonzola", "price": "$12" }
+    {
+     "name": "Any sausage",
+     "note": "Sweet, hot, Chinese, sweet basil, garlic and cheese, broccoli and cheese, spicy chicken and gorgonzola",
+     "price": "$12"
+    }
    ]
   },
   {
@@ -102,27 +95,12 @@
    "nav": "Menu",
    "head": ["The menu"],
    "parts": [
-    ["list", { "say": "Before placing your order, please inform your server if a person in your party has a food allergy." }],
-    ["note", { "line": "See you by the lake" }]
+    ["list", {"say": "Before placing your order, please inform your server if a person in your party has a food allergy."}],
+    ["note", {"line": "See you by the lake"}]
    ]
   },
-  {
-   "id": "about",
-   "nav": "About",
-   "head": ["Down by the lake"],
-   "parts": [
-    ["about", { "head": [] }],
-    ["faq", { "head": ["Good to know"] }]
-   ]
-  },
-  {
-   "id": "contact",
-   "nav": "Find us",
-   "head": ["Where the truck is"],
-   "parts": [
-    ["hours", {}]
-   ]
-  }
+  { "id": "about", "nav": "About", "head": ["Down by the lake"], "parts": [["about", { "head": []}], ["faq", { "head": ["Good to know"]}]]},
+  { "id": "contact", "nav": "Find us", "head": ["Where the truck is"], "parts": [["hours", {}]]}
  ],
  "faq": [
   ["What’s a Shnurble?", "A Pearl hot dog and two pieces of chourico on sweet cabbage, with mayo and special sauce. It comes in four sizes."],

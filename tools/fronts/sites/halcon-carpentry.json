@@ -18,8 +18,8 @@
   "second": "#e9b48a"
  },
  "what": "Carpenter",
- "logo": { "big": "dark",
-  "file": "logo",
+ "logo": { "big": 1,
+  "file": "logo-red",
   "plate": 0
  },
  "piece": {
@@ -27,6 +27,7 @@
   "hint": "Spin it",
   "opt": { "built": 1, "wing": 0, "colors": { "wall": "#a9604a", "roof": "#54504f", "trim": "#ffffff", "door": "#ffffff", "deck": "#8a6a55" } }
  },
+ "social": { "facebook": "https://www.facebook.com/people/Halcon-carpentry-Inc/61571827096230/" },
  "home": {
   "say": "Decks, roofs, siding and paint, inside and out. The estimate is free.",
   "google": "Decks, roofs, siding and paint in Saugus. The estimate is free.",
@@ -35,7 +36,7 @@
    "do",
    ["beforeafter", { "head": ["The deck that came back"] }],
    ["list", { "head": ["What we do"], "index": 0 }],
-   ["photos", { "head": ["One roof, start to finish"], "only": ["ridge", "bare", "ridge2", "chimney"] }],
+   ["photos", { "head": ["One roof, start to finish"], "only": ["bare", "ridge", "ridge2", "chimney"] }],
    ["about", { "head": ["Why the falcon?"], "more": "" }],
    ["note", { "line": "What are we building?" }]
   ]
@@ -45,6 +46,7 @@
  "do": ["text", "photos", "book", "roof-leaking", "pick-your-deck", "reviews"],
  "actions": {
   "quote": { "label": "Free estimate", "short": "Estimate" },
+  "call": { "short": "Call (617) 820-1784" },
   "text": { "label": "Text us a photo", "short": "Text" },
   "photos": { "label": "Jobs we’ve done", "short": "Photos" },
   "book": { "label": "Book a visit", "icon": "calendar-days", "soon": "They pick a day for you to come take a look." },
@@ -66,8 +68,8 @@
   }
  ],
  "photos": [
-  { "file": "ridge", "alt": "After: the new shingles, all the way along the ridge" },
   { "file": "bare", "alt": "Before: a roof stripped down to the boards" },
+  { "file": "ridge", "alt": "After: the new shingles, all the way along the ridge" },
   { "file": "ridge2", "alt": "New shingles and a new ridge cap" },
   { "file": "chimney", "alt": "New shingles up to the chimney" },
   { "file": "deck", "alt": "A finished deck with white posts, black balusters and brown steps" }
@@ -84,16 +86,16 @@
    "Halcón is Spanish for falcon. That’s the bird landing inside the house in the logo.",
    "A family-owned carpentry company with more than 10 years of experience, inside and out: decks, roofs, siding, paint and more. In 2025 it was a Neighborhood Favorite on Nextdoor."
   ],
-  "photo": "sign"
+  "photo": "falcon"
  },
  "pages": [
-  { "id": "photos", "nav": "Photos", "head": ["Jobs we’ve done"], "parts": [["beforeafter", {  }], ["photos", { "head": ["More jobs"] }], ["note", { "line": "What are we building?" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["Jobs we’ve done"], "parts": [["beforeafter", {  }], ["photos", { "head": ["More jobs"], "only": ["ridge", "bare", "ridge2", "chimney"] }], ["note", { "line": "What are we building?" }]] },
   { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {  }], ["note", { "line": "What are we building?" }]] },
   { "id": "quote", "nav": "Estimate", "head": ["Tell us about the job"], "say": "A few words and a photo or two is plenty.", "parts": [["quote", {  }]] },
   { "id": "about", "nav": "About", "head": ["Why the falcon?"], "parts": [["about", {  }], ["note", { "line": "What are we building?" }]] }
  ],
  "notes": {
   "beats": ["Decks: New ones built, old ones brought back.", "Roofs: Replaced or repaired, down to the bare boards when it needs it.", "Siding and paint: The outside of the house, start to finish."],
-  "src": "The logo and photos came from your own pages online, just to show you how it could look. At the top the logo is in one light color so it shows on the red."
+  "src": "The logo and photos came from your own pages online, just to show you how it could look."
  }
 }
