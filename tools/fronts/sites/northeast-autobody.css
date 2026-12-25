@@ -1,0 +1,4 @@
+/* the round piece sits next to the dark garage opening, off the phone number on the sign, and the whole door stays inside the circle */
+.hero .piece.piece.piece.small{--dot:#fff}
+.hero .piece.small .spin.spin{inset:13%}
+@media(max-width:899px){[data-style=bold] .hero .piece.piece.piece.small{inset:auto auto 10px 10px;--d:88px}}

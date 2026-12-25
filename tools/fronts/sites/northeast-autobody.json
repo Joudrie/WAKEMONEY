@@ -1,0 +1,67 @@
+{
+ "kind": "body",
+ "style": "bold",
+ "wants": { "quote": 1, "moving": 1 },
+ "name": "Northeast Autobody",
+ "at": "208 Winter St, Rear",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "what": "Collision & paint",
+ "phone": "(781) 231-3010",
+ "hours": {
+  "mon": ["9:00-18:00"], "tue": ["9:00-18:00"], "wed": ["9:00-18:00"], "thu": ["9:00-18:00"], "fri": ["9:00-18:00"], "sat": [], "sun": []
+ },
+ "social": { "facebook": "https://www.facebook.com/NortheastAutobody/" },
+ "colors": { "main": "#17181c", "second": "#d9202a" },
+ "piece": { "use": "dent", "what": "A red car door that gets a dent and loses it again", "hint": "Dent it", "opt": { "paint": "#c4161f" } },
+ "home": {
+  "say": "Collision repair and paint on Winter Street in Saugus. Open weekdays, 9 to 6.",
+  "photo": "shop",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["The office is", "the black door"] }],
+   ["hours", { "head": ["Bring it by"] }],
+   ["note", { "line": "Got hit? Call us" }]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["damage-photos", "insurance", "is-it-ready", "before-after", "reviews", "directions"],
+ "actions": {
+  "quote": { "label": "Get an estimate", "short": "Estimate" },
+  "damage-photos": { "label": "Send photos", "icon": "camera", "soon": "People will send pictures of the damage from their phone." },
+  "insurance": { "label": "Insurance claim", "icon": "shield-check", "soon": "People will send the claim number before they come in." },
+  "is-it-ready": { "label": "Is my car ready?", "icon": "car", "soon": "People will check here instead of calling the shop." },
+  "before-after": { "label": "Before & after", "icon": "images", "soon": "Photos of your jobs, before and after." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  { "name": "", "items": [
+   { "name": "Collision repair", "note": "After an accident" },
+   { "name": "Paint" },
+   { "name": "Dents and scrapes", "guess": 1 },
+   { "name": "Bumpers", "guess": 1 }
+  ] }
+ ],
+ "photos": [
+  { "file": "shop", "alt": "The white Northeast Autobody building with its sign over the open garage door", "focus": "58% 25%" },
+  { "file": "door", "alt": "The black office door with the Body Shop Office sign over it", "focus": "50% 35%" }
+ ],
+ "about": {
+  "text": [
+   "Northeast Autobody is at 208 Winter St in Saugus, around the back. The sign is over the garage door.",
+   "The body shop office is the black door on the right. We take Visa, Mastercard and American Express."
+  ],
+  "photo": "door"
+ },
+ "quote": { "label": "Get it ready", "ask": ["Year, make and model?", "What happened?", "Is it going through insurance?"] },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Got hit? Call us" }]] },
+  { "id": "quote", "nav": "Estimate", "head": ["What happened", "to the car?"], "say": "Write it down here, then call and read it to us.", "parts": ["quote"] },
+  { "id": "about", "nav": "About", "head": ["Look for the", "white building"], "parts": ["about", ["photos", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Bring it by"], "parts": ["hours"] }
+ ],
+ "notes": { "beats": ["Got hit: Send a picture of the damage.", "Fixed: Straight metal, fresh paint.", "Ready: Pick it up on Winter Street."], "src": "" }
+}
