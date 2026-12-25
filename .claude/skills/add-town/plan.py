@@ -68,10 +68,13 @@ for who in S['who']:
     ds=sorted(old); cur={d:[by[o['id']] for o in old[d] if o['id'] in by] for d in ds}; hair=lambda p,d:p['g']==4 and dt.date.fromisoformat(d).weekday()==0
     def take(d,g):
         """The next name for a gap on day d: same kind first, then a kind called at the same time of day. From the names without a day, or else from the last days, so it's always the end of the plan that gets shorter."""
-        for ok in (lambda p:p['g']==g,lambda p:near(p,G[g][1]) and not hair(p,d)):
-            for q in [pool]+[cur[e] for e in reversed(ds) if e>d]:
-                new=next((p for p in sorted(q,key=lambda p:-p['rank']) if ok(p)),None)
-                if new: q.remove(new); return new
+        free=[pool]+[cur[e] for e in reversed(ds) if e>d and e>S.get('locked','')]; rest=[cur[e] for e in reversed(ds) if d<e<=S.get('locked','')]
+        for Q in (free,rest):
+            for ok in (lambda p:p['g']==g,lambda p:near(p,G[g][1]) and not hair(p,d)):
+                for yes in (1,0):   # somebody with fresh proof first
+                    for q in Q:
+                        new=next((p for p in sorted(q,key=lambda p:-p['rank']) if ok(p) and (p['open']=='yes' or not yes)),None)
+                        if new: q.remove(new); return new
     for d in ds:
         q=cur[d]
         for o in old[d]:

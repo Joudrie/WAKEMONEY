@@ -1,15 +1,15 @@
 # Chat 2 status
-Dec 24, 2026. Sean's calls are ready: 382 names, 20 days.
+Dec 24, 2026. Sean's calls are ready: 377 names, 19 days.
 
 ## Done
-- **The call plan:** `work/leads/call-plan.md`. 382 names over 20 days, 20 a day, January 5 to February 2. No Saturdays, no January 18 (holiday). Every one was looked up twice, and a script opened their website again. Where the Yellow Pages list them, the phone was held against that too. Wakefield 58, Peabody 48, Malden 45, Medford 44, Woburn 39, Lynn 37, Saugus 22, Salem 17, Melrose 16, Reading 14, Stoneham 12, Beverly 11, Danvers 11, Lynnfield 8.
-- **Proof they're open (✓, something dated from the last 12 months):** 116 of the 200 names on days 1 to 10, 166 of 382 in all. Every name on days 1 to 10 got an extra search for it. The rest only have listings that agree, so a few may turn out closed.
-- **1258 businesses looked up one by one**, in `work/leads/fixes.json`, each with its sources. 389 are worth a call. The rest: 177 already have a good site, 515 we couldn't prove are open, 48 moved or closed, 129 have a site we couldn't open, a number we couldn't confirm or are a double.
+- **The call plan:** `work/leads/call-plan.md`. 377 names over 19 days, 20 a day, January 5 to February 1. No Saturdays, no January 18 (holiday). Every one was looked up twice, and a script opened their website again. Where the Yellow Pages list them, the phone was held against that too. Wakefield 58, Peabody 48, Medford 44, Malden 44, Woburn 37, Lynn 37, Saugus 21, Salem 17, Melrose 16, Reading 13, Stoneham 12, Beverly 11, Danvers 11, Lynnfield 8.
+- **Proof they're open (✓, something dated from the last 12 months):** 116 of the 200 names on days 1 to 10, 163 of 377 in all. Every name on days 1 to 10 got an extra search for it. The rest only have listings that agree, so a few may turn out closed.
+- **1258 businesses looked up one by one**, in `work/leads/fixes.json`, each with its sources. 385 are worth a call. The rest: 180 already have a good site, 515 we couldn't prove are open, 49 moved or closed, 129 have a site we couldn't open, a number we couldn't confirm or are a double.
 - **Lynn, Danvers, Beverly and Salem are done.** Every green in them got its first look, 160 from Chat 6 and 176 from this chat, and the good ones got the second look here.
 - **Days 1 to 18 are locked** (`locked` in `plan.json`): nobody moves by himself, only gaps get filled, and new names go after January 29.
 - **Chat 3 found three with a good website, so they're off:** Safari Landscaping, Apex Remodeling and Saugus Dental Center. A name with fresh proof took each place. Super Kleen and Crowley's law office have no fresh proof, so they moved to the end and two proven names took January 5 and 8. Casella has a review from January 2026 and stays.
 - **Peabody, Medford and Malden are in** (`work/leads/<town>/town.json`): 11,477 businesses.
-- **Phones that don't match are off the plan** until the right number is proven: Principe & Strasnick, P.c (Sau-571), T&J Auto Service, Inc (Mal-725), Dynamic Insulation Inc (Bev-1555), Sublime Construction Corp (Lnn-1118), Barrera & Sons Autobody & Repair (Lnn-1669), Pegasus Auto Repair Llc (Sal-375), Trahant Roofing (Lnn-1936). M-Fal Masonry, General Plumbing & Heating and Am Cleaning aren't on any day either.
+- **Phones that don't match are off the plan** until the right number is proven: Principe & Strasnick, P.c (Sau-571), T&J Auto Service, Inc (Mal-725), Dynamic Insulation Inc (Bev-1555), Sublime Construction Corp (Lnn-1118), Barrera & Sons Autobody & Repair (Lnn-1669), Pegasus Auto Repair Llc (Sal-375), Trahant Roofing (Lnn-1936), John Cacciatore Plumbing & Heating Inc (Mal-1378). M-Fal Masonry, General Plumbing & Heating and Am Cleaning aren't on any day either.
 - **Emails cleaned in the seven old towns:** 285 businesses had an address with nothing of the business in it. `apply.mjs` empties those (`work/leads/no-mail.json`). No phone number was touched.
 - **"add Danvers"** works in any chat: `.claude/skills/add-town/`.
 - No list for Cam, because of the December 24 order. When Cam starts, add Cam to `who` in `work/leads/plan.json` with the South Shore towns and run `plan.py`.
@@ -17,7 +17,7 @@ Dec 24, 2026. Sean's calls are ready: 382 names, 20 days.
 ## Left
 - **Monday, January 4:** the command chat messages this chat that morning. Then run `node .claude/skills/add-town/verify.js`, look at what it says about days 1 to 3, fix or put on `hold`, then `plan.py`. It swaps in the next name of the same kind.
 - **598 just under green (65 to 69%)** in Lynn (173), Salem (121), Beverly (106), Danvers (95), Malden (69), Medford (34). `greens.py Medford` lists Medford's, and so on.
-- When all 382 are called, that's where new names come from.
+- When all 377 are called, that's where new names come from.
 
 ## For the command chat
 Put it on the site with:
