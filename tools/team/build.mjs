@@ -7,7 +7,7 @@ import { join } from 'node:path'; import { execFileSync } from 'node:child_proce
 import { slug } from './pack.mjs'; import { hook } from './engine.mjs'; import { load, check } from './guides.mjs';
 const here = import.meta.dirname, P = process.argv[3] || join(here, '../../private'), O = process.argv[2] || join(P, 'site'), T = join(O, 'team'), txt = f => rd(f, 'utf8'), js = f => JSON.parse(txt(f)), site = f => join(here, 'site', f);
 rmSync(T, { recursive: true, force: true }); mkdirSync(T, { recursive: true });
-execFileSync('node', [join(here, 'split.mjs'), T, P], { stdio: 'pipe' });
+try { console.log(execFileSync('node', [join(here, 'split.mjs'), T, P], { stdio: 'pipe' }).toString().split('\n').filter(l => /^Front pages/.test(l)).join('\n')); } catch (e) { console.error(String(e.stderr).match(/Error: [\s\S]*?(?=\n    at )/)?.[0] || String(e.stderr)); process.exit(1); }
 
 // Some parts of old pages don't belong here anymore. where.json lists them: a heading takes its whole part out, anything else takes out that one line.
 const where = js(join(here, 'where.json')), cut = (f, md) => { for (const x of where.cut[f] || []) md = x.startsWith('## ') ? md.split(/^(?=## )/m).filter(p => !p.startsWith(x)).join('') : md.split('\n').filter(l => !l.startsWith(x)).join('\n'); return md; };

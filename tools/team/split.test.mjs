@@ -1,6 +1,6 @@
 // node --test tools/team/split.test.mjs     (after split.mjs) Nothing got lost or changed on the way into the small files.
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { readFileSync as rd } from 'node:fs'; import { join } from 'node:path'; import { unpack, slug, checked } from './pack.mjs'; import { newNames, planDays } from './calls.mjs';
+import { readFileSync as rd } from 'node:fs'; import { join } from 'node:path'; import { unpack, slug, checked } from './pack.mjs'; import { newNames, planDays, ids } from './calls.mjs'; import { demoCards, online } from './demos.mjs'; import { mkdtempSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os';
 const P = process.env.PRIVATE || join(import.meta.dirname, '../../private'), O = process.env.OUT || join(import.meta.dirname, '../../docs/team'), js = (d, f) => JSON.parse(rd(join(d, f), 'utf8'));
 const all = js(P, 'all.json'), batch = js(P, 'batch.json'), cols = js(P, 'cols.json'), calls = js(P, 'calls.json'), T = cols.towns.map(n => unpack(js(O, `towns/${slug(n)}.json`)));
 const PLAN = process.env.PLAN || join(import.meta.dirname, '../../work/leads/call-plan.json'), near = f => js(join(PLAN, '..'), f), NEW = newNames({ settings: near('plan.json'), fixes: near('fixes.json'), all, towns: js(P, 'towns.json') });
@@ -27,3 +27,14 @@ test('a new name is fine, a different business is not', () => {
   const good = { name: { 'Wak-1': p.name } }, look = [{ id: 'Wak-1', name: 'Old Name' }], b = go(good, look)[0].l[0]; assert.equal(b.n, 'New Name'); assert.equal(b.id, 'old-name-0'); assert.match(b.w, /Used to be Old Name/);
   assert.throws(() => go({}, look), /list says/); assert.throws(() => go(good, [{ id: 'Wak-1', name: 'Somebody Else' }]), /list moved/); assert.throws(() => go(good, look, 'Third Name'), /list says/);
 });
+// The sample front pages. A made-up card for a place that isn't in the plan and one that is.
+test('a new demo gets a card under the name our list has, and only a page that is online gets a button', () => {
+  const towns = js(P, 'towns.json'), id = [...ids(all, towns)], full = all.map((a, i) => a.b == null ? { ...a, S: { t: 0 } } : { ...a, ...batch[a.b], S: { t: 0 } }), K = oldKeys(), plan = js(join(PLAN, '..'), 'call-plan.json'), on = new Set([...plan.map(p => p.id), ...calls.days.flatMap(d => d.l).map(b => id[b.i][0])]);
+  const [ID, i] = id.find(([k, i]) => !on.has(k) && full[i].p && /\d{4}$/.test(full[i].p)), q = plan.find(p => p.day && !p.fp), D = mkdtempSync(join(tmpdir(), 'd-')), card = (ID, n, p, x) => ({ ID, id: 'their-own-name', i: 999999, n, p, fp: `https://joudrie.github.io/${x}/`, a: 'somewhere', e: 'a@b.c', ph: 'x.jpg' }), put = (f, L) => writeFileSync(join(D, f), JSON.stringify(L));
+  put('cards.json', [card(ID, full[i].n, full[i].p, 'aa'), card('Zzz-1', 'Nobody', '', 'zz')]); put('cards-11.json', [card(q.id, q.name, q.phone, 'bb')]);
+  const go = on => planDays({ plan, names: NEW, demos: demoCards(D, all, towns), online: on, all, full, towns, calls, keys: K }), flat = d => d.flatMap(x => x.l), both = flat(go(() => true)), none = flat(go(() => false)), base = flat(planDays({ plan, names: NEW, all, full, towns, calls, keys: K }));
+  const x = both.find(b => b.i == i); assert.equal(x.id, K[i]); assert.equal(x.fp, 'https://joudrie.github.io/aa/'); assert.notEqual(x.e, 'a@b.c'); assert.equal(x.a, full[i].a); assert.ok(both.find(b => b.i == id.find(y => y[0] == q.id)[1]).fp.endsWith('/bb/')); assert.ok(none.every(b => !b.fp && b.of !== false && b.f !== false));
+  const at = new Map(both.map(b => [b.i, b.id])); for (const b of base) assert.equal(at.get(b.i), b.id, b.n + ' keeps its name'); assert.equal(both.length, base.length + 1); assert.equal(new Set(both.map(b => b.id)).size, both.length);
+  put('cards-5.json', [card(ID, 'Quizzical Zebra Farm', '(000) 000-0000', 'cc')]); const M = demoCards(D, all, towns); assert.ok(![...M.values()].some(c => /Zebra/.test(c.n)), 'a card for a different business is left out'); assert.equal(M.size, 2); assert.throws(() => online(['https://example.com/x/']), /Not one of our pages/);
+});
+test('every front page with a button is really online', () => { const L = js(O, 'leads.json').days.flatMap(d => d.l).map(b => b.fp).filter(Boolean), ok = online(L); assert.deepEqual(L.filter(u => !ok.has(u)), []); assert.ok(L.length > 0); });

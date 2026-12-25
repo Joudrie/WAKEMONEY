@@ -46,13 +46,16 @@ node tools/team/build.mjs docs
 - **"Hook found 0 spots":** chat 4's app changed there. Fix it in `tools/team/engine.mjs`.
 - **"The call plan says..." or "The list moved":** the plan and the list don't mean the same business. A new name is fine when chat 2 has it in `plan.json` under `name`, and looked up that same ID under the old name. Anything else is a real mix-up, so ask chat 2.
 
+**New sample front pages went online?** The build reads the lists of chats 3, 5 and 11 from their branches and asks every page if it's really there. So do step 1 to 3 again. It says how many are online, how many aren't up yet, and which cards it left out and why. No connection? It stops, so the buttons never vanish by mistake.
+
 Only something small changed, like a price in `tools/team/prices.json`, a guide, or who has a town? Then it's only `rm -rf private && node tools/site.mjs open && node tools/team/build.mjs docs`, and step 3.
 
 ## 3. Test
 ```
 OLD=/tmp/live/docs/data.json node --test tools/team/split.test.mjs
 for g in update,start,find plan links; do node tools/team/site.test.js docs /tmp/live/docs $g & done; wait
-node tools/team/site.test.js docs /tmp/live/docs move,speed
+for g in demo,move stand; do node tools/team/site.test.js docs /tmp/live/docs $g & done; wait
+node tools/team/site.test.js docs /tmp/live/docs speed
 ```
 The first one has to say `fail 0`, the others `0 bad`. **update** marks places on today's site and looks for them on the new one, also the ones with a new name. Then push, wait two minutes, and open it on a phone.
 
