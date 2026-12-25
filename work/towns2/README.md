@@ -9,7 +9,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Town | Places | Green | Looked up | Ready to call | Second look |
 |---|---|---|---|---|---|
 | Winchester | 1,607 | 13 | 0 | 0 | 0 |
-| Burlington | 4,026 | 39 | 40 | 13 | 0 |
+| Burlington | 4,026 | 39 | 40 | 10 | 10 |
 | Andover | 3,061 | 38 | 40 | 7 | 0 |
 | North Andover | 2,848 | 60 | 40 | 13 | 0 |
 | Methuen | 2,873 | 58 | 40 | 16 | 0 |
@@ -18,7 +18,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Waltham | 6,627 | 78 | 0 | 0 | 0 |
 | Lexington | 3,063 | 36 | 0 | 0 | 0 |
 | Tewksbury | 2,003 | 47 | 0 | 0 | 0 |
-| **All** | **30,366** | **467** | **160** | **49** | **0** |
+| **All** | **30,366** | **467** | **160** | **46** | **10** |
 
 ## The five best in each town
 
@@ -26,7 +26,7 @@ Best first, only from the ones we looked up.
 
 **Winchester:** not looked up yet
 
-**Burlington:** Highland Dental Studio, (781) 552-5198; Your Space Landscape & Construction, (781) 273-1950; Little Steps Child Care, (781) 273-0027; Law Offices of Gary F Romagna & Associates, (781) 229-0077; Shea Murphy & Gulde Pc, (781) 272-0900
+**Burlington:** Highland Dental Studio, (781) 552-5198; Little Steps Child Care, (781) 273-0027; Law Offices of Gary F Romagna & Associates, (781) 229-0077; CCC Seamless Gutters, (781) 933-5011; EASE hair studio, (781) 365-0739
 
 **Andover:** Schwartz Hannum PC, (978) 623-0900; Praful Thakkar, (508) 314-1640; Yvonne Rosario, (978) 994-5940; Nicolosi Auto Repair, (978) 662-0232; Jamie James, Esquire, (978) 470-3600
 

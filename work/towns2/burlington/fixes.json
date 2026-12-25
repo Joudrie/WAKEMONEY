@@ -73,12 +73,12 @@
   "id": "Bur-178",
   "name": "Nobby Nails & Spa",
   "open": "probably",
-  "why": "Birdeye, Fresha and Yellow Pages agree; no 2026-dated review seen",
+  "why": "Birdeye, Yellow Pages and Fresha (via search) agree on 85 Wilmington Rd; no dated 2026 item seen",
   "phone": "(781) 229-8882",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Nail salon. Only directory and review profiles found.",
+  "note": "Nail salon, Suite 5. No website of their own found. A search summary mentioned a Nobby listing at 154 Cambridge St with another number, but a second search could not confirm it.",
   "skip": "",
   "ask_for": "",
   "stars": "4.1 (81)",
@@ -86,13 +86,14 @@
   "source": [
    "https://reviews.birdeye.com/nobby-nails-spa-170096718955083",
    "https://www.yellowpages.com/burlington-ma/mip/nobby-nail-spa-505125011",
+   "https://www.atly.com/location/NOBBY-NAILS-SPA",
    "https://www.fresha.com/lvp/nobby-nails-spa-wilmington-road-burlington-r6E9BD"
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for you, only directory and review listings.",
   "offer": "services, prices and a booking button",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bur-180",
@@ -166,18 +167,19 @@
   "id": "Bur-274",
   "name": "EASE hair studio",
   "open": "probably",
-  "why": "Google review about 11 months old, shown on Birdeye",
+  "why": "Google review about 11 months old on Birdeye; Yellow Pages agrees on address and phone",
   "phone": "(781) 365-0739",
   "phone_ok": "listed",
   "website": "http://www.easehairstudio.com",
   "website_state": "down",
-  "note": "Hair studio with spa services. easehairstudio.com now shows an unrelated Chinese company; the Vagaro link says the business doesn't exist there.",
+  "note": "Hair studio with spa services. easehairstudio.com shows a Chinese vacuum pump company and the old Vagaro link says the business does not exist there. Newest review is close to a year old.",
   "skip": "",
   "ask_for": "",
   "stars": "4.7 (47)",
   "page": "https://www.facebook.com/1526746547562769",
   "source": [
    "https://reviews.birdeye.com/ease-hair-studio-168130519183406",
+   "https://www.yellowpages.com/burlington-ma/mip/ease-hair-studio-504489338",
    "https://www.easehairstudio.com/",
    "https://www.vagaro.com/thespaatease"
   ],
@@ -185,7 +187,7 @@
   "wrong": "Your web address, easehairstudio.com, now shows a Chinese company selling vacuum pumps.",
   "offer": "a button to book hair and facials",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bur-552",
@@ -285,50 +287,52 @@
   "id": "Bur-782",
   "name": "Law Office Of Michael J. Ring",
   "open": "probably",
-  "why": "Undated Yellow Pages and Avvo listings agree on the office; nothing against it",
+  "why": "Yellow Pages and Avvo listings agree on the office; all undated",
   "phone": "(617) 494-9992",
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Solo law office, Suite 307. Listings are undated.",
+  "note": "Law office, Suite 307. Only undated listings; the phone comes from Yellow Pages and its Localsearch copy.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://www.yellowpages.com/burlington-ma/mip/ring-michael-j-atty-572791545",
+   "https://ringmichaeljatty.localsearch.com/",
+   "https://www.avvo.com/all-lawyers/ma/burlington.html?page=2",
    "https://www.avvo.com/all-lawyers/ma/burlington.html"
   ],
   "date": "2026-12-25",
   "wrong": "I looked you up and couldn't find a website for your law office, only directory listings.",
   "offer": "what you handle and how to reach you",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bur-827",
   "name": "Your Space Landscape & Construction",
   "open": "yes",
-  "why": "On Cambridge's 2026 permitted leaf blower list with this phone",
+  "why": "On Cambridge 2026 permitted leaf blower list with this phone",
   "phone": "(781) 273-1950",
-  "phone_ok": "site",
+  "phone_ok": "listed",
   "website": "https://yspaceinc.com",
-  "website_state": "old",
-  "note": "Builds playgrounds, athletic courts, plazas and stonework. Their site is desktop-only and tiny on a phone.",
+  "website_state": "ask",
+  "note": "Builds landscapes and construction. Their site refused our request today (error 406), so it was not judged. Open yspaceinc.com on a phone before calling; the first look found it tiny on a phone.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
-   "https://yspaceinc.com/",
    "https://www.cambridgema.gov/-/media/Files/licensecommission/leafblowersandnoise/PermittedLeafBlowerList2026.pdf",
-   "https://www.checkbook.org/ma/burlington/landscapers/your-space-landscape-and-construction/eipoa"
+   "https://www.checkbook.org/ma/burlington/landscapers/your-space-landscape-and-construction/eipoa",
+   "https://yspaceinc.com/"
   ],
   "date": "2026-12-25",
-  "wrong": "Your website is tiny on a phone; I had to pinch to read it.",
-  "offer": "photos of your playgrounds and athletic courts",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bur-859",
@@ -339,20 +343,21 @@
   "phone_ok": "listed",
   "website": "",
   "website_state": "none",
-  "note": "Tax lawyer, licensed since 1975 per Avvo. No 2026 dated activity seen.",
+  "note": "Tax lawyer, licensed since 1975 per Avvo. No 2026 activity seen. The phone comes from Yellow Pages and its Localsearch copy.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://www.avvo.com/attorneys/01803-ma-bruce-haverberg-1347047.html",
-   "https://www.yellowpages.com/burlington-ma/mip/haverberg-bruce-a-566850270"
+   "https://www.yellowpages.com/burlington-ma/mip/haverberg-bruce-a-566850270",
+   "https://haverbergbrucea.localsearch.com/"
   ],
   "date": "2026-12-25",
   "wrong": "I looked you up and couldn't find a website for your practice, only directory listings.",
   "offer": "your tax services and how to reach you",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bur-885",
@@ -382,16 +387,16 @@
   "id": "Bur-918",
   "name": "Little Steps Child Care",
   "open": "probably",
-  "why": "Licensed child care listing updated April 2026 (Winnie); directory listings agree on phone",
+  "why": "Yellow Pages and Localsearch agree on address and phone; Winnie lists a licensed child care (undated in search)",
   "phone": "(781) 273-0027",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Small licensed child care. Only directory listings found, no website of its own.",
+  "note": "Small child care. Only directory listings found, no website of its own.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/333849019998877",
   "source": [
    "https://winnie.com/place/little-steps-child-care-burlington",
    "https://littlestepsincma.localsearch.com/",
@@ -401,7 +406,7 @@
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "ages you take and current openings",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bur-969",
@@ -477,25 +482,26 @@
   "id": "Bur-1066",
   "name": "Pence Self Defense Academy",
   "open": "probably",
-  "why": "Posts mirrored from their page run to Sept 2025; BBB and other listings agree; nothing against it",
+  "why": "Newest post mirrored from their page is Sept 2025; listings agree; nothing against it",
   "phone": "(781) 272-9709",
   "phone_ok": "listed",
   "website": "http://www.penceselfdefense.com",
   "website_state": "down",
-  "note": "Martial arts school. The web addresses listings give (penceselfdefense.com and .org) do not load at all.",
+  "note": "Martial arts school. penceselfdefense.com and .org, the addresses listings give, do not resolve. No proof dated 2026.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (1)",
   "page": "https://www.facebook.com/203940832955107",
   "source": [
    "https://www.localgymsandfitness.com/US/Burlington/203940832955107/Pence-Self-Defense-Academy",
-   "https://thumbtack.com/ma/burlington/self-defense/pence-self-defense-academy/service/103753245066101932"
+   "https://thumbtack.com/ma/burlington/self-defense/pence-self-defense-academy/service/103753245066101932",
+   "https://www.yellowpages.com/burlington-ma/mip/pence-self-defense-academy-2072062"
   ],
   "date": "2026-12-25",
   "wrong": "The website your listings point to, penceselfdefense.com, doesn't load at all.",
   "offer": "your class schedule and free trial week",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bur-1074",
@@ -598,12 +604,12 @@
   "id": "Bur-1129",
   "name": "CCC Seamless Gutters",
   "open": "probably",
-  "why": "BBB, Yellow Pages and other listings agree; no 2026-dated item found",
+  "why": "Yellow Pages and BBB category listing agree on address; no 2026 item found",
   "phone": "(781) 933-5011",
   "phone_ok": "listed",
   "website": "https://www.cccseamlessguttersma.com/",
   "website_state": "down",
-  "note": "Gutter company. Their web address shows 'Site not found'.",
+  "note": "Gutter company. Their web address shows 'Site not found'. Other firms are listed at the same street address.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -611,13 +617,14 @@
   "source": [
    "https://www.cccseamlessguttersma.com/",
    "https://www.yellowpages.com/burlington-ma/mip/ccc-seamless-gutters-3119366",
+   "https://bbb.org/us/ma/burlington/category/gutters",
    "https://bbb.org/us/ma/burlington/category/gutter-cleaning"
   ],
   "date": "2026-12-25",
   "wrong": "Your website, cccseamlessguttersma.com, just says 'Site not found'.",
   "offer": "photos of your gutter jobs, quote button",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bur-1157",
@@ -646,36 +653,37 @@
   "id": "Bur-1194",
   "name": "Winchester Mechanical Corporation",
   "open": "probably",
-  "why": "BBB and BuildZoom both list it at 215 Middlesex Tpke; nothing against it",
+  "why": "BBB and BuildZoom list it at 215 Middlesex Tpke; no dated sign of work seen",
   "phone": "(781) 935-0700",
   "phone_ok": "listed",
   "website": "",
-  "website_state": "none",
-  "note": "Listed as Winchester Mechanical Service Co.; mechanical and sheet metal work. Use 935-0700, not the number on record.",
+  "website_state": "ask",
+  "note": "Listed as Winchester Mechanical Service Co. Use 935-0700, not the number on record. winchestermechanical.com answers with a visitor check we did not pass, so open it on a phone first: it may be their site.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
    "https://bbb.org/us/ma/winchester/category/mechanical-contractors",
-   "https://www.buildzoom.com/contractor/winchester-mechanical-ser"
+   "https://www.buildzoom.com/contractor/winchester-mechanical-ser",
+   "http://www.winchestermechanical.com/"
   ],
   "date": "2026-12-25",
-  "wrong": "I looked for your company website and couldn't find one, only directory listings.",
-  "offer": "your HVAC work and a service number",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bur-1266",
   "name": "Highland Dental Studio",
   "open": "yes",
-  "why": "Google reviews about 2 months old, shown on Birdeye",
+  "why": "Google reviews about 2 months old on Birdeye",
   "phone": "(781) 552-5198",
   "phone_ok": "listed",
   "website": "http://middlesexdentallab.com/",
   "website_state": "down",
-  "note": "This is a dental lab (night guards, grills), not a dentist's office, going by its reviews. The web address on record doesn't open.",
+  "note": "A dental lab (night guards, grills), not a dentist's office, going by its reviews. The web address on record does not resolve. highlanddentalstudio.com is an unrelated Indiana dentist.",
   "skip": "",
   "ask_for": "",
   "stars": "5.0 (13)",
@@ -689,7 +697,7 @@
   "wrong": "The web address listed for you, middlesexdentallab.com, doesn't open.",
   "offer": "photos of your night guards and grills",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bur-1295",
@@ -720,12 +728,12 @@
   "id": "Bur-1331",
   "name": "Shea Murphy & Gulde Pc",
   "open": "probably",
-  "why": "Own site and several listings agree; no 2026-dated item found",
+  "why": "Regional directory, TrustAnalytica and Localsearch agree on office and phone; no dated 2026 work seen",
   "phone": "(781) 272-0900",
   "phone_ok": "listed",
   "website": "https://sheamurphygulde.com/",
-  "website_state": "old",
-  "note": "General practice firm, since 1958. Site is tiny on a phone and some images are broken.",
+  "website_state": "ask",
+  "note": "General practice firm since 1958. Their site showed a visitor check today, so it was not judged. Open it on a phone before calling; the first look found it tiny with broken pictures.",
   "skip": "",
   "ask_for": "",
   "stars": "4.2 (5)",
@@ -737,21 +745,21 @@
    "https://trustanalytica.org/us/ma/burlington/reviews/shea-murphy-gulde-pc"
   ],
   "date": "2026-12-25",
-  "wrong": "Your website is tiny on a phone and some of its pictures don't load.",
-  "offer": "practice areas and attorneys, easy to read",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bur-1669",
   "name": "Law Offices of Gary F Romagna & Associates",
   "open": "probably",
-  "why": "Several lawyer and business directory listings agree; no 2026-dated item found",
+  "why": "Avvo, Yellow Pages and Localsearch agree; no 2026 item found",
   "phone": "(781) 229-0077",
   "phone_ok": "listed",
   "website": "http://romagnalaw.com",
   "website_state": "uc",
-  "note": "General practice law office. romagnalaw.com, the domain in their email, only says under construction.",
+  "note": "General practice law office. romagnalaw.com says under construction. A Martindale listing shows another Burlington address (1 Van De Graaff Dr), so ask where they are now.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -759,13 +767,14 @@
   "source": [
    "http://romagnalaw.com/",
    "https://lawofficesofgaryfromagnaassociates.localsearch.com/",
+   "https://www.yellowpages.com/burlington-ma/mip/law-offices-of-gary-f-romagna-associates-535355842",
    "https://www.avvo.com/attorneys/01803-ma-gary-romagna-1364094.html"
   ],
   "date": "2026-12-25",
   "wrong": "Your website, romagnalaw.com, still says it's under construction.",
   "offer": "your practice areas and a consultation request",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bur-1703",
@@ -864,24 +873,25 @@
   "id": "Bur-1990",
   "name": "Hovasse Construction Inc.",
   "open": "probably",
-  "why": "BuildZoom shows permits in 2023 and 2024 at this address; nothing against it",
+  "why": "BuildZoom shows permits in recent years at this address; BBB listing agrees",
   "phone": "(781) 270-7909",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "Residential remodeler. BBB lists a different Burlington address. No 2026 activity seen.",
+  "note": "Residential remodeler. One BBB result shows 10 Central Ave instead. No 2026 activity seen.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/107461677579583",
   "source": [
-   "https://www.buildzoom.com/contractor/hovasse-construction-inc"
+   "https://www.buildzoom.com/contractor/hovasse-construction-inc",
+   "https://bbb.org/us/ma/burlington/category/building-contractors"
   ],
   "date": "2026-12-25",
   "wrong": "I looked for your website and couldn't find one, just directory listings.",
   "offer": "photos of your remodeling jobs",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Bur-2009",
