@@ -13,7 +13,7 @@ Look at `engine/props/index.jpg`: ready-made 3D things, each with parts that mov
 import { THREE, group, mesh, M, shiny, paint, ss, hump, pop, mix, lit, blob, still } from './engine/kit.js';
 import { van } from './engine/props/cars.js';
 import { moves } from './engine/props/moves.js';   // flyIn explode growUp hop swap trail confetti spring
-export default (S, D) => {                 // D.ink D.pop D.bg D.face (headline lettering) D.name D.opt
+export default (S, D) => {                 // D.main D.second (their two colors) D.back (what's behind it) D.ink D.face (headline lettering) D.name D.opt
   S.size = 1.6; S.tilt = .16; S.sway = .3; // size = the radius that has to fit, so a bigger number makes it smaller. sway = rocks gently (it has a front). Leave sway out and it turns all the way around (S.idle = speed)
   lit(S);                                  // bright flat colors
   const V = van({ color: D.pop, label: D.name }); V.position.y = -.9; S.R.add(V, blob(3.4, .35));   // S.R turns when dragged. S.T doesn't
@@ -28,9 +28,12 @@ export default (S, D) => {                 // D.ink D.pop D.bg D.face (headline 
 - Three beats, three clearly different pictures. Big moves, one at a time. Always a little life in it, also when nobody scrolls.
 - `still` is true for people who turned motion off: it has to look finished then.
 - It has to fill its box, read at 340 pixels wide, and stand out from the color behind it.
+- Behind it (`D.back`): the main color in classic and bold, a dark version of it in warm, a very light gray or tint in photo and clean. So in classic and bold nothing big in `D.pop` or `D.main`: that part is gone.
+- `S.span` = how much of the box's width it may take (0.84), `S.tall` = its height for one width (a standing figure 1.3, a truck 0.6). On a phone the box is about 245 high and the button sits in its bottom right corner.
+- A tap that plays longer than 4 seconds: `S.show = 6400` (ms) keeps the button away that long, or say it yourself with `S.busy = true` and `false`. `S.here = 1`: it plays right where it is, else it goes back to the start first.
 - Under 150 draws and 250,000 triangles.
 
 ## 3. Look, fix, look (4 minutes)
-`node engine/look.mjs piece 0,1,2,3` after every round. In-between steps: `0.5,1.5,2.5`. A tap: `TAP=900 node engine/look.mjs piece 0`. Three or four rounds: shape and size, then light and color, then the moves, then the details.
+`node engine/look.mjs piece 0,1,2,3` after every round. In-between steps: `0.5,1.5,2.5`. A tap: `TAP=900 node engine/look.mjs piece 0`. A clean picture of it for another page: `node engine/look.mjs still 3 photos/turtle.webp`. Three or four rounds: shape and size, then light and color, then the moves, then the details.
 Ask each time: what is it, in half a second? Would this owner laugh or say wow? What looks cheap? Fix that one thing.
 Stop at 10 minutes. Take out what isn't finished; two beats that land beat three that don't.

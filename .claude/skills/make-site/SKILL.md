@@ -75,6 +75,7 @@ Fix it. Then `node engine/check.mjs`. It opens every page on a phone and a compu
 | First phone screen: what they do in the customer's words, town and state, when to come, what it costs or how that works? | put it there before anything else |
 | What they get asked the most ("do you take my insurance?"): is the answer on the first phone screen, or one tap from it, and in the menu? | put it there |
 | Everybody and everything they named: is it there, by name, next to its own picture? | the people and the story go on the front page, not only on "about" |
+| Does it name anybody they said no to ("No DoorDash")? | say what they do want: "Order from us direct" |
 | Does it ever ask customers for what this owner is sick of? ("Call to check" for somebody who can't pick up, "text us about your car") | take it out |
 | Is every line on the first screen true on a Sunday night, on a holiday, at lunch, and after the last drop off? | say when to come, not when somebody's inside |
 | Every picture the right way up, shown once, soft ones small? | `photo.py set`, or out |

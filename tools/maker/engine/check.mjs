@@ -66,6 +66,8 @@ const facts = (n, text) => {
 for (const x of [].concat(site.season || [])) if (x.say) facts(`the line for the ${x.look} look`, String(x.say));
 for (const x of [].concat(site.season || [])) if (x.look == 'sale' && x.say && !A.includes(flat(String(x.say)).replace(/[.!]+$/, ''))) no('the line for the sale look', `“${x.say}” isn’t in answers.txt word for word. Add what the owner said there first`);
 // what the owner said that never made it onto the site
+// a company the owner wants nothing to do with doesn't get named on their own site
+const RIVALS = ['DoorDash', 'Uber Eats', 'Grubhub', 'Groupon', 'Yelp', 'Angi', 'Angie’s List', 'HomeAdvisor', 'Thumbtack', 'Slice', 'Booksy', 'Zocdoc', 'Zillow'], loose = n => n.replace(/[ ’]/g, '.?'), sworn = all => { for (const n of RIVALS) if (new RegExp(`(?:\\b(?:no|not on|never|hate|sick of|done with|don.?t (?:want|use|like)|nothing to do with|quit)\\b[^.\\n]{0,25}|don.?t want:[^\\n]{0,60})\\b${loose(n)}\\b`, 'i').test(own) && new RegExp(`\\b${loose(n)}\\b`, 'i').test(all) && !(n in ok)) no('every page', `they said no to ${n}, and the site names it. Say what they do want: “Order from us direct”`); };
 const said = all => {
   const S = flat(all + ' ' + (site.ask || []).join(' ') + ' ' + Object.keys(left).join(' ') + ' ' + Object.keys(ok).join(' ')), sp = new Set((S.match(phoneRe) || []).map(p => digits(p).slice(-10))), sn = new Set(nums(S)), src = answers.split('\n').filter(l => !/pretend owner/i.test(l)).join('\n');
   for (const p of new Set(src.match(phoneRe) || [])) if (!sp.has(digits(p).slice(-10))) no('answers', `the owner gave ${p} and it isn’t on the site. Use it, or put it in \`left\` with the reason`);
@@ -205,7 +207,7 @@ const looks = async () => { const c = await browser.newContext({ ...PHONE, reduc
 
 if (!args.length) { await real(); await plain(); await first(); await covered(); if (site.season) await looks(); }
 const run = async () => { for (let j; j = jobs.shift();) await view(...j); }; if (wide.length) { jobs.length = 0; await sizes(); } else await Promise.all([run(), run(), run(), sizes()]);
-if (!args.length) { said(alltext.join('\n') + '\n' + list.map(still).join('\n') + '\n' + [...links.keys()].join('\n')); landed(); }
+if (!args.length) { sworn(alltext.join('\n')); said(alltext.join('\n') + '\n' + list.map(still).join('\n') + '\n' + [...links.keys()].join('\n')); landed(); }
 
 // where every link goes
 try { const K = (await import('./kinds.mjs')).kindOf(site); if (!args.length && K?.list == 'menu' && [].concat(site.list || []).length && !/allerg/i.test(alltext.join(' '))) no('menu', `the food allergy line is missing. Under the menu: “Before placing your order, please inform your server if a person in your party has a food allergy.”`); } catch { }

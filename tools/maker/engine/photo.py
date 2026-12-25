@@ -471,6 +471,45 @@ def spread_near(im, solid):  # half see-through edge pixels take the color of th
     for r in (6, 2.5, 1): s = a.filter(ImageFilter.GaussianBlur(r)); out = Image.composite(s.convert('RGBA').convert('RGB'), out, s.getchannel(3).point(lambda v: 255 if v > 6 else 0))
     return out
 
+SIDES = ('left', 'top', 'right', 'bottom')
+def ink(im):  # what isn't background, white on black. None = the background isn't plain, so nobody can say
+    if im.mode == 'RGBA': return im.getchannel('A').point(lambda v: 255 if v > 60 else 0)
+    t = fit(im.convert('RGB'), 200); w, h = t.size; b = t.tobytes(); P = [b[i * 3:i * 3 + 3] for i in range(w * h) if i < w or i >= w * (h - 1) or i % w in (0, w - 1)]
+    c = [sorted(p[k] for p in P)[len(P) // 2] for k in range(3)]
+    if sum(max(abs(p[k] - c[k]) for k in range(3)) < 24 for p in P) < .6 * len(P): return None
+    D = ImageChops.difference(im.convert('RGB'), Image.new('RGB', im.size, tuple(c))).split(); return ImageChops.lighter(ImageChops.lighter(D[0], D[1]), D[2]).point(lambda v: 255 if v > 60 else 0)
+
+def edge(m, b, i, d=0):  # how much ink is on one side of a box, d pixels in
+    x0, y0, x1, y1 = b; q = [(x0 + d, y0, x0 + d + 1, y1), (x0, y0 + d, x1, y0 + d + 1), (x1 - d - 1, y0, x1 - d, y1), (x0, y1 - d - 1, x1, y1 - d)][i]
+    return m.crop(q).histogram()[255]
+
+def roomy(im, b):  # a crop that slices a bit off the shape gets that much bigger. Through the middle of it: left alone, and said
+    m = ink(im); W, H = im.size
+    if not m: return b, []
+    b = list(b); lim = [round(.08 * (b[2] - b[0])), round(.08 * (b[3] - b[1]))]; first = list(b); through = set()
+    for _ in range(3):
+        for i, by in ((0, -1), (1, -1), (2, 1), (3, 1)):
+            if i in through: continue
+            while edge(m, b, i) and 0 < b[i] < (W, H)[i % 2] and abs(b[i] - first[i]) < lim[i % 2]: b[i] += by
+            if edge(m, b, i) and 0 < b[i] < (W, H)[i % 2]: b[i] = first[i]; through.add(i)
+    return b, [SIDES[i] for i in sorted(through)]
+
+def sliced(im):  # the sides where the shape runs into the edge of the file. A letter that just fits isn't cut, a round one gets a lot wider further in
+    m = ink(im); out = []
+    if not m: return out
+    for i in range(4):
+        n = im.size[1 - i % 2]; d = max(3, round(.02 * im.size[i % 2])); a, b = edge(m, (0, 0, *im.size), i), edge(m, (0, 0, *im.size), i, d)
+        if a < .03 * n or im.mode == 'RGBA' and b <= a * 1.02: continue
+        if b > a * 1.02 and d * a * a / (b * b - a * a) < .006 * im.size[i % 2]: continue
+        out.append(SIDES[i])
+    return out
+
+def room(im):  # a hair of nothing around a cut out shape, so no edge gets flattened where it's shown
+    A = im.getchannel('A'); b = A.point(lambda v: 255 if v > 8 else 0).getbbox()
+    if not b: return im
+    im = im.crop(b); A = A.crop(b); k = max(2, round(.008 * max(im.size))); c = [round(v) for v in ImageStat.Stat(im.convert('RGB'), A.point(lambda v: 255 if v > 200 else 0)).mean] if A.getextrema()[1] > 200 else [0, 0, 0]
+    out = Image.new('RGBA', (im.width + 2 * k, im.height + 2 * k), (*c, 0)); out.paste(im, (k, k)); return out
+
 # ---------- one picture
 def whole(path, e, need=BIG):  # opened, turned and straightened: the picture that percents are counted on
     im, info = load(path, need); t = {90: Image.ROTATE_270, 180: Image.ROTATE_180, 270: Image.ROTATE_90}.get(e.get('turn', 0) % 360)
@@ -485,11 +524,19 @@ def make(path, e, logo=0, key=''):
     for b in e.get('blur', []): im = hide(im, b)
     if e.get('corners'): im = flatten(im, e['corners'], e.get('wide', 1))
     elif e.get('wide'): im = im.resize((round(im.width * e['wide']), im.height), Image.LANCZOS)
-    c = e.get('crop') and not e.get('corners')
-    if c: im = im.crop(box(e['crop'], im.size))
+    c = e.get('crop') and not e.get('corners'); all_ = im
+    art = (logo or e.get('cut')) and not e.get('corners') and not info['camera']; L = sliced(all_) if art else []; flat = [f'the logo touches the edge of the picture ({", ".join(L)}): a piece could be cut off. Ask for the original file'] if L else []
+    if c:
+        b = box(e['crop'], im.size)
+        if art: b, L = roomy(im, b); flat += [f'the crop goes through the logo ({", ".join(L)}): give it more room'] if L else []
+        im = im.crop(b)
     k = max(info['size']) / max(full.size); size = [round(v * k) for v in im.size] if not e.get('corners') else list(im.size)
     im = fit(im, BIG); before = im; what = kind(im, info, c or e.get('corners')) if not logo else 'art'; rgb = im.convert('RGB')
-    s, use, back = sharpness(rgb) if min(im.size) > 40 else (0, 0, 0); g = fit(rgb, 200).convert('L'); m = ImageStat.Stat(g).mean[0] / 2.55
+    s, use, back = sharpness(rgb) if min(im.size) > 40 else (0, 0, 0)
+    if c and s and what == 'photo':  # a piece is never sharper than the picture it's from: only its grain got bigger
+        w = fit(all_, BIG).convert('RGB'); s0, use0, _ = sharpness(w)
+        if s0 and s0 < .095: s = min(s, s0); use = min(use, round(use0 * max(im.size) / max(w.size)))
+    g = fit(rgb, 200).convert('L'); m = ImageStat.Stat(g).mean[0] / 2.55
     r = dict(size=size, clean=e.get('clean', 0), kind=what, sharp=s, use=use, back=back, light=round(m), dark=median(g, .5) < .13 and median(g, .97) < .5, warn=[], info=info)
     L = lines(rgb) if what == 'photo' and max(im.size) > 300 else None
     r['tilt'] = crooked(L) if L and not e.get('straighten') else 0
@@ -510,9 +557,9 @@ def make(path, e, logo=0, key=''):
     if e.get('bw'): a = im.getchannel('A') if im.mode == 'RGBA' else None; im = im.convert('L').convert('RGB'); a and im.putalpha(a)
     note = ''
     if logo and info['camera'] and im.mode == 'RGB': im = light(im, e, 1)[0].filter(ImageFilter.MedianFilter(3))
-    if e.get('cut') or logo and not e.get('whole'): im, note = cut(im, e.get('cut') or 1)
+    if e.get('cut') or logo and not e.get('whole'): im, note = cut(im, e.get('cut') or 1); im = room(im) if im.mode == 'RGBA' else im
     if what in ('photo', 'paper') and im.mode == 'RGB': im = im.filter(ImageFilter.UnsharpMask(.9, 45 if r.get('push', 1) < 1.5 and not e.get('clean') and not r['held'] else 25, 4 if e.get('clean') or r['held'] else 2))
-    r['note'] = note
+    r['note'] = '. '.join(flat + [note] if note else flat)
     return im, before, r
 
 def save(im, path, q=Q, r=None):
@@ -546,7 +593,7 @@ def judge(r):
         if r['light'] < 9 and r['good'] == 'big': r['good'] = 'small only'
     if r['held']: W.append('dark and grainy: left dark, a little smoothed. For more:  bright 1.3 clean')
     elif r['grainy'] and not r['clean']: W.append('grainy: try  clean')
-    if r['side']: W.append('maybe on its side: look')
+    if r['side']: W.append('maybe on its side: look at it turned, next to it in shots/photos.jpg')
     if r['tilt']: W.append(f'crooked: straighten {-r["tilt"]:g}'.replace('--', ''))
     if r['wash']: W.append(f'look: washed out, {r["wash"]}% of the middle is plain white and can’t be brought back. Ask for one with no flash'); r['good'] = 'small only' if r['good'] == 'big' else r['good']
     if r['tall']: W.append('look: as tall as a phone’s screen, could be a screenshot' if r['tall'] == 2 else 'look: the shape of a story, could have words or stickers on it')
@@ -680,27 +727,46 @@ def said(path='answers.txt'):  # what the answers say about the photos: "the gra
             if re.search(PIC_ + r'|\b(?:is|are|was|use|not|she\'?s|he\'?s|its|it\'?s) (?:in )?the (?:[\w-]+ ){0,3}ones?\b', x.replace('’', "'"), re.I) and not re.search(r'\bshow (?:prices|photos)\b|\bphotos? of (?:it|them) is (?:ok|fine)\b', x, re.I): out.append(x.strip())
     return list(dict.fromkeys(out))[:14]
 
-def looks():  # photos/look.txt as it is now: name -> its four spots
-    if not os.path.exists(LOOK): return {}
-    L = {}
-    for l in open(LOOK, encoding='utf-8').read().splitlines():
-        if l.startswith('#') or ':' not in l: continue
-        n, x = l.split(':', 1); x = [v.strip() for v in x.split('|')]; L[n.strip()] = (x + [''] * 4)[:4]
-    return L
+LEFT = 'photos/.look.json'  # what this script itself put in look.txt: name -> [sharp enough, who]. None = somebody wrote there
 
-def listing(R, was={}, all_=0):  # the lines it has stay as they are, new photos come under them, and what can be measured is filled in
-    old = looks(); L = {was.get(n, n): v for n, v in old.items()}; words_ = said()
+def rows():  # photos/look.txt as it is now, line by line: name, its four spots, the line itself. A line that isn't about a photo has no name
+    if not os.path.exists(LOOK): return []
+    out = []
+    for l in open(LOOK, encoding='utf-8-sig', errors='replace').read().splitlines():
+        n, on, x = l.partition(':'); x = [v.strip() for v in x.split('|', 3)]; out.append([n.strip(), (x + [''] * 4)[:4], l] if on and not l.startswith('#') else [None, None, l])
+    return out
+
+def looks(): return {n: v for n, v, _ in rows() if n}
+
+def listing(R, was={}, all_=0):  # what somebody wrote stays, word for word. Only a spot that's still the way this script left it changes, and new photos come under the others
+    L = rows(); words_ = said(); now = {}; out = []
+    try: left = json.load(open(LEFT, encoding='utf-8')) if L else {}
+    except (OSError, ValueError): left = {}
+    old = left.pop('#', []); rec = {was.get(n, n): v for n, v in left.items()}
     for r in R:
-        v = L.get(r['name'], [''] * 4); why = [w for w, on in (('blurry', r['small'] and not r['hazy'] and (r['sharp'] or 0) < .075), ('soft', r['small'] and not r['hazy'] and (r['sharp'] or 0) >= .075), ('hazy', r['hazy']), ('washed out', r['wash']), ('a screenshot', r['kind'] == 'shot'), ('very dark', r['dark'] and r['good'] != 'big')) if on]
-        if not v[2] or v[2].startswith('no: '): v[2] = '' if r['good'] == 'big' else 'no: ' + (', '.join(why) or 'too small')
-        num = re.findall(r'\d{3,}', r.get('src', '')); v[3] = v[3] or ' / '.join(x for x in words_ if any(re.search(rf'(?<!\d){k}(?!\d)', x) for k in num)); L[r['name']] = v
-    if all_: L = {n: v for n, v in L.items() if n in {r['name'] for r in R}}
+        why = [w for w, on in (('blurry', r['small'] and not r['hazy'] and (r['sharp'] or 0) < .075), ('soft', r['small'] and not r['hazy'] and (r['sharp'] or 0) >= .075), ('hazy', r['hazy']), ('washed out', r['wash']), ('a screenshot', r['kind'] == 'shot'), ('very dark', r['dark'] and r['good'] != 'big')) if on]
+        num = re.findall(r'\d{3,}', r.get('src', '')); now[r['name']] = ['' if r['good'] == 'big' else 'no: ' + (', '.join(why) or 'too small'), ' / '.join(x for x in words_ if any(re.search(rf'(?<!\d){k}(?!\d)', x) for k in num))]
+    for n, v, l in L:
+        if not n:
+            if not (l.startswith(('# Look at each photo big', '# name: what it shows', '# The answers about the photos.')) or l.startswith('# > ') and l[4:] in words_ + old): out.append((None, None, l))
+            continue
+        name = was.get(n, n); mine = rec.get(name) or ['', '']; is_ = v[:]
+        if name in now:
+            for k, i in ((0, 2), (1, 3)):
+                if v[i] == mine[k]: is_[i] = now[name][k]
+            rec[name] = [now[name][k] if v[i] == mine[k] else None for k, i in ((0, 2), (1, 3))]
+        elif all_ and not v[0] and not v[1] and v[2:] == mine: continue  # that photo is gone and nobody wrote anything
+        out.append((name, is_, l if name == n and is_ == v else f'{name}: ' + ' | '.join(is_)))
+    have = {n for n, _, _ in out}
+    for n, v in now.items():
+        if n not in have: rec[n] = v; out.append((n, ['', '', *v], f'{n}: ' + ' | '.join(['', '', *v])))
     top = ['# Look at each photo big (shots/photos.jpg), then fill in what’s empty. The build warns while a photo on the site has an empty spot.',
-           '# name: what it shows | which way is up (what hangs, hangs down; water falls; letters read) | sharp enough for full width: yes, no (no = saved small. Change it to yes and run photo.py again if it’s wrong) | who or what it is, if the answers say (- = they don’t)']
+           '# name: what it shows | which way is up (what hangs, hangs down; water falls; letters read; from above: shoes, plates and tools point up or down, not sideways) | sharp enough for full width: yes, no (no = saved small. Change it to yes and run photo.py again if it’s wrong) | who or what it is, if the answers say (- = they don’t)']
     if words_: top += ['# The answers about the photos. Put each one behind the photo it’s about:'] + ['# > ' + x for x in words_]
-    os.makedirs(OUT, exist_ok=True)
-    with open(LOOK, 'w', encoding='utf-8') as f: f.write('\n'.join(top + [f'{n}: ' + ' | '.join(v) for n, v in L.items()]) + '\n')
-    return [n for n, v in L.items() if not all(v[:3]) or words_ and not v[3]]
+    os.makedirs(OUT, exist_ok=True); here = {n for n, _, _ in out}
+    with open(LOOK, 'w', encoding='utf-8') as f: f.write('\n'.join(top + [l for _, _, l in out]) + '\n')
+    with open(LEFT, 'w', encoding='utf-8') as f: json.dump({'#': words_, **{n: v for n, v in rec.items() if n in here}}, f, ensure_ascii=False)
+    return [n for n, v, _ in out if n in now and (not all(v[:3]) or words_ and not v[3])]
 
 def everything():
     t = time.time(); E = edits()

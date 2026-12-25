@@ -1,5 +1,5 @@
 # Tests for engine/photo.py: makes bad pictures out of the demo ones in a temporary folder, runs the tool, checks what it says and saves. Run: python3 tests/photo.test.py
-import json, math, os, random, subprocess, sys, tempfile, time, unittest
+import importlib.util, json, math, os, random, subprocess, sys, tempfile, time, unittest
 from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageStat
 
 HERE = os.path.dirname(os.path.abspath(__file__)); TOOL = os.path.join(HERE, '..', 'engine', 'photo.py'); DEMO = os.path.join(HERE, '..', '..', '..', 'docs', 'demo', 'img')
@@ -154,7 +154,7 @@ class Photo(unittest.TestCase):
 
     def read_(self):
         with open(f'{self.dir}/photos/look.txt', encoding='utf-8') as f: return f.read()
-    def list_(self): return {l.split(':')[0]: [x.strip() for x in l.split(':', 1)[1].split('|')] for l in self.read_().splitlines() if not l.startswith('#')}
+    def list_(self): return {l.split(':')[0]: [x.strip() for x in l.split(':', 1)[1].split('|')] for l in self.read_().splitlines() if not l.startswith('#') and ':' in l}
     def test_the_list_to_fill_in(self):
         f = f'{self.dir}/photos/look.txt'; L = self.list_(); t = self.read_(); self.assertEqual(L['good'], ['', '', '', '']); self.assertEqual(L['haze'][2], 'no: hazy'); self.assertEqual(L['moved'][2], 'no: blurry'); self.assertIn('what hangs, hangs down', t); self.assertIn('Then fill in photos/look.txt', self.out)
         self.assertIn('7001', L['marked-7001'][3]); self.assertIn('# > Rex is the gray one, hes 11', t); self.assertIn('# > the white kitchen is NOT OURS', t); self.assertIn('# > rest is whatever', t); self.assertNotIn('0164', t); self.assertNotIn('coming', t)
@@ -164,6 +164,40 @@ class Photo(unittest.TestCase):
         self.assertEqual(warn(['good.webp']), []); self.assertIn('no: hazy', warn(['good'], ['haze'])[0])
         self.run_('set', 'good', 'as', 'the-meatballs'); L = self.list_(); self.assertEqual(L['the-meatballs'][0], 'a plate of meatballs'); self.assertNotIn('good', L); self.run_('set', 'the-meatballs', 'as', 'good')
         self.run_(); self.assertEqual(self.list_()['good'], ['a plate of meatballs', 'the plate lies flat', 'yes', '-'])  # what's filled in stays
+
+    def test_a_piece_is_never_sharper(self):  # a soft picture stays small only when it's cropped, even when the grain in the piece counts as sharp
+        spec = importlib.util.spec_from_file_location('photo_', TOOL); P = importlib.util.module_from_spec(spec); sys.dont_write_bytecode = True; spec.loader.exec_module(P); real = P.sharpness; f = f'{self.dir}/soft-one.jpg'; demo('p4').resize((1600, 1066)).save(f, quality=95)
+        def grade(e, whole, piece): P.sharpness = lambda im: ((whole if im.size == (1600, 1066) else piece), max(im.size), 0); r = P.make(f, e)[2]; P.sharpness = real; return P.judge(r)['good']
+        cut = {'crop': [20, 10, 70, 85]}; self.assertEqual(grade({}, .09, .12), 'small only'); self.assertEqual(grade(cut, .09, .12), 'small only'); self.assertEqual(grade(cut, .2, .12), 'big'); self.assertEqual(grade(cut, .2, .09), 'small only')
+
+    def test_a_logo_stays_whole(self):  # a crop that shaves the edge of a round logo gets a little bigger, there's air around it, and a file that's already cut is said
+        spec = importlib.util.spec_from_file_location('photo_', TOOL); P = importlib.util.module_from_spec(spec); sys.dont_write_bytecode = True; spec.loader.exec_module(P); f = f'{self.dir}/round.png'
+        def cut(circle, e={}, mode='RGB'):
+            im = Image.new(mode, (2000, 2000), 'white' if mode == 'RGB' else (0, 0, 0, 0)); ImageDraw.Draw(im).ellipse([v * 4 for v in circle], fill='#5a2a63'); im.resize((500, 500), Image.LANCZOS).save(f); im, _, r = P.make(f, e, 1); os.remove(f); return im, r['note']
+        def whole(im): b = im.getchannel('A').point(lambda v: 255 if v > 60 else 0).getbbox(); return b[0] > 1 and b[1] > 1 and b[2] < im.width - 1 and b[3] < im.height - 1, b[2] - b[0], b[3] - b[1]
+        im, note = cut((100, 80, 400, 380), {'crop': [19, 15, 63, 60], 'cut': 'edge'}); self.assertEqual(note, ''); ok, w, h = whole(im); self.assertTrue(ok); self.assertLess(abs(w - h), 3)
+        self.assertIn('the crop goes through the logo (bottom)', cut((100, 80, 400, 380), {'crop': [15, 10, 70, 40], 'cut': 'edge'})[1])
+        for mode in ('RGB', 'RGBA'):
+            self.assertIn('the logo touches the edge of the picture (bottom)', cut((20, 30, 480, 515), mode=mode)[1]); im, note = cut((0, 0, 499, 499), mode=mode); self.assertNotIn('touches', note); self.assertTrue(whole(im)[0])
+
+    def test_what_somebody_wrote_stays(self):  # word for word, however often photo.py runs. Only its own spots change
+        f = f'{self.dir}/photos/look.txt'; was = self.read_(); L = self.list_(); before = {l.split(':')[0]: l for l in was.splitlines() if not l.startswith('#')}
+        mine = {'good': 'good: a plate |  right way up  | no: grainy | off | the site', 'haze': 'haze:  |  | no: small | ', 'moved': 'moved: somebody moving |  | no: blurry | '}
+        def write(t):
+            with open(f, 'w', encoding='utf-8') as o: o.write(t)
+        try:
+            note = f'{self.dir}/photos/.look.json'
+            def said():
+                with open(note) as o: return json.load(o)
+            write('\n'.join(mine.get(l.split(':')[0], l) if not l.startswith('#') else l for l in was.splitlines()) + '\n# ask about the truck\nthe red one is not theirs\ngone-photo: the old sign | right way up | yes | -\ngone-too:  |  |  | \n')
+            for _ in range(2):
+                self.run_(); t = self.read_().splitlines(); [self.assertIn(x, t) for x in (*mine.values(), '# ask about the truck', 'the red one is not theirs', 'gone-photo: the old sign | right way up | yes | -')]; self.assertNotIn('gone-too:  |  |  | ', t)
+                self.assertEqual(sum(l.startswith('# Look at each') for l in t), 1); self.assertEqual(sum('Rex is the gray one' in l for l in t if l.startswith('#')), 1); [self.assertIn(before[n], t) for n in before if n not in mine]
+            self.run_('set', 'good', 'as', 'dinner'); self.assertEqual(self.list_()['dinner'][:3], ['a plate', 'right way up', 'no: grainy']); self.assertIn('off | the site', self.read_()); self.run_('set', 'dinner', 'as', 'good')
+            own = next(n for n in L if L[n][2] == 'no: too small' or L[n][2].startswith('no: ') and n not in mine); r = said(); self.assertIsNone(r['good'][0]); self.assertEqual(r[own][0], L[own][2])
+            r[own][0] = 'no: soft as butter'; open_ = open(note, 'w'); json.dump(r, open_); open_.close(); write(self.read_().replace(before[own], before[own].replace(L[own][2], 'no: soft as butter'))); self.run_(); self.assertEqual(self.list_()[own][2], L[own][2])  # its own word from last time does change
+            os.remove(note); write(self.read_().replace(before[own], before[own].replace(L[own][2], 'no: hmm'))); self.run_(); self.assertEqual(self.list_()[own][2], 'no: hmm')  # not known who wrote it: it stays
+        finally: write(was); os.path.exists(note) and os.remove(note)
 
     def test_old_names(self):
         self.run_('set', 'IMG_1', 'as', 'truck'); self.run_('set', 'truck', 'as', 'the plow'); out = self.run_('set', 'truck', 'warm', '2'); self.assertIn('photos/the-plow.webp', out)
