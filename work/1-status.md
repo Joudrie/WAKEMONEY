@@ -41,7 +41,7 @@ Every fault goes into the maker or the check, so the next site can’t have it. 
 | Landscaper | bold | 9 | 0 | 8 of 10, small fixes first | The plow bar opened the form without plowing picked, a cemented tower under “no cement” |
 | Dentist | classic, with a moving piece | 9 | 0 | 7.5 of 10, fix first | “Do you take my insurance?” wasn’t on the first phone screen, rows that looked like buttons, one partner called owner and the other not |
 | Dance studio | clean, with a moving piece | 14½ | ½ | 7 of 10, fix first | “Try a free class” wasn’t on the first phone screen, the round logo was cut flat, “Closed” was the biggest word |
-| Nail salon | bold, with a moving piece | 16 | 5 | judge has it | |
+| Nail salon | bold, with a moving piece | 16 | 5 | 8 of 10, small fixes first | A grainy photo shown big, the picture that comes with a texted link looked like another shop, no button to the rest of the pictures |
 | Pizza and subs | warm, with a moving piece | 18 | 5 | judge has it | |
 | Barber, grown from the front page they said yes to | its own | 15 | 4 | judge has it | None of the five styles kept the look of the front page |
 
