@@ -1,0 +1,67 @@
+{
+ "kind": "lawyer",
+ "style": "classic",
+ "what": "Law office",
+ "wants": { "ask-for-a-meeting": 1, "moving": 1 },
+ "name": "Keating Law Office",
+ "at": "159 Haven St",
+ "town": "Reading",
+ "state": "MA",
+ "zip": "01867",
+ "phone": "(781) 942-3663",
+ "email": "william@keatinglawoffice.com",
+ "social": { "facebook": "https://www.facebook.com/keatinglawoffice/" },
+ "colors": { "main": "#3a4657", "second": "#e0995a" },
+ "logo": { "file": "logo", "plate": 1 },
+ "piece": {
+  "use": "house",
+  "what": "A small white house with a front door that opens",
+  "hint": "Open the door",
+  "on": 0,
+  "bg": ["#dfe5ec", "#f3e2d0", "#dfe5ec", "#f3e2d0"],
+  "ink": "#3a4657",
+  "opt": { "built": 1, "open": 1, "keys": 3, "shutters": "#3a4657", "colors": { "wall": "#f6f4ee", "wing": "#e6eaee", "roof": "#3a4657", "door": "#cd7f32", "green": "#5c8a5a" } }
+ },
+ "home": {
+  "head": ["Buying a home,", "making a will"],
+  "say": "A family-owned law office in Reading. Call or email to set up a time to talk.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we handle"], "index": 0 }],
+   ["about", { "head": ["About the office"], "max": 1 }],
+   ["find", { "head": ["Come see us", "by appointment"] }],
+   ["note", { "line": "Not sure where to start? Call and ask", "act": "call" }]
+  ]
+ },
+ "first": "ask-for-a-meeting",
+ "second": "call",
+ "do": ["buying-a-home", "need-a-will", "after-a-death", "been-hurt", "send-papers", "directions"],
+ "actions": {
+  "ask-for-a-meeting": { "label": "Ask for a meeting", "short": "Meet", "icon": "calendar-days", "soon": "They say what it’s about and which days work. You call back." },
+  "buying-a-home": { "label": "Buying a home?", "icon": "house", "soon": "Who does what between the offer and the keys, step by step." },
+  "need-a-will": { "label": "Need a will?", "icon": "scroll-text", "soon": "The easy questions, answered at home before you meet." },
+  "after-a-death": { "label": "After a death", "icon": "heart-handshake", "soon": "What probate is, in plain words, and which papers to bring." },
+  "been-hurt": { "label": "Been hurt?", "icon": "message-circle", "soon": "A short private form: what happened, when and where." },
+  "send-papers": { "label": "Send papers", "icon": "upload", "soon": "An offer, a deed or a letter, or a photo of it, before they come in." }
+ },
+ "list": [
+  { "name": "", "items": [
+   { "name": "Residential real estate" },
+   { "name": "Estate planning" },
+   { "name": "Probate" },
+   { "name": "Personal injury" }
+  ] }
+ ],
+ "about": {
+  "text": [
+   "Keating Law Office is a family-owned law firm in Reading. The work is residential real estate, estate planning, probate and personal injury.",
+   "The office is on Haven Street. Call or email first, and we’ll set up a time."
+  ]
+ },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we handle"], "parts": [["list", {}], ["note", { "line": "Not sure where to start? Call and ask", "act": "call" }]] },
+  { "id": "about", "nav": "About", "head": ["About the office"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["The office"], "say": "Monday to Friday, by appointment. Please don’t send private details until we’ve talked. Writing to us doesn’t make us your lawyer.", "parts": [["find", {}]] }
+ ],
+ "notes": { "src": "The logo is redrawn from your own, and the list of what you handle came from your website, just to show you how it could look." }
+}

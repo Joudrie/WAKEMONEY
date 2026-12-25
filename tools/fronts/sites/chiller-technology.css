@@ -1,0 +1,4 @@
+/* a very wide logo: a bit smaller on a computer, so the picture the page picks is sharp enough */
+@media(min-width:900px){.top .brand .logo{width:280px}}
+/* between a tablet and a computer the names in the short list would run into the notes */
+@media(min-width:900px) and (max-width:1200px){.goes .g-t{font-size:1.15rem;font-stretch:100%}}

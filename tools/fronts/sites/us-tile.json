@@ -1,7 +1,7 @@
 {
  "kind": "builder",
  "style": "photo",
- "what": "Tile floors, kitchens and baths",
+ "what": "Tile, kitchens and baths",
  "wants": {
   "quote": 1,
   "moving": 0
@@ -22,7 +22,7 @@
   "second": "#e08a4e"
  },
  "home": {
-  "say": "Tile floors, backsplashes and showers in Lynn since 1994. Estimates are free.",
+  "say": "Tile floors, backsplashes and showers since 1994. Estimates are free.",
   "photo": "marble",
   "parts": [
    "do",
@@ -34,12 +34,9 @@
       "and showers"
      ],
      "only": [
-      "slate",
-      "terracotta",
       "glass",
       "pebbles",
-      "mosaic",
-      "flowers"
+      "travertine"
      ]
     }
    ],
@@ -48,7 +45,8 @@
     {
      "head": [
       "What we tile"
-     ]
+     ],
+     "max": 12
     }
    ],
    [
@@ -134,14 +132,14 @@
    "photo": "lit",
    "items": [
     {
+     "name": "Kitchen remodeling"
+    },
+    {
      "name": "Backsplashes"
     },
     {
      "name": "Mosaic panels",
      "note": "Over the stove"
-    },
-    {
-     "name": "Kitchen remodeling"
     }
    ]
   },
@@ -149,6 +147,9 @@
    "name": "Bathrooms",
    "photo": "shower",
    "items": [
+    {
+     "name": "Bathroom remodeling"
+    },
     {
      "name": "Showers",
      "note": "With benches and shelves in the wall"
@@ -158,9 +159,6 @@
     },
     {
      "name": "Walls around the tub"
-    },
-    {
-     "name": "Bathroom remodeling"
     }
    ]
   }
@@ -196,12 +194,12 @@
    "alt": "A marble floor of white octagons with small black squares"
   },
   {
-   "file": "shower",
-   "alt": "A tan tiled shower with a black granite bench and a pebble floor"
+   "file": "travertine",
+   "alt": "A tan stone floor with small dark squares at the corners"
   },
   {
-   "file": "closeup",
-   "alt": "Long glass tiles in blue, green and brown, close up"
+   "file": "shower",
+   "alt": "A tan tiled shower with a black granite bench and a pebble floor"
   },
   {
    "file": "lit",
@@ -210,10 +208,6 @@
   {
    "file": "heat",
    "alt": "Red heating mats on a floor, half covered with tile"
-  },
-  {
-   "file": "flowers",
-   "alt": "A stone backsplash with a line of small green and blue diamonds"
   }
  ],
  "about": {
@@ -221,7 +215,7 @@
    "“Every job is done with a great deal of care and patience to make it look absolutely flawless.”",
    "“Our customers deserve the best.”"
   ],
-  "photo": "closeup"
+  "photo": "mosaic"
  },
  "pages": [
   {
@@ -272,19 +266,6 @@
    "parts": [
     [
      "quote",
-     {}
-    ]
-   ]
-  },
-  {
-   "id": "about",
-   "nav": "About",
-   "head": [
-    "Tile since 1994"
-   ],
-   "parts": [
-    [
-     "about",
      {}
     ]
    ]

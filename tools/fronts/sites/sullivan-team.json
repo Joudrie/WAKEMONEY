@@ -1,0 +1,302 @@
+{
+ "kind": "realtor",
+ "style": "classic",
+ "what": "RE/MAX Beacon real estate",
+ "wants": {
+  "quote": 1,
+  "moving": 0
+ },
+ "name": "Sullivan Team",
+ "full": "Sullivan Team, RE/MAX Beacon",
+ "at": "100 Cummings Center, Suite 109D",
+ "town": "Beverly",
+ "state": "MA",
+ "zip": "01915",
+ "spot": "In the Cummings Center",
+ "phone": "(781) 771-9949",
+ "phones": [
+  "(781) 771-9929"
+ ],
+ "social": {
+  "facebook": "https://www.facebook.com/SullivanTeamRemax",
+  "instagram": "https://www.instagram.com/sullivanteamrealty/"
+ },
+ "colors": {
+  "main": "#1d3b63",
+  "second": "#c8313a"
+ },
+ "home": {
+  "head": [
+   "Kathy and Terry",
+   "know this coast"
+  ],
+  "say": "The Sullivan Team at RE/MAX Beacon has sold real estate on the North Shore since 1985.",
+  "google": "Kathy and Terry Sullivan, RE/MAX Beacon in Beverly, MA. Homes, condos, multi-families and waterfront on the North Shore since 1985.",
+  "photo": "rockport",
+  "parts": [
+   "do",
+   [
+    "facts",
+    {
+     "head": [
+      "Call either of us"
+     ],
+     "items": [
+      {
+       "name": "Kathy Sullivan",
+       "tel": "(781) 771-9949",
+       "label": "(781) 771-9949",
+       "say": "A Certified Residential Specialist who also helps with luxury homes."
+      },
+      {
+       "name": "Terry Sullivan",
+       "tel": "(781) 771-9929",
+       "label": "(781) 771-9929",
+       "say": "A Certified Probate Real Estate Specialist, if you’re settling an estate."
+      }
+     ]
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we sell"
+     ],
+     "max": 8
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Where we work"
+     ],
+     "only": [
+      "coast",
+      "sunset",
+      "neck",
+      "gloucester"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Here since 1982"
+     ]
+    }
+   ],
+   [
+    "find",
+    {
+     "head": [
+      "Our office"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Thinking of selling?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "search",
+  "open-houses",
+  "sold",
+  "market",
+  "tips",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "What’s my home worth?",
+   "short": "Home value"
+  },
+  "call": {
+   "label": "Call Kathy",
+   "short": "Call"
+  },
+  "search": {
+   "label": "Search homes",
+   "icon": "key",
+   "url": "https://sullivanteam.com/Properties/Search.php?NewSearch=1"
+  },
+  "open-houses": {
+   "label": "Open houses",
+   "icon": "calendar-days",
+   "url": "https://sullivanteam.com/Properties/OfficeListings.php?oh=1"
+  },
+  "sold": {
+   "label": "Homes we sold",
+   "icon": "house",
+   "url": "https://sullivanteam.com/Properties/AgentListings.php?stat=solds"
+  },
+  "market": {
+   "label": "How’s the market?",
+   "icon": "trending-up",
+   "soon": "Your monthly Essex County housing report, easy to read on a phone."
+  },
+  "tips": {
+   "label": "Buyer and seller tips",
+   "icon": "list",
+   "soon": "Your tips for buyers and sellers, one short page each."
+  },
+  "directions": {
+   "label": "Visit the office"
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Homes"
+    },
+    {
+     "name": "Luxury and waterfront"
+    },
+    {
+     "name": "Condos"
+    },
+    {
+     "name": "Multi-families"
+    },
+    {
+     "name": "Investment properties"
+    },
+    {
+     "name": "Homes in probate",
+     "note": "Terry can walk you through it"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "rockport",
+   "alt": "Fishing boats and a red shack with a flag in Rockport harbor",
+   "focus": "42% 50%"
+  },
+  {
+   "file": "coast",
+   "alt": "Houses above a rocky shore and a long beach, from the air"
+  },
+  {
+   "file": "sunset",
+   "alt": "A harbor town and its boats under an orange sky"
+  },
+  {
+   "file": "neck",
+   "alt": "A wooded point with a lighthouse and hundreds of sailboats, from the air"
+  },
+  {
+   "file": "gloucester",
+   "alt": "Boats passing a green point in Gloucester, from the air"
+  },
+  {
+   "file": "dusk",
+   "alt": "Boats resting in a harbor just after sunset"
+  }
+ ],
+ "about": {
+  "text": [
+   "Kathy and Terry are husband and wife. They’ve lived on the North Shore since 1982 and sold homes here since 1985.",
+   "They founded RE/MAX Advantage Real Estate and ran it for 30 years, from 1989 to 2019. Now they’re with RE/MAX Beacon.",
+   "In 2007 they were RE/MAX of New England’s Broker Owners of the Year."
+  ],
+  "photo": "dusk"
+ },
+ "pages": [
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Kathy and Terry"
+   ],
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "photos",
+     {
+      "head": [
+       "Where we work"
+      ],
+      "only": [
+       "coast",
+       "sunset",
+       "neck",
+       "gloucester"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Home value",
+   "head": [
+    "What’s my",
+    "home worth?"
+   ],
+   "say": "Tell us the address. The price opinion is free.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Reach us"
+   ],
+   "parts": [
+    [
+     "find",
+     {}
+    ],
+    [
+     "facts",
+     {
+      "head": [
+       "Our numbers"
+      ],
+      "items": [
+       {
+        "name": "Kathy",
+        "tel": "(781) 771-9949",
+        "label": "(781) 771-9949"
+       },
+       {
+        "name": "Terry",
+        "tel": "(781) 771-9929",
+        "label": "(781) 771-9929"
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "quote": {
+  "type": "ask",
+  "ask": [
+   "What’s the address?",
+   "When are you thinking of selling?",
+   "When’s a good time to call?"
+  ],
+  "words": "What is my home worth?"
+ }
+}

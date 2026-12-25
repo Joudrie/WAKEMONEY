@@ -40,3 +40,9 @@ Checked Dec 24, 2026. Facebook asks for a login, so a logo or photo that is only
 | Driscoll Freeman and Associates | Lynn | No logo or photo, nothing dated | |
 | Levenson Goldberg & Co | Woburn | Has a working website (dated look, 2026 at the bottom). No logo, every picture is stock | |
 | A.J. Black | Woburn | No picture we could open, nothing dated | |
+| Luis Auto Body | Peabody | No logo, sign or photo found. Only undated listings, and another shop is listed at the same address | |
+| Turn Key Auto Repair | Peabody | Their website says "deleted by the owner". The one shop photo may be a same-named shop in another state | Worth another look if the building matches |
+| Angela DiRusso | Lynnfield | Has a modern company page that works on a phone. Only one picture, with a face | |
+| Robert F. Commito MD | Stoneham | No logo, sign or photo found | |
+| Wu Rong-Jang DMD | Stoneham | On hold: nothing dated from 2026, and Sean should check by hand that it's still seeing patients | Own photos, old website: could be built after that check |
+| Fischer Neurology | Melrose | No logo or sign, only a small headshot on doctor directories | |
