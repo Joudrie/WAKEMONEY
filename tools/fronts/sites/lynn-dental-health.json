@@ -1,0 +1,241 @@
+{
+ "kind": "dentist",
+ "style": "clean",
+ "letters": "large",
+ "wants": {
+  "quote": 1,
+  "book": 0,
+  "moving": 1
+ },
+ "name": "Lynn Dental Health",
+ "what": "Dentist",
+ "at": "10 Kirtland St",
+ "town": "Lynn",
+ "state": "MA",
+ "zip": "01905",
+ "phone": "(781) 595-2552",
+ "hours": {
+  "mon": [
+   "9:00-18:00"
+  ],
+  "tue": [
+   "9:00-18:00"
+  ],
+  "wed": [
+   "9:00-18:00"
+  ],
+  "thu": [
+   "9:00-18:00"
+  ],
+  "fri": [
+   "9:00-18:00"
+  ],
+  "sat": [
+   "8:00-13:00"
+  ],
+  "sun": []
+ },
+ "colors": {
+  "main": "#0f3b66",
+  "second": "#ffd9b8"
+ },
+ "piece": {
+  "use": "tooth",
+  "hint": "Say hi",
+  "what": "A big shiny tooth that gets brushed and smiles",
+  "opt": {
+   "brush": "#e2703a",
+   "face3": "#0f3b66",
+   "smile": 1
+  }
+ },
+ "home": {
+  "say": "Dentistry and orthodontics on Kirtland Street in Lynn. Open six days a week.",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>4.7</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>422 reviews, counted by Birdeye</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The front desk, a chair, the sign outside.</span></div>"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Open on Saturday, too"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "The office"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Tooth hurts? Call first",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "quote",
+  "new-patient-forms",
+  "insurance-we-take",
+  "pay-a-bill",
+  "meet-the-dentists",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Ask for a visit",
+   "short": "Visit",
+   "icon": "calendar-days"
+  },
+  "new-patient-forms": {
+   "label": "Patient forms",
+   "icon": "clipboard-list",
+   "soon": "Your forms, filled out at home and not in the waiting room."
+  },
+  "insurance-we-take": {
+   "label": "Insurance we take",
+   "icon": "shield-check",
+   "soon": "Your list, so nobody has to call and ask."
+  },
+  "pay-a-bill": {
+   "label": "Pay a bill",
+   "icon": "credit-card",
+   "soon": "They pay by card. No waiting on a check."
+  },
+  "meet-the-dentists": {
+   "label": "Meet the dentists",
+   "icon": "users",
+   "soon": "A photo and a few words about each dentist."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Dentistry",
+     "note": "Call and tell us what you need"
+    },
+    {
+     "name": "Orthodontics",
+     "note": "Straightening teeth"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Lynn Dental Health is at 10 Kirtland St in Lynn. We’re here Monday to Friday from 9 to 6, and Saturday from 8 to 1.",
+   "Can’t come in during the week? Call and ask about a Saturday."
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "Which days work for you?",
+   "What do you need?"
+  ],
+  "photos": 0,
+  "type": "ask",
+  "words": "I’d like to come in for a visit.",
+  "message": 0
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Tooth hurts? Call first",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Ask us",
+   "head": [
+    "Ask for a visit"
+   ],
+   "say": "Write it down here, then call and read it to us. Please leave out anything private about your health.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "About the office"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "The office"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "ok": {
+  "4.7": "Birdeye, Dec 24 2026",
+  "422": "Birdeye, Dec 24 2026"
+ },
+ "notes": {
+  "beats": [
+   "Six days: Monday to Saturday.",
+   "Saturday: 8 to 1.",
+   "Kirtland Street: Call, and come on in."
+  ],
+  "src": ""
+ }
+}

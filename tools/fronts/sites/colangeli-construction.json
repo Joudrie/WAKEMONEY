@@ -233,7 +233,10 @@
    "What are you building?",
    "What town is it in?",
    "Do you have plans yet?"
-  ]
+  ],
+  "type": "ask",
+  "words": "I’m planning a project.",
+  "message": 0
  },
  "pages": [
   {

@@ -1,7 +1,10 @@
 {
  "kind": "lawyer",
  "style": "clean",
- "wants": { "quote": 1, "moving": 1 },
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
  "name": "William J. Griset, Jr.",
  "full": "Law Offices of William J. Griset, Jr.",
  "what": "Law office",
@@ -11,52 +14,221 @@
  "zip": "01940",
  "spot": "Building 1, Suite 4. In by the side door, turn right, first door on the right.",
  "phone": "(781) 246-3232",
- "phones": [{ "number": "1-800-529-5330", "label": "1-800-LAW-5330", "say": "Toll free" }],
- "colors": { "main": "#16324a", "second": "#e9d9a6" },
+ "phones": [
+  {
+   "number": "1-800-529-5330",
+   "label": "1-800-LAW-5330",
+   "say": "Toll free"
+  }
+ ],
+ "colors": {
+  "main": "#16324a",
+  "second": "#e9d9a6"
+ },
  "motif": "waves",
  "piece": {
   "use": "typewriter",
   "what": "A navy typewriter that types the names of his two newspaper columns",
   "hint": "Take a letter",
-  "opt": { "look": { "quiet": 1, "body": "#1d4a66", "dark": "#0d1c28", "trim": "#e0c274", "gild": "#eed694", "red": "#9a7420", "type": "#16324a", "ribbon": "#9a7420", "plate": "WILLIAM J. GRISET, JR.", "back": "LYNNFIELD", "seal": "WG", "env": ["#f8f1dc", "#ece0bd", "#16324a", "#7f9db3"], "wax": ["#9a7420", "#eed694", "#fff0c4"], "letter": ["Come in,", "sit down."], "tag": "Home", "wall": "two homes one family ", "docs": [[["Law of", "~the sea."], ["Legally", "~speaking."]], [["Come in,", "~sit down."]], [["The keys", "~are yours."]], [["Two homes,", "~one family."]]], "fast": ["law of", "the sea", "legally", "speaking"] } }
+  "opt": {
+   "look": {
+    "quiet": 1,
+    "body": "#1d4a66",
+    "dark": "#0d1c28",
+    "trim": "#e0c274",
+    "gild": "#eed694",
+    "red": "#9a7420",
+    "type": "#16324a",
+    "ribbon": "#9a7420",
+    "plate": "WILLIAM J. GRISET, JR.",
+    "back": "LYNNFIELD",
+    "seal": "WG",
+    "env": [
+     "#f8f1dc",
+     "#ece0bd",
+     "#16324a",
+     "#7f9db3"
+    ],
+    "wax": [
+     "#9a7420",
+     "#eed694",
+     "#fff0c4"
+    ],
+    "letter": [
+     "Come in,",
+     "sit down."
+    ],
+    "tag": "Home",
+    "wall": "two homes one family ",
+    "docs": [
+     [
+      [
+       "Law of",
+       "~the sea."
+      ],
+      [
+       "Legally",
+       "~speaking."
+      ]
+     ],
+     [
+      [
+       "Come in,",
+       "~sit down."
+      ]
+     ],
+     [
+      [
+       "The keys",
+       "~are yours."
+      ]
+     ],
+     [
+      [
+       "Two homes,",
+       "~one family."
+      ]
+     ]
+    ],
+    "fast": [
+     "law of",
+     "the sea",
+     "legally",
+     "speaking"
+    ]
+   }
+  }
  },
  "home": {
   "say": "Injury, family and business law in the Lynnfield Office Park. The first meeting is free.",
   "photo": "ship",
   "parts": [
    "do",
-   ["list", { "head": ["What we handle"] }],
-   ["about", { "head": ["He wrote about", "the law of the sea"], "max": 1, "more": "More about the lawyer" }],
-   ["hours", { "head": ["The office"] }],
-   ["note", { "line": "Not sure if you need a lawyer? Call and ask", "act": "call" }]
+   [
+    "list",
+    {
+     "head": [
+      "What we handle"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "He wrote about",
+      "the law of the sea"
+     ],
+     "max": 1,
+     "more": "More about the lawyer"
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "The office"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Not sure if you need a lawyer? Call and ask",
+     "act": "call"
+    }
+   ]
   ]
  },
  "first": "quote",
  "second": "call",
- "do": ["hurt-in-an-accident", "hurt-at-sea", "mediation", "divorce", "send-papers", "directions"],
+ "do": [
+  "hurt-in-an-accident",
+  "hurt-at-sea",
+  "mediation",
+  "divorce",
+  "send-papers",
+  "directions"
+ ],
  "actions": {
-  "quote": { "label": "Free first meeting", "short": "Meet" },
-  "hurt-in-an-accident": { "label": "Hurt in an accident?", "icon": "car", "soon": "What to write down, what to keep and when to call." },
-  "hurt-at-sea": { "label": "Hurt at sea?", "icon": "waves", "soon": "A page for fishermen, seamen and cruise passengers." },
-  "mediation": { "label": "Mediation", "icon": "heart-handshake", "soon": "How it works, and what both sides should bring." },
-  "divorce": { "label": "Divorce & custody", "icon": "users", "soon": "The first steps, in plain words." },
-  "send-papers": { "label": "Send papers", "icon": "upload", "soon": "They take a photo of a letter or a report and send it before you meet." }
+  "quote": {
+   "label": "Free first meeting",
+   "short": "Meet"
+  },
+  "hurt-in-an-accident": {
+   "label": "Hurt in an accident?",
+   "icon": "car",
+   "soon": "What to write down, what to keep and when to call."
+  },
+  "hurt-at-sea": {
+   "label": "Hurt at sea?",
+   "icon": "waves",
+   "soon": "A page for fishermen, seamen and cruise passengers."
+  },
+  "mediation": {
+   "label": "Mediation",
+   "icon": "heart-handshake",
+   "soon": "How it works, and what both sides should bring."
+  },
+  "divorce": {
+   "label": "Divorce & custody",
+   "icon": "users",
+   "soon": "The first steps, in plain words."
+  },
+  "send-papers": {
+   "label": "Send papers",
+   "icon": "upload",
+   "soon": "They take a photo of a letter or a report and send it before you meet."
+  }
  },
  "list": [
-  { "name": "", "items": [
-   { "name": "Personal injury", "note": "Car accidents, slip and fall, defective products, animal bites" },
-   { "name": "Injuries at sea", "note": "Commercial fishermen, merchant seamen, cruise ship passengers" },
-   { "name": "Family law", "note": "Divorce and child custody" },
-   { "name": "Business law", "note": "Disputes, planning and litigation" },
-   { "name": "Real estate law" },
-   { "name": "Discrimination", "note": "Age, disability and illness" },
-   { "name": "Mediation & arbitration", "note": "For lawyers, and for people without one" },
-   { "name": "Civil litigation" }
-  ] }
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Personal injury",
+     "note": "Car accidents, slip and fall, defective products, animal bites"
+    },
+    {
+     "name": "Injuries at sea",
+     "note": "Commercial fishermen, merchant seamen, cruise ship passengers"
+    },
+    {
+     "name": "Family law",
+     "note": "Divorce and child custody"
+    },
+    {
+     "name": "Business law",
+     "note": "Disputes, planning and litigation"
+    },
+    {
+     "name": "Real estate law"
+    },
+    {
+     "name": "Discrimination",
+     "note": "Age, disability and illness"
+    },
+    {
+     "name": "Mediation & arbitration",
+     "note": "For lawyers, and for people without one"
+    },
+    {
+     "name": "Civil litigation"
+    }
+   ]
+  }
  ],
  "photos": [
-  { "file": "ship", "alt": "A tall ship at the dock in the fog, with a wooden warehouse behind it", "focus": "62% 50%" },
-  { "file": "boston", "alt": "The Boston skyline at dusk, behind the dark cupola of an old building", "focus": "40% 45%" }
+  {
+   "file": "ship",
+   "alt": "A tall ship at the dock in the fog, with a wooden warehouse behind it",
+   "focus": "62% 50%"
+  },
+  {
+   "file": "boston",
+   "alt": "The Boston skyline at dusk, behind the dark cupola of an old building",
+   "focus": "40% 45%"
+  }
  ],
  "about": {
   "text": [
@@ -65,13 +237,92 @@
   ],
   "photo": "boston"
  },
- "quote": { "label": "Write my message", "ask": ["What’s it about, in a few words?", "What day suits you?"] },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "What’s it about, in a few words?",
+   "What day suits you?"
+  ],
+  "type": "ask",
+  "words": "Can I set up a first meeting?",
+  "message": 0
+ },
  "pages": [
-  { "id": "services", "nav": "Services", "head": ["What we handle"], "parts": [["list", {}], ["note", { "line": "Not sure if you need a lawyer? Call and ask", "act": "call" }]] },
-  { "id": "about", "nav": "About", "head": ["About", "the lawyer"], "parts": [["about", { "head": [] }]] },
-  { "id": "quote", "nav": "Meet", "head": ["Ask for", "a first meeting"], "say": "The first meeting is free. Please don’t send private details until we’ve talked.", "parts": [["quote", {}]] },
-  { "id": "contact", "nav": "Contact", "head": ["The office"], "say": "Please don’t send private details until we’ve talked. Writing to us doesn’t make us your lawyer.", "parts": [["hours", {}]] }
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we handle"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Not sure if you need a lawyer? Call and ask",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "About",
+    "the lawyer"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Meet",
+   "head": [
+    "Ask for",
+    "a first meeting"
+   ],
+   "say": "The first meeting is free. Please don’t send private details until we’ve talked.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "The office"
+   ],
+   "say": "Please don’t send private details until we’ve talked. Writing to us doesn’t make us your lawyer.",
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
  ],
- "ok": { "free": "their website: free initial consultations" },
- "notes": { "beats": ["At sea: Fishermen, seamen and cruise passengers.", "At home: Divorce, custody and real estate.", "At the table: Mediation instead of a fight."], "src": "The photos and the practice areas came from your own website." }
+ "ok": {
+  "free": "their website: free initial consultations"
+ },
+ "notes": {
+  "beats": [
+   "At sea: Fishermen, seamen and cruise passengers.",
+   "At home: Divorce, custody and real estate.",
+   "At the table: Mediation instead of a fight."
+  ],
+  "src": "The photos and the practice areas came from your own website."
+ }
 }

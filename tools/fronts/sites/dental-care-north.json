@@ -1,0 +1,273 @@
+{
+ "kind": "dentist",
+ "style": "classic",
+ "letters": "large",
+ "wants": {
+  "quote": 1,
+  "book": 0,
+  "moving": 1
+ },
+ "name": "Dental Care North",
+ "what": "Dentist",
+ "town": "Lynnfield",
+ "state": "MA",
+ "zip": "01940",
+ "phone": "(781) 334-2520",
+ "hours": {
+  "mon": [
+   "9:00-15:00"
+  ],
+  "tue": [
+   "14:00-20:00"
+  ],
+  "wed": [
+   "9:00-18:00"
+  ],
+  "thu": [
+   "15:00-21:00"
+  ],
+  "fri": [],
+  "sat": [
+   "9:00-15:00"
+  ],
+  "sun": []
+ },
+ "colors": {
+  "main": "#1f3d36",
+  "second": "#f0c674"
+ },
+ "piece": {
+  "use": "house",
+  "hint": "Open the door",
+  "what": "A small white dentist’s office with its lights on in the evening",
+  "opt": {
+   "built": 1,
+   "open": 1,
+   "deck": 0,
+   "sign": "DENTIST",
+   "shutters": "#1f3d36",
+   "flowers": "#f0c674",
+   "colors": {
+    "wall": "#f8f4e8",
+    "wing": "#ece6d4",
+    "roof": "#3d4a48",
+    "door": "#b4552f",
+    "green": "#4e8a5c"
+   }
+  }
+ },
+ "home": {
+  "say": "General dentistry in Lynnfield with Dr. John Kozlauska. Evenings on Tuesday and Thursday.",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>5.0</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>5 reviews on Google</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Work all day?",
+      "Come after"
+     ]
+    }
+   ],
+   [
+    "html",
+    {
+     "html": "<div class=\"yp\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z\"/><circle cx=\"12\" cy=\"13\" r=\"3.4\"/></svg><b>Your photos here</b><span>The front door, the chair, the team.</span></div>"
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Office hours"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Tooth hurts? Call first",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "quote",
+  "evening-visits",
+  "patient-forms",
+  "insurance",
+  "meet-the-dentist",
+  "hours"
+ ],
+ "actions": {
+  "call": {
+   "label": "Call us",
+   "short": "Call"
+  },
+  "quote": {
+   "label": "Ask for a visit",
+   "short": "Visit",
+   "icon": "calendar-days"
+  },
+  "evening-visits": {
+   "label": "Evening visits",
+   "icon": "moon",
+   "soon": "People will ask for a time on Tuesday or Thursday evening."
+  },
+  "patient-forms": {
+   "label": "Patient forms",
+   "icon": "clipboard-list",
+   "soon": "Your forms, to fill out at home."
+  },
+  "insurance": {
+   "label": "Insurance",
+   "icon": "shield-check",
+   "soon": "Your list of plans, so nobody has to call and ask."
+  },
+  "meet-the-dentist": {
+   "label": "Meet the dentist",
+   "icon": "user",
+   "soon": "A photo and a few words about Dr. Kozlauska."
+  }
+ },
+ "list": [
+  {
+   "name": "Regular visits",
+   "items": [
+    {
+     "name": "Checkups"
+    },
+    {
+     "name": "Cleanings"
+    },
+    {
+     "name": "X-rays"
+    }
+   ]
+  },
+  {
+   "name": "Repairs",
+   "items": [
+    {
+     "name": "Fillings"
+    },
+    {
+     "name": "Crowns"
+    },
+    {
+     "name": "Root canals"
+    },
+    {
+     "name": "Dentures"
+    },
+    {
+     "name": "Extractions"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Dental Care North is Dr. John Kozlauska’s dental office in Lynnfield.",
+   "We’re open until 8 on Tuesday and until 9 on Thursday, and on Saturday from 9 to 3."
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "What do you need?",
+   "Which days work for you?"
+  ],
+  "photos": 0,
+  "type": "ask",
+  "words": "I’d like to come in for a visit.",
+  "message": 0
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Tooth hurts? Call first",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Ask us",
+   "head": [
+    "Ask for a visit"
+   ],
+   "say": "Write it down here, then call and read it to us. Please leave out anything private about your health.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "About the office"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Office hours"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "ok": {
+  "5.0": "Birdeye, Dec 24 2026",
+  "5": "Birdeye: 5 Google reviews"
+ },
+ "notes": {
+  "beats": [
+   "Tuesday: Open until 8.",
+   "Thursday: Open until 9.",
+   "Saturday: 9 to 3."
+  ],
+  "src": ""
+ }
+}

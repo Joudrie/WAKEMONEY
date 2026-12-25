@@ -1,6 +1,6 @@
 # Chat 11: front pages, list B
-**Done:** 25 pages built, judged as the owner and fixed. The ones that were sent back get a second look.
-**Doing now:** seven more, places proven open but with no pictures (command chat's new rule, Dec 25): Woburn Brake, Mike's Custom, Lofa, Lynn Dental, Dental Care North, Kutchin Law, St. Ann's Preschool. The pattern is `callahan-auto-service`: their name as the sign, stars and count, one empty "Your photos here" spot.
+**Done:** 30 pages from list B, judged and fixed, 6 of them without photos (`callahan-auto-service` is the pattern). St. Ann’s Preschool was built and is too thin to show: skipped.
+**Doing now:** round 2 from the newest call plan, odd days, 42 places from days 5, 7, 11 and 13. Only judged pages get pushed.
 **Cards** `work/fronts/cards-11.json`, **skipped** `work/fronts/skipped-11.md`, **first 12 in one picture** `work/fronts/sheet-11-1.jpg`. Nothing is online.
 
 **Learned**

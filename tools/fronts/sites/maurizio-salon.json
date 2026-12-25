@@ -192,7 +192,10 @@
    }
   ],
   "label": "Write my message",
-  "how": "It writes the words. Then call and read them to us."
+  "how": "It writes the words. Then call and read them to us.",
+  "type": "ask",
+  "words": "I’d like to come in.",
+  "message": 0
  },
  "about": {
   "text": [
