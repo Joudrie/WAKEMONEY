@@ -6,7 +6,23 @@
 - **Done:** the going-live guide (`work/1-going-live.md`). Fresh readers tried it until the last one said yes, alone with an owner, for four made-up owners. Nobody has seen a real Cloudflare screen yet: the practice run by January 2 does that.
 - **Done:** online ordering. Three answers in the sheet: just show the menu, order by text or call, orders right into their own system.
 - **Done:** seasonal looks. Nine of them, one switch, they put themselves back. 100 sites: 2 minutes for one look, 6 for a whole year, and nothing on the sites changed when they went off.
-- **Running now:** round 3, with the frozen styles. Aim: 9 of 10, under 15 minutes, nothing broken.
+- **Stopped here on purpose, December 25** (Sean asked, to save the weekly allowance). Everything in `tools/maker/` builds and its tests are green. Start at **Pick up here**.
+
+## Pick up here
+Paste in a new chat: *Get branch claude/upbeat-goodall-63s6mj. Read chats/0-rules.md (on claude/keen-mayer-lpr33q) and work/1-status.md, then go on at “Pick up here”.*
+
+1. **The front page they said yes to has to be the first screen.** The biggest thing left, because that’s how Sean sells: about 80 places have a front page. Today `new.sh --front` keeps the piece, colors and words but opens with the style’s own first screen, and the judge asked “where’d my big train go?” (7 of 10). Nothing built yet. The plan: `work/1-unfinished/engine/front-page-home.txt`. Try it on the barber first, then all of them.
+2. **Put in the written but unused repairs:** `git apply work/1-unfinished/engine/batch5.patch`, then every test. It wasn’t tried in a browser after today’s other changes.
+3. **Dance school’s class schedule:** the builder’s own is better than the maker’s (age picked by itself when only one fits, “Closed this week” once, shorter rows). It’s in `work/1-unfinished/dance-school/parts` and `client`.
+4. **Look at what’s new and wasn’t looked at yet**, in all five styles: “First class: Free” as the first row, the second-kid line on the form’s page, “Drop in” as plain words, two lines above the buttons, the gold button in classic’s dark hours box, “Book with Rory”, one-line rows. They have no tests of their own.
+5. **Dentist’s last list (8 of 10):** “Ask us” by night guards opens an email box and should call; tab icon says K, not K&R; “first visit $149” opens the wrong spot on the page; on 320 wide the name prints over “Home” in the open menu; “Nervous?” is jammed under the heading on Hours.
+6. **Looks still bad:** lawyer in bold has the first button too low at 1280x720; barber in photo has a heading over its menu box at 360; photo without 3D shows the piece’s still picture tiny.
+7. **Then build again, 3 at a time,** new builders each time: landscaper, nail salon, pizza, contractor, groomer, electrician, body shop, lawyer, and two who were never built: real estate (11) and home daycare (12). Build, a minute of owner’s eyes (`owner.md`), fix, judge. Aim: 9 of 10, under 15 minutes, nothing broken.
+8. `season.test.mjs` was only run for classic and clean with today’s maker: run the rest.
+9. **Sheet:** “Try a class” (without “free”) and a lawyer’s “Free consultation” with online booking off still point at a booking page that isn’t there.
+10. `SITE.md` is full (25,597 of 25,600): cut something before adding. Missing in it: `client/<name>.js` only counts with a `parts/<name>.mjs`, and `people[].book`.
+
+**For the command chat:** the question sheet changed (`tools/maker/sheet/index.html`, the online copy is `docs/questions/index.html`). `known.json` and `sw.js` didn’t.
 
 ## Test sites, round 1
 Real times, start to finish, from the clock in each folder. The judge plays the owner.
@@ -52,6 +68,15 @@ Every fault goes into the maker or the check, so the next site can’t have it. 
 
 **Changing a finished site:** a fresh chat did five changes from one text message (price, closed days, a new line, Christmas look, a photo off) in under 6 minutes, 0 bad.
 
+## Test sites, round 4 (new: a helper looks as the owner for a minute, then the builder fixes)
+| Owner | Style | Minutes | Waiting | Judge | What was wrong |
+|---|---|---|---|---|---|
+| Dentist | classic, with a moving piece | 12, and 6 more for the owner’s-eyes list | 3 to 4 | 8 of 10, small fixes first (was 7.5) | “Ask us” opened an email box, the $149 link landed on the wrong spot, tab icon without the second dentist |
+| Dance studio | clean, with a moving piece | 21, and 7 more for the owner’s-eyes list | 6 | no grade: the judge was stopped early and only read it | No wrong facts found. A teacher named on all 15 classes, she only named three |
+| Barber, grown from the front page they said yes to | warm | 12 | 2 | 7 of 10, fix first | Facts and parts “a 9”, but the big train went into a small window: not the page they said yes to |
+
+So round 4 isn’t there yet: no 9, and two of three over 15 minutes with the fixes counted.
+
 ## Orders from the command chat (written down in chats/orders.md on the shared branch)
 - The website is the sundae, the moving piece is the cherry: one yes or no at the very end, and the site is finished without it.
 - Website and photos $800 first, just the website $700, the works $950, more than one place from $1,000. No lowest price anywhere in this repo.
@@ -68,5 +93,8 @@ Every fault goes into the maker or the check, so the next site can’t have it. 
 - When an owner says two different things, the site shows the safe one and we ask.
 
 ## Learned
+- The page they said yes to is the promise. Better parts don’t make up for losing it.
+- The builder stops seeing their own site. A helper who only looks as the owner, for a minute or two, found five things on the dentist’s; the builder’s own look had missed four of them.
+- Real shops’ practice answers stay out of this repo, also made-up ones. The barber’s aren’t here: write new ones in a folder outside.
 - Owners care most about two lines: what people like best about them, and what they’re sick of explaining. Both belong on the first phone screen.
 - A check on one phone and one computer isn’t enough. It tries nine screen sizes now.

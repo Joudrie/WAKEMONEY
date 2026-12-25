@@ -63,7 +63,7 @@ Read `engine/SITE.md` (every field), and run `node engine/kinds.mjs <kind>`: one
 ## 3. The moving piece
 Only when `wants.moving` is 1. Read [piece.md](piece.md). 10 minutes. With `--front` there's one already.
 
-**Grown from a front page (`--front`)?** They said yes to THAT page. It's the first screen of the new site as it is: the same big name, the same piece at the same size, the same colors and the ride under it. Don't trade it for a style's own first screen, however pretty. The style is only for what comes after it. Whatever that page said and the site doesn't (a button, a link, "free" parking) goes into one question.
+**Grown from a front page (`--front`)?** They said yes to THAT page. It's the first screen of the new site as it is: the same big name, the same piece at the same size, the same colors and the ride under it. Don't trade it for a style's own first screen, however pretty. The style is only for what comes after it. The maker doesn't do this by itself yet (plan: `work/1-unfinished/engine/front-page-home.txt`): until then, get as close as you can in your own folder and tell Sean what's different. Whatever that page said and the site doesn't (a button, a link, "free" parking) goes into one question.
 
 ## 4. Two look-overs, then done
 **First look-over: as a customer on a phone.** `node engine/look.mjs home <page>`, then the other pages, two at a time. Look at the pictures yourself.

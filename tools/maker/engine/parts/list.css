@@ -111,3 +111,20 @@
 .i-price .i-call{position:relative;z-index:1}
 .item.is-paid{padding-right:0}.item.is-paid .i-dots{visibility:visible}.item.is-paid .i-to{position:static;translate:none;margin-left:.4em;font-size:1em}
 .l-do{margin-top:36px}[data-style=classic] .l-do{justify-content:center}[data-style=photo] .l-do{padding:0 var(--pad) 56px}
+/* no price, no dots: they would lead to nothing */
+.item:not(:has(.i-price,[data-fact=price],.i-prices .btn)) .i-dots{visibility:hidden}
+/* the departures board. A flap is as wide as the board allows, --n of them in a row */
+.fb{--fb:color-mix(in srgb,var(--main) 36%,#0a0c0b);container-type:inline-size;box-sizing:border-box;width:100%;max-width:calc(var(--n)*58px);padding:16px 14px;border-radius:min(var(--rad),16px);background:var(--fb);color:#fff;box-shadow:inset 0 0 0 4px var(--second)}
+.fb ul{list-style:none;margin:0;padding:0;display:grid;gap:clamp(12px,2.6cqw,22px)}.fb li{margin:0;padding:0;border:0}
+.fb-g+.fb-g{margin-top:28px}.fb h3{margin:0 0 12px;color:#fff;text-align:left}.fb-note{margin:-6px 0 12px;color:#fff}
+.fb li a{display:block;color:#fff;text-decoration:none}
+.fl{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:max(2px,.45cqw)}.fl+.fl{margin-top:max(2px,.45cqw)}
+.fl i{display:grid;place-items:center;aspect-ratio:.7;border-radius:max(2px,.5cqw);background:linear-gradient(#171918 49%,#000 49% 52%,#212423 52%);color:#fff;font:600 calc(104cqw/var(--n))/1 var(--text),sans-serif;letter-spacing:0;animation:flap .5s var(--d) backwards}
+.fb.wait .fl i{animation-play-state:paused}
+.fb-say{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;margin-top:7px;font-size:1.0625rem;line-height:1.35;color:#fff}.fb-p{display:flex;flex-wrap:wrap;gap:2px 16px;margin-left:auto}.fb-p .i-price{color:#fff;font-size:1.15rem;line-height:1.35}[data-style=classic] .fb{margin-inline:auto}.fb-say .i-to{margin-left:auto}.fb-p+.i-to{margin-left:0}
+@keyframes flap{from{transform:rotateX(-90deg)}60%{transform:rotateX(18deg)}}
+@media(prefers-reduced-motion:reduce){.fl i{animation:none}}
+[data-style=photo] .fb{margin-bottom:44px}
+@media(min-width:900px){.fb{padding:26px}[data-style=photo] .fb{width:auto;margin:0 auto 64px var(--pad)}}
+@media print{.fb{background:none;color:#000;box-shadow:none}.fl{display:none}.fb .sr{position:static;width:auto;height:auto;clip:auto;clip-path:none}}
+.fb .sr{white-space:nowrap}

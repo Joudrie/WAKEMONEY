@@ -36,3 +36,6 @@
 .v-find .row .v-first{flex:1 1 100%}
 /* clean on a phone: a long number and “Directions” next to each other when they fit, else under each other */
 @media(max-width:899px){[data-style=clean] .v-do{display:flex;flex-wrap:wrap}[data-style=clean] .v-do .btn{flex:1 1 auto}[data-style=clean] .v-do .btn:first-child{flex-basis:100%}}
+.v-off{margin:14px 0 0;font-weight:600}.v-off+.row{margin-top:10px}.v-do .v-off{grid-column:1/-1;flex-basis:100%;margin:4px 0 0}
+/* in classic's dark box the first button has the second color, like on the front */
+[data-style=classic] .p-hours.p-hours .btn.main{background:var(--btn);border-color:var(--btn);color:var(--onbtn)}

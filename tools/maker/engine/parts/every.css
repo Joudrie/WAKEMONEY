@@ -106,3 +106,5 @@ main>.speaks{border-bottom:1px solid var(--line)}
 @media(min-width:900px){body:has(>.tbar) .part{--top:60px}}
 /* a number, an email or an address in somebody's words */
 .in-say{padding-block:11px;color:inherit;font-weight:600;overflow-wrap:anywhere}.is-to .in-say{position:relative;z-index:1}
+.p-off{margin:10px 0 0;font-weight:600}
+.p-deal{margin:10px 0 0}

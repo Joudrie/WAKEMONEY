@@ -14,3 +14,5 @@
 [data-style=classic] .names{text-align:center;border-top-width:1px}[data-style=classic] .names p{margin-inline:auto}
 [data-style=photo] .p-people .names{margin:0 var(--pad)}
 @media (min-width:900px){.names{column-gap:48px}.names.n2,.names.n4{grid-template-columns:1fr 1fr}.names:is(.n3,.n5,.n6,.n7){grid-template-columns:repeat(3,minmax(0,1fr))}.names:is(.n1,.n2,.n3) li{border-bottom:0;padding-top:24px}.names h3{font-size:clamp(2.2rem,3.6vw,3.4rem)}.names:is(.n1,.n2) h3{font-size:clamp(2.6rem,5vw,4.4rem)}.names.n7 h3{font-size:1.9rem}.names.n1 p{font-size:1.25rem}}
+.n-line{margin:0;font-size:1.35rem;line-height:1.4}.n-line b{font-weight:700}[data-style=photo] .p-people .n-line{margin-inline:var(--pad)}[data-style=classic] .n-line{text-align:center}
+.n-go{display:block;color:inherit;text-decoration:none}.n-go span,.n-book{display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:.25em}

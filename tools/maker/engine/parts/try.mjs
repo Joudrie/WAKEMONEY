@@ -1,12 +1,24 @@
 // "Try a class": pick an age, see only the classes that fit, and it writes the text or email. It's the quote section with quote.type: 'try'. The choices are site.classes, or quote.what: ['Toddler room', { name, ages: [1, 2], say }]. Script: client/try.js.
 import { DAY, NAME, time } from '../client/when.js';
 import { ends, field } from './send.mjs';
-import { ages, me, tell, KID, GROWN } from './lib.mjs';
+import { ages, me, tell, trial, KID, GROWN } from './lib.mjs';
 const lab = (a, b) => a > 17 ? 'Grownup' : !a && b < 17 ? `Under ${b + 1}` : a == b ? String(a) : b - a == 1 ? `${a} or ${b}` : `${a} to ${b}`;
+const kid = c => { const t = [c.name, c.group, c.who].join(' '); return KID.test(t) && !GROWN.test(t); }, dayOf = c => DAY.indexOf(String(c.day || '').slice(0, 3).toLowerCase());
+// A class the way the form and the schedule both name it: “Ballet 1, Monday at 5:30 pm”
+export const full = c => { const d = dayOf(c), at = c.from ? time(c.from, 1) : ''; return `${c.name}${d < 0 ? '' : `, ${NAME[d]}${at ? ` at ${at}` : ''}`}`; };
+// The classes somebody can try. Where that's free, one that costs money to walk into isn't offered, unless it says try: 1. A price by the month is no reason
+export const tries = (site, free) => { const L = (site.classes || []).filter(c => c?.name && c.try !== 0 && c.try !== false), F = free ? L.filter(c => !c.price || c.try || /month|term|season|semester|year|week/i.test(c.price)) : L; return F.length ? F : L; };
+// The age buttons of a schedule, made from its classes: 3-4, 5-6, 7-9, Grownups. fit = which classes. Under two = no use
+export const bands = L => {
+  const C = L.map(c => ({ A: ages(c), kid: kid(c) })), K = C.filter(c => c.A).map(c => c.A), out = []; if (K.length < 2 || K.length < L.length / 2) return [];
+  for (let y = Math.min(...K.map(a => a[0])); y < 18;) { const on = K.filter(a => a[0] <= y && y <= a[1]), st = on.filter(a => a[0] == y); if (!on.length) { y++; continue; } let b = Math.min(17, ...(st.length ? st : on).map(a => a[1])); for (const a of K) if (a[0] > y && a[1] <= b) b = a[0] - 1; out.push([y, b]); y = b + 1; }
+  if (K.some(a => a[1] > 17)) out.push([18, 99]);
+  const G = []; for (const [a, b] of out) { const fit = C.map((c, i) => (c.A ? c.A[0] <= b && a <= c.A[1] : a < 18 || !c.kid) ? i : -1).filter(i => i >= 0), l = G.at(-1); if (l && a < 18 && l.b == a - 1 && l.fit.join() == fit.join()) l.b = b; else G.push({ a, b, fit }); }
+  return G.length < 2 ? [] : G.map(g => ({ name: g.a > 17 ? 'Grownups' : !g.a ? `Under ${g.b + 1}` : g.a == g.b ? String(g.a) : `${g.a}-${g.b}`, fit: g.fit }));
+};
 export const tryForm = (site, h) => {
-  const q = site.quote, n = h.uid(), e = h.esc, day = c => DAY.indexOf(String(c.day || '').slice(0, 3).toLowerCase()), free = /\bfree\b/i.test([q.words, q.label, h.label?.('quote'), h.pages?.find(p => p.id == h.here?.())?.head].join(' ')), own = [].concat(q.what || []).filter(Boolean).map(c => typeof c == 'string' ? { name: c } : c);
-  const C = (own.length ? own : (site.classes || []).filter(c => c?.name && c.try !== 0 && c.try !== false && (!free || !c.price || c.try))).map(c => { const d = day(c), at = c.from ? time(c.from, 1) : ''; return { ...c, A: ages(c), kid: KID.test([c.name, c.group, c.who].join(' ')) && !GROWN.test([c.name, c.group, c.who].join(' ')), full: `${c.name}${d < 0 ? '' : `, ${NAME[d]}${at ? ` at ${at}` : ''}`}`, small: c.say || [[c.who, c.with && `with ${c.with}`].filter(Boolean).join(', '), c.note || (c.ask && 'Call first') || (c.drop && 'Drop in'), c.price && (typeof c.price == 'number' ? `$${c.price}` : c.price)].filter(Boolean).join('. '), when: d < 0 ? '' : `${NAME[d].slice(0, 3)} ${c.from ? c.to ? `${time(c.from)} to ${time(c.to, 1)}` : at : ''}`.trim() }; }); if (!C.length) return '';
-  // where it's a free class, one that costs money to walk into isn't offered, unless it says try: 1
+  const q = site.quote, n = h.uid(), e = h.esc, free = /\bfree\b/i.test([q.words, q.label, h.label?.('quote'), h.pages?.find(p => p.id == h.here?.())?.head].join(' ')) || !!trial(site, h)?.free, own = [].concat(q.what || []).filter(Boolean).map(c => typeof c == 'string' ? { name: c } : c);
+  const C = (own.length ? own : tries(site, free)).map(c => { const d = dayOf(c), at = c.from ? time(c.from, 1) : ''; return { ...c, A: ages(c), kid: kid(c), full: full(c), small: c.say || [[c.who, c.with && `with ${c.with}`].filter(Boolean).join(', '), c.note || (c.ask && 'Call first') || (c.drop && 'Drop in'), c.price && (typeof c.price == 'number' ? `$${c.price}` : c.price)].filter(Boolean).join('. '), when: d < 0 ? '' : `${NAME[d].slice(0, 3)} ${c.from ? c.to ? `${time(c.from)} to ${time(c.to, 1)}` : at : ''}`.trim() }; }); if (!C.length) return '';
   // ages with the same classes are one choice. A class without an age is for everybody, one for kids not for grownups. 18 stands for a grownup
   const G = []; for (let y = 0; y < 19; y++) { const fit = C.map((c, i) => (c.A ? y == 18 ? c.A[1] > 17 : c.A[0] <= y && y <= c.A[1] : y < 18 || !c.kid) ? i : -1).filter(i => i >= 0), k = fit.join(' '), l = G.at(-1); if (!fit.some(i => C[i].A)) continue; if (l && l.k == k && l.b == y - 1 && y < 18) l.b = y; else G.push({ a: y, b: y, k }); }
   if (G.length > 1) C.forEach(c => { if (!c.A) tell(`“${c.name}” has no age we can read, so the form offers it with every age${c.kid ? ' but grownups' : ''}. Give it one: "ages": [5, 7].`); else if (c.ages == null && c.A[1] == 17 && /\+|\b(up|older|over)\b/i.test(c.who)) tell(`the form takes “${c.who}” (${c.name}) as ${c.A[0]} to 17. Grownups can come too? "ages": [${c.A[0]}, 99].`); });

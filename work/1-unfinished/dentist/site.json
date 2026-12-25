@@ -1,0 +1,501 @@
+{
+ "sample": 1,
+ "kind": "dentist",
+ "style": "classic",
+ "wants": {
+  "book": 0,
+  "people": 1,
+  "docs": 1,
+  "faq": 1,
+  "emergency": 1,
+  "moving": 1,
+  "text": 0
+ },
+ "name": "Kowalczyk & Rao Family Dental",
+ "what": "Dentist",
+ "at": "305 Pell St",
+ "town": "Woburn",
+ "state": "MA",
+ "spot": "First floor, ramp and lot in back",
+ "phone": "(781) 555-0110",
+ "email": "frontdesk@kowalczykdental.example",
+ "web": "https://www.kowalczykdental.example",
+ "hours": {
+  "mon": [
+   "8:00-17:00"
+  ],
+  "tue": [
+   "8:00-19:00"
+  ],
+  "wed": [
+   "8:00-17:00"
+  ],
+  "thu": [
+   "8:00-19:00"
+  ],
+  "fri": [
+   "8:00-13:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "break": "12:00-13:00",
+ "hoursNote": "Phones are off 12 to 1 for lunch",
+ "holidays": [
+  {
+   "on": "2026-12-24",
+   "until": "2026-12-27",
+   "hours": []
+  },
+  {
+   "on": "2027-01-01",
+   "name": "New Year’s Day",
+   "hours": []
+  }
+ ],
+ "license": [
+  "Dr. Anselm Kowalczyk and Dr. Priya Rao, partners"
+ ],
+ "colors": {
+  "main": "#47203f",
+  "second": "#f7b36a",
+  "ours": 1
+ },
+ "first": "call",
+ "second": "new",
+ "actions": {
+  "call": {
+   "label": "Call the office",
+   "short": "Call"
+  },
+  "new": {
+   "label": "New patients",
+   "short": "New here"
+  }
+ },
+ "dock": [
+  "new",
+  "services",
+  "directions"
+ ],
+ "home": {
+  "head": [
+   "Half our patients",
+   "are nervous"
+  ],
+  "say": "They had a bad dentist when they were little. You can say stop any time.",
+  "google": "Dentist at 305 Pell St in Woburn. Cleanings, fillings, crowns, dentures, kids from age 3. Nervous? Put your hand up any time and we stop.",
+  "rows": [
+   {
+    "name": "Your insurance?",
+    "price": "See the list",
+    "to": "new#insurance"
+   },
+   {
+    "name": "No insurance, first visit",
+    "price": "$149",
+    "to": "new#noinsurance"
+   }
+  ],
+  "parts": [
+   [
+    "insurance",
+    {
+     "head": [
+      "Do you take",
+      "my insurance?"
+     ],
+     "say": "No insurance? Your first visit is $149: exam, x-rays and cleaning."
+    }
+   ],
+   [
+    "feature",
+    {
+     "id": "same",
+     "head": [
+      "The same hygienist",
+      "every time"
+     ],
+     "text": [
+      "If you want Joanne every time, you get Joanne. Same with Tyrell."
+     ],
+     "photo": "tags",
+     "act": "people",
+     "label": "Who you’ll see"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "only": [
+      "Regular visits",
+      "Fixing a tooth",
+      "Extras"
+     ]
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "Who you’ll see"
+     ],
+     "tone": "tint",
+     "bare": [
+      "Joanne",
+      "Tyrell"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Hours and directions"
+     ]
+    }
+   ]
+  ]
+ },
+ "list": [
+  {
+   "name": "Regular visits",
+   "items": [
+    {
+     "name": "Cleanings and checkups"
+    },
+    {
+     "name": "Kids from age 3"
+    }
+   ]
+  },
+  {
+   "name": "Fixing a tooth",
+   "items": [
+    {
+     "name": "Fillings",
+     "note": "Closes up a cavity"
+    },
+    {
+     "name": "Crowns",
+     "note": "A cap over a tooth that’s broken or worn down"
+    },
+    {
+     "name": "Root canals",
+     "note": "Front teeth only. We send you out for the back ones"
+    },
+    {
+     "name": "Dentures",
+     "note": "New ones, and fixing the ones you have"
+    }
+   ]
+  },
+  {
+   "name": "Extras",
+   "items": [
+    {
+     "name": "Night guards",
+     "note": "You wear it to bed, so your teeth don’t grind on each other"
+    },
+    {
+     "name": "Whitening",
+     "price": "$249"
+    }
+   ]
+  },
+  {
+   "name": "New patient, no insurance",
+   "items": [
+    {
+     "name": "First visit",
+     "note": "Exam, x-rays and cleaning",
+     "price": "$149"
+    }
+   ]
+  }
+ ],
+ "insurance": {
+  "takes": [
+   "Delta Dental",
+   "Blue Cross Blue Shield",
+   "MetLife",
+   "Guardian"
+  ],
+  "some": [
+   [
+    "MassHealth",
+    "Kids only"
+   ]
+  ],
+  "else": [
+   "Anything else",
+   "Call and Bernadette will look it up"
+  ]
+ },
+ "about": {
+  "text": [
+   "Dr. Kowalczyk opened the office in 1991. Dr. Rao came in 2018 and became a partner in 2026. That’s why there’s a new name."
+  ]
+ },
+ "people": [
+  {
+   "name": "Dr. Anselm Kowalczyk",
+   "job": "Dentist, partner",
+   "say": "Opened the office in 1991."
+  },
+  {
+   "name": "Dr. Priya Rao",
+   "job": "Dentist, partner",
+   "say": "Came in 2018, became a partner in 2026."
+  },
+  {
+   "name": "Bernadette",
+   "job": "Front desk",
+   "say": "Looks up your insurance when it isn’t on our list."
+  },
+  {
+   "name": "Joanne",
+   "job": "Hygienist",
+   "say": "Want Joanne every time? You get Joanne."
+  },
+  {
+   "name": "Tyrell",
+   "job": "Hygienist",
+   "say": "Want Tyrell every time? You get Tyrell."
+  }
+ ],
+ "faq": [
+  [
+   "I’m nervous. Can I see the same person every time?",
+   "The same hygienist every time, yes, if you want."
+  ],
+  [
+   "What do I bring?",
+   "Your insurance card. You fill out your medical history on paper at the front desk. Please don’t email either one."
+  ],
+  [
+   "Do you see kids?",
+   "Yes, from age 3. We take MassHealth for kids."
+  ],
+  [
+   "My tooth hurts. Can I come in today?",
+   "Call before 10 on a day we’re open and we try to see you that day."
+  ],
+  [
+   "My insurance isn’t on the list",
+   "Call and Bernadette will look it up."
+  ],
+  [
+   "Where do I park?",
+   "In our lot in back. It’s free, and the ramp is right by it. We’re on the first floor."
+  ]
+ ],
+ "photos": [
+  {
+   "file": "hand-up",
+   "alt": "Drawing of a raised hand",
+   "hide": 1
+  },
+  {
+   "file": "tags",
+   "alt": "Drawing of two name tags, Joanne and Tyrell",
+   "hide": 1
+  },
+  {
+   "file": "five",
+   "alt": "Drawing of five name tags: Dr. Kowalczyk, Dr. Rao, Bernadette, Joanne and Tyrell",
+   "hide": 1
+  },
+  {
+   "file": "tray",
+   "alt": "A blown-up glove with a face, a toothbrush, floss, a mirror and a rinse cup",
+   "hide": 1
+  },
+  {
+   "file": "lot",
+   "alt": "Drawing of the office from above: Pell St in front, the free lot and the ramp in back",
+   "hide": 1
+  }
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "Services"
+   ],
+   "say": "Cleanings, fillings, crowns, dentures, and kids from age 3.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Tooth hurts? Call before 10",
+      "say": "It’s the same number. We try to see you that day.",
+      "act": "call"
+     }
+    ]
+   ],
+   "photo": "tray"
+  },
+  {
+   "id": "new",
+   "nav": "New patients",
+   "head": [
+    "New patients"
+   ],
+   "say": "Call to set up a visit. Here’s what to know first.",
+   "parts": [
+    [
+     "insurance",
+     {
+      "head": [
+       "Do you take",
+       "my insurance?"
+      ],
+      "id": "insurance",
+      "under": "Phones are off 12 to 1 for lunch."
+     }
+    ],
+    [
+     "feature",
+     {
+      "id": "noinsurance",
+      "head": [
+       "No insurance?"
+      ],
+      "price": "$149",
+      "text": [
+       "Your first visit: exam, x-rays and cleaning."
+      ],
+      "act": "call"
+     }
+    ],
+    [
+     "feature",
+     {
+      "id": "nervous",
+      "head": [
+       "Nervous?",
+       "Put your hand up"
+      ],
+      "text": [
+       "You can say stop any time that way, and we stop.",
+       "Half our patients are nervous too."
+      ],
+      "photo": "hand-up"
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before you come"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "people",
+   "nav": "Who you’ll see",
+   "head": [
+    "Who you’ll see"
+   ],
+   "say": "Two dentists, two hygienists, and Bernadette at the front desk.",
+   "parts": [
+    [
+     "people",
+     {}
+    ],
+    [
+     "facts",
+     {
+      "head": [
+       "Why there’s",
+       "a new name"
+      ],
+      "steps": "line",
+      "items": [
+       {
+        "name": "1991",
+        "say": "Dr. Kowalczyk opens the office."
+       },
+       {
+        "name": "2018",
+        "say": "Dr. Rao comes."
+       },
+       {
+        "name": "2026",
+        "say": "Dr. Rao is a partner, so both names go on it."
+       }
+      ]
+     }
+    ]
+   ],
+   "photo": "five"
+  },
+  {
+   "id": "contact",
+   "nav": "Hours and directions",
+   "head": [
+    "Hours and",
+    "directions"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ],
+    [
+     "feature",
+     {
+      "id": "lot",
+      "head": [
+       "Park in back"
+      ],
+      "text": [
+       "The lot is behind the building and it’s free. The ramp is in back too, by the lot. We’re on the first floor."
+      ],
+      "photo": "lot"
+     }
+    ]
+   ]
+  }
+ ],
+ "piece": {
+  "file": "piece.js",
+  "what": "A rubber glove blown up like a balloon, with a face on it. A toothbrush, toothpaste, a cup, a mirror and floss whirl around it. It puts its hand up and everything stops in the air, then they all come down and it waves. A tap: hand up, everything stops",
+  "hint": "Hand up"
+ },
+ "ask": [
+  "Don’t cancel anything with the old web person, and don’t touch the email settings yet. Your email runs on that web address. Who can log in to it, and when can you get the login?",
+  "What are the license numbers for Dr. Kowalczyk and Dr. Rao? And are the two of them the owners? State law wants an owner’s name on the site.",
+  "Can you send your privacy notice? The law wants it on a dentist’s website.",
+  "Can you send your paper forms? People can print them at home and bring them filled out, and that’s less clipboard. Medical history and insurance cards can’t come in through a normal website or email, that’s patient privacy law.",
+  "Is $149 the whole price for exam, x-rays and cleaning, and $249 for whitening? Nothing added?",
+  "Can someone take pictures with a phone: the front, the waiting room, the five of you? We left the old website’s pictures out, because some may be real patients.",
+  "What should people do when a tooth hurts and you’re closed?",
+  "Can you send the new logo when the new sign is done?",
+  "What else should somebody have along on day one: an ID, a list of medicines?"
+ ],
+ "left": {
+  "painless": "Dr. Kowalczyk said no, and state law doesn’t allow it",
+  "voted best dentist in Woburn": "nobody voted, and state law doesn’t allow better than others",
+  "medical history and a picture of the insurance card through the website": "patient privacy law: not through a normal website",
+  "pictures on the old website": "some may be real patients, and nobody has their OK",
+  "Reviews": "they don’t know yet, and state law doesn’t allow reviews about how good the work is"
+ },
+ "hero": {
+  "above": "Nervous? Put your hand up and we stop.\nTooth hurts? Call before 10 and we try to see you that day."
+ },
+ "asked": [
+  "logo"
+ ]
+}

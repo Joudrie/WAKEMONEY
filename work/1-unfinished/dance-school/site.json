@@ -1,0 +1,653 @@
+{
+ "sample": 1,
+ "kind": "dance",
+ "style": "clean",
+ "name": "Miss Odette’s",
+ "full": "Miss Odette’s School of Dance",
+ "what": "Dance school",
+ "at": "60 Tolland Mill Rd",
+ "town": "Stoneham",
+ "state": "MA",
+ "spot": "The old mill building, second floor.",
+ "phone": "(781) 555-0144",
+ "email": "missodette@example.com",
+ "hours": {
+  "mon": [
+   "16:00-18:30"
+  ],
+  "tue": [
+   "16:30-19:15"
+  ],
+  "wed": [
+   "16:45-19:00"
+  ],
+  "thu": [
+   "16:30-17:15",
+   "18:00-20:30"
+  ],
+  "fri": [],
+  "sat": [
+   "9:00-11:30"
+  ],
+  "sun": []
+ },
+ "hoursNote": "The desk is open when there’s class.",
+ "holidays": [
+  {
+   "on": "2026-12-24",
+   "until": "2027-01-03",
+   "hours": [],
+   "say": "Closed December 24 to January 3. Winter classes start back Monday, January 4."
+  }
+ ],
+ "fonts": {
+  "head": "Sansita",
+  "name": "Sansita",
+  "text": "Figtree"
+ },
+ "piece": {
+  "file": "piece.js",
+  "what": "A music box with the school’s name on it: ballet shoes, tap shoes and sneakers dance by themselves. Beat 1 the ballet shoes go up on their toes, beat 2 the tap shoes tap, beat 3 the sneakers jump and everybody’s in the show. A tap winds it up",
+  "hint": "Wind it up"
+ },
+ "wants": {
+  "classes": 1,
+  "book": 0,
+  "prices": 1,
+  "gallery": 1,
+  "people": 1,
+  "faq": 1,
+  "moving": 1
+ },
+ "colors": {
+  "main": "#5a2a62",
+  "second": "#f2796b"
+ },
+ "logo": {
+  "file": "logo",
+  "mark": "logo-drawing"
+ },
+ "first": "quote",
+ "second": "classes",
+ "actions": {
+  "quote": {
+   "label": "Try a free class",
+   "short": "Free class"
+  },
+  "classes": {
+   "label": "Class schedule",
+   "short": "Schedule"
+  }
+ },
+ "dock": [
+  "classes",
+  "prices",
+  "call"
+ ],
+ "quote": {
+  "type": "try",
+  "label": "Try a free class"
+ },
+ "home": {
+  "head": [
+   "Nobody gets cut.",
+   "Everybody’s in the show."
+  ],
+  "say": "Ballet, tap, jazz and hip hop in Stoneham, MA. Age 3 to grownups.",
+  "google": "Ballet, tap, jazz and hip hop classes in Stoneham, MA, from age 3 to grownups. Try a free class. Everybody is in the June show.",
+  "rows": [
+   {
+    "name": "First class",
+    "price": "Free",
+    "to": "quote"
+   },
+   {
+    "name": "Then one class a week",
+    "price": "$72 a month",
+    "to": "prices"
+   }
+  ],
+  "parts": [
+   [
+    "classes",
+    {
+     "head": [
+      "The week"
+     ],
+     "say": "Every class, with its age and its teacher.",
+     "by": "age"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "Tuition"
+     ]
+    }
+   ],
+   [
+    "shoes",
+    {
+     "head": [
+      "What do we wear?"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Parents also ask"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "people",
+    {
+     "head": [
+      "Who teaches"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "11 kids in a church basement"
+     ],
+     "photo": "eleven",
+     "max": 2,
+     "more": "More about the school"
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Pictures"
+     ],
+     "only": [
+      "room",
+      "lace"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find us"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Come try a class. It’s free."
+    }
+   ]
+  ]
+ },
+ "pages": [
+  {
+   "id": "classes",
+   "nav": "Class schedule",
+   "head": [
+    "Class schedule"
+   ],
+   "say": "Pick the age or the dance, or look at the whole week.",
+   "parts": [
+    [
+     "classes",
+     {
+      "ask": "Which dance?"
+     }
+    ],
+    [
+     "feature",
+     {
+      "head": [
+       "Grownup ballet"
+      ],
+      "text": "Thursday nights, 7:30 to 8:30. No experience needed. Just drop in, $18.",
+      "photo": "grownup",
+      "act": "call"
+     }
+    ],
+    [
+     "feature",
+     {
+      "head": [
+       "Ballet 3 and pointe"
+      ],
+      "text": "Ages 13 and up, Thursdays 6 to 7:30. Miss Odette has to say yes first, so call before you come.",
+      "photo": "lace",
+      "flip": 1,
+      "act": "call"
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Not sure which class? Try one free."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "prices",
+   "nav": "Tuition",
+   "head": [
+    "Tuition"
+   ],
+   "say": "The first class is free. After that you pay by the month.",
+   "photo": "box",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Try one before you pay."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "first",
+   "nav": "What to wear",
+   "head": [
+    "Before the",
+    "first class"
+   ],
+   "say": "What to put on, when parents can watch, and what happens when you miss one.",
+   "parts": [
+    [
+     "shoes",
+     {
+      "head": [
+       "What do we wear?"
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Parents also ask"
+      ]
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Come try a class. It’s free."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "The school",
+   "head": [
+    "Dancing",
+    "since 1994"
+   ],
+   "say": "",
+   "parts": [
+    [
+     "about",
+     {
+      "photo": "logo-card"
+     }
+    ],
+    [
+     "people",
+     {
+      "head": [
+       "Who teaches"
+      ]
+     }
+    ],
+    [
+     "photos",
+     {
+      "head": [
+       "Pictures"
+      ]
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Come try a class. It’s free."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Try a free class",
+   "head": [
+    "Try a free class"
+   ],
+   "say": "Pick the age and see which classes fit. After the free one, a class a week is $72 a month, plus $35 a year for the family. The second kid gets 10% off.",
+   "parts": [
+    [
+     "quote",
+     {
+      "beside": "box"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find us"
+   ],
+   "say": "In the old mill building, up on the second floor.",
+   "parts": [
+    [
+     "hours",
+     {
+      "photo": "room"
+     }
+    ]
+   ]
+  }
+ ],
+ "list": [
+  {
+   "name": "By the month",
+   "items": [
+    {
+     "name": "One class a week",
+     "price": "$72 a month"
+    },
+    {
+     "name": "Two classes a week",
+     "price": "$130 a month"
+    },
+    {
+     "name": "Three or more a week",
+     "price": "Ask us"
+    },
+    {
+     "name": "Second kid in the family",
+     "price": "10% off"
+    },
+    {
+     "name": "Registration",
+     "note": "One for the whole family",
+     "price": "$35 a year"
+    }
+   ]
+  },
+  {
+   "name": "One class",
+   "items": [
+    {
+     "name": "The first one, to try",
+     "price": "Free"
+    },
+    {
+     "name": "Grownup ballet",
+     "note": "Thursday nights, just drop in",
+     "price": "$18"
+    }
+   ]
+  }
+ ],
+ "ok": {
+  "14": "the form sorts the ages: older than Ballet 2’s 13",
+  "17": "the form ends “11 and up” and “13 and up” at 17, grownups have their own class. It’s a question in ask"
+ },
+ "classes": [
+  {
+   "name": "Tiny Toes",
+   "day": "mon",
+   "from": "16:00",
+   "to": "16:40",
+   "who": "Ages 3 and 4",
+   "with": "Miss Odette",
+   "group": "Ballet"
+  },
+  {
+   "name": "Pre-ballet",
+   "day": "mon",
+   "from": "16:45",
+   "to": "17:30",
+   "who": "Ages 5 and 6",
+   "group": "Ballet",
+   "with": "Miss Odette"
+  },
+  {
+   "name": "Ballet 1",
+   "day": "mon",
+   "from": "17:30",
+   "to": "18:30",
+   "who": "Ages 7 to 9",
+   "group": "Ballet",
+   "with": "Miss Odette"
+  },
+  {
+   "name": "Tap 1",
+   "day": "tue",
+   "from": "16:30",
+   "to": "17:15",
+   "who": "Ages 6 to 8",
+   "with": "Miss Renata",
+   "group": "Tap"
+  },
+  {
+   "name": "Jazz 1",
+   "day": "tue",
+   "from": "17:15",
+   "to": "18:15",
+   "who": "Ages 7 to 10",
+   "group": "Jazz",
+   "with": "Miss Renata"
+  },
+  {
+   "name": "Jazz 2",
+   "day": "tue",
+   "from": "18:15",
+   "to": "19:15",
+   "who": "Ages 11 and up",
+   "group": "Jazz",
+   "with": "Miss Renata"
+  },
+  {
+   "name": "Hip hop 1",
+   "day": "wed",
+   "from": "16:45",
+   "to": "17:45",
+   "who": "Ages 7 to 10",
+   "with": "Mr. Calvin",
+   "group": "Hip hop"
+  },
+  {
+   "name": "Hip hop 2",
+   "day": "wed",
+   "from": "17:45",
+   "to": "18:45",
+   "who": "Ages 11 and up",
+   "group": "Hip hop",
+   "with": "Mr. Calvin"
+  },
+  {
+   "name": "Ballet 2",
+   "day": "wed",
+   "from": "17:45",
+   "to": "19:00",
+   "who": "Ages 10 to 13, in the other room",
+   "group": "Ballet",
+   "with": "Miss Odette"
+  },
+  {
+   "name": "Tap 2",
+   "day": "thu",
+   "from": "16:30",
+   "to": "17:15",
+   "who": "Ages 9 to 12",
+   "group": "Tap",
+   "with": "Miss Renata"
+  },
+  {
+   "name": "Ballet 3 / pointe",
+   "day": "thu",
+   "from": "18:00",
+   "to": "19:30",
+   "who": "Ages 13 and up",
+   "note": "Miss Odette has to say yes first",
+   "group": "Ballet",
+   "with": "Miss Odette"
+  },
+  {
+   "name": "Grownup ballet",
+   "day": "thu",
+   "from": "19:30",
+   "to": "20:30",
+   "price": "$18",
+   "note": "No experience needed",
+   "drop": 1,
+   "group": "Ballet",
+   "with": "Miss Odette",
+   "who": "Grownups"
+  },
+  {
+   "name": "Tiny Toes",
+   "day": "sat",
+   "from": "9:00",
+   "to": "9:40",
+   "group": "Ballet",
+   "with": "Miss Odette",
+   "who": "Ages 3 and 4"
+  },
+  {
+   "name": "Pre-ballet",
+   "day": "sat",
+   "from": "9:45",
+   "to": "10:30",
+   "group": "Ballet",
+   "with": "Miss Odette",
+   "who": "Ages 5 and 6"
+  },
+  {
+   "name": "Ballet 1",
+   "day": "sat",
+   "from": "10:30",
+   "to": "11:30",
+   "group": "Ballet",
+   "with": "Miss Odette",
+   "who": "Ages 7 to 9"
+  }
+ ],
+ "about": {
+  "text": [
+   "Odette Carbonneau opened the school in 1994, in her church basement, with 11 kids. Before that she danced in Montreal.",
+   "In 2003 it moved to the old mill on Tolland Mill Road, up on the second floor.",
+   "Nobody gets cut. Everybody is in the June show."
+  ],
+  "photo": "eleven"
+ },
+ "people": [
+  {
+   "name": "Miss Odette",
+   "job": "Ballet",
+   "say": "Danced in Montreal. Opened the school in 1994."
+  },
+  {
+   "name": "Miss Renata",
+   "job": "Tap and jazz",
+   "say": "Tuesdays and Thursdays."
+  },
+  {
+   "name": "Mr. Calvin",
+   "job": "Hip hop",
+   "say": "Wednesdays."
+  }
+ ],
+ "faq": [
+  [
+   "Can parents watch?",
+   "Yes, the last class of every month. Not the other ones."
+  ],
+  [
+   "What if we miss one?",
+   "Make it up in any class at your level, within 30 days."
+  ],
+  [
+   "Who gets to be in the show?",
+   "Everybody. The show is in June, and nobody gets cut."
+  ],
+  [
+   "When does pointe start?",
+   "Ballet 3 / pointe is for ages 13 and up, and Miss Odette has to say yes first."
+  ],
+  [
+   "Is there a class for grownups?",
+   "Yes, Thursdays 7:30 to 8:30. No experience needed. It’s $18, just drop in."
+  ]
+ ],
+ "photos": [
+  {
+   "file": "room",
+   "alt": "The dance floor: a wood floor, a row of windows and a mirror",
+   "say": "The dance floor"
+  },
+  {
+   "file": "pointe",
+   "alt": "A pair of pink satin pointe shoes with ribbons on a wood floor"
+  },
+  {
+   "file": "lace",
+   "alt": "Two satin pointe shoes in front of a lace curtain"
+  },
+  {
+   "file": "box",
+   "alt": "Drawing: ballet shoes, tap shoes and sneakers dancing on a music box that says Miss Odette’s",
+   "hide": 1
+  },
+  {
+   "file": "logo-card",
+   "alt": "The school’s logo: two ballet shoes tied with a bow",
+   "hide": 1
+  },
+  {
+   "file": "eleven",
+   "alt": "Drawing: 11 pairs of little ballet shoes on the floor of a church basement",
+   "hide": 1
+  },
+  {
+   "file": "grownup",
+   "alt": "Drawing: a pair of ballet shoes with ribbons",
+   "hide": 1
+  }
+ ],
+ "ask": [
+  "Your student’s big news isn’t on there yet: the website is public and she’s a child. If her parents say yes in writing, how do they want it said?",
+  "Can your phone get texts? Then parents can text you from the website instead of only calling and emailing.",
+  "Do you have a web address already, or did somebody ever set one up for you?",
+  "Tuition on the website: open an account with Square (you put in your own bank, not us) and send us the link they give you. Then parents get a Pay tuition button. Want to do that?",
+  "You said the desk is open when there’s class, so the hours come from the class times: Mon 4 to 6:30, Tue 4:30 to 7:15, Wed 4:45 to 7, Thu 4:30 to 5:15 and 6 to 8:30, Sat 9 to 11:30, Fri and Sun closed. And you teach all the ballet, Miss Renata all the tap and jazz, Mr. Calvin all the hip hop. Right?",
+  "Do you have a picture of each teacher, and a bright one of the June show? Kids only when their parents said yes in writing.",
+  "Jazz 2, Hip hop 2 and Ballet 3 say “and up”. Can grownups take those too, or only up to 17?",
+  "The free class: one per kid, any class? Do they call first or just show up? Is grownup ballet free the first time too?"
+ ],
+ "left": {
+  "IMG_7720": "dark and grainy, she said no dark moody pictures",
+  "IMG_7760": "very dark and blurry, she said no dark moody pictures",
+  "a child": "the student’s news, her name, age, class and street stay off the site",
+  "shoe bags": "how tuition gets paid now is between her and the parents"
+ },
+ "hero": {
+  "above": "Registration: $35 a year per family."
+ }
+}

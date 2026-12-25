@@ -51,7 +51,7 @@ Facts exactly as the owner gave them. What they didn't say is left out. A guess 
 | `spot` | how to find the door: stairs, side door. Its first sentence (under 60 letters) is on the first screen |
 | `phones` | `[{ number, label: "Northgate Towing", say: "Need a tow?" }]` other numbers and whose. With a label = a button |
 | `web` `social` | the final address. `{ facebook, instagram, google, yelp }` |
-| `license` | at the bottom of every page. One without a long number (“Master electrician since 2006”) is on the first screen too |
+| `license` | at the bottom of every page. The owner's name where the law wants one too: “Dr. Rosa Vance, owner”. One without a long number (“Master electrician since 2006”) is on the first screen too |
 | `speaks` | `[{ "say": "Teodora fala português.", "lang": "pt" }]` under the first screen, on contact and at the bottom. Only in the owner's words, or with `"guess": 1` |
 
 | When | |
@@ -59,7 +59,7 @@ Facts exactly as the owner gave them. What they didn't say is left out. A guess 
 | `come` | when people can come, if that isn't all day: `{ "label": "Drop off", "hours": "8:00-9:30", "after": "Pick up until 4" }`. `hours` can be a list or per day (`{ "tue": "8:00-9:30" }`). The sign and the table say both. Booking offers only these times. `hours` stays when the door is open |
 | `hoursNote` | “There’s a key slot”. Only this and no hours: its first sentence (up to 64 letters) is the headline there |
 | `holidays` | `[{ "on": "2026-12-25", "name": "Christmas", "hours": [] }, { "on": "2027-02-14", "until": "2027-02-16", "hours": [] }]`. `name` = the reason, only if they gave one, else it says when they open again. Days in a row are one line. `hours` for a short day. It's at the top by itself, several days two weeks before, one day a week before. Other words there: `say: "Classes start back Monday, January 4."`. `"12-25"` = every year, only December 25, January 1, July 4. A big holiday that isn't here: “hours may be different”, and ASK.md asks |
-| `break` | `"12:00-13:00"` or per day: open, nobody picks up. Really closed for lunch = two stretches |
+| `break` | `"12:00-13:00"` or per day: open, nobody picks up, and it says so next to Call. Really closed for lunch = two stretches |
 | `kitchen` | `15` minutes before closing, `"21:45"` or per day. |
 | `notice` | `{ say, from, until, to: "contact" }` a line at the top that comes and goes by itself. More = a list. `to: "quote#Plowing"` (any button too) opens the form with that one picked |
 
@@ -79,7 +79,7 @@ Facts exactly as the owner gave them. What they didn't say is left out. A guess 
 |---|---|
 | `home.rows` | `[["First meeting, 45 minutes", "$150"]]` or `{ name, price, to: "contact" }` (a page, `page#section`, an address, `0` = only to read), up to 2 lines by the address and hours. Both halves together at most 30 letters, or it's two lines on a phone. A price only with a $ in it |
 | `home.google` | the text under the name in Google, if not `say` |
-| `hero.above` | one short line right before the call button, on a phone and on contact |
+| `hero.above` | one short line, or a list of two, by home’s call button. A page: `above` |
 | `dock` | the bar at the bottom of a phone after `first`, `["prices", "directions", "call"]` |
 | `do` | the other quick buttons |
 | `actions` | `{ "book": { label, short, url, icon: "truck" } }` only to change one. short = up to 10 letters, left out it's made from the label |
@@ -91,9 +91,9 @@ Facts exactly as the owner gave them. What they didn't say is left out. A guess 
 | `listAsOf` | “Prices checked December 2026”, only when the owner said it |
 | `photos` | also `in: ["Suspension"]` (groups), `focus: "50% 20%"` (what stays in when it's cut: from the left, from the top), `hide: 1` (not in the photo sections), `small: 1` (at most half the row, after the sharp ones. By itself under 640 pixels, or “no” in `look.txt`). **Take one off:** delete its line here and its name wherever else it is (`home.photo`, a page, `about`, an item …). A file no line names never goes online |
 | `beforeAfter` | `[{ before, after, say }]` |
-| `book` `quote` `order` | their own page: `{ "with": "Square", "url": "https://…" }`. Without: see Sections |
+| `book` `quote` `order` | `{ "with": "Square", "url": "https://…" }` = their own page |
 | `declines` | `["Divorce", { name, note }]` or `{ items, text }`: what they don't do. Also in the email box |
-| `classes` | `[{ name, day: "mon", from: "16:00", to: "16:45", who: "Ages 5 to 7", price, with: "Dana", group: "Ballet", ages: [5, 7] }]`, ages only when `who` doesn't say it. “11 and up” ends at 17 in the form, unless it says grownups or `ages: [11, 99]`. `classesUrl` = one sign up page |
+| `classes` | `[{ name, day: "mon", from: "16:00", to: "16:45", who: "Ages 5 to 7", price, with: "Dana", group: "Ballet" }]`, `ages: [5, 7]` only when `who` doesn't say it. “11 and up” ends at 17 in the form, unless it says grownups or `ages: [11, 99]`. `classesUrl` = one sign up page |
 | `about` | `{ text: ["paragraph"], photo, caption, sign }` |
 | `people` | `[{ name, job, say, photo }]` |
 | `insurance` | `{ takes: ["MetLife"], some: [["MassHealth", "Kids only"]], no: [], else: ["Anything else", "Call and we’ll look it up"] }` only plans they named |
@@ -119,9 +119,9 @@ Facts exactly as the owner gave them. What they didn't say is left out. A guess 
 ```
 Looks: `christmas` `newyear` `valentines` `spring` `july4` `summer` `fall` `halloween` `sale`. The second color, a line across the top, two small drawings.
 - No `from` and `until` = the usual dates, every year. `12-01` = every year too.
-- `say` = the line. Left out, a plain greeting. **A sale has no words or dates of its own: without the owner's it stays off and the build says so.** `to` = a page, a button or an https address.
+- `say` = the line. Left out, a plain greeting. **A sale without the owner's own words and dates stays off.** `to` = a page, a button or an https address.
 - `quiet` 1 = only the line, the trim and a hint of color (lawyers, dentists, clinics, accountants by themselves), 0 = everything.
-- Look at it any day: `?look=christmas`, `?look=none`.
+- Any day: `?look=christmas`, `?look=none`.
 
 Many sites at once, from WAKEMONEY (only `season` changes, never uploads):
 ```
@@ -134,7 +134,7 @@ node tools/maker/season.mjs --off christmas ~/sites/*     takes it out again
 ## Sections (parts)
 `list` `pick` `declines` `facts` `feature` `photos` `beforeafter` `book` `quote` `order` `classes` `hours` `find` `area` `about` `people` `faq` `said` `homes` `docs` `insurance` `note` `do` `html`.
 
-A section is `["name", { options }]`. Every one can have `head: ["Two", "lines"]`, `say: "one sentence"`, `tone: "plain" | "tint" | "main" | "ink"`, `id` (its spot, for a link), `quiet: 1` = small, for what few people need. Nothing to show = left out. The section wins over site.json.
+A section is `["name", { options }]`. All can have `head: ["Two", "lines"]`, `say: "one sentence"`, `tone: "plain" | "tint" | "main" | "ink"`, `id` (its spot, for a link), `quiet: 1` = small, for what few people need. Nothing to show = left out. The section wins over site.json.
 
 **Only some of the time**, on a section, a line in `home.rows` (`{ name, price, … }`) or a button in `actions` (not the `first`): `from` and `until` (“2026-12-01”, or “12-01” every year). `when: "open"` = only while somebody picks up, `"before 10:00"` = that, and before 10. `else: "other words"` = what it says the rest of the time.
 
@@ -142,7 +142,7 @@ A section is `["name", { options }]`. Every one can have `head: ["Two", "lines"]
 
 | | |
 |---|---|
-| `list` | `only: ["Pizza"]` or `{ "Pizza": 6, "Subs": ["Italian"] }`, `max: 6` = six of each group, `more` = that button's words, `index: 1` = only the group names, as links, `cards: 1` = picture cards (2 to 9 things). A line is a link when it has its own page (same name, or `to: "page"` on it) or the quote form has that job and is a first button or on the page. Else plain. A page that ends with the list gets the two first buttons. “from $45” needs its note |
+| `list` | `only: ["Pizza"]` or `{ "Pizza": 6, "Subs": ["Italian"] }`, `max: 6` = six of each group, `more` = that button's words, `index: 1` = the group names as links, `cards: 1` = picture cards (2 to 9 things), `as: "board"` = a departures board (words up to 16 letters). A line is a link when it has its own page (same name, or `to: "page"` on it) or the quote form has that job and is a first button or on the page. Else plain. A page that ends with the list gets the two first buttons. “from $45” needs its note |
 | `pick` | “Which one is yours?”: tap a size, see its price. All from `list`: `only: ["By size"]`, `draw: "dogs"` or `"cars"` (goes by the names) or `{ "Medium": "dog-medium" }`, `act`, `label` |
 | `declines` | `items`, `text`, `act` = a button under it, `label` |
 | `facts` | `items`: `"A fact"` or `{ name, say }`, with a button like `feature`. `to: "Brakes"` (a group, a page or `page#spot`) = the whole line is a link. `steps: 1` = numbered, `"line"` = stops on a line. `more: ["about", "Words"]` |
@@ -153,9 +153,9 @@ A section is `["name", { options }]`. Every one can have `head: ["Two", "lines"]
 | `quote` | Writes a text or email that asks for a price. `quote`: `what` + `whatAsk` (jobs to pick from, more than one; `one: 1` = only one), `ask: ["What car is it?", { ask: "Does it run?", pick: ["Yes", "No"] }, { ask: "Anything else?", long: 1 }]`, `photos: 1`, `label`, `how`, `photo`. |
 | … first words | “Can I get a price?”, or “Can you come look?” when they charge to come or it depends. `opening` = the owner's own. `about: "catering"` = what the price is for |
 | … an answer that needs something | `then: { "No": { "say": "Call Northgate Towing, tell them Lorne sent you.", "call": "(781) 555-0132" } }` next to `pick` (or in `quote`, for `what`) |
-| … not for them | `{ name: "Solar", no: 1 }` in `what` says so and stops (`no: "Words"`) |
+| … not for them | `{ name: "Solar", no: 1 }` in `what` (or `no: "Words"`) |
 | … days | “What day?” is a date, never one they're closed (`anyDay: 1` = those too). `notice: 2` = days ahead |
-| … town | “What town are you in?” has to be filled in, says “We work in …” from `area`, and “We mostly work in … Send it anyway?” to another town. A choice with `only: "North Reading"`: “We only plow in North Reading”, or its `then` |
+| … town | “What town are you in?” has to be filled in, says “We work in …” from `area`, and “Send it anyway?” to another town. A choice with `only: "North Reading"`: “We only plow in North Reading”, or its `then` |
 | … `before` | a line over the form and in the email box (“Please, no details yet”) |
 | … pictures | nobody said the phone gets texts: “Have pictures? Call…”. It does: `"text": "same"` |
 | `quote`, `type: "ask"` | "Get back to me", nothing about prices, keeps nothing. `words` (its first sentence), `need: "phone"` or `"email"` = only that one counts, `message: 1` or its label. Section: `pick: 1` or `"Guardianship"` = that one is picked |

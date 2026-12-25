@@ -1,6 +1,8 @@
 // The jump links over a long list: they stay on screen, and the group you’re reading is marked.
 import { onPhone, telTo, smsTo, mailTo } from './send.js';
 export default (el, data, t) => {
+  // the board flips when somebody gets there
+  const fb = t.$('.fb', el); if (fb && !t.still && fb.getBoundingClientRect().top > innerHeight) { fb.classList.add('wait'); new IntersectionObserver(([e], io) => { if (e.isIntersecting) { fb.classList.remove('wait'); io.disconnect(); } }, { rootMargin: '0px 0px -15% 0px' }).observe(fb); }
   // a price that says “Call us” calls. “Ask us” writes a text on a phone, and on a computer goes to the form with that one picked, or opens the box with the number and the words
   const S = t.site, form = S.form ?? t.$('a[data-act=quote]')?.getAttribute('href'); t.$$('.i-price', el).forEach(b => {
     const z = t.$('.sr', b)?.textContent || '', say = b.textContent.slice(z.length); if (!/^\s*(call|ask)( us| me| first)?\s*$/i.test(say) || b.closest('a')) return; const a = document.createElement('a'), it = b.closest('.item,.item-k')?.querySelector('.i-name,h4')?.textContent.trim(), w = `Hi. ${it ? `What does it cost: ${it}${z.trim() && `, ${z.trim().toLowerCase()}`}?` : 'Can I get a price?'}`, ask = /^\s*ask/i.test(say);

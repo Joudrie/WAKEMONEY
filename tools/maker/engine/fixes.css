@@ -363,3 +363,56 @@ main{overflow-x:clip}
 /* clean: a line like "Daytime. No nights" isn't open or closed. It stands with the headline, not in a card on the photo or alone on the right */
 @media(max-width:899px){[data-style=clean] .home .hero.hero.hero:has(.h-now .now>[data-open]:first-child):has(.reach .btn.main):not(:has(.piece:not(.small),.where.on,.too)){display:flex;flex-direction:column;gap:0}[data-style=clean] .home .hero.hero.hero:has(.h-now .now>[data-open]:first-child):has(.reach .btn.main):not(:has(.piece:not(.small),.where.on,.too))>*{order:3}[data-style=clean] .home .hero.hero.hero:has(.h-now .now>[data-open]:first-child):has(.reach .btn.main):not(:has(.piece:not(.small),.where.on,.too))>.h-pic{order:0;flex:none}[data-style=clean] .home .hero.hero.hero:has(.h-now .now>[data-open]:first-child):has(.reach .btn.main):not(:has(.piece:not(.small),.where.on,.too))>.h-words{order:1;margin-top:18px}[data-style=clean] .home .hero.hero.hero.hero:has(.h-now .now>[data-open]:first-child):has(.reach .btn.main):not(:has(.piece:not(.small),.where.on,.too))>.h-now{order:2;border:0;background:none;padding:0;margin:0 0 6px;min-height:0;align-self:start}}
 @media(min-width:900px){[data-style=clean] .home .hero.hero.hero:has(.h-now .now>[data-open]:first-child):not(:has(.where.on,.too)) .h-now{grid-area:1/1/2/9;align-self:end}[data-style=clean] .home .hero.hero.hero:has(.h-now .now>[data-open]:first-child):not(:has(.where.on,.too)) .h-words{padding-bottom:44px}}
+/* photo, homes for sale: the photo goes from edge to edge like every other picture here, the label sits on it, and price, words and button start on one line */
+[data-style=photo] .homes li>div>.home-pic{padding-inline:0;margin-bottom:12px}[data-style=photo] .homes .home-pic img{border-radius:0;display:block}[data-style=photo] .homes li>.home-ask{padding-inline:var(--pad)}[data-style=photo] .homes li>.home-ask>.btn{padding-inline:22px}[data-style=photo] .homes .home-tag{padding-left:var(--pad)}
+@media(min-width:900px){[data-style=photo] .homes .home-pic :is(img,.ic){height:32vw;aspect-ratio:auto;object-fit:cover}[data-style=photo] .homes .home-pic.none{height:32vw;aspect-ratio:auto}[data-style=photo] .homes.n2 li:nth-child(n){grid-column:span 6}[data-style=photo] .homes.n1 li:nth-child(n){grid-column:1/-1}}
+/* photo: the first button on the dark hours tile is the second color, a form keeps off the title */
+[data-style=photo] .v-hours .btn.main{background:var(--second);border-color:var(--second);color:var(--on2)}[data-style=photo] .hero.small+.p-quote,[data-style=photo] .hero.small+.p-book{padding-top:32px}
+/* photo, a computer: no empty gray field next to a story. A story without a headline stands next to its photo from top to bottom */
+@media(min-width:900px){[data-style=photo] .p-about.tone-plain:not(:has(.full)){background:none}[data-style=photo] .hero.small+.p-about:not(:has(>header)):has(.wide:not(.full)) .words{grid-row:1/6!important;grid-column:9/13!important;align-self:start;background:none;padding-block:36px}[data-style=photo] .hero.small+.p-about:not(:has(>header)):has(.tall,.square) .words{grid-row:1/6;grid-column:8/13;align-self:start;background:none;padding-block:36px}}
+/* photo, a computer with a moving piece: the two buttons have room, so they don't lie on the address and Directions */
+@media(min-width:900px){[data-style=photo] .wall.pc:not(:has(.acts.n3)) .m-c{grid-area:1/10/8/13!important}[data-style=photo] .wall.pc:not(:has(.acts.n3)) .acts{grid-area:8/10/10/13}[data-style=photo] .wall.pc:not(:has(.acts.n3)) .t-find{grid-area:10/10/13/13}[data-style=photo] .wall .acts{min-height:0}
+/* photo, a computer: the street fits its narrow tile */
+[data-style=photo] .wall .t-find{padding-inline:clamp(11px,1.45vw,20px)}[data-style=photo] .wall .t-find b{font-size:clamp(1rem,1.5vw,1.45rem)}}
+@media(min-width:900px) and (max-height:760px){[data-style=photo] .wall .t-list{gap:9px;padding-block:14px 12px}[data-style=photo] .wall .t-list .t-row{font-size:1.15rem;line-height:1.2}[data-style=photo] .wall .t-find{gap:4px}}
+/* photo, a computer: a long name takes two lines, and the pages keep off the phone number */
+@media(min-width:900px){[data-style=photo][data-names=long] .page .top .name{font-size:clamp(1rem,1.45vw,1.3rem);line-height:1.05;flex:0 1 auto;max-width:max(11.5em,17vw);text-wrap:balance}[data-style=photo][data-names=long] .page .top .nav{gap:clamp(12px,1.5vw,28px);margin-left:1.6vw}[data-style=photo] .top .t-tel{margin-left:18px}[data-style=photo] .page .top .nav{min-width:0}}
+@media(min-width:900px) and (max-width:1399px){[data-style=photo][data-menu=long] .page .top .nav{font-size:1rem}[data-style=photo][data-menu=long] .top .btn.main{min-width:120px}}
+/* photo, a phone: a square logo is small enough to leave the moving piece whole under it */
+@media(max-width:899px){[data-style=photo] .home .m-big.has-piece .l-tile{padding:6px 10px 6px var(--pad)}[data-style=photo] .home .m-big.has-piece .l-tile .logo{height:44px;width:auto;max-width:180px}[data-style=photo] .home .m-big.has-piece:has(.logo) .piece.piece.piece.piece.piece:not(.small) .spin.spin{top:58px;bottom:4px}}
+/* bold, a phone: a long line about the hours takes three lines at most */
+@media(max-width:899px){[data-style=bold] .home .top{gap:10px}[data-style=bold] .home .top .now{font-size:1rem;line-height:1.15;gap:.5em;letter-spacing:-.01em}}@media(max-width:359px){[data-style=bold] .home .top .now .dot{display:none}[data-style=bold] .home .top{gap:4px}}
+/* photo: a part of the site's own with white letters on the bar's color stays readable, because the bar is light here */
+[data-style=photo] .part{--bar:var(--deep)}
+/* photo, a computer with a moving piece and long words: the rows of the buttons are never lower than the buttons */
+@media(min-width:900px){[data-style=photo] .home.home main .wall.pc:not(:has(.acts.n3))>.acts{contain:none;min-height:auto}}
+/* photo, a computer with a moving piece: the words beside the name leave it room */
+@media(min-width:900px){[data-style=photo] .home.home main .wall.pc>.m-say{line-height:1.3}}
+/* photo, a computer: where to find us starts at the top of its tile, next to the hours */
+@media(min-width:900px){[data-style=photo] .visit .v-find{align-content:start}}
+@media(min-width:900px) and (max-width:1199px){[data-style=photo][data-names=long] .home .wall.pc .m-big.has-piece .cut{font-size:calc(var(--d)*.64)}}@media(max-width:374px){[data-style=photo] .wall .t-find b{font-size:1.05rem}}
+/* photo, long words such as "By appointment": they fit their tile on a phone and on a small computer */
+@media(max-width:899px){[data-style=photo][data-letters=large] .home .wall .t-hours b{font-size:clamp(1rem,6vw,1.45rem)}}
+@media(min-width:900px) and (max-width:1279px){[data-style=photo] .wall .t-hours b{font-size:clamp(1.3rem,2.5vw,2.1rem)}}
+[data-style=photo] .home-ask .sr{white-space:nowrap}
+/* photo and bold, a small computer: a long name, four pages and the button fit on one line */
+@media(min-width:900px) and (max-width:1023px){[data-style=photo][data-names=long][data-menu=long] .page .top .nav{gap:9px;margin-left:0}[data-style=photo][data-names=long][data-menu=long] .page .top .name{max-width:9em;font-size:1rem}[data-style=photo][data-menu=long] .page .top .btn.main{min-width:84px;padding-inline:14px}}
+@media(min-width:900px) and (max-width:1199px){[data-style=bold][data-menu=long] .home .top{gap:12px}[data-style=bold][data-menu=long] .home .top .nav{gap:clamp(10px,1.4vw,18px);font-size:1rem}[data-style=bold][data-menu=long] .home .top .tel.btn.main{font-size:1rem;padding:0 14px}[data-style=bold][data-menu=long] .home .top .tel.btn.main .ic{display:none}[data-style=bold][data-menu=long] .home .top .now{font-size:1rem;line-height:1.15}}
+@media(min-width:900px) and (max-width:1023px){[data-style=bold][data-menu=long] .home .top .tel.btn.main{padding:0 17px}[data-style=bold][data-menu=long] .home .top .tel.btn.main .ic{display:block}[data-style=bold][data-menu=long] .home .top .tel.btn.main span{position:absolute;right:0;width:1px;overflow:hidden;clip-path:inset(50%)}[data-style=bold][data-menu=long] .home .top .tel.btn.main{position:relative}}
+/* photo with large letters: the small tiles of a small computer and of the smallest phone */
+@media(min-width:900px) and (max-width:1099px){[data-style=photo][data-letters=large] .home main .wall .m-head :is(h2,p,b),[data-style=photo][data-letters=large] .home main .wall .m-head{font-size:1.25rem}[data-style=photo][data-letters=large] .home main .wall .t-list .t-row{font-size:.9rem}[data-style=photo][data-letters=large] .wall .t-find b{font-size:.85rem}}
+@media(max-width:374px){[data-style=photo][data-letters=large] .home main .wall .t-list .t-row{font-size:.86rem}}
+@media(max-width:399px){[data-style=photo][data-letters=large] .home main .wall .t-act{font-size:1.02rem}}
+/* photo: the address in a part of the site's own stays in that part. Bold with large letters: long words in the list of work fit a small computer */
+@media(min-width:900px){[data-style=photo] :not(.visit)>.v-find{grid-area:auto}}@media(min-width:900px) and (max-width:1199px){[data-style=bold][data-letters=large] .p-facts .g-t{font-size:1.3rem}}
+@media(max-width:339px){[data-style=photo][data-letters=large] .home main .wall .t-act{font-size:.92rem;padding-inline:12px}}
+@media(min-width:900px){[data-style=photo][data-names=long] .home .wall.pc{min-height:704px}}
+@media(max-width:899px) and (max-height:680px){[data-style=photo][data-letters=large] .home main .wall .tile-f{min-height:84px}[data-style=photo][data-letters=large] .home .hero.hero.hero .m-big:not(.has-piece){height:180px}}
+/* classic, a computer: the photo on top of a page shows whole, 820 px wide at most. Only a photo wider than 7 to 4 that isn't a drawing goes the full width as a strip */
+@media(min-width:900px){[data-style=classic] .t-photo.t-photo img{display:block;margin-inline:auto;width:clamp(min(100%,820px,78svh*(var(--ar))),(var(--ar) - 1.75)*99999px,100%);height:auto;max-height:max(50svh,(1.75 - (var(--ar)))*99999px)}[data-style=classic] .t-photo.t-photo img:is([alt^="Drawing" i],[alt*=" drawing" i]){width:min(100%,820px,78svh*(var(--ar)));max-height:none}
+/* classic, a computer: five names stand two and three, and seven three, two, two never leave a hole */
+[data-style=classic] .names:is(.n5,.n7){grid-template-columns:repeat(6,minmax(0,1fr))}[data-style=classic] .names:is(.n5,.n7)>li{grid-column:span 2}[data-style=classic] .names.n5>li:nth-child(-n+2),[data-style=classic] .names.n7>li:nth-child(-n+4){grid-column:span 3}}
+/* classic, a small phone: a holiday line, a license and two lines of its own still leave the first button on the first screen */
+@media(max-width:899px) and (max-height:700px){[data-style=classic] .home .hero.hero .lines{margin:5px 0}[data-style=classic] .home .hero.hero .trade.trade{margin-top:4px}[data-style=classic] .home .hero.hero .h-above{margin-block:4px 6px}}
+/* photo: the name's box is as wide as the picture and lay over the moving piece's button, so it couldn't be clicked */
+[data-style=photo] .has-piece .cut{pointer-events:none}[data-style=photo] .has-piece .cut span{pointer-events:auto}

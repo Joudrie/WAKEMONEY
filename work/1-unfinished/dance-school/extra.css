@@ -1,0 +1,7 @@
+/* the music box: its button sits in the corner, so her name on the front stays readable */
+.home .hero .piece .hint{inset:auto 10px 8px auto!important;transform:none!important;min-height:48px;padding-inline:14px!important}
+.home .hero .piece .spin{bottom:14px!important}
+@media(min-width:900px){.home .hero .piece .hint{inset:auto 16px 14px auto!important}.home .hero .piece .spin{bottom:20px!important}}
+@media(max-width:899px){.home .hero .piece .spin{transform:translateY(-28px)}.home .hero .piece .hint{inset:auto 6px 2px auto!important}}
+/* the story next to its headline */
+@media(min-width:900px){.home .p-about{display:grid;grid-template-columns:5fr 6fr;grid-template-rows:auto 1fr;gap:0 64px;align-items:start}.home .p-about>header{grid-area:1/1;align-self:end}.home .p-about .who{display:contents}.home .p-about .who .words{grid-area:2/1;padding-top:18px}.home .p-about .who figure{grid-area:1/2/3/3;margin:0}}

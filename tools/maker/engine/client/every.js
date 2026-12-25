@@ -22,7 +22,7 @@ export default t => {
     // lines that are only true while somebody answers. The rest of the time: their other words, or nothing
     W.forEach(([e, on]) => { const x = e.dataset.else, s = $('.big', e) || $('span', e) || e, b = $('b', e); if (!first.has(e)) first.set(e, s.innerHTML); if (x) { if (on) s.innerHTML = first.get(e); else s.textContent = x; if (b && s != b && e.matches('.h-row')) b.hidden = !on; } e.hidden = !on && !x; e.classList.add('is-set'); });
     $$('[data-days]').forEach(e => { const on = e.dataset.days.split(' ').includes(d) && !(off && !e.matches('.c-day')); e.classList.toggle('today', on); });
-    const ask = Array.from({ length: 15 }, (_, i) => add(n.iso, i)).find(d => unsure(site, d)); $$('[data-maybe]').forEach(e => { e.hidden = !ask; e.innerHTML = ask ? `<b>${unsure(site, ask)}, ${date(ask).replace(/ (\d)/, '\u00a0$1')}:</b> hours may be different` : ''; e.classList.toggle('today', ask == n.iso); });
+    const ask = Array.from({ length: 15 }, (_, i) => add(n.iso, i)).find(d => unsure(site, d)); $$('[data-maybe]').forEach(e => { e.hidden = !ask; e.innerHTML = ask ? `<b>${unsure(site, ask)}, ${date(ask).replace(/ (\d)/, '\u00a0$1')}:</b> hours may be different` : ''; e.classList.toggle('today', ask == n.iso); const next = ask && [...e.parentElement.querySelectorAll('.holiday[data-on]')].find(x => x.dataset.on > ask); if (next) next.before(e); });
     $$('.holiday[data-until]').forEach(e => { e.hidden = e.dataset.until < n.iso || (e.dataset.on || e.dataset.until) > add(n.iso, 14); e.classList.toggle('today', (e.dataset.on || e.dataset.until) <= n.iso); });
   };
   // a button to a form takes along what its section, its group or its page is about: the form picks that one

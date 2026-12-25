@@ -276,7 +276,7 @@ const which = (site = {}) => { const said = [site.type, site.full || site.name].
 const has = (s, n) => { const v = { photos: s.photos?.length > 3, beforeafter: s.beforeAfter, classes: s.classes?.length ? s.classes : s.classesUrl, about: s.about?.text, order: s.order && !s.order.url && s.order.how == 'text', book: s.book && !s.book.url, quote: s.quote && !s.quote.url }[n] ?? s[n]; return Array.isArray(v) || typeof v == 'string' ? v.length > 0 : !!v; };
 
 // no address to come to: nothing on the site may say “find us”
-const PLACE = /^(Find (us|the shop)|Come|Bring|The office|Where your)/, mine = site => { const p = full(...which(site), site.wants?.prices === 0); if (site.name && !site.at && PLACE.test(p.heads.hours)) { p.heads.hours = 'When to call'; for (const [n, o] of [...p.home, ...p.pages.flatMap(x => x.parts)]) if (n == 'hours' && o.head) o.head = ['When to call']; p.pages.find(x => x.id == 'contact').head = ['Get in touch']; } return p; };
+const PLACE = /^(Find (us|the shop)|Come|Bring|The office|Where your)/, mine = site => { const p = full(...which(site), site.wants?.prices === 0), C = p.pages.findIndex(x => x.id == 'contact'); if (site.quote?.type == 'try' && !p.pages.some(x => x.id == 'quote')) p.pages.splice(C < 0 ? p.pages.length : C, 0, { id: 'quote', nav: 'Try a class', head: [site.actions?.quote?.label || 'Try a class'], parts: [['quote', {}]] }); /* a class to try gets its own page */ if (site.name && !site.at && PLACE.test(p.heads.hours)) { p.heads.hours = 'When to call'; for (const [n, o] of [...p.home, ...p.pages.flatMap(x => x.parts)]) if (n == 'hours' && o.head) o.head = ['When to call']; p.pages.find(x => x.id == 'contact').head = ['Get in touch']; } return p; };
 
 // With words: 'we do kitchens n baths' → 'builder', '' when it can't tell. Never throws.
 // With a site (site.json): what chat 5's build and styles ask for. pages(site) leaves out the ones with nothing to show. A yes to book or quote is enough for its page, the form comes from fill
@@ -313,7 +313,7 @@ NEVER SAY, unless they did: ${NEVER.join('; ')}. And for this trade:
 ${li(p.never)}
 
 THE LAW (read ${READ}${links ? '' : `. Where: node engine/kinds.mjs ${p.type || p.kind} links`})
-${li(p.must.map(m => m.rule ? `${m.need ? 'NEEDED. ' : ''}${m.rule} (${m.law}${m.sure == 'yes' ? '' : `, mostly sure: ${m.why}`})${links ? ` ${m.url}` : ''}` : `NOT CHECKED, so ask: ${m.ask}`))}
+${li(p.must.map(m => m.rule ? `${m.need ? `NEEDED, in site.json: ${{ people: '"license": ["Dr. Rosa Vance, owner"], it’s at the bottom of every page', docs: '"docs"' }[m.need] || `"${m.need}"`}. ` : ''}${m.rule} (${m.law}${m.sure == 'yes' ? '' : `, mostly sure: ${m.why}`})${links ? ` ${m.url}` : ''}` : `NOT CHECKED, so ask: ${m.ask}`))}
 
 “IDK WHATEVER YOU THINK” (goes in with "guess": 1, the owner has to OK it)
 ${p.guess.length ? p.guess.map(g => `  ${g.name}: ${g.items.map(i => i.name).join(', ')}`).join('\n') : '  Nothing safe to guess. Ask what they sell.'}`;
