@@ -1,0 +1,340 @@
+{
+ "kind": "dance",
+ "type": "tutor",
+ "style": "classic",
+ "what": "Home health aide and nurse assistant training",
+ "wants": {
+  "book": 0,
+  "classes": 0,
+  "prices": 0,
+  "people": 0,
+  "gallery": 0,
+  "about": 1,
+  "said": 0,
+  "moving": 0
+ },
+ "name": "Health & Home Care Training Center",
+ "at": "591 North Ave, Door 4",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "On the 2nd floor",
+ "phone": "(781) 222-5500",
+ "social": {
+  "facebook": "https://www.facebook.com/290648961056002"
+ },
+ "colors": {
+  "main": "#0c5a9e",
+  "second": "#a9dcb8"
+ },
+ "logo": {
+  "file": "logo",
+  "big": 1,
+  "plate": 0
+ },
+ "home": {
+  "say": "In-person classes in Wakefield, with a skills lab and a licensed nurse teaching.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "Two courses"
+     ]
+    }
+   ],
+   [
+    "facts",
+    {
+     "head": [
+      "What’s included"
+     ],
+     "items": [
+      {
+       "name": "Textbook"
+      },
+      {
+       "name": "Stethoscope"
+      },
+      {
+       "name": "Blood pressure cuff"
+      },
+      {
+       "name": "Gait belt"
+      }
+     ]
+    }
+   ],
+   [
+    "facts",
+    {
+     "head": [
+      "Before you start"
+     ],
+     "steps": 1,
+     "items": [
+      {
+       "name": "Take a reading test",
+       "say": "You need 90% or better. The class is in English, so you speak, read and write it."
+      },
+      {
+       "name": "See your doctor",
+       "say": "A physical within the last year, your immunizations and a TB test."
+      },
+      {
+       "name": "Bring your papers",
+       "say": "Picture ID, and your Social Security number for the CORI check and the state exam."
+      }
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "In the classroom"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find us"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Good to know"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "When’s the next class?"
+    }
+   ]
+  ]
+ },
+ "first": "next-class",
+ "second": "call",
+ "do": [
+  "services",
+  "reading-test",
+  "checklist",
+  "price",
+  "job-fair",
+  "directions"
+ ],
+ "actions": {
+  "next-class": {
+   "label": "Ask about the next class",
+   "short": "Next class",
+   "icon": "calendar-days",
+   "soon": "People will pick a course and leave a number. You call them with the next date."
+  },
+  "services": {
+   "label": "The two courses",
+   "short": "Courses"
+  },
+  "reading-test": {
+   "label": "Reading test",
+   "icon": "book-open",
+   "soon": "People will pick a time to come in for the reading test."
+  },
+  "checklist": {
+   "label": "What to bring",
+   "icon": "clipboard-list",
+   "soon": "A checklist to print: ID, physical, TB test and the rest."
+  },
+  "price": {
+   "label": "What it costs",
+   "icon": "tag",
+   "soon": "The current price of each course, right here."
+  },
+  "job-fair": {
+   "label": "Job fair",
+   "icon": "briefcase",
+   "soon": "The next job fair, with the companies that are coming."
+  },
+  "prices": {
+   "label": "The two courses",
+   "short": "Courses"
+  }
+ },
+ "list": [
+  {
+   "name": "Nurse assistant and home health aide",
+   "note": "101 hours in all. Gets you ready for the state nurse aide exam.",
+   "items": [
+    {
+     "name": "45 hours in the classroom"
+    },
+    {
+     "name": "35 hours in the skills lab"
+    },
+    {
+     "name": "21 hours at a skilled nursing facility"
+    }
+   ]
+  },
+  {
+   "name": "Home health aide",
+   "note": "80 hours in all.",
+   "items": [
+    {
+     "name": "45 hours in the classroom"
+    },
+    {
+     "name": "35 hours in the skills lab"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "You learn how to take care of people at home and in long-term care: personal care, nutrition, infection control, common diseases and what to do in an emergency.",
+   "You also learn about aging, patients’ rights, elder abuse, end-of-life care and how to talk with the people you care for."
+  ]
+ },
+ "faq": [
+  [
+   "Which course is right for me?",
+   "The 80 hour course is for home health aides. The 101 hour course also gets you ready for the state nurse aide exam."
+  ],
+  [
+   "Are the classes online?",
+   "No. Both courses are in person at 591 North Avenue in Wakefield."
+  ],
+  [
+   "What does it cost?",
+   "Call (781) 222-5500 for the current price."
+  ],
+  [
+   "Do you help people find work?",
+   "There’s a job fair with local companies."
+  ],
+  [
+   "Where do I go?",
+   "Door 4, then up to the 2nd floor."
+  ]
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Courses",
+   "head": [
+    "Two courses"
+   ],
+   "say": "Both are in person. Call for the next date and the current price.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "When’s the next class?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "start",
+   "nav": "To start",
+   "head": [
+    "Before you start"
+   ],
+   "parts": [
+    [
+     "facts",
+     {
+      "steps": 1,
+      "items": [
+       {
+        "name": "Take a reading test",
+        "say": "You need 90% or better. The class is in English, so you speak, read and write it."
+       },
+       {
+        "name": "See your doctor",
+        "say": "A physical within the last year, your immunizations and a TB test."
+       },
+       {
+        "name": "Bring your papers",
+        "say": "Picture ID, and your Social Security number for the CORI check and the state exam."
+       }
+      ]
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Good to know"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "In the classroom"
+   ],
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "facts",
+     {
+      "head": [
+       "What’s included"
+      ],
+      "items": [
+       {
+        "name": "Textbook"
+       },
+       {
+        "name": "Stethoscope"
+       },
+       {
+        "name": "Blood pressure cuff"
+       },
+       {
+        "name": "Gait belt"
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find us"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "ok": {
+  "90": "the reading test, on their Dreambound listing"
+ },
+ "notes": {
+  "src": "The logo and the slogan are yours. The course facts come from a listing of your school."
+ }
+}

@@ -1,0 +1,466 @@
+{
+ "kind": "gym",
+ "type": "martial",
+ "style": "bold",
+ "what": "Karate for kids, teens and adults",
+ "wants": {
+  "book": 0,
+  "quote": 1,
+  "classes": 1,
+  "prices": 1,
+  "people": 0,
+  "gallery": 0,
+  "about": 1,
+  "said": 0,
+  "moving": 0
+ },
+ "name": "Karate Pro Dojo",
+ "at": "171 Tremont St",
+ "town": "Melrose",
+ "state": "MA",
+ "zip": "02176",
+ "phone": "(781) 665-9865",
+ "email": "senseikevin@karateprodojo.com",
+ "social": {
+  "facebook": "https://www.facebook.com/91696838689",
+  "youtube": "https://www.youtube.com/user/karateprodojo"
+ },
+ "hours": {
+  "mon": [
+   "14:00-20:00"
+  ],
+  "tue": [
+   "12:00-20:00"
+  ],
+  "wed": [
+   "12:00-20:00"
+  ],
+  "thu": [
+   "12:00-20:00"
+  ],
+  "fri": [],
+  "sat": [
+   "9:00-14:00"
+  ],
+  "sun": []
+ },
+ "colors": {
+  "main": "#f7c419",
+  "second": "#1a1a1c"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 1
+ },
+ "home": {
+  "say": "Classes from age 4 up. Your first private lesson and two classes are $20.",
+  "parts": [
+   "do",
+   [
+    "classes",
+    {
+     "head": [
+      "Class",
+      "times"
+     ],
+     "say": "Call to check the time before your first class."
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What it costs"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "About",
+      "the dojo"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find us"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Your first class"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Come try a class"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "classes",
+  "prices",
+  "belt-tests",
+  "events",
+  "youtube",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Start for $20",
+   "short": "Start for $20",
+   "icon": "arrow-right"
+  },
+  "classes": {
+   "label": "Class times",
+   "short": "Classes"
+  },
+  "belt-tests": {
+   "label": "Belt tests",
+   "icon": "award",
+   "soon": "Students will see what the next belt asks for and when the next test is."
+  },
+  "events": {
+   "label": "Events",
+   "icon": "calendar-days",
+   "soon": "Demonstrations, tournaments and the Black Belt Celebration, with dates."
+  },
+  "youtube": {
+   "label": "Watch us"
+  },
+  "prices": {
+   "label": "Private lessons",
+   "short": "Prices",
+   "icon": "user-round"
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Intro offer",
+     "note": "One private lesson and two group classes. No obligation to join.",
+     "price": "$20"
+    },
+    {
+     "name": "Private lesson",
+     "note": "30 minutes, age 4 to adult, by appointment",
+     "price": "$70"
+    },
+    {
+     "name": "4 private lessons",
+     "note": "30 minutes each",
+     "price": "$260"
+    }
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "name": "Tiny Tigers",
+   "day": "mon",
+   "from": "16:15",
+   "to": "16:45",
+   "who": "Ages 4 to 6"
+  },
+  {
+   "name": "Tiny Tigers",
+   "day": "wed",
+   "from": "16:15",
+   "to": "16:45",
+   "who": "Ages 4 to 6"
+  },
+  {
+   "name": "Tiny Tigers",
+   "day": "sat",
+   "from": "10:00",
+   "to": "10:30",
+   "who": "Ages 4 to 6"
+  },
+  {
+   "name": "Little Leopards",
+   "day": "mon",
+   "from": "15:15",
+   "to": "16:00",
+   "who": "Ages 6 to 9"
+  },
+  {
+   "name": "Little Leopards",
+   "day": "wed",
+   "from": "15:15",
+   "to": "16:00",
+   "who": "Ages 6 to 9"
+  },
+  {
+   "name": "Little Leopards",
+   "day": "tue",
+   "from": "16:00",
+   "to": "16:45",
+   "who": "Ages 6 to 9"
+  },
+  {
+   "name": "Little Leopards",
+   "day": "tue",
+   "from": "18:15",
+   "to": "19:00",
+   "who": "Ages 6 to 9"
+  },
+  {
+   "name": "Little Leopards",
+   "day": "thu",
+   "from": "16:00",
+   "to": "16:45",
+   "who": "Ages 6 to 9"
+  },
+  {
+   "name": "Little Leopards",
+   "day": "sat",
+   "from": "10:45",
+   "to": "11:30",
+   "who": "Ages 6 to 9"
+  },
+  {
+   "name": "Dragons",
+   "day": "mon",
+   "from": "17:00",
+   "to": "18:00",
+   "who": "Ages 9 to 13"
+  },
+  {
+   "name": "Dragons",
+   "day": "wed",
+   "from": "17:00",
+   "to": "18:00",
+   "who": "Ages 9 to 13"
+  },
+  {
+   "name": "Dragons",
+   "day": "thu",
+   "from": "17:00",
+   "to": "18:00",
+   "who": "Ages 9 to 13"
+  },
+  {
+   "name": "Dragons",
+   "day": "tue",
+   "from": "18:15",
+   "to": "19:00",
+   "who": "Ages 9 to 13"
+  },
+  {
+   "name": "Dragons",
+   "day": "sat",
+   "from": "11:45",
+   "to": "12:45",
+   "who": "Ages 9 to 13"
+  },
+  {
+   "name": "Skilled Kids",
+   "day": "tue",
+   "from": "17:00",
+   "to": "18:00",
+   "who": "Purple belt and up"
+  },
+  {
+   "name": "Teen class",
+   "day": "mon",
+   "from": "18:15",
+   "to": "19:15",
+   "who": "Teens"
+  },
+  {
+   "name": "Teen class",
+   "day": "wed",
+   "from": "18:15",
+   "to": "19:15",
+   "who": "Teens"
+  },
+  {
+   "name": "Teen class",
+   "day": "sat",
+   "from": "13:00",
+   "to": "14:00",
+   "who": "Teens"
+  },
+  {
+   "name": "Adult class",
+   "day": "tue",
+   "from": "19:15",
+   "to": "20:15",
+   "who": "Adults"
+  },
+  {
+   "name": "Adult class",
+   "day": "thu",
+   "from": "19:15",
+   "to": "20:15",
+   "who": "Adults"
+  }
+ ],
+ "photos": [
+  {
+   "file": "mark",
+   "alt": "The Karate Pro Dojo logo, a black and white circle",
+   "hide": 1
+  }
+ ],
+ "quote": {
+  "type": "ask",
+  "words": "I want to try the $20 intro offer.",
+  "ask": [
+   {
+    "ask": "Who is it for?",
+    "pick": [
+     "Age 4 to 6",
+     "Age 6 to 9",
+     "Age 9 to 13",
+     "A teen",
+     "An adult"
+    ]
+   },
+   {
+    "ask": "Done karate before?",
+    "pick": [
+     "Never",
+     "Yes, a little",
+     "Yes, I have a belt"
+    ]
+   }
+  ],
+  "message": "Anything else"
+ },
+ "about": {
+  "text": [
+   "There are 168 hours in a week. Training takes about two of them.",
+   "Karate Pro Dojo is a professional, family oriented martial arts center on Tremont Street in Melrose. Sensei Kevin teaches kids, teens and adults.",
+   "Students show what they know at demonstrations, tournaments and the Black Belt Celebration."
+  ],
+  "photo": "mark"
+ },
+ "faq": [
+  [
+   "What do I get for $20?",
+   "One private lesson and two group classes. There’s no obligation to join after."
+  ],
+  [
+   "How old do you have to be?",
+   "Age 4 and up. Tiny Tigers are the youngest, and adults have their own class on Tuesday and Thursday nights."
+  ],
+  [
+   "When are private lessons?",
+   "Tuesday and Thursday 11 to 3, Wednesday 11 to 2:30, Saturday 2:15 to 4. Ask about other times."
+  ],
+  [
+   "What does a group class cost?",
+   "Call (781) 665-9865 and we’ll tell you."
+  ],
+  [
+   "Which class is Tuesday at 6:15?",
+   "Little Leopards and Dragons train together in that one, for 45 minutes."
+  ]
+ ],
+ "pages": [
+  {
+   "id": "classes",
+   "nav": "Classes",
+   "head": [
+    "Class",
+    "times"
+   ],
+   "say": "Call to check the time before your first class.",
+   "parts": [
+    [
+     "classes",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Come try a class"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "What it costs"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Your first class"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "$20 offer",
+   "head": [
+    "Start for $20"
+   ],
+   "say": "One private lesson and two group classes. No obligation to join.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "About",
+    "the dojo"
+   ],
+   "parts": [
+    [
+     "about",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find us"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "ok": {
+  "168": "hours in a week, from their own posts"
+ },
+ "notes": {
+  "src": "The logo is redrawn from yours. Class times and prices are from your website."
+ }
+}

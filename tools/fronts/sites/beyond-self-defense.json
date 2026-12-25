@@ -1,0 +1,276 @@
+{
+ "kind": "gym",
+ "type": "martial",
+ "style": "clean",
+ "what": "Martial arts school",
+ "wants": {
+  "book": 0,
+  "classes": 0,
+  "prices": 0,
+  "people": 0,
+  "gallery": 0,
+  "about": 1,
+  "said": 0,
+  "moving": 0
+ },
+ "name": "Beyond Self Defense",
+ "at": "364 Main St, Rear",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Go around to the back of the building. Wheelchair accessible.",
+ "phone": "(781) 246-0152",
+ "social": {
+  "facebook": "https://www.facebook.com/BSDWakefield/"
+ },
+ "colors": {
+  "main": "#b5161b",
+  "second": "#f6b52e"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 0
+ },
+ "home": {
+  "say": "Karate, kickboxing and tai chi for ages 8 and up. On Main Street since 1989.",
+  "parts": [
+   "do",
+   [
+    "facts",
+    {
+     "head": [
+      "The five rules",
+      "on our badge"
+     ],
+     "steps": 1,
+     "items": [
+      {
+       "name": "Perfection of character"
+      },
+      {
+       "name": "Be faithful"
+      },
+      {
+       "name": "Endeavor"
+      },
+      {
+       "name": "Respect others"
+      },
+      {
+       "name": "Refrain from violent actions"
+      }
+     ],
+     "tone": "main"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we teach"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "About the school"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the door"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Before you come"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Come see a class"
+    }
+   ]
+  ]
+ },
+ "first": "ask-class",
+ "second": "call",
+ "do": [
+  "ask-class",
+  "class-times",
+  "adaptive",
+  "after-school",
+  "visit",
+  "facebook"
+ ],
+ "actions": {
+  "ask-class": {
+   "label": "Ask about a class",
+   "short": "Ask",
+   "icon": "message-square",
+   "soon": "People will pick karate, kickboxing or tai chi and leave a number. You call them back."
+  },
+  "services": {
+   "label": "What we teach",
+   "short": "Classes"
+  },
+  "class-times": {
+   "label": "Class times",
+   "icon": "calendar-days",
+   "soon": "Every class with its day and time, easy to change when the schedule changes."
+  },
+  "adaptive": {
+   "label": "Adaptive Students",
+   "icon": "heart-handshake",
+   "soon": "Parents will tell you about their son or daughter and ask about the group."
+  },
+  "after-school": {
+   "label": "After-school classes",
+   "icon": "backpack",
+   "soon": "Parents will see which days have an after-school class."
+  },
+  "visit": {
+   "label": "Plan a visit",
+   "icon": "footprints",
+   "soon": "New students will pick a day to come and watch."
+  },
+  "prices": {
+   "label": "What we teach",
+   "short": "Classes"
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Karate"
+    },
+    {
+     "name": "Kickboxing"
+    },
+    {
+     "name": "Tai chi"
+    },
+    {
+     "name": "Adaptive Students",
+     "note": "Ages 13 to 21, for students with physical or academic challenges"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Louis DiBiccari founded Beyond Self Defense and runs it, with over 50 years in martial arts. The school has been on Main Street since 1989.",
+   "It’s a member of the International Ryukyu Karate Research Society. There are after-school and daytime classes, for ages 8 to adult."
+  ]
+ },
+ "faq": [
+  [
+   "Where’s the door?",
+   "At the rear of 364 Main Street. Go around the back of the building. It’s wheelchair accessible."
+  ],
+  [
+   "How old do you have to be?",
+   "Age 8 and up. Adults train here too."
+  ],
+  [
+   "What is Adaptive Students?",
+   "A martial arts class for students 13 to 21 with physical or academic challenges. Students need to be able to work in a group."
+  ],
+  [
+   "When are classes?",
+   "Call (781) 246-0152 for this week’s times."
+  ]
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Classes",
+   "head": [
+    "What we teach"
+   ],
+   "say": "Call for this week’s class times.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Before you come"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "About the school"
+   ],
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "facts",
+     {
+      "head": [
+       "The five rules",
+       "on our badge"
+      ],
+      "steps": 1,
+      "items": [
+       {
+        "name": "Perfection of character"
+       },
+       {
+        "name": "Be faithful"
+       },
+       {
+        "name": "Endeavor"
+       },
+       {
+        "name": "Respect others"
+       },
+       {
+        "name": "Refrain from violent actions"
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the door"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "src": "The logo and the five rules are from your own badge."
+ }
+}

@@ -1,0 +1,13 @@
+/* no photo yet: their badge, cut out along its edge, on its own black */
+.home.home .hero .h-pic.bare{display:block;overflow:hidden;background:#000}
+.home .hero .bare .m-pic{display:inline-flex;left:50%;top:10px;transform:translateX(-50%);height:206px;max-width:none;padding:0;background:none;box-shadow:none}
+.home .hero .bare .m-pic .logo{height:100%;width:auto}
+@media(max-width:899px){.home.home .hero .h-pic.bare{height:246px}}
+@media(min-width:900px){.home .hero .bare .m-pic{top:50%;transform:translate(-50%,-50%);height:340px}
+.home .hero:has(.bare) .tool{grid-column:6/-1;margin-left:calc(var(--g)*-1);padding-left:36px}}
+/* four names, one compact row or two */
+.p-list .items{display:grid;grid-template-columns:1fr 1fr;gap:10px}.p-list .item:last-child{grid-column:1/-1}
+.p-list .item.item{min-height:0;height:auto}.p-list .items{grid-auto-rows:auto}
+.home .hero .bare .m-pic .logo{max-height:none}
+@media(min-width:900px){.p-list .items{grid-template-columns:repeat(3,1fr)}}
+footer .logo{background:none;padding:0;box-shadow:none}

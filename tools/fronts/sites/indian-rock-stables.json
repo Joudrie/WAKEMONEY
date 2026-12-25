@@ -1,0 +1,398 @@
+{
+ "kind": "dance",
+ "type": "tutor",
+ "style": "photo",
+ "what": "Riding lessons and horse boarding",
+ "wants": {
+  "book": 0,
+  "quote": 1,
+  "classes": 0,
+  "people": 0,
+  "gallery": 1,
+  "about": 1,
+  "said": 0,
+  "moving": 0
+ },
+ "name": "Indian Rock Stables",
+ "at": "28 Walden Terrace",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "spot": "Right off Route 1, next to Lynn Woods",
+ "phone": "(781) 502-8800",
+ "email": "indianrock28@aol.com",
+ "social": {
+  "facebook": "https://www.facebook.com/136015066447454"
+ },
+ "hours": {
+  "mon": [
+   "8:00-21:00"
+  ],
+  "tue": [
+   "8:00-21:00"
+  ],
+  "wed": [
+   "8:00-21:00"
+  ],
+  "thu": [
+   "8:00-21:00"
+  ],
+  "fri": [
+   "8:00-21:00"
+  ],
+  "sat": [
+   "8:00-21:00"
+  ],
+  "sun": [
+   "8:00-21:00"
+  ]
+ },
+ "colors": {
+  "main": "#7d191b",
+  "second": "#ecd2a6"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 1
+ },
+ "home": {
+  "say": "Lessons, training and 45 stalls in Saugus, right next to Lynn Woods.",
+  "photo": "horse",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "Lessons and board"
+     ],
+     "only": [
+      "Lessons",
+      "Boarding"
+     ],
+     "more": "All prices"
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "About the farm"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come visit"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Good to know"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Want to ride here?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "prices",
+  "see-a-stall",
+  "vacation-programs",
+  "waiver",
+  "gift-certificates",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Join the waitlist",
+   "short": "Waitlist",
+   "icon": "list"
+  },
+  "prices": {
+   "label": "Lessons and board",
+   "short": "Prices"
+  },
+  "see-a-stall": {
+   "label": "See a stall",
+   "icon": "warehouse",
+   "soon": "Horse owners will pick a day to come look at a stall."
+  },
+  "vacation-programs": {
+   "label": "School vacation programs",
+   "icon": "sun",
+   "soon": "Parents will see the next Horsemanship Program weeks and ask for a spot."
+  },
+  "waiver": {
+   "label": "Sign the waiver",
+   "icon": "file-pen",
+   "soon": "Riders will sign the waiver on their phone before the first lesson."
+  },
+  "gift-certificates": {
+   "label": "Gift certificates",
+   "icon": "gift",
+   "soon": "People will buy a lesson for somebody and send it by email."
+  }
+ },
+ "list": [
+  {
+   "name": "Lessons",
+   "photo": "jump",
+   "note": "English and Western. The roster is full right now, so new riders go on the waitlist.",
+   "items": [
+    {
+     "name": "Private lesson, 30 minutes",
+     "price": "$60"
+    },
+    {
+     "name": "Private lesson, 45 minutes",
+     "price": "$75"
+    },
+    {
+     "name": "Semi-private, 30 minutes",
+     "note": "Each rider, 2 or 3 of you",
+     "price": "$50"
+    },
+    {
+     "name": "Semi-private, 45 minutes",
+     "note": "Each rider, 2 or 3 of you",
+     "price": "$65"
+    },
+    {
+     "name": "Pony ride, 15 minutes",
+     "price": "$20"
+    }
+   ]
+  },
+  {
+   "name": "Boarding",
+   "photo": "hands",
+   "note": "Boarders get $10 off a lesson.",
+   "items": [
+    {
+     "name": "Full board",
+     "price": "$850/month"
+    },
+    {
+     "name": "Turn-out stall",
+     "note": "12x12, with its own private turn-out",
+     "price": "$900/month"
+    },
+    {
+     "name": "Full training board",
+     "note": "Board, with training for your horse",
+     "price": "$1,150/month"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "type": "ask",
+  "words": "Please put me on the waitlist for lessons.",
+  "ask": [
+   {
+    "ask": "Who wants to ride?",
+    "pick": [
+     "Me",
+     "My child",
+     "Both of us"
+    ]
+   },
+   {
+    "ask": "Ridden before?",
+    "pick": [
+     "Never",
+     "A little",
+     "A lot"
+    ]
+   },
+   {
+    "ask": "English or Western?",
+    "pick": [
+     "English",
+     "Western",
+     "Not sure"
+    ]
+   }
+  ],
+  "message": "Anything else"
+ },
+ "photos": [
+  {
+   "file": "horse",
+   "alt": "A chestnut horse with a white blaze, in a leather bridle",
+   "focus": "62% 40%"
+  },
+  {
+   "file": "arena",
+   "alt": "Three riders from behind along the arena fence, in front of red fall trees and the barns"
+  },
+  {
+   "file": "jump",
+   "alt": "A purple and white jump in the sandy arena",
+   "focus": "50% 40%"
+  },
+  {
+   "file": "pony",
+   "alt": "A pony in a blue straw hat and a pink feather boa",
+   "focus": "50% 25%"
+  },
+  {
+   "file": "hands",
+   "alt": "Blue and pink painted handprints on a horse"
+  },
+  {
+   "file": "beach",
+   "alt": "A rider on a paint horse, and a long line of hoofprints in the sand",
+   "focus": "60% 12%"
+  },
+  {
+   "file": "tower",
+   "alt": "The stone tower in Lynn Woods with red fall trees",
+   "focus": "30% 50%"
+  }
+ ],
+ "about": {
+  "text": [
+   "Indian Rock Stables is a state licensed riding school and a 45 stall boarding farm, with a big lit arena and trails through Lynn Woods for our boarders.",
+   "Paige Benson is the head trainer and a licensed riding instructor. She teaches, coaches, shows and judges.",
+   "Somebody is on the farm 24 hours a day. The farm has the Massachusetts Farm Bureau’s Horse Farm of Distinction Award."
+  ],
+  "photo": "beach"
+ },
+ "faq": [
+  [
+   "Do you do public trail rides?",
+   "No. We don’t offer public trail riding. The trails are for our boarders."
+  ],
+  [
+   "Can I start lessons now?",
+   "The lesson roster is full right now. Join the waitlist and we’ll get in touch when a spot opens."
+  ],
+  [
+   "What comes with full board?",
+   "A matted 12x14 stall with a window, two feedings a day, stall cleaning every day, turnout, the arena, a hot water wash area and a heated and cooled rec room."
+  ],
+  [
+   "What are the school vacation programs?",
+   "Horsemanship Programs for ages 5 and up, 9 to 2, in summer and in the December, February and April vacations. Riders get a lesson, grooming, games and a Friday horse show."
+  ],
+  [
+   "What do riders wear?",
+   "Long pants, and closed shoes or boots with a low heel."
+  ]
+ ],
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "Lessons and board"
+   ],
+   "say": "Private and semi-private lessons, and three kinds of board.",
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Want to ride here?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "The farm",
+    "and the trails"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "only": [
+       "arena",
+       "jump",
+       "pony",
+       "hands",
+       "beach",
+       "tower"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "photo": "horse",
+   "nav": "Waitlist",
+   "head": [
+    "Join the waitlist"
+   ],
+   "say": "The lesson roster is full right now. Tell us who wants to ride.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "About the farm"
+   ],
+   "parts": [
+    [
+     "about",
+     {}
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Good to know"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come visit"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "ok": {
+  "24": "24-hour onsite supervision, on their own site",
+  "45": "45 stalls, on their own site"
+ },
+ "notes": {
+  "src": "Prices from their website."
+ }
+}
