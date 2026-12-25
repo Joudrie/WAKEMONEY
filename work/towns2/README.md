@@ -10,21 +10,21 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 |---|---|---|---|---|---|
 | Winchester | 1,607 | 13 | 40 | 8 | 0 |
 | Burlington | 4,026 | 39 | 40 | 10 | 10 |
-| Andover | 3,061 | 38 | 40 | 7 | 0 |
+| Andover | 3,061 | 37 | 40 | 7 | 0 |
 | North Andover | 2,848 | 60 | 40 | 8 | 8 |
 | Methuen | 2,873 | 58 | 40 | 14 | 14 |
-| Dracut | 1,600 | 42 | 0 | 0 | 0 |
-| Billerica | 2,658 | 56 | 40 | 13 | 0 |
+| Dracut | 1,600 | 42 | 40 | 18 | 0 |
+| Billerica | 2,658 | 54 | 40 | 13 | 0 |
 | Waltham | 6,627 | 78 | 40 | 14 | 0 |
 | Lexington | 3,063 | 36 | 40 | 7 | 0 |
 | Tewksbury | 2,003 | 47 | 0 | 0 | 0 |
-| **All** | **30,366** | **467** | **320** | **81** | **32** |
+| **All** | **30,366** | **464** | **360** | **99** | **32** |
 
 ## The five best in each town
 
 Best first, only from the ones we looked up.
 
-**Winchester:** Maffa Construction, (781) 844-8706; Clipco Landscaping, (781) 721-2547; Currie & Associates, (781) 756-1000; Winchester School Of Chinese Culture, (617) 909-2497; Italian with Sabrina, (781) 354-3233
+**Winchester:** Maffa Construction, (781) 844-8706; Clipco Landscaping, (781) 721-2547; Currie & Associates, (781) 756-1000; Winchester School Of Chinese Culture, (617) 909-2497; Marilyn R. Capek, Md, (781) 729-3150
 
 **Burlington:** Highland Dental Studio, (781) 552-5198; Little Steps Child Care, (781) 273-0027; Law Offices of Gary F Romagna & Associates, (781) 229-0077; CCC Seamless Gutters, (781) 933-5011; EASE hair studio, (781) 365-0739
 
@@ -34,7 +34,7 @@ Best first, only from the ones we looked up.
 
 **Methuen:** E&W Auto Body, (978) 423-9147; Law Office of Rachel L. Judkins, (978) 687-9154; Precise Physical Therapy, (978) 455-4254; A Plus Two Autobody Inc, (978) 794-2040; Northeast Nephrology & Internal Medicine, (978) 689-2500
 
-**Dracut:** not looked up yet
+**Dracut:** LeRiche Electric, (978) 420-6008; Rays Auto Repair Dracut, (978) 674-8448; Dracut Exhaust & Brake, (978) 957-8344; Lee's Custom Exhaust, (978) 455-0842; Annis & Mulligan, (978) 957-7757
 
 **Billerica:** A-CAL COPIERS,INC, (800) 439-7374; Global Masonry & Construction Corporation, (978) 670-0899; Pleasant Automobile Sales, (978) 528-3188; Butler and Sons Electrical Contractor, (978) 667-1606; Bassett Glass, (978) 663-5771
 
