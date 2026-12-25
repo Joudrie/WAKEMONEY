@@ -1,0 +1,46 @@
+{
+ "kind": "clinic",
+ "style": "classic",
+ "what": "Neurology office",
+ "wants": { "moving": 0, "docs": 0, "book": 0, "quote": 0, "gallery": 0 },
+ "name": "Fischer Neurology Associates",
+ "at": "830 Main St",
+ "town": "Melrose",
+ "state": "MA",
+ "zip": "02176",
+ "phone": "(781) 979-9009",
+ "colors": { "main": "#26445c", "second": "#cfdfd6" },
+ "home": {
+  "say": "The neurology office of Edward Fischer, MD, on Main Street in Melrose.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   ["about", { "head": ["About the office"] }],
+   ["find", { "head": ["Find us"] }],
+   ["note", { "line": "Have a question? Call the office", "act": "call" }]
+  ]
+ },
+ "first": "call",
+ "second": "directions",
+ "do": ["ask-for-a-visit", "referrals", "patient-forms", "refills", "change-a-visit", "where-to-park"],
+ "actions": {
+  "call": { "label": "Call the office", "short": "Call" },
+  "ask-for-a-visit": { "label": "Ask for a visit", "icon": "calendar-days", "soon": "They pick a day that suits them. The office calls back with a time." },
+  "referrals": { "label": "Referrals", "icon": "file-text", "soon": "How another doctor’s office sends a referral, and what to include." },
+  "patient-forms": { "label": "Patient forms", "icon": "clipboard-list", "soon": "The new patient forms, filled out at home." },
+  "refills": { "label": "Refills", "icon": "repeat", "soon": "How to ask for a refill, and how long it takes." },
+  "change-a-visit": { "label": "Change a visit", "icon": "clock", "soon": "They ask for another day, and the office calls back." },
+  "where-to-park": { "label": "Where to park", "icon": "car", "soon": "Where to leave the car and which door to use." }
+ },
+ "photos": [{ "file": "yours", "alt": "An empty spot for your own photos" }],
+ "about": {
+  "text": [
+   "Fischer Neurology Associates is the office of Edward Fischer, MD, a neurologist in Melrose.",
+   "To set up a visit or ask a question, please call the office."
+  ]
+ },
+ "pages": [
+  { "id": "contact", "nav": "Find us", "head": ["Find us"], "parts": [["find", {}], ["about", { "head": ["About the office"] }]] }
+ ],
+ "notes": { "beats": ["Neurology: In Melrose.", "Call: (781) 979-9009.", "Find us: 830 Main Street."], "src": "" }
+}

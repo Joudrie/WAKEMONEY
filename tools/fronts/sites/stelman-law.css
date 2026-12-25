@@ -1,0 +1,10 @@
+/* the empty photo spot: a thin frame inside it, clear of the address on a phone */
+.hero .h-pic{position:relative;overflow:hidden}.hero .h-pic::after{content:"";position:absolute;inset:16px 16px 40px;border:1.5px solid #234a73;opacity:.4;border-radius:10px;pointer-events:none}
+@media(min-width:900px){.hero .h-pic::after{inset:28px}}
+/* few facts, so the address and the phone are big */
+@media(min-width:900px){.p-find address,.p-find .f-at{font-size:1.5rem}.p-list .items .item.item{min-height:0;padding-block:22px}.p-list .items.items{grid-auto-rows:auto}}
+/* the one empty photo spot is on the home page only */
+[data-part=title] .h-pic.extra{display:none}
+/* short phones: the empty spot keeps its height, so the words stay whole */
+@media(max-width:899px){.hero .h-pic{height:262px;min-height:262px}.hero .h-pic img{height:100%}}
+@media(max-width:899px){.home .hero .h-now+*,.home .hero h1{margin-top:8px}}

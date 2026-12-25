@@ -1,0 +1,49 @@
+{
+ "kind": "nails",
+ "style": "classic",
+ "what": "Nail salon",
+ "wants": { "moving": 0, "book": 0, "gallery": 0 },
+ "name": "Just Nails",
+ "at": "424 Main St",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "phone": "(781) 935-4694",
+ "hours": { "mon": ["10:00-19:00"], "tue": ["10:00-19:00"], "wed": ["10:00-19:00"], "thu": ["10:00-19:00"], "fri": ["10:00-19:00"], "sat": ["10:00-19:00"], "sun": ["11:00-16:00"] },
+ "colors": { "main": "#43294f", "second": "#ecc9c0" },
+ "home": {
+  "say": "Gel, dip powder, acrylics and nail art on Main Street in Woburn. Open every day, and walk-ins are welcome.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"], "max": 0 }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Time for a new set?", "act": "call" }]
+  ]
+ },
+ "first": "call",
+ "second": "directions",
+ "do": ["our-prices", "ask-for-a-time", "pick-a-color", "nail-art-ideas", "gift-cards", "where-to-park"],
+ "actions": {
+  "prices": { "label": "Services", "short": "Services" },
+  "call": { "label": "Call the salon", "short": "Call" },
+  "our-prices": { "label": "Prices", "icon": "tag", "soon": "Your prices, so nobody has to call and ask." },
+  "ask-for-a-time": { "label": "Ask for a time", "icon": "calendar-days", "soon": "They pick a day and what they want done. You text back with a time." },
+  "pick-a-color": { "label": "Pick a color", "icon": "palette", "soon": "Your colors, so they show up already knowing." },
+  "nail-art-ideas": { "label": "Nail art ideas", "icon": "sparkles", "soon": "Photos of nails you did, and people point at the one they want." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "where-to-park": { "label": "Where to park", "icon": "car", "soon": "The best spots on the street, and where else to try." }
+ },
+ "list": [
+  { "name": "", "items": [
+   { "name": "Manicures" }, { "name": "Pedicures" }, { "name": "Gel nails" }, { "name": "Gel extensions" },
+   { "name": "Dip powder nails" }, { "name": "Acrylic nails" }, { "name": "Nail art" }, { "name": "Men’s manicures and pedicures" }
+  ] }
+ ],
+ "photos": [{ "file": "yours", "alt": "An empty spot for your own photos" }],
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Time for a new set?", "act": "call" }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Come by"], "say": "There’s parking on the street.", "parts": [["hours", {}]] }
+ ],
+ "notes": { "beats": ["Your nails: Gel, dip powder, acrylics or plain polish.", "Open every day: 10 to 7, and Sunday 11 to 4.", "Walk right in: 424 Main Street, Woburn."], "src": "" }
+}

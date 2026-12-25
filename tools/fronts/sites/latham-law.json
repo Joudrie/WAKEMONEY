@@ -1,0 +1,210 @@
+{
+ "kind": "lawyer",
+ "style": "warm",
+ "what": "General practice law",
+ "wants": {
+  "moving": 0,
+  "quote": 0,
+  "book": 0,
+  "gallery": 0
+ },
+ "name": "Latham Law Offices",
+ "full": "Latham Law Offices LLC",
+ "at": "643 Main St",
+ "town": "Reading",
+ "state": "MA",
+ "zip": "01867",
+ "phone": "(781) 942-4400",
+ "hours": {
+  "mon": [
+   "9:00-17:00"
+  ],
+  "tue": [
+   "9:00-17:00"
+  ],
+  "wed": [
+   "9:00-17:00"
+  ],
+  "thu": [
+   "9:00-17:00"
+  ],
+  "fri": [
+   "9:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#4a2a20",
+  "second": "#d9c3b0"
+ },
+ "logo": {
+  "file": "logo",
+  "big": 1,
+  "dark": 1,
+  "light": 1
+ },
+ "home": {
+  "head": [
+   "A home, a business, a will"
+  ],
+  "say": "A general practice law firm on Main Street in Reading, from your first home to estate planning, elder care and probate.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we handle"
+     ],
+     "max": 12
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "About the office"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come see us"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Not sure where to start? Call and ask",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "directions",
+ "do": [
+  "need-a-will",
+  "buying-a-home",
+  "settling-an-estate",
+  "starting-a-business",
+  "landlord-or-tenant",
+  "town-permits"
+ ],
+ "actions": {
+  "call": {
+   "label": "Call the office",
+   "short": "Call"
+  },
+  "need-a-will": {
+   "label": "Need a will?",
+   "icon": "scroll-text",
+   "soon": "Your estate planning form, easy to fill in on a phone."
+  },
+  "buying-a-home": {
+   "label": "Buying a home?",
+   "icon": "house",
+   "soon": "Who does what between the offer and the keys, step by step."
+  },
+  "settling-an-estate": {
+   "label": "Settling an estate?",
+   "icon": "heart-handshake",
+   "soon": "What probate is, in plain words, and which papers to find."
+  },
+  "starting-a-business": {
+   "label": "Starting a business?",
+   "icon": "store",
+   "soon": "A few questions about the business, before you meet."
+  },
+  "landlord-or-tenant": {
+   "label": "Landlord or tenant?",
+   "icon": "key",
+   "soon": "They tell you which one they are and what’s going on."
+  },
+  "town-permits": {
+   "label": "Zoning or permits?",
+   "icon": "landmark",
+   "soon": "Which board it goes to, and what you need from them."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Estate planning & probate",
+     "note": "Wills, trusts, health care proxies, guardianship"
+    },
+    {
+     "name": "Real estate & finance",
+     "note": "Homes, condos, commercial property, boundary lines"
+    },
+    {
+     "name": "Business law",
+     "note": "Starting, running, buying or selling a business"
+    },
+    {
+     "name": "Landlord & tenant law",
+     "note": "Leases and notices to quit"
+    },
+    {
+     "name": "Civil litigation",
+     "note": "Contract claims, Land Court, probate disputes"
+    },
+    {
+     "name": "Consumer law",
+     "note": "Consumer protection and home improvement contractors"
+    },
+    {
+     "name": "Administrative law",
+     "note": "Zoning, planning, health and licensing boards"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "yours",
+   "alt": "An empty spot for your own photos"
+  }
+ ],
+ "about": {
+  "text": [
+   "Latham Law Offices is a general practice law firm at 643 Main Street in Reading. We work with families and individuals, small business owners and real estate developers.",
+   "Call first and we’ll set up a time to talk."
+  ]
+ },
+ "pages": [
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come see us"
+   ],
+   "say": "Please don’t send private details until we’ve talked. Calling us doesn’t make us your lawyer yet.",
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Estate planning: Wills, trusts and probate.",
+   "Real estate: Homes, condos and commercial property.",
+   "Business law: Starting, buying or selling one."
+  ],
+  "src": "The logo is redrawn from your own, and the list of what you handle came from your website, just to show you how it could look."
+ },
+ "fonts": [
+  "Zilla Slab",
+  "Figtree"
+ ]
+}

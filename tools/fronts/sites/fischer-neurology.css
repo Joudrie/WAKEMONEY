@@ -1,0 +1,4 @@
+/* the empty photo spot gets a thin frame */
+.hero .hero-pic{position:relative}.hero .hero-pic::after{content:"";position:absolute;inset:18px;border:1.5px solid #26445c;opacity:.4;pointer-events:none}
+@media(min-width:900px){.hero .hero-pic::after{inset:30px}}
+.p-about .words{text-align:center;margin-inline:auto}

@@ -1,0 +1,170 @@
+{
+ "kind": "plumber",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "moving": 0
+ },
+ "name": "Tony Gideika Plumbing and Heating",
+ "town": "Lynn",
+ "state": "MA",
+ "what": "Plumbing and heating",
+ "phone": "(781) 405-4446",
+ "colors": {
+  "main": "#1f4b43",
+  "second": "#f0d9c4"
+ },
+ "home": {
+  "head": [
+   "Plumbing and heating",
+   "in Lynn"
+  ],
+  "say": "Over 50 years in business. Nights, Saturdays and Sundays cost nothing extra.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "max": 8
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "No travel charge",
+      "either"
+     ],
+     "more": ""
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "No heat, or a leak? Call",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "no-heat",
+  "no-hot-water",
+  "send-a-photo",
+  "book-a-visit",
+  "where-we-work",
+  "pay-a-bill"
+ ],
+ "actions": {
+  "call": {
+   "label": "Call us",
+   "short": "Call"
+  },
+  "quote": {
+   "label": "Tell us what’s wrong",
+   "short": "What’s wrong?"
+  },
+  "no-heat": {
+   "label": "No heat?",
+   "icon": "flame",
+   "soon": "What to check first, and one tap to call you."
+  },
+  "no-hot-water": {
+   "label": "No hot water?",
+   "icon": "droplets",
+   "soon": "They tell you the make and the age of the water heater."
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "They snap the leak or the boiler, so you know what to bring."
+  },
+  "book-a-visit": {
+   "label": "Book a visit",
+   "icon": "calendar-days",
+   "soon": "People will pick a day and a time here."
+  },
+  "where-we-work": {
+   "label": "Where we work",
+   "icon": "map",
+   "soon": "The towns you cover, on a map."
+  },
+  "pay-a-bill": {
+   "label": "Pay a bill",
+   "icon": "credit-card",
+   "soon": "They pay by card. No waiting on a check."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Plumbing repairs"
+    },
+    {
+     "name": "Heating"
+    },
+    {
+     "name": "Boilers"
+    },
+    {
+     "name": "Water heaters"
+    },
+    {
+     "name": "Gas work"
+    },
+    {
+     "name": "New plumbing"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "yours",
+   "alt": "An empty spot for your own photos"
+  }
+ ],
+ "about": {
+  "text": [
+   "We don’t charge for travel time, and we don’t charge extra for nights, Saturdays or Sundays.",
+   "“We strive to exceed the expectations of each customer.”"
+  ]
+ },
+ "quote": {
+  "ask": [
+   "What town are you in?",
+   "What make is it, and about how old?",
+   "What’s leaking, cold or broken?"
+  ],
+  "photos": 0
+ },
+ "pages": [
+  {
+   "id": "quote",
+   "nav": "Ask us",
+   "head": [
+    "What’s going on?"
+   ],
+   "say": "A few words is plenty to start.",
+   "parts": [
+    "quote"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "No heat?: Boilers and water heaters.",
+   "Nights and weekends: No extra charge.",
+   "Over 50 years: In business in Lynn."
+  ],
+  "src": ""
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "kind": "body",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 0,
+  "about": 1
+ },
+ "name": "Luis Auto Body",
+ "at": "15 Spring St",
+ "town": "Peabody",
+ "state": "MA",
+ "zip": "01960",
+ "what": "Auto body shop",
+ "phone": "(978) 532-2382",
+ "hours": {
+  "mon": [
+   "9:00-17:00"
+  ],
+  "tue": [
+   "9:00-17:00"
+  ],
+  "wed": [
+   "9:00-17:00"
+  ],
+  "thu": [
+   "9:00-17:00"
+  ],
+  "fri": [
+   "9:00-17:00"
+  ]
+ },
+ "colors": {
+  "main": "#1144b8",
+  "second": "#e4e9f1"
+ },
+ "home": {
+  "say": "Body work, paint and repairs at 15 Spring Street. Open weekdays, 9 to 5.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "Dents, paint",
+      "and repairs"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "On Spring",
+      "Street"
+     ],
+     "more": ""
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find the shop"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got a dent? Call",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "damage-photos",
+  "insurance",
+  "is-it-ready",
+  "paint-color",
+  "before-after",
+  "directions"
+ ],
+ "actions": {
+  "call": {
+   "label": "Call",
+   "short": "Call"
+  },
+  "quote": {
+   "label": "Tell us about the car",
+   "short": "Your car"
+  },
+  "damage-photos": {
+   "label": "Show the damage",
+   "icon": "camera",
+   "soon": "People will send pictures of the damage from their phone."
+  },
+  "insurance": {
+   "label": "Insurance claim",
+   "icon": "shield-check",
+   "soon": "People will send the claim number before they come in."
+  },
+  "is-it-ready": {
+   "label": "Is my car ready?",
+   "icon": "key",
+   "soon": "People will check here instead of calling the shop."
+  },
+  "paint-color": {
+   "label": "Find my paint code",
+   "icon": "palette",
+   "soon": "Where the paint code is on each make of car."
+  },
+  "before-after": {
+   "label": "Before & after",
+   "icon": "images",
+   "soon": "Photos of your jobs, before and after."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Auto body repair"
+    },
+    {
+     "name": "Painting"
+    },
+    {
+     "name": "Auto repair and service"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "yours",
+   "alt": "An empty spot for your own photos"
+  }
+ ],
+ "quote": {
+  "ask": [
+   "Year, make and model?",
+   "Can you still drive it?",
+   "What happened to the car?"
+  ],
+  "photos": 0
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got a dent? Call",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Your car",
+   "head": [
+    "What happened",
+    "to the car?"
+   ],
+   "say": "A few words is plenty to start.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find the shop"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Body work: Dents and damage.",
+   "Paint: At 15 Spring St in Peabody.",
+   "Weekdays 9 to 5: Call (978) 532-2382."
+  ],
+  "src": ""
+ },
+ "about": {
+  "text": [
+   "Bring the car by on a weekday, or call first and tell us what happened.",
+   "Pay with cash, a check, debit, Visa, Mastercard, American Express, Discover or Diners Club."
+  ]
+ }
+}

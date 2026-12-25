@@ -1,0 +1,221 @@
+{
+ "kind": "electrician",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 0
+ },
+ "name": "Doroci Electrical Services",
+ "town": "Peabody",
+ "state": "MA",
+ "zip": "01960",
+ "what": "Electrician",
+ "phone": "(978) 531-0000",
+ "hours": {
+  "mon": [
+   "9:00-18:00"
+  ],
+  "tue": [
+   "9:00-18:00"
+  ],
+  "wed": [
+   "9:00-18:00"
+  ],
+  "thu": [
+   "9:00-18:00"
+  ],
+  "fri": [
+   "9:00-18:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#cd0106",
+  "second": "#ffffff"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 1
+ },
+ "home": {
+  "say": "Panels, outlets, lights and car chargers, for homes and businesses. Open weekdays, 9 to 6. 5.0 from 17 reviews on Yelp.",
+  "google": "Electrician in Peabody. Panels, outlets, lights and car chargers, for homes and businesses.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "max": 8
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "When to call"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Something not working? Call",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "car-charger",
+  "send-a-photo",
+  "book-a-visit",
+  "outdoor-lights",
+  "for-business",
+  "reviews"
+ ],
+ "actions": {
+  "call": {
+   "label": "Call us",
+   "short": "Call"
+  },
+  "quote": {
+   "label": "Tell us about the job",
+   "short": "The job"
+  },
+  "car-charger": {
+   "label": "Car chargers",
+   "icon": "plug-zap",
+   "soon": "People will say what car they have and where they park it."
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "They snap the panel or the outlet, so you see it before you drive over."
+  },
+  "book-a-visit": {
+   "label": "Pick a day",
+   "icon": "calendar-days",
+   "soon": "They pick a day for you to come take a look."
+  },
+  "outdoor-lights": {
+   "label": "Outdoor lights",
+   "icon": "lamp",
+   "soon": "Photos of your outdoor jobs, taken after dark."
+  },
+  "for-business": {
+   "label": "For businesses",
+   "icon": "store",
+   "soon": "A page just for stores and offices."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your Yelp reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Electrical panels"
+    },
+    {
+     "name": "Lights",
+     "note": "Ceiling, recessed and outdoor"
+    },
+    {
+     "name": "Car chargers"
+    },
+    {
+     "name": "Outlets, indoors and out"
+    },
+    {
+     "name": "Emergency repairs"
+    },
+    {
+     "name": "Power for mini splits"
+    },
+    {
+     "name": "Electric meters"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "yours",
+   "alt": "An empty spot for your own photos"
+  }
+ ],
+ "quote": {
+  "ask": [
+   "What town are you in?",
+   "How soon do you need it?",
+   "What needs power, or what stopped working?"
+  ],
+  "photos": 0
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something not working? Call",
+      "act": "call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "The job",
+   "head": [
+    "What needs power?"
+   ],
+   "say": "A few words is plenty to start.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "When to call"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "ok": {
+  "5.0": "Yelp rating shown on MapQuest, Dec 25, 2026",
+  "17": "Yelp reviews shown on MapQuest, Dec 25, 2026"
+ },
+ "notes": {
+  "beats": [
+   "Panels and meters: For homes and businesses.",
+   "Car chargers: Put in where you park.",
+   "Weekdays 9 to 6: Call (978) 531-0000."
+  ],
+  "src": "The logo is redrawn from your own."
+ }
+}

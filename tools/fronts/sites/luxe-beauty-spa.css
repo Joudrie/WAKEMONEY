@@ -1,0 +1,8 @@
+/* no hours yet: the address card goes next to its headline on a computer, not in an empty row */
+@media(min-width:900px){.p-find.p-find{display:grid;grid-template-columns:5fr 7fr;align-items:start}.p-find .visit.visit{display:block;min-height:0}.p-find .v-find.v-find{width:auto;min-height:0;padding:44px!important}.pg-contact .p-find.p-find{display:block;padding-bottom:80px}.pg-contact .v-find .btn{width:auto;padding-inline:48px}}
+/* contact: the address first, no big photo above it */
+.pg-contact [data-part=title] .m-pic{display:none}.pg-contact [data-part=title] .m-big.m-big{min-height:0;height:auto;aspect-ratio:auto;padding-top:28px}
+/* the photos page says its headline once */
+.pg-photos .p-photos>header{display:none}
+/* the logo's white card blends into the bar on the inner pages */
+.page .top .logo{mix-blend-mode:multiply}

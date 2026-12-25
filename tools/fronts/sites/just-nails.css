@@ -1,0 +1,5 @@
+/* the empty photo spot gets a thin frame */
+.hero .hero-pic{position:relative}.hero .hero-pic::after{content:"";position:absolute;inset:18px;border:1.5px solid #43294f;opacity:.4;pointer-events:none}
+@media(min-width:900px){.hero .hero-pic::after{inset:30px}}
+/* eight short lines: two columns in the middle on a computer */
+@media(min-width:900px){.p-list .items.items{display:grid;grid-template-columns:repeat(2,1fr);columns:auto;column-gap:80px}.p-list .group.group,.p-list .groups.groups{max-width:none;width:100%}}

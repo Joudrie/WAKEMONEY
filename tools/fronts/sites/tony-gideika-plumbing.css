@@ -1,0 +1,12 @@
+/* no address and no hours on the page, so no empty card over the photo spot */
+.hero .h-now{display:none}
+/* the empty photo spot: a thin frame inside it */
+.hero .h-pic{position:relative;overflow:hidden}
+.hero .h-pic::after{content:"";position:absolute;inset:16px;border:1.5px solid #1f4b43;opacity:.4;border-radius:10px;pointer-events:none}
+@media(min-width:900px){.hero .h-pic::after{inset:28px}.top .name{white-space:nowrap}}
+/* six short names, compact boxes */
+.p-list .items .item.item{min-height:0;padding-block:20px}.p-list .items.items{grid-auto-rows:auto}
+/* a low, wide window (and the texted picture): camera and words move up so they stay whole */
+@media(min-width:900px) and (max-height:760px){.hero .h-pic{background:#f7ebdf}.hero .h-pic img{transform:translateY(-120px)}}
+/* the one empty photo spot is on the home page only */
+[data-part=title] .h-pic.extra{display:none}

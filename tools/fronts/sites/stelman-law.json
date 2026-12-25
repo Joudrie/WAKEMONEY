@@ -1,0 +1,152 @@
+{
+ "kind": "lawyer",
+ "style": "clean",
+ "what": "Real estate lawyer",
+ "wants": {
+  "moving": 0,
+  "quote": 0,
+  "book": 0,
+  "gallery": 0
+ },
+ "name": "Stelman Law",
+ "at": "100 Conifer Hill Dr, Suite 304",
+ "town": "Danvers",
+ "state": "MA",
+ "zip": "01923",
+ "phone": "(978) 774-4600",
+ "colors": {
+  "main": "#234a73",
+  "second": "#f0c3a0"
+ },
+ "home": {
+  "head": [
+   "Real estate law",
+   "in Danvers"
+  ],
+  "say": "Homes and commercial property. Tell us what you’re buying or selling, and we’ll set up a time to talk.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   [
+    "find",
+    {
+     "head": [
+      "Find us"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Closing coming up? Call us",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "directions",
+ "do": [
+  "buying-a-home",
+  "selling-a-home",
+  "closing-day",
+  "commercial-property",
+  "send-papers",
+  "where-to-park"
+ ],
+ "actions": {
+  "call": {
+   "label": "Call the office",
+   "short": "Call"
+  },
+  "buying-a-home": {
+   "label": "Buying a home?",
+   "icon": "house",
+   "soon": "Each step from the offer to the keys, on one page."
+  },
+  "selling-a-home": {
+   "label": "Selling a home?",
+   "icon": "tag",
+   "soon": "What to have ready before the closing."
+  },
+  "closing-day": {
+   "label": "Closing day",
+   "icon": "key",
+   "soon": "What to expect at the table, and what to bring."
+  },
+  "commercial-property": {
+   "label": "Commercial property",
+   "icon": "building-2",
+   "soon": "A few questions about the building, before they call you."
+  },
+  "send-papers": {
+   "label": "Send papers",
+   "icon": "upload",
+   "soon": "After you’ve talked: they take a photo of an offer and send it."
+  },
+  "where-to-park": {
+   "label": "Where to park",
+   "icon": "car",
+   "soon": "Where to leave the car and how to find Suite 304."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Residential real estate",
+     "note": "Homes"
+    },
+    {
+     "name": "Commercial real estate",
+     "note": "Business property"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "yours",
+   "alt": "An empty spot for your own photos"
+  }
+ ],
+ "about": {
+  "text": [
+   "Stelman Law is a real estate law office in Danvers, for residential and commercial property. You’ll find us at 100 Conifer Hill Drive, in Suite 304.",
+   "Call first and we’ll set up a time to talk."
+  ]
+ },
+ "pages": [
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "say": "Please don’t send private details until we’ve talked. Calling us doesn’t make us your lawyer yet.",
+   "parts": [
+    [
+     "find",
+     {}
+    ],
+    [
+     "list",
+     {
+      "head": [
+       "What we handle"
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Homes: Residential real estate.",
+   "Business property: Commercial real estate.",
+   "The office: 100 Conifer Hill Drive, Danvers."
+  ],
+  "src": ""
+ }
+}

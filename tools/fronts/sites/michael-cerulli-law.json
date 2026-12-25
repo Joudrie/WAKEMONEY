@@ -1,0 +1,157 @@
+{
+ "kind": "lawyer",
+ "style": "classic",
+ "what": "Criminal defense lawyer",
+ "wants": {
+  "moving": 0,
+  "quote": 0,
+  "book": 0,
+  "gallery": 0
+ },
+ "name": "Michael Cerulli",
+ "full": "Michael Cerulli, Attorney at Law",
+ "at": "319 Lynnway, Suite 303D",
+ "town": "Lynn",
+ "state": "MA",
+ "zip": "01901",
+ "phone": "(781) 596-2268",
+ "hours": {
+  "mon": [
+   "9:00-17:00"
+  ],
+  "tue": [
+   "9:00-17:00"
+  ],
+  "wed": [
+   "9:00-17:00"
+  ],
+  "thu": [
+   "9:00-17:00"
+  ],
+  "fri": [
+   "9:00-17:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#17403f",
+  "second": "#e3c08a"
+ },
+ "home": {
+  "head": [
+   "Charged with something?",
+   "Call the office"
+  ],
+  "say": "Criminal defense on the Lynnway in Lynn. The office is open Monday to Friday, 9 to 5.",
+  "photo": "yours",
+  "parts": [
+   "do",
+   [
+    "about",
+    {
+     "head": [
+      "About the office"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "The office"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Not sure if you need a lawyer? Call and ask",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "directions",
+ "do": [
+  "court-date",
+  "call-me-back",
+  "first-meeting",
+  "what-to-bring",
+  "send-papers",
+  "where-to-park"
+ ],
+ "actions": {
+  "call": {
+   "label": "Call the office",
+   "short": "Call"
+  },
+  "court-date": {
+   "label": "Court date coming?",
+   "icon": "calendar-days",
+   "soon": "They tell you the day and the court, and you call them back."
+  },
+  "call-me-back": {
+   "label": "Call me back",
+   "icon": "phone",
+   "soon": "A name, a number and a good time to call. Nothing private."
+  },
+  "first-meeting": {
+   "label": "First meeting",
+   "icon": "message-circle",
+   "soon": "How a first meeting goes and how long it takes."
+  },
+  "what-to-bring": {
+   "label": "What to bring",
+   "icon": "file-text",
+   "soon": "A short list of papers to have with them."
+  },
+  "send-papers": {
+   "label": "Send papers",
+   "icon": "upload",
+   "soon": "After you’ve talked: they take a photo of a court paper and send it."
+  },
+  "where-to-park": {
+   "label": "Where to park",
+   "icon": "car",
+   "soon": "Where to leave the car and how to find Suite 303D."
+  }
+ },
+ "photos": [
+  {
+   "file": "yours",
+   "alt": "An empty spot for your own photos"
+  }
+ ],
+ "about": {
+  "text": [
+   "Michael Cerulli is a criminal defense lawyer in Lynn. The office is at 319 Lynnway, in Suite 303D.",
+   "Call first and we’ll set up a time to talk. You don’t need to know the legal words before you call."
+  ]
+ },
+ "pages": [
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "The office"
+   ],
+   "say": "Please don’t send private details until we’ve talked. Calling us doesn’t make us your lawyer yet.",
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Criminal defense: In Lynn.",
+   "Monday to Friday: 9 to 5.",
+   "The office: 319 Lynnway, Suite 303D."
+  ],
+  "src": ""
+ }
+}

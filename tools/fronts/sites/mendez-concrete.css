@@ -1,0 +1,2 @@
+/* one list with a photo and no name of its own: no empty white tab on the photo */
+.group h3:empty{display:none}

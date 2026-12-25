@@ -1,0 +1,302 @@
+{
+ "kind": "builder",
+ "type": "mason",
+ "style": "photo",
+ "wants": {
+  "quote": 1,
+  "moving": 0,
+  "beforeafter": 0
+ },
+ "name": "Mendez Concrete",
+ "town": "Lynn",
+ "state": "MA",
+ "area": [
+  "Lynn",
+  "Saugus",
+  "Swampscott",
+  "Nahant",
+  "Lynnfield",
+  "Marblehead"
+ ],
+ "what": "Concrete and masonry",
+ "phone": "(781) 588-1923",
+ "hours": {
+  "mon": [
+   "9:00-18:00"
+  ],
+  "tue": [
+   "9:00-18:00"
+  ],
+  "wed": [
+   "9:00-18:00"
+  ],
+  "thu": [
+   "9:00-18:00"
+  ],
+  "fri": [
+   "9:00-18:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#0b5cab",
+  "second": "#dfe62a"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 0
+ },
+ "home": {
+  "say": "Patios, walkways, walls and driveways. Estimates are free. Se habla español. 5.0 from 24 reviews on Google.",
+  "google": "Concrete, patios, walkways, walls and driveways in Lynn. Free estimates. Se habla español.",
+  "photo": "slab",
+  "parts": [
+   "do",
+   [
+    "photos",
+    {
+     "head": [
+      "Poured, paved",
+      "and finished"
+     ],
+     "only": [
+      "pavers",
+      "roller",
+      "step"
+     ]
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "No job too big",
+      "or too small"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "What are we pouring?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "photos",
+  "en-espanol",
+  "send-a-photo",
+  "how-much",
+  "book-a-visit",
+  "reviews"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Free estimate",
+   "short": "Estimate"
+  },
+  "call": {
+   "label": "Call us",
+   "short": "Call"
+  },
+  "photos": {
+   "label": "See our work",
+   "short": "Our work"
+  },
+  "en-espanol": {
+   "label": "En español",
+   "icon": "message-circle",
+   "soon": "The whole website in Spanish, one tap away."
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "They snap the old steps or the driveway, so you see it before you drive over."
+  },
+  "how-much": {
+   "label": "How much concrete?",
+   "icon": "ruler",
+   "soon": "They type the length and the width, and it says about how many yards."
+  },
+  "book-a-visit": {
+   "label": "Pick a visit time",
+   "icon": "calendar-days",
+   "soon": "They pick a time for you to come and measure."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your Google reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Patios"
+    },
+    {
+     "name": "Walkways and sidewalks"
+    },
+    {
+     "name": "Driveways"
+    },
+    {
+     "name": "Floors and slabs",
+     "note": "Garages too"
+    },
+    {
+     "name": "Walls"
+    },
+    {
+     "name": "Stairs and steps"
+    },
+    {
+     "name": "Pavers"
+    },
+    {
+     "name": "Concrete repairs"
+    }
+   ],
+   "photo": "driveway"
+  }
+ ],
+ "photos": [
+  {
+   "file": "slab",
+   "alt": "A new concrete slab with low walls around it, in front of trees",
+   "focus": "50% 60%"
+  },
+  {
+   "file": "garage",
+   "alt": "A freshly poured garage floor, still shining"
+  },
+  {
+   "file": "walk",
+   "alt": "A straight new concrete walkway to a white picket fence"
+  },
+  {
+   "file": "pavers",
+   "alt": "Brown and gray pavers next to granite steps"
+  },
+  {
+   "file": "roller",
+   "alt": "An orange roller on a new gravel base"
+  },
+  {
+   "file": "step",
+   "alt": "A concrete step and a new walkway at a stone house"
+  },
+  {
+   "file": "driveway",
+   "alt": "A smooth new blacktop driveway between green garden beds, up to a blue house",
+   "focus": "50% 60%"
+  }
+ ],
+ "about": {
+  "text": [
+   "We work on homes and businesses, on new concrete and on repairs. Estimates are free."
+  ]
+ },
+ "quote": {
+  "ask": [
+   "What town are you in?",
+   "About how big is it?",
+   "What do you need poured, paved or fixed?"
+  ],
+  "photos": 0
+ },
+ "pages": [
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Our work"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "What are we pouring?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "What are we pouring?"
+     }
+    ]
+   ],
+   "photo": "walk"
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "Tell us",
+    "about the job"
+   ],
+   "say": "Estimates are free.",
+   "parts": [
+    "quote"
+   ],
+   "photo": "pavers"
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Call us"
+   ],
+   "parts": [
+    "hours",
+    "area"
+   ],
+   "photo": "garage"
+  }
+ ],
+ "ok": {
+  "5.0": "Google rating shown on Birdeye, Dec 25, 2026",
+  "24": "Google reviews shown on Birdeye, Dec 25, 2026"
+ },
+ "notes": {
+  "beats": [
+   "Patios and walkways: Poured straight and smooth.",
+   "Driveways: Dug out, rolled and paved.",
+   "Free estimates: Se habla español."
+  ],
+  "src": "The logo and the photos came from your own listings, just to show you how it could look."
+ }
+}
