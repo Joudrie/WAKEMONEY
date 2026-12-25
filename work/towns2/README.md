@@ -16,9 +16,9 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Dracut | 1,600 | 42 | 40 | 18 | 0 |
 | Billerica | 2,658 | 54 | 40 | 13 | 0 |
 | Waltham | 6,627 | 78 | 40 | 13 | 13 |
-| Lexington | 3,063 | 36 | 40 | 7 | 0 |
+| Lexington | 3,063 | 36 | 40 | 5 | 5 |
 | Tewksbury | 2,003 | 46 | 40 | 15 | 0 |
-| **All** | **30,366** | **463** | **400** | **109** | **48** |
+| **All** | **30,366** | **463** | **400** | **107** | **53** |
 
 ## The five best in each town
 
@@ -40,7 +40,7 @@ Best first, only from the ones we looked up.
 
 **Waltham:** Valiant Oil Co Inc, (781) 891-1000; Long Life Auto Repair, (781) 891-8680; Skipton Kennel, (781) 899-2800; Royal Wheel and Tire, (781) 907-7181; Prospect Hill Forge, (781) 816-9433
 
-**Lexington:** O'donnell & Tessitore, (781) 863-0610; Lynn Hopkins Architect, (781) 863-2585; Lexington Health Stop, (781) 863-8080; Balikian Law, (617) 314-6367; Dr. Joyce Tattelman, (781) 860-7306
+**Lexington:** Lexington Health Stop, (781) 863-8080; Balikian Law, (617) 314-6367; O'donnell & Tessitore, (781) 863-0610; Dr. Joyce Tattelman, (781) 860-7306; Mass Ave Car Wash, (781) 862-6544
 
 **Tewksbury:** LiveWire Electric, (781) 315-2008; Malas Motors, (978) 455-0436; Farmer & Dee Funeral Home, (978) 851-7411; Darleene Daycare, Tewksbury Ma  01876, (978) 851-7206; Ceramident Dental Laboratory, (978) 658-4436
 

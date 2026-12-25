@@ -27,25 +27,25 @@
   "id": "Lex-14",
   "name": "Mass Ave Car Wash",
   "open": "probably",
-  "why": "Checkbook review from Oct 2025; listings agree on address and phone",
+  "why": "Checkbook reviews from Oct 2025; listings agree on address and phone; nothing dated 2026, no sign of closing",
   "phone": "(781) 862-6544",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "No website found. The one listed for them belongs to MIT Lincoln Lab.",
+  "note": "No website of their own found. Yellow Pages links their listing to MIT Lincoln Lab's site. Facebook page needs a login, so it was not read.",
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/181109241924869",
   "source": [
    "https://www.checkbook.org/ma/lexington/car-washes/mass-ave-car-wash/ot5yc",
    "https://www.yellowpages.com/lexington-ma/mip/massachusetts-avenue-car-wash-17008143"
   ],
   "date": "2026-12-25",
-  "wrong": "Your Yellow Pages listing sends people to MIT Lincoln Lab's website, not to a car wash.",
+  "wrong": "Your Yellow Pages listing's website link goes to MIT Lincoln Lab, not to your car wash.",
   "offer": "your hours, prices and location",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lex-85",
@@ -172,13 +172,13 @@
  {
   "id": "Lex-377",
   "name": "O'donnell & Tessitore",
-  "open": "yes",
-  "why": "FindLaw shows a client review dated May 2026; Justia and Avvo list the firm at this address",
+  "open": "probably",
+  "why": "Directories agree on address and phone; FindLaw listing updated Feb 2026; no sign of closing",
   "phone": "(781) 863-0610",
   "phone_ok": "listed",
   "website": "",
   "website_state": "page",
-  "note": "No website found, only directory listings. Two lawyers listed at Suite 38.",
+  "note": "No website found, only directory listings. Suite 38. The firm is O'Donnell & Tessitore LLP.",
   "skip": "",
   "ask_for": "",
   "stars": "",
@@ -190,9 +190,9 @@
   ],
   "date": "2026-12-25",
   "wrong": "I couldn't find a website for your firm, only directory listings.",
-  "offer": "what your attorneys handle and how to call",
+  "offer": "your practice areas and how to call",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lex-420",
@@ -343,27 +343,30 @@
  {
   "id": "Lex-642",
   "name": "Pilgrim Nursery School",
-  "open": "probably",
-  "why": "Several listings agree on the address; nothing dated 2026",
-  "phone": "(781) 861-8853",
-  "phone_ok": "listed",
-  "website": "",
-  "website_state": "page",
-  "note": "No website found. Yellow Pages shows a different number, 862-0357.",
+  "open": "no",
+  "why": "The church at 55 Coolidge Ave says another program, Lexington Creative Start, leased the nursery school's space in 2022 and calls it the former Pilgrim Nursery School",
+  "phone": "",
+  "phone_ok": "no",
+  "website": "http://pilgrimnurseryschool.org",
+  "website_state": "down",
+  "note": "Looks closed. Do not call. 862-0357 is the church's number. Lexington Creative Start is a separate program and was not checked as a lead.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "",
   "source": [
+   "https://pilgrimcongregational.org/about-us/history/",
+   "https://pilgrimcongregational.org/about-us/lexington-creative-start/",
    "https://childcarecenter.us/provider_detail/pilgrim_nursery_school_lexington_ma",
+   "https://pilgrimcongregational.org/",
    "https://phoenix.aws.mapquest.com/us/massachusetts/pilgrim-nursery-school-244792",
    "https://www.yellowpages.com/lexington-ma/mip/pilgrim-nursery-school-10156300"
   ],
   "date": "2026-12-25",
-  "wrong": "I couldn't find a website for the school, and online listings show two different phone numbers.",
-  "offer": "your programs, hours and how to enroll",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lex-698",
@@ -418,7 +421,7 @@
   "id": "Lex-789",
   "name": "Dr. Joyce Tattelman",
   "open": "probably",
-  "why": "Several listings agree on address and phone; nothing dated 2026",
+  "why": "Healthline and Yellow Pages agree on address and phone; nothing dated 2026, no sign of closing",
   "phone": "(781) 860-7306",
   "phone_ok": "listed",
   "website": "",
@@ -427,7 +430,7 @@
   "skip": "",
   "ask_for": "",
   "stars": "",
-  "page": "",
+  "page": "https://www.facebook.com/1522150264764135",
   "source": [
    "https://joycetattelmandc.localsearch.com/",
    "https://www.yellowpages.com/lexington-ma/mip/joyce-tattelman-chiropractor-452891946",
@@ -438,32 +441,34 @@
   "wrong": "I couldn't find a website for you, only directory listings.",
   "offer": "your services and how to book",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lex-823",
   "name": "Lynn Hopkins Architect",
-  "open": "probably",
-  "why": "Houzz and directory listings agree; nothing dated 2026",
+  "open": "unsure",
+  "why": "Listings give a Lexington address, but their web address is dead and the newest date seen on Houzz is from 2020",
   "phone": "(781) 863-2585",
   "phone_ok": "listed",
   "website": "http://lhopkinsarch.com",
   "website_state": "down",
-  "note": "Web address on their Houzz and Yellow Pages listings does not load. Houzz also shows a Boston address for the firm.",
+  "note": "lhopkinsarch.com does not resolve, so email at that address likely fails too. One Houzz listing also shows a Boston address. Ask if they still take projects.",
   "skip": "",
   "ask_for": "",
   "stars": "",
   "page": "https://www.facebook.com/1896359237315360",
   "source": [
    "https://www.houzz.com/pro/lhopkinsarchma/lynn-hopkins-architects",
-   "https://www.yellowpages.com/lexington-ma/mip/lynn-hopkins-architect-12599373",
-   "http://lhopkinsarch.com"
+   "https://www.superpages.com/lexington-ma/bpp/lynn-hopkins-architect-12599373",
+   "https://www.houzz.ie/pro/lhopkinsarchma/lynn-hopkins-architects",
+   "http://lhopkinsarch.com",
+   "https://www.yellowpages.com/lexington-ma/mip/lynn-hopkins-architect-12599373"
   ],
   "date": "2026-12-25",
-  "wrong": "I looked you up and lhopkinsarch.com, the address your Houzz page gives, doesn't load.",
-  "offer": "photos of your home renovation projects",
+  "wrong": "",
+  "offer": "",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lex-830",
@@ -539,12 +544,12 @@
   "id": "Lex-852",
   "name": "Balikian Law",
   "open": "probably",
-  "why": "Several lawyer directories agree with their website; nothing dated 2026",
+  "why": "Their site and lawyer directories agree on the office; nothing dated 2026, no sign of closing",
   "phone": "(617) 314-6367",
   "phone_ok": "site",
   "website": "http://www.balikian.com/",
   "website_state": "old",
-  "note": "Website is tiny on a phone and has an unrelated link (\"flugsvamp 4.0\") at the bottom. Do not click it.",
+  "note": "Site is tiny on a phone. It has an unrelated 'flugsvamp 4.0' link at the bottom, possibly planted. Do not click it.",
   "skip": "",
   "ask_for": "Ara Balikian",
   "stars": "",
@@ -555,10 +560,10 @@
    "https://lawyers.justia.com/lawyer/ara-j-balikian-1751849"
   ],
   "date": "2026-12-25",
-  "wrong": "Your site has an odd link at the bottom that says 'flugsvamp 4.0' and has nothing to do with your law practice.",
+  "wrong": "At the bottom of your site there's a link called 'flugsvamp 4.0' that has nothing to do with your law practice.",
   "offer": "your practice areas and a consultation button",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lex-861",
@@ -705,25 +710,26 @@
   "id": "Lex-984",
   "name": "Lexington Health Stop",
   "open": "probably",
-  "why": "Clinic listings agree on the address; nothing dated 2026",
+  "why": "Clinic listings agree on address and phone, with weekly hours; nothing dated 2026 about the clinic itself, no sign of closing",
   "phone": "(781) 863-8080",
   "phone_ok": "listed",
   "website": "http://www.lexingtonhealthstop.com/",
   "website_state": "down",
-  "note": "This is a walk-in clinic (DOT physicals, flu shots), not home care. Its listed web address is parked and may be for sale.",
+  "note": "A walk-in clinic (DOT physicals, flu shots), not home care. Suite 18A. Their listed web address is parked and says it may be for sale.",
   "skip": "",
   "ask_for": "",
-  "stars": "",
+  "stars": "4.3 (22)",
   "page": "https://www.facebook.com/108489922540551",
   "source": [
    "https://bluehive.com/provider/lexington-health-stop-23040",
+   "https://reviews.birdeye.com/lexington-health-stop-166668294236205",
    "http://www.lexingtonhealthstop.com/"
   ],
   "date": "2026-12-25",
   "wrong": "I looked you up and lexingtonhealthstop.com just shows a page saying the address may be for sale.",
-  "offer": "how to book a DOT physical",
+  "offer": "hours and how to get a DOT physical",
   "hours": "",
-  "looks": 1
+  "looks": 2
  },
  {
   "id": "Lex-992",
