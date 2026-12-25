@@ -1,6 +1,13 @@
 # Chat 8 status: the team site
 Branch: `claude/chat-8-team-site`. Started December 24, 2026.
 
+
+## New, Dec 25: demos, where they stand, who's next (picture: `work/team-site/demos.jpg`)
+- **"Open their website" and "Text it to them"** right under Call, on every card with a sample page. The text opens in the caller's own Messages with the link typed in and nobody in "To". Only pages that are really online get the buttons.
+- **Where they stand:** Not called, No answer, Call back, Interested, Sold, No, with counts, and a "Has a demo" switch. In Leads and in every town. A caller sees their own town's counts.
+- **Who's next** comes up by itself after the day's last call: call backs, interested and what's next, didn't pick up. Soonest first. It's also in Leads and in the search.
+- **New sample pages:** the build reads the lists of chats 3, 5 and 11 from their branches. When more pages go online, do the steps in `PUT-ONLINE.md` again.
+
 ## Done
 - **The whole new site, in look 2, Folders.** The command chat picked it, Sean can switch. Picture: `work/team-site/site.jpg`. The three looks: `looks.jpg` and `start.jpg`.
 - `node tools/team/build.mjs [out] [private]` builds it. It sits on chat 4's app: the cards, board, script maker, agreement and receipt are theirs. `engine.mjs` hooks them up and stops if their code moved.
