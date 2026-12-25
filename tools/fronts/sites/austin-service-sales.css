@@ -1,0 +1,4 @@
+/* a short phone: keep the machine in sight behind the logo and the thermostat */
+@media (max-width: 899px) { .hero .h-pic { height: auto; min-height: 210px; flex-shrink: 0; } }
+/* the still picture of the thermostat sits where the live one comes (the style stretched it like a photo) */
+.home .hero .h-pic .piece .still:not(.logo) { width: calc(var(--iw) * var(--px)); height: auto; background: none; border-radius: 0; }

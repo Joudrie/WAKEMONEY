@@ -1,2 +1,4 @@
 /* the About page: air between the headline and the words */
 .pg-about .p-about{padding-top:28px}
+/* phones: the logo gets the room of “Closed now” on the inner pages, so the name can be read */
+@media(max-width:899px){body:not(.home) .top .now{display:none}body:not(.home) .top .brand .logo{width:190px;height:auto;max-height:none}}

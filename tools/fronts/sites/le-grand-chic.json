@@ -1,0 +1,203 @@
+{
+ "kind": "shop",
+ "type": "laundry",
+ "style": "classic",
+ "wants": {
+  "quote": 0,
+  "moving": 1
+ },
+ "name": "Le Grand Chic",
+ "town": "Medford",
+ "state": "MA",
+ "zip": "02155",
+ "what": "Clothing alterations",
+ "phone": "(781) 395-9622",
+ "colors": {
+  "main": "#f8f1e2",
+  "second": "#8a5a2b"
+ },
+ "logo": {
+  "file": "logo",
+  "big": 1,
+  "plate": 0
+ },
+ "piece": {
+  "use": "dress",
+  "what": "A dress form that turns into a new dress and gets measured",
+  "hint": "Next dress"
+ },
+ "home": {
+  "say": "Tailoring and dressmaking in Medford. Bring it in, try it on, and it gets fitted to you.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Every garment,",
+      "done with care"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Something to hem? Call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "services",
+ "do": [
+  "book-a-fitting",
+  "is-it-ready",
+  "prices-soon",
+  "wedding",
+  "send-a-photo",
+  "reviews"
+ ],
+ "actions": {
+  "call": {
+   "label": "Call us",
+   "short": "Call"
+  },
+  "services": {
+   "label": "What we do",
+   "short": "Alterations"
+  },
+  "book-a-fitting": {
+   "label": "Book a fitting",
+   "icon": "calendar-days",
+   "soon": "People will pick a day and a time to try it on."
+  },
+  "is-it-ready": {
+   "label": "Is it ready?",
+   "icon": "shirt",
+   "soon": "People will check here instead of calling."
+  },
+  "prices-soon": {
+   "label": "Prices",
+   "icon": "tag",
+   "soon": "What a hem or a zipper costs, once you give us the list."
+  },
+  "wedding": {
+   "label": "Wedding dress",
+   "icon": "heart",
+   "soon": "Brides will send the date and a photo of the dress."
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "People will snap what needs fixing and send it."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Clothing alterations"
+    },
+    {
+     "name": "Tailoring"
+    },
+    {
+     "name": "Dressmaking"
+    },
+    {
+     "name": "Hems",
+     "note": "Pants, skirts and dresses",
+     "guess": 1
+    },
+    {
+     "name": "Taking in and letting out",
+     "guess": 1
+    },
+    {
+     "name": "Zippers",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Le Grand Chic does alterations, tailoring and dressmaking in Medford.",
+   "“Like every garment we touch, we want it to be perfect.”"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Alterations",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something to hem? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Every garment,",
+    "done with care"
+   ],
+   "parts": [
+    "about"
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Call us"
+   ],
+   "parts": [
+    [
+     "find",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something to hem? Call"
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Too long: Bring it in.",
+   "Too loose: Try it on.",
+   "Just right: Pick it up."
+  ],
+  "src": "The logo and the quote come from your own web page."
+ }
+}

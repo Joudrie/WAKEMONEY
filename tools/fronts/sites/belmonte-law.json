@@ -1,0 +1,67 @@
+{
+ "kind": "lawyer",
+ "style": "classic",
+ "wants": { "book": 1, "moving": 1 },
+ "name": "Peter A. Belmonte",
+ "full": "Peter A. Belmonte, Attorney at Law",
+ "what": "Attorney at law",
+ "town": "Melrose",
+ "state": "MA",
+ "phone": "(781) 662-5755",
+ "email": "info@pbelmonteesq.com",
+ "colors": { "main": "#17173f", "second": "#d8b98a" },
+ "logo": { "file": "logo", "big": "card" },
+ "piece": {
+  "use": "typewriter",
+  "what": "A red typewriter that types a letter, seals an envelope and drops a brass key",
+  "hint": "Take a letter",
+  "opt": { "look": { "quiet": 1, "body": "#7d1f2a", "dark": "#1c1218", "trim": "#d8b98a", "gild": "#ecd3a8", "red": "#7d1f2a", "type": "#17173f", "ribbon": "#7d1f2a", "plate": "PETER A. BELMONTE", "back": "MELROSE", "seal": "PB", "env": ["#f7efdf", "#eadcc0", "#17173f", "#8d8fb5"], "wax": ["#7d1f2a", "#d9808a", "#ffd9dc"], "letter": ["A will, and", "a proxy."], "tag": "Home", "wall": "two homes one family ", "docs": [[["Let’s sit", "~down."], ["Both sides,", "~one table."]], [["A will, and", "~a proxy."]], [["Welcome", "~home."]], [["Two homes,", "~one family."]]], "fast": ["wills", "deeds", "divorce", "mediation"] } }
+ },
+ "home": {
+  "say": "Divorce, wills and real estate in Melrose. I’d rather settle a divorce at the table than in court.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What I handle"] }],
+   ["about", { "head": ["Why I like", "mediation"], "max": 1, "more": "More about Peter" }],
+   ["find", { "head": ["Reach the office"] }],
+   ["note", { "line": "Not sure if you need a lawyer? Call and ask", "act": "call" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["mediation", "need-a-will", "buying-or-selling", "name-change", "send-papers", "email"],
+ "actions": {
+  "book": { "label": "Set up a meeting", "short": "Meet" },
+  "mediation": { "label": "Mediation or court?", "icon": "heart-handshake", "soon": "The ways to get divorced, side by side, in plain words." },
+  "need-a-will": { "label": "Need a will?", "icon": "scroll-text", "soon": "The four papers everyone should have, and what to bring." },
+  "buying-or-selling": { "label": "Buying or selling?", "icon": "house", "soon": "What happens between the offer and the keys, step by step." },
+  "name-change": { "label": "Name change or adoption", "icon": "id-card", "soon": "Which papers to find, and what happens at the Probate Court." },
+  "send-papers": { "label": "Send papers", "icon": "upload", "soon": "They take a photo of an offer or a letter and send it before you meet." },
+  "email": { "label": "Email the office", "short": "Email" }
+ },
+ "list": [
+  { "name": "", "items": [
+   { "name": "Divorce & separation", "note": "The first conference is at no cost to you" },
+   { "name": "Mediation & collaborative law", "note": "Both sides sit down together, with help" },
+   { "name": "Estate planning", "note": "Will, health care proxy, power of attorney, homestead, trusts" },
+   { "name": "Real estate", "note": "Buyers and sellers, homes and commercial property" },
+   { "name": "Guardianships & conservatorships" },
+   { "name": "Adoptions, paternity & name changes", "note": "And other matters in the Probate Court" }
+  ] }
+ ],
+ "about": {
+  "text": [
+   "I’ve handled hundreds of contested divorces and seen the pain they cause, most of it needless. So I believe in mediation and collaborative law: both sides sit down and work toward something fair.",
+   "I studied at Harvard College and Boston University Law School, and I’ve been in private practice for more than forty years. These days it’s mostly real estate, estate planning and family law."
+  ]
+ },
+ "book": { "what": ["A first meeting", "A phone call"] },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What I handle"], "parts": [["list", {}], ["note", { "line": "Not sure if you need a lawyer? Call and ask", "act": "call" }]] },
+  { "id": "about", "nav": "About", "head": ["About Peter", "Belmonte"], "parts": [["about", { "head": [] }]] },
+  { "id": "book", "nav": "Meet", "head": ["Ask for", "a meeting"], "say": "Please don’t send private details until we’ve talked.", "parts": [["book", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Reach the office"], "say": "Please don’t send private details until we’ve talked. Writing to me doesn’t make me your lawyer.", "parts": [["find", {}]] }
+ ],
+ "ok": { "no cost": "his own services page: my initial conference at no cost to you" },
+ "notes": { "beats": ["At the table: Mediation instead of a fight.", "On paper: A will, a proxy, a power of attorney.", "The keys: Buying a home, or selling one."], "src": "The logo, the services and the story came from your own website." }
+}

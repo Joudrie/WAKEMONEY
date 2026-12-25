@@ -1,0 +1,89 @@
+{
+ "kind": "shop",
+ "type": "office",
+ "style": "classic",
+ "wants": { "gallery": 0, "moving": 0 },
+ "name": "McLaughlin Dello Russo",
+ "full": "McLaughlin-Dello Russo Funeral Home",
+ "what": "Funeral home",
+ "at": "60 Pleasant St",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "phone": "(781) 933-0083",
+ "phones": [{ "number": "(781) 396-9200", "label": "Medford", "say": "Our Medford home, 306 Main Street" }],
+ "colors": { "main": "#1d2c55", "second": "#d9cfae" },
+ "motif": "plain",
+ "letters": "large",
+ "home": {
+  "say": "We’ll help you arrange a service that fits the person and the family.",
+  "google": "McLaughlin-Dello Russo Funeral Home, 60 Pleasant Street, Woburn. If you need us now, please call.",
+  "photo": "hall",
+  "parts": [
+   "do",
+   ["about", { "head": ["A quiet place", "to gather"] }],
+   ["list", { "head": ["How we can help"] }],
+   ["hours", { "head": ["Where we are"] }],
+   ["note", { "line": "If you need us now, please call.", "act": "call" }]
+  ]
+ },
+ "first": "call",
+ "second": "directions",
+ "do": ["first", "obituaries", "ahead", "veterans", "flowers", "directions"],
+ "actions": {
+  "call": { "label": "Call us", "short": "Call" },
+  "first": { "label": "When someone dies", "icon": "phone" },
+  "obituaries": { "label": "Obituaries", "icon": "book-open", "soon": "People will find the day, the time and the place of each service." },
+  "ahead": { "label": "Planning ahead", "icon": "file-text" },
+  "veterans": { "label": "For veterans", "icon": "star", "soon": "Burial flags, national cemeteries and what the VA pays for, kept up to date." },
+  "flowers": { "label": "Flowers", "icon": "flower-2", "soon": "Local florists, and where to send flowers for a service." }
+ },
+ "list": [
+  { "name": "", "items": [
+   { "name": "Funeral services", "note": "Simple or more elaborate, as the family wishes" },
+   { "name": "Visitation", "note": "Families are welcome to bring favorite things" },
+   { "name": "Cremation", "note": "With a viewing or a service first, if you like" },
+   { "name": "Services in any faith", "note": "Every religion and belief is respected" },
+   { "name": "When it happens far away", "note": "Bringing someone home from another state, or taking them there" },
+   { "name": "Planning ahead", "note": "Your wishes, written down" }
+  ] }
+ ],
+ "photos": [
+  { "file": "house", "alt": "The funeral home on Pleasant Street, a gray house with black shutters, stone steps and garden walls", "focus": "50% 50%" },
+  { "file": "hall", "alt": "The long front room, with a fireplace, sofas, lamps and a patterned carpet", "focus": "60% 60%" }
+ ],
+ "about": {
+  "text": [
+   "The gray house on Pleasant Street has room for family and friends to sit, talk and remember. Bring a photo, a favorite record, anything that was theirs.",
+   "You are welcome to visit first and see the rooms. Please call, or come by."
+  ],
+  "photo": "house"
+ },
+ "pages": [
+  { "id": "first", "nav": "First steps", "head": ["When someone", "dies"], "say": "Call us first. We’ll take it from there with you.", "parts": [
+   ["facts", { "steps": 1, "items": [
+    { "name": "Call us", "say": "From anywhere. We’ll begin caring for the person who died, and help you arrange the rest." },
+    { "name": "Take your time", "say": "If you would like a little while to say goodbye, that is all right." },
+    { "name": "Sit down with us", "say": "We’ll talk about the kind of service you want, the music, the readings and who should be told." }
+   ] }],
+   ["facts", { "head": ["Good to have with you"], "items": [
+    { "name": "Their details", "say": "Full name, address, date of birth and Social Security number." },
+    { "name": "Their story", "say": "School, work, military service, and the groups they belonged to." },
+    { "name": "People to call", "say": "Clergy, close family and friends." }
+   ] }],
+   ["note", { "line": "If you need us now, please call.", "act": "call" }]
+  ] },
+  { "id": "services", "nav": "Services", "head": ["How we", "can help"], "parts": [["list", {}], ["note", { "line": "If you need us now, please call.", "act": "call" }]] },
+  { "id": "ahead", "nav": "Plan ahead", "head": ["Planning ahead"], "say": "Some people like to settle things early, so their family doesn’t have to. We can talk at your home or here, at no cost.", "parts": [
+   ["facts", { "steps": 1, "items": [
+    { "name": "We talk", "say": "At your home or ours. There is no obligation." },
+    { "name": "We write it down", "say": "Your family’s details, and what you would like." },
+    { "name": "You choose", "say": "The service, and how it is paid for. There is more than one way." }
+   ] }],
+   ["note", { "line": "Call when you’re ready to talk.", "act": "call" }]
+  ] },
+  { "id": "contact", "nav": "Contact", "head": ["Where we are"], "parts": [["hours", {}]] }
+ ],
+ "ok": { "no cost": "their pre-planning page: consultations with no cost or obligation, in your home or ours" },
+ "notes": { "beats": ["Call: From anywhere, first.", "Gather: Sixty Pleasant Street.", "Plan ahead: Your wishes, written down."], "src": "The photos and the services came from your own website." }
+}

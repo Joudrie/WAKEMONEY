@@ -5,7 +5,7 @@
   "quote": 1,
   "moving": 1
  },
- "name": "Inline Autobody",
+ "name": "Inline Auto Body",
  "at": "94 Foster St",
  "town": "Peabody",
  "state": "MA",
@@ -141,7 +141,6 @@
    "items": [
     {
      "name": "Collision repair",
-     "note": "After an accident",
      "guess": 1
     },
     {
@@ -154,7 +153,6 @@
     },
     {
      "name": "Paint",
-     "note": "One panel or more",
      "guess": 1
     }
    ]
@@ -162,12 +160,12 @@
  ],
  "about": {
   "text": [
-   "Inline Autobody is at 94 Foster St in Peabody, in the gray building with the green stripe.",
+   "Inline Auto Body is at 94 Foster St in Peabody, in the gray building with the green stripe.",
    "The sign is over the garage doors. Call first, or drive over and show us the damage."
   ]
  },
  "quote": {
-  "label": "Get it ready",
+  "label": "Write my message",
   "ask": [
    "Year, make and model?",
    "What happened?",

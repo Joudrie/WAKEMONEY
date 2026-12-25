@@ -56,7 +56,7 @@
   ],
   "photo": "door"
  },
- "quote": { "label": "Get it ready", "ask": ["Year, make and model?", "What happened?", "Is it going through insurance?"] },
+ "quote": { "label": "Write my message", "ask": ["Year, make and model?", "What happened?", "Is it going through insurance?"] },
  "pages": [
   { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Got hit? Call us" }]] },
   { "id": "quote", "nav": "Estimate", "head": ["What happened", "to the car?"], "say": "Write it down here, then call and read it to us.", "parts": ["quote"] },

@@ -1,0 +1,311 @@
+{
+ "kind": "plumber",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "gallery": 1,
+  "moving": 1
+ },
+ "name": "Platinum Plumbing",
+ "full": "Platinum Plumbing Heating & Drain Cleaning",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "area": [
+  "Saugus"
+ ],
+ "what": "Plumbing, heating and drains",
+ "phone": "(866) 840-6100",
+ "colors": {
+  "main": "#392d7a",
+  "second": "#fcf05a"
+ },
+ "logo": {
+  "file": "logo",
+  "big": 1,
+  "plate": 1
+ },
+ "piece": {
+  "use": "pipes",
+  "what": "Copper pipe bent into a house, with a flame inside",
+  "hint": "Turn the valve"
+ },
+ "home": {
+  "say": "Clogs, leaks, heat and cooling in Saugus. Estimates are free, and emergency calls are 24 hours.",
+  "photo": "boiler",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we fix"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "facts",
+    {
+     "head": [
+      "When you call"
+     ],
+     "items": [
+      {
+       "name": "The price comes first",
+       "say": "Free estimates, with the price up front."
+      },
+      {
+       "name": "Parts on the truck",
+       "say": "We carry a lot of plumbing and heating parts, so most problems get fixed right away."
+      },
+      {
+       "name": "Any hour",
+       "say": "Emergency service, 24 hours a day."
+      }
+     ]
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "On the job"
+     ],
+     "max": 3
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Small repairs",
+      "to big installs"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "No heat, or a leak? Call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "quote",
+  "send-a-photo",
+  "book-a-visit",
+  "photos",
+  "reviews",
+  "pay-a-bill"
+ ],
+ "actions": {
+  "call": {
+   "label": "Call now",
+   "short": "Call"
+  },
+  "quote": {
+   "label": "Free estimate",
+   "short": "Estimate"
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "People will snap the leak or the boiler, so you know what to bring."
+  },
+  "book-a-visit": {
+   "label": "Book a visit",
+   "icon": "calendar-days",
+   "soon": "People will pick a day and a time here."
+  },
+  "photos": {
+   "label": "Our work",
+   "icon": "images"
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  },
+  "pay-a-bill": {
+   "label": "Pay a bill",
+   "icon": "credit-card",
+   "soon": "People will pay by card here."
+  }
+ },
+ "list": [
+  {
+   "name": "Plumbing",
+   "items": [
+    {
+     "name": "Drain cleaning"
+    },
+    {
+     "name": "Faucets, fixtures and pipes",
+     "note": "Fixed or replaced"
+    },
+    {
+     "name": "Water heaters",
+     "guess": 1
+    },
+    {
+     "name": "Toilets",
+     "guess": 1
+    }
+   ]
+  },
+  {
+   "name": "Heating",
+   "items": [
+    {
+     "name": "Furnaces",
+     "note": "New ones, and repairs"
+    },
+    {
+     "name": "Boilers",
+     "guess": 1
+    },
+    {
+     "name": "Ductless mini splits",
+     "note": "Heat and cooling"
+    }
+   ]
+  },
+  {
+   "name": "Cooling",
+   "items": [
+    {
+     "name": "Central air",
+     "note": "New systems, service and repairs"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "boiler",
+   "alt": "A tall white boiler with white exhaust pipes and copper lines",
+   "say": "A boiler and its tank",
+   "focus": "50% 45%"
+  },
+  {
+   "file": "valves",
+   "alt": "An old boiler with red valve handles and a blue tank",
+   "say": "Boiler valves",
+   "focus": "50% 45%"
+  },
+  {
+   "file": "drain-down",
+   "alt": "Rusty water draining out of an old boiler into a bucket",
+   "say": "Draining an old boiler",
+   "focus": "45% 60%"
+  },
+  {
+   "file": "sink",
+   "alt": "Somebody working in the cabinet under a kitchen sink",
+   "say": "Under the kitchen sink",
+   "focus": "50% 60%"
+  }
+ ],
+ "about": {
+  "photo": "drain-down",
+  "text": [
+   "Platinum does plumbing, heating and drain cleaning in Saugus, from small repairs to complex installations.",
+   "Our trucks are stocked with a wide variety of parts. We go the extra mile, because we want you to call us again."
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "What’s leaking, clogged or cold?",
+   "Is the water shut off?",
+   "What town are you in?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we fix"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "No heat, or a leak? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "On the job"
+   ],
+   "parts": [
+    [
+     "photos",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Estimate",
+   "head": [
+    "What’s going on?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Small repairs",
+    "to big installs"
+   ],
+   "parts": [
+    "about"
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Call any hour"
+   ],
+   "parts": [
+    [
+     "find",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "No heat, or a leak? Call"
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Clogged: We clear the drain.",
+   "Cold: We get the heat back on.",
+   "Any hour: Call, day or night."
+  ],
+  "src": "The logo is redrawn from the one on your Angi page."
+ }
+}

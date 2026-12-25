@@ -1,0 +1,307 @@
+{
+ "kind": "plumber",
+ "type": "heating",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "gallery": 1,
+  "moving": 1
+ },
+ "name": "Austin Service & Sales",
+ "full": "Austin Service & Sales Co., Inc.",
+ "town": "Stoneham",
+ "state": "MA",
+ "zip": "02180",
+ "area": [
+  "Stoneham",
+  "Boston"
+ ],
+ "what": "Commercial heating and cooling",
+ "phone": "(781) 245-3838",
+ "colors": {
+  "main": "#22189c",
+  "second": "#c4c6cc"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 1
+ },
+ "piece": {
+  "use": "dial",
+  "what": "A round thermostat that goes from cold to hot",
+  "hint": "Turn it"
+ },
+ "home": {
+  "say": "We put in and look after heating and cooling for offices, classrooms and labs around Boston.",
+  "photo": "rooftop",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "facts",
+    {
+     "head": [
+      "With a",
+      "service contract"
+     ],
+     "items": [
+      {
+       "name": "Four visits a year",
+       "say": "Inspection, lubrication, adjustments, safety testing and cleaning."
+      },
+      {
+       "name": "Around your day",
+       "say": "We set up regular visits to fit your schedule."
+      },
+      {
+       "name": "Day or night",
+       "say": "Our technicians are available 24 hours a day."
+      }
+     ]
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Jobs we’ve done"
+     ],
+     "max": 5
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Old steam",
+      "to new air"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Too hot, too cold? Call",
+     "act": "call"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "service-call",
+  "services",
+  "photos",
+  "contract-price",
+  "reports",
+  "reviews"
+ ],
+ "actions": {
+  "service-call": {
+   "label": "Set up a service call",
+   "short": "Service call",
+   "icon": "calendar-days",
+   "soon": "Building managers will pick a day, name the building and say what’s wrong."
+  },
+  "quote": {
+   "label": "Get a quote",
+   "short": "Quote"
+  },
+  "photos": {
+   "label": "Our jobs",
+   "icon": "images"
+  },
+  "contract-price": {
+   "label": "Price a contract",
+   "icon": "clipboard-check",
+   "soon": "They’ll list their equipment and you send back a price."
+  },
+  "reports": {
+   "label": "Visit reports",
+   "icon": "file-text",
+   "soon": "Customers will find the report from each visit here."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "What building managers say, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Air handlers",
+     "note": "Old ones replaced, with high efficiency motors, drives and controls"
+    },
+    {
+     "name": "Service contracts",
+     "note": "For new systems and the ones you have"
+    },
+    {
+     "name": "Chilled water cooling",
+     "note": "New and renovated buildings"
+    },
+    {
+     "name": "Lab air",
+     "note": "100% fresh air and exhaust systems"
+    },
+    {
+     "name": "Retro commissioning",
+     "note": "Getting a system back to how it should run"
+    },
+    {
+     "name": "Old steam systems"
+    },
+    {
+     "name": "Repairs",
+     "note": "Many kinds of heating and cooling systems"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "rooftop",
+   "alt": "A big gray air handling unit outside a building",
+   "say": "Outdoor air handler",
+   "focus": "45% 45%"
+  },
+  {
+   "file": "air-handler",
+   "alt": "A long air handler in a basement with white pipes",
+   "say": "Air handler and piping",
+   "focus": "50% 50%"
+  },
+  {
+   "file": "mechanical-room",
+   "alt": "A mechanical room with red tanks and white pipes",
+   "say": "Mechanical room",
+   "focus": "50% 60%"
+  },
+  {
+   "file": "chilled-water",
+   "alt": "An air handler with a pipe marked chilled water supply",
+   "say": "Chilled water supply",
+   "focus": "40% 40%"
+  },
+  {
+   "file": "valves",
+   "alt": "Valves and thermometers on a return pipe",
+   "say": "Valves and thermometers",
+   "focus": "50% 60%"
+  }
+ ],
+ "about": {
+  "photo": "chilled-water",
+  "text": [
+   "Austin Service & Sales works on commercial heating and cooling. 2007 was our 40th year in business.",
+   "We still take care of old steam systems from our first days in Boston, and we put in new equipment from makers like Trane and Carrier."
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "What building is it, and what town?",
+   "What equipment is there now?",
+   "A repair, new equipment or a service contract?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Too hot, too cold? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Jobs we’ve done"
+   ],
+   "parts": [
+    [
+     "photos",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Quote",
+   "head": [
+    "Tell us about",
+    "the building"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Old steam",
+    "to new air"
+   ],
+   "parts": [
+    "about"
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Call us"
+   ],
+   "parts": [
+    [
+     "find",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Too hot, too cold? Call"
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Too hot: Cooling for the whole building.",
+   "Too cold: Old steam, or new heat.",
+   "Just right: Four visits a year."
+  ],
+  "src": "The words, photos and logo come from your own website."
+ },
+ "ok": {
+  "100": "their own website says 100% fresh air"
+ }
+}

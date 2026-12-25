@@ -1,0 +1,57 @@
+{
+ "kind": "realtor",
+ "style": "bold",
+ "wants": { "quote": 1, "moving": 1 },
+ "name": "SmartHomes Realty",
+ "what": "Real estate broker",
+ "town": "Saugus",
+ "state": "MA",
+ "phone": "(781) 710-4236",
+ "social": { "facebook": "https://www.facebook.com/SmartHomesRE/" },
+ "colors": { "main": "#12633f", "second": "#f2d16b" },
+ "logo": { "file": "logo", "big": "card" },
+ "piece": { "use": "room", "what": "A little room that gets a new coat of paint while a dog looks on", "hint": "Pet the dog" },
+ "home": {
+  "say": "Kevin Kelleher built and remodeled homes before he sold them. He helps people buy and sell in Saugus and the towns around it.",
+  "parts": [
+   "do",
+   ["about", { "head": ["He knows what’s", "behind the walls"], "max": 1, "more": "More about Kevin" }],
+   ["list", { "head": ["How Kevin", "can help"] }],
+   ["find", { "head": ["Call Kevin"] }],
+   ["note", { "line": "Thinking of selling?", "act": "quote" }]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["homes-for-sale", "see-a-house", "fix-first", "just-sold", "reviews", "facebook"],
+ "actions": {
+  "quote": { "label": "What’s my home worth?", "short": "My home" },
+  "call": { "label": "Call Kevin", "short": "Call" },
+  "homes-for-sale": { "label": "Homes for sale", "icon": "key", "soon": "Your real listings, taken down the day they sell." },
+  "see-a-house": { "label": "See a house", "icon": "calendar-days", "soon": "People will pick a house and a time. You get a message." },
+  "fix-first": { "label": "What should I fix first?", "icon": "hammer", "soon": "What’s worth fixing before you sell, from somebody who built houses." },
+  "just-sold": { "label": "Just sold", "icon": "house", "soon": "Your last sales, with a photo of each." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  { "name": "", "items": [
+   { "name": "Selling your home", "note": "The price, the photos and the talks with buyers", "guess": 1 },
+   { "name": "Buying a home", "note": "With somebody who can read a house", "guess": 1 },
+   { "name": "What to fix before you sell", "note": "And what to leave alone", "guess": 1 }
+  ] }
+ ],
+ "about": {
+  "text": [
+   "Kevin Kelleher started building and remodeling homes as a teenager. Now he’s the broker and owner of SmartHomes Realty.",
+   "So when you walk through a house with him, you get more than a sales agent."
+  ]
+ },
+ "quote": { "ask": ["What’s the address?", "When are you thinking of selling?", "When’s a good time to call?"] },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["How Kevin", "can help"], "parts": [["list", {}], ["note", { "line": "Thinking of selling?", "act": "quote" }]] },
+  { "id": "quote", "nav": "Home value", "head": ["What’s my", "home worth?"], "say": "Send the address and Kevin calls you back.", "parts": ["quote"] },
+  { "id": "about", "nav": "About", "head": ["He knows what’s", "behind the walls"], "parts": [["about", { "head": [] }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Call Kevin"], "parts": ["find"] }
+ ],
+ "notes": { "beats": ["Look: Walk through it with somebody who built houses.", "Fix: Do what pays, skip the rest.", "Sell: Hand over the keys."], "src": "The logo is redrawn from your own." }
+}

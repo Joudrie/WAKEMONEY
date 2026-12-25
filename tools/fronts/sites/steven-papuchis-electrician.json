@@ -1,0 +1,317 @@
+{
+ "kind": "electrician",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "gallery": 1,
+  "moving": 1
+ },
+ "name": "Steven C. Papuchis",
+ "full": "Steven C. Papuchis Licensed Electrician",
+ "town": "Peabody",
+ "state": "MA",
+ "zip": "01960",
+ "area": [
+  "Peabody"
+ ],
+ "what": "Licensed electrician",
+ "phone": "(978) 815-4625",
+ "social": {
+  "facebook": "https://www.facebook.com/profile.php?id=100064050099618"
+ },
+ "colors": {
+  "main": "#1262b0",
+  "second": "#ffd84a"
+ },
+ "logo": {
+  "file": "logo",
+  "big": "card"
+ },
+ "piece": {
+  "use": "gauge",
+  "what": "A round volt meter with a needle that swings up",
+  "hint": "Test it",
+  "opt": {
+   "dial": [
+    "VOLTS",
+    "PEABODY"
+   ],
+   "top": 240,
+   "steps": 6,
+   "zones": [
+    "#d9d3ca",
+    "#ffd84a",
+    "#1262b0"
+   ]
+  }
+ },
+ "home": {
+  "say": "Electrical work for homes and businesses in Peabody. I do the work myself.",
+  "photo": "panel",
+  "parts": [
+   "do",
+   [
+    "beforeafter",
+    {
+     "head": [
+      "Same panel,",
+      "cleaned up"
+     ]
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What I do"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "facts",
+    {
+     "head": [
+      "How I price it"
+     ],
+     "items": [
+      {
+       "name": "Small jobs",
+       "say": "I can often give you a price over the phone."
+      },
+      {
+       "name": "Service calls",
+       "say": "You pay for the time and the materials."
+      },
+      {
+       "name": "Big jobs",
+       "say": "I charge for a written proposal, with every part broken out. Hire me and that money comes off the job."
+      }
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "You get Steven"
+     ],
+     "more": "More about me"
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Something not working? Call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "quote",
+  "send-a-photo",
+  "book-a-visit",
+  "photos",
+  "reviews",
+  "pay-a-bill"
+ ],
+ "actions": {
+  "call": {
+   "label": "Call Steven",
+   "short": "Call"
+  },
+  "quote": {
+   "label": "Tell me the job",
+   "short": "The job"
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "People will snap the panel or the outlet, so you know what to bring."
+  },
+  "book-a-visit": {
+   "label": "Book a visit",
+   "icon": "calendar-days",
+   "soon": "People will pick a day and a time here."
+  },
+  "photos": {
+   "label": "My panels",
+   "icon": "images"
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  },
+  "pay-a-bill": {
+   "label": "Pay a bill",
+   "icon": "credit-card",
+   "soon": "People will pay by card here."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Wiring and panels",
+     "note": "New panels and upgrades"
+    },
+    {
+     "name": "Outlets, switches and lights",
+     "note": "Put in or fixed"
+    },
+    {
+     "name": "Bath fans",
+     "note": "New ones, and repairs"
+    },
+    {
+     "name": "Ceiling fans"
+    },
+    {
+     "name": "Electric baseboard and wall heat"
+    },
+    {
+     "name": "Lightning protection"
+    },
+    {
+     "name": "Emergency calls"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "panel",
+   "alt": "An electrical panel with every wire labeled by hand in yellow and white",
+   "say": "Every wire has a label",
+   "focus": "50% 62%"
+  },
+  {
+   "file": "panel-new",
+   "alt": "An electrical panel with the wires run neatly down both sides",
+   "say": "Wires tied back on both sides",
+   "focus": "50% 50%"
+  },
+  {
+   "file": "after",
+   "alt": "An electrical panel with the wires tidied up",
+   "say": "After the cleanup",
+   "focus": "50% 50%"
+  }
+ ],
+ "beforeAfter": [
+  {
+   "before": "before",
+   "after": "after",
+   "say": "One panel, before and after"
+  }
+ ],
+ "about": {
+  "photo": "panel-new",
+  "text": [
+   "I run a small operation. I do all the work myself, with or without a helper.",
+   "I’m meticulous and neat, and I’ve been in the electric industry over 30 years. I take all major credit cards."
+  ]
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "What needs power, or what stopped working?",
+   "What town are you in?",
+   "How soon do you need it?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What I do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something not working? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Neat panels"
+   ],
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "beforeafter",
+     {
+      "head": [
+       "Before and after"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "The job",
+   "head": [
+    "What do you need?"
+   ],
+   "say": "Write it down here, then call and read it to me.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "You get Steven"
+   ],
+   "parts": [
+    "about"
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Call me"
+   ],
+   "parts": [
+    [
+     "find",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something not working? Call"
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Before: Wires everywhere.",
+   "After: Everything labeled.",
+   "Next: Call Steven."
+  ],
+  "src": "The logo is cleaned up from a photo of your business card."
+ }
+}

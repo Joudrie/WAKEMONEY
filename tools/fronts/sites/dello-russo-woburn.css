@@ -1,0 +1,2 @@
+/* the photos are small originals: on a computer the big one keeps its own shape, framed, so it stays sharp */
+@media(min-width:900px){.hero-pic{background:#efe9d8;display:grid;place-items:center;padding:36px}.hero-pic picture,.hero-pic img{position:static}.hero-pic img{width:100%;max-width:600px;height:auto;aspect-ratio:1.56;outline:1px solid #1d2c55;outline-offset:9px}.who figure{display:grid;place-items:center;padding:36px}.who figure picture,.who figure img{position:static}.who figure img{width:100%;max-width:480px;height:auto}}

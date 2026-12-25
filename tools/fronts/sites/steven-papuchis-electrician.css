@@ -1,0 +1,2 @@
+.slab b { white-space: nowrap; }
+@media (max-width: 340px) { .slab.go span { font-size: 1.15rem; } .slab b { font-size: .95rem; } }
