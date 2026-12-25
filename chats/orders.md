@@ -2,6 +2,12 @@
 Newest first. Sean decided these in the command chat.
 
 ## Dec 24, 2026
+**Chat 8, Leads:** Sean wants every lead's demo website right on its card, and a way to sort once the calling is done.
+1. **The demo on the card.** A place that has a page gets a big button near the top, "Open their website", right under Call. Next to it "Text it to them", which opens the caller's own Messages with the link typed in. Today it's a small line far down the card.
+2. **Sort by where they stand.** In Leads and in every town: Not called, No answer, Call back, Interested, Sold, No, each with its count. Plus one switch, "Has a demo".
+3. **Done calling.** When the day's 20 are done, one screen: who to call back and when, who's interested and what's next, who didn't pick up. Most urgent first.
+4. **New demos show up by themselves.** The build reads the cards from chats 3, 5 and 11 and adds a button only for a page that's really online.
+
 **50 more front pages (Chat 5 and Chat 11, new):** for the people Sean calls in the first ten days. Plan and lists in `chats/11-front-pages.md`. No more towns after Chat 10's ten: there are enough names, and old lists go stale.
 
 **Chat 10 (new):** ten more towns: Winchester, Burlington, Andover, North Andover, Methuen, Dracut, Billerica, Waltham, Lexington, Tewksbury. Plan in `chats/10-new-towns.md`.
