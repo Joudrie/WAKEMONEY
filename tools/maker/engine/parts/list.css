@@ -16,8 +16,11 @@
 [data-cols] :is(.g-cols,.i-prices){display:grid;grid-template-columns:var(--gt);justify-content:end;gap:4px var(--pg);font-family:var(--pf);font-size:var(--ps);font-weight:var(--pw,600);font-stretch:var(--pt,100%)}
 [data-cols] .g-cols i{min-width:0;width:auto;font-family:var(--text);font-size:1rem;font-stretch:100%;text-align:right;align-self:end}
 [data-cols] .i-prices .i-price.i-price.i-price{min-width:0;width:auto;text-align:right;white-space:nowrap;font-size:var(--ps)}
-/* one price for all sizes stands across the columns, not under the last one */
-[data-cols] .i-prices .i-price.i-price.i-price:only-child{grid-column:1/-1;text-align:center}
+[data-cols] .i-prices .i-price.i-price.i-price:only-child{grid-column:1/-1}
+/* one price where the others have sizes: under its own name at the left, so nobody takes it for the price of a size. A picture next to it stays next to all of it */
+[data-cols] .items .i-one.i-one :is(.i-name,.i-prices.i-prices,.i-note){grid-area:auto/1/auto/-1;justify-self:start;align-self:start;margin:0;text-align:left}
+[data-cols] .items .i-one .i-prices.i-prices{justify-content:start}[data-cols] .items .i-one .i-dots{display:none}
+[data-style=bold] [data-cols] .items .i-one.has-pic.has-pic :is(.i-name,.i-prices.i-prices,.i-note){grid-column:2/-1}[data-style=bold] [data-cols] .items .i-one.i-one .i-pic{grid-row:1/span 3}[data-style=bold] [data-cols] .items .i-one.i-one .i-prices.i-prices{margin-block:7px 3px}
 /* the unseen copies that make a column as wide as its widest price or the words over it */
 [data-cols] :is(.g-cols i,.i-price:not(:only-child))::before,[data-cols] :is(.g-cols i,.i-price:not(:only-child))::after{display:block;height:0;overflow:hidden;visibility:hidden;white-space:pre;content:var(--w," ");contain:layout;font-variant-numeric:tabular-nums;letter-spacing:0;word-spacing:0;font-family:var(--pf);font-size:var(--ps);font-weight:var(--pw,600);font-stretch:var(--pt,100%)}
 [data-cols] :is(.g-cols i,.i-price:not(:only-child))::after{content:var(--h," ");font-family:var(--text);font-size:1rem;font-stretch:100%}
@@ -35,7 +38,7 @@
 [data-style=photo] .g-in:has(.i-price:nth-child(2)) :is(.g-line,.items,.item){display:grid;grid-column:1/-1;grid-template-columns:subgrid;column-gap:14px}
 [data-style=photo] .g-in:has(.i-price:nth-child(2)) :is(.g-cols,.i-prices){display:grid;grid-column:2/-1;grid-template-columns:subgrid;column-gap:14px;margin:0}
 [data-style=photo] .g-in:has(.i-price:nth-child(2)) :is(.g-cols i,.i-price){min-width:2.6rem;white-space:nowrap}
-[data-style=photo] .g-in .i-price:only-child{grid-column:1/-1}[data-style=photo] .g-in:has(.i-price:nth-child(2)) .i-price:only-child{text-align:center}
+[data-style=photo] .g-in .i-price:only-child{grid-column:1/-1}[data-style=photo] .g-in:has(.g-cols) .item:has(.i-price:only-child) :is(.i-name,.i-prices.i-prices,.i-note){grid-area:auto/1/auto/-1;justify-self:start;text-align:left}[data-style=photo] .g-in:has(.g-cols) .item .i-price:only-child{text-align:left;min-width:0}
 /* clean writes the size next to the price. On a phone those stand under each other too */
 @media(max-width:899px){[data-style=clean] .lists .sizes .i-prices.i-prices{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0 12px;padding-right:0;white-space:normal;text-align:right}[data-style=clean] .lists .sizes .i-prices:has(>:nth-child(3))>span>i{display:block}}[data-style=clean] .lists .i-price{white-space:nowrap}
 /* “Call us” in place of a price, on a phone */
@@ -43,5 +46,8 @@
 /* the main button at the end of the jump links. A phone has it in the bar at the bottom */
 .jump .j-do.j-do{position:sticky;right:0;margin-left:auto;flex:none;min-height:48px;padding:0 20px;border:0;background:var(--main);color:var(--on);text-decoration:none}
 @media (max-width:899px){body:has(.dock) .j-do.j-do{display:none}}
-/* the narrowest phones */
+/* the narrowest phones. warm's big letter is too wide for four prices there */
+@media(max-width:399px){[data-style=warm] [data-cols^="4"],[data-style=warm] [data-cols^="5"]{--pf:var(--text);--pw:700}[data-style=warm] :is([data-cols^="4"],[data-cols^="5"]) .i-prices .i-price.i-price.i-price{font-family:var(--text);font-weight:700}}
+/* fixes.css gives warm's columns a least width of their own, which pulled the words and the prices apart */
+[data-style=warm] [data-cols] :is(.g-cols i,.i-price){min-width:0!important}
 @media(max-width:359px){[data-style=warm] [data-cols]{--ps:1.05rem;--pg:8px}[data-style] [data-cols^="4"],[data-style] [data-cols^="5"]{--ps:1rem;--pg:5px}[data-style=photo] .g-in:has(.i-price:nth-child(4)) .i-name{grid-column:1/-1}}
