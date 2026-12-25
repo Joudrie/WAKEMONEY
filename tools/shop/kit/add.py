@@ -8,7 +8,7 @@ def line(txt, pat, f, s):
     return L[0].rstrip().rstrip(',') + ','
 for s in slugs:
     q = re.escape(s); kind = None
-    for f, pat, end in [('places.mjs', rf"^\s*\{{ slug: '{q}',", '].map('), ('needs.mjs', rf"^\s*'{q}': ", '};'), ('art.mjs', rf"^\s*'{q}': ", '};')]:
+    for f, pat, end in [('places.mjs', rf"^\s*\{{.{{0,60}}?slug: '{q}',", '].map('), ('needs.mjs', rf"^\s*'{q}': ", '};'), ('art.mjs', rf"^\s*'{q}': ", '};')]:
         new, have = line(rd(W + f), pat, f, s), rd(R + f); L = have.split('\n'); at = [i for i, l in enumerate(L) if re.match(pat, l)]
         if at: L[at[0]] = new
         else:

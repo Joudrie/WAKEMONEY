@@ -153,4 +153,7 @@ export default {
   'todays-fitness-center': { mine: 1, mhead: ['What’s', 'inside'], menu: [['Kickboxing', '60 minutes'], ['Spin 45', '45 minutes'], ['Strength Overload with Yoga', '60 minutes'], ['Yoga'], ['Pilates'], ['Zumba'], ['Personal training'], ['Gym equipment']] },
   'hixon-bevilacqua-home-group': { mine: 1, mhead: ['It all', 'adds up'], menu: [['Selling a home'], ['Buying a home'], ['Selling + buying', 'One move, both ends of it'], ['A rough price', 'Tell us the address and we’ll talk it over'], ['Showings', 'Ours, or one you spotted'], ['Open houses']] },
   'lisa-howitt': { mine: 1, mhead: ['The', 'program'], menu: [['Home staging', 'What stays, what goes, where the sofa lands'], ['Selling a home'], ['Buying a home'], ['Relocation', 'Coming to Melrose, or leaving it'], ['Showings'], ['Open houses'], ['Your stage manager', 'Lisa Howitt, Realtor with Compass']] },
+  'bare-by-tal': { mine: 1, mhead: ['What', 'Tal does'], menu: [['Brazilian'], ['Vajacial', 'A facial for the bikini line'], ['First visit', 'What to expect'], ['Anything else', 'Ask Tal']] },
+  'expertease-studio': { mine: 1, mhead: ['What', 'we do'], menu: [['Hair color', 'Vanilla chai, bronde'], ['Color correction'], ['Blowouts'], ['Extensions'], ['Bridal hair and makeup', 'Moms too'], ['Makeup'], ['Brows and strip lashes'], ['Waxing']] },
+  'ginas-paradise-esthetics': { mine: 1, mhead: ['What', 'Gina does'], menu: [['Brow shaping'], ['Brow tinting'], ['Bikini wax'], ['Full Brazilian wax']] },
 };
