@@ -37,7 +37,9 @@ if cmd=='take':
             src=x.get('source') or []; src=[u for u in ([src] if isinstance(src,str) else src) if str(u).startswith('http')]; p=re.sub(r'\D','',x.get('phone') or ''); p=p[1:] if len(p)==11 and p[0]=='1' else p
             if not src and x.get('open')!='unsure': e.append('no source')
             if p and len(p)!=10: e.append('phone '+p); p=''
-            if PERS.search(json.dumps({k:v for k,v in x.items() if k!='source'})): e.append('personal: '+PERS.search(json.dumps(x))[0])
+            t=json.dumps({k:v for k,v in x.items() if k!='source'})
+            if re.search('attorney|legal',N[i]['t']+N[i]['n'],re.I) or re.search(r'\blaw|esq',N[i]['n'],re.I): t=re.sub('divorc|bankrupt|foreclos|lawsuit|arrest','',t,flags=re.I)   # a lawyer's line of work, not their life
+            if PERS.search(t): e.append('personal: '+PERS.search(t)[0])
             if e: bad.append(f"{i} {N[i]['n']}: "+', '.join(e))
             if any('=' in y or y.startswith('personal') for y in e): continue
             o=X.get(i) or {}

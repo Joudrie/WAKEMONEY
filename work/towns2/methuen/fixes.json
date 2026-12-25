@@ -746,6 +746,33 @@
   "looks": 1
  },
  {
+  "id": "Met-1112",
+  "name": "Law Office of Michael B. Mangano",
+  "open": "probably",
+  "why": "Yellow Pages, its profile page, Justia, Cornell and Avvo listings agree; no dated 2026 sign",
+  "phone": "(978) 416-0121",
+  "phone_ok": "listed",
+  "website": "",
+  "website_state": "page",
+  "note": "Only directory profiles found. Listed for family, divorce, estate planning and elder law.",
+  "skip": "",
+  "ask_for": "",
+  "stars": "",
+  "page": "",
+  "source": [
+   "https://www.yellowpages.com/methuen-ma/mip/law-office-of-michael-b-mangano-462621382",
+   "https://lawofficeofmichaelbmangano.localsearch.com/",
+   "https://lawyers.law.cornell.edu/lawyer/michael-b-mangano-1490835",
+   "https://lawyers.justia.com/lawyer/michael-b-mangano-1490835",
+   "https://www.avvo.com/attorneys/01844-ma-michael-mangano-3416464.html"
+  ],
+  "date": "2026-12-25",
+  "wrong": "I couldn't find a website for you, only directory listings.",
+  "offer": "your family and estate law services",
+  "hours": "",
+  "looks": 1
+ },
+ {
   "id": "Met-1124",
   "name": "Bill Richter Plumbing and Heating",
   "open": "unsure",
