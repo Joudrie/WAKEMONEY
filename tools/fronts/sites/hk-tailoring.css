@@ -1,0 +1,6 @@
+/* there are no prices yet, so the tile on a computer says what it is */
+.t-list .t-all.t-all{display:none}.t-list::after{content:"Everything we do";font-size:1.0625rem;margin-top:auto}
+/* the red dress photo is 480 wide: it keeps its size on a computer */
+@media(min-width:900px){.visit>.v-pic{display:grid;place-items:center;background:var(--main)}.visit>.v-pic img{position:static;width:min(100%,480px);height:480px;object-fit:cover}}
+/* the finished words show whole */
+textarea[readonly]{field-sizing:content;min-height:9em}

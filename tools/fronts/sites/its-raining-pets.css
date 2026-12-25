@@ -1,0 +1,10 @@
+/* the stars line: only stars and count, with where they are from */
+.rv{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;margin:0;font-size:1.15rem}
+.rv b{font:var(--w,700) 2.6rem/1 var(--face,inherit)}
+.rv .st{letter-spacing:3px;font-size:1.5rem;background:linear-gradient(90deg,#d99a00 98%,#cfd3da 98%);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* four short lines: two columns on a computer */
+@media(min-width:900px){.p-list ul.items{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}.p-list .groups{max-width:none}}
+/* small photos keep their own size on a computer */
+@media(min-width:900px){.p-photos .shots{grid-template-columns:repeat(3,290px);justify-content:center}.p-about figure{width:362px!important;max-width:362px!important}}
+/* the finished words show whole */
+textarea[readonly]{field-sizing:content;min-height:9em}

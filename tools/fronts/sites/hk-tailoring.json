@@ -1,0 +1,305 @@
+{
+ "kind": "shop",
+ "type": "laundry",
+ "style": "photo",
+ "wants": {
+  "quote": 1,
+  "gallery": 1,
+  "moving": 1
+ },
+ "name": "HK Tailoring",
+ "what": "Tailor",
+ "at": "507 High St",
+ "spot": "Suite A",
+ "town": "Medford",
+ "state": "MA",
+ "zip": "02155",
+ "phone": "(781) 483-3340",
+ "social": {
+  "facebook": "https://www.facebook.com/people/HK-Tailoring/100063575050259/"
+ },
+ "hours": {
+  "mon": [
+   "9:00-18:00"
+  ],
+  "tue": [
+   "9:00-18:00"
+  ],
+  "wed": [
+   "9:00-18:00"
+  ],
+  "thu": [
+   "9:00-18:00"
+  ],
+  "fri": [
+   "9:00-18:00"
+  ],
+  "sat": [
+   "9:00-14:00"
+  ],
+  "sun": []
+ },
+ "colors": {
+  "main": "#14286b",
+  "second": "#f3c9a5"
+ },
+ "piece": {
+  "use": "shears",
+  "hint": "Snip",
+  "what": "A big pair of tailor’s shears that snip when you tap them",
+  "opt": {
+   "metal": "#e8b04b",
+   "tone": "blue"
+  }
+ },
+ "home": {
+  "say": "Alterations, zippers, linings and leather repair on High Street in Medford, for men and women.",
+  "photo": "gowns",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "John’s shop"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come by"
+     ],
+     "photo": "red"
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Something to alter? Call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "prom-and-wedding",
+  "photos",
+  "quote",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "dock": [
+  "quote",
+  "photos",
+  "directions"
+ ],
+ "actions": {
+  "is-it-ready": {
+   "label": "Is it ready?",
+   "icon": "shirt",
+   "soon": "People will check here instead of calling."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  },
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "services": {
+   "label": "What we do",
+   "short": "What we do"
+  },
+  "photos": {
+   "label": "In the shop"
+  },
+  "prom-and-wedding": {
+   "label": "Prom and wedding",
+   "icon": "heart",
+   "soon": "They send the date and a photo of the dress."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Alterations",
+     "note": "Men’s and women’s clothes"
+    },
+    {
+     "name": "Prom and wedding"
+    },
+    {
+     "name": "Zippers",
+     "note": "Invisible ones too"
+    },
+    {
+     "name": "Linings"
+    },
+    {
+     "name": "Leather repair"
+    },
+    {
+     "name": "Repairs"
+    }
+   ],
+   "photo": "beads"
+  }
+ ],
+ "photos": [
+  {
+   "file": "gowns",
+   "alt": "Two long dresses in the shop, one beaded in cream and one in blue sequins"
+  },
+  {
+   "file": "green",
+   "alt": "A dark green sequin dress on a dress form"
+  },
+  {
+   "file": "blue",
+   "alt": "A long blue sequin dress in the shop, by the window"
+  },
+  {
+   "file": "red",
+   "alt": "A long red dress next to a dark green one"
+  },
+  {
+   "file": "beads",
+   "alt": "A cream dress with beaded leaves and a high collar"
+  },
+  {
+   "file": "necklace",
+   "alt": "The top of the blue dress, with a dark stone necklace"
+  }
+ ],
+ "about": {
+  "text": [
+   "HK Tailoring is John Kassabian’s shop, at 507 High St in Medford.",
+   "The window says it: alterations for proms and weddings, leather, linings and zippers, and fast service."
+  ],
+  "photo": "necklace"
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "What is it? A dress, a suit, a jacket?",
+   "When do you need it?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something to alter? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "In the shop"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "head": [],
+      "only": [
+       "gowns",
+       "green",
+       "blue",
+       "beads",
+       "necklace"
+      ]
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Something to alter? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What needs",
+    "fixing?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "John’s shop"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Something to alter? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come by"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Too long: Bring it in.",
+   "Broken zipper: We change it.",
+   "Big night: Prom and wedding clothes that fit."
+  ],
+  "src": "The photos came from your own Facebook page, just to show you how it could look."
+ }
+}

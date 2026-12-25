@@ -1,0 +1,312 @@
+{
+ "kind": "pets",
+ "style": "warm",
+ "wants": {
+  "book": 0,
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "It’s Raining Pets",
+ "what": "Pet grooming and boarding",
+ "at": "3 Bridge St",
+ "town": "Salem",
+ "state": "MA",
+ "zip": "01970",
+ "phone": "(978) 745-2358",
+ "social": {
+  "facebook": "https://www.facebook.com/people/ITS-RAINING-PETS/100063615068654/"
+ },
+ "hours": {
+  "mon": [
+   "6:30-17:00"
+  ],
+  "tue": [
+   "6:30-17:00"
+  ],
+  "wed": [
+   "6:30-17:00"
+  ],
+  "thu": [
+   "6:30-17:00"
+  ],
+  "fri": [
+   "6:30-16:00"
+  ]
+ },
+ "colors": {
+  "main": "#5a35a8",
+  "second": "#ffb45c"
+ },
+ "piece": {
+  "use": "dog",
+  "hint": "Pet the dog",
+  "what": "A shaggy dog that gets a bath, a trim and a purple bow",
+  "opt": {
+   "fur": [
+    "#6b4a35",
+    "#f1ddc0"
+   ],
+   "bow": "#7a4fd0"
+  }
+ },
+ "home": {
+  "say": "Grooming and boarding for pets, on Bridge Street in Salem. Call to make an appointment.",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>4.9</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>63 reviews</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Around the shop"
+     ],
+     "only": [
+      "table",
+      "wall",
+      "puppy"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Look for the",
+      "purple sign"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Bring them in"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Somebody need a bath?"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "first-visit",
+  "photos",
+  "prices-by-size",
+  "boarding-days",
+  "reviews",
+  "directions"
+ ],
+ "dock": [
+  "quote",
+  "photos",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Ask for a day",
+   "short": "Ask",
+   "icon": "calendar-days"
+  },
+  "photos": {
+   "label": "Photos"
+  },
+  "first-visit": {
+   "label": "First visit",
+   "icon": "paw-print",
+   "soon": "Shots, allergies and what makes them nervous."
+  },
+  "prices-by-size": {
+   "label": "Prices by size",
+   "icon": "tag",
+   "soon": "Small dog, big dog, extra fluffy dog."
+  },
+  "boarding-days": {
+   "label": "Boarding",
+   "icon": "house",
+   "soon": "People will send the days they’re away."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  },
+  "services": {
+   "label": "What we do"
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Grooming"
+    },
+    {
+     "name": "Boarding"
+    },
+    {
+     "name": "Baths",
+     "guess": 1
+    },
+    {
+     "name": "Nail trims",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "front",
+   "alt": "The shop on Bridge Street, with the purple It’s Raining Pets sign"
+  },
+  {
+   "file": "table",
+   "alt": "A gray and black dog on the grooming table"
+  },
+  {
+   "file": "wall",
+   "alt": "Two cartoon dogs and a ball painted on the shop wall"
+  },
+  {
+   "file": "puppy",
+   "alt": "A brown and white puppy sitting on the shop floor"
+  }
+ ],
+ "about": {
+  "text": [
+   "We’re at 3 Bridge St in Salem, under the big purple sign. Inside, there are dogs painted on the walls.",
+   "To make an appointment, call the shop."
+  ],
+  "photo": "front"
+ },
+ "quote": {
+  "type": "ask",
+  "words": "I’d like to make an appointment for my pet.",
+  "message": 0,
+  "label": "Write my message",
+  "ask": [
+   "What kind of pet, and how big?",
+   "What day suits you?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Somebody need a bath?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Around the shop"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "head": [],
+      "only": [
+       "table",
+       "wall",
+       "puppy"
+      ]
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Somebody need a bath?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Ask",
+   "head": [
+    "What day",
+    "suits you?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Look for the",
+    "purple sign"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Somebody need a bath?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Bring them in"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Bring them in: 3 Bridge St in Salem.",
+   "A bath: Then a trim.",
+   "All done: A bow on top."
+  ],
+  "src": "The photos came from your own Facebook page, just to show you how it could look."
+ }
+}

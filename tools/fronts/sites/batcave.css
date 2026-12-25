@@ -1,0 +1,15 @@
+/* the pictures are small (250 wide), so they stay small: three in a row, never blown up */
+.shots.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:20px var(--pad);background:#111}
+.p-photos .shot.shot.shot{grid-column:auto;grid-row:auto;height:auto;max-width:250px}
+.p-photos .shot.shot.shot img{aspect-ratio:5/7;height:auto;width:100%;object-fit:cover}
+@media(min-width:900px){.p-photos.p-photos.p-photos{display:grid;grid-template-columns:minmax(0,1fr) auto;background:var(--main)}.p-photos>header{grid-column:auto}.p-photos:not(:has(>header)){grid-template-columns:1fr}.shots.shots{grid-template-columns:repeat(3,250px);gap:14px;padding:36px;background:none}}
+/* the home page already has all of it, so no button to the same words */
+.home .p-about .more{display:none}
+/* the About page: air between the headline and the words */
+.pg-about .p-about:has(.nopic){padding-top:28px}
+/* the still picture keeps its own size, so the piece doesn’t show double while it loads */
+.hero.hero .piece .spin img.still.still{width:calc(var(--px)*var(--iw))!important;height:auto!important;min-height:0;object-fit:contain}
+/* on a computer the headline keeps off the black part under it */
+@media(min-width:900px){.home .p-about>header{padding-bottom:44px}}
+/* the finished words show whole */
+textarea[readonly]{field-sizing:content;min-height:9em}

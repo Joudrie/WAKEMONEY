@@ -1,0 +1,19 @@
+/* the stars line: only stars and count, with where they are from */
+.rv{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;margin:0;font-size:1.15rem}
+.rv b{font:var(--w,700) 2.6rem/1 var(--face,inherit)}
+.rv .st{letter-spacing:3px;font-size:1.5rem;background:linear-gradient(90deg,#d99a00 89%,#cfd3da 89%);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* one list of six: two columns on a computer */
+@media(min-width:900px){.p-list ul{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}}
+/* their logo is the headline: bigger on a phone */
+@media(max-width:899px){[data-style=bold] .home h1.lh .lh-box.lh-box,[data-style=bold].home h1.lh .lh-box.lh-box{--mh:250px;margin-inline:auto}}
+@media(min-width:900px){[data-style=bold] h1.lh .lh-box.lh-box{--mh:min(270px,30vh)}
+/* the photo is 414 wide: on a computer it stays that size, in a frame */
+.p-about .who figure{min-height:0!important;margin:0!important;display:grid;place-items:center;padding:48px 0}.p-about .who figure img{position:static!important;width:414px!important;height:414px!important;border:10px solid #fff}}
+/* the About page: air between the headline and the words */
+.pg-about .p-about:has(.nopic){padding-top:28px}
+/* the still picture keeps its own size, so the piece doesn’t show double while it loads */
+.hero.hero .piece .spin img.still.still{width:calc(var(--px)*var(--iw))!important;height:auto!important;min-height:0;object-fit:contain}
+/* short phones: the logo leaves room for the dress */
+@media(max-width:899px) and (max-height:800px){[data-style=bold] h1.lh .lh-box.lh-box.lh-box{--mh:140px!important}}
+/* the finished words show whole */
+textarea[readonly]{field-sizing:content;min-height:9em}

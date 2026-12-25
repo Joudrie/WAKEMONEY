@@ -1,0 +1,261 @@
+{
+ "kind": "shop",
+ "type": "laundry",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Kristiad’s Tailoring",
+ "what": "Tailor and alterations",
+ "at": "509 Rantoul St",
+ "town": "Beverly",
+ "state": "MA",
+ "zip": "01915",
+ "phone": "(978) 652-6432",
+ "social": {
+  "facebook": "https://www.facebook.com/people/Kristiads-Tailoring/100076012600605/"
+ },
+ "hours": {
+  "mon": [
+   "9:00-18:00"
+  ],
+  "tue": [
+   "9:00-18:00"
+  ],
+  "wed": [
+   "9:00-18:00"
+  ],
+  "thu": [
+   "9:00-18:00"
+  ],
+  "fri": [
+   "9:00-18:00"
+  ],
+  "sat": [
+   "9:00-18:00"
+  ],
+  "sun": [
+   "9:00-14:00"
+  ]
+ },
+ "colors": {
+  "main": "#97d45e",
+  "second": "#14160f"
+ },
+ "logo": {
+  "file": "logo",
+  "big": 1,
+  "plate": 0
+ },
+ "piece": {
+  "use": "dress",
+  "hint": "Next dress",
+  "what": "A dress form that turns into a new dress and gets measured"
+ },
+ "home": {
+  "say": "Alterations, design and repairs on Rantoul Street in Beverly, from wedding dresses to everyday clothes.",
+  "parts": [
+   "do",
+   [
+    "html",
+    {
+     "html": "<p class=\"rv\"><b>4.5</b><span class=\"st\" aria-hidden=\"true\">★★★★★</span><span>22 reviews on Yelp</span></p>"
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "index": 0
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "It should fit you"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come by"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Something to alter? Call"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "book-a-fitting",
+  "wedding",
+  "quote",
+  "is-it-ready",
+  "reviews",
+  "directions"
+ ],
+ "dock": [
+  "quote",
+  "services",
+  "directions"
+ ],
+ "actions": {
+  "book-a-fitting": {
+   "label": "Book a fitting",
+   "icon": "calendar-days",
+   "soon": "People will pick a day and a time to try it on."
+  },
+  "wedding": {
+   "label": "Wedding dress",
+   "icon": "heart",
+   "soon": "Brides will send the date and a photo of the dress."
+  },
+  "is-it-ready": {
+   "label": "Is it ready?",
+   "icon": "shirt",
+   "soon": "People will check here instead of calling."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  },
+  "quote": {
+   "label": "Ask for a price",
+   "short": "Price"
+  },
+  "services": {
+   "label": "What we do",
+   "short": "What we do"
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Alterations"
+    },
+    {
+     "name": "Wedding dresses"
+    },
+    {
+     "name": "Formalwear"
+    },
+    {
+     "name": "Everyday clothes"
+    },
+    {
+     "name": "Design"
+    },
+    {
+     "name": "Repairs"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "veil",
+   "alt": "A bride from behind, in a long white dress and veil"
+  }
+ ],
+ "about": {
+  "text": [
+   "Bring it in and tell us what should change.",
+   "We’re at 509 Rantoul St in Beverly, open seven days."
+  ],
+  "photo": "veil"
+ },
+ "quote": {
+  "label": "Write my message",
+  "ask": [
+   "What is it? A dress, a suit, pants?",
+   "When do you need it?"
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Something to alter? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": [
+    "What needs",
+    "altering?"
+   ],
+   "say": "Write it down here, then call and read it to us.",
+   "parts": [
+    "quote"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "It should fit you"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Something to alter? Call"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come by"
+   ],
+   "parts": [
+    "hours"
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Too long: Bring it in.",
+   "Pinned: Try it on.",
+   "Just right: Pick it up on Rantoul Street."
+  ],
+  "src": "The logo is redrawn from the one on your Facebook page, and the photo is from there too."
+ }
+}

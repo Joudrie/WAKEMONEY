@@ -1,0 +1,328 @@
+{
+ "kind": "salon",
+ "style": "bold",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "BatCave",
+ "what": "Hair studio",
+ "at": "4 Cross St",
+ "spot": "Unit 4",
+ "town": "Malden",
+ "state": "MA",
+ "zip": "02148",
+ "phone": "(617) 949-1184",
+ "social": {
+  "instagram": "https://www.instagram.com/b.a.t.hair"
+ },
+ "hours": {
+  "mon": [
+   "10:00-18:00"
+  ],
+  "tue": [
+   "10:00-19:00"
+  ],
+  "wed": [],
+  "thu": [],
+  "fri": [
+   "10:00-18:00"
+  ],
+  "sat": [
+   "10:00-18:00"
+  ],
+  "sun": []
+ },
+ "colors": {
+  "main": "#ff9d9a",
+  "second": "#f2b13f"
+ },
+ "piece": {
+  "use": "curls",
+  "hint": "Pop the curlers",
+  "what": "A head full of curlers that pop into bright curls",
+  "opt": {
+   "hair": [
+    "#1f8fe0",
+    "#d8e62e",
+    "#e8447c",
+    "#1f8fe0"
+   ]
+  }
+ },
+ "home": {
+  "say": "Haircuts and bright color with Bethany Terrill, on Cross Street in Malden.",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "Cuts and prices"
+     ],
+     "only": [
+      "Haircuts"
+     ]
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "My work"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Before you",
+      "book"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come see me"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Ready for a change?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "prices",
+  "photos",
+  "send-a-photo",
+  "gift-cards",
+  "reviews",
+  "directions"
+ ],
+ "dock": [
+  "book",
+  "prices",
+  "directions"
+ ],
+ "actions": {
+  "book": {
+   "label": "Book online",
+   "short": "Book"
+  },
+  "photos": {
+   "label": "My work"
+  },
+  "send-a-photo": {
+   "label": "Send a photo",
+   "icon": "camera",
+   "soon": "They send a photo of their hair now and the hair they want."
+  },
+  "gift-cards": {
+   "label": "Gift cards",
+   "icon": "gift",
+   "url": "https://bethanyterrill.glossgenius.com/shop/gift-cards"
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "The best of your 140 reviews, on your own page."
+  },
+  "about": {
+   "label": "Good to know"
+  }
+ },
+ "list": [
+  {
+   "name": "Haircuts",
+   "items": [
+    {
+     "name": "New client or big haircut",
+     "note": "90 minutes. Also when it’s been over 4 months",
+     "price": "$165"
+    },
+    {
+     "name": "Haircut for regulars",
+     "note": "60 minutes, if you come every 5 to 12 weeks",
+     "price": "From $125"
+    },
+    {
+     "name": "Bang trim or mini haircut",
+     "note": "30 minutes, for regulars",
+     "price": "From $60"
+    },
+    {
+     "name": "Consultation",
+     "note": "15 minutes in person, to talk about a big change",
+     "price": "$16"
+    }
+   ]
+  },
+  {
+   "name": "Color",
+   "items": [
+    {
+     "name": "Root touch-up",
+     "note": "One color, 2 hours",
+     "price": "From $200"
+    },
+    {
+     "name": "Root touch-up with a gloss",
+     "note": "2 hours",
+     "price": "From $275"
+    },
+    {
+     "name": "Customized color",
+     "note": "More than one color, no lightening, 3 hours",
+     "price": "$275"
+    },
+    {
+     "name": "Transformative color",
+     "note": "Lightening and several bright colors, 8 hours",
+     "price": "From $700"
+    },
+    {
+     "name": "Color correction",
+     "note": "For hair that’s already colored. Ask first, the price depends on the hair"
+    },
+    {
+     "name": "Customized lightening",
+     "note": "4 hours. The price depends on the hair"
+    },
+    {
+     "name": "Vivid refresh",
+     "note": "Bright color you already have, made fresh. The price depends on the colors"
+    },
+    {
+     "name": "Gloss, toner or root smudge",
+     "note": "Added to another service, 1 hour"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices from the booking page, December 2026",
+ "ok": {
+  "140": "reviews on her own booking page",
+  "90": "minutes or weeks, on her own booking page",
+  "60": "minutes or weeks, on her own booking page",
+  "30": "minutes or weeks, on her own booking page",
+  "15": "minutes or weeks, on her own booking page",
+  "12": "minutes or weeks, on her own booking page"
+ },
+ "photos": [
+  {
+   "file": "acid",
+   "alt": "A black and bright yellow mullet with a shaved side"
+  },
+  {
+   "file": "blonde",
+   "alt": "A blonde layered cut with a light blue streak behind the ear"
+  },
+  {
+   "file": "short",
+   "alt": "A short brown layered cut, from behind"
+  }
+ ],
+ "book": {
+  "url": "https://bethanyterrill.glossgenius.com/book"
+ },
+ "about": {
+  "text": [
+   "New clients leave a $50 deposit for a haircut and $120 for lightening. Deposits aren’t refunded.",
+   "Need to change the day? Tell me at least 48 hours before."
+  ]
+ },
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "What it costs"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Ready for a change?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "My work"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Ready for a change?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "Good to know",
+   "head": [
+    "Before you",
+    "book"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Ready for a change?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come see me"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Cuts: A trim, or something big.",
+   "Color: Blue, yellow, whatever you like.",
+   "Come by: 4 Cross St in Malden."
+  ],
+  "src": "The photos and prices came from your own booking page, just to show you how it could look."
+ }
+}
