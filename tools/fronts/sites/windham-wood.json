@@ -17,7 +17,7 @@
  "what": "Custom millwork",
  "colors": {
   "main": "#1d3b2a",
-  "second": "#e0b27c"
+  "second": "#b4512f"
  },
  "logo": {
   "file": "logo",
@@ -114,22 +114,21 @@
    "photo": "counter",
    "items": [
     {
-     "name": "Custom millwork"
-    },
-    {
-     "name": "Cabinets and casework"
+     "name": "Cabinets",
+     "note": "Casework too"
     },
     {
      "name": "Wall panels"
     },
     {
-     "name": "Solid surface countertops"
-    },
-    {
-     "name": "Laminate counters and cabinets"
+     "name": "Countertops",
+     "note": "Solid surface and laminate"
     },
     {
      "name": "Storefronts"
+    },
+    {
+     "name": "Custom millwork"
     }
    ]
   },
@@ -259,11 +258,12 @@
       "line": "Got drawings?"
      }
     ]
-   ]
+   ],
+   "photo": "dining"
   },
   {
    "id": "quote",
-   "nav": "Quote",
+   "nav": 0,
    "head": [
     "Tell us",
     "about the job"
@@ -274,7 +274,8 @@
      "quote",
      {}
     ]
-   ]
+   ],
+   "photo": "charles"
   },
   {
    "id": "about",
@@ -294,7 +295,8 @@
       "line": "Got drawings?"
      }
     ]
-   ]
+   ],
+   "photo": "counter"
   }
  ],
  "notes": {

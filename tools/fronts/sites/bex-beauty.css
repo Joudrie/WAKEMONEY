@@ -1,0 +1,2 @@
+/* the book button shows on a short phone */
+@media(max-width:899px){[data-style=clean].home .hero .h-pic,[data-style=clean] .home .hero .h-pic{height:150px;min-height:150px}[data-style=clean] .hero .piece.piece.piece.small{--d:92px}[data-style=clean].home .tool .items.quick .item,[data-style=clean] .home .tool .items.quick .item{min-height:48px;padding-block:6px}}

@@ -21,7 +21,7 @@
   "opt": { "look": { "quiet": 1, "body": "#1d4a66", "dark": "#0d1c28", "trim": "#e0c274", "gild": "#eed694", "red": "#9a7420", "type": "#16324a", "ribbon": "#9a7420", "plate": "WILLIAM J. GRISET, JR.", "back": "LYNNFIELD", "seal": "WG", "env": ["#f8f1dc", "#ece0bd", "#16324a", "#7f9db3"], "wax": ["#9a7420", "#eed694", "#fff0c4"], "letter": ["Come in,", "sit down."], "tag": "Home", "wall": "two homes one family ", "docs": [[["Law of", "~the sea."], ["Legally", "~speaking."]], [["Come in,", "~sit down."]], [["The keys", "~are yours."]], [["Two homes,", "~one family."]]], "fast": ["law of", "the sea", "legally", "speaking"] } }
  },
  "home": {
-  "say": "Injury, family and business law in the Lynnfield Office Park. Mediation too.",
+  "say": "Injury, family and business law in the Lynnfield Office Park. The first meeting is free.",
   "photo": "ship",
   "parts": [
    "do",
@@ -60,12 +60,12 @@
  ],
  "about": {
   "text": [
-   "Attorney Griset wrote two newspaper columns: “Law of the Sea” and “Legally Speaking”. Injuries to fishermen and merchant seamen are still on the list of what the office handles.",
+   "Attorney Griset wrote two newspaper columns: “Law of the Sea” and “Legally Speaking”. The office handles injuries to fishermen and merchant seamen.",
    "He studied at Boston University and Suffolk Law, and was admitted to the bar in Massachusetts in 1981 and in Maine in 1986. He is also a trained mediator and arbitrator."
   ],
   "photo": "boston"
  },
- "book": { "what": ["A first meeting", "A phone call"] },
+ "book": { "label": "Ask for this time", "what": ["A first meeting", "A phone call"] },
  "pages": [
   { "id": "services", "nav": "Services", "head": ["What we handle"], "parts": [["list", {}], ["note", { "line": "Not sure if you need a lawyer? Call and ask", "act": "call" }]] },
   { "id": "about", "nav": "About", "head": ["About", "the lawyer"], "parts": [["about", { "head": [] }]] },

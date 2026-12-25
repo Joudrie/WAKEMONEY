@@ -1,0 +1,6 @@
+/* the still picture of the room is the same size as the live one (the style stretched it like a photo) */
+.home .hero .a-pic .piece .still.still{width:calc(var(--iw)*var(--px));height:auto;object-fit:contain}
+/* the short name in the bar instead of only the town */
+.home .top .name{position:relative;overflow:hidden;min-width:9.5rem;text-indent:-20rem;white-space:nowrap}.home .top .name::after{content:"SmartHomes";position:absolute;left:0;text-indent:0}
+/* air between the About heading and the words */
+.p-about>header{margin-bottom:36px}.page .p-about:not(:has(>header)){padding-top:44px}

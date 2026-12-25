@@ -1,2 +1,9 @@
 /* the photos are small originals: on a computer the big one keeps its own shape, framed, so it stays sharp */
 @media(min-width:900px){.hero-pic{background:#efe9d8;display:grid;place-items:center;padding:36px}.hero-pic picture,.hero-pic img{position:static}.hero-pic img{width:100%;max-width:600px;height:auto;aspect-ratio:1.56;outline:1px solid #1d2c55;outline-offset:9px}.who figure{display:grid;place-items:center;padding:36px}.who figure picture,.who figure img{position:static}.who figure img{width:100%;max-width:480px;height:auto}}
+/* room for the tail of the g over the R */
+.hero h1{line-height:1.12}.name{line-height:1.15}
+/* the Medford number sits in the middle like the rest */
+.v-also p{justify-items:center;text-align:center}
+.f-name{line-height:1.15}
+/* the name on one line at the top of the other pages, so it never breaks inside Dello Russo */
+@media(max-width:899px){.page .top .name{white-space:nowrap;font-size:min(1.5rem,5.6vw)}}

@@ -202,16 +202,9 @@
    "alt": "Rusty water draining out of an old boiler into a bucket",
    "say": "Draining an old boiler",
    "focus": "45% 60%"
-  },
-  {
-   "file": "sink",
-   "alt": "Somebody working in the cabinet under a kitchen sink",
-   "say": "Under the kitchen sink",
-   "focus": "50% 60%"
   }
  ],
  "about": {
-  "photo": "drain-down",
   "text": [
    "Platinum does plumbing, heating and drain cleaning in Saugus, from small repairs to complex installations.",
    "Our trucks are stocked with a wide variety of parts. We go the extra mile, because we want you to call us again."
@@ -284,6 +277,7 @@
    "id": "contact",
    "nav": "Contact",
    "head": [
+    "Emergency?",
     "Call any hour"
    ],
    "parts": [

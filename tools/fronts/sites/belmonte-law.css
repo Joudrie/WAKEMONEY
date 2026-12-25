@@ -1,0 +1,2 @@
+/* on a phone the label goes in the empty corner, off the typewriter and the name plate */
+@media(max-width:899px){.hero .piece .spin{top:30px}.hero .hint{top:8px;bottom:auto;right:8px;padding:6px 12px;font-size:1rem}}

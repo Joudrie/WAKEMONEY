@@ -1,0 +1,264 @@
+{
+ "kind": "daycare",
+ "style": "warm",
+ "wants": {
+  "plan-a-visit": 1,
+  "gallery": 0,
+  "moving": 0
+ },
+ "name": "Play Academy",
+ "full": "Play Academy Learning Center",
+ "what": "Day care and preschool",
+ "at": "29 Oakland St",
+ "town": "Medford",
+ "zip": "02155",
+ "phone": "(781) 393-0022",
+ "social": {
+  "facebook": "https://www.facebook.com/people/Play-Academy-Learning-Center/100054416023379/"
+ },
+ "colors": {
+  "main": "#c8141c",
+  "second": "#ffe21f"
+ },
+ "photos": [
+  {
+   "file": "hearts",
+   "alt": "The two running hearts from the Play Academy logo",
+   "hide": 1
+  }
+ ],
+ "home": {
+  "say": "Infants to pre-K on Oakland Street in Medford, where learning is fun.",
+  "photo": "hearts",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "A room for",
+      "every age"
+     ],
+     "index": 0,
+     "max": 0
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Learning",
+      "through play"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "What parents ask"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find us"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Come see the rooms"
+    }
+   ]
+  ]
+ },
+ "first": "plan-a-visit",
+ "second": "call",
+ "dock": [
+  "services",
+  "directions",
+  "call"
+ ],
+ "do": [
+  "calendar",
+  "closed-today",
+  "any-spots",
+  "tuition",
+  "what-parents-say",
+  "directions"
+ ],
+ "actions": {
+  "plan-a-visit": {
+   "label": "Plan a visit",
+   "icon": "calendar-days",
+   "soon": "They pick a day to come see the rooms. You get a message."
+  },
+  "calendar": {
+   "label": "Calendar",
+   "icon": "calendar-days",
+   "soon": "Your 2027 calendar, easy to read on a phone. No PDF."
+  },
+  "closed-today": {
+   "label": "Closed today?",
+   "icon": "calendar-x",
+   "soon": "Holidays for the year, and snow days the minute you decide."
+  },
+  "any-spots": {
+   "label": "Any spots?",
+   "icon": "baby",
+   "soon": "They send the age, the start date and which days. You see it all before you call back."
+  },
+  "tuition": {
+   "label": "Tuition",
+   "icon": "tag",
+   "soon": "Your rates by room, or a short form to ask for them. You choose."
+  },
+  "what-parents-say": {
+   "label": "What parents say",
+   "icon": "heart",
+   "soon": "The kind words families already gave you, easy to find."
+  },
+  "services": {
+   "label": "Ages",
+   "short": "Ages"
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Infants",
+     "note": "From 1 month"
+    },
+    {
+     "name": "Older infants",
+     "note": "Getting ready for the toddler room"
+    },
+    {
+     "name": "Toddlers"
+    },
+    {
+     "name": "Preschool"
+    },
+    {
+     "name": "Pre-K",
+     "note": "4 and 5 year olds"
+    }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Play Academy opened in 2004 as a place for parents and children to play together. It became a full-day learning center in 2007.",
+   "We still teach through play. Play and music help children build self-esteem, get along with others and learn to use their bodies and their hands."
+  ]
+ },
+ "faq": [
+  [
+   "What ages do you take?",
+   "1 month to 5 years, infants to pre-K."
+  ],
+  [
+   "Are you open on snow days?",
+   "We’re closed on the same days Medford Public Schools close or go remote for the weather."
+  ],
+  [
+   "When are you closed in 2027?",
+   "On the usual holidays, July 26 to 30, and December 24 to 31. We open again on Monday, January 3."
+  ],
+  [
+   "Which days do you close early in 2027?",
+   "At 3:00 on May 28 and September 3, and at 12:30 on November 24."
+  ],
+  [
+   "When is Pajama Day?",
+   "November 24, the day before Thanksgiving, and again on December 23."
+  ]
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Ages",
+   "head": [
+    "A room for",
+    "every age"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Come see the rooms"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Learning",
+    "through play"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "What parents ask"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Find us"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "ok": {
+  "2027": "their own 2027 calendar",
+  "24": "their own 2027 calendar",
+  "31": "their own 2027 calendar",
+  "23": "their own 2027 calendar",
+  "26": "their own 2027 calendar",
+  "30": "their own 2027 calendar",
+  "28": "their own 2027 calendar",
+  "25": "their own 2027 calendar",
+  "12:30": "their own 2027 calendar",
+  "3:00": "their own 2027 calendar",
+  "3": "their own 2027 calendar"
+ },
+ "notes": {
+  "beats": [
+   "Play first: That’s how we learn.",
+   "Music too: In every week.",
+   "Pajama Day: Twice a year."
+  ],
+  "src": "The logo and the words came from your own website, just to show you how it could look."
+ },
+ "state": "MA"
+}

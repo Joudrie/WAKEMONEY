@@ -1,0 +1,7 @@
+/* their photos are small: on a computer the big one hangs in a frame at its own size, and so does the one next to the story, so they stay sharp */
+@media(min-width:900px){
+.home .hero .hero-pic{background:var(--main);display:grid;place-items:center}
+.home .hero .hero-pic>img,.home .hero .hero-pic picture img{position:static;width:min(84%,625px);height:auto;border:6px solid var(--second);box-shadow:0 18px 50px #0007}
+.p-about figure{display:grid;place-items:center;background:var(--main)}
+.p-about figure img{width:min(80%,417px);height:auto}
+}

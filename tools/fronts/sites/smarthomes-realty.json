@@ -23,21 +23,20 @@
  },
  "first": "quote",
  "second": "call",
- "do": ["homes-for-sale", "see-a-house", "fix-first", "just-sold", "reviews", "facebook"],
+ "do": ["homes-for-sale", "see-a-house", "first-home", "just-sold", "reviews", "facebook"],
  "actions": {
   "quote": { "label": "What’s my home worth?", "short": "My home" },
   "call": { "label": "Call Kevin", "short": "Call" },
   "homes-for-sale": { "label": "Homes for sale", "icon": "key", "soon": "Your real listings, taken down the day they sell." },
   "see-a-house": { "label": "See a house", "icon": "calendar-days", "soon": "People will pick a house and a time. You get a message." },
-  "fix-first": { "label": "What should I fix first?", "icon": "hammer", "soon": "What’s worth fixing before you sell, from somebody who built houses." },
+  "first-home": { "label": "Buying your first?", "icon": "footprints", "soon": "The steps, from the first look to the keys." },
   "just-sold": { "label": "Just sold", "icon": "house", "soon": "Your last sales, with a photo of each." },
   "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
  },
  "list": [
   { "name": "", "items": [
-   { "name": "Selling your home", "note": "The price, the photos and the talks with buyers", "guess": 1 },
-   { "name": "Buying a home", "note": "With somebody who can read a house", "guess": 1 },
-   { "name": "What to fix before you sell", "note": "And what to leave alone", "guess": 1 }
+   { "name": "Selling a home", "note": "The family home, or any other" },
+   { "name": "Buying a home", "note": "Your first place, or the next one" }
   ] }
  ],
  "about": {
@@ -46,12 +45,12 @@
    "So when you walk through a house with him, you get more than a sales agent."
   ]
  },
- "quote": { "ask": ["What’s the address?", "When are you thinking of selling?", "When’s a good time to call?"] },
+ "quote": { "label": "Write my message", "ask": ["What’s the address?", "When are you thinking of selling?", "When’s a good time to call?"] },
  "pages": [
   { "id": "services", "nav": "Services", "head": ["How Kevin", "can help"], "parts": [["list", {}], ["note", { "line": "Thinking of selling?", "act": "quote" }]] },
-  { "id": "quote", "nav": "Home value", "head": ["What’s my", "home worth?"], "say": "Send the address and Kevin calls you back.", "parts": ["quote"] },
+  { "id": "quote", "nav": "Home value", "head": ["What’s my", "home worth?"], "say": "Write down the address and ask Kevin.", "parts": ["quote"] },
   { "id": "about", "nav": "About", "head": ["He knows what’s", "behind the walls"], "parts": [["about", { "head": [] }]] },
   { "id": "contact", "nav": "Contact", "head": ["Call Kevin"], "parts": ["find"] }
  ],
- "notes": { "beats": ["Look: Walk through it with somebody who built houses.", "Fix: Do what pays, skip the rest.", "Sell: Hand over the keys."], "src": "The logo is redrawn from your own." }
+ "notes": { "beats": ["Look: Walk through it with somebody who built houses.", "Ask: Kevin is the broker and the owner.", "Sell: Hand over the keys."], "src": "The logo is redrawn from your own." }
 }

@@ -1,0 +1,2 @@
+/* the button says what it does. The day and time picked are right above it */
+.book .bar .sum>span{display:none}.book .bar .sum::before{content:"Ask for this time"}

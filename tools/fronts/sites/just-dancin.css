@@ -1,0 +1,6 @@
+/* room between the headline and the words, and no empty half when there is no photo */
+.p-about>header{margin-bottom:24px}
+@media(min-width:900px){.p-about:not(:has(figure)){grid-template-columns:5fr 7fr;align-items:center;padding-block:72px}.p-about:not(:has(figure))>header{grid-area:1/1;padding:0;margin:0}.p-about:not(:has(figure)) .words{grid-area:1/2;padding:0}}
+/* the whole dancer, and the mirror ball off the legs */
+.home .a-pic figure img{object-fit:contain!important;background:#ee4b9f}
+@media(min-width:900px){[data-style=bold] .hero .piece.piece.piece.small{inset:28px auto auto 28px}}

@@ -185,20 +185,14 @@
  "photos": [
   {
    "file": "panel",
-   "alt": "An electrical panel with every wire labeled by hand in yellow and white",
-   "say": "Every wire has a label",
+   "alt": "An electrical panel with handwritten yellow and white labels",
+   "say": "Labeled by hand",
    "focus": "50% 62%"
   },
   {
    "file": "panel-new",
    "alt": "An electrical panel with the wires run neatly down both sides",
    "say": "Wires tied back on both sides",
-   "focus": "50% 50%"
-  },
-  {
-   "file": "after",
-   "alt": "An electrical panel with the wires tidied up",
-   "say": "After the cleanup",
    "focus": "50% 50%"
   }
  ],
@@ -309,7 +303,7 @@
  "notes": {
   "beats": [
    "Before: Wires everywhere.",
-   "After: Everything labeled.",
+   "After: Cleaned up.",
    "Next: Call Steven."
   ],
   "src": "The logo is cleaned up from a photo of your business card."

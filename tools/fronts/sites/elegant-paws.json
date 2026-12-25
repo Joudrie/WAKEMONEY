@@ -1,0 +1,257 @@
+{
+ "kind": "pets",
+ "style": "classic",
+ "wants": {
+  "book": 0,
+  "book-a-groom": 1,
+  "moving": 1
+ },
+ "name": "Elegant Paws",
+ "what": "Pet groomer",
+ "at": "649 Lowell St",
+ "town": "Peabody",
+ "zip": "01960",
+ "spot": "Suite 3, in the plaza by Hannaford",
+ "phone": "(978) 535-9777",
+ "hoursNote": "Tuesday to Saturday, by appointment",
+ "social": {
+  "facebook": "https://www.facebook.com/people/Elegant-Paws/100057460538521/"
+ },
+ "colors": {
+  "main": "#2b3a4a",
+  "second": "#e58aa4"
+ },
+ "piece": {
+  "use": "paw",
+  "hint": "High five"
+ },
+ "home": {
+  "say": "Baths, grooming and a little pampering on Lowell Street in West Peabody, by appointment.",
+  "photo": "schnauzer",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "max": 0
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Around the shop"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "The royal",
+      "treatment"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Bring them in"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Somebody need a bath?"
+    }
+   ]
+  ]
+ },
+ "first": "book-a-groom",
+ "second": "call",
+ "dock": [
+  "services",
+  "directions",
+  "call"
+ ],
+ "do": [
+  "prices-by-size",
+  "photos",
+  "reviews",
+  "first-visit",
+  "gift-cards",
+  "directions"
+ ],
+ "actions": {
+  "book-a-groom": {
+   "label": "Book a groom",
+   "icon": "calendar-days",
+   "soon": "They pick a day, Tuesday to Saturday, and tell you about their dog.",
+   "short": "Book"
+  },
+  "prices-by-size": {
+   "label": "Prices by size",
+   "icon": "tag",
+   "soon": "Small dog, big dog, extra fluffy dog."
+  },
+  "photos": {
+   "label": "Photos"
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  },
+  "first-visit": {
+   "label": "First visit",
+   "icon": "paw-print",
+   "soon": "Shots, allergies and what makes them nervous."
+  },
+  "gift-cards": {
+   "label": "Gift cards",
+   "icon": "gift",
+   "soon": "People buy one here and send it to a friend."
+  },
+  "services": {
+   "label": "Services"
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Bubble baths"
+    },
+    {
+     "name": "Facials",
+     "note": "For their face, not yours"
+    },
+    {
+     "name": "Hot oil treatments",
+     "note": "For the coat"
+    },
+    {
+     "name": "Color enhancers",
+     "note": "Brings the coat color back up"
+    },
+    {
+     "name": "Haircuts",
+     "guess": 1
+    },
+    {
+     "name": "Nail trims",
+     "guess": 1
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "schnauzer",
+   "alt": "A gray schnauzer on the grooming table in a heart bandana",
+   "focus": "45% 4%"
+  },
+  {
+   "file": "mastiff",
+   "alt": "A big brown dog lying on the shop floor with its tongue out",
+   "focus": "45% 30%"
+  },
+  {
+   "file": "ornament",
+   "alt": "A wooden paw ornament on the Christmas tree at the shop"
+  }
+ ],
+ "about": {
+  "text": [
+   "Elegant Paws is a grooming shop and pet spa at 649 Lowell St in West Peabody, in the plaza by Hannaford.",
+   "There’s more than a bath here: facials, hot oil treatments and color enhancers too. We’re open Tuesday to Saturday and everything is by appointment, so call before you come."
+  ],
+  "photo": "mastiff"
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Somebody need a bath?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Around the shop"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Somebody need a bath?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "The royal",
+    "treatment"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Bring them in"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Bubble bath: And a facial, if they feel fancy.",
+   "Hot oil: A treatment for the coat.",
+   "A bandana: Hearts, on this one."
+  ],
+  "src": "The photos came from your own Facebook page, just to show you how it could look."
+ },
+ "state": "MA"
+}

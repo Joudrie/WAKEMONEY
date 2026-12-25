@@ -32,7 +32,8 @@
      ],
      "only": [
       "kitchen",
-      "room"
+      "shower",
+      "boards"
      ]
     }
    ],
@@ -134,7 +135,6 @@
   },
   {
    "name": "Inside",
-   "photo": "kitchen",
    "items": [
     {
      "name": "Kitchens"
@@ -175,29 +175,19 @@
    "say": "Front porch"
   },
   {
-   "file": "room",
-   "alt": "A living room open to the kitchen, with wood floors and a Christmas tree",
-   "say": "Open living room"
-  },
-  {
-   "file": "sink",
-   "alt": "A black counter with metal tile behind the sink",
-   "say": "Kitchen sink"
-  },
-  {
    "file": "kitchen",
    "alt": "A gray granite counter and stone tile in a white kitchen",
    "say": "Counter and tile"
   },
   {
-   "file": "boards",
-   "alt": "Dark deck boards inside a white railing",
-   "say": "Deck boards"
-  },
-  {
    "file": "shower",
    "alt": "White shower tile with a built-in shelf",
    "say": "Shower shelf"
+  },
+  {
+   "file": "boards",
+   "alt": "Dark deck boards inside a white railing",
+   "say": "Deck boards"
   }
  ],
  "about": {
@@ -252,11 +242,12 @@
       "line": "What are we building?"
      }
     ]
-   ]
+   ],
+   "photo": "steps"
   },
   {
    "id": "quote",
-   "nav": "Estimate",
+   "nav": 0,
    "head": [
     "Tell us",
     "about the job"
@@ -267,7 +258,8 @@
      "quote",
      {}
     ]
-   ]
+   ],
+   "photo": "deck"
   },
   {
    "id": "about",
@@ -287,10 +279,14 @@
       "line": "What are we building?"
      }
     ]
-   ]
+   ],
+   "photo": "porch"
   }
  ],
  "notes": {
   "src": "The photos came from your own pages online, just to show you how it could look."
- }
+ },
+ "area": [
+  "Saugus and nearby towns"
+ ]
 }

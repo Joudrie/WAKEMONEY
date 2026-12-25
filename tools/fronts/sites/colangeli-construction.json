@@ -42,14 +42,14 @@
     "photos",
     {
      "head": [
-      "Houses, condos",
-      "and a car dealer"
+      "From kitchens",
+      "to a steel plant"
      ],
      "only": [
       "kitchen",
       "dining",
-      "condos",
-      "nissan"
+      "nissan",
+      "plant"
      ]
     }
    ],
@@ -58,7 +58,9 @@
     {
      "head": [
       "How we work"
-     ]
+     ],
+     "index": 0,
+     "max": 10
     }
    ],
    [
@@ -123,15 +125,22 @@
  },
  "list": [
   {
-   "name": "What we take on",
-   "photo": "nissan",
+   "name": "Places to live",
    "items": [
     {
-     "name": "New homes and remodeling"
+     "name": "New homes"
     },
     {
      "name": "Condos and apartments"
     },
+    {
+     "name": "Historic buildings"
+    }
+   ]
+  },
+  {
+   "name": "Places to work",
+   "items": [
     {
      "name": "Offices and medical offices"
     },
@@ -140,15 +149,11 @@
     },
     {
      "name": "Industrial buildings"
-    },
-    {
-     "name": "Historic buildings"
     }
    ]
   },
   {
    "name": "How we can run it",
-   "photo": "library",
    "items": [
     {
      "name": "General contracting"
@@ -210,11 +215,6 @@
    "say": "Colonial Nissan, Medford"
   },
   {
-   "file": "condos",
-   "alt": "A brick condo building with balconies and arches on the roof",
-   "say": "Seville Place condos"
-  },
-  {
    "file": "plant",
    "alt": "A long steel plant from the air",
    "say": "A steel plant"
@@ -225,7 +225,7 @@
    "Enrico A. Colangeli Sr. started in construction in the Army Corps of Engineers. He was a carpenter’s apprentice, then a foreman, a supervisor and a project manager, and then he opened his own company.",
    "Today it has project managers, supervisors and its own carpenters. We work with owners and architects to finish on time and on budget."
   ],
-  "photo": "dining"
+  "photo": "library"
  },
  "quote": {
   "label": "Write my message",
@@ -276,7 +276,7 @@
   },
   {
    "id": "quote",
-   "nav": "Start",
+   "nav": 0,
    "head": [
     "Tell us",
     "about the job"

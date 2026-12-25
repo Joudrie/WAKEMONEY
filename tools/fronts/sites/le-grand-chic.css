@@ -1,0 +1,2 @@
+/* six short lines: two columns under the centered title */
+@media (min-width: 900px) { .p-list ul { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 64px; font-size: 1.3em; } }

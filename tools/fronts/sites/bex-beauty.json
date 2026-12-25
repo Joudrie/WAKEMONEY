@@ -1,0 +1,426 @@
+{
+ "kind": "salon",
+ "style": "clean",
+ "type": "spa",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "BEX beauty studio",
+ "what": "Waxing, lashes and brows",
+ "at": "21 Cummings Park",
+ "spot": "Suite 258",
+ "town": "Woburn",
+ "zip": "01801",
+ "phone": "(603) 986-0210",
+ "hours": {
+  "mon": [
+   "11:30-15:30"
+  ],
+  "tue": [],
+  "wed": [],
+  "thu": [
+   "14:00-18:30"
+  ],
+  "fri": [],
+  "sat": [],
+  "sun": []
+ },
+ "social": {
+  "instagram": "https://www.instagram.com/bexbeautystudio"
+ },
+ "colors": {
+  "main": "#2a211b",
+  "second": "#e8c98e"
+ },
+ "piece": {
+  "use": "eyes",
+  "hint": "Look around",
+  "opt": {
+   "kind": "soft",
+   "lid": "#dba884"
+  }
+ },
+ "home": {
+  "say": "Speed waxing, lash lifts and brows in Cummings Park in Woburn.",
+  "photo": "lash",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "only": [
+      "Brows & lashes",
+      "Face & neck"
+     ],
+     "max": 12
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Lashes and brows"
+     ],
+     "only": [
+      "closed",
+      "lift",
+      "brow"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "About BEX"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come see me"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Ready for smooth?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "prices",
+  "photos",
+  "first-wax",
+  "refer-a-friend",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "book": {
+   "label": "Book a time",
+   "short": "Book"
+  },
+  "first-wax": {
+   "label": "First wax?",
+   "icon": "circle-help",
+   "soon": "How long to let it grow, what happens and how long it takes."
+  },
+  "refer-a-friend": {
+   "label": "Refer a friend",
+   "icon": "heart-handshake",
+   "soon": "They send your link to a friend, and you see who sent who."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "Brows & lashes",
+   "items": [
+    {
+     "name": "Lash lift and tint",
+     "note": "40 minutes",
+     "price": "$110"
+    },
+    {
+     "name": "Brow shape and tint",
+     "note": "30 minutes",
+     "price": "$60"
+    },
+    {
+     "name": "Lash lift",
+     "note": "30 minutes",
+     "price": "$88"
+    },
+    {
+     "name": "Lash tint",
+     "price": "$38"
+    },
+    {
+     "name": "Brow shape",
+     "note": "Wax or just tweezers",
+     "price": "$27"
+    },
+    {
+     "name": "Brow lamination",
+     "note": "30 minutes",
+     "price": "$85"
+    },
+    {
+     "name": "Brow lamination, shape and tint",
+     "note": "30 minutes",
+     "price": "$110"
+    },
+    {
+     "name": "Brow tint",
+     "price": "$38"
+    }
+   ]
+  },
+  {
+   "name": "Face & neck",
+   "items": [
+    {
+     "name": "Brows and upper lip",
+     "price": "$40"
+    },
+    {
+     "name": "Full face",
+     "price": "$70"
+    },
+    {
+     "name": "Upper lip",
+     "price": "$17"
+    },
+    {
+     "name": "Chin",
+     "price": "$17"
+    },
+    {
+     "name": "Cheeks",
+     "price": "$17"
+    },
+    {
+     "name": "Sideburns",
+     "price": "$17"
+    },
+    {
+     "name": "Nose",
+     "price": "$17"
+    },
+    {
+     "name": "Ears",
+     "price": "$17"
+    },
+    {
+     "name": "Neck",
+     "note": "Front or back",
+     "price": "$17"
+    }
+   ]
+  },
+  {
+   "name": "Arms & legs",
+   "items": [
+    {
+     "name": "Underarms",
+     "price": "$30"
+    },
+    {
+     "name": "Half arms",
+     "price": "$48"
+    },
+    {
+     "name": "Full arms",
+     "price": "$60"
+    },
+    {
+     "name": "Lower legs",
+     "price": "$54"
+    },
+    {
+     "name": "Upper legs",
+     "price": "$57"
+    },
+    {
+     "name": "Full legs",
+     "note": "30 minutes",
+     "price": "$89"
+    },
+    {
+     "name": "Inner thighs",
+     "price": "$30"
+    },
+    {
+     "name": "Back of the thighs",
+     "price": "$30"
+    }
+   ]
+  },
+  {
+   "name": "Body",
+   "items": [
+    {
+     "name": "Shoulders",
+     "price": "$34"
+    },
+    {
+     "name": "Half back",
+     "price": "$40"
+    },
+    {
+     "name": "Lower back",
+     "price": "$38"
+    },
+    {
+     "name": "Full back",
+     "price": "$78"
+    },
+    {
+     "name": "Chest",
+     "price": "$45"
+    },
+    {
+     "name": "Stomach",
+     "price": "$40"
+    }
+   ]
+  },
+  {
+   "name": "Bikini & Brazilian",
+   "items": [
+    {
+     "name": "Bikini line",
+     "price": "$50"
+    },
+    {
+     "name": "Full bikini",
+     "note": "The front only",
+     "price": "$60"
+    },
+    {
+     "name": "Brazilian",
+     "note": "Butt strip included",
+     "price": "$70"
+    },
+    {
+     "name": "Brazilian and brows",
+     "price": "$94"
+    },
+    {
+     "name": "Brazilian and full butt",
+     "note": "20 minutes",
+     "price": "$100"
+    },
+    {
+     "name": "Butt strip",
+     "price": "$21"
+    },
+    {
+     "name": "Full butt",
+     "price": "$35"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Most waxes take 15 minutes. Prices from the booking page, December 2026",
+ "photos": [
+  {
+   "file": "lash",
+   "alt": "Lifted, tinted lashes up close",
+   "focus": "50% 45%"
+  },
+  {
+   "file": "closed",
+   "alt": "A dark, shaped brow over a closed eye"
+  },
+  {
+   "file": "lift",
+   "alt": "Curled lashes under a natural brow"
+  },
+  {
+   "file": "brow",
+   "alt": "A shaped, tinted brow up close"
+  }
+ ],
+ "book": {
+  "url": "https://bexbeautystudio.glossgenius.com/services"
+ },
+ "about": {
+  "text": [
+   "BEX is a waxing, lash and brow studio in Suite 258 at 21 Cummings Park in Woburn.",
+   "Most waxes take about 15 minutes. Running behind? You have 10 minutes before it counts as a no-show."
+  ]
+ },
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "What it costs"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Ready for smooth?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Lashes",
+    "and brows"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Ready for smooth?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "About BEX"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come see me"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Lashes: A lift, a tint, or both.",
+   "Brows: Wax, or just tweezers.",
+   "Fast: Most waxes take 15 minutes."
+  ],
+  "src": "The photos and the prices came from your own booking page, just to show you how it could look."
+ },
+ "state": "MA"
+}

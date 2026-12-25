@@ -1,0 +1,421 @@
+{
+ "kind": "salon",
+ "style": "classic",
+ "type": "spa",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Nina Celeste Beauty",
+ "what": "Facials, lashes and brows",
+ "at": "302 Lincoln Ave",
+ "town": "Saugus",
+ "zip": "01906",
+ "phone": "(617) 671-8507",
+ "text": "(617) 671-8507",
+ "hours": {
+  "mon": [
+   "13:00-19:30"
+  ],
+  "tue": [
+   "13:00-19:30"
+  ],
+  "wed": [],
+  "thu": [],
+  "fri": [
+   "10:00-14:00"
+  ],
+  "sat": [],
+  "sun": []
+ },
+ "social": {
+  "instagram": "https://www.instagram.com/ninacelestebeauty",
+  "facebook": "https://www.facebook.com/people/Nina-Celeste-Beauty/100082871947828/"
+ },
+ "colors": {
+  "main": "#f9e6df",
+  "second": "#b57a4a"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 0
+ },
+ "piece": {
+  "use": "bloom",
+  "hint": "Tap the rose",
+  "opt": {
+   "base": "#b8404f",
+   "petal": [
+    "#c23a55",
+    "#ee8f8f"
+   ]
+  }
+ },
+ "home": {
+  "say": "Facials, lash lifts and brows on Lincoln Avenue in Saugus. Spray tans in Stoneham or at your house.",
+  "photo": "gift",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "only": [
+      "Facials",
+      "Lashes",
+      "Brows & waxing"
+     ],
+     "max": 12
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Lashes, brows and merch"
+     ],
+     "only": [
+      "lash",
+      "brow",
+      "merch"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "About Nina"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come see me"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Ready to glow?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "text",
+ "do": [
+  "prices",
+  "spray-tans",
+  "gift-cards",
+  "merch",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "book": {
+   "label": "Book a time",
+   "short": "Book"
+  },
+  "text": {
+   "label": "Text me"
+  },
+  "spray-tans": {
+   "label": "Text for a tan",
+   "icon": "sun",
+   "url": "sms:+16176718507?&body=Hi%20Nina.%20Can%20I%20get%20a%20spray%20tan%3F"
+  },
+  "gift-cards": {
+   "label": "Gift cards",
+   "icon": "gift",
+   "soon": "People buy one here and send it to a friend."
+  },
+  "merch": {
+   "label": "Merch",
+   "icon": "shopping-bag",
+   "soon": "Your sweatshirts and tees, by size and color."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "Facials",
+   "items": [
+    {
+     "name": "Custom facial",
+     "note": "Made for your skin, 45 minutes",
+     "price": "$115"
+    },
+    {
+     "name": "Dermaplaning quickie",
+     "note": "Dermaplaning, a jelly mask and a scalp massage, 45 minutes",
+     "price": "$120"
+    },
+    {
+     "name": "Deep pore facial",
+     "note": "60 minutes",
+     "price": "$120"
+    },
+    {
+     "name": "Ultrasonic facial",
+     "note": "60 minutes",
+     "price": "$130"
+    },
+    {
+     "name": "Teen facial",
+     "note": "45 minutes",
+     "price": "$75"
+    },
+    {
+     "name": "Acne facial, beginner",
+     "note": "60 minutes",
+     "price": "$120"
+    },
+    {
+     "name": "Back facial",
+     "note": "Scrub, mask and massage, 30 minutes",
+     "price": "$100"
+    }
+   ]
+  },
+  {
+   "name": "Lashes",
+   "items": [
+    {
+     "name": "Lash lift with tint",
+     "note": "With a conditioning treatment, 45 minutes",
+     "price": "$125"
+    },
+    {
+     "name": "Lash lift, no tint",
+     "note": "With a conditioning treatment, 45 minutes",
+     "price": "$100"
+    },
+    {
+     "name": "Korean lash lift",
+     "note": "With a conditioning treatment, 60 minutes",
+     "price": "$130"
+    },
+    {
+     "name": "Lash tint only",
+     "note": "30 minutes",
+     "price": "$30"
+    },
+    {
+     "name": "Lash lift touch-up",
+     "note": "Tint and conditioning, 4 weeks after your lift",
+     "price": "$42"
+    }
+   ]
+  },
+  {
+   "name": "Brows & waxing",
+   "items": [
+    {
+     "name": "Brow wax and tint",
+     "note": "30 minutes",
+     "price": "$42"
+    },
+    {
+     "name": "Brow wax",
+     "price": "$20"
+    },
+    {
+     "name": "Brow tint",
+     "price": "$30"
+    },
+    {
+     "name": "Lip wax",
+     "price": "$10"
+    },
+    {
+     "name": "Chin wax",
+     "price": "$10"
+    },
+    {
+     "name": "Nose wax",
+     "price": "$20"
+    },
+    {
+     "name": "Underarm wax",
+     "price": "$25"
+    }
+   ]
+  },
+  {
+   "name": "Spray tans",
+   "items": [
+    {
+     "name": "Spray tan",
+     "note": "15 minutes",
+     "price": "$55"
+    },
+    {
+     "name": "Rapid spray tan",
+     "note": "15 minutes",
+     "price": "$65"
+    },
+    {
+     "name": "Bronzer-free spray tan",
+     "note": "A natural look, made for brides",
+     "price": "$70"
+    },
+    {
+     "name": "Heat-resistant spray tan",
+     "note": "For the gym or a vacation",
+     "price": "$70"
+    },
+    {
+     "name": "Top half only",
+     "note": "Face, arms, chest and back",
+     "price": "$30"
+    },
+    {
+     "name": "Mobile spray tan",
+     "note": "At your house, tent and all",
+     "price": "From $85"
+    }
+   ],
+   "note": "Call or text for tans. The studio is in Stoneham, and you get the address when you book"
+  },
+  {
+   "name": "Microneedling",
+   "items": [
+    {
+     "name": "First session",
+     "note": "45 minutes",
+     "price": "$250"
+    },
+    {
+     "name": "Second session",
+     "note": "45 minutes",
+     "price": "$220"
+    },
+    {
+     "name": "Third session and after",
+     "note": "45 minutes",
+     "price": "$200"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices from the booking page, December 2026",
+ "photos": [
+  {
+   "file": "lash",
+   "alt": "Lifted lashes and a tidy brow, up close"
+  },
+  {
+   "file": "brow",
+   "alt": "A waxed and tinted brow over a closed eye"
+  },
+  {
+   "file": "gift",
+   "alt": "A Nina Celeste Beauty gift card in front of pink roses",
+   "focus": "50% 60%"
+  },
+  {
+   "file": "merch",
+   "alt": "Folded sweatshirts with the NCB logo and the words let’s glow girls"
+  }
+ ],
+ "ok": {
+  "45": "minutes, on the booking page"
+ },
+ "book": {
+  "url": "https://ninacelestebeauty.glossgenius.com/services"
+ },
+ "about": {
+  "text": [
+   "Nina works by herself, so it’s the same person every time. Facials, lash lifts, brows and waxing are at 302 Lincoln Ave in Saugus.",
+   "Spray tans are in Stoneham, or at your house. She brings the tent. Call or text her for a tan."
+  ],
+  "photo": "eye"
+ },
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "What it costs"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Ready to glow?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Lashes, brows",
+    "and merch"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Ready to glow?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "About Nina"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come see me"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Lash lift: Your own lashes, curled up.",
+   "Facials: Seven kinds, one Nina.",
+   "Spray tans: In Stoneham, or at your house."
+  ],
+  "src": "The logo, the photos and the prices came from your own pages online, just to show you how it could look."
+ },
+ "state": "MA"
+}

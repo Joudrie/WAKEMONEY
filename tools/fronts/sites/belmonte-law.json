@@ -4,7 +4,7 @@
  "wants": { "book": 1, "moving": 1 },
  "name": "Peter A. Belmonte",
  "full": "Peter A. Belmonte, Attorney at Law",
- "what": "Attorney at law",
+ "what": "Divorce, wills and real estate",
  "town": "Melrose",
  "state": "MA",
  "phone": "(781) 662-5755",
@@ -18,7 +18,7 @@
   "opt": { "look": { "quiet": 1, "body": "#7d1f2a", "dark": "#1c1218", "trim": "#d8b98a", "gild": "#ecd3a8", "red": "#7d1f2a", "type": "#17173f", "ribbon": "#7d1f2a", "plate": "PETER A. BELMONTE", "back": "MELROSE", "seal": "PB", "env": ["#f7efdf", "#eadcc0", "#17173f", "#8d8fb5"], "wax": ["#7d1f2a", "#d9808a", "#ffd9dc"], "letter": ["A will, and", "a proxy."], "tag": "Home", "wall": "two homes one family ", "docs": [[["Let’s sit", "~down."], ["Both sides,", "~one table."]], [["A will, and", "~a proxy."]], [["Welcome", "~home."]], [["Two homes,", "~one family."]]], "fast": ["wills", "deeds", "divorce", "mediation"] } }
  },
  "home": {
-  "say": "Divorce, wills and real estate in Melrose. I’d rather settle a divorce at the table than in court.",
+  "say": "I’d rather settle a divorce at the table than in court. Call and tell me what’s going on.",
   "parts": [
    "do",
    ["list", { "head": ["What I handle"] }],
@@ -52,7 +52,7 @@
  "about": {
   "text": [
    "I’ve handled hundreds of contested divorces and seen the pain they cause, most of it needless. So I believe in mediation and collaborative law: both sides sit down and work toward something fair.",
-   "I studied at Harvard College and Boston University Law School, and I’ve been in private practice for more than forty years. These days it’s mostly real estate, estate planning and family law."
+   "I studied at Harvard College and Boston University Law School, and I’ve been in private practice for forty years, with more and more of it in real estate, estate planning and domestic relations."
   ]
  },
  "book": { "what": ["A first meeting", "A phone call"] },

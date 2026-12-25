@@ -134,6 +134,10 @@
    "label": "Reviews",
    "icon": "star",
    "soon": "What building managers say, on your own page."
+  },
+  "call": {
+   "label": "Call (781) 245-3838",
+   "short": "(781) 245-3838"
   }
  },
  "list": [
@@ -232,7 +236,8 @@
     [
      "note",
      {
-      "line": "Too hot, too cold? Call"
+      "line": "Too hot, too cold? Call",
+      "act": "call"
      }
     ]
    ]
@@ -287,7 +292,8 @@
     [
      "note",
      {
-      "line": "Too hot, too cold? Call"
+      "line": "Too hot, too cold? Call",
+      "act": "call"
      }
     ]
    ]

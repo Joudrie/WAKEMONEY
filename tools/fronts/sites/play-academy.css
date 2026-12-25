@@ -1,0 +1,9 @@
+/* their own two hearts, whole, on yellow, with a little hop */
+.win .glass{background:#ffe21f}.win .glass>img{object-fit:contain!important;padding:14px;background:none}
+@media(prefers-reduced-motion:no-preference){.win .glass>img{animation:hop 1.1s ease-in-out infinite}}
+@keyframes hop{0%,100%{transform:none}50%{transform:translateY(-3%) rotate(-1.5deg)}}
+/* the rooms side by side on a computer */
+@media(min-width:900px){.p-list .items{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 40px}}
+/* on a computer the words sit next to their headline, so no half is empty */
+@media(min-width:900px){.home .p-about:not(:has(figure)){display:grid;grid-template-columns:2fr 3fr;gap:48px;align-items:center}.home .p-about:not(:has(figure))>*{margin:0;max-width:none}.p-about:not(:has(figure)) .who,.p-about:not(:has(figure)) .words{width:100%;max-width:none}}
+@media(min-width:900px){.p-list .groups,.p-list .group{width:100%;max-width:none;grid-template-columns:1fr;columns:auto}}

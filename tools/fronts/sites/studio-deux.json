@@ -1,0 +1,347 @@
+{
+ "kind": "salon",
+ "style": "photo",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Studio Deux",
+ "at": "117 Main St, Suite 25",
+ "town": "Stoneham",
+ "zip": "02180",
+ "phone": "(617) 777-2314",
+ "hoursNote": "By appointment",
+ "colors": {
+  "main": "#19191b",
+  "second": "#e7b9a6"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 1
+ },
+ "piece": {
+  "use": "mirror",
+  "hint": "Turn it"
+ },
+ "home": {
+  "say": "Two sisters doing balayage, extensions and wedding hair on Main Street in Stoneham.",
+  "photo": "updo",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "only": [
+      "Weddings & events",
+      "Balayage & foils"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Two sisters"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come see us"
+     ],
+     "photo": "steam"
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Ready for a change?"
+    }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": [
+  "weddings",
+  "photos",
+  "prices",
+  "extensions",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "book": {
+   "label": "Book online",
+   "short": "Book"
+  },
+  "weddings": {
+   "label": "Wedding hair",
+   "icon": "heart",
+   "soon": "They send the date, the place and how many people need hair."
+  },
+  "extensions": {
+   "label": "Extensions",
+   "icon": "sparkles",
+   "soon": "They send a photo of their hair and the length they want."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  }
+ },
+ "list": [
+  {
+   "name": "Weddings & events",
+   "items": [
+    {
+     "name": "Bridal or event updo",
+     "note": "1 hour 30 minutes",
+     "price": "$150"
+    },
+    {
+     "name": "Bridal trial",
+     "note": "A first meeting to talk and style, 2 hours",
+     "price": "From $200"
+    },
+    {
+     "name": "Prom updo",
+     "note": "Come with clean, dry hair",
+     "price": "$125"
+    }
+   ],
+   "photo": "curls"
+  },
+  {
+   "name": "Balayage & foils",
+   "items": [
+    {
+     "name": "Full balayage",
+     "note": "With a cut and blow-dry, 4 hours 30 minutes",
+     "price": "$300"
+    },
+    {
+     "name": "Partial balayage",
+     "note": "3 hours",
+     "price": "$225"
+    },
+    {
+     "name": "Full foil",
+     "note": "Foils only, no root color",
+     "price": "$250"
+    },
+    {
+     "name": "Roots and full foil",
+     "note": "3 hours 30 minutes",
+     "price": "$275"
+    },
+    {
+     "name": "Roots and partial foil",
+     "note": "2 hours 30 minutes",
+     "price": "$185"
+    }
+   ],
+   "photo": "gold"
+  },
+  {
+   "name": "Cut & color",
+   "items": [
+    {
+     "name": "Haircut and blow-dry",
+     "note": "With a wash",
+     "price": "$80"
+    },
+    {
+     "name": "Shampoo and blowout",
+     "note": "1 hour",
+     "price": "$55"
+    },
+    {
+     "name": "One color, roots only",
+     "price": "$150"
+    },
+    {
+     "name": "One color, roots to ends",
+     "price": "$175"
+    },
+    {
+     "name": "Toner, with another service",
+     "price": "$25"
+    },
+    {
+     "name": "Consultation",
+     "note": "30 minutes",
+     "price": "Free"
+    }
+   ]
+  },
+  {
+   "name": "Extensions",
+   "items": [
+    {
+     "name": "First time, full head",
+     "note": "Hand-tied and sewn in, with a wash and blow-dry. The hair isn’t included",
+     "price": "$350"
+    },
+    {
+     "name": "One row",
+     "note": "Sewn in",
+     "price": "$125"
+    },
+    {
+     "name": "Move-up at 4 to 5 weeks",
+     "note": "With a wash and blow-dry",
+     "price": "$100"
+    },
+    {
+     "name": "Move-up at 6 to 8 weeks",
+     "note": "With a wash and blow-dry",
+     "price": "$150"
+    },
+    {
+     "name": "Take out and put back in",
+     "note": "With a wash and blow-dry",
+     "price": "$350"
+    }
+   ]
+  },
+  {
+   "name": "Steam",
+   "items": [
+    {
+     "name": "Steam treatment and blow-dry",
+     "note": "A deep mask, then steam for hair and scalp",
+     "price": "$85"
+    },
+    {
+     "name": "Steam, with another service",
+     "price": "$50"
+    }
+   ]
+  }
+ ],
+ "listAsOf": "Prices from the Booksy page, December 2026",
+ "photos": [
+  {
+   "file": "updo",
+   "alt": "A blonde French twist at the salon, with the DeuX sign glowing on the wall",
+   "focus": "78% 40%"
+  },
+  {
+   "file": "curls",
+   "alt": "Long dark curls with a sparkling comb, for a wedding"
+  },
+  {
+   "file": "layers",
+   "alt": "Long layers with soft highlights"
+  },
+  {
+   "file": "gold",
+   "alt": "Golden brown waves"
+  },
+  {
+   "file": "steam",
+   "alt": "Hair in the wash basin under a cloud of steam",
+   "focus": "50% 40%"
+  },
+  {
+   "file": "waves",
+   "alt": "Loose, shiny dark waves"
+  }
+ ],
+ "ok": {
+  "30": "minutes, on the Booksy page"
+ },
+ "book": {
+  "url": "https://booksy.com/en-us/780319_studio-deux_hair-salon_22298_stoneham"
+ },
+ "about": {
+  "text": [
+   "Deux is French for two. Ashley and Brittany are sisters, and Studio Deux is theirs.",
+   "They do hair for weddings, and color, cuts and extensions the rest of the week. You’ll find them in Suite 25 at 117 Main St."
+  ],
+  "photo": "waves"
+ },
+ "pages": [
+  {
+   "id": "prices",
+   "nav": "Prices",
+   "head": [
+    "What it costs"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Ready for a change?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Our work"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Ready for a change?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Two sisters"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come see us"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Two sisters: Ashley and Brittany. That’s the Deux.",
+   "Wedding hair: A trial first, then the big day.",
+   "Steam: A deep mask, then steam for hair and scalp."
+  ],
+  "src": "The photos, the logo and the prices came from your own Booksy page, just to show you how it could look."
+ },
+ "state": "MA"
+}

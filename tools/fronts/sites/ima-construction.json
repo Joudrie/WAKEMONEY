@@ -47,7 +47,6 @@
      ],
      "only": [
       "crane",
-      "church",
       "crew"
      ]
     }
@@ -187,7 +186,7 @@
    "IMA started in 1995. When you call, the owner is the one who calls you back, and the owner is there on every job.",
    "We’re GAF certified and work on homes, condos, churches and offices, all over Massachusetts."
   ],
-  "photo": "crew"
+  "photo": "church"
  },
  "quote": {
   "label": "Write my message",
@@ -240,7 +239,7 @@
   },
   {
    "id": "quote",
-   "nav": "Estimate",
+   "nav": 0,
    "head": [
     "Tell us",
     "about the roof"

@@ -51,7 +51,7 @@
    [
     "note",
     {
-     "line": "Something to hem? Call"
+     "line": "Something to alter? Call"
     }
    ]
   ]
@@ -73,7 +73,7 @@
   },
   "services": {
    "label": "What we do",
-   "short": "Alterations"
+   "short": "What we do"
   },
   "book-a-fitting": {
    "label": "Book a fitting",
@@ -156,7 +156,7 @@
     [
      "note",
      {
-      "line": "Something to hem? Call"
+      "line": "Something to alter? Call"
      }
     ]
    ]
@@ -186,7 +186,7 @@
     [
      "note",
      {
-      "line": "Something to hem? Call"
+      "line": "Something to alter? Call"
      }
     ]
    ]
@@ -199,5 +199,9 @@
    "Just right: Pick it up."
   ],
   "src": "The logo and the quote come from your own web page."
- }
+ },
+ "dock": [
+  "services",
+  "about"
+ ]
 }

@@ -2,3 +2,5 @@
 @media (max-width: 899px) { .hero .h-pic { height: auto; min-height: 210px; flex-shrink: 0; } }
 /* the still picture of the thermostat sits where the live one comes (the style stretched it like a photo) */
 .home .hero .h-pic .piece .still:not(.logo) { width: calc(var(--iw) * var(--px)); height: auto; background: none; border-radius: 0; }
+/* the call button on the first screen, in their blue */
+.home .h-now .ring.ring { flex: 1; background: var(--main); color: #fff; font-size: 1.2rem; }

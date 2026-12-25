@@ -1,0 +1,268 @@
+{
+ "kind": "dance",
+ "style": "bold",
+ "wants": {
+  "book": 0,
+  "sign-up": 1,
+  "gallery": 0,
+  "moving": 1
+ },
+ "name": "Just Dancin’",
+ "what": "Dance studio",
+ "at": "25 G Olympia Ave",
+ "town": "Woburn",
+ "zip": "01801",
+ "phone": "(781) 640-7320",
+ "social": {
+  "facebook": "https://www.facebook.com/people/Just-Dancin/100054333644469/"
+ },
+ "colors": {
+  "main": "#ee4b9f",
+  "second": "#16161a"
+ },
+ "logo": {
+  "file": "logo",
+  "plate": 0
+ },
+ "motif": "plain",
+ "piece": {
+  "use": "disco",
+  "hint": "Spin it"
+ },
+ "home": {
+  "say": "Ballet, tap, jazz, hip hop and Irish step in Woburn, for ages 3 and up.",
+  "photo": "dancer",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "The classes"
+     ],
+     "index": 0,
+     "max": 6
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Since 2004"
+     ]
+    }
+   ],
+   [
+    "faq",
+    {
+     "head": [
+      "Your first class"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Find us"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Let’s get dancin’"
+    }
+   ]
+  ]
+ },
+ "first": "sign-up",
+ "second": "call",
+ "dock": [
+  "services",
+  "directions",
+  "call"
+ ],
+ "do": [
+  "class-schedule",
+  "services",
+  "recital-tickets",
+  "studio-calendar",
+  "reviews",
+  "directions"
+ ],
+ "actions": {
+  "sign-up": {
+   "label": "Sign up",
+   "icon": "calendar-days",
+   "soon": "They pick a class and leave a name and a number. You call them back."
+  },
+  "class-schedule": {
+   "label": "Class schedule",
+   "icon": "calendar-days",
+   "soon": "This year’s classes by day, age and style."
+  },
+  "recital-tickets": {
+   "label": "Recital tickets",
+   "icon": "ticket",
+   "soon": "Seats for the spring show, bought on a phone."
+  },
+  "studio-calendar": {
+   "label": "Days off",
+   "icon": "calendar-x",
+   "soon": "School breaks, and snow days the minute you decide."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  },
+  "services": {
+   "label": "Classes"
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    {
+     "name": "Pre-school ballet",
+     "note": "Ages 3 and 4. 30 minutes"
+    },
+    {
+     "name": "Ballet and tap",
+     "note": "Kindergarten to 2nd grade. An hour, half of each"
+    },
+    {
+     "name": "Tap",
+     "note": "3rd grade and up. 30 minutes"
+    },
+    {
+     "name": "Jazz",
+     "note": "3rd grade and up. An hour"
+    },
+    {
+     "name": "Lyrical and hip hop",
+     "note": "6th grade and up. An hour. Goes with at least one other class"
+    },
+    {
+     "name": "Irish step",
+     "note": "2nd to 5th grade. Soft shoe, 30 minutes. Goes with at least one other class"
+    },
+    {
+     "name": "Hard shoe Irish step",
+     "note": "6th grade and up. 30 minutes. Goes with at least one other class"
+    },
+    {
+     "name": "Pointe",
+     "note": "Ages 11 and up. An hour"
+    },
+    {
+     "name": "Modern",
+     "note": "9th grade and up. An hour. Goes with at least one other class"
+    }
+   ]
+  }
+ ],
+ "ok": {
+  "11": "the age for pointe, on their own website",
+  "9": "9th grade and up for modern, on their own website"
+ },
+ "photos": [
+  {
+   "file": "dancer",
+   "alt": "The leaping dancer from the Just Dancin’ logo",
+   "hide": 1
+  }
+ ],
+ "about": {
+  "text": [
+   "Leeann Dukas started Just Dancin’ in 2004. She has taught dance for more than 30 years, and she’s a member of the Dance Teachers Club of Boston.",
+   "Classes run from September to May. In the spring there’s a recital on a big stage, in costume, for family and friends."
+  ]
+ },
+ "faq": [
+  [
+   "How old do they have to be?",
+   "Three by September, and potty-trained."
+  ],
+  [
+   "What do they wear?",
+   "For ballet, any color leotard with tights and a skirt. For tap and jazz, black jazz pants or spandex shorts. Hair goes in a ponytail, braid or bun."
+  ],
+  [
+   "What does it cost?",
+   "Call us for the rates. New students pay a $25 registration fee."
+  ],
+  [
+   "Is there a recital?",
+   "Yes, every spring."
+  ]
+ ],
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Classes",
+   "head": [
+    "The classes"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Let’s get dancin’"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Since 2004"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": [
+    "Find us"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ],
+    [
+     "faq",
+     {
+      "head": [
+       "Your first class"
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Start at three: Pre-school ballet, 30 minutes.",
+   "Nine classes: From tap to hard shoe Irish step.",
+   "The big show: In costume, every spring."
+  ],
+  "src": "The dancer is redrawn from your logo. The classes came from your own website."
+ },
+ "state": "MA"
+}

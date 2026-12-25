@@ -1,0 +1,296 @@
+{
+ "kind": "salon",
+ "style": "warm",
+ "wants": {
+  "book": 0,
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Maurizio Salon & Day Spa",
+ "what": "Hair salon",
+ "at": "515 Lowell St",
+ "town": "Peabody",
+ "zip": "01960",
+ "phone": "(978) 535-9988",
+ "social": {
+  "facebook": "https://www.facebook.com/people/Maurizio-Salon-and-Day-Spa/100057856771505/"
+ },
+ "colors": {
+  "main": "#0f4a5c",
+  "second": "#e9b36a"
+ },
+ "piece": {
+  "use": "crown",
+  "hint": "New hair"
+ },
+ "home": {
+  "say": "Cuts, foils, updos and nails on Lowell Street in Peabody, just off Route 1.",
+  "photo": "bun",
+  "parts": [
+   "do",
+   [
+    "list",
+    {
+     "head": [
+      "What we do"
+     ],
+     "index": 0,
+     "max": 0
+    }
+   ],
+   [
+    "photos",
+    {
+     "head": [
+      "Our work"
+     ],
+     "only": [
+      "updo",
+      "cut",
+      "bob"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "About the salon"
+     ]
+    }
+   ],
+   [
+    "hours",
+    {
+     "head": [
+      "Come see us"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Ready for a change?"
+    }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "quote",
+ "do": [
+  "updos",
+  "photos",
+  "prices-soon",
+  "gift-cards",
+  "reviews",
+  "directions"
+ ],
+ "dock": [
+  "quote",
+  "services",
+  "directions"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Ask for a time",
+   "short": "Ask",
+   "icon": "calendar-days"
+  },
+  "updos": {
+   "label": "Updos",
+   "icon": "heart",
+   "soon": "They send the date and a photo of the updo they want."
+  },
+  "photos": {
+   "label": "Our work"
+  },
+  "prices-soon": {
+   "label": "Prices",
+   "icon": "tag",
+   "soon": "Your prices, all in one place, easy to change."
+  },
+  "gift-cards": {
+   "label": "Gift cards",
+   "icon": "gift",
+   "soon": "People buy one here and send it to a friend."
+  },
+  "reviews": {
+   "label": "Reviews",
+   "icon": "star",
+   "soon": "Your best reviews, on your own page."
+  },
+  "services": {
+   "label": "Services"
+  }
+ },
+ "list": [
+  {
+   "name": "Hair",
+   "items": [
+    {
+     "name": "Haircuts and trims",
+     "note": "For women and men"
+    },
+    {
+     "name": "Foils"
+    },
+    {
+     "name": "Updos"
+    }
+   ]
+  },
+  {
+   "name": "Nails",
+   "items": [
+    {
+     "name": "Nail treatments"
+    }
+   ]
+  },
+  {
+   "name": "To take home",
+   "items": [
+    {
+     "name": "Styling products"
+    },
+    {
+     "name": "ghd flat irons"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "bun",
+   "alt": "A pinned blonde updo from behind, done at the salon",
+   "focus": "50% 32%"
+  },
+  {
+   "file": "updo",
+   "alt": "A rolled blonde updo up close"
+  },
+  {
+   "file": "cut",
+   "alt": "A short layered cut from behind"
+  },
+  {
+   "file": "bob",
+   "alt": "Long layers over a short cut"
+  }
+ ],
+ "quote": {
+  "what": [
+   "Haircut",
+   "Foils",
+   "Updo",
+   "Nails"
+  ],
+  "whatAsk": "What would you like?",
+  "ask": [
+   {
+    "ask": "What day suits you?"
+   }
+  ],
+  "label": "Write my message",
+  "how": "It writes the words. Then call and read them to us."
+ },
+ "about": {
+  "text": [
+   "Maurizio Salon & Day Spa is at 515 Lowell St in Peabody, in the plaza just off Route 1.",
+   "Come in for a trim, foils or an updo, and get your nails done while you’re here. It’s for women and men."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we do"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Ready for a change?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Our work"
+   ],
+   "parts": [
+    [
+     "photos",
+     {
+      "head": []
+     }
+    ],
+    [
+     "note",
+     {
+      "line": "Ready for a change?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": "Ask for a time",
+   "head": [
+    "Ask for",
+    "a time"
+   ],
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "About the salon"
+   ],
+   "parts": [
+    [
+     "about",
+     {
+      "head": []
+     }
+    ]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": [
+    "Come see us"
+   ],
+   "parts": [
+    [
+     "hours",
+     {}
+    ]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Updos: Rolled, pinned and ready to go out.",
+   "Cuts and foils: For women and men.",
+   "Nails: While you’re here."
+  ],
+  "src": "The photos came from your own Facebook page, just to show you how it could look."
+ },
+ "state": "MA"
+}

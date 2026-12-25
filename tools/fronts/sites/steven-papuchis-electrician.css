@@ -1,2 +1,12 @@
 .slab b { white-space: nowrap; }
 @media (max-width: 340px) { .slab.go span { font-size: 1.15rem; } .slab b { font-size: .95rem; } }
+/* contact page on a computer: town on the left, the number big on the right */
+@media (min-width: 900px) { .p-find .visit { display: block; } .p-find .v-find { display: flex; justify-content: space-between; align-items: center; } .p-find .v-area { font-size: 1.5rem; } .p-find .v-tel .tel { font-size: 4rem; } }
+/* the before and after photos are tall and small: on a computer they stand beside the headline */
+@media (min-width: 900px) {
+  .part.p-beforeafter { display: grid; grid-template-columns: minmax(0, 1fr) 600px; gap: 64px; align-items: center; padding-block: 64px; }
+  .p-beforeafter > header { width: auto !important; margin: 0; }
+  .p-beforeafter .bas { margin: 0; }
+  .p-beforeafter .bas.n1 .ba-box { aspect-ratio: var(--r); }
+  .p-beforeafter .ba figcaption { padding-inline: 0; }
+}

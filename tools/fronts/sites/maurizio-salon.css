@@ -1,0 +1,2 @@
+/* on a computer the words sit next to their headline, so no half is empty */
+@media(min-width:900px){.home .p-about:not(:has(figure)){display:grid;grid-template-columns:2fr 3fr;gap:48px;align-items:center}.home .p-about:not(:has(figure))>*{margin:0;max-width:none}.p-about:not(:has(figure)) .who,.p-about:not(:has(figure)) .words{width:100%;max-width:none}}
