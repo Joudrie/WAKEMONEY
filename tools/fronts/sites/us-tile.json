@@ -1,0 +1,300 @@
+{
+ "kind": "builder",
+ "style": "photo",
+ "what": "Tile floors, kitchens and baths",
+ "wants": {
+  "quote": 1,
+  "moving": 0
+ },
+ "name": "U.S. Tile",
+ "full": "U.S. Tile Company",
+ "town": "Lynn",
+ "state": "MA",
+ "area": [
+  "Lynn"
+ ],
+ "phone": "(781) 727-2002",
+ "social": {
+  "facebook": "https://www.facebook.com/us-tile-company-956400901090645/"
+ },
+ "colors": {
+  "main": "#2f4a40",
+  "second": "#e08a4e"
+ },
+ "home": {
+  "say": "Tile floors, backsplashes and showers in Lynn since 1994. Estimates are free.",
+  "photo": "marble",
+  "parts": [
+   "do",
+   [
+    "photos",
+    {
+     "head": [
+      "Floors, walls",
+      "and showers"
+     ],
+     "only": [
+      "slate",
+      "terracotta",
+      "glass",
+      "pebbles",
+      "mosaic",
+      "flowers"
+     ]
+    }
+   ],
+   [
+    "list",
+    {
+     "head": [
+      "What we tile"
+     ]
+    }
+   ],
+   [
+    "about",
+    {
+     "head": [
+      "Tile since 1994"
+     ]
+    }
+   ],
+   [
+    "note",
+    {
+     "line": "Got a room in mind?"
+    }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": [
+  "photos",
+  "services",
+  "send-a-photo",
+  "tile-ideas",
+  "grout-color",
+  "book-a-visit"
+ ],
+ "actions": {
+  "quote": {
+   "label": "Get a free estimate",
+   "short": "Free estimate"
+  },
+  "photos": {
+   "label": "See our work",
+   "short": "Our work"
+  },
+  "services": {
+   "label": "Tile services"
+  },
+  "send-a-photo": {
+   "label": "Send a room photo",
+   "icon": "camera",
+   "soon": "People will send a photo and the size of the room, and it goes straight to your phone."
+  },
+  "tile-ideas": {
+   "label": "Pick a pattern",
+   "icon": "palette",
+   "soon": "People will flip through patterns from your own jobs and save the ones they like."
+  },
+  "grout-color": {
+   "label": "Try grout colors",
+   "icon": "sparkles",
+   "soon": "People will see the same tile with light, gray and dark grout."
+  },
+  "book-a-visit": {
+   "label": "Pick a visit time",
+   "icon": "calendar-days",
+   "soon": "People will pick a time for you to come and measure."
+  }
+ },
+ "list": [
+  {
+   "name": "Floors",
+   "photo": "octagon",
+   "items": [
+    {
+     "name": "Kitchen and hall floors"
+    },
+    {
+     "name": "Bathroom floors"
+    },
+    {
+     "name": "Marble and slate"
+    },
+    {
+     "name": "Heating mats under tile"
+    }
+   ]
+  },
+  {
+   "name": "Kitchens",
+   "photo": "lit",
+   "items": [
+    {
+     "name": "Backsplashes"
+    },
+    {
+     "name": "Mosaic panels",
+     "note": "Over the stove"
+    },
+    {
+     "name": "Kitchen remodeling"
+    }
+   ]
+  },
+  {
+   "name": "Bathrooms",
+   "photo": "shower",
+   "items": [
+    {
+     "name": "Showers",
+     "note": "With benches and shelves in the wall"
+    },
+    {
+     "name": "Pebble shower floors"
+    },
+    {
+     "name": "Walls around the tub"
+    },
+    {
+     "name": "Bathroom remodeling"
+    }
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "marble",
+   "alt": "A polished black and white marble checkerboard floor",
+   "focus": "50% 60%"
+  },
+  {
+   "file": "slate",
+   "alt": "A green slate floor on the diagonal with small white squares and a border"
+  },
+  {
+   "file": "terracotta",
+   "alt": "A terracotta kitchen floor laid on the diagonal"
+  },
+  {
+   "file": "glass",
+   "alt": "A blue, green and brown glass backsplash with a mosaic panel behind a stove"
+  },
+  {
+   "file": "pebbles",
+   "alt": "A shower floor of small round pebbles with white wall tile"
+  },
+  {
+   "file": "mosaic",
+   "alt": "A mosaic panel framed in cream tile over a cooktop"
+  },
+  {
+   "file": "octagon",
+   "alt": "A marble floor of white octagons with small black squares"
+  },
+  {
+   "file": "shower",
+   "alt": "A tan tiled shower with a black granite bench and a pebble floor"
+  },
+  {
+   "file": "closeup",
+   "alt": "Long glass tiles in blue, green and brown, close up"
+  },
+  {
+   "file": "lit",
+   "alt": "A cream backsplash with a thin mosaic line, lit from under the cabinets"
+  },
+  {
+   "file": "heat",
+   "alt": "Red heating mats on a floor, half covered with tile"
+  },
+  {
+   "file": "flowers",
+   "alt": "A stone backsplash with a line of small green and blue diamonds"
+  }
+ ],
+ "about": {
+  "text": [
+   "“Every job is done with a great deal of care and patience to make it look absolutely flawless.”",
+   "“Our customers deserve the best.”"
+  ],
+  "photo": "closeup"
+ },
+ "pages": [
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": [
+    "Our work"
+   ],
+   "parts": [
+    [
+     "photos",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got a room in mind?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": [
+    "What we tile"
+   ],
+   "parts": [
+    [
+     "list",
+     {}
+    ],
+    [
+     "note",
+     {
+      "line": "Got a room in mind?"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "quote",
+   "nav": 0,
+   "head": [
+    "Get a free estimate"
+   ],
+   "say": "A few words about the room is plenty.",
+   "parts": [
+    [
+     "quote",
+     {}
+    ]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": [
+    "Tile since 1994"
+   ],
+   "parts": [
+    [
+     "about",
+     {}
+    ]
+   ]
+  }
+ ],
+ "quote": {
+  "ask": [
+   "What town are you in?",
+   "About how big is the room?",
+   "Floor, kitchen or bathroom?"
+  ]
+ }
+}

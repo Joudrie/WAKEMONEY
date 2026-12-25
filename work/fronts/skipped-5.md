@@ -25,3 +25,18 @@ Checked Dec 24, 2026. Facebook asks for a login, so a logo or photo that is only
 | Auto Image Detailing | Melrose | No picture we could open | |
 | Peabody Redemption Center | Peabody | Its painted sign is only in customers' photos | Needs a photo of the sign |
 | A Pet's Choice | Woburn | Chat 3 checked: no sign of life since October 2025 | |
+| Wholesale Printing | Woburn | Its old website doesn't open from here, no logo or photo elsewhere | Open wholesaleprintinginc.com in a normal browser |
+| Color Plus by Idania | Peabody | Open (review from September 2026), but no logo or photo we could open | Needs their GlossGenius link |
+| Elite Nails and Spa | Woburn | No logo or photo of its own, nothing dated | |
+| Just Nails | Woburn | No logo or photo of its own, nothing dated | |
+| Arvanites Law Group | Peabody | No logo or photo of its own. Newest review from about January 2026 | |
+| Law Offices of Christopher R. Deagazio | Woburn | Its website asks for a robot check, no logo or photo elsewhere | |
+| Pro Trades Academy | Woburn | No logo or photo. Its website only says it's under construction, in Portuguese | |
+| Jendriel Auto Body | Peabody | Open (review from December 10, 2026, 5.0 from 69), but no logo or sign, and the only photos show faces and may be the East Boston shop | Best one to bring back: needs a photo of the sign |
+| PK Motor Cars | Peabody | Open, but no logo or photo of its own | |
+| Law Offices of Susan Dematteo | Reading | No logo or photo, nothing dated | |
+| Kimball & Kimball | Lynnfield | No logo. Newest dated item is from 2012 | |
+| Birenbaum & Goldberg | Malden | Only a directory's stock photos | |
+| Driscoll Freeman and Associates | Lynn | No logo or photo, nothing dated | |
+| Levenson Goldberg & Co | Woburn | Has a working website (dated look, 2026 at the bottom). No logo, every picture is stock | |
+| A.J. Black | Woburn | No picture we could open, nothing dated | |
