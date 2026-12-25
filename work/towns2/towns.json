@@ -47,6 +47,13 @@
   "code": "Bil"
  },
  {
+  "n": "Waltham",
+  "busy": "main st|moody st|lexington st|waverley oaks rd|south st|trapelo rd|crescent st|hope ave|river st|beaver st",
+  "park": "totten pond rd|totten pond road|winter st|2nd ave|second ave|3rd ave|third ave|4th ave|fourth ave|5th ave|fifth ave|wyman st|bear hill rd|tracer ln|hickory dr|jones rd|prospect hill rd|university ave|waltham woods|citypoint|sylvan rd|gore rd",
+  "dir": "waltham",
+  "code": "Wal"
+ },
+ {
   "n": "Lexington",
   "busy": "massachusetts ave|bedford st|waltham st|marrett rd|lowell st|muzzey st|militia dr|meriam st|woburn st",
   "park": "hartwell ave|hartwell avenue|hayden ave|hayden avenue|spring st|forbes rd|maguire rd|hartwell pl|westview st|ledgemont ctr|wood st|cranberry hl|patriots park|shire way|patriot way",
