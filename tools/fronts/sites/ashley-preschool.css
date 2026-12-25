@@ -6,4 +6,4 @@
 /* the one empty photo spot is on the home page only */
 [data-part=title] .h-pic.extra{display:none}
 /* short phones: the words stay clear of the hours card */
-@media(max-width:899px){.hero .h-pic img{object-position:50% 78%!important}}
+@media(max-width:899px){.hero .h-pic img{object-position:50% 64%!important}}
