@@ -125,7 +125,7 @@ Looks: `christmas` `newyear` `valentines` `spring` `july4` `summer` `fall` `hall
 - `quiet` 1 = only the line, the trim and a hint of color (lawyers, dentists, clinics, accountants by themselves), 0 = everything.
 - Look at it any day: `?look=christmas`, `?look=none`.
 
-Many sites at once, from WAKEMONEY (only `season` changes, never uploads, 100 sites take about 3 minutes):
+Many sites at once, from WAKEMONEY (only `season` changes, never uploads, 100 sites in 3 minutes):
 ```
 node tools/maker/season.mjs christmas --from 2026-12-01 --until 2026-12-27 ~/sites/*
 node tools/maker/season.mjs --year ~/sites/*              spring, summer, Halloween (or fall), Christmas
