@@ -156,4 +156,5 @@ export default {
   'bare-by-tal': { mine: 1, mhead: ['What', 'Tal does'], menu: [['Brazilian'], ['Vajacial', 'A facial for the bikini line'], ['First visit', 'What to expect'], ['Anything else', 'Ask Tal']] },
   'expertease-studio': { mine: 1, mhead: ['What', 'we do'], menu: [['Hair color', 'Vanilla chai, bronde'], ['Color correction'], ['Blowouts'], ['Extensions'], ['Bridal hair and makeup', 'Moms too'], ['Makeup'], ['Brows and strip lashes'], ['Waxing']] },
   'ginas-paradise-esthetics': { mine: 1, mhead: ['What', 'Gina does'], menu: [['Brow shaping'], ['Brow tinting'], ['Bikini wax'], ['Full Brazilian wax']] },
+  'doucet-remodeling': { src: 'The list of services came from your Houzz page, just to show you how it could look.', mhead: ['What', 'we do'], menu: [['Kitchens'], ['Bathrooms'], ['Additions'], ['Attics & basements'], ['Bedroom suites'], ['Whole house'], ['3D drawings', 'See the room before it’s built'], ['Universal design', 'Rooms that are easy for everybody to use']] },
 };

@@ -11,5 +11,5 @@ Checked December 24, 2026.
 | Laura DeVelis Realtor | Woburn | Wob-4060 | No page of the agent’s own came up in search. |
 
 ## Next best leads we looked at
-None had proof from 2026 that they’re open, so no page yet. Best first:
-Doucet Remodeling (Sto-628), Precision Transmission (Wob-547, may have a website), A Better Companion (Mel-464), Bellrock Construction (Sau-843), Casella Snow Plows (Sau-926), A Pet’s Choice (Wob-1571), George’s Auto Body (Wob-1800), Boston Mechanical (Wob-1442).
+None had proof from 2026 that they’re open, so no page yet (Doucet Remodeling has one now, made to try out the skill). Best first:
+Precision Transmission (Wob-547, may have a website), A Better Companion (Mel-464), Bellrock Construction (Sau-843), Casella Snow Plows (Sau-926), A Pet’s Choice (Wob-1571), George’s Auto Body (Wob-1800), Boston Mechanical (Wob-1442).
