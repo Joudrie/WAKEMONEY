@@ -1,0 +1,97 @@
+{
+ "kind": "shop",
+ "type": "office",
+ "style": "photo",
+ "wants": { "book": 1, "gallery": 1, "moving": 1 },
+ "name": "CSS Architects",
+ "full": "CSS Architects Inc.",
+ "what": "Architects",
+ "at": "107 Audubon Rd",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Building 2, Suite 300",
+ "phone": "(781) 245-8400",
+ "hours": {
+  "mon": ["9:00-17:00"],
+  "tue": ["9:00-17:00"],
+  "wed": ["9:00-17:00"],
+  "thu": ["9:00-17:00"],
+  "fri": ["9:00-17:00"],
+  "sat": [],
+  "sun": []
+ },
+ "colors": { "main": "#10254f", "second": "#ffc928" },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": { "use": "blocks", "hint": "Spin them" },
+ "home": {
+  "say": "Architecture, planning and interior design from Wakefield, since 1980.",
+  "photo": "dpw",
+  "head": ["From town halls", "to family homes"],
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"], "max": 0 }],
+   ["about", { "head": ["Since 1980"] }],
+   ["hours", { "head": ["The office"], "photo": "dps" }],
+   ["note", { "line": "Got a project?" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["photos", "towns-housing", "building-a-home", "feasibility-study", "meet-the-team", "directions"],
+ "actions": {
+  "book": { "label": "Start a project", "short": "Start", "icon": "pencil-ruler", "soon": "People will say what they want to build and where. It comes to your inbox." },
+  "call": { "label": "Call", "short": "Call" },
+  "photos": { "label": "Our projects" },
+  "towns-housing": { "label": "Towns & housing", "icon": "landmark", "soon": "Your certifications and past public projects will be here, ready for their bid file." },
+  "building-a-home": { "label": "Building a home?", "icon": "house", "soon": "People will send the lot, the rooms and a rough budget." },
+  "feasibility-study": { "label": "Feasibility study", "icon": "search-check", "soon": "People will ask if the site and the budget can work before anyone draws." },
+  "meet-the-team": { "label": "Meet the team", "icon": "users", "soon": "A photo and a few words about each person will go here." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Town buildings", "note": "Public works, public safety" },
+    { "name": "Historic preservation", "note": "Faneuil Hall in Boston, courthouses in Newburyport and Lowell" },
+    { "name": "Housing", "note": "Capen Court in Somerville, Crane River in Danvers" },
+    { "name": "Homes" },
+    { "name": "Renovation", "note": "Commercial, schools, National Guard" },
+    { "name": "Feasibility studies" },
+    { "name": "Planning" },
+    { "name": "Interior design" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "dpw", "alt": "The North Andover Public Works building, red panels and glass under a wide roof", "say": "Public Works, North Andover", "focus": "18% 50%" },
+  { "file": "hall", "alt": "Faneuil Hall in Boston, brick with a white bell tower", "say": "Faneuil Hall, Boston" },
+  { "file": "tower", "alt": "The bell tower of Faneuil Hall", "say": "Faneuil Hall, Boston" },
+  { "file": "court", "alt": "A brick courthouse in Newburyport with a round window in the gable", "say": "Superior Court, Newburyport", "focus": "23% 0%" },
+  { "file": "capen", "alt": "Capen Court, brick and white bay windows under a mansard roof", "say": "Capen Court, Somerville" },
+  { "file": "home", "alt": "A large brick home with a slate roof and an arched dormer", "say": "A private home" },
+  { "file": "river", "alt": "Clapboard townhouses with small porches and brick steps", "say": "Crane River, Danvers" },
+  { "file": "dps", "alt": "The Newburyport DPS entrance, blue siding with white lettering", "say": "Public Services, Newburyport" }
+ ],
+ "about": {
+  "text": [
+   "We design public works buildings, housing, offices and homes. Some are brand new, and some are a lot older than we are. We’re certified as a Women’s Business Enterprise.",
+   "Not sure the site or the budget will work? We do feasibility studies, so you find out before anyone starts drawing."
+  ],
+  "photo": "river"
+ },
+ "pages": [
+  { "id": "photos", "nav": "Projects", "head": ["Our work"], "parts": [["photos", {}], ["note", { "line": "Got a project?" }]] },
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Got a project?" }]], "photo": "capen" },
+  { "id": "about", "nav": "About", "head": ["Since 1980"], "parts": [["about", {}]], "photo": "hall" },
+  { "id": "contact", "nav": "Contact", "head": ["The office"], "parts": [["hours", { "photo": "dps" }]], "photo": "dpw" }
+ ],
+ "notes": {
+  "beats": [
+   "From scratch: Town garages, housing, offices and homes, drawn from the ground up.",
+   "Good as new: Renovation for towns, schools, housing and the National Guard.",
+   "Still ticking: Historic preservation, so the old ones outlast us all."
+  ],
+  "src": "The logo is redrawn from your own, and the project pictures and services came from your website, just to show you how it could look."
+ }
+}

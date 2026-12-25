@@ -1,0 +1,140 @@
+{
+ "kind": "daycare",
+ "style": "warm",
+ "wants": {
+  "plan-a-visit": 1,
+  "moving": 1
+ },
+ "name": "Puddle Duck Day Care",
+ "what": "Preschool and day care",
+ "at": "21 X Olympia Ave",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "phone": "(781) 932-8226",
+ "hours": {
+  "mon": ["7:30-17:30"],
+  "tue": ["7:30-17:30"],
+  "wed": ["7:30-17:30"],
+  "thu": ["7:30-17:30"],
+  "fri": ["7:30-17:30"],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#9b0b63",
+  "second": "#8ceed9"
+ },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "duck",
+  "hint": "Splash"
+ },
+ "home": {
+  "say": "Infants through kindergarten, since 1989. Now enrolling.",
+  "photo": "yard",
+  "parts": [
+   "do",
+   ["list", { "head": ["A room for", "every age"], "index": 0, "max": 0 }],
+   ["photos", { "head": ["The rooms and the yard"] }],
+   ["about", { "head": ["How it started"] }],
+   ["faq", { "head": ["What parents ask"] }],
+   ["hours", { "head": ["Find us"] }],
+   ["note", { "line": "Come see the rooms" }]
+  ]
+ },
+ "first": "plan-a-visit",
+ "second": "call",
+ "do": ["any-spots", "tuition", "closed-today", "meet-the-teachers", "what-parents-say", "directions"],
+ "actions": {
+  "plan-a-visit": { "label": "Plan a visit", "icon": "calendar-days", "soon": "They pick a day to come see the rooms. You get a message." },
+  "any-spots": { "label": "Any spots?", "icon": "baby", "soon": "They send the birthday, the start date and which days. You see it all before you call back." },
+  "tuition": { "label": "Tuition", "icon": "tag", "soon": "Your rates by room, or a short form to ask for them. You choose." },
+  "closed-today": { "label": "Closed today?", "icon": "calendar-x", "soon": "Your holidays for the year, and snow days the minute you decide." },
+  "meet-the-teachers": { "label": "Meet the teachers", "icon": "users", "soon": "A photo and a few words about each person." },
+  "what-parents-say": { "label": "What parents say", "icon": "heart", "soon": "The kind words families already wrote you, easy to find." },
+  "services": { "label": "Ages" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Infants", "note": "6 weeks to 15 months. 2 teachers, up to 7 babies." },
+    { "name": "Toddlers", "note": "15 months to 2½ years. 2 teachers, up to 9 children." },
+    { "name": "Preschool", "note": "2½ to 3½ years. 2 teachers, up to 9 children." },
+    { "name": "Pre-K", "note": "3½ to 4½ years. 1 teacher, up to 10 children." },
+    { "name": "Kindergarten", "note": "4½ to 6 years. 1 teacher, up to 14 children." }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "yard", "alt": "The Puddle Duck playground in the sun: a tunnel, slides, a playhouse and a blue ride-on dog" },
+  { "file": "ladybug", "alt": "The dramatic play corner, with a giant ladybug and a beach on the wall" },
+  { "file": "pine", "alt": "The big pine tree in the yard, with a face on it" },
+  { "file": "table", "alt": "A classroom with a red table, a shelf of blocks and a painted beach" },
+  { "file": "orca", "alt": "A painted whale leaping out of blue paper water" }
+ ],
+ "about": {
+  "text": [
+   "Puddle Duck opened in 1989 because its founder wanted a good place for her own son. The owner today started here as an assistant teacher in 2008.",
+   "It’s licensed for 49 children, small enough for the teachers to get to know each one, and it follows the state’s preschool and kindergarten guidelines so they’re ready for public school."
+  ],
+  "photo": "duck"
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Rooms",
+   "head": ["A room for", "every age"],
+   "parts": [
+    ["list", {}],
+    ["note", { "line": "Come see the rooms" }]
+   ]
+  },
+  {
+   "id": "photos",
+   "nav": "Photos",
+   "head": ["The rooms and the yard"],
+   "parts": [
+    ["photos", { "head": [] }],
+    ["note", { "line": "Come see the rooms" }]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": ["How it started"],
+   "parts": [
+    ["about", { "head": [] }],
+    ["faq", { "head": ["What parents ask"] }]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": ["Find us"],
+   "parts": [
+    ["hours", {}]
+   ]
+  }
+ ],
+ "faq": [
+  ["Is lunch included?", "Yes, lunch and two snacks. The daily rate covers a ten hour day."],
+  ["What do they do all day?", "Art, cooking, music, math, science and stories, with a new theme every month."],
+  ["Do you teach sign language?", "Every day, from the infant room up. It helps the little ones who can’t say it yet."],
+  ["Is there music?", "Yes, with Ms. Dara. The older rooms end it with a parade around the building."]
+ ],
+ "notes": {
+  "beats": [
+   "Hands that talk: Sign language every day, from the infant room up. It helps the little ones who can’t say it yet.",
+   "Lunch is included: So are two snacks. The daily rate covers a ten hour day.",
+   "Here comes the parade: Music with Ms. Dara. The older rooms end it with a parade around the building."
+  ],
+  "src": "The duck, the photos and the list of classrooms came from your own website, just to show you how it could look."
+ },
+ "ok": {
+  "15": "months, the ages of the infant and toddler rooms, on their own website",
+  "14": "children in the kindergarten room, on their own website",
+  "years": "the ages of the rooms, on their own website"
+ }
+}

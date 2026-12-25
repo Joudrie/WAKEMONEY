@@ -1,0 +1,3 @@
+/* the bottle stays off the salon’s card and the name */
+[data-style=photo] .hero .piece.piece.piece.small{inset:auto 14px 14px auto}
+@media(max-width:899px){[data-style=photo] .hero .piece.piece.piece.small{--d:25vw;inset:auto 2vw 2vw auto}}

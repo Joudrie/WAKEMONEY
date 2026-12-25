@@ -2,7 +2,7 @@
 import { THREE, M, shiny, chrome, lit, mesh, group, paint, ss, hump, mix, clamp, pop, seeded, still, blob } from './kit.js';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 export default (S, D) => {
-  S.size = 1.56; S.sway = .2; S.idle = 0; S.tilt = .34; S.tall = .94; const sun = lit(S, { env: .64, sun: 1.9, from: [2.5, 5, 5] }); const r = seeded(87), TAU = Math.PI * 2, G = group(), O = new THREE.Object3D(), C = new THREE.Color(), C2 = new THREE.Color(), V = (...a) => new THREE.Vector3(...a), go = still ? 0 : 1; S.R.add(G);
+  S.size = 1.56; S.sway = .2; S.idle = 0; S.tilt = .34; S.tall = 1.02; const sun = lit(S, { env: .64, sun: 1.9, from: [2.5, 5, 5] }); const r = seeded(87), TAU = Math.PI * 2, G = group(), O = new THREE.Object3D(), C = new THREE.Color(), C2 = new THREE.Color(), V = (...a) => new THREE.Vector3(...a), go = still ? 0 : 1; S.R.add(G);
   const W = 2.3, PIT = .72, L = 1.32, RY = .78, white = M('#ffffff', { roughness: .6 }), cs = Math.cos(PIT), sn = Math.sin(PIT), dz = L * cs, dy = L * sn, EY = RY - dy;
   // the house under it
   const wall = M(D.wall || '#fff3df', { roughness: .85 }), wz = dz - .2, by = -1.1; G.add(mesh(new THREE.BoxGeometry(W - .3, EY - by + .14, wz * 2), wall, 0, (EY + by) / 2 + .07, 0)); { const s = new THREE.Shape(); s.moveTo(-wz, 0); s.lineTo(wz, 0); s.lineTo(0, wz * Math.tan(PIT)); s.closePath(); for (const x of [-1, 1]) { const o = mesh(new THREE.ExtrudeGeometry(s, { depth: .03, bevelEnabled: false }), wall, x * (W / 2 - .15) - .015, EY + .14, 0); o.rotation.y = Math.PI / 2; G.add(o); } }

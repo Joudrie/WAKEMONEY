@@ -1,0 +1,82 @@
+{
+ "kind": "shop",
+ "type": "flowers",
+ "style": "warm",
+ "wants": { "book": 1, "quote": 1, "moving": 1 },
+ "name": "Boston Planter",
+ "what": "Planters and event rentals",
+ "at": "910 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 716-3735",
+ "colors": { "main": "#07502a", "second": "#ffe58f" },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": { "use": "arch", "hint": "Spin it" },
+ "home": {
+  "say": "Planters, wedding arches and tables to rent for your event, from Main Street in Wakefield.",
+  "photo": "row",
+  "parts": [
+   "do",
+   ["list", { "head": ["What’s for rent"], "max": 0 }],
+   ["photos", { "head": ["More we do"], "only": ["office", "nature", "seeking"] }],
+   ["about", { "head": ["Made in Wakefield"] }],
+   ["hours", { "head": ["Find us"] }],
+   ["note", { "line": "Got a date in mind?" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["quote", "photos", "patio-furniture", "delivery-setup", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Check a date", "short": "Dates", "soon": "People will pick their date and see what’s free." },
+  "quote": { "label": "Get a quote", "icon": "file-pen" },
+  "photos": { "label": "Photos" },
+  "services": { "label": "Rentals" },
+  "patio-furniture": { "label": "Patio furniture", "icon": "armchair", "soon": "The tables and benches you make will go here." },
+  "delivery-setup": { "label": "Delivery & setup", "icon": "truck", "soon": "It will say how it gets there, who sets it up and when it’s picked up." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews will go here, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Planters", "note": "Two for the door, or enough to fill the room", "guess": 1 },
+    { "name": "Wedding arches", "guess": 1 },
+    { "name": "Flower pedestals", "guess": 1 },
+    { "name": "Wine barrels", "guess": 1 },
+    { "name": "Tables & benches", "guess": 1 },
+    { "name": "Portable bar", "guess": 1 }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "row", "alt": "Black wooden planters full of flowers along a patio" },
+  { "file": "made", "alt": "Flyer: Made in Wakefield, MA. Garden and patio furniture" },
+  { "file": "seeking", "alt": "Flyer: Desperately seeking planters?" },
+  { "file": "office", "alt": "Flyer: Office gardens. Bring it in" },
+  { "file": "nature", "alt": "Flyer: Therapeutic horticulture. Nature made accessible" }
+ ],
+ "about": {
+  "text": [
+   "Getting married, or throwing a party? Rent two planters for the door, an arch for the ceremony, or tables, benches and a portable bar for the guests.",
+   "We make garden and patio furniture right here in Wakefield, too."
+  ],
+  "photo": "made"
+ },
+ "pages": [
+  { "id": "services", "nav": "Rentals", "head": ["What’s for rent"], "parts": [["list", {}], ["note", { "line": "Got a date in mind?" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["Planters and more"], "parts": [["photos", {}], ["note", { "line": "Got a date in mind?" }]] },
+  { "id": "quote", "nav": "Quote", "head": ["What’s the occasion?"], "parts": [["quote", {}]] },
+  { "id": "about", "nav": "About", "head": ["Made in Wakefield"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Find us"], "parts": [["hours", {}]] }
+ ],
+ "notes": {
+  "beats": [
+   "Planters: Rent two for the door, or enough to fill the room.",
+   "Wedding arches: Flower pedestals and wine barrels too.",
+   "Tables and a bar: Tables, benches and a portable bar."
+  ],
+  "src": "The logo and pictures are your own, just to show you how it could look."
+ }
+}

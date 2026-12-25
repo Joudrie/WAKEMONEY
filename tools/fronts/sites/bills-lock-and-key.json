@@ -1,0 +1,99 @@
+{
+ "kind": "plumber",
+ "type": "locksmith",
+ "style": "classic",
+ "wants": {
+  "call": 1,
+  "moving": 1
+ },
+ "name": "Bill’s Lock & Key",
+ "at": "383R Lowell St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Suite 3, around back",
+ "phone": "(781) 246-0544",
+ "hours": {
+  "mon": ["9:00-17:00"],
+  "tue": ["9:00-17:00"],
+  "wed": ["9:00-17:00"],
+  "thu": ["9:00-17:00"],
+  "fri": ["9:00-17:00"]
+ },
+ "hoursNote": "Any other time: emergency calls.",
+ "colors": {
+  "main": "#1a2766",
+  "second": "#ffd834"
+ },
+ "piece": {
+  "use": "padlock",
+  "hint": "Snap it shut"
+ },
+ "home": {
+  "say": "Locksmiths for homes and businesses, on Lowell Street in Wakefield since 1967.",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What we do"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About the shop"], "max": 1 }
+   ],
+   [
+    "hours",
+    { "head": ["Find the shop"] }
+   ],
+   [
+    "note",
+    { "line": "Need a lock or a key?" }
+   ]
+  ]
+ },
+ "first": "call",
+ "second": "directions",
+ "do": ["send-a-photo", "copy-a-key", "just-moved-in", "shops-offices", "high-security", "directions"],
+ "actions": {
+  "call": { "label": "Locked out? Call", "short": "Call" },
+  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the lock, so you bring the right parts." },
+  "copy-a-key": { "label": "Copy a key", "icon": "key-round", "soon": "They ask if you have the blank before they drive over." },
+  "just-moved-in": { "label": "Just moved in?", "icon": "house", "soon": "How re-keying works, so the old keys stop working." },
+  "shops-offices": { "label": "Shops & offices", "icon": "building-2", "soon": "Lots of doors, lots of keys. A page just for businesses." },
+  "high-security": { "label": "High security", "icon": "shield-check", "soon": "What a Medeco lock does, and why it’s hard to copy." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Locked out? We open it", "note": "Home or business" },
+    { "name": "Keys cut" },
+    { "name": "New locks" },
+    { "name": "Lock repairs", "note": "Sticky deadbolts too" },
+    { "name": "Re-keying", "note": "Old keys stop working" },
+    { "name": "Medeco locks", "note": "High security" },
+    { "name": "Locks for shops & offices", "note": "Up to whole office buildings" },
+    { "name": "Emergency calls", "note": "Outside regular hours" }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Bill’s Lock & Key has been cutting keys and fixing locks in Wakefield since 1967, for houses, shops and whole office buildings.",
+   "The shop is at 383R Lowell St, Suite 3. Park in back and look for the blue awning."
+  ]
+ },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", {"line": "Need a lock or a key?"}]] },
+  { "id": "about", "nav": "About", "head": ["About the shop"], "parts": [["about", {}], ["note", {"line": "Need a lock or a key?"}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the shop"], "parts": [["hours", {}]] }
+ ],
+ "notes": {
+  "beats": [
+   "Locked out?: House, shop or office, call us and we’ll get you back in.",
+   "New keys: A spare for the neighbor and one for the kids, cut at the shop.",
+   "High security: Medeco locks, for the doors you really worry about."
+  ],
+  "src": "The list of jobs came from your own website and listings, just to show you how it could look."
+ }
+}

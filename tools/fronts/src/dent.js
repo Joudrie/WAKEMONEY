@@ -2,7 +2,7 @@
 import { THREE, M, shiny, chrome, lit, mesh, group, paint, ss, hump, mix, clamp, pop, seeded, still, blob } from './kit.js';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 export default (S, D) => {
-  S.size = 1.3; S.sway = .42; S.idle = 0; S.tilt = .02; S.tall = 1.0; lit(S, { env: .7, sun: 1.6, from: [2, 4, 5] }); const r = seeded(19), G = group(), TAU = Math.PI * 2, W = 1.14, H = .66, NX = 96, NY = 60; S.R.add(G);
+  S.size = 1.52; S.sway = .42; S.idle = 0; S.tilt = .02; S.tall = 1.0; lit(S, { env: .7, sun: 1.6, from: [2, 4, 5] }); const r = seeded(19), G = group(), TAU = Math.PI * 2, W = 1.14, H = .66, NX = 96, NY = 60; S.R.add(G);
   // light bars to look at in the paint
   const es = new THREE.Scene(); es.background = new THREE.Color('#0b1018'); const bar = (c, i, w, h, x, y, z) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(c).multiplyScalar(i), side: THREE.DoubleSide })); m.position.set(x, y, z); m.lookAt(0, 0, 0); es.add(m); }; for (let i = 0; i < 6; i++) bar(i % 2 ? '#dff0ff' : '#ffffff', 5, 16, .5, 0, -2.4 + i * 1.5, 7); bar('#8fd0ff', 3, 5, 9, -8, 1, 1); bar('#ffd9a0', 3, 5, 9, 8, 1, 1); bar('#ffffff', 4, 12, 6, 0, 9, 0); const pm = new THREE.PMREMGenerator(S.r), env = pm.fromScene(es, .008).texture;
   const uR = { value: 0 }, uC = { value: -2 }, P = new THREE.MeshPhysicalMaterial({ color: D.paint || '#14368c', roughness: .3, metalness: .35, clearcoat: 1, clearcoatRoughness: .02, envMap: env, envMapIntensity: 1.25, side: THREE.DoubleSide });

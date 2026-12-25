@@ -1,0 +1,73 @@
+{
+ "kind": "salon",
+ "type": "lashes",
+ "style": "clean",
+ "wants": {
+  "book": 1,
+  "gallery": 0,
+  "moving": 1
+ },
+ "name": "All Things Beauty",
+ "at": "919 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 277-1329",
+ "colors": {
+  "main": "#2b2420",
+  "second": "#e9d6b6"
+ },
+ "piece": {
+  "use": "eyes",
+  "hint": "Tap for a wink"
+ },
+ "home": {
+  "say": "Lashes, brows, facials and spray tans on Main Street in Wakefield.",
+  "photo": "board",
+  "parts": ["do", ["list", { "head": ["What we do"], "only": [""] }], "about", "hours", ["note", { "line": "Got a big day coming up?" }]]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["prices", "reviews", "our-work", "before-you-come", "gift-cards", "directions"],
+ "actions": {
+  "prices": { "label": "Services", "short": "Services" },
+  "book": { "label": "Book now", "short": "Book" },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "our-work": { "label": "Our work", "icon": "images", "soon": "Your best photos, big and easy to swipe." },
+  "before-you-come": { "label": "Before you come", "icon": "circle-help", "soon": "What to skip before a tan or new lashes." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Lash sets", "guess": 1 },
+    { "name": "Lash lifts & tints", "guess": 1 },
+    { "name": "Brow shaping & wax", "guess": 1 },
+    { "name": "Brow tints", "guess": 1 },
+    { "name": "Facials", "guess": 1 },
+    { "name": "Spray tans", "guess": 1 }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "board", "alt": "The All Things Beauty by Brooke sign: black letters and two lashes on white wood" }
+ ],
+ "book": {
+  "url": "https://www.vagaro.com/allthingsbeautybybrooke"
+ },
+ "about": {
+  "text": [
+   "All Things Beauty is at 919 Main St in Wakefield. Come in for one thing, or get your lashes, brows and tan done before a big day.",
+   "You can book online any time and pick the hour that works for you."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Longer lashes: A full set, or a lift and tint for the ones you have.",
+   "Better brows: Shaped, waxed and tinted to go with your face.",
+   "Skip the sun: Get a spray tan before the wedding, the prom or the beach."
+  ],
+  "src": "The logo came from your own pages online, just to show you how it could look."
+ }
+}

@@ -1,0 +1,4 @@
+/* visits are by appointment, so the sign on the door says that */
+.door .stick{display:none}.hang [data-when]{font-size:0}.hang [data-when]::after{content:"By appointment";font-size:.95rem}
+/* two photos: one under the other on a phone */
+@media(max-width:899px){.p-photos .shots{columns:1}.p-photos .shot{width:100%}}

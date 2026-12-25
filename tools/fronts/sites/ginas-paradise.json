@@ -1,0 +1,110 @@
+{
+ "kind": "salon",
+ "type": "spa",
+ "style": "warm",
+ "what": "Brows, lashes and waxing",
+ "wants": { "book": 1, "moving": 1, "gallery": 1 },
+ "name": "Gina’s Paradise",
+ "full": "Gina’s Paradise Esthetics",
+ "at": "36 Woburn St, Suite 4",
+ "town": "Reading",
+ "state": "MA",
+ "zip": "01867",
+ "spot": "Downstairs. You can park in the lot.",
+ "phone": "(508) 631-2920",
+ "text": "(508) 631-2920",
+ "social": { "instagram": "https://www.instagram.com/_paradiseesthetics" },
+ "hours": { "mon": [], "tue": ["17:00-21:00"], "wed": ["17:00-21:00"], "thu": ["17:00-21:00"], "fri": [], "sat": ["8:00-14:30"], "sun": [] },
+ "colors": { "main": "#b81f62", "second": "#fcd6e4" },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "bloom",
+  "hint": "Tap to bloom",
+  "what": "A tropical flower that opens up",
+  "opt": { "base": "#8e1250", "petal": ["#ff1464", "#ff6f9f"], "pollen": ["#ffe08a", "#ff9d2e"], "leaf": "#1f8a5b" }
+ },
+ "home": {
+  "say": "Brows, lashes, waxing and facials in Reading, with evening appointments.",
+  "parts": [
+   "do",
+   ["beforeafter", { "head": ["Before and after"] }],
+   ["list", { "head": ["What it costs"], "max": 8 }],
+   ["about", { "head": ["Want some quiet?"] }],
+   ["hours", { "head": ["Evenings and Saturdays"] }],
+   ["faq", { "head": ["Good to know"] }],
+   ["note", { "line": "One brow doesn’t fit all" }]
+  ]
+ },
+ "first": "book",
+ "second": "text",
+ "do": ["silent", "gift-cards", "membership", "students", "call", "directions"],
+ "actions": {
+  "book": { "label": "Book online", "short": "Book" },
+  "text": { "label": "Text Gina", "short": "Text" },
+  "silent": { "label": "Quiet visit", "icon": "heart", "soon": "One tap when they book, and Gina knows to keep it quiet." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "url": "https://ginaconnors.glossgenius.com/shop/gift-cards" },
+  "membership": { "label": "Wax membership", "icon": "id-card", "soon": "What you get for $50 a month, and how to start." },
+  "students": { "label": "Student discount", "icon": "tag", "soon": "Students get 20% off waxing with a student ID." }
+ },
+ "list": [
+  { "name": "Brows", "items": [
+   { "name": "Brow shaping", "price": "$25" },
+   { "name": "Brow shaping and tint", "price": "$42" },
+   { "name": "Brow tint", "price": "$20" },
+   { "name": "Brow and lip wax", "price": "$35" },
+   { "name": "Brow lamination", "price": "$75+" },
+   { "name": "Brow lamination and tint", "price": "$100" }
+  ] },
+  { "name": "Lashes", "items": [
+   { "name": "Lash lift", "price": "$80" },
+   { "name": "Lash lift and tint", "price": "$100" },
+   { "name": "Lash tint", "price": "$30" }
+  ] },
+  { "name": "Both together", "items": [
+   { "name": "Brow + Lash Paradise Combo", "note": "Lash lift and tint, brow lamination, wax and tint", "price": "$160+" },
+   { "name": "Brow + Lash Combo 2", "note": "Without the lamination", "price": "$130+" }
+  ] },
+  { "name": "Waxing", "items": [
+   { "name": "Upper lip wax", "price": "$12" },
+   { "name": "Chin wax", "price": "$12" },
+   { "name": "Full face wax", "price": "$50" },
+   { "name": "Underarm wax", "price": "$25" },
+   { "name": "Full arm wax", "price": "$45" },
+   { "name": "Half leg wax", "price": "$40" },
+   { "name": "Full leg wax", "price": "$75" },
+   { "name": "Full back wax", "price": "$60" },
+   { "name": "Basic bikini wax", "price": "$40" },
+   { "name": "Brazilian wax package", "note": "Three visits", "price": "$150" },
+   { "name": "Paradise Wax Membership", "note": "Every month", "price": "$50" }
+  ] },
+  { "name": "Facials", "items": [
+   { "name": "Deluxe facial", "note": "Dermaplaning, LED light and a mask, 60 minutes", "price": "$85" },
+   { "name": "Express dermaplaning", "note": "30 minutes", "price": "$55" }
+  ] }
+ ],
+ "listAsOf": "Prices from the booking page, December 2026",
+ "beforeAfter": [
+  { "before": "lashes-1", "after": "lashes-2", "say": "Lash lift" },
+  { "before": "brow-1", "after": "brow-2", "say": "Brow shaping" },
+  { "before": "arch-1", "after": "arch-2", "say": "Brow shaping" }
+ ],
+ "book": { "url": "https://ginaconnors.glossgenius.com/services" },
+ "about": {
+  "text": [
+   "Tired, anxious or just talked out? Ask for a silent appointment and have some quiet time. There’s no judgment here.",
+   "Gina has been a licensed esthetician since 2017, and does your brows, lashes, waxing and facials."
+  ]
+ },
+ "faq": [
+  ["Do I pay a deposit?", "Yes, $20 for anything that costs $50 or more."],
+  ["What if I have to cancel?", "Tell Gina 24 hours ahead."],
+  ["Do students pay less?", "Yes, 20% off waxing. Bring your student ID."]
+ ],
+ "ask": [
+  "Your booking page shows $30 for a full Brazilian, but three cost $150. Is that a typo?",
+  "Do you have a photo of your studio? Everything we found is close up.",
+  "Are the people in your before and after photos okay with being on a website?"
+ ],
+ "ok": { "2017": "the year of the license, Gina’s own words", "20": "20% off waxing with a student ID, on the booking page" },
+ "notes": { "src": "" }
+}

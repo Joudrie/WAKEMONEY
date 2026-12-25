@@ -1,12 +1,13 @@
 // A dashboard gauge. The needle climbs as you scroll, then it flips over to a green check.
 import { THREE, M, shiny, chrome, lathe, mesh, group, paint, arcText, ss, mix, still } from './kit.js';
-export default (S, { face, dial = ['', ''] }) => {
+// opt: top = the last number, steps = how many numbers after 0, zones = the three colors of the ring
+export default (S, { face, dial = ['', ''], top = 100, steps = 10, zones = ['#d3202c', '#ffc21a', '#1f9d55'] }) => {
   S.size = 1.4; S.sway = .38; S.tilt = .06; S.r.toneMapping = THREE.NoToneMapping; S.scene.environmentIntensity = .62; const l = new THREE.DirectionalLight('#fff', 1.35); l.position.set(-3, 4, 6); S.scene.add(l); const G = group(); S.R.add(G);
   G.add(mesh(lathe([[0, -.2], [1.2, -.2], [1.3, -.14], [1.32, 0], [1.3, .14]]), M('#15171c', { roughness: .4, side: THREE.DoubleSide }))); G.add(mesh(lathe([[1.17, .1], [1.2, .2], [1.27, .24], [1.34, .2], [1.37, .1], [1.36, -.06], [1.3, -.12]], 128), chrome()));
   const A0 = -Math.PI * .75, A1 = Math.PI * .75, tx = paint(1024, 1024, g => {
     g.fillStyle = '#fbfbf7'; g.fillRect(0, 0, 1024, 1024); g.translate(512, 512); g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.lineWidth = 34; [['#d3202c', A0, -1.1], ['#ffc21a', -1.1, .55], ['#1f9d55', .55, A1]].forEach(([c, a, b]) => { g.strokeStyle = c; g.beginPath(); g.arc(0, 0, 452, a - Math.PI / 2, b - Math.PI / 2); g.stroke(); });
-    for (let i = 0; i <= 50; i++) { const a = mix(A0, A1, i / 50), big = i % 5 == 0; g.save(); g.rotate(a); g.fillStyle = '#15171c'; g.fillRect(big ? -6 : -2.5, -428, big ? 12 : 5, big ? 62 : 34); if (big) { g.translate(0, -322); g.rotate(-a); g.font = `800 66px ${face}`; g.fillText(i / 5 * 10, 0, 4); } g.restore(); }
+    g.lineWidth = 34; [[zones[0], A0, -1.1], [zones[1], -1.1, .55], [zones[2], .55, A1]].forEach(([c, a, b]) => { g.strokeStyle = c; g.beginPath(); g.arc(0, 0, 452, a - Math.PI / 2, b - Math.PI / 2); g.stroke(); });
+    for (let i = 0; i <= steps * 5; i++) { const a = mix(A0, A1, i / steps / 5), big = i % 5 == 0; g.save(); g.rotate(a); g.fillStyle = '#15171c'; g.fillRect(big ? -6 : -2.5, -428, big ? 12 : 5, big ? 62 : 34); if (big) { g.translate(0, -322); g.rotate(-a); g.font = `800 66px ${face}`; g.fillText(i / 5 * top / steps, 0, 4); } g.restore(); }
     g.fillStyle = '#15171c'; g.font = `800 50px ${face}`; g.fillText(dial[0], 0, 196); g.fillStyle = '#a3131f'; g.font = `800 38px ${face}`; g.fillText(dial[1], 0, 250);
   }); const fc = mesh(new THREE.CircleGeometry(1.2, 96), new THREE.MeshStandardMaterial({ map: tx, roughness: .7 })); fc.position.z = .06; G.add(fc);
   const sh = new THREE.Shape([[-.035, -.26], [.035, -.26], [.012, .92], [-.012, .92]].map(p => new THREE.Vector2(...p))), needle = mesh(new THREE.ExtrudeGeometry(sh, { depth: .03, bevelEnabled: true, bevelSize: .008, bevelThickness: .008, bevelSegments: 2 }), shiny('#e0202c')); needle.position.z = .1; G.add(needle); const hub = mesh(new THREE.CylinderGeometry(.13, .15, .1, 48), M('#15171c', { roughness: .3 })); hub.rotation.x = Math.PI / 2; hub.position.z = .15; G.add(hub);

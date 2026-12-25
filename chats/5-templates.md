@@ -5,6 +5,8 @@
 
 **What Sean said:** the front pages we have are really eye-catching but a bit impractical. Real sites should be practical and premium first. Moving pieces like the spinning pizza are a big selling point, so keep them as one strong accent an owner can say yes or no to. Some owners want something more formal, and that has to be just as good. It's fine if sites look related. What matters is having different styles to pick from.
 
+**The website is the sundae, the moving piece is the cherry.** Judge every template with the piece turned off. If it isn't a great website without it, it isn't done.
+
 ## 1. Study first
 Look at real things before designing anything.
 - **Sean's Codex:** the public repo `Joudrie/Codex` is a picture index of thousands of design and code projects. `data/index.json` is the list, `media/` has a picture of each. Pull out what helps a small local business site: layouts, type, menus, booking, galleries, motion, page changes. Skip games and science. Check the license before using any code. Also read the public skills `leonxlnx/taste-skill`, `juliobsz/skills` and `nateherkai/scroll-craft`.

@@ -92,7 +92,7 @@ export default (S, D) => {
   const m4 = new THREE.Matrix4(), q4 = new THREE.Quaternion(), eu = new THREE.Euler(), one = V(1, 1, 1), ps = V(), sc = V(), HT = V(), HB = V(), LT = V(), tgt = V(), nT = V(), CA = new THREE.Color('#8d8478'), CB = new THREE.Color('#b5481c');
   let wind = 0, wild = 0, ph = 0, gear = 0, key = 0, hitAge = 9, n = 0, age = 0, bounce = 0, vb = 0, bl = 2, seat = 1, fix = 0, hx = 0; const hitP = V();
   S.tap = () => { if (wind > 0) return; wind = still ? 0 : .8; };
-  return (dt, t, k) => {
+  return (dt, t, k) => { shd.scale.setScalar(k ? .8 : 1);
     age += dt; const inn = still ? 1 : pop(clamp(age * 1.2)), w1 = hump(k, .3, .62, 1.38, 1.62), w2 = hump(k, 1.38, 1.7, 2.34, 2.62), w3 = ss(k, 2.4, 2.72), w0 = 1 - ss(k, .28, .52); G.scale.setScalar(Math.max(.01, inn));
     // the spring: wind it, let it go
     if (wind > 0) { wind -= dt; if (wind <= 0) wild = 3; } wild = Math.max(0, wild - dt); const wz = ss(wild, 0, .9), winding = wind > 0 ? 1 : 0, rate = still ? 0 : winding ? .0 : mix(1.15, 5.6, wz); key += (winding ? -13 : mix(1.1, 9, wz)) * dt * go; gear += (winding ? -2 : mix(1.6, 14, wz)) * dt * go; KEY.rotation.x = key + .5; COG.forEach(o => { o.rotation.z = o.d * gear * 6 / o.n + (o.d < 0 ? .1 : 0); });

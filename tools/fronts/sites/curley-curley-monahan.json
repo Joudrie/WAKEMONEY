@@ -1,0 +1,91 @@
+{
+ "kind": "lawyer",
+ "style": "clean",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Curley, Curley & Monahan",
+ "at": "24 Yale Ave",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "The white house with the black shutters",
+ "phone": "(781) 245-1000",
+ "colors": {
+  "main": "#12331f",
+  "second": "#ffd250"
+ },
+ "piece": {
+  "use": "popup",
+  "hint": "Snap it shut"
+ },
+ "home": {
+  "say": "Real estate, wills and injury law in the white house on Yale Avenue, Wakefield.",
+  "photo": "house",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What we handle"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About the office"], "max": 1 }
+   ],
+   [
+    "hours",
+    { "head": ["The office"] }
+   ],
+   [
+    "note",
+    { "line": "Not sure if you need a lawyer? Call and ask", "act": "call" }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["tell-us-what-happened", "buying-a-house", "settling-an-estate", "first-visit", "who-you-ll-meet", "directions"],
+ "actions": {
+  "book": { "label": "Book a visit", "short": "Book" },
+  "tell-us-what-happened": { "label": "Tell us what happened", "icon": "message-circle", "soon": "They write it down once, just for you. You call them back." },
+  "buying-a-house": { "label": "Buying a house?", "icon": "house", "soon": "Each step from the offer to the keys, on one page." },
+  "settling-an-estate": { "label": "Settling an estate?", "icon": "scroll-text", "soon": "What probate is, which papers to find and what happens first." },
+  "first-visit": { "label": "First visit", "icon": "footprints", "soon": "What to bring, where to park and which door." },
+  "who-you-ll-meet": { "label": "Who you’ll meet", "icon": "users", "soon": "A photo and a few words about each lawyer." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Real estate", "note": "Buying a house, selling one, or stuck on a deed" },
+    { "name": "Estate planning", "note": "Wills, and who gets what" },
+    { "name": "Probate", "note": "Settling an estate after someone dies" },
+    { "name": "Personal injury", "note": "And wrongful death" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "house", "alt": "The white Victorian office with black shutters and a columned porch" }
+ ],
+ "about": {
+  "text": [
+   "We help people buy and sell houses, plan their estates, and settle an estate after someone dies. We also take personal injury and wrongful death cases.",
+   "Not sure which one is yours? Call and tell us what’s going on."
+  ]
+ },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we handle"], "parts": [["list", {}], ["note", {"line": "Not sure if you need a lawyer? Call and ask", "act": "call"}]] },
+  { "id": "about", "nav": "About", "head": ["About the office"], "parts": [["about", {"head": []}]] },
+  { "id": "book", "nav": "Book", "head": ["Ask for a meeting"], "parts": [["book", {}], ["hours", {"head": ["The office"]}]] },
+  { "id": "contact", "nav": "Contact", "head": ["The office"], "say": "Please don’t send private details until we’ve talked. Writing to us doesn’t make us your lawyer.", "parts": [["hours", {}]] }
+ ],
+ "notes": {
+  "beats": [
+   "New address: Buying a house, selling one, or stuck on a deed. We do real estate.",
+   "Passed down: Estate planning and probate. Who gets the house, who gets the piano.",
+   "Rough day?: Personal injury cases. Call and tell us what happened."
+  ],
+  "src": "The photo and the list of services came from your own website, just to show you how it could look."
+ }
+}

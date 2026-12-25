@@ -1,0 +1,81 @@
+{
+ "kind": "barber",
+ "style": "warm",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Depot Square Barber Shop",
+ "at": "29 Tuttle St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Free parking. Bring cash, no cards.",
+ "phone": "(781) 246-0006",
+ "hours": {
+  "tue": ["10:00-19:00"],
+  "wed": ["10:00-19:00"],
+  "thu": ["10:00-19:00"],
+  "fri": ["10:00-17:00"],
+  "sat": ["8:00-14:00"],
+  "sun": [],
+  "mon": []
+ },
+ "colors": {
+  "main": "#1c5239",
+  "second": "#f5c44f"
+ },
+ "piece": {
+  "use": "train",
+  "hint": "Pull the whistle"
+ },
+ "home": {
+  "say": "Old school barber shop at the old train depot in Wakefield, since 1989.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["About the shop"] }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Need a cut this week?" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["haircuts", "pick-your-barber", "wait-time", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book a chair", "short": "Book" },
+  "haircuts": { "label": "Haircuts", "icon": "images", "soon": "Photos of your cuts, so they can point at one." },
+  "pick-your-barber": { "label": "Pick your barber", "icon": "users", "soon": "Young, Rory or Dan, and the days they’re in." },
+  "wait-time": { "label": "Wait time", "icon": "hourglass", "soon": "How long the wait is right now." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Traditional barber’s haircut", "note": "Any style you like" },
+    { "name": "Hot lather around the neck and ears", "note": "With every haircut" },
+    { "name": "Hot towel to finish", "note": "With every haircut" }
+   ]
+  }
+ ],
+ "book": {
+  "url": "https://www.vagaro.com/thedepotsquarebarbershop"
+ },
+ "about": {
+  "text": [
+   "We’ve been cutting hair at the old depot on Tuttle Street since 1989. Every haircut ends with hot lather around the neck and ears, then a hot towel.",
+   "Walk in, or book ahead with Young, Rory or Dan. Bring cash, because we don’t take cards."
+  ],
+  "photo": "card"
+ },
+ "notes": {
+  "beats": [
+   "Walk right in: No appointment needed. Or pick a time online first.",
+   "Hot lather: Around the neck and ears, the old school way.",
+   "Hot towel: It comes with every cut. Then you’re back on schedule."
+  ],
+  "src": "The logo and what comes with a haircut are from your own booking page, just to show you how it could look."
+ }
+}

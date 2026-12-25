@@ -1,0 +1,92 @@
+{
+ "kind": "salon",
+ "style": "classic",
+ "what": "Hair salon",
+ "wants": { "book": 0, "moving": 1, "gallery": 1 },
+ "name": "Expertease Studio",
+ "at": "56 General Way, Suite 10",
+ "town": "Reading",
+ "state": "MA",
+ "zip": "01867",
+ "phone": "(339) 440-6942",
+ "social": { "facebook": "https://www.facebook.com/experteasestudio/", "instagram": "https://www.instagram.com/expertease_studio" },
+ "hoursNote": "By appointment, Monday to Saturday",
+ "colors": { "main": "#3d2470", "second": "#ffb37a" },
+ "piece": {
+  "use": "curls",
+  "hint": "Pop the curlers",
+  "what": "A head full of curlers that pop into bouncing curls",
+  "opt": { "hair": ["#b5481c", "#b52a9b", "#4a2a86", "#1f7a56"] }
+ },
+ "home": {
+  "say": "Curls, bold color and wedding hair in Reading. Two stylists, one small studio.",
+  "photo": "copper",
+  "rows": [["Jaselyn’s number", "(917) 327-5685"]],
+  "parts": [
+   "do",
+   ["people", { "head": ["Pick your stylist"] }],
+   ["photos", { "head": ["Color, curls and updos"], "max": 7, "only": ["violet", "magenta", "updo", "wine", "blue", "crystals", "ash"] }],
+   ["list", { "head": ["What it costs"], "max": 8 }],
+   ["about", { "head": ["About the studio"] }],
+   ["note", { "line": "Who’s doing your hair?" }]
+  ]
+ },
+ "first": "book-kaisha",
+ "second": "book-jaselyn",
+ "do": ["curly-cuts", "weddings", "color", "photos", "prices", "directions"],
+ "actions": {
+  "book-kaisha": { "label": "Book with Kaisha", "short": "Kaisha", "icon": "calendar-days", "url": "https://kaisharamirez.glossgenius.com" },
+  "book-jaselyn": { "label": "Book with Jaselyn", "short": "Jaselyn", "icon": "calendar-days", "url": "https://jaselynroman.glossgenius.com" },
+  "curly-cuts": { "label": "Curly cuts", "icon": "wand-sparkles", "soon": "How a curly cut works, and how to come in with your hair." },
+  "weddings": { "label": "Weddings", "icon": "heart", "soon": "They send the date and how many people need hair or makeup." },
+  "color": { "label": "Bold color", "icon": "palette", "soon": "They send a photo of the color they want, and one of their hair now." }
+ },
+ "people": [
+  { "name": "Kaisha", "say": "Custom curly cuts, cuts for men and kids, balayage and foils." },
+  { "name": "Jaselyn", "say": "Bold color and weddings. 19 years in the business, with work at New York Fashion Week." }
+ ],
+ "list": [
+  { "name": "Both stylists", "cols": ["Kaisha", "Jaselyn"], "items": [
+   { "name": "Cut and blowdry", "price": ["$122+", "$122+"] },
+   { "name": "Curly cut", "price": ["$80+", "$79"] },
+   { "name": "Blowout", "price": ["$69", "$69"] },
+   { "name": "Root color", "price": ["$72+", "$86"] },
+   { "name": "Full foil highlights", "price": ["$217+", "$267+"] },
+   { "name": "Balayage", "price": ["$247+", "$358+"] },
+   { "name": "Updo", "price": ["$110+", "$110+"] }
+  ] },
+  { "name": "Only with Kaisha", "items": [
+   { "name": "Men’s cut", "price": "$53" },
+   { "name": "Kids’ cut", "price": "$41" }
+  ] },
+  { "name": "Only with Jaselyn", "items": [
+   { "name": "Makeup", "price": "$115" },
+   { "name": "Bridal styling, in the studio", "price": "$250+" }
+  ] }
+ ],
+ "listAsOf": "Prices from their booking pages, December 2026",
+ "photos": [
+  { "file": "copper", "alt": "Shiny copper curls in the sun", "focus": "50% 35%" },
+  { "file": "magenta", "alt": "Long magenta waves" },
+  { "file": "violet", "alt": "Curls in blonde and violet" },
+  { "file": "updo", "alt": "A curled updo with a gold hairpiece" },
+  { "file": "wine", "alt": "Long wine red hair" },
+  { "file": "blue", "alt": "Violet and blue hair, held up to the light" },
+  { "file": "ash", "alt": "Long, straight ash blonde hair" },
+  { "file": "crystals", "alt": "A bridal updo with a crystal vine" }
+ ],
+ "about": {
+  "text": [
+   "Two stylists share this studio at 56 General Way in Reading. Kaisha is the one for curls and cuts. Jaselyn is the one for bold color and brides.",
+   "Each keeps their own calendar, so you book with the one you want."
+  ]
+ },
+ "ask": [
+  "Which days are each of you in? Your two booking pages and Facebook say different things.",
+  "Should the phone button call Kaisha, or do you want one number for both?",
+  "Do you have a logo, or a photo of the two of you for the page?",
+  "Are the people in your hair photos okay with being on a website?"
+ ],
+ "ok": { "19": "19 years in the business, Jaselyn’s own booking page" },
+ "notes": { "src": "" }
+}

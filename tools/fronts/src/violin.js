@@ -3,7 +3,7 @@ import { THREE, M, shiny, chrome, lit, mesh, group, paint, vase, loft, ss, hump,
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 export default (S, D) => {
-  S.size = 1.72; S.sway = .3; S.idle = 0; S.tilt = .1; S.tall = 1; S.wideK = .9; lit(S, { env: .62, sun: 1.9, from: [-2.5, 5, 3.4] });
+  S.size = 1.72; S.sway = .3; S.idle = 0; S.tilt = .1; S.tall = 1.16; S.wideK = .9; lit(S, { env: .62, sun: 1.9, from: [-2.5, 5, 3.4] });
   const r = seeded(1760), TAU = Math.PI * 2, go = still ? 0 : 1, O = new THREE.Object3D(), C = new THREE.Color(), V = (...a) => new THREE.Vector3(...a);
   const fix = g => { if (!g.index) g.setIndex(Array.from({ length: g.attributes.position.count }, (_, i) => i)); g.clearGroups(); for (const k in g.attributes) if (!['position', 'normal', 'uv'].includes(k)) g.deleteAttribute(k); return g; }, join = L => mergeGeometries(L.map(fix)), cr3 = (P, c = false) => new THREE.CatmullRomCurve3(P.map(p => V(...p)), c), tube = (P, R, n = 20, m = 10) => new THREE.TubeGeometry(cr3(P), n, R, m), rbox = (w, h, d, R) => new RoundedBoxGeometry(w, h, d, 4, R);
   // ---- the outline of half a violin, bottom to top: lower bout, waist, upper bout, with the corners left sharp

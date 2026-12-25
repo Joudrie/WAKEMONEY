@@ -1,0 +1,4 @@
+/* a computer: the logo filled the whole sign and pushed the buttons off the first screen */
+@media(min-width:900px){[data-style] h1.lh .lh-box.lh-box.lh-box{display:block;width:270px}}
+/* the logo says the name already, so not again next to it */
+.name .in-logo{display:none}

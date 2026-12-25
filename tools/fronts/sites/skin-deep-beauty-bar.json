@@ -1,0 +1,82 @@
+{
+ "kind": "salon",
+ "type": "spa",
+ "style": "clean",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Skin Deep Beauty Bar",
+ "what": "Skin care and lashes",
+ "at": "74 Albion St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(978) 230-9185",
+ "hours": {
+  "mon": ["13:00-17:00"],
+  "tue": ["10:00-17:30"],
+  "wed": ["10:00-17:30"],
+  "thu": ["10:00-17:30"],
+  "fri": ["9:00-17:30"],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#1d4035",
+  "second": "#ffb5d3"
+ },
+ "piece": {
+  "use": "bloom",
+  "hint": "Tap to bloom"
+ },
+ "home": {
+  "say": "Facials, peels, lashes and brows on Albion Street in Wakefield.",
+  "parts": ["do", "list", "about", "hours", ["note", { "line": "Treat yourself" }]]
+ },
+ "ok": { "40": "the times are on the price list in our facts, art.mjs", "50": "the times are on the price list in our facts, art.mjs", "60": "the times are on the price list in our facts, art.mjs", "90": "the times are on the price list in our facts, art.mjs" },
+ "first": "book",
+ "second": "call",
+ "do": ["which-facial", "free-skin-analysis", "before-after", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book online", "short": "Book" },
+  "which-facial": { "label": "Which facial?", "icon": "circle-help", "soon": "A few quick questions, and they know what to book." },
+  "free-skin-analysis": { "label": "Free skin analysis", "icon": "sparkles", "soon": "New people will book their free 15 minutes here." },
+  "before-after": { "label": "Before & after", "icon": "images", "soon": "Photos of your work, before and after." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Skin analysis", "note": "15 minutes", "price": "Free" },
+    { "name": "Signature facial", "note": "60 minutes", "price": "$125+" },
+    { "name": "5 Star Facial", "note": "90 minutes", "price": "$225" },
+    { "name": "Pumpkin Peel", "note": "40 minutes", "price": "$175" },
+    { "name": "Microneedling", "note": "40 minutes", "price": "$275" },
+    { "name": "Lash lift & tint", "note": "50 minutes", "price": "$85" },
+    { "name": "Hybrid lash extensions", "price": "$185+" },
+    { "name": "Volume lash extensions", "price": "$215+" },
+    { "name": "Brow wax", "note": "15 minutes", "price": "$25" }
+   ]
+  }
+ ],
+ "book": {
+  "url": "https://christinagange1.glossgenius.com/services"
+ },
+ "about": {
+  "text": [
+   "Skin Deep Beauty Bar is at 74 Albion St in Wakefield. The signature facial is an hour, planned around your skin, and the lash lift comes with the tint.",
+   "Not sure where to start? The 15 minute skin analysis is free."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Start with a free look: A 15 minute skin analysis, no charge.",
+   "Signature facial: From $125 for an hour, planned around your skin.",
+   "Lash lift $85: The tint is included."
+  ],
+  "src": ""
+ }
+}

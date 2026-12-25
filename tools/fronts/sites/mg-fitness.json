@@ -1,0 +1,90 @@
+{
+ "kind": "gym",
+ "style": "bold",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "MG Fitness",
+ "at": "10 Broadway St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "North Ave. Plaza",
+ "phone": "(781) 246-2252",
+ "colors": {
+  "main": "#141417",
+  "second": "#ff3a2f"
+ },
+ "logo": { "big": 1, "file": "logo", "plate": 1 },
+ "piece": {
+  "use": "biceps",
+  "hint": "Big flex"
+ },
+ "home": {
+  "say": "Weights, cardio, yoga and personal training in North Ave. Plaza.",
+  "photo": "rack",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What’s inside"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About the gym"], "max": 1 }
+   ],
+   [
+    "hours",
+    { "head": ["Find us"] }
+   ],
+   [
+    "note",
+    { "line": "Come see the place" }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["class-schedule", "memberships", "personal-training", "open-right-now", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Join the gym", "short": "Join" },
+  "class-schedule": { "label": "Class schedule", "icon": "calendar-days", "soon": "Every class by day and time, always up to date." },
+  "memberships": { "label": "Memberships", "icon": "tag", "soon": "What it costs, so nobody has to ask." },
+  "personal-training": { "label": "Personal training", "icon": "biceps-flexed", "soon": "They say what they want to work on. You match them with a trainer." },
+  "open-right-now": { "label": "Open right now?", "icon": "clock", "soon": "Today’s hours up front, holidays too." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  { "name": "", "items": [{"name": "Free weights"}, {"name": "Cardio machines"}, {"name": "Yoga"}, {"name": "Classes"}, {"name": "Personal training"}] }
+ ],
+ "photos": [
+  { "file": "rack", "alt": "A row of dumbbells in black and white" },
+  { "file": "ball", "alt": "A big exercise ball and a medicine ball on the gym floor", "focus": "100% 50%" }
+ ],
+ "book": {
+  "ask": "What would you like?",
+  "what": ["Look around", "Sign up", "Personal training"]
+ },
+ "about": {
+  "text": [
+   "MG Fitness is at 10 Broadway St in Wakefield, in North Ave. Plaza. Inside there are free weights and cardio machines, plus yoga and other classes.",
+   "Want somebody to show you how? There’s personal training too."
+  ],
+  "photo": "ball"
+ },
+ "pages": [
+  { "id": "services", "nav": "What’s inside", "head": ["What’s inside"], "parts": [["list", {}], ["note", {"line": "Come see the place"}]] },
+  { "id": "about", "nav": "About", "head": ["About the gym"], "parts": [["about", {}], ["note", {"line": "Come see the place"}]] },
+  { "id": "book", "nav": "Join", "head": ["Join the gym"], "parts": [["book", {}], ["hours", {"head": ["Find us"]}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Find us"], "parts": [["hours", {}]] }
+ ],
+ "notes": {
+  "beats": [
+   "Free weights: Start light. Add a plate. Come back tomorrow.",
+   "Cardio: Machines for the days you just want to move.",
+   "Classes: Yoga, other classes and personal training. You won’t be doing it alone."
+  ],
+  "src": "The logo is redrawn from the small one on your gym listing and the two photos came from the same page, just to show you how it could look."
+ }
+}

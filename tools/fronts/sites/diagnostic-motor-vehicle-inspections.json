@@ -1,0 +1,103 @@
+{
+ "kind": "garage",
+ "style": "classic",
+ "wants": { "book": 1, "moving": 1 },
+ "name": "Diagnostic Motor Vehicle Inspections",
+ "at": "129 Broadway",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "what": "Inspection station",
+ "phone": "(781) 246-0200",
+ "hours": {
+  "mon": ["8:00-18:00"],
+  "tue": ["8:00-18:00"],
+  "wed": ["8:00-18:00"],
+  "thu": ["8:00-18:00"],
+  "fri": ["8:00-18:00"],
+  "sat": ["8:00-14:00"],
+  "sun": []
+ },
+ "colors": { "main": "#234a8f", "second": "#ffd23a" },
+ "piece": { "use": "gauge", "hint": "Tap to rev it" },
+ "home": {
+  "say": "State inspection stickers, commercial inspections and repairs on Broadway in Wakefield.",
+  "photo": "front",
+  "parts": [
+   "do",
+   ["list", { "head": "What we do" }],
+   ["about", { "head": "The blue building", "max": 2, "more": "More about us" }],
+   ["hours", { "head": "Find the station" }],
+   ["note", { "line": "Time for a new sticker?" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["what-to-bring", "wait-right-now", "trucks-trailers", "sticker-reminder", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book a time", "short": "Book" },
+  "what-to-bring": {
+   "label": "What to bring",
+   "icon": "clipboard-list",
+   "soon": "A short list, so nobody drives home for the registration."
+  },
+  "wait-right-now": {
+   "label": "Wait right now",
+   "icon": "hourglass",
+   "soon": "People see how long the wait is before they drive over."
+  },
+  "trucks-trailers": { "label": "Trucks & trailers", "icon": "truck", "soon": "A page just for commercial inspections." },
+  "sticker-reminder": {
+   "label": "Sticker reminder",
+   "icon": "bell",
+   "soon": "They get a text before it runs out, and come back to you."
+  },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "State inspections", "note": "The yearly sticker", "guess": 1 },
+    { "name": "Commercial inspections", "note": "Trailers too", "guess": 1 },
+    { "name": "Repairs", "note": "If something fails, we can fix it here", "guess": 1 }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "front", "alt": "The blue garage with the Diagnostic Motor Vehicle Inspections sign", "focus": "50% 15%" }
+ ],
+ "book": { "what": ["State inspection", "Commercial inspection", "Trailer inspection", "Repair"] },
+ "about": {
+  "text": [
+   "We’re the blue building with the big white door on Broadway. We do state inspections, and we’re a commercial inspection station too, trailers included.",
+   "Have your registration ready when you pull up. Open weekdays 8 to 6 and Saturdays 8 to 2."
+  ],
+  "photo": "gear"
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we do"],
+   "parts": [["list", {}], ["note", { "line": "Time for a new sticker?" }]]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": ["Book a time"],
+   "say": "Pick a day and tell us what you’re bringing.",
+   "parts": ["book", ["hours", { "head": ["Find the station"] }]]
+  },
+  { "id": "about", "nav": "About", "head": ["The blue building"], "parts": ["about"] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the station"], "parts": ["hours"] }
+ ],
+ "notes": {
+  "beats": [
+   "Due for a sticker?: Have your registration ready and pull up to the door.",
+   "Commercial too: We’re a commercial inspection station. Trailers too.",
+   "Didn’t pass?: If something fails, we do repairs here."
+  ],
+  "src": "The logo and photo came from your own pages online, just to show you how it could look."
+ }
+}

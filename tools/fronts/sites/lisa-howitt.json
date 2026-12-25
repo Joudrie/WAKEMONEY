@@ -1,0 +1,90 @@
+{
+ "kind": "realtor",
+ "style": "photo",
+ "wants": { "quote": 1, "moving": 1 },
+ "name": "Lisa Howitt",
+ "full": "Lisa Howitt, Compass",
+ "what": "Realtor at Compass",
+ "at": "44b Grove St",
+ "town": "Melrose",
+ "state": "MA",
+ "zip": "02176",
+ "spot": "The Compass office, on the corner of Main Street",
+ "phone": "(617) 957-0521",
+ "email": "lisa.howitt@compass.com",
+ "license": ["Broker: Compass", "Lisa is on the Leeman & Gately team, real estate agents affiliated with Compass"],
+ "colors": { "main": "#1f3d2f", "second": "#e8d9b5" },
+ "piece": {
+  "use": "house",
+  "what": "A blue house with a pointed turret and a front porch",
+  "hint": "Open the door",
+  "opt": { "built": 1, "open": 1, "turret": 1, "porch": 1, "flowers": "#c98fd0", "colors": { "wall": "#6f98b3", "wing": "#7ea5bd", "roof": "#4d5560", "door": "#3a2a24", "deck": "#8fb0c2", "green": "#55994f", "base": "#7f8a92" } }
+ },
+ "home": {
+  "head": ["Born and raised", "in Melrose"],
+  "say": "Lisa Howitt is a Realtor at Compass with more than 30 years in real estate. Selling, buying and downsizing, in Melrose and nearby.",
+  "photo": "green",
+  "parts": [
+   "do",
+   ["photos", { "head": ["Homes that sold", "in Melrose"], "say": "Lisa had the listing on each of these, some of them together with teammates.", "max": 6 }],
+   ["list", { "head": ["How I can help"] }],
+   ["about", { "head": ["Who you’d work with"] }],
+   ["find", { "head": ["Find me on Grove Street"] }],
+   ["note", { "line": "Thinking of selling?", "act": "quote" }]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["homes-for-sale", "photos", "concierge", "reviews", "email", "directions"],
+ "actions": {
+  "quote": { "label": "What’s my home worth?", "short": "My home" },
+  "homes-for-sale": { "label": "Homes for sale", "icon": "key", "soon": "Your listings, taken down the day they sell." },
+  "photos": { "label": "Homes that sold", "icon": "image" },
+  "concierge": { "label": "Fix it up first", "icon": "hammer", "url": "https://www.compass.com/concierge/lisa-howitt/" },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "email": { "label": "Email me" },
+  "directions": { "label": "The office" }
+ },
+ "list": [
+  {
+   "name": "",
+   "photo": "brick",
+   "items": [
+    { "name": "Selling your home", "note": "Pricing it, showing it and getting it sold" },
+    { "name": "Buying a home", "note": "In Melrose, Middlesex County and Boston" },
+    { "name": "Downsizing", "note": "Lisa is a Seniors Real Estate Specialist" },
+    { "name": "Staging", "note": "Lisa is an Accredited Staging Professional" },
+    { "name": "Moving here for work", "note": "Lisa also handles relocations" },
+    { "name": "Compass Concierge", "note": "Compass can front the cost of paint, floors and repairs, due when the home closes. Rules, fees and loan approval apply." }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "green", "alt": "A green Victorian with a porch that wraps around it", "say": "Green Victorian" },
+  { "file": "columns", "alt": "A grand gray house with tall white columns and a blue front door", "say": "All those columns" },
+  { "file": "pond", "alt": "Four wooden chairs around a fire pit, right on Ell Pond", "say": "A back yard on Ell Pond" },
+  { "file": "turret", "alt": "A blue Queen Anne with a pointed turret and lilac bushes", "say": "Queen Anne with a turret" },
+  { "file": "tudor", "alt": "A brick Tudor with a slate roof and a stone wall", "say": "Brick Tudor" },
+  { "file": "stairs", "alt": "A front hall with a chandelier and a curved staircase", "say": "The front hall" },
+  { "file": "stone", "alt": "A Colonial with a stone front and a wooden door", "say": "Stone-front Colonial" },
+  { "file": "brick", "alt": "A brick house with a dark red door and a green lawn", "say": "Brick, with a red door" },
+  { "file": "porch", "alt": "A wide front porch with fall flowers and an orange door", "say": "A porch in October" }
+ ],
+ "quote": { "type": "ask", "ask": ["What’s the address?", "When are you thinking of selling?", "When’s a good time to call?"], "words": "What is my home worth?" },
+ "about": {
+  "text": [
+   "I was born and raised in Melrose and I live here now. I’ve been in real estate for more than 30 years.",
+   "I got into it because I love architecture, and Melrose is full of it. Turrets, deep porches, slate roofs.",
+   "I’m on the Leeman & Gately team at Compass."
+  ],
+  "photo": "turret"
+ },
+ "pages": [
+  { "id": "photos", "nav": "Homes", "head": ["Homes that sold", "in Melrose"], "say": "Lisa had the listing on each of these, some of them together with teammates.", "parts": [["photos", {}], ["note", { "line": "Yours could be next." }]] },
+  { "id": "services", "nav": "My help", "head": ["How I can help"], "photo": "pond", "parts": [["list", {}], ["note", { "line": "Not sure where to start? Call me.", "act": "call" }]] },
+  { "id": "quote", "nav": "Selling", "head": ["What’s my", "home worth?"], "photo": "porch", "say": "Tell me the address and I’ll call you back.", "parts": [["quote", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Reach me"], "photo": "columns", "say": "Call, email, or come by the office.", "parts": [["find", { "photo": "stone" }], ["about", { "head": ["Who you’d work with"] }]] }
+ ],
+ "ok": { "Accredited": "Accredited Staging Professional, on the Compass profile", "30": "over 30 years in real estate, on the Compass profile" },
+ "notes": { "src": "The photos are from homes on your own Compass page, without the addresses." }
+}

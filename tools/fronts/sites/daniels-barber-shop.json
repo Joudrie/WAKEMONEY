@@ -1,0 +1,77 @@
+{
+ "kind": "barber",
+ "style": "classic",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Daniel’s Barber Shop",
+ "at": "436 Water St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(617) 818-6326",
+ "hours": {
+  "tue": ["8:00-18:00"],
+  "wed": ["8:00-18:00"],
+  "thu": ["8:00-18:00"],
+  "fri": ["8:00-18:00"],
+  "sat": ["8:00-15:00"],
+  "sun": [],
+  "mon": []
+ },
+ "colors": {
+  "main": "#17408a",
+  "second": "#f6e3bd"
+ },
+ "piece": {
+  "use": "jar",
+  "hint": "Tap the glass"
+ },
+ "home": {
+  "say": "Haircuts for men, boys and seniors on Water Street in Wakefield.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["About the shop"] }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Need a cut this week?" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["how-long-s-the-wait", "prices", "haircuts", "dad-and-son", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Ask for a time", "short": "Book" },
+  "how-long-s-the-wait": { "label": "Wait time", "icon": "hourglass", "soon": "You tap a number, and they see it before they drive over." },
+  "haircuts": { "label": "Haircuts", "icon": "images", "soon": "Photos of your cuts, so they can point at one." },
+  "dad-and-son": { "label": "Dad and son", "icon": "users", "soon": "One tap asks for two cuts, back to back." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Haircuts", "guess": 1 },
+    { "name": "Boys’ cuts", "note": "Dads and sons, same trip", "guess": 1 },
+    { "name": "Senior cuts", "guess": 1 },
+    { "name": "Beard trims", "guess": 1 },
+    { "name": "Neck clean up", "note": "Between cuts", "guess": 1 }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "Daniel’s is a barber shop at 436 Water St in Wakefield, open Tuesday to Saturday.",
+   "The doors open at 8 in the morning, so you can get a cut before work. We close at 6 on weekdays and at 3 on Saturday."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "The cut: A haircut, a beard trim, or just the neck cleaned up.",
+   "Men, boys & seniors: Dads and sons can come in together. Bring grandpa.",
+   "Tuesday to Saturday: Doors open at 8 in the morning. Closed Sunday and Monday."
+  ],
+  "src": ""
+ }
+}

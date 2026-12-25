@@ -1,0 +1,96 @@
+{
+ "kind": "lawyer",
+ "style": "classic",
+ "wants": {
+  "ask-about-a-case": 1,
+  "moving": 1
+ },
+ "name": "Joshua N. Garick",
+ "full": "Law Offices of Joshua N. Garick, P.C.",
+ "what": "Law office",
+ "at": "34 Salem St",
+ "town": "Reading",
+ "state": "MA",
+ "zip": "01867",
+ "spot": "Suite 202",
+ "phone": "(617) 600-7520",
+ "colors": {
+  "main": "#14264a",
+  "second": "#ecd08a"
+ },
+ "logo": { "file": "logo", "plate": 0, "light": 1 },
+ "piece": {
+  "use": "typewriter",
+  "hint": "Take a letter"
+ },
+ "home": {
+  "say": "A law office in Reading for people and small businesses in a legal fight.",
+  "photo": "courthouse",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What we handle"] }
+   ],
+   [
+    "about",
+    { "head": ["About the office"], "max": 1 }
+   ],
+   [
+    "hours",
+    { "head": ["The office"] }
+   ],
+   [
+    "note",
+    { "line": "Not sure if you need a lawyer? Call and ask" }
+   ]
+  ]
+ },
+ "first": "ask-about-a-case",
+ "second": "call",
+ "do": ["first-meeting", "class-actions", "send-papers", "pro-bono-help", "won-the-lottery", "directions"],
+ "actions": {
+  "ask-about-a-case": { "label": "Ask about a case", "icon": "message-circle", "soon": "A short private form: who, what and when. You read it before you call back." },
+  "first-meeting": { "label": "First meeting", "icon": "calendar-days", "soon": "No obligation. They pick a time and see what to bring." },
+  "class-actions": { "label": "Class actions", "icon": "users", "soon": "Each open case on its own page, and how to join it." },
+  "send-papers": { "label": "Send papers", "icon": "upload", "soon": "Pay stubs, a lease or a letter. They take a photo and send it." },
+  "pro-bono-help": { "label": "Pro bono help", "icon": "heart-handshake", "soon": "Who can ask for free legal work, and how." },
+  "won-the-lottery": { "label": "Won the lottery?", "icon": "ticket", "soon": "How you claim a big ticket for someone who wants to stay private." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Unpaid wages", "note": "Overtime, tips, commissions, prevailing wage" },
+    { "name": "Job discrimination & firing", "note": "Retaliation, medical leave, severance" },
+    { "name": "Class actions", "note": "When the same thing happened to a lot of people" },
+    { "name": "Tenants, landlords & real estate", "note": "Deposits, no heat, evictions, condo and title fights" },
+    { "name": "Family law", "note": "Divorce, custody, child support, prenups" },
+    { "name": "Consumer protection", "note": "Lemon cars, bad contractors, debt collectors" },
+    { "name": "Business disputes", "note": "Contracts, trade secrets, non-competes, partners" },
+    { "name": "Appeals", "note": "State courts and the federal First Circuit" },
+    { "name": "Defending chiropractors", "note": "Physical and massage therapists too" },
+    { "name": "General litigation", "note": "Injuries, car accidents, defamation" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "courthouse", "alt": "The federal courthouse in Boston, seen across the harbor", "focus": "30% 60%" },
+  { "file": "ticket", "alt": "The giant scratch ticket from the 2017 lottery claim" }
+ ],
+ "about": {
+  "text": [
+   "The office takes cases all over the state, and sets itself a goal of 100 hours of free legal work a year. In 2017 it claimed a $1 million lottery ticket for a client who wanted to stay unnamed.",
+   "Joshua N. Garick grew up on the North Shore, studied at Cornell and Suffolk Law, and has been licensed in Massachusetts since 2009. On the Super Lawyers list every year since 2020."
+  ],
+  "photo": "ticket"
+ },
+ "notes": {
+  "beats": [
+   "Unpaid wages: Overtime, tips, commissions, or work that was never paid for.",
+   "Tenants and landlords: No heat, mold, lockouts, deposits and evictions.",
+   "Family law: Divorce, custody, child support, prenups and name changes."
+  ],
+  "src": "The gold letters are redrawn from your own logo, and the photos and the practice areas came from your own website, just to show you how it could look."
+ }
+}

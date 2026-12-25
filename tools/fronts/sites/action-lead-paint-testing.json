@@ -1,0 +1,73 @@
+{
+ "kind": "shop",
+ "type": "office",
+ "style": "classic",
+ "wants": { "book": 1, "faq": 1, "moving": 1 },
+ "name": "Action Lead Paint Testing",
+ "what": "Lead inspections",
+ "town": "Wakefield",
+ "state": "MA",
+ "area": ["Most of Massachusetts"],
+ "phone": "(978) 503-1765",
+ "colors": { "main": "#04303f", "second": "#ffb45e" },
+ "piece": { "use": "layers", "hint": "Scan it" },
+ "home": {
+  "say": "Lead paint inspections in Wakefield and most of Massachusetts.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"], "max": 0 }],
+   ["faq", { "head": ["Good to know"] }],
+   ["about", { "head": ["About us"], "tone": "tint" }],
+   ["note", { "line": "Built before 1978? Get it tested", "tone": "plain" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["faq", "which-test", "price-it", "my-report", "where-we-work", "reviews"],
+ "actions": {
+  "book": { "label": "Book a test", "short": "Book" },
+  "faq": { "label": "Kids under 6?", "icon": "baby" },
+  "which-test": { "label": "Which test?", "icon": "circle-help", "soon": "Buying, renting or fixing up. It will point people to the right one." },
+  "price-it": { "label": "Get a price", "icon": "tag", "soon": "People will say how many rooms, and you send a price." },
+  "my-report": { "label": "My report", "icon": "file-text", "soon": "People will open their results here, any time." },
+  "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover will be here, on a map." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews will go here, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Full lead inspection", "note": "The first one, with a written report and advice on your options" },
+    { "name": "Post compliance check", "note": "Also called PCAD" },
+    { "name": "Re-occupancy inspection", "note": "Before anyone moves back in" },
+    { "name": "Risk assessment", "note": "What needs fixing first" },
+    { "name": "Letter of interim control", "note": "Fix the urgent spots now, the rest later" },
+    { "name": "Letter of compliance", "note": "The paper that says it’s done" }
+   ]
+  }
+ ],
+ "book": { "url": "https://www.actionleadtesting.com/index.php?link=book" },
+ "about": {
+  "text": [
+   "We test homes and businesses for lead paint and put what we find in a written report, with advice on your options.",
+   "Buying, renting out or fixing up an older place? Tell us what you’re doing and we’ll tell you which inspection it needs."
+  ]
+ },
+ "faq": [
+  ["Was it built before 1978?", "There could be lead paint in there, a few coats down. A test tells you."],
+  ["Do kids under 6 live there?", "Then Massachusetts says the lead has to be removed or covered."],
+  ["How does the test work?", "A scanner reads through every coat of paint in seconds."]
+ ],
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["faq", { "head": ["Good to know"] }], ["note", { "line": "Not sure which one you need? Call and ask" }]] },
+  { "id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {}], ["note", { "line": "Built before 1978? Get it tested" }]] }
+ ],
+ "notes": {
+  "beats": [
+   "Built before 1978?: There could be lead paint in there, a few coats down.",
+   "Kids under 6?: Massachusetts says the lead has to be removed or covered.",
+   "Find out fast: A scanner reads through every coat in seconds."
+  ],
+  "src": "The list of inspections came from your own website, just to show you how it could look."
+ }
+}

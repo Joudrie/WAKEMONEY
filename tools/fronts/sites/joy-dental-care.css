@@ -1,0 +1,4 @@
+/* clean: a phone button among the six doesn't push the others narrow */
+.tiles.tiles .tile>span{white-space:normal}
+/* six short names in two columns */
+@media(max-width:899px){.home .p-list .items{grid:none/1fr 1fr;gap:4px 16px}}

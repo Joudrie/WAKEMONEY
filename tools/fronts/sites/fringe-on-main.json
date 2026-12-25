@@ -1,0 +1,89 @@
+{
+ "kind": "shop",
+ "type": "gifts",
+ "style": "warm",
+ "wants": { "shop-online": 1, "moving": 1 },
+ "name": "Fringe on Main",
+ "at": "897 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(617) 763-8437",
+ "hours": {
+  "thu": ["12:00-18:00"],
+  "fri": ["10:00-16:00"],
+  "sat": ["10:00-14:00"]
+ },
+ "colors": { "main": "#8a1f3d", "second": "#ffd3dc" },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
+ "piece": { "use": "fringe", "hint": "Give it a spin" },
+ "home": {
+  "say": "Custom gifts and home decor on Main Street in Wakefield.",
+  "photo": "front",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we make"], "max": 0 }],
+   ["about", { "head": ["The little pink shop"] }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Need a gift?" }]
+  ]
+ },
+ "first": "shop-online",
+ "second": "call",
+ "do": ["make-it-custom", "t-shirt-quilts", "gift-cards", "photos", "events", "directions"],
+ "actions": {
+  "shop-online": { "label": "Shop online", "icon": "shopping-bag", "soon": "People will buy it here. They pick it up, or you mail it." },
+  "photos": { "label": "Photos" },
+  "services": { "label": "Gifts" },
+  "make-it-custom": { "label": "Make it custom", "icon": "wand-sparkles", "soon": "People will type a name or a town and see it on the mug." },
+  "t-shirt-quilts": { "label": "T-shirt quilts", "icon": "shirt", "soon": "People will send a photo of the shirts, and you send back a price." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People will buy one here and send it to a friend." },
+  "events": { "label": "Events", "icon": "calendar-days", "soon": "It will say where you’ll be next, and when." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "ZIP code mugs", "note": "Pillows and towels too", "photo": "shelf" },
+    { "name": "Soy candles", "note": "Mini $14, large $24", "photo": "candles" },
+    { "name": "Town clocks", "note": "With your town right on the face" },
+    { "name": "Engraved boards", "photo": "boards" },
+    { "name": "Painted clam shells", "note": "Each one done by hand", "photo": "shells" },
+    { "name": "Potholders", "photo": "potholders" },
+    { "name": "Engraved glasses", "note": "With your town or your saying" },
+    { "name": "T-shirt quilts", "note": "Made from the shirts you saved" },
+    { "name": "Gift cards", "note": "Any amount" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "shelf", "alt": "Shelves of mugs, candles and glasses with ZIP codes on them" },
+  { "file": "candles", "alt": "Soy candles tied with checked ribbon" },
+  { "file": "boards", "alt": "Wooden boards with lettering burned in" },
+  { "file": "shells", "alt": "Hand painted clam shells" },
+  { "file": "potholders", "alt": "Pink and blue potholders covered in flip-flops" },
+  { "file": "front", "alt": "The little pink shop on Main Street, with the Fringe sign over the window", "focus": "50% 42%" }
+ ],
+ "about": {
+  "text": [
+   "We’re the little pink shop at 897 Main St in Wakefield. We put a name, a town or a ZIP code on mugs, pillows, boards and glasses.",
+   "Save up your old T-shirts and we’ll make them into a quilt. Gift cards come in any amount."
+  ],
+  "photo": "front"
+ },
+ "pages": [
+  { "id": "services", "nav": "Our gifts", "head": ["What we make"], "parts": [["list", {}], ["note", { "line": "Need a gift?" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["In the shop"], "parts": [["photos", {}], ["note", { "line": "Need a gift?" }]] },
+  { "id": "about", "nav": "About", "head": ["The little pink shop"], "parts": [["about", {}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Come by"], "parts": [["hours", {}]] }
+ ],
+ "ok": { "14": "the same", "24": "the candle prices from their own pages: mini $14, large $24" },
+ "notes": {
+  "beats": [
+   "Gifts: Mugs, candles, pillows, clocks and painted shells.",
+   "Made for you: Put a name, a town or a ZIP code on it.",
+   "Gift cards: In any amount."
+  ],
+  "src": "The logo and photos came from your own pages online, just to show you how it could look."
+ }
+}

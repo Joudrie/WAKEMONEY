@@ -1,0 +1,77 @@
+{
+ "kind": "dance",
+ "type": "music",
+ "style": "bold",
+ "what": "Music lessons",
+ "wants": {
+  "gallery": 1
+ },
+ "name": "Elohim Music School",
+ "at": "1288 Broadway",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "phone": "(617) 388-8603",
+ "email": "info@elohimmusic.org",
+ "social": { "youtube": "https://www.youtube.com/@ElohimMusicSchool" },
+ "colors": {
+  "main": "#5a2ca0",
+  "second": "#f2c14e"
+ },
+ "home": {
+  "head": ["Your turn", "to play"],
+  "say": "Piano, drums, guitar, bass and singing in Saugus. All ages, in English y en español.",
+  "photo": "piano",
+  "parts": [
+   "do",
+   ["list", { "head": ["Pick one"], "max": 5 }],
+   ["photos", { "head": ["In a lesson"], "only": ["guitar", "drums", "bass"] }],
+   ["about", { "head": ["¡Únete!", "Join us"] }],
+   ["hours", { "head": ["Find us"] }],
+   ["faq", { "head": ["Before the", "first lesson"] }],
+   ["note", { "line": "Always wanted to play?" }]
+  ]
+ },
+ "first": "first-lesson",
+ "second": "call",
+ "do": ["en-espanol", "services", "sign-up", "youtube", "photos", "directions"],
+ "actions": {
+  "first-lesson": { "label": "Ask about lessons", "short": "Ask", "icon": "music", "soon": "People will pick an instrument and say when they’re free." },
+  "en-espanol": { "label": "En español", "icon": "languages", "soon": "Toda la página en español." },
+  "sign-up": { "label": "Sign up", "icon": "calendar-days", "soon": "New students will sign up here. We’ll link your own sign-up page." },
+  "youtube": { "label": "Watch a lesson" },
+  "services": { "label": "What we teach", "short": "Lessons" },
+  "photos": { "label": "In a lesson", "short": "Photos" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Piano lessons", "note": "Clases de piano para todas las edades" },
+    { "name": "Drum lessons", "note": "Clases de batería" },
+    { "name": "Guitar lessons", "note": "Clases de guitarra" },
+    { "name": "Bass lessons", "note": "Clases de bajo" },
+    { "name": "Singing lessons", "note": "Clases de canto" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "piano", "alt": "Two hands on piano keys" },
+  { "file": "guitar", "alt": "Hands on a green electric guitar" },
+  { "file": "drums", "alt": "Cymbals on a drum set" },
+  { "file": "bass", "alt": "A hand on the neck of a bass" },
+  { "file": "notes", "alt": "A hand pointing at a page of notes over a keyboard" }
+ ],
+ "about": {
+  "text": [
+   "Elohim is a music school at 1288 Broadway in Saugus. In our own words, “escuela de música cristiana”, a Christian music school.",
+   "Lessons are for all ages, in English and Spanish. ¡Únete y comienza a tomar clases hoy!"
+  ],
+  "photo": "notes"
+ },
+ "faq": [
+  ["What can I learn?", "Piano, drums, guitar, bass or singing."],
+  ["How old do you have to be?", "Lessons are for all ages."],
+  ["¿Hablan español?", "Sí. Damos clases en español y en inglés."]
+ ]
+}

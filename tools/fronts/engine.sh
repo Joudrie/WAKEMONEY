@@ -1,0 +1,11 @@
+# bash tools/fronts/engine.sh   puts chat 1's engine with chat 5's styles in ~/fronts/engine, in the versions engine.txt names (the ones every page was checked with). FRESH=1 takes the newest of both and writes them down there
+set -e; cd "$(dirname "$0")/../.."; W=${FRONTS:-$HOME/fronts}; mkdir -p "$W/w" "$W/src"; T0=$PWD/tools/fronts/engine.txt
+get() { local c; if [ -n "$FRESH" ] || ! grep -q "^$2 " "$T0" 2>/dev/null; then git fetch -q origin "$1"; c=$(git rev-parse "origin/$1"); { grep -v "^$2 " "$T0" 2>/dev/null; echo "$2 $c"; } > "$T0.new"; mv "$T0.new" "$T0"; else c=$(sed -n "s/^$2 //p" "$T0"); git cat-file -e "$c" 2>/dev/null || git fetch -q origin "$c"; fi; rm -rf "$W/src/$2"; mkdir -p "$W/src/$2"; git archive "$c" "$3" | tar -x -C "$W/src/$2"; echo "${c:0:7}" > "$W/src/$2/at"; }
+get claude/upbeat-goodall-63s6mj maker tools/maker; get claude/chat-5-templates tpl tools/templates
+rm -rf "$W/new"; cp -r "$W/src/maker/tools/maker/engine" "$W/new"; cp "$W/src/maker/tools/maker/slot.sh" "$W/new/"
+# chat 5's styles and what they stand on, the way tools/maker/styles.sh does it
+mkdir -p "$W/src/both/tools"; rm -rf "$W/src/both/tools/"*; ln -s "$W/src/maker/tools/maker" "$W/src/both/tools/maker"; ln -s "$W/src/tpl/tools/templates" "$W/src/both/tools/templates"
+T="$W/src/tpl/tools/templates/engine"; cp -r "$T/styles/." "$W/new/styles/"; cp -r "$T/icons/." "$W/new/icons/"; cp "$T/base.css" "$T/motifs.mjs" "$W/new/"; cp "$T"/fonts/*.woff2 "$W/new/fonts/"; for f in pieces.json pieces.mjs piece-kit.js; do [ -f "$T/$f" ] && cp "$T/$f" "$W/new/"; done
+node -e 'const fs = require("fs"), [a, b] = process.argv.slice(1), r = f => fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {}; fs.writeFileSync(b, JSON.stringify({ ...r(b), ...r(a) }, null, 1) + "\n")' "$T/fonts/fonts.json" "$W/new/fonts/fonts.json"
+cp docs/demo/fonts/* "$W/new/fonts/"; node tools/fronts/cherry.mjs "$W/new"; rm -rf "$W/engine"; mv "$W/new" "$W/engine"; [ -d "$W/node_modules" ] || ln -s "${SHOP:-$HOME/shop}/node_modules" "$W/node_modules"
+echo "Engine from $(cat "$W/src/maker/at" 2>/dev/null || echo here), styles from $(cat "$W/src/tpl/at" 2>/dev/null || echo here): $(ls "$W/engine/styles" | tr '\n' ' ')"

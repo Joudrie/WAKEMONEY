@@ -1,0 +1,92 @@
+{
+ "kind": "cleaner",
+ "type": "mover",
+ "style": "classic",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Paul W. Taylor Co.",
+ "full": "Paul W. Taylor Co., Inc.",
+ "at": "New Salem St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-7080",
+ "colors": {
+  "main": "#0d2c66",
+  "second": "#ffd23d"
+ },
+ "piece": {
+  "use": "crate",
+  "hint": "Tap the box"
+ },
+ "home": {
+  "say": "Wakefield movers with heated indoor storage. In business since 1976.",
+  "photo": "truck",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["How we can help"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About us"], "max": 1 }
+   ],
+   [
+    "note",
+    { "line": "Have a date?" }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["pick-a-date", "storage", "boxes-tape", "moving-checklist", "pay-for-storage", "photos"],
+ "actions": {
+  "quote": { "label": "Get a quote", "short": "Quote" },
+  "pick-a-date": { "label": "Pick a date", "icon": "calendar-days", "soon": "They ask for their moving day. You say yes or no." },
+  "storage": { "label": "Storage", "icon": "warehouse", "soon": "Unit sizes and what they cost a month." },
+  "boxes-tape": { "label": "Boxes & tape", "icon": "package", "soon": "Everything they need to pack, ready to pick up." },
+  "moving-checklist": { "label": "Moving checklist", "icon": "clipboard-list", "soon": "What to do each week before the truck shows up." },
+  "pay-for-storage": { "label": "Pay for storage", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." },
+  "photos": { "label": "Photos" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Moving a home", "note": "Down the street or across the country", "guess": 1 },
+    { "name": "Moving an office", "note": "Desks, files and all the chairs", "guess": 1 },
+    { "name": "Packing", "note": "You do it, or we do", "guess": 1 },
+    { "name": "Storage", "note": "Heated, indoors, short or long term", "guess": 1 }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "truck", "alt": "A Paul W. Taylor truck on the road by the water" },
+  { "file": "units", "alt": "A hallway of storage units with blue doors" }
+ ],
+ "about": {
+  "text": [
+   "Paul W. Taylor Co. has been moving homes and offices since 1976. The office is on New Salem Street in Wakefield.",
+   "You can pack it yourself or have us do it. If the new place isn’t ready yet, your things can wait in our heated storage."
+  ],
+  "photo": "units"
+ },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["How we can help"], "parts": [["list", {}], ["note", {"line": "Have a date?"}]] },
+  { "id": "quote", "nav": "Quote", "head": ["Where to?"], "parts": [["quote", {}]] },
+  { "id": "photos", "nav": "Photos", "head": ["The truck and the storage"], "parts": [["photos", {}], ["note", {"line": "Have a date?"}]] },
+  { "id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {}], ["note", {"line": "Have a date?"}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the office"], "parts": [["hours", {}]] }
+ ],
+ "notes": {
+  "beats": [
+   "We can pack: You can do it, or we can do it for you.",
+   "Homes and offices: Down the street or across the country.",
+   "Heated storage: Indoor storage, short or long term."
+  ],
+  "src": ""
+ }
+}

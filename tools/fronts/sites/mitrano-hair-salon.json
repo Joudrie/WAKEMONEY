@@ -1,0 +1,66 @@
+{
+ "kind": "salon",
+ "style": "classic",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Mitrano Hair Salon",
+ "at": "56 General Way",
+ "town": "Reading",
+ "state": "MA",
+ "zip": "01867",
+ "spot": "Studio 4, inside Sola Salons",
+ "phone": "(781) 213-9906",
+ "colors": {
+  "main": "#0d2a94",
+  "second": "#ffc92e"
+ },
+ "piece": {
+  "use": "shears",
+  "hint": "Tap to snip"
+ },
+ "home": {
+  "say": "Cuts, color and keratin for the whole family, on General Way in Reading.",
+  "parts": ["do", ["list", { "head": ["What we do"] }], "about", "hours", ["note", { "line": "Take a seat" }]]
+ },
+ "book": { "what": ["Haircut", "Color", "Keratin", "Something else"] },
+ "first": "book",
+ "second": "call",
+ "do": ["show-us", "photos", "prices", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "prices": { "label": "Services", "short": "Services" },
+  "book": { "label": "Book a time", "short": "Book" },
+  "photos": { "label": "Photos", "icon": "images", "soon": "Your best photos, big and easy to swipe." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "show-us": { "label": "Show us your hair", "icon": "camera", "soon": "They send a photo of their hair now and the look they want." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Cuts", "note": "Women, men and kids", "guess": 1 },
+    { "name": "Color", "note": "One color, all over", "guess": 1 },
+    { "name": "Foils", "note": "Highlights, a few or a full head", "guess": 1 },
+    { "name": "Color fixes", "note": "When the last one didn’t go right", "guess": 1 },
+    { "name": "Brazilian keratin", "note": "For smoother hair", "guess": 1 },
+    { "name": "Extensions", "note": "For more length", "guess": 1 }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "We’ve moved. You’ll find us in Reading now, in Studio 4 inside Sola Salons on General Way.",
+   "Bring the whole family. Don’t like the color you have now? We do color fixes too."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "Cuts: Women, men and kids, all in one place.",
+   "Color: One color, foils, or fixing the one you don’t like.",
+   "Keratin: Brazilian keratin for smoother hair. Extensions too."
+  ],
+  "src": ""
+ }
+}

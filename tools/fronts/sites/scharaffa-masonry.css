@@ -1,0 +1,2 @@
+/* these three photos are small: on a computer three of the same size, so none is blown up */
+@media(min-width:900px){.home .shots{grid:none/repeat(3,1fr);height:auto}.home .shot{grid-area:auto}.home .shot button{aspect-ratio:1}}

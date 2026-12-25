@@ -1,0 +1,102 @@
+{
+ "kind": "garage",
+ "style": "warm",
+ "wants": { "book": 1, "quote": 1, "moving": 1 },
+ "name": "Newcombs Auto Repair",
+ "at": "75 Broadway St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "what": "Repairs and inspections",
+ "phone": "(781) 245-1411",
+ "hours": {
+  "mon": ["8:30-17:00"],
+  "tue": ["8:30-17:00"],
+  "wed": ["8:30-17:00"],
+  "thu": ["8:30-17:00"],
+  "fri": ["8:30-17:00"],
+  "sat": [],
+  "sun": []
+ },
+ "social": { "facebook": "https://www.facebook.com/Newcombs-Auto-275123079201407" },
+ "colors": { "main": "#15161c", "second": "#ffe04a" },
+ "piece": { "use": "mascot", "hint": "Honk" },
+ "home": {
+  "say": "Brakes, tune-ups, alignment and state inspections on Broadway in Wakefield, for foreign and domestic cars.",
+  "parts": [
+   "do",
+   ["list", { "head": "What we do" }],
+   ["about", { "head": "At the corner of Foundry Street", "max": 2, "more": "More about us" }],
+   ["hours", { "head": "Find the shop" }],
+   ["note", { "line": "Does something sound off?" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["quote", "sticker-reminder", "early-drop-off", "is-my-car-ready", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book a time", "short": "Book" },
+  "sticker-reminder": {
+   "label": "Sticker reminder",
+   "icon": "bell",
+   "soon": "They get a text before it runs out, and come back to you."
+  },
+  "early-drop-off": { "label": "Drop off early", "icon": "key", "soon": "Where to park and where the key goes." },
+  "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "quote": { "label": "Get a quote" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "State inspection", "note": "Bring cash for this one" },
+    { "name": "Wheel alignment" },
+    { "name": "Brakes" },
+    { "name": "Computer check", "note": "When a light comes on" },
+    { "name": "Tune-ups" },
+    { "name": "Exhaust" }
+   ]
+  }
+ ],
+ "book": { "what": ["State inspection", "Brakes", "Wheel alignment", "Tune-up", "Something else"] },
+ "about": {
+  "text": [
+   "Newcombs Auto Repair is at the corner of Broadway and Foundry Street in Wakefield. The shop does brakes, tune-ups, exhaust and wheel alignment, on foreign and domestic cars.",
+   "Coming in for a state inspection? Call before you come, and bring cash for that one."
+  ],
+  "photo": "board"
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we do"],
+   "parts": [["list", {}], ["note", { "line": "Does something sound off?" }]]
+  },
+  {
+   "id": "quote",
+   "nav": "Quote",
+   "head": ["What’s it doing?"],
+   "say": "Tell us the car and what’s wrong, and we’ll call you back.",
+   "parts": ["quote"]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": ["Bring it in"],
+   "say": "Pick a day and tell us what it needs.",
+   "parts": ["book", ["hours", { "head": ["Find the shop"] }]]
+  },
+  { "id": "about", "nav": "About", "head": ["At the corner of Foundry Street"], "parts": ["about"] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the shop"], "parts": ["hours"] }
+ ],
+ "notes": {
+  "beats": [
+   "Computer check: The computer finds what’s wrong, and good hands fix it.",
+   "Wheel alignment: Wheels set straight, so the car stops pulling to one side.",
+   "State inspection: Get your sticker right here. Call before you come."
+  ],
+  "src": "The sign is redrawn from your own on Broadway, just to show you how it could look."
+ }
+}

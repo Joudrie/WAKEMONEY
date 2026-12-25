@@ -1,0 +1,124 @@
+{
+ "kind": "salon",
+ "type": "lashes",
+ "style": "classic",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Angela’s Beauty Lounge",
+ "what": "Lashes and facials",
+ "at": "64 Albion St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(617) 694-0298",
+ "hours": {
+  "mon": ["10:00-19:00"],
+  "tue": ["10:00-19:00"],
+  "wed": ["10:00-19:00"],
+  "thu": ["10:00-19:00"],
+  "fri": ["10:00-19:00"],
+  "sat": [],
+  "sun": []
+ },
+ "colors": {
+  "main": "#5e0f48",
+  "second": "#ffc4ea"
+ },
+ "logo": { "file": "wings", "light": 1 },
+ "piece": {
+  "use": "wings",
+  "hint": "Tap the heart"
+ },
+ "home": {
+  "say": "Lashes, brows and facials on Albion Street in Wakefield.",
+  "photo": "full",
+  "parts": ["do", "list", "photos", "about", "hours", ["note", { "line": "Pick your look" }]]
+ },
+ "ok": { "65": "the lash lift is down as 65 minutes in our facts, art.mjs" },
+ "first": "book",
+ "second": "call",
+ "do": ["which-lash-set", "photos", "meet-the-team", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book online", "short": "Book" },
+  "which-lash-set": { "label": "Which lash set?", "icon": "eye", "soon": "Classic, hybrid and volume, side by side." },
+  "meet-the-team": { "label": "Meet the team", "icon": "users", "soon": "A photo and a few words about each person." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "Lash sets",
+   "cols": ["Angela", "Julia"],
+   "items": [
+    { "name": "Classic lash set", "price": ["$165", "$150"] },
+    { "name": "Hybrid lash set", "price": ["$175", "$170"] },
+    { "name": "Volume lash set", "price": ["$220", "$180"] },
+    { "name": "Mega volume lash set", "price": ["$300", "$250"] }
+   ]
+  },
+  {
+   "name": "Fills",
+   "note": "Julia’s are for two weeks. Three weeks is $10 more.",
+   "cols": ["Angela", "Julia"],
+   "items": [
+    { "name": "Classic lash fill", "price": ["$70", "$60"] },
+    { "name": "Hybrid lash fill", "price": ["$75", "$70"] },
+    { "name": "Volume lash fill", "price": ["$85", "$80"] }
+   ]
+  },
+  {
+   "name": "Lifts and tints",
+   "items": [
+    { "name": "Lash lift", "note": "65 minutes", "price": "$80" },
+    { "name": "Lash lift and tint", "price": "$90+" },
+    { "name": "Korean lash lift", "note": "60 minutes", "price": "$115" },
+    { "name": "Korean lift and tint", "note": "75 minutes", "price": "$130" },
+    { "name": "Lash tint", "price": "$15+" },
+    { "name": "Eyebrow tint", "price": "$15" }
+   ]
+  },
+  {
+   "name": "Facials",
+   "items": [
+    { "name": "Signature facial", "note": "60 minutes", "price": "$90" },
+    { "name": "Dermaplane facial", "note": "60 minutes", "price": "$100" },
+    { "name": "Deep pore facial", "note": "60 minutes", "price": "$120" },
+    { "name": "Collagen mask facial", "note": "75 minutes", "price": "$120" },
+    { "name": "Relaxation facial", "note": "75 minutes", "price": "$160" },
+    { "name": "Dermaplane and OxyTrio facial", "note": "60 minutes", "price": "$200" }
+   ]
+  },
+  {
+   "name": "Injectables",
+   "items": [
+    { "name": "Consultation with Holly", "note": "Goes toward your first treatment", "price": "$100" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "full", "alt": "A full, dark lash set on a green eye" },
+  { "file": "volume", "alt": "A volume lash set on a blue eye" },
+  { "file": "lift", "alt": "Lifted lashes and a shaped brow" },
+  { "file": "peel", "alt": "Hands holding four small peel bottles" }
+ ],
+ "book": {
+  "url": "https://angelasbeautylounge.glossgenius.com/book"
+ },
+ "about": {
+  "text": [
+   "Angela and Julia both do lashes, so there are two prices for each set. Pick the one you like and book online.",
+   "A signature facial takes an hour. We’re open until 7, Monday to Friday, at 64 Albion St."
+  ],
+  "photo": "volume"
+ },
+ "notes": {
+  "beats": [
+   "Lash sets: Classic, hybrid, volume and mega volume.",
+   "Facials: A signature facial is $90 for an hour.",
+   "Lash lifts: Your own lashes, lifted. Tint them while you’re here."
+  ],
+  "src": ""
+ }
+}

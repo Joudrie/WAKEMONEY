@@ -1,0 +1,2 @@
+/* on a computer the logo on the sign stays as big as the style wants (goes away once warm keeps .lh-box display:block) */
+@media(min-width:900px){.board h1.lh .lh-box{display:block}}

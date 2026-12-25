@@ -83,7 +83,7 @@ export default (S, D) => {
   S.tap = () => { boost = 1; duck = 1; swv += 3; burst(64); tv.x += (r() > .5 ? 1 : -1) * 1.1; tv.y += .7; lv += .9; };
   const tmp = V();
   return (dt, t, k) => {
-    age += dt; U.uT.value = still ? 3 : t; const inn = still ? 1 : pop(clamp(age * 1.15)), c = hump(k, .3, .85, 1.25, 1.6), p = hump(k, 1.4, 1.85, 2.2, 2.6), h = ss(k, 2.45, 2.95);
+    S.size = k ? 1.7 : 1.04; age += dt; U.uT.value = still ? 3 : t; const inn = still ? 1 : pop(clamp(age * 1.15)), c = hump(k, .3, .85, 1.25, 1.6), p = hump(k, 1.4, 1.85, 2.2, 2.6), h = ss(k, 2.45, 2.95);
     // the water lags behind your finger
     const da = S.a - lastA; lastA = S.a; const n = Math.max(1, Math.ceil(dt / .01)), q = U.uTilt.value; tv.x += -da * 3.8; lv += da * 1.2; for (let i = 0; i < n; i++) { const s = dt / n; tv.x += (-q.x * 46 - tv.x * 1.9) * s; tv.y += (-q.y * 46 - tv.y * 1.9) * s; q.x += tv.x * s; q.y += tv.y * s; lv += (-lean * 60 - lv * 5) * s; lean += lv * s; } q.x = clamp(q.x, -.32, .32); q.y = clamp(q.y, -.3, .3);
     boost *= Math.pow(.32, dt); duck = Math.max(0, duck - dt * .55); puff += ((boost > .25 ? 1 : 0) - puff) * Math.min(1, dt * 9); U.uChop.value = .011 + boost * .02 + Math.min(.02, Math.abs(tv.x) * .01) + c * .006; U.uWL.value = .72 + c * .12 - p * .04;

@@ -1,0 +1,99 @@
+{
+ "kind": "builder",
+ "type": "carpenter",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Halcon Carpentry",
+ "full": "Halcon Carpentry Inc.",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "phone": "(617) 820-1784",
+ "text": "(617) 820-1784",
+ "colors": {
+  "main": "#720104",
+  "second": "#e9b48a"
+ },
+ "what": "Carpenter",
+ "logo": { "big": "dark",
+  "file": "logo",
+  "plate": 0
+ },
+ "piece": {
+  "use": "house",
+  "hint": "Spin it",
+  "opt": { "built": 1, "wing": 0, "colors": { "wall": "#a9604a", "roof": "#54504f", "trim": "#ffffff", "door": "#ffffff", "deck": "#8a6a55" } }
+ },
+ "home": {
+  "say": "Decks, roofs, siding and paint, inside and out. The estimate is free.",
+  "google": "Decks, roofs, siding and paint in Saugus. The estimate is free.",
+  "photo": "deck",
+  "parts": [
+   "do",
+   ["beforeafter", { "head": ["The deck that came back"] }],
+   ["list", { "head": ["What we do"], "index": 0 }],
+   ["photos", { "head": ["One roof, start to finish"], "only": ["ridge", "bare", "ridge2", "chimney"] }],
+   ["about", { "head": ["Why the falcon?"], "more": "" }],
+   ["note", { "line": "What are we building?" }]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["text", "photos", "book", "roof-leaking", "pick-your-deck", "reviews"],
+ "actions": {
+  "quote": { "label": "Free estimate", "short": "Estimate" },
+  "text": { "label": "Text us a photo", "short": "Text" },
+  "photos": { "label": "Jobs we’ve done", "short": "Photos" },
+  "book": { "label": "Book a visit", "icon": "calendar-days", "soon": "They pick a day for you to come take a look." },
+  "roof-leaking": { "label": "Roof leaking?", "icon": "droplets", "soon": "They say where it drips and send you a photo." },
+  "pick-your-deck": { "label": "Pick your deck", "icon": "palette", "soon": "They pick the boards, the rails and the color before you drive out." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Decks", "note": "New ones built, old ones brought back" },
+    { "name": "Roofs", "note": "Replaced or repaired" },
+    { "name": "Siding" },
+    { "name": "Painting" },
+    { "name": "Exterior carpentry" },
+    { "name": "Interior carpentry" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "ridge", "alt": "After: the new shingles, all the way along the ridge" },
+  { "file": "bare", "alt": "Before: a roof stripped down to the boards" },
+  { "file": "ridge2", "alt": "New shingles and a new ridge cap" },
+  { "file": "chimney", "alt": "New shingles up to the chimney" },
+  { "file": "deck", "alt": "A finished deck with white posts, black balusters and brown steps" }
+ ],
+ "beforeAfter": [
+  { "before": "before", "after": "after", "say": "Same house, new deck" }
+ ],
+ "quote": {
+  "ask": ["What town are you in?", "When would you like it done?", "What do you want built or fixed?"],
+  "photos": 1
+ },
+ "about": {
+  "text": [
+   "Halcón is Spanish for falcon. That’s the bird landing inside the house in the logo.",
+   "A family-owned carpentry company with more than 10 years of experience, inside and out: decks, roofs, siding, paint and more. In 2025 it was a Neighborhood Favorite on Nextdoor."
+  ],
+  "photo": "sign"
+ },
+ "pages": [
+  { "id": "photos", "nav": "Photos", "head": ["Jobs we’ve done"], "parts": [["beforeafter", {  }], ["photos", { "head": ["More jobs"] }], ["note", { "line": "What are we building?" }]] },
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {  }], ["note", { "line": "What are we building?" }]] },
+  { "id": "quote", "nav": "Estimate", "head": ["Tell us about the job"], "say": "A few words and a photo or two is plenty.", "parts": [["quote", {  }]] },
+  { "id": "about", "nav": "About", "head": ["Why the falcon?"], "parts": [["about", {  }], ["note", { "line": "What are we building?" }]] }
+ ],
+ "notes": {
+  "beats": ["Decks: New ones built, old ones brought back.", "Roofs: Replaced or repaired, down to the bare boards when it needs it.", "Siding and paint: The outside of the house, start to finish."],
+  "src": "The logo and photos came from your own pages online, just to show you how it could look. At the top the logo is in one light color so it shows on the red."
+ }
+}

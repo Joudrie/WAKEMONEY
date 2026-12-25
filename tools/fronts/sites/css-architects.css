@@ -1,0 +1,2 @@
+/* the smallest phones: "Newburyport" under a narrow photo pushed the page 13px too wide */
+@media(max-width:359px){.p-photos .shot{min-width:0}.p-photos figcaption{padding-inline:3px}}

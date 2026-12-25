@@ -1,0 +1,4 @@
+/* only Tuesdays are known, so the bottom of the page has no table of hours */
+.foot .week{display:none}
+/* on a computer that is not tall the name starts under the logo, not behind it */
+@media(min-width:900px){[data-style=classic]:has(.h-row) .has-logo~main .frame{padding-top:178px}}

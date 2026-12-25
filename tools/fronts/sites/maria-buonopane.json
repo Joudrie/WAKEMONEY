@@ -1,0 +1,74 @@
+{
+ "kind": "realtor",
+ "style": "classic",
+ "wants": { "quote": 1, "area": 1, "moving": 1 },
+ "name": "Maria Buonopane",
+ "full": "Maria Buonopane, CENTURY 21 North East",
+ "what": "Real estate agent at CENTURY 21 North East",
+ "at": "270 Main Street",
+ "town": "Stoneham",
+ "state": "MA",
+ "zip": "02180",
+ "spot": "The CENTURY 21 North East office",
+ "area": ["Stoneham", "Lynnfield", "Back Bay"],
+ "phone": "(617) 799-9430",
+ "text": "(617) 799-9430",
+ "license": ["Broker: CENTURY 21 North East", "Maria’s license: MA 9059735"],
+ "colors": { "main": "#252526", "second": "#cdb97f" },
+ "piece": {
+  "use": "house",
+  "what": "A small white house with a red front door and a lavender wreath on it",
+  "hint": "Open the door",
+  "on": 0,
+  "opt": { "built": 1, "open": 1, "wreath": "#9c86dc", "shutters": "#2f3238", "flowers": "#a792e2", "colors": { "wall": "#f4efe4", "wing": "#e9e2d2", "roof": "#4a4e57", "door": "#b8252c", "green": "#4d8a52" } }
+ },
+ "home": {
+  "head": ["Buy, sell or rent", "a home"],
+  "say": "Help with houses, condos and apartments in Stoneham and the towns nearby.",
+  "parts": [
+   "do",
+   ["list", { "head": ["How I can help"] }],
+   ["about", { "head": ["Who you’d work with"] }],
+   ["area", { "head": ["Towns I know"] }],
+   ["find", { "head": ["Find me at the office"] }],
+   ["note", { "line": "Thinking of selling?" }]
+  ]
+ },
+ "first": "quote",
+ "second": "find-a-home",
+ "do": ["homes-for-sale", "rentals", "see-a-house", "text", "reviews", "directions"],
+ "actions": {
+  "quote": { "label": "Sell my home", "short": "Sell" },
+  "find-a-home": { "label": "Find a home", "icon": "search", "soon": "They tell you the town, the price and how many bedrooms. You get a message." },
+  "homes-for-sale": { "label": "Homes for sale", "icon": "house", "soon": "Your listings, taken down the day they sell." },
+  "rentals": { "label": "Rentals", "icon": "key", "soon": "They send the town, the rent they can pay and the day they need to move." },
+  "see-a-house": { "label": "See a house", "icon": "calendar-days", "soon": "They pick a house and a time. You get a message." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "text": { "label": "Text me" },
+  "directions": { "label": "The office" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Selling a home", "note": "From the asking price to the closing" },
+    { "name": "Buying a home", "note": "From the first showing to the keys" },
+    { "name": "Renting a home", "note": "Apartments too" },
+    { "name": "Condos", "note": "Buying one or selling one" }
+   ]
+  }
+ ],
+ "quote": { "type": "ask", "what": ["Sell a home", "Buy a home", "Rent a home"], "whatAsk": "What do you want to do?", "ask": ["Which town, or which address?", "When’s a good time to call?"], "words": "Can you call me about a home?" },
+ "about": {
+  "text": [
+   "I’m Maria Buonopane, a real estate agent with CENTURY 21 North East. The office is on Main Street in Stoneham.",
+   "I work with people who are buying, people who are selling, and people looking for a place to rent. I’m with you at every step."
+  ]
+ },
+ "pages": [
+  { "id": "services", "nav": "My help", "head": ["How I can help"], "parts": [["list", {}], ["note", { "line": "Not sure where to start? Call me." , "act": "call" }]] },
+  { "id": "quote", "nav": "Ask me", "head": ["Tell me about", "your home"], "say": "A few words, and I’ll call you back.", "parts": [["quote", {}]] },
+  { "id": "contact", "nav": "Reach me", "head": ["Reach me"], "say": "Call, text, or come by the office.", "parts": [["find", {}], ["area", { "head": ["Towns I know"] }]] }
+ ],
+ "notes": { "src": "The house up top is drawn. Your own photos would go there." }
+}

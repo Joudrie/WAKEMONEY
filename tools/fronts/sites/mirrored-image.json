@@ -1,0 +1,106 @@
+{
+ "kind": "salon",
+ "style": "photo",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Mirrored Image",
+ "full": "Mirrored Image Hair Design",
+ "at": "544 Salem St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "At the Lynnfield line",
+ "phone": "(781) 224-0123",
+ "hours": {
+  "tue": ["10:00-17:00"],
+  "wed": ["10:00-19:30"],
+  "fri": ["10:00-19:30"],
+  "thu": ["10:00-18:00"],
+  "sat": ["9:00-16:00"],
+  "sun": [],
+  "mon": []
+ },
+ "colors": {
+  "main": "#1c1c26",
+  "second": "#ffd6c2"
+ },
+ "logo": { "big": 1, "file": "logo", "plate": 1 },
+ "piece": {
+  "use": "mirror",
+  "hint": "Give it a spin"
+ },
+ "home": {
+  "say": "Cuts, color and updos on Salem Street, right on the Wakefield and Lynnfield line.",
+  "photo": "front",
+  "parts": ["do", ["list", { "head": ["What we do"] }], "photos", "about", ["hours", { "photo": "chairs" }], ["note", { "line": "See yourself" }]]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["weddings", "photos", "free-color-consult", "meet-the-stylists", "gift-cards", "directions"],
+ "actions": {
+  "prices": { "label": "Services", "short": "Services" },
+  "book": { "label": "Book a time", "short": "Book" },
+  "weddings": { "label": "Weddings", "icon": "heart", "soon": "They send the date and how many people need hair or makeup." },
+  "free-color-consult": { "label": "Free color consult", "icon": "palette", "soon": "They send a photo of their hair now and what they want." },
+  "meet-the-stylists": { "label": "Meet the stylists", "icon": "users", "soon": "A photo and a few words about each person." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
+ },
+ "list": [
+  {
+   "name": "Hair",
+   "items": [
+    { "name": "Cuts", "note": "Women, men and kids" },
+    { "name": "Wash and blowdry" },
+    { "name": "Flat ironing" },
+    { "name": "Deep conditioning" },
+    { "name": "Straightening or relaxing" }
+   ]
+  },
+  {
+   "name": "Color",
+   "note": "Free consultations by appointment.",
+   "items": [
+    { "name": "All-over color" },
+    { "name": "Foil highlights", "note": "Full or partial" },
+    { "name": "Color correction" }
+   ]
+  },
+  {
+   "name": "And more",
+   "items": [
+    { "name": "Weddings", "note": "Hair and makeup" },
+    { "name": "Updos" },
+    { "name": "Waxing" },
+    { "name": "Manicures" },
+    { "name": "The guys’ side", "note": "Its own space, mustache mirror and all" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "front", "alt": "The wash bowls and black cabinets inside the salon" },
+  { "file": "foils", "alt": "Long hair before and after foil highlights" },
+  { "file": "fade", "alt": "A men’s cut from the back, short on the sides" },
+  { "file": "bob", "alt": "A shiny red bob, from the side and the back" },
+  { "file": "shine", "alt": "Long, shiny brown hair from behind" },
+  { "file": "before", "alt": "Long brown hair before and after color" },
+  { "file": "chairs", "alt": "The styling chairs and mirrors" },
+  { "file": "mustache", "alt": "The mirror on the men’s side, with a carved mustache on top" }
+ ],
+ "about": {
+  "text": [
+   "We do cuts for women, men and kids, color and foils, and hair and makeup for weddings. Color consultations are free, just make an appointment.",
+   "The guys get their own side of the salon, with a mustache mirror and all."
+  ],
+  "photo": "mustache"
+ },
+ "notes": {
+  "beats": [
+   "Cut: Women, men and kids. Walk in when a chair’s open.",
+   "Color: One color, foils, or fixing the last one. Consultations are free.",
+   "For men: A quiet spot in the salon just for you, mustache mirror and all."
+  ],
+  "src": ""
+ }
+}

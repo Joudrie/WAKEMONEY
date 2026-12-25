@@ -1,0 +1,84 @@
+{
+ "kind": "gym",
+ "style": "bold",
+ "wants": { "book": 1, "moving": 1, "gallery": 1 },
+ "name": "Ultraflex Gym",
+ "at": "1201 Broadway",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "spot": "At Square One Mall, next to Best Buy. The gym has its own outside door.",
+ "phone": "(781) 327-6659",
+ "text": "(762) 347-9842",
+ "colors": { "main": "#0d0d0f", "second": "#e0302c" },
+ "logo": { "big": 1, "file": "logo", "plate": 0, "light": 1 },
+ "piece": {
+  "use": "biceps",
+  "hint": "Big flex",
+  "what": "Two arms that press a bar under the Ultraflex sign",
+  "opt": { "sign": "ULTRAFLEX", "plate": "ULTRAFLEX", "sleeve": "#17161b", "cuff": "#f2ede8", "skin": "#c98452", "plates": ["#1b1a1f", "#2a292f", "#1b1a1f"] }
+ },
+ "home": {
+  "say": "Red steel, free weights and 25,000 square feet at Square One Mall in Saugus.",
+  "photo": "floor",
+  "parts": [
+   "do",
+   ["photos", { "head": ["The red room"], "only": ["press", "bench"] }],
+   ["list", { "head": ["What’s inside"], "max": 6 }],
+   ["about", { "head": ["About the gym"] }],
+   ["faq", { "head": ["Good to know"] }],
+   ["note", { "line": "Come see the place" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["memberships", "personal-training", "machines", "text", "pro-shop", "directions"],
+ "actions": {
+  "book": { "label": "Book a tour", "short": "Tour" },
+  "text": { "label": "Text us", "short": "Text" },
+  "memberships": { "label": "Memberships", "icon": "id-card", "soon": "Every membership side by side, with what it costs." },
+  "personal-training": { "label": "Personal training", "icon": "biceps-flexed", "soon": "People will say what they want to work on and ask for a trainer." },
+  "machines": { "label": "The machines", "icon": "dumbbell", "soon": "Every machine by name and muscle, with a photo." },
+  "pro-shop": { "label": "Pro shop", "icon": "shirt", "soon": "The shirts and gear you have in the shop right now." }
+ },
+ "list": [
+  { "name": "", "items": [
+   { "name": "Free weights" },
+   { "name": "Plate-loaded machines" },
+   { "name": "Selectorized machines" },
+   { "name": "A separate leg room" },
+   { "name": "Personal training" },
+   { "name": "Pro shop", "note": "Workout clothing and gear" }
+  ] }
+ ],
+ "photos": [
+  { "file": "floor", "alt": "A red leg machine in front of rows of red machines", "focus": "60% 40%" },
+  { "file": "press", "alt": "A red incline press with a black bench" },
+  { "file": "bench", "alt": "A red bench on the black gym floor" },
+  { "file": "tower", "alt": "A tall red machine beside the strip of red carpet" }
+ ],
+ "book": {
+  "ask": "What would you like?",
+  "what": ["Look around", "Personal training", "Ask about memberships"]
+ },
+ "about": {
+  "text": [
+   "Ultraflex Gym has 25,000 square feet and rows of red machines at Square One Mall in Saugus. There are two floors, with a separate leg room.",
+   "The machines come from Arsenal Strength, Booty Builder, Hammer Strength, Legend, Panatta and Rogue."
+  ],
+  "photo": "tower"
+ },
+ "faq": [
+  ["When are you open?", "Call or text us for today’s hours."],
+  ["Where’s the door?", "Outside, next to Best Buy. You can’t get in through the mall."],
+  ["Got a question about your membership?", "Text (762) 347-9842 any time."]
+ ],
+ "ask": [
+  "Three listings show three different sets of hours. Which one is right?",
+  "Your old web address, ultraflexusa.com, now opens a gambling page. Do you still own it?",
+  "Is the sauna still there?",
+  "What do your memberships cost, and is there a day pass?"
+ ],
+ "ok": { "25": "25,000 square feet is their own description on Birdeye" },
+ "notes": { "src": "" }
+}

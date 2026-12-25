@@ -25,22 +25,23 @@ export const arcText = (g, txt, x, y, r, mid, flip) => { g.save(); g.translate(x
 export const blob = (size, op = .4, c0 = '0,0,0') => { const t = paint(256, 256, g => { const r = g.createRadialGradient(128, 128, 10, 128, 128, 128); r.addColorStop(0, `rgba(${c0},${op})`); r.addColorStop(1, `rgba(${c0},0)`); g.fillStyle = r; g.fillRect(0, 0, 256, 256); }); const m = new THREE.Mesh(new THREE.PlaneGeometry(size, size), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, toneMapped: false })); m.rotation.x = -Math.PI / 2; return m; };
 export const dust = (n, color, size) => { const g = new THREE.BufferGeometry(), a = new Float32Array(n * 3); g.setAttribute('position', new THREE.BufferAttribute(a, 3)); const t = paint(64, 64, c => { const r = c.createRadialGradient(32, 32, 0, 32, 32, 32); r.addColorStop(0, '#fff'); r.addColorStop(.35, '#fffc'); r.addColorStop(1, '#fff0'); c.fillStyle = r; c.fillRect(0, 0, 64, 64); }); const p = new THREE.Points(g, new THREE.PointsMaterial({ color, size, map: t, transparent: true, depthWrite: false, opacity: 1 })); p.a = a; p.frustumCulled = false; p.push = () => { g.attributes.position.needsUpdate = true; }; return p; };
 
-// One full-screen see-through canvas. Everything goes in S.R, which turns when you drag it.
-export const stage = box => {
+// One see-through canvas over the whole first screen, with the piece sitting in its own spot (zone). Everything goes in S.R, which turns when you drag it.
+// S.size: how much of the scene fits across. S.span: how much of the spot's width it may take. S.tall: how tall it is next to its width.
+export const stage = (box, zone) => {
   const r = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' }); r.setPixelRatio(Math.min(devicePixelRatio, 1.75)); r.toneMapping = THREE.ACESFilmicToneMapping; box.append(r.domElement);
   const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(28, 1, .1, 80), R = group(), T = group(R); scene.add(T);
   const pm = new THREE.PMREMGenerator(r); scene.environment = pm.fromScene(new RoomEnvironment(), .04).texture;
-  const S = { r, scene, cam, R, T, size: 1.5, tilt: .12, sway: 0, idle: .35, a: 0, v: 0, wide: false, box };
+  const S = { r, scene, cam, R, T, size: 1.5, tilt: .12, sway: 0, idle: .35, a: 0, v: 0, wide: false, box, zone, cx: 0, cy: 0, px: 1 };
   S.fit = () => {
-    const w = box.clientWidth, h = box.clientHeight; if (!w || !h) return; r.setSize(w, h, false); S.wide = w / h > .95; const q = s => document.querySelector(s), hr = q('.hero'), sv = hr.offsetHeight, y0 = hr.getBoundingClientRect().top, a = q('.name').getBoundingClientRect().bottom - y0, b = q('.end').getBoundingClientRect().top - y0, gap = Math.max(sv * .26, b - a);
-    const px = S.wide ? Math.min(sv * .74, w * .46) * (S.wideK || 1) : Math.min(w * (S.span || .84), (gap + 10) / (S.tall || 1)), px2 = Math.min(w * (S.span ? S.span + .02 : .9), sv * .46 / (S.tall || 1)), cy = S.wide ? sv * .53 : b - gap / 2 - 3, view = S.size * 2 * h / px; S.dist = view / 2 / Math.tan(cam.fov * Math.PI / 360);
-    cam.position.set(0, 0, S.dist); cam.aspect = w / h; cam.setViewOffset(w, h, S.wide ? -w * .225 : 0, h / 2 - cy, w, h); cam.updateProjectionMatrix(); S.grow = S.wide ? 1 : px2 / px; S.drop = S.wide ? 0 : (sv * .67 - (q('.quick') ? 34 : 0) - cy) * view / h;
+    const w = box.clientWidth, h = box.clientHeight; if (!w || !h) return; r.setSize(w, h, false); const b = box.getBoundingClientRect(), z = zone.getBoundingClientRect(); S.cx = z.left - b.left + z.width / 2; S.cy = z.top - b.top + z.height / 2;
+    S.px = Math.min(z.width * (S.span || .84), Math.min(z.height + 8, innerHeight * (innerWidth < 900 ? innerHeight > 500 ? .35 : .5 : .52)) / (S.tall || 1)); const view = S.size * 2 * h / S.px; S.dist = view / 2 / Math.tan(cam.fov * Math.PI / 360);
+    cam.position.set(0, 0, S.dist); cam.far = S.dist + 60; cam.aspect = w / h; cam.setViewOffset(w, h, w / 2 - S.cx, h / 2 - S.cy, w, h); cam.updateProjectionMatrix();
   };
-  new ResizeObserver(S.fit).observe(box);
-  let on = false, x = 0, x0 = 0, y0 = 0, far = 0; const c = r.domElement;
-  c.addEventListener('pointerdown', e => { on = true; x = x0 = e.clientX; y0 = e.clientY; far = 0; S.v = 0; });
+  const ro = new ResizeObserver(S.fit); ro.observe(box); ro.observe(zone);
+  let on = false, x = 0, x0 = 0, y0 = 0, far = 0;
+  zone.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; on = true; x = x0 = e.clientX; y0 = e.clientY; far = 0; S.v = 0; });
   addEventListener('pointermove', e => { if (!on) { return; } const d = e.clientX - x; x = e.clientX; far = Math.max(far, Math.hypot(e.clientX - x0, e.clientY - y0)); S.a += d * .0105; S.v = d * .55; if (far > 24) { document.body.classList.add('spun'); } });
-  const ray = new THREE.Raycaster(), up = e => { if (on && far < 7 && e.type == 'pointerup' && S.tap) { const b = c.getBoundingClientRect(); ray.setFromCamera(new THREE.Vector2((e.clientX - b.left) / b.width * 2 - 1, 1 - (e.clientY - b.top) / b.height * 2), cam); const hit = ray.intersectObject(R, true)[0]; if (hit) S.tap(hit); } on = false; }; addEventListener('pointerup', up); addEventListener('pointercancel', up);
+  const ray = new THREE.Raycaster(), up = e => { if (on && far < 7 && e.type == 'pointerup' && S.tap) { const b = r.domElement.getBoundingClientRect(); ray.setFromCamera(new THREE.Vector2((e.clientX - b.left) / b.width * 2 - 1, 1 - (e.clientY - b.top) / b.height * 2), cam); const hit = ray.intersectObject(R, true)[0]; if (hit) { S.tap(hit); document.body.classList.add('spun'); } } on = false; }; addEventListener('pointerup', up); addEventListener('pointercancel', up);
   const mo = { x: 0, y: 0 }; addEventListener('pointermove', e => { if (e.pointerType == 'mouse') { mo.x = e.clientX / innerWidth - .5; mo.y = e.clientY / innerHeight - .5; } });
   S.turn = (dt, t) => { if (!on) { S.a += S.v * dt; S.v *= Math.pow(.05, dt); if (S.sway) { S.a *= Math.pow(.35, dt); } else if (!still) S.a += S.idle * dt; } T.rotation.y += (mo.x * .3 - T.rotation.y) * .08; T.rotation.x += (S.tilt + mo.y * .16 - T.rotation.x) * .08; R.rotation.y = S.a + (S.sway && !still ? Math.sin(t * .75) * S.sway : 0); };
   T.rotation.x = S.tilt; return S;

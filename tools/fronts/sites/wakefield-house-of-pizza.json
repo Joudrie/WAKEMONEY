@@ -1,0 +1,200 @@
+{
+ "kind": "restaurant",
+ "type": "pizza",
+ "style": "bold",
+ "wants": {
+  "order": 1,
+  "moving": 1
+ },
+ "name": "Wakefield House of Pizza",
+ "at": "43 Tuttle St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-5580",
+ "hours": {
+  "tue": ["11:00-20:00"],
+  "wed": ["11:00-20:00"],
+  "thu": ["11:00-20:00"],
+  "fri": ["11:00-20:00"],
+  "sat": ["11:00-20:00"],
+  "sun": ["11:00-20:00"],
+  "mon": []
+ },
+ "colors": {
+  "main": "#d8191f",
+  "second": "#ffcf5a"
+ },
+ "logo": { "big": 1, "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "pizza",
+  "hint": "Tap to toss"
+ },
+ "home": {
+  "say": "Pizza and subs on Tuttle Street in Wakefield since 1971.",
+  "parts": [
+   "do",
+   ["list", { "head": ["The menu"], "only": ["Pizza"], "more": "Subs, calzones and the rest" }],
+   ["about", { "head": ["Since 1971"] }],
+   ["hours", { "head": ["Come eat"] }],
+   ["note", { "line": "Hungry?" }]
+  ]
+ },
+ "first": "order",
+ "second": "call",
+ "do": ["menu", "the-usual", "doordash", "deals", "party-orders", "directions"],
+ "actions": {
+  "order": { "label": "Order online", "short": "Order" },
+  "the-usual": { "label": "The usual", "icon": "repeat", "soon": "Regulars order the same thing again in two taps." },
+  "doordash": { "label": "DoorDash", "icon": "bike", "soon": "One tap to your DoorDash page." },
+  "deals": { "label": "Deals", "icon": "tag", "soon": "Tonight’s deal, right up front." },
+  "party-orders": { "label": "Party orders", "icon": "party-popper", "soon": "Ten large pies for Saturday, without a phone call." }
+ },
+ "list": [
+  {
+   "name": "Pizza",
+   "note": "A small is 10 inches, a large is 16.",
+   "cols": ["Small", "Large"],
+   "items": [
+    { "name": "Cheese pizza", "price": ["$10", "$18"] },
+    { "name": "Hawaiian pizza", "note": "Ham and pineapple", "price": ["$18.25", "$27.99"] },
+    { "name": "Special pizza", "note": "Onion, pepper, mushroom, sausage, bacon, pepperoni, hamburg", "price": ["$22.50", "$32.50"] },
+    { "name": "Meat Lovers pizza", "note": "Hamburg, pepperoni, sausage, bacon", "price": ["$19.99", "$30.50"] },
+    { "name": "Veggie pizza", "note": "Onion, pepper, mushroom, tomato, broccoli", "price": ["$19.99", "$30.50"] },
+    { "name": "Steak pizza", "note": "Shaved ribeye", "price": ["$19.99", "$30.50"] },
+    { "name": "Buffalo chicken pizza", "price": ["$19.99", "$30.50"] },
+    { "name": "BBQ chicken pizza", "price": ["$19.99", "$30.50"] },
+    { "name": "Grilled chicken pizza", "price": ["$19.99", "$30.50"] },
+    { "name": "Chicken finger pizza", "price": ["$19.99", "$30.50"] }
+   ]
+  },
+  {
+   "name": "Subs",
+   "cols": ["Small", "Large"],
+   "items": [
+    { "name": "Cheesesteak", "note": "Shaved ribeye", "price": ["$14.50", "$17.50"] },
+    { "name": "Steak bomb", "note": "Ribeye, onion, pepper, mushroom, salami, American", "price": ["$16.50", "$19"] },
+    { "name": "Chicken bomb", "price": ["$16.50", "$19"] },
+    { "name": "Italian sub", "price": ["$13.50", "$15.50"] },
+    { "name": "Meatball sub", "price": ["$13.50", "$15.50"] },
+    { "name": "Eggplant parm sub", "price": ["$13.50", "$15.50"] },
+    { "name": "Veal cutlet parm sub", "price": ["$13.50", "$15.50"] },
+    { "name": "Tuna sub", "price": ["$13.50", "$15.50"] },
+    { "name": "Turkey sub", "price": ["$13.50", "$15.50"] },
+    { "name": "Ham sub", "price": ["$13.50", "$15.50"] },
+    { "name": "Genoa salami sub", "price": ["$13.50", "$15.50"] },
+    { "name": "Sausage sub", "price": ["$14.50", "$17.50"] },
+    { "name": "Hamburger sub", "price": ["$14.50", "$17.50"] },
+    { "name": "Roast beef sub", "price": ["$14.50", "$17.50"] },
+    { "name": "BLT sub", "price": ["$14.50", "$17.50"] },
+    { "name": "Chicken cutlet sub", "price": ["$14.50", "$17.50"] },
+    { "name": "Chicken finger sub", "price": ["$14.50", "$17.50"] },
+    { "name": "Chicken kabob sub", "note": "Lettuce, tomato, feta, Greek dressing", "price": ["$14.50", "$17.50"] },
+    { "name": "Buffalo finger sub", "price": ["$15", "$18.25"] }
+   ]
+  },
+  {
+   "name": "Calzones",
+   "items": [
+    { "name": "Cheese calzone", "price": "$18" },
+    { "name": "Pepperoni calzone", "price": "$23.50" },
+    { "name": "Meatball calzone", "price": "$23.50" },
+    { "name": "Buffalo chicken calzone", "price": "$23.50" },
+    { "name": "Chicken parm calzone", "price": "$23.50" },
+    { "name": "Vegetarian calzone", "price": "$24.50" },
+    { "name": "Meat Lovers calzone", "price": "$24.50" },
+    { "name": "Steak and cheese calzone", "price": "$24.50" },
+    { "name": "Chicken, broccoli and cheese calzone", "price": "$25.50" }
+   ]
+  },
+  {
+   "name": "Dinners",
+   "items": [
+    { "name": "Chicken fingers or wings", "note": "Fries and onion rings", "price": "$18.99" },
+    { "name": "Buffalo fingers or wings", "note": "Fries and onion rings", "price": "$19.75" },
+    { "name": "Cheeseburger", "note": "With fries", "price": "$14.50" },
+    { "name": "Bacon cheeseburger", "note": "With fries", "price": "$18.25" },
+    { "name": "Chicken cutlet on a bulky roll", "note": "With fries", "price": "$14.50" }
+   ]
+  },
+  {
+   "name": "Spaghetti",
+   "note": "With bread and butter",
+   "items": [
+    { "name": "Spaghetti with meat sauce", "price": "$12.75" },
+    { "name": "Spaghetti with meatballs, sausage or eggplant", "price": "$16.25" },
+    { "name": "Spaghetti with veal or chicken cutlet", "price": "$16.25" },
+    { "name": "Spaghetti, parm style", "price": "$20.50", "note": "With any of the above" }
+   ]
+  },
+  {
+   "name": "Salads",
+   "items": [
+    { "name": "Garden salad", "price": "$10.75" },
+    { "name": "Greek salad", "price": "$13.50" },
+    { "name": "Salad with meat, tuna, Buffalo chicken or chicken kabob", "price": "$19.75" }
+   ]
+  },
+  {
+   "name": "Sides",
+   "items": [
+    { "name": "Fries", "price": "$7.50" },
+    { "name": "Onion rings", "price": "$7.50" },
+    { "name": "Mozzarella sticks", "note": "Ten", "price": "$12.50" },
+    { "name": "Chicken fingers", "note": "Seven", "price": "$17.50" },
+    { "name": "Wings", "note": "Ten", "price": "$17.50" },
+    { "name": "Buffalo fingers or wings", "price": "$18" }
+   ]
+  }
+ ],
+ "listAsOf": "These are the delivery app prices, the newest ones online. Call for the shop’s own.",
+ "about": {
+  "text": [
+   "Family owned for more than 50 years, at 43 Tuttle St in Wakefield. We make our own dough here every day.",
+   "There are 19 kinds of subs too, with calzones, spaghetti dinners and salads. Try your sub toasted."
+  ]
+ },
+ "pages": [
+  {
+   "id": "menu",
+   "nav": "Menu",
+   "head": ["The menu"],
+   "parts": [
+    ["list", { "say": "Before placing your order, please inform your server if a person in your party has a food allergy." }],
+    ["note", { "line": "Hungry?" }]
+   ]
+  },
+  {
+   "id": "order",
+   "nav": "Order",
+   "head": ["Order for pickup"],
+   "parts": [
+    "order"
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": ["Since 1971"],
+   "parts": [
+    ["about", { "head": [] }]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": ["Come eat"],
+   "parts": [
+    ["hours", {}]
+   ]
+  }
+ ],
+ "notes": {
+  "beats": [
+   "Fresh dough: We make our own here every day.",
+   "Two sizes: A small is 10 inches. A large is 16.",
+   "Since 1971: Family owned for more than 50 years."
+  ],
+  "src": "The logo came from your printed menu and the prices from a delivery app, just to show you how it could look."
+ }
+}

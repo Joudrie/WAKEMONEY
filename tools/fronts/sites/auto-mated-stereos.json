@@ -1,0 +1,101 @@
+{
+ "kind": "garage",
+ "type": "stereo",
+ "style": "bold",
+ "wants": { "quote": 1, "moving": 1 },
+ "name": "Auto-Mated Stereos",
+ "at": "110 Albion St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "what": "Car stereo shop",
+ "phone": "(781) 246-0045",
+ "hoursNote": "Open weekdays",
+ "social": { "facebook": "https://www.facebook.com/AutomatedStereos/" },
+ "colors": { "main": "#1d2c8c", "second": "#ff9347" },
+ "piece": { "use": "speaker", "hint": "Tap for bass" },
+ "home": {
+  "say": "Car audio, remote starters and backup cameras on Albion Street in Wakefield.",
+  "photo": "front",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we", "put in"] }],
+   ["about", { "head": ["More than", "stereos"], "max": 2, "more": "More about us" }],
+   ["hours", { "head": ["Find", "the shop"] }],
+   ["note", { "line": "What do you drive?" }]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["book", "our-installs", "what-fits-my-car", "remote-start", "reviews", "directions"],
+ "actions": {
+  "quote": { "label": "Get a price", "short": "Price" },
+  "our-installs": {
+   "label": "Our installs",
+   "icon": "images",
+   "soon": "Photos of the cars you’ve done, big and easy to swipe."
+  },
+  "what-fits-my-car": { "label": "What fits my car?", "icon": "car", "soon": "They pick their car and see what goes in it." },
+  "remote-start": {
+   "label": "Remote start",
+   "icon": "snowflake",
+   "soon": "A page just for it, ready for the first cold morning."
+  },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "book": {
+   "label": "Book an install",
+   "short": "Book",
+   "icon": "calendar-days",
+   "soon": "People pick a day here. You say yes, or call them with another one."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Car audio" },
+    { "name": "Remote starters" },
+    { "name": "Backup cameras" },
+    { "name": "Bluetooth" },
+    { "name": "Navigation" },
+    { "name": "Alarms" },
+    { "name": "Lights" },
+    { "name": "Boats too" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "front", "alt": "The Auto-Mated Stereos shop on Albion Street, with its blue awning", "focus": "50% 0%" }
+ ],
+ "about": {
+  "text": [
+   "Auto-Mated Stereos is at 110 Albion St in Wakefield, and we do way more than stereos. We put in alarms, lights, Bluetooth and navigation too, and we work on boats.",
+   "Every install comes with a full one year warranty."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we put in"],
+   "parts": [["list", {}], ["note", { "line": "What do you drive?" }]]
+  },
+  {
+   "id": "quote",
+   "nav": "Price",
+   "head": ["What do you want put in?"],
+   "say": "Tell us the car, and we’ll call you with a price.",
+   "parts": ["quote"]
+  },
+  { "id": "about", "nav": "About", "head": ["More than stereos"], "parts": ["about"] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the shop"], "parts": ["hours"] }
+ ],
+ "notes": {
+  "beats": [
+   "Louder and clearer: New speakers and stereos, put in right here.",
+   "See behind you: We add backup cameras to cars that didn’t come with one.",
+   "Get in a warm car: With a remote starter, you start it from inside the house."
+  ],
+  "src": ""
+ }
+}

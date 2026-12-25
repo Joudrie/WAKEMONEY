@@ -1,0 +1,92 @@
+{
+ "kind": "salon",
+ "style": "bold",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Manoo Hair Studio",
+ "at": "4 Railroad Ave",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Suite 209",
+ "phone": "(857) 417-4724",
+ "hours": {
+  "tue": ["9:30-14:45"],
+  "wed": ["9:30-14:45"],
+  "thu": ["9:30-14:45"],
+  "fri": ["9:30-18:00"],
+  "sat": ["9:00-18:00"],
+  "sun": [],
+  "mon": []
+ },
+ "colors": {
+  "main": "#1a1213",
+  "second": "#f0c232"
+ },
+ "logo": { "file": "logo", "plate": 0 },
+ "piece": {
+  "use": "crown",
+  "hint": "Shake it"
+ },
+ "home": {
+  "say": "Braids, locs, cuts and color on Railroad Avenue in Wakefield.",
+  "photo": "waves",
+  "parts": ["do", "list", "photos", "about", "hours", ["note", { "line": "Who’s next?" }]]
+ },
+ "pages": [
+  { "id": "prices", "nav": "Prices", "head": ["What it costs"], "parts": [["list", {}], ["note", { "line": "Who’s next?" }]] },
+  { "id": "photos", "nav": "Photos", "head": ["Our work"], "parts": [["photos", {}], ["note", { "line": "Who’s next?" }]] },
+  { "id": "about", "nav": "About", "head": ["About the salon"], "parts": [["about", { "head": [] }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Come see us"], "parts": [["hours", {}]] }
+ ],
+ "first": "book",
+ "second": "call",
+ "do": ["photos", "show-me", "before-you-come", "weddings", "gift-cards", "directions"],
+ "actions": {
+  "book": { "label": "Book now", "short": "Book" },
+  "before-you-come": { "label": "Before you come", "icon": "circle-help", "soon": "Washed, blown out, bring your own hair? They read it here first." },
+  "weddings": { "label": "Weddings", "icon": "heart", "soon": "They send the date and how many people need hair or makeup." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "show-me": { "label": "Show me the style", "icon": "camera", "soon": "They send a picture of the hair they want before they come in." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Knotless braids", "price": "$300+" },
+    { "name": "Cornrows", "price": "$100+" },
+    { "name": "Sisterlocks", "price": "Varies" },
+    { "name": "Dreadlocks", "price": "$160+" },
+    { "name": "Women’s cut", "price": "$80+" },
+    { "name": "Updo", "price": "$125" },
+    { "name": "Silk press", "price": "$150+" },
+    { "name": "Hair extensions", "price": "$250+" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "waves", "alt": "Short black hair in shiny waves, from behind" },
+  { "file": "sisterlocks", "alt": "Rows of sisterlocks with clean parts" },
+  { "file": "updo", "alt": "A dark curled updo with copper lights, from behind" }
+ ],
+ "book": {
+  "url": "https://booksy.com/en-us/225679_manoo-hair-studio_skin-care_22306_wakefield"
+ },
+ "about": {
+  "text": [
+   "Knotless braids, cornrows, sisterlocks, a silk press, a short cut or a whole new color. Pick one, or send a picture of what you want.",
+   "Book your own time on Booksy. The studio is in Suite 209 at 4 Railroad Ave."
+  ],
+  "photo": "card"
+ },
+ "notes": {
+  "beats": [
+   "Braids: Knotless braids, cornrows and African braiding.",
+   "Locs: Instant locs, sisterlocks and dreadlocks.",
+   "Waves: Short cuts, a silk press, and color too."
+  ],
+  "src": "The logo, photos and prices came from your own Booksy page, just to show you how it could look."
+ }
+}

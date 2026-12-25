@@ -1,0 +1,141 @@
+{
+ "kind": "restaurant",
+ "type": "truck",
+ "what": "Hot dog truck",
+ "style": "warm",
+ "wants": {
+  "moving": 1
+ },
+ "name": "Fred’s Franks",
+ "at": "Quannapowitt Pkwy",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "At Lowell Street, on the grass by the lake. Cash or Venmo.",
+ "phone": "(978) 818-0861",
+ "hoursNote": "Monday to Saturday, from 10:30 AM. Closed Sunday. In bad weather, call first.",
+ "colors": {
+  "main": "#7c0f12",
+  "second": "#ffcf2e"
+ },
+ "piece": {
+  "use": "hotdog",
+  "hint": "Tap for toppings"
+ },
+ "home": {
+  "say": "Hot dogs and sausages grilled over charcoal, by the lake in Wakefield.",
+  "parts": [
+   "do",
+   ["list", { "head": ["Straight off", "the board"], "only": ["The Shnurble", "Hot dogs"], "more": "The whole menu" }],
+   ["about", { "head": ["Down by the lake"] }],
+   ["hours", { "head": ["Where the truck is"] }],
+   ["faq", { "head": ["Good to know"] }],
+   ["note", { "line": "See you by the lake" }]
+  ]
+ },
+ "first": "contact",
+ "second": "call",
+ "do": ["menu", "truck-alerts", "order-ahead", "book-the-truck", "directions", "reviews"],
+ "actions": {
+  "contact": { "label": "Open today?", "short": "Open?", "icon": "clock" },
+  "truck-alerts": { "label": "Truck alerts", "icon": "bell", "soon": "They get a text on the days the truck is out." },
+  "order-ahead": { "label": "Order ahead", "icon": "shopping-bag", "soon": "People send the order first and pick it up at the window." },
+  "book-the-truck": { "label": "Book the truck", "icon": "truck", "soon": "Parties, games and cookouts. They send the date, you call them back." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "The Shnurble",
+   "note": "Carl’s own. A Pearl hot dog and two pieces of chourico on sweet cabbage, with mayo and special sauce.",
+   "items": [
+    { "name": "Mini Shnurble", "price": "$8" },
+    { "name": "Regular Shnurble", "price": "$11" },
+    { "name": "Jumbo Shnurble", "price": "$12" },
+    { "name": "Super Shnurble", "price": "$13" }
+   ]
+  },
+  {
+   "name": "Hot dogs",
+   "note": "Pearl, all beef, natural casing.",
+   "items": [
+    { "name": "Regular hot dog", "price": "$5" },
+    { "name": "Jumbo hot dog", "price": "$8" },
+    { "name": "Monster hot dog", "price": "$12" }
+   ]
+  },
+  {
+   "name": "Off the grill",
+   "cols": ["Small", "Large"],
+   "items": [
+    { "name": "Shaggy Dog", "note": "A hot dog with pastrami", "price": ["$8", "$12"] },
+    { "name": "Linguica, kielbasa, chourico or bratwurst", "price": ["$8", "$12"] },
+    { "name": "Chicken tenderloin sandwich", "price": ["$8", "$12"] }
+   ]
+  },
+  {
+   "name": "Sausages",
+   "note": "Peppers and onions are $1 more.",
+   "items": [
+    { "name": "Any sausage", "note": "Sweet, hot, Chinese, sweet basil, garlic and cheese, broccoli and cheese, spicy chicken and gorgonzola", "price": "$12" }
+   ]
+  },
+  {
+   "name": "Burgers and sides",
+   "items": [
+    { "name": "Sirloin burger", "note": "A third of a pound", "price": "$9" },
+    { "name": "Shaggy Cow", "note": "A burger with pastrami", "price": "$12+" },
+    { "name": "Fried dough", "price": "$5" },
+    { "name": "Chips", "price": "$2" }
+   ]
+  }
+ ],
+ "listAsOf": "Prices are from a photo of the board and may have gone up. Ask at the window.",
+ "about": {
+  "text": [
+   "A hot dog truck on the grass by Lake Quannapowitt, where the parkway meets Lowell Street. Your dog goes over charcoal while you wait.",
+   "Besides the dogs there are sausages, burgers, linguica and fried dough. We take cash or Venmo."
+  ]
+ },
+ "pages": [
+  {
+   "id": "menu",
+   "nav": "Menu",
+   "head": ["The menu"],
+   "parts": [
+    ["list", { "say": "Before placing your order, please inform your server if a person in your party has a food allergy." }],
+    ["note", { "line": "See you by the lake" }]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": ["Down by the lake"],
+   "parts": [
+    ["about", { "head": [] }],
+    ["faq", { "head": ["Good to know"] }]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Find us",
+   "head": ["Where the truck is"],
+   "parts": [
+    ["hours", {}]
+   ]
+  }
+ ],
+ "faq": [
+  ["What’s a Shnurble?", "A Pearl hot dog and two pieces of chourico on sweet cabbage, with mayo and special sauce. It comes in four sizes."],
+  ["How do I pay?", "Cash or Venmo."],
+  ["What if the weather is bad?", "Call first, at (978) 818-0861."],
+  ["What else is on the grill?", "Sausages, burgers, linguica, kielbasa, bratwurst and chicken. There’s fried dough too."]
+ ],
+ "notes": {
+  "beats": [
+   "The Shnurble: A Pearl hot dog, chourico, sweet cabbage and special sauce.",
+   "Off the coals: Grilled over charcoal while you wait.",
+   "Pearl dogs: All beef, natural casing, from a regular up to the Monster."
+  ],
+  "src": "The menu came from a photo of your board, just to show you how it could look."
+ }
+}

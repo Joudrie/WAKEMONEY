@@ -1,0 +1,93 @@
+{
+ "kind": "salon",
+ "type": "massage",
+ "style": "photo",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Izumi Yuki Massage",
+ "full": "Izumi Yuki Massage Therapy",
+ "at": "15 Richardson Ave",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Top floor",
+ "phone": "(781) 224-4899",
+ "hours": {
+  "mon": ["10:00-20:00"],
+  "tue": ["10:00-20:00"],
+  "wed": ["10:00-20:00"],
+  "thu": ["10:00-20:00"],
+  "fri": ["10:00-20:00"],
+  "sat": ["10:00-19:00"],
+  "sun": ["10:00-18:00"]
+ },
+ "colors": {
+  "main": "#6b3015",
+  "second": "#f3d3a0"
+ },
+ "logo": { "file": "mark", "plate": 0 },
+ "piece": {
+  "use": "knot",
+  "hint": "Pull it loose"
+ },
+ "home": {
+  "say": "Massage and reflexology on Richardson Avenue in Wakefield, open seven days.",
+  "photo": "lotus",
+  "parts": ["do", ["list", { "head": ["What we do"] }], "about", ["hours", { "photo": "desk" }], ["note", { "line": "Where does it hurt?" }]]
+ },
+ "ok": { "80": "the Signature Combo is 80 to 90 minutes in our facts, art.mjs", "90": "the same line" },
+ "book": { "what": ["Deep tissue massage", "Shiatsu", "Reflexology", "Something else"] },
+ "first": "book",
+ "second": "call",
+ "do": ["prices", "which-massage", "first-visit", "photos", "gift-cards", "directions"],
+ "actions": {
+  "prices": { "label": "Services", "short": "Services" },
+  "book": { "label": "Book a time", "short": "Book" },
+  "which-massage": { "label": "Which massage?", "icon": "circle-help", "soon": "They say where it hurts and it picks one off your list." },
+  "first-visit": { "label": "First visit", "icon": "clipboard-list", "soon": "What to wear, when to show up and what to tell us." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Deep tissue massage" },
+    { "name": "Sports massage" },
+    { "name": "Shiatsu" },
+    { "name": "Thai massage" },
+    { "name": "Tui Na" },
+    { "name": "Trigger point massage" },
+    { "name": "Hot bamboo massage" },
+    { "name": "Prenatal massage" },
+    { "name": "Lymphatic drainage" },
+    { "name": "Reflexology" },
+    { "name": "Face massage" },
+    { "name": "Signature Combo", "note": "80 to 90 minutes" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "lotus", "alt": "Pink lotus paintings around a shelf of bowls and plants", "focus": "0% 40%" },
+  { "file": "tables", "alt": "Two massage tables side by side in a quiet room" },
+  { "file": "desk", "alt": "The front desk with lucky bamboo in a blue and white pot" },
+  { "file": "oils", "alt": "Little bottles of oil on a round black stand" },
+  { "file": "chairs", "alt": "Two soft blue armchairs in the corner", "focus": "18% 50%" }
+ ],
+ "about": {
+  "text": [
+   "A massage place on the top floor at 15 Richardson Ave in Wakefield. There’s deep tissue, shiatsu, Thai massage, Tui Na, hot bamboo and reflexology.",
+   "Prenatal massage and lymphatic drainage are on the list too. Not sure what you need? Call and say where it hurts."
+  ],
+  "photo": "chairs"
+ },
+ "notes": {
+  "beats": [
+   "Got a knot?: Sports massage, trigger points, shiatsu or Thai. Say where it’s tight.",
+   "Hot bamboo: A massage with warm bamboo, rolled slowly over tight muscles.",
+   "Signature Combo: Eighty to ninety minutes with nowhere to be. Call to pick a time."
+  ],
+  "src": "The logo is redrawn from your own door and the photos came from your Google page, just to show you how it could look."
+ }
+}

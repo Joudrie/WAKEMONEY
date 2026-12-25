@@ -1,0 +1,110 @@
+{
+ "kind": "pets",
+ "style": "clean",
+ "wants": {
+  "book": 1,
+  "gallery": 0,
+  "moving": 1
+ },
+ "name": "Lefty’s Place",
+ "what": "Dog groomer",
+ "at": "85 Albion St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(978) 417-2953",
+ "colors": {
+  "main": "#3a0f52",
+  "second": "#35d6c8"
+ },
+ "piece": {
+  "use": "paw",
+  "hint": "High five"
+ },
+ "home": {
+  "say": "On Albion Street, one dog at a time.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"], "index": 0, "max": 0 }],
+   ["about", { "head": ["One dog", "at a time"] }],
+   ["hours", { "head": ["Bring them in"] }],
+   ["note", { "line": "Somebody need a bath?" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["prices-by-size", "nervous-dog", "send-a-photo", "first-visit", "gift-cards", "directions"],
+ "actions": {
+  "book": { "label": "Ask for a spot", "short": "Book" },
+  "prices-by-size": { "label": "Prices by size", "icon": "tag", "soon": "Small dog, big dog, extra fluffy dog." },
+  "nervous-dog": { "label": "Nervous dog?", "icon": "heart", "soon": "They tell you what scares the dog before they walk in." },
+  "first-visit": { "label": "First visit", "icon": "clipboard-list", "soon": "What to bring and what to tell you about the dog." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They send a picture of the coat, so you know how long to set aside." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Dog grooming", "note": "Made to fit your dog" },
+    { "name": "Bathing", "note": "Right down between the toes" },
+    { "name": "Nail trimming", "note": "No more clicking across the floor" },
+    { "name": "Coat care", "note": "Tangles out, shine in" }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "When it’s your dog’s turn, it’s only your dog’s turn. Tell us about the coat and the nails, and we’ll fit the visit to your dog.",
+   "Got a nervous one? Tell us before you walk in."
+  ]
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we do"],
+   "parts": [
+    ["list", {}],
+    ["note", { "line": "Somebody need a bath?" }]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Book",
+   "head": ["Ask for a spot"],
+   "parts": [
+    ["book", {}],
+    ["hours", { "head": ["Bring them in"] }]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": ["One dog", "at a time"],
+   "parts": [
+    ["about", { "head": [] }]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": ["Bring them in"],
+   "parts": [
+    ["hours", {}]
+   ]
+  }
+ ],
+ "book": {
+  "what": ["Dog grooming", "Bathing", "Nail trimming", "Coat care"],
+  "ask": "What does your dog need?"
+ },
+ "notes": {
+  "beats": [
+   "Bath: Washed and rinsed, right down between the toes.",
+   "Nails: Trimmed short. No more clicking across the floor.",
+   "Coat care: Tangles out, shine in. Fluffy stays fluffy."
+  ],
+  "src": "The services came from your page on makeitwakefield.com, just to show you how it could look."
+ }
+}

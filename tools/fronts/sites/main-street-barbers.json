@@ -1,0 +1,70 @@
+{
+ "kind": "barber",
+ "style": "classic",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Main Street Barbers",
+ "at": "16 Princess St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 587-1589",
+ "hoursNote": "Closed Tuesdays",
+ "colors": {
+  "main": "#161616",
+  "second": "#e8413a"
+ },
+ "logo": { "file": "logo", "plate": 1 },
+ "motif": "check",
+ "piece": {
+  "use": "pole",
+  "hint": "Spin it"
+ },
+ "home": {
+  "say": "Haircuts, beard trims and hot towel shaves on Princess Street in Wakefield.",
+  "rows": [["Haircut, 20 minutes", "$35"]]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["wait-time", "pick-your-barber", "haircuts", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book a cut", "short": "Book" },
+  "wait-time": { "label": "Wait time", "icon": "hourglass", "soon": "How long the wait is right now." },
+  "pick-your-barber": { "label": "Pick your barber", "icon": "users", "soon": "A photo of each barber and the days they’re in." },
+  "haircuts": { "label": "Haircuts", "icon": "images", "soon": "Photos of your cuts, so they can point at one." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Haircut", "note": "20 minutes", "price": "$35" },
+    { "name": "Kids cut", "note": "20 minutes", "price": "$30" },
+    { "name": "Senior cut", "note": "20 minutes", "price": "$30" },
+    { "name": "Haircut and beard", "note": "40 minutes", "price": "$45" },
+    { "name": "Hot towel shave", "note": "20 minutes", "price": "$40" },
+    { "name": "Haircut and hot towel shave", "note": "40 minutes", "price": "$65" }
+   ]
+  }
+ ],
+ "book": {
+  "url": "https://booksy.com/en-us/139187_main-street-barbers_barber-shop_22306_wakefield"
+ },
+ "about": {
+  "text": [
+   "A barber shop at 16 Princess St in Wakefield. A haircut takes about 20 minutes, or 40 if you want the beard or a hot towel shave with it.",
+   "Pick your time on Booksy, or call the shop. We’re closed Tuesdays."
+  ]
+ },
+ "notes": {
+  "beats": [
+   "20 minute haircuts: Add the beard and it’s about 40.",
+   "Kids and seniors: Haircuts are $30 instead of $35.",
+   "Hot towel shave: On its own, or right after your haircut."
+  ],
+  "src": "The logo and prices came from your own pages online, just to show you how it could look."
+ }
+}

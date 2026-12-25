@@ -1,0 +1,79 @@
+{
+ "kind": "dentist",
+ "style": "classic",
+ "wants": { "moving": 1, "docs": 0 },
+ "name": "Agape Dentist",
+ "at": "576 Main Street",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "phone": "(781) 935-2200",
+ "social": { "facebook": "https://www.facebook.com/agapedentist" },
+ "license": ["Dentist: Dr. Ghada S. Massabni, DMD, DDS"],
+ "hours": { "mon": ["9:00-17:00"], "tue": ["11:00-19:00"], "wed": ["11:00-19:00"], "thu": ["9:00-17:00"], "fri": ["appt"], "sat": ["appt"], "sun": [] },
+ "colors": { "main": "#3f7075", "second": "#f0d9a8" },
+ "logo": { "big": 1, "file": "logo", "plate": 0, "light": 1 },
+ "piece": {
+  "use": "tooth",
+  "what": "A shiny tooth with little hearts around it",
+  "hint": "Say hi",
+  "on": 0,
+  "opt": { "brush": "#518286", "face3": "#173750", "hearts": "#ff93a2", "smile": 1, "smile": 1 }
+ },
+ "home": {
+  "head": ["Your teeth,", "looked after"],
+  "say": "Checkups, crowns, implants, Invisalign and care for kids on Main Street in Woburn. Open until 7 on Tuesday and Wednesday.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["people", { "head": ["Who you’ll see"] }],
+   ["about", { "head": ["About the office"] }],
+   ["hours", { "head": ["The office"] }],
+   ["faq", { "head": ["Good to know"] }],
+   ["note", { "line": "Tooth hurts? Call us.", "act": "call" }]
+  ]
+ },
+ "first": "call",
+ "second": "services",
+ "do": ["ask-for-a-visit", "one-day-crowns", "insurance", "new-patient-forms", "pay-a-bill", "directions"],
+ "actions": {
+  "call": { "label": "Call the office", "short": "Call" },
+  "ask-for-a-visit": { "label": "Ask for a visit", "icon": "calendar-days", "soon": "They pick a day and say what it’s about. You call back with a time." },
+  "one-day-crowns": { "label": "One day crowns", "icon": "sparkles", "soon": "How it works, start to finish, in a few plain steps." },
+  "insurance": { "label": "Insurance we take", "icon": "shield-check", "soon": "A list, so nobody has to call and ask." },
+  "new-patient-forms": { "label": "New patient forms", "icon": "clipboard-list", "soon": "Filled out at home, not in the waiting room." },
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." }
+ },
+ "list": [
+  { "name": "Checkups and gums", "items": [ { "name": "Checkups and cleanings" }, { "name": "Oral cancer screening" }, { "name": "Deep cleaning and gum care" }, { "name": "Children’s dentistry" } ] },
+  { "name": "Fixing a tooth", "items": [ { "name": "One day crowns", "note": "Made and placed in the same visit" }, { "name": "Root canals" }, { "name": "Tooth extractions", "note": "Wisdom teeth too" }, { "name": "Oral surgery" } ] },
+  { "name": "Replacing teeth", "items": [ { "name": "Dental implants" }, { "name": "Dentures" } ] },
+  { "name": "Straighter and whiter", "items": [ { "name": "Invisalign" }, { "name": "Braces" }, { "name": "Veneers" }, { "name": "Whitening" } ] }
+ ],
+ "photos": [
+  { "file": "sign", "alt": "The Agape Dentist logo: a heart made of two grown-ups and a child, and the words Achieving Everlasting Healthy Smiles", "hide": 1 }
+ ],
+ "people": [
+  { "name": "Dr. Ghada S. Massabni", "job": "Dentist, DMD and DDS", "say": "A dentist for more than 30 years, trained at Damascus University and at Tufts." }
+ ],
+ "about": {
+  "text": [
+   "Agape is an old Greek word for love. The heart in the logo is two grown-ups leaning over a child.",
+   "“We believe that a dentist and a patient become a team,” the office writes. Dr. Massabni spends most of the time listening, to understand what worries you."
+  ],
+  "photo": "sign"
+ },
+ "faq": [
+  ["Do you take my insurance?", "We take most insurance. Call us with your card in your hand and we’ll check."],
+  ["How can I pay?", "Cash, check, debit, Visa, Mastercard, Discover or CareCredit."],
+  ["Can I come on a Friday or a Saturday?", "Yes, by appointment. Call and ask."],
+  ["Which languages do you speak?", "English and Arabic."]
+ ],
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", { "line": "Not sure what you need? Call and tell us.", "act": "call" }]] },
+  { "id": "about", "nav": "The office", "head": ["The office"], "parts": [["people", { "head": ["Who you’ll see"] }], ["about", { "head": ["The name"] }], ["faq", { "head": ["Good to know"] }]] },
+  { "id": "contact", "nav": "Find us", "head": ["Hours and", "directions"], "say": "Open until 7 on Tuesday and Wednesday.", "parts": [["hours", {}]] }
+ ],
+ "ok": { "30": "30+ years of experience, on Healthgrades", "7": "the hours, Tuesday and Wednesday until 7" },
+ "notes": { "src": "The logo is redrawn from your own so it stays sharp." }
+}

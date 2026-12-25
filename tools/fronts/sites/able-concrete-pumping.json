@@ -1,0 +1,77 @@
+{
+ "kind": "builder",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Able Concrete Pumping",
+ "at": "51 New Salem St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 245-1307",
+ "colors": {
+  "main": "#14181f",
+  "second": "#ffc51f"
+ },
+ "motif": "plain",
+ "what": "Concrete pumping",
+ "piece": {
+  "use": "boom",
+  "hint": "Say hi"
+ },
+ "home": {
+  "say": "For the spots a mixer truck can’t reach: out back, over the house or up a floor.",
+  "google": "Concrete pumping in Wakefield, for the spots a mixer truck can’t reach.",
+  "parts": ["do", ["list", { "head": ["What", "we pump"], "index": 0 }], ["about", { "head": ["The truck", "stays out front"], "more": "" }], ["note", { "line": "Got a pour coming up?" }]]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["get-a-price", "can-you-reach-it", "how-many-yards", "before-we-show-up", "where-we-work", "pay-a-bill"],
+ "actions": {
+  "quote": { "label": "Book a pump", "short": "Book", "icon": "calendar-days" },
+  "get-a-price": { "label": "Get a price", "icon": "file-text", "soon": "They tell you about the job. You send back a price." },
+  "can-you-reach-it": { "label": "Can you reach it?", "icon": "camera", "soon": "They send a photo of the spot and you say yes or no." },
+  "how-many-yards": { "label": "How many yards?", "icon": "calculator", "soon": "They type the length, width and depth and see how much to order." },
+  "before-we-show-up": { "label": "Before we show up", "icon": "clipboard-check", "soon": "Where to park the truck and what to have ready." },
+  "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." },
+  "pay-a-bill": { "label": "Pay a bill", "icon": "credit-card", "soon": "They pay by card. No waiting on a check." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Foundations", "guess": 1 },
+    { "name": "Floors & slabs", "guess": 1 },
+    { "name": "Concrete walls", "guess": 1 },
+    { "name": "Patios & pool decks", "note": "Around back, over the house", "guess": 1 },
+    { "name": "Upper floors", "guess": 1 },
+    { "name": "Hard to reach spots", "guess": 1 }
+   ]
+  }
+ ],
+ "quote": {
+  "ask": ["What day and time?", "How many yards?", "Where’s the pour, and what are we pumping?"]
+ },
+ "about": {
+  "text": [
+   "A mixer truck can only get so close. We pump the concrete the rest of the way: around the house, over it, or up to the next floor.",
+   "Call with the date, the address and how many yards. We’re on New Salem Street in Wakefield."
+  ]
+ },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we pump"], "parts": [["list", {  }], ["note", { "line": "Got a pour coming up?" }]] },
+  { "id": "quote", "nav": "Book", "head": ["Book a pump"], "say": "The date, the address and how many yards.", "parts": [["quote", {  }]] },
+  { "id": "about", "nav": "About", "head": ["The truck stays out front"], "parts": [["about", {  }], ["note", { "line": "Got a pour coming up?" }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Where we are"], "parts": [["hours", {  }], ["area", { "head": ["Where we work"] }]] }
+ ],
+ "notes": {
+  "beats": [
+   "Over the house: The truck stays out front. The concrete goes out back.",
+   "Up high: Upper floors and tall forms, straight from the hose.",
+   "Tight spots: If a wheelbarrow can’t get there, the boom can."
+  ],
+  "src": ""
+ }
+}

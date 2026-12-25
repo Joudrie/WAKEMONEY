@@ -1,0 +1,86 @@
+{
+ "kind": "lawyer",
+ "style": "classic",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Singer & Singer",
+ "full": "Singer & Singer, P.C.",
+ "at": "607 North Ave",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Suite 17-1",
+ "phone": "(781) 245-4560",
+ "colors": {
+  "main": "#4a0a1c",
+  "second": "#ffd24a"
+ },
+ "piece": {
+  "use": "typewriter",
+  "hint": "Type fast"
+ },
+ "home": {
+  "say": "A general law practice on North Avenue in Wakefield, since 1928.",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What we handle"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About the office"], "max": 1 }
+   ],
+   [
+    "hours",
+    { "head": ["The office"] }
+   ],
+   [
+    "note",
+    { "line": "Not sure if you need a lawyer? Call and ask" }
+   ]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["send-papers", "need-a-will", "buying-or-selling", "been-in-an-accident", "since", "directions"],
+ "actions": {
+  "book": { "label": "Set up a meeting", "short": "Meet" },
+  "send-papers": { "label": "Send papers", "icon": "upload", "soon": "A deed, a letter or a photo of it, before they come in." },
+  "need-a-will": { "label": "Need a will?", "icon": "scroll-text", "soon": "The easy questions, answered at home before you meet." },
+  "buying-or-selling": { "label": "Buying or selling?", "icon": "house", "soon": "What happens between the offer and the keys, step by step." },
+  "been-in-an-accident": { "label": "Been in an accident?", "icon": "car", "soon": "What to write down, what to keep and when to call." },
+  "since": { "label": "Since 1928", "icon": "history", "soon": "Your story, from Viola and Singer to now, with old photos." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Wills, trusts, probate & estates", "note": "Executors, trustees and guardians too" },
+    { "name": "Real estate", "note": "Buyers and sellers, homes and commercial property" },
+    { "name": "Family law", "note": "Adoption, custody, divorce, prenups" },
+    { "name": "Business law & corporations" },
+    { "name": "Business litigation" },
+    { "name": "Personal injury", "note": "Car accidents, slip and fall, job injuries" },
+    { "name": "Civil & criminal trial law" }
+   ]
+  }
+ ],
+ "about": {
+  "text": [
+   "A will, a house closing, an adoption, a business deal gone wrong or a day in court. It can all start in the same office.",
+   "That office goes back to 1928. Not sure what kind of lawyer you need? Call and tell us what’s going on."
+  ],
+  "photo": "sign"
+ },
+ "notes": {
+  "beats": [
+   "Good will: Wills, trusts and probate, signed and sealed.",
+   "Your keys: Real estate, for a home or a storefront. Buying or selling.",
+   "Family matters: Adoption, custody, divorce and prenups."
+  ],
+  "src": "The banner is redrawn from your own website and the list of services came from there too, just to show you how it could look."
+ }
+}

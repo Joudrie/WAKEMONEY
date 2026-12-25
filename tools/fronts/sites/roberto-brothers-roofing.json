@@ -1,0 +1,69 @@
+{
+ "kind": "roofer",
+ "style": "clean",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Roberto Brothers Roofing",
+ "at": "87 New Salem St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 246-7677",
+ "colors": {
+  "main": "#1f4279",
+  "second": "#ffb62e"
+ },
+ "what": "Roofer",
+ "piece": {
+  "use": "roof",
+  "hint": "Tap the roof"
+ },
+ "home": {
+  "say": "New roofs, leaks, skylights and gutters, on shingles and flat rubber.",
+  "google": "New roofs, leaks, skylights and gutters in Wakefield.",
+  "parts": ["do", ["list", { "head": ["What we do"], "index": 0 }], ["about", { "head": ["Shingle roofs and flat ones"], "more": "" }], ["note", { "line": "Leaking now?", "act": "call" }]]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["send-a-photo", "storm-damage", "before-after", "pick-your-shingles", "where-we-work", "reviews"],
+ "actions": {
+  "quote": { "label": "Get a quote", "short": "Quote" },
+  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the roof or the stain on the ceiling and send it." },
+  "storm-damage": { "label": "Storm damage", "icon": "cloud-lightning", "soon": "What to take photos of and who to call first." },
+  "before-after": { "label": "Before & after", "icon": "images", "soon": "Photos of your jobs, before and after." },
+  "pick-your-shingles": { "label": "Pick your shingles", "icon": "palette", "soon": "They see each color on a house first." },
+  "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [{ "name": "Whole new roofs" }, { "name": "Flat rubber roofs", "note": "Leaks found and fixed" }, { "name": "Skylights" }, { "name": "Storm damage" }, { "name": "Gutters" }]
+  }
+ ],
+ "quote": {
+  "ask": ["About how old is the roof?", "What town are you in?", "What’s going on with the roof?"]
+ },
+ "about": {
+  "text": [
+   "A roofing company on New Salem Street in Wakefield. We work on shingle roofs and flat rubber ones, from one small leak to the whole roof.",
+   "Got storm damage? Call and tell us what happened."
+  ]
+ },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {  }], ["note", { "line": "Leaking now?", "act": "call" }]] },
+  { "id": "quote", "nav": "Quote", "head": ["Tell us about the roof"], "say": "A few words is plenty.", "parts": [["quote", {  }]] },
+  { "id": "about", "nav": "About", "head": ["Shingle roofs and flat ones"], "parts": [["about", {  }], ["note", { "line": "Leaking now?", "act": "call" }]] },
+  { "id": "contact", "nav": "Contact", "head": ["Where we are"], "parts": [["hours", {  }], ["area", { "head": ["Where we work"] }]] }
+ ],
+ "notes": {
+  "beats": [
+   "New roof: Old shingles off, new ones on, and the yard cleaned up every day.",
+   "Skylights & leaks: Fixed at the source, on shingles or a flat rubber roof.",
+   "Gutters: So the rain runs away from the house, not into it."
+  ],
+  "src": "The list of jobs came from your Google reviews, just to show you how it could look."
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "kind": "garage",
+ "type": "tires",
+ "style": "warm",
+ "wants": { "quote": 1, "moving": 1 },
+ "name": "Bruhm’s Tire",
+ "full": "Bruhm’s Tire Service & Auto Repair",
+ "at": "99 Lincoln Ave",
+ "town": "Saugus",
+ "state": "MA",
+ "zip": "01906",
+ "what": "Tires and auto repair",
+ "phone": "(781) 233-2223",
+ "colors": { "main": "#b8232a", "second": "#f3e2b8" },
+ "logo": { "file": "logo", "plate": 1, "big": 1 },
+ "piece": { "use": "wheel", "hint": "Lift the car" },
+ "home": {
+  "say": "Tires, alignment, brakes and auto repair on Lincoln Avenue in Saugus, since 1958.",
+  "photo": "shop",
+  "parts": [
+   "do",
+   ["list", { "head": "What we do" }],
+   ["about", { "head": "More than tires", "max": 2, "more": "More about us" }],
+   ["hours", { "head": "Find the shop" }],
+   ["note", { "line": "Need tires?" }]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["book", "what-s-my-tire-size", "warning-light-on", "is-my-car-ready", "winter-tires", "directions"],
+ "actions": {
+  "quote": { "label": "Get a tire quote", "short": "Quote" },
+  "what-s-my-tire-size": {
+   "label": "What’s my tire size?",
+   "icon": "ruler",
+   "soon": "A picture that shows where the numbers are on the tire, and what they mean."
+  },
+  "warning-light-on": {
+   "label": "Warning light on?",
+   "icon": "triangle-alert",
+   "soon": "They tell you the car and which light, before they drive in."
+  },
+  "is-my-car-ready": { "label": "Is my car ready?", "icon": "car", "soon": "They check here instead of calling you." },
+  "winter-tires": {
+   "label": "Winter tires",
+   "icon": "snowflake",
+   "soon": "They book the swap before the first snow, not after."
+  },
+  "book": {
+   "label": "Book a service",
+   "short": "Book",
+   "icon": "calendar-days",
+   "soon": "People pick a day here. You say yes, or call them with another one."
+  }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Tires & alignment", "note": "When it’s worn out, or pulls to one side" },
+    { "name": "Brake repairs", "note": "When it squeaks or grinds" },
+    { "name": "Oil change", "note": "When the sticker says so" },
+    { "name": "Suspension work", "note": "When it bounces or clunks" },
+    { "name": "Exhaust services", "note": "When the whole street can hear you" },
+    { "name": "AC repair", "note": "When it only blows warm" },
+    { "name": "Engine diagnostics", "note": "When a light comes on" },
+    { "name": "Transmission services", "note": "When it slips or won’t shift" }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "shop", "alt": "The shop on Lincoln Ave, with the rock ledge behind it" }
+ ],
+ "about": {
+  "text": [
+   "Tires are in the name, but the shop takes care of the rest of the car too, from an oil change to the transmission.",
+   "Look for the charcoal building up against the rock ledge, with the garage bays down the left side."
+  ],
+  "photo": "board"
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we do"],
+   "parts": [["list", {}], ["note", { "line": "Need tires?" }]]
+  },
+  {
+   "id": "quote",
+   "nav": "Quote",
+   "head": ["Which tires?"],
+   "say": "The size is on the side of the tire. Not sure? Just tell us the car.",
+   "parts": ["quote"]
+  },
+  { "id": "about", "nav": "About", "head": ["More than tires"], "parts": ["about"] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the shop"], "parts": ["hours"] }
+ ],
+ "notes": {
+  "beats": [
+   "Brakes: If the pedal feels soft, don’t wait on it. Call the shop.",
+   "Tires: New tires, and an alignment so they wear evenly.",
+   "Since 1958: Cars have been coming here for more than 60 years."
+  ],
+  "src": "The sign, the photo and the list of services came from your own sign and pictures online, just to show you how it could look."
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "kind": "pets",
+ "style": "warm",
+ "wants": {
+  "book": 1,
+  "gallery": 0,
+  "moving": 1
+ },
+ "name": "Animal Attraction",
+ "full": "Animal Attraction Pet Grooming",
+ "what": "Pet groomer",
+ "at": "403 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 246-2212",
+ "colors": {
+  "main": "#1a1410",
+  "second": "#ffd23f"
+ },
+ "piece": {
+  "use": "magnet",
+  "hint": "Switch it off"
+ },
+ "home": {
+  "say": "Dog and cat grooming on Main Street in Wakefield.",
+  "photo": "front",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"], "index": 0, "max": 0 }],
+   ["about", { "head": ["Look for the", "picket fence"] }],
+   ["hours", { "head": ["Bring them in"] }],
+   ["note", { "line": "Somebody need a bath?" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["tell-us-about-them", "prices-by-size", "time-for-a-trim", "photos", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Book a groom", "short": "Book" },
+  "prices-by-size": { "label": "Prices by size", "icon": "tag", "soon": "Small dog, big dog, cat. So nobody has to ask." },
+  "time-for-a-trim": { "label": "Time for a trim", "icon": "bell", "soon": "They get a text when it’s been a while, and come back to you." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "tell-us-about-them": { "label": "Tell us about them", "icon": "paw-print", "soon": "Breed, size, age and what makes them nervous, before they walk in." },
+  "photos": { "label": "Photos", "icon": "camera", "soon": "Dogs and cats, going in and coming out." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Bath & brush", "guess": 1 },
+    { "name": "Haircuts", "note": "All over, or just a tidy", "guess": 1 },
+    { "name": "Nail clipping", "note": "Dogs and cats", "guess": 1 },
+    { "name": "Cat grooming", "guess": 1 },
+    { "name": "Puppy’s first groom", "guess": 1 }
+   ]
+  }
+ ],
+ "photos": [
+  { "file": "front", "alt": "The Animal Attraction storefront on Main Street, black with cream sign boards and a white picket fence in the windows", "focus": "50% 0%" }
+ ],
+ "about": {
+  "text": [
+   "Animal Attraction is a pet groomer at 403 Main St in Wakefield, for dogs and cats.",
+   "Look for the white picket fence in the window. Call to set up a time, and tell us who’s coming in."
+  ],
+  "photo": "boards"
+ },
+ "pages": [
+  {
+   "id": "services",
+   "nav": "Services",
+   "head": ["What we do"],
+   "parts": [
+    ["list", {}],
+    ["note", { "line": "Somebody need a bath?" }]
+   ]
+  },
+  {
+   "id": "book",
+   "nav": "Booking",
+   "head": ["Pick a day"],
+   "parts": [
+    ["book", {}],
+    ["hours", { "head": ["Bring them in"] }]
+   ]
+  },
+  {
+   "id": "about",
+   "nav": "About",
+   "head": ["Look for the", "picket fence"],
+   "parts": [
+    ["about", { "head": [] }]
+   ]
+  },
+  {
+   "id": "contact",
+   "nav": "Contact",
+   "head": ["Bring them in"],
+   "parts": [
+    ["hours", {}]
+   ]
+  }
+ ],
+ "book": {
+  "what": ["Bath", "Bath and haircut", "Nails", "Something else"],
+  "ask": "What do they need?"
+ },
+ "notes": {
+  "beats": [
+   "Bath time: A wash and a good brush, for dogs and cats.",
+   "Haircuts: A trim all over, ears to tail, or just a tidy.",
+   "Nails: Nail clipping for dogs and cats. The dog can’t look."
+  ],
+  "src": "The storefront photo came from your Google listing and the sign is redrawn from it, just to show you how it could look."
+ }
+}

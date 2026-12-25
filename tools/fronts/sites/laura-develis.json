@@ -1,0 +1,84 @@
+{
+ "kind": "realtor",
+ "style": "clean",
+ "wants": { "quote": 1, "book": 1, "moving": 1 },
+ "name": "Laura DeVelis",
+ "full": "Laura DeVelis, Lamacchia Realty",
+ "what": "Realtor at Lamacchia Realty",
+ "at": "186 Cambridge Road, Suite 4",
+ "town": "Woburn",
+ "state": "MA",
+ "zip": "01801",
+ "spot": "The Lamacchia Realty office. Look for the blue and white sign.",
+ "phone": "(339) 927-5519",
+ "email": "ldevelis@lamacchiarealty.com",
+ "social": { "instagram": "https://www.instagram.com/lauradevelis/" },
+ "license": ["Broker: Lamacchia Realty", "Laura’s license: MA 9070770"],
+ "colors": { "main": "#0a4166", "second": "#8cc6cc" },
+ "piece": {
+  "use": "crate",
+  "what": "A moving box with Laura’s name on it",
+  "hint": "Tap the box",
+  "opt": { "short": "LAURA", "line": "New address", "ink": "#0a4166", "dish": 1 }
+ },
+ "home": {
+  "head": ["Buying, selling,", "or both at once"],
+  "say": "Laura DeVelis is a Realtor with Lamacchia Realty who has lived in Woburn for more than 20 years.",
+  "photo": "office",
+  "parts": [
+   "do",
+   ["list", { "head": ["How I can help"] }],
+   ["facts", { "head": ["How it starts"], "steps": 1, "items": [
+     { "name": "A free call", "say": "15 minutes. You tell me what you’re thinking and when." },
+     { "name": "A look at the numbers", "say": "What homes like yours are going for right now." },
+     { "name": "A plan", "say": "Where to look, or how to show your home to buyers." }
+   ] }],
+   ["about", { "head": ["Who you’d work with"], "photo": "", "max": 9, "more": "More about me" }],
+   ["find", { "head": ["Find me at the office"] }],
+   ["note", { "line": "Thinking of a move? Start with a call.", "act": "book" }]
+  ]
+ },
+ "first": "quote",
+ "second": "book",
+ "do": ["book", "homes-for-sale", "lenders", "reviews", "instagram", "directions"],
+ "actions": {
+  "quote": { "label": "Free home valuation", "short": "Home value", "icon": "house" },
+  "book": { "label": "Free 15 minute call", "short": "Free call", "icon": "calendar-days" },
+  "homes-for-sale": { "label": "Homes for sale", "icon": "key", "soon": "Your listings, taken down the day they sell." },
+  "lenders": { "label": "Need a lender?", "icon": "landmark", "soon": "The lenders you’d send a friend to, with a number for each." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." },
+  "directions": { "label": "The office" }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Selling a home", "note": "Pricing, photos and a plan to get it seen" },
+    { "name": "Buying a home", "note": "A house, a condo, a townhouse or a multi-family" },
+    { "name": "Buying and selling at once", "note": "Sell the old one and buy the next one" },
+    { "name": "Finding a lender", "note": "If you’re not pre-approved yet" }
+   ]
+  }
+ ],
+ "quote": { "url": "https://lauradevelis.realscout.com/whats-my-home-worth" },
+ "book": { "url": "https://forms.gle/Gq7CVV1ZcjwrmTBJ8" },
+ "about": {
+  "text": [
+   "I’ve lived in Woburn for more than 20 years. I help people around Boston buy a home, sell one, or do both at the same time.",
+   "I’ll show you what the market is doing and what homes are selling for, so the decision is yours.",
+   "I also run donation drives for children, single moms and families in need."
+  ],
+  "photo": "office",
+  "more": "More about me"
+ },
+ "photos": [
+  { "file": "office", "alt": "The Lamacchia Realty office in Woburn, with a lit sign, green windows and an Agent on Duty board out front" }
+ ],
+ "pages": [
+  { "id": "services", "nav": "My help", "head": ["How I can help"], "parts": [["list", {}], ["note", { "line": "The first call is free. It takes 15 minutes.", "act": "book" }]] },
+  { "id": "about", "nav": "About me", "head": ["Who you’d", "work with"], "parts": [["about", {}], ["note", { "line": "Want to talk it over?", "act": "book" }]] },
+  { "id": "contact", "nav": "Reach me", "head": ["Reach me"], "say": "Call, email, or come by the office.", "parts": [["find", { "photo": "office" }]] }
+ ],
+ "ok": { "free": "their own Linktree and form offer a free home valuation and a free 15 minute call", "15": "the length of the free call, on their own form", "20": "over 20 years living in Woburn, on their company page" },
+ "notes": { "src": "The photo is your office’s own." }
+}

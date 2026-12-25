@@ -1,0 +1,4 @@
+/* only spin needs a reservation, so the other classes don't say Call to sign up */
+.p-classes .c-join[href^="tel:"]{display:none}
+/* the photos page said its headline twice */
+.pg-photos .p-photos>header{display:none}

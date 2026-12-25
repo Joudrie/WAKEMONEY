@@ -1,0 +1,99 @@
+{
+ "kind": "electrician",
+ "style": "bold",
+ "wants": {
+  "quote": 1,
+  "moving": 1
+ },
+ "name": "Steven Vinci Electrical",
+ "full": "Steven Vinci Electrical Contractors, Inc.",
+ "at": "591 North Ave",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "spot": "Suite 2-3, Lakeside Office Park",
+ "phone": "(781) 587-1954",
+ "hours": {
+  "mon": ["8:00-17:00"],
+  "tue": ["8:00-17:00"],
+  "wed": ["8:00-17:00"],
+  "thu": ["8:00-17:00"],
+  "fri": ["8:00-17:00"]
+ },
+ "hoursNote": "Saturday, Sunday: call first.",
+ "colors": {
+  "main": "#4a2fbd",
+  "second": "#ffd447"
+ },
+ "piece": {
+  "use": "invention",
+  "hint": "Crank it"
+ },
+ "home": {
+  "say": "New homes, renovations, lighting and security alarms, from our office on North Avenue.",
+  "parts": [
+   "do",
+   [
+    "list",
+    { "head": ["What we do"], "index": 0 }
+   ],
+   [
+    "about",
+    { "head": ["About us"], "max": 1 }
+   ],
+   [
+    "note",
+    { "line": "Something not working? Call", "act": "call" }
+   ]
+  ]
+ },
+ "first": "quote",
+ "second": "call",
+ "do": ["send-your-plans", "send-a-photo", "dimmers-controls", "security-alarms", "where-we-work", "directions"],
+ "actions": {
+  "quote": { "label": "Get a quote", "short": "Quote" },
+  "send-your-plans": { "label": "Send your plans", "icon": "upload", "soon": "Builders upload the drawings. You send back a price." },
+  "send-a-photo": { "label": "Send a photo", "icon": "camera", "soon": "They snap the panel or the outlet, so you know before you drive over." },
+  "dimmers-controls": { "label": "Dimmers & controls", "icon": "sliders-vertical", "soon": "A page just for lighting, with a slider they can play with." },
+  "security-alarms": { "label": "Security alarms", "icon": "bell-ring", "soon": "What you put in and how it works, on its own page." },
+  "where-we-work": { "label": "Where we work", "icon": "map", "soon": "The towns you cover, on a map." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Wiring for new homes", "guess": 1 },
+    { "name": "Wiring for renovations", "guess": 1 },
+    { "name": "Lighting", "note": "Lutron dimmers and controls", "guess": 1 },
+    { "name": "Security alarms", "guess": 1 },
+    { "name": "Panels & outlets", "guess": 1 },
+    { "name": "Wiring for shops & offices", "guess": 1 }
+   ]
+  }
+ ],
+ "quote": {
+  "ask": ["What town are you in?", "How soon do you need it?", "What needs power, or what stopped working?"],
+  "label": "Ask for a price",
+  "how": "Or call and tell us."
+ },
+ "about": {
+  "text": [
+   "We wire new houses, renovations, shops and offices. We also put in lighting, dimmers and security alarms.",
+   "The office is in Lakeside Office Park on North Avenue. Call first if you’re coming by on a weekend."
+  ]
+ },
+ "pages": [
+  { "id": "services", "nav": "Services", "head": ["What we do"], "parts": [["list", {}], ["note", {"line": "Something not working? Call", "act": "call"}]] },
+  { "id": "quote", "nav": "Quote", "head": ["What needs power?"], "say": "Say what you need and we’ll call you back.", "parts": [["quote", {}]] },
+  { "id": "about", "nav": "About", "head": ["About us"], "parts": [["about", {}], ["note", {"line": "Something not working? Call", "act": "call"}]] },
+  { "id": "contact", "nav": "Contact", "head": ["Find the office"], "parts": [["hours", {}]] }
+ ],
+ "notes": {
+  "beats": [
+   "New homes: New houses and renovations, wired from the panel to the last outlet.",
+   "Lighting: Lutron dimmers and controls. Slide it down for dinner, up for homework.",
+   "Alarms: Security alarms, so the house keeps an eye on itself."
+  ],
+  "src": ""
+ }
+}

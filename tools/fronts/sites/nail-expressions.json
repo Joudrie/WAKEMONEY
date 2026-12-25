@@ -1,0 +1,76 @@
+{
+ "kind": "nails",
+ "style": "bold",
+ "wants": {
+  "book": 1,
+  "moving": 1
+ },
+ "name": "Nail Expressions",
+ "at": "416 Main St",
+ "town": "Wakefield",
+ "state": "MA",
+ "zip": "01880",
+ "phone": "(781) 246-1973",
+ "hours": {
+  "mon": ["12:00-19:00"],
+  "tue": ["9:30-19:00"],
+  "wed": ["9:30-19:00"],
+  "thu": ["9:30-20:00"],
+  "fri": ["9:30-20:00"],
+  "sat": ["9:00-17:00"],
+  "sun": []
+ },
+ "colors": {
+  "main": "#a80d25",
+  "second": "#ffe27a"
+ },
+ "piece": {
+  "use": "faces",
+  "hint": "Surprise them"
+ },
+ "home": {
+  "say": "Full service nail salon in Wakefield, on the corner of Main and Lincoln.",
+  "parts": [
+   "do",
+   ["list", { "head": ["What we do"] }],
+   ["about", { "head": ["About the shop"] }],
+   ["hours", { "head": ["Come by"] }],
+   ["note", { "line": "Time for a new set?" }]
+  ]
+ },
+ "first": "book",
+ "second": "call",
+ "do": ["prices", "nail-photos", "pick-a-color", "gift-cards", "reviews", "directions"],
+ "actions": {
+  "book": { "label": "Save my spot", "short": "Save spot" },
+  "nail-photos": { "label": "Nail photos", "icon": "images", "soon": "Your best photos, big and easy to swipe." },
+  "pick-a-color": { "label": "Pick a color", "icon": "palette", "soon": "Your colors, so they show up already knowing." },
+  "gift-cards": { "label": "Gift cards", "icon": "gift", "soon": "People buy one here and send it to a friend." },
+  "reviews": { "label": "Reviews", "icon": "star", "soon": "Your best reviews, on your own page." }
+ },
+ "list": [
+  {
+   "name": "",
+   "items": [
+    { "name": "Manicures" },
+    { "name": "Pedicures" },
+    { "name": "Gel nails" },
+    { "name": "Dip powder nails" },
+    { "name": "Acrylic nails", "note": "Pink and white sets too" },
+    { "name": "Waxing" }
+   ]
+  }
+ ],
+ "book": { "what": ["Manicure", "Pedicure", "Gel nails", "Dip powder nails", "Acrylic nails", "Waxing"] },
+ "about": {
+  "text": [
+   "A nail salon at 416 Main St in Wakefield. We do hands, feet and waxing, and you can walk in any time we’re open.",
+   "We’re open six days a week, and until 8 on Thursdays and Fridays."
+  ],
+  "photo": "card"
+ },
+ "notes": {
+  "beats": ["Walk right in: No appointment needed.", "Gel & dip: Acrylics too, and pink and white sets.", "Pedicures: Put your feet in the tub and relax."],
+  "src": "The sign is redrawn from your own on Main Street, just to show you how it could look."
+ }
+}
