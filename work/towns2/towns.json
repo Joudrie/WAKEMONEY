@@ -52,5 +52,12 @@
   "park": "hartwell ave|hartwell avenue|hayden ave|hayden avenue|spring st|forbes rd|maguire rd|hartwell pl|westview st|ledgemont ctr|wood st|cranberry hl|patriots park|shire way|patriot way",
   "dir": "lexington",
   "code": "Lex"
+ },
+ {
+  "n": "Tewksbury",
+  "busy": "main st|shawsheen st|east st|andover st|woburn st|livingston st",
+  "park": "ames pond dr|international pl|apple hill dr|office park|highwood dr|radcliff rd|clark rd|industrial ave",
+  "dir": "tewksbury",
+  "code": "Tew"
  }
 ]

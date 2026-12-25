@@ -17,8 +17,8 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Billerica | 2,658 | 56 | 0 | 0 | 0 |
 | Waltham | not yet | | | | |
 | Lexington | 3,063 | 36 | 0 | 0 | 0 |
-| Tewksbury | not yet | | | | |
-| **All** | **21,736** | **344** | **0** | **0** | **0** |
+| Tewksbury | 2,003 | 49 | 0 | 0 | 0 |
+| **All** | **23,739** | **393** | **0** | **0** | **0** |
 
 ## The five best in each town
 
@@ -39,6 +39,8 @@ Best first, only from the ones we looked up.
 **Billerica:** not looked up yet
 
 **Lexington:** not looked up yet
+
+**Tewksbury:** not looked up yet
 
 ## To put these on the site
 
