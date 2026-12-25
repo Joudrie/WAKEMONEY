@@ -8,7 +8,7 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 
 | Town | Places | Green | Looked up | Ready to call | Second look |
 |---|---|---|---|---|---|
-| Winchester | 1,607 | 13 | 0 | 0 | 0 |
+| Winchester | 1,607 | 13 | 40 | 8 | 0 |
 | Burlington | 4,026 | 39 | 40 | 10 | 10 |
 | Andover | 3,061 | 38 | 40 | 7 | 0 |
 | North Andover | 2,848 | 60 | 40 | 8 | 8 |
@@ -18,13 +18,13 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Waltham | 6,627 | 78 | 40 | 14 | 0 |
 | Lexington | 3,063 | 36 | 40 | 7 | 0 |
 | Tewksbury | 2,003 | 47 | 0 | 0 | 0 |
-| **All** | **30,366** | **467** | **280** | **73** | **32** |
+| **All** | **30,366** | **467** | **320** | **81** | **32** |
 
 ## The five best in each town
 
 Best first, only from the ones we looked up.
 
-**Winchester:** not looked up yet
+**Winchester:** Maffa Construction, (781) 844-8706; Clipco Landscaping, (781) 721-2547; Currie & Associates, (781) 756-1000; Winchester School Of Chinese Culture, (617) 909-2497; Italian with Sabrina, (781) 354-3233
 
 **Burlington:** Highland Dental Studio, (781) 552-5198; Little Steps Child Care, (781) 273-0027; Law Offices of Gary F Romagna & Associates, (781) 229-0077; CCC Seamless Gutters, (781) 933-5011; EASE hair studio, (781) 365-0739
 
