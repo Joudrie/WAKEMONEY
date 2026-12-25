@@ -15,10 +15,10 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Methuen | 2,873 | 58 | 40 | 16 | 0 |
 | Dracut | 1,600 | 42 | 0 | 0 | 0 |
 | Billerica | 2,658 | 56 | 40 | 13 | 0 |
-| Waltham | 6,627 | 78 | 0 | 0 | 0 |
+| Waltham | 6,627 | 78 | 40 | 14 | 0 |
 | Lexington | 3,063 | 36 | 0 | 0 | 0 |
 | Tewksbury | 2,003 | 47 | 0 | 0 | 0 |
-| **All** | **30,366** | **467** | **200** | **59** | **10** |
+| **All** | **30,366** | **467** | **240** | **73** | **10** |
 
 ## The five best in each town
 
@@ -38,7 +38,7 @@ Best first, only from the ones we looked up.
 
 **Billerica:** A-CAL COPIERS,INC, (800) 439-7374; Global Masonry & Construction Corporation, (978) 670-0899; Pleasant Automobile Sales, (978) 528-3188; Butler and Sons Electrical Contractor, (978) 667-1606; Bassett Glass, (978) 663-5771
 
-**Waltham:** not looked up yet
+**Waltham:** Valiant Oil Co Inc, (781) 891-1000; Royal Wheel and Tire, (781) 907-7181; Prospect Hill Forge, (781) 816-9433; V Castillo Construction, (781) 428-0010; United Law, (888) 685-7689
 
 **Lexington:** not looked up yet
 
