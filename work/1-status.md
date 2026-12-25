@@ -1,11 +1,12 @@
 # Chat 1 status
 **Goal:** pasted answers to a finished website in under an hour, 10 out of 10. **Ready to use by Tuesday, January 5, 2027.**
 
-## Where it stands (Dec 24, 2026, evening)
-- **Done:** the question sheet (online at docs/questions/), the maker with all five of Chat 5’s styles, the check, what each kind of business needs, the Massachusetts rules for what has to be on a website, ready-made 3D things, online ordering and booking pages.
+## Where it stands (night of Dec 24, 2026)
+- **Done:** the question sheet (online at docs/questions/), the maker with Chat 5’s five frozen styles, the check, what each kind of business needs, the Massachusetts rules for what has to be on a website, ready-made 3D things, booking pages.
+- **Done:** the going-live guide (`work/1-going-live.md`). Two fresh readers had problems, the third found small ones, the fourth said yes, alone with an owner, for four made-up owners. Nobody has seen a real Cloudflare screen yet: the practice run by January 2 does that.
+- **Done:** online ordering. Three answers in the sheet: just show the menu, order by text or call, orders right into their own system.
 - **Done:** seasonal looks. Nine of them, one switch, they put themselves back. 100 sites: 2 minutes for one look, 6 for a whole year, and nothing on the sites changed when they went off.
-- **Almost:** the going-live guide (`work/1-going-live.md`). The third first-time reader has it now.
-- **Running now:** round 2. Everybody gets built again from scratch.
+- **Running now:** round 3, with the frozen styles. Aim: 9 of 10, under 15 minutes, nothing broken.
 
 ## Test sites, round 1
 Real times, start to finish, from the clock in each folder. The judge plays the owner.
@@ -31,6 +32,18 @@ Every fault goes into the maker or the check, so the next site can’t have it. 
 | Contractor | classic | 9 | – | 6.5 of 10, fix first | The tile photo hung sideways on the front page, and the first screen said what they don’t do before what they do |
 | Lawyer | classic | 8½ | 8 min, 8 of 10 | 8 of 10, small fixes first | Tapping the email address opened an empty message box, the one thing a lawyer doesn’t want |
 | Electrician | bold | 9 (4 of it waiting for a browser) | 12 min, 7 of 10 | 8 of 10, small fixes first | “Panels” looked like a button and did nothing, phone numbers didn’t line up on a computer, $95 just under the first phone screen |
+
+## Test sites, round 3 (from scratch, new builders, Chat 5’s frozen styles)
+“Waiting” is time in line for a browser while others were building on the same computer. A real chat works alone.
+
+| Owner | Style | Minutes | Waiting | Judge | What was wrong |
+|---|---|---|---|---|---|
+| Landscaper | bold | 9 | | 8 of 10, small fixes first | The plow bar opened the form without plowing picked, a cemented tower under “no cement” |
+| Dentist | classic, with a moving piece | 9 | | 7.5 of 10, fix first | “Do you take my insurance?” wasn’t on the first phone screen, rows that looked like buttons, one partner called owner and the other not |
+| Dance studio | clean, with a moving piece | 14½ | | 7 of 10, fix first | “Try a free class” wasn’t on the first phone screen, the round logo was cut flat, “Closed” was the biggest word |
+| Nail salon | bold, with a moving piece | 16 | 5 | judge has it | |
+| Pizza and subs | warm, with a moving piece | 18 | 5 | judge has it | |
+| Barber, grown from the front page they said yes to | its own | 15 | 4 | judge has it | None of the five styles kept the look of the front page |
 
 **Changing a finished site:** a fresh chat did five changes from one text message (price, closed days, a new line, Christmas look, a photo off) in under 6 minutes, 0 bad.
 
