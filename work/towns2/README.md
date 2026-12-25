@@ -16,9 +16,9 @@ Green is 70% or more. "Ready to call" means open, no good website, and the phone
 | Dracut | 1,600 | 43 | 0 | 0 | 0 |
 | Billerica | 2,658 | 56 | 0 | 0 | 0 |
 | Waltham | not yet | | | | |
-| Lexington | not yet | | | | |
+| Lexington | 3,063 | 38 | 0 | 0 | 0 |
 | Tewksbury | not yet | | | | |
-| **All** | **18,673** | **308** | **0** | **0** | **0** |
+| **All** | **21,736** | **346** | **0** | **0** | **0** |
 
 ## The five best in each town
 
@@ -37,6 +37,8 @@ Best first, only from the ones we looked up.
 **Dracut:** not looked up yet
 
 **Billerica:** not looked up yet
+
+**Lexington:** not looked up yet
 
 ## To put these on the site
 

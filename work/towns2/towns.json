@@ -45,5 +45,12 @@
   "park": "technology park dr|federal st|manning rd|middlesex tpke|middlesex turnpike|suburban park dr|linnell cir|alexander rd|republic rd|sterling rd|esquire rd|iron horse park|high st park|executive park dr|billerica park|enterprise rd|rangeway rd|progress rd|concord rd|dunham rd|park place",
   "dir": "billerica",
   "code": "Bil"
+ },
+ {
+  "n": "Lexington",
+  "busy": "massachusetts ave|bedford st|waltham st|marrett rd|lowell st|muzzey st|militia dr|meriam st|woburn st",
+  "park": "hartwell ave|hartwell avenue|hayden ave|hayden avenue|spring st|forbes rd|maguire rd|hartwell pl|westview st|ledgemont ctr|wood st|cranberry hl|patriots park|shire way|patriot way",
+  "dir": "lexington",
+  "code": "Lex"
  }
 ]
